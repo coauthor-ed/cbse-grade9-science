@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-044",
+  "type": "assertion-reason@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "nucleus-and-protein-path",
+  "difficulty": "olympiad",
+  "bloomLevel": "evaluate",
+  "assertion": {
+    "en": "A gland cell that makes and sends out a lot of protein is expected to have many mitochondria."
+  },
+  "reason": {
+    "en": "Mitochondria make all the proteins that such a cell sends out."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "Check the Reason. The proteins that a gland cell sends out are made by ribosomes on the rough ER, not by mitochondria."
+    },
+    "b": {
+      "en": "The Reason is not true. Mitochondria make only some of their own proteins."
+    },
+    "d": {
+      "en": "The Assertion is true. Making proteins and moving vesicles are activities that need energy, and mitochondria supply it."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is true. Making proteins and moving vesicles take energy, and mitochondria supply the energy for most cell activities. The Reason is false. Proteins that leave the cell are made by ribosomes on the rough ER. Mitochondria have their own ribosomes, but they make only some of their own proteins."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-044-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-044-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-044-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Ask what a gland cell does all day, and what that work needs."
+    },
+    {
+      "en": "Which part makes the proteins that leave the cell?"
+    }
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19T12:37:28.613Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

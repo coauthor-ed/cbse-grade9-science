@@ -7,6 +7,13 @@
  *   25 m lengths (distance travelled 50 m); then the chips "average speed 1 m/s" and
  *   "average velocity 0 m/s" and a zero-displacement dot "s = 0 m" at the start.
  * Kinematics: 1 m/s throughout, position p(t) = t for t <= 25 s, 50 - t after (metres).
+ * Worlds (P-144, what-if grid on blk-l03-n03 and the L03-d-there-and-back detour): params L (pool
+ *   length, m), lengths (how many pool lengths he swims, 1..3) and time (s, the whole swim, steady pace).
+ *   The pure static outcome() gives dist, disp, speed = dist / time and velocity = disp / time; draw()
+ *   reads the same helper: one trail and one "L m" pill per length, the scale 0..L, the stopwatch to
+ *   time, the two readouts, and s = 0 m (a dot) or an s arrow from the start wall to the far wall.
+ *   Default = book {L 25, lengths 2, time 50}. The reusable parts read L from this.params (25 when a
+ *   borrower such as PoolLapsGame never ran the constructor), so their 25 m layout is unchanged.
  *
  * Reusable pool parts (PoolVelocityScene and the L03 game import this class):
  *   static POOL                    layout: deck, water, lanes, the 0..25 m scale (0 = start wall, 25 = far wall)
@@ -26,27 +33,83 @@ import { drawFigure, figureLook } from 'simulations/base/kit/SimFigure.js';
 import { drawStopwatch } from 'simulations/base/kit/SimApparatus.js';
 
 const TAU = Math.PI * 2;
+const BOOK = { L: 25, lengths: 2, time: 50 };
+const fmt = (v) => String(Math.round(v * 100) / 100);
+const WORDS = ['no', 'one', 'two', 'three'];
+const SAY = (v) => fmt(v).replace('.', ' point ');
 const SARANG = { skin: 1, hairStyle: 'short', hair: 0, outfit: 'tee', top: 's5', bottomStyle: 'shorts', bottom: 'navy' };
 
 export class PoolLapScene extends SimScene {
   static BEAT_STEP_MAP = [[{ idx: 0, dwellMs: null }]];
-  static ARIA_LABEL = 'A 25 m swimming pool seen from above, with a number line from 0 to 25 m. Sarang swims to the far end and back while a stopwatch runs to 50 s. He swims 50 m in 50 s, so his average speed is 1 m/s, but he ends where he started, so his displacement is 0 m and his average velocity is 0 m/s.';
+  /** Spoken description of one world (setup: no result named). */
+  static ariaFor(p = BOOK, setup = false) {
+    const P = { ...BOOK, ...p }, o = PoolLapScene.outcome(P), n = WORDS[P.lengths] || String(P.lengths);
+    const swim = P.lengths === 1 ? 'swims from one end to the far end' : P.lengths === 2 ? 'swims to the far end and back' : 'swims ' + n + ' lengths, to the far end, back, and to the far end again';
+    const head = 'A ' + P.L + ' metre swimming pool seen from above, with a number line from 0 to ' + P.L + ' metres. Sarang ' + swim + ' while a stopwatch runs to ' + P.time + ' seconds.';
+    if (setup) return head;
+    const end = o.disp === 0 ? ' He ends where he started, so his displacement is 0 metres and his average velocity is 0 metres per second.'
+      : ' He ends ' + o.disp + ' metres from where he started, so his displacement is ' + o.disp + ' metres and his average velocity is ' + SAY(o.velocity) + ' metres per second.';
+    return head + ' He swims ' + o.dist + ' metres in ' + P.time + ' seconds, so his average speed is ' + SAY(o.speed) + ' metres per second.' + end;
+  }
+  static ARIA_LABEL = PoolLapScene.ariaFor(BOOK, true);
+  static WORLDS = {
+    book: { label: { en: 'Two lengths of a 25 m pool in 50 s' }, params: { L: 25, lengths: 2, time: 50 } },
+    threeLengths: { label: { en: 'Three lengths of a 25 m pool in 75 s' }, params: { L: 25, lengths: 3, time: 75 } },
+    faster: { label: { en: 'Two lengths of a 25 m pool in 25 s' }, params: { L: 25, lengths: 2, time: 25 } },
+    bigPool: { label: { en: 'Two lengths of a 50 m pool in 100 s' }, params: { L: 50, lengths: 2, time: 100 } },
+    oneLength: { label: { en: 'One length of a 25 m pool in 25 s' }, params: { L: 25, lengths: 1, time: 25 } },
+  };
+  /** Pure: distance (m), displacement from the start wall (m), average speed and velocity (m/s). */
+  static outcome({ L = 25, lengths = 2, time = 50 } = {}) {
+    const Lm = Number(L), n = Math.round(Number(lengths)), T = Number(time);
+    const dist = Lm * n, disp = n % 2 ? Lm : 0;
+    const r2 = (v) => Math.round(v * 100) / 100;    // 2 dp, as the text and chips read
+    return { dist, disp, speed: r2(dist / T), velocity: r2(disp / T) };
+  }
   /** Pool layout (design px). Water spans wx0..wx1; the scale's 0 and 25 m sit half a body in from the walls. */
   static POOL = { wx0: 40, wx1: 640, top: 130, laneH: 96, lanes: 2, scaleY: 364, swimH: 144 };
   static SARANG = SARANG;        // his figureLook options
   static LAP_S = 4.2;            // screen seconds for the 50 s lap
   static GO = 0.5;
 
-  constructor(container, config) { super(container, config); this.cur = 0; }
+  static CONTINUOUS = false;
+
+  constructor(container, config) { super(container, config); this.cur = 0; this.setParams(BOOK); }
+  /** Per-instance params and the outcome draw() reads (same helper as outcome()). */
+  setParams(p) {
+    this.params = { ...BOOK, ...this.params, ...p };
+    this.out = PoolLapScene.outcome(this.params);
+  }
+  /** The canvas names the world it shows (this scene only; subclasses keep their own label). */
+  syncAria() {
+    const cv = this._canvas;
+    if (!cv || this.constructor !== PoolLapScene) return;
+    const txt = PoolLapScene.ariaFor(this.params, this.isSetup());
+    if (cv.getAttribute('aria-label') === txt) return;
+    cv.setAttribute('role', 'img');
+    cv.setAttribute('aria-label', txt);
+  }
+  applyWorldParams(rest) {
+    const p = {};
+    for (const k of Object.keys(BOOK)) if (rest && rest[k] != null && Number(rest[k]) > 0) p[k] = Number(rest[k]);
+    this.setParams(p);
+    this._k.age = 0;                                  // replay this beat in the new world (no stage change)
+    this.animateFor?.();
+  }
+  worldValues() { return { ...super.worldValues(), ...this.params, ...this.out }; }
   enter(stage) { this.cur = stage; }
   isSetup() { return this.hostRole === 'setup' || this.cur === Number.MAX_SAFE_INTEGER; }
-  busy() { const K = this.constructor; return this.age < K.GO + K.LAP_S + (this.isSetup() ? 0.3 : 2.2); }
+  /** Pool length in metres (25 for borrowers that never ran the constructor). */
+  poolL() { return Number(this.params?.L ?? 25); }
+  /** Screen seconds for the whole swim: 4.2 s per 50 s, as in the book world. */
+  lapDur() { return this.constructor.LAP_S * Number(this.params?.time ?? 50) / 50; }
+  busy() { const K = this.constructor; return this.age < K.GO + this.lapDur() + (this.isSetup() ? 0.3 : 2.2); }
 
   // -- reusable pool parts ------------------------------------------------------------------
 
   poolSpec() {
     const P = this.constructor.POOL;
-    return trackSpec({ from: 0, to: 25, x0: P.wx0, x1: P.wx1, y: P.top });
+    return trackSpec({ from: 0, to: this.poolL(), x0: P.wx0, x1: P.wx1, y: P.top });
   }
 
   /**
@@ -116,7 +179,8 @@ export class PoolLapScene extends SimScene {
 
   drawPoolScale(ctx, c) {
     const P = this.constructor.POOL, s = this.poolSpec();
-    return drawScale(ctx, c, { vertical: false, at: P.scaleY, p0: s.x0, p1: s.x1, from: 0, to: 25, every: 5, side: 1 });
+    const L = this.poolL();
+    return drawScale(ctx, c, { vertical: false, at: P.scaleY, p0: s.x0, p1: s.x1, from: 0, to: L, every: L / 5, side: 1 });
   }
 
   /**
@@ -149,38 +213,57 @@ export class PoolLapScene extends SimScene {
 
   // -- this scene ---------------------------------------------------------------------------
 
-  /** Slide seconds of the lap since the run began (0 .. 50). */
-  lapT() { const K = this.constructor; return clamp01((this.age - K.GO) / K.LAP_S) * 50; }
+  /** Slide seconds of the swim since the run began (0 .. time). */
+  lapT() { const K = this.constructor; return clamp01((this.age - K.GO) / this.lapDur()) * this.params.time; }
+
+  /** Where he is at slide time t: position p (m), direction, which length k, metres d swum. */
+  at(t) {
+    const { L, lengths, time } = this.params, d = L * lengths * Math.min(1, t / time);
+    const k = Math.min(lengths - 1, Math.floor(d / L)), q = d - k * L;
+    return { d, k, q, p: k % 2 ? L - q : q, dir: k % 2 ? -1 : 1 };
+  }
+
+  /** Trail y offsets from the lane centre, one per length (out above the floor line, back below). */
+  trailOff() { return [[-34], [-34, 34], [-40, 34, -18]][Math.max(0, Math.min(3, this.params.lengths) - 1)]; }
 
   draw(ctx, c) {
+    this.syncAria();
     drawBackdrop(ctx, c, 'dots');
-    const t = this.lapT(), p = t <= 25 ? t : 50 - t, dir = t < 25 ? 1 : -1, s = this.poolSpec(), y = this.laneY(1);
-    this.drawPool(ctx, c, { scroll: t * 0.3 });
+    const t = this.lapT(), L = this.params.L, w = this.at(t), s = this.poolSpec(), y = this.laneY(1), off = this.trailOff();
+    this.drawPool(ctx, c, { scroll: w.d * 0.3 });
     this.drawPoolScale(ctx, c);
-    // The two lengths he swims, as trails along his lane (out above the floor line, back below it).
+    // The lengths he swims, one trail each along his lane.
     const tr = (from, to, yy) => {
       if (Math.abs(to - from) < 0.05) return;
       ctx.save(); ctx.strokeStyle = alpha(c.s5ink, 0.75); ctx.lineWidth = 4; ctx.lineCap = 'round'; ctx.setLineDash([2, 9]);
       ctx.beginPath(); ctx.moveTo(s.toPx(from), yy); ctx.lineTo(s.toPx(to), yy); ctx.stroke(); ctx.restore();
     };
-    tr(0, Math.min(t, 25), y - 34);
-    if (t > 25) tr(25, 50 - t, y + 34);
-    this.drawSwimmer(ctx, c, { x: this.swimmerX(p, dir), y, dir, dist: t });
+    for (let k = 0; k <= w.k; k++) {
+      const q = k < w.k ? L : w.q, a = k % 2 ? L : 0, b = k % 2 ? L - q : q;
+      tr(a, b, y + off[k]);
+    }
+    this.drawSwimmer(ctx, c, { x: this.swimmerX(w.p, w.dir), y, dir: w.dir, dist: w.d });
     drawStopwatch(ctx, c, { x: 600, y: 56, r: 44, seconds: t, text: Math.round(t) + ' s', readout: 'inside' });
     if (!this.isSetup()) this.results(ctx, c, s, y);
   }
 
   results(ctx, c, s, y) {
-    const K = this.constructor, end = K.GO + K.LAP_S;
+    const K = this.constructor, end = K.GO + this.lapDur(), { L, lengths } = this.params, o = this.out, off = this.trailOff();
     if (this.age >= end) {
       const lab = popAt(this.age, end);
       ctx.save(); ctx.globalAlpha *= lab ? lab.alpha : 1;
-      for (const [yy, m] of [[y - 34, 8], [y + 34, 17]]) pill(ctx, c, '25 m', s.toPx(m), yy, { size: 26, bg: c.raised });
+      const AT = [[0.32], [0.32, 0.68], [0.2, 0.68, 0.5]][lengths - 1];
+      for (let k = 0; k < lengths; k++) pill(ctx, c, L + ' m', s.toPx(L * AT[k]), y + off[k], { size: 26, bg: c.raised });
       ctx.restore();
     }
     const p0 = popAt(this.age, end + 0.5), p1 = popAt(this.age, end + 1.1), pz = popAt(this.age, end + 1.6);
-    if (p0) pill(ctx, c, 'average speed 1 m/s', 340, 446, { size: 28, bg: c.s4, scale: p0.scale, alpha: p0.alpha, display: true });
-    if (p1) pill(ctx, c, 'average velocity 0 m/s', 340, 494, { size: 28, bg: c.s1, scale: p1.scale, alpha: p1.alpha, display: true });
-    if (pz) { ctx.save(); ctx.globalAlpha *= pz.alpha; drawMotionArrow(ctx, c, 's', s.toPx(0), K.POOL.top - 17, { magnitude: 0, label: 's = 0 m' }); ctx.restore(); }
+    if (p0) pill(ctx, c, 'average speed ' + fmt(o.speed) + ' m/s', 340, 446, { size: 28, bg: c.s4, scale: p0.scale, alpha: p0.alpha, display: true });
+    if (p1) pill(ctx, c, 'average velocity ' + fmt(o.velocity) + ' m/s', 340, 494, { size: 28, bg: c.s1, scale: p1.scale, alpha: p1.alpha, display: true });
+    if (pz) {
+      ctx.save(); ctx.globalAlpha *= pz.alpha;
+      if (o.disp === 0) drawMotionArrow(ctx, c, 's', s.toPx(0), K.POOL.top - 17, { magnitude: 0, label: 's = 0 m' });
+      else drawMotionArrow(ctx, c, 's', s.toPx(0), K.POOL.top - 17, { length: s.toPx(o.disp) - s.toPx(0), label: 's = ' + o.disp + ' m' });
+      ctx.restore();
+    }
   }
 }

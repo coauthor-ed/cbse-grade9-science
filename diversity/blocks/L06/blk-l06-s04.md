@@ -3,7 +3,7 @@
 
 Hydra, jellyfish and corals belong to the phylum **Cnidaria**. A sponge depends on water currents to bring food through its pores, but a cnidarian catches its prey with tentacles.
 
-Press **Feed** to watch Hydra catch one.
+<!-- CUE:focus.all -->Press **Feed** to watch Hydra catch one.
 
 <!-- STEP -->
 ## Cells Working as Tissues
@@ -17,4 +17,4 @@ This is a major change from the sponge, whose cells have no such organisation.
 
 Food goes in through a single opening. When digestion is over, the waste comes back out through the same opening.
 
-**One opening does both jobs.** Your book asks what limits this body plan. Here is one idea to test: food and waste share one route, so they cannot both move along it at the same time.
+**<!-- CUE:focus.opening -->One opening does both jobs.** Your book asks what limits this body plan. Here is one idea to test: food and waste share one route, so they cannot both move along it at the same time.

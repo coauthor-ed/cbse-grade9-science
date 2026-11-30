@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-052",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "animal-tissues",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A 400 mL blood sample is split into parts. Formed elements are 45 per cent of the volume. Find the plasma volume in mL."
+  },
+  "expectedValue": 220,
+  "tolerance": 0,
+  "unit": "mL",
+  "wrongValues": [
+    {
+      "value": 180,
+      "tol": 0,
+      "feedback": {
+        "en": "180 mL is the volume of the formed elements. The question asks for the plasma."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The formed elements are 45 per cent, so plasma is 100 - 45 = 55 per cent of the volume. 55 per cent of 400 mL is 400 x 55 / 100 = 220 mL."
+  },
+  "hints": [
+    {
+      "en": "Blood has two main parts. If one is 45 per cent, what per cent is the other?"
+    }
+  ],
+  "tags": [
+    "blood"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer D 2026-11-19: 400 x 0.55 = 220; source chapter lines 492-501 and lesson block blk-l07-n02"
+    ],
+    "reviewedAt": "2026-11-19T13:44:24.219Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

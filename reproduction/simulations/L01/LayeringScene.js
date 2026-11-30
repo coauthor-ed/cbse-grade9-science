@@ -51,7 +51,7 @@ export class LayeringScene extends SvgScene {
     else s += `<path d="M${tx + 8} ${gy - 40}Q${tx + 40} ${gy - 54} ${sx - 30} ${gy - 44}" ${stroke(pc('barkDark'), 11)}/><path d="M${tx + 8} ${gy - 40}Q${tx + 40} ${gy - 54} ${sx - 30} ${gy - 44}" ${stroke(pc('stem'), 7)}/>`;
     s += `<path d="${far}" ${stroke(pc('barkDark'), 11)}/><path d="${far}" ${stroke(pc('stem'), 7)}/>`;
     s += svgStem(ex, gy - 62, k, { len: 62, nodes: 2, w: 6, rot: 14, leaves: [[0.36, 1, 34], [0.62, -1, 36], [0.84, 1, 34], [0.97, -1, 30]] });
-    if (grow > 0) for (const [u, q, sd] of [[-52, 0.8, 3], [-20, 1, 7], [14, 0.9, 11]]) s += svgRoots(bx + u, gy + 56, k * q, { len: 66, grow, seed: sd, n: 5 });
+    if (grow > 0) for (const [u, q, sd] of [[-52, 0.8, 3], [-20, 1, 7], [14, 0.9, 11]]) s += `<g data-narr="roots">${svgRoots(bx + u, gy + 56, k * q, { len: 66, grow, seed: sd, n: 5 })}</g>`;
     const t = step === 0 ? 'Middle of the twig buried' : step === 1 ? (grow > 0 && day >= 10 ? 'Roots from the buried part' : 'Waiting for roots') : (cut ? 'A new plant on its own roots' : 'Roots have developed');
     s += label(W * 0.55, 32, t, { size: P ? 18 : 22, display: true });
     if (step === 0) s += label(W * 0.32, gy + 34, 'Still joined', { size: 16 });

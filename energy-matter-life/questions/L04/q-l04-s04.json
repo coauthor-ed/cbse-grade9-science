@@ -1,0 +1,46 @@
+{
+  "id": "q-l04-s04",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "The air near the ground at the equator is warmer than the air near the ground at the poles."
+  },
+  "reason": {
+    "en": "The ground, warmed by the Sun, warms the air above it."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "a": {
+      "en": "Yes. Both are true, and the ground warming the air explains why the air over warmer ground is warmer."
+    },
+    "b": {
+      "en": "Both statements are true, but here the second does explain the first: warmer ground gives warmer air."
+    },
+    "c": {
+      "en": "The Reason is true: air is warmed mainly by the ground and sea below it."
+    },
+    "d": {
+      "en": "The Assertion is true: the air over the equator is warmer than the air over the poles."
+    }
+  },
+  "explanation": {
+    "en": "The ground near the equator receives more sunlight on each square metre, so it gets warmer. It then warms the air above it. So the Reason explains the Assertion."
+  },
+  "hints": [
+    {
+      "en": "Is each statement true? Then ask whether the second explains the first."
+    }
+  ],
+  "tags": [
+    "uneven-heating",
+    "air-temperature",
+    "air-column"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:50.185Z",
+    "reviewedBy": "review-bar"
+  }
+}

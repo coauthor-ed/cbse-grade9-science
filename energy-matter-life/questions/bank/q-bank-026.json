@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-026",
+  "type": "statement-judgment@1",
+  "chapterId": "iesc1-ch13",
+  "topicId": "latitude-earth-shape",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Mark each statement about the Earth's shape and the Sun's rays as true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Because the Earth is a sphere, the Sun's rays strike different latitudes at different angles."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Sunlight at the equator is concentrated over a smaller area than sunlight near the poles."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "The poles are colder than the equator because they are much further from the Sun."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The poles are colder because the same sunlight is spread over a larger area there."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "The tilt of the Earth's axis changes the length of daytime during one revolution around the Sun."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "The Earth is a sphere, so rays reach the equator more directly and are concentrated on a smaller area. Near the poles they are spread thin. The tilt of the axis gives the seasons and the changing length of daytime. Distance from the Sun is not the reason."
+  },
+  "hints": [
+    {
+      "en": "Ask what changes from the equator to the poles: the distance from the Sun, or the angle of the rays?"
+    }
+  ],
+  "tags": [
+    "latitude",
+    "earth-shape",
+    "tilt"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

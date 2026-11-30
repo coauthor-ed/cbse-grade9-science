@@ -197,7 +197,7 @@ export class BloodTube extends SvgScene {
         s += `<path d="${wound}" style="fill:url(#bt-wg)"/><path d="M${pp(le)}M${pp(ri)}" style="fill:none;stroke:${mx(DERM_D, INK, 70)};stroke-width:2.2;stroke-linejoin:round"/>`;
         for (let i = 0; i < 9; i++) s += rbc(cx - 14 + q2() * 28, y + 10 + q2() * (vt - y - 20), 5.5, q2() * 180, 0.6 + q2() * 0.35);
         const bead = `M${n1(cx - 44)} ${n1(y + 1)}C${n1(cx - 40)} ${n1(y - 18)} ${n1(cx - 22)} ${n1(y - 30)} ${n1(cx - 2)} ${n1(y - 30)}C${n1(cx + 18)} ${n1(y - 31)} ${n1(cx + 40)} ${n1(y - 20)} ${n1(cx + 46)} ${n1(y + 1)}Q${n1(cx)} ${n1(y + 6)} ${n1(cx - 44)} ${n1(y + 1)}Z`;
-        s += pop(form(bead, RED, { rim: 2, rimCol: RED_D, ao: 8, aoOp: 0.4 }) + `<path d="M${n1(cx - 26)} ${n1(y - 16)}Q${n1(cx - 14)} ${n1(y - 26)} ${n1(cx + 4)} ${n1(y - 25)}" style="fill:none;stroke:${RED_L};stroke-width:3.4;opacity:.7;stroke-linecap:round"/>`);
+        s += pop(`<g data-narr="blood">${form(bead, RED, { rim: 2, rimCol: RED_D, ao: 8, aoOp: 0.4 })}<path d="M${n1(cx - 26)} ${n1(y - 16)}Q${n1(cx - 14)} ${n1(y - 26)} ${n1(cx + 4)} ${n1(y - 25)}" style="fill:none;stroke:${RED_L};stroke-width:3.4;opacity:.7;stroke-linecap:round"/></g>`);
         for (let i = 0; i < 7; i++) s += travel(plt(0, 0, 5, i * 50), `M${n1(x + 10 + i * 24)} ${n1(sk.vyAt(x + 10 + i * 24))}L${n1(cx - 16 + (i % 4) * 10)} ${n1(vt + 4 - (i % 3) * 6)}`, { t: 1.8, d: 0.3 + i * 0.12 });
         let mesh = '';
         for (let i = 0; i < 16; i++) { const y0 = y - 20 + q2() * (vt - y + 14), y1 = y0 + (q2() - 0.5) * 40; mesh += `<path d="M${n1(cx - 34 + q2() * 10)} ${n1(y0)}Q${n1(cx)} ${n1((y0 + y1) / 2 + (q2() - 0.5) * 12)} ${n1(cx + 26 + q2() * 10)} ${n1(y1)}" style="fill:none;stroke:${mx('series-2', 'elev-peak', 40)};stroke-width:1.4;opacity:.9"/>`; }
@@ -269,16 +269,18 @@ export class BloodTube extends SvgScene {
     } else {
       s += field(st, 'bt', { a: 1, b: 4, k: 8 });
       const rows = [['A small cut', 'platelets; RBCs red'], ['A skin infection', 'white blood cells'], ['Running', 'more oxygen to muscles']];
+      const CARD = ['cut', 'infection', 'running'];
       const cw = P ? W - 16 : (W - 40) / 3, ch = P ? (H - 16) / 3 : H - 40;
       rows.forEach(([t, part], i) => {
         const x = P ? 8 : 20 + i * cw, y = P ? 8 + i * ch : 20;
-        s += `<rect x="${n1(x + 4)}" y="${n1(y + 2)}" width="${n1(cw - 8)}" height="${n1(ch - 4)}" rx="14" style="fill:${mx('elev-peak', 'series-6', 82)};opacity:.7;stroke:${mx('series-6', INK, 40)};stroke-width:2"/>`;
+        let cd = `<rect x="${n1(x + 4)}" y="${n1(y + 2)}" width="${n1(cw - 8)}" height="${n1(ch - 4)}" rx="14" style="fill:${mx('elev-peak', 'series-6', 82)};opacity:.7;stroke:${mx('series-6', INK, 40)};stroke-width:2"/>`;
         const ix = x + 14, iy = y + (P ? 34 : 60), iw = P ? cw * 0.3 : cw - 28, ih = P ? ch - 46 : 200, c = [ix + iw / 2, iy + ih / 2];
-        if (i === 0) { s += rbc(c[0] - 26, c[1], 18, 20) + rbc(c[0] + 22, c[1] - 10, 16, -30); for (let j = 0; j < 5; j++) s += plt(c[0] - 30 + j * 15, c[1] + 26 + (j % 2) * 6, 7, j * 40); }
-        else if (i === 1) { s += wbc(c[0], c[1], P ? 26 : 34); for (let j = 0; j < 4; j++) s += germ(c[0] + (j - 1.5) * 22, c[1] + (P ? 34 : 46), j * 40); }
-        else { s += rbc(c[0] - 20, c[1] - 6, 18, 0) + rbc(c[0] + 22, c[1] + 6, 18, 40); s += `<path d="M${n1(c[0] - 40)} ${n1(c[1] + 36)}H${n1(c[0] + 40)}" style="fill:none;stroke:${RED_D};stroke-width:4;stroke-linecap:round"/><path d="M${n1(c[0] + 30)} ${n1(c[1] + 28)}L${n1(c[0] + 42)} ${n1(c[1] + 36)}L${n1(c[0] + 30)} ${n1(c[1] + 44)}" style="fill:none;stroke:${RED_D};stroke-width:4;stroke-linecap:round"/>`; }
-        if (P) s += tag(x + cw * 0.38, y + ch * 0.36, t, { size: fs, display: true, anchor: 'start' }) + tag(x + cw * 0.38, y + ch * 0.66, part, { size: 14, anchor: 'start' });
-        else s += tag(x + cw / 2, y + 34, t, { size: fs, display: true }) + tag(x + cw / 2, iy + ih + 34, part, { size: 14 });
+        if (i === 0) { cd += rbc(c[0] - 26, c[1], 18, 20) + rbc(c[0] + 22, c[1] - 10, 16, -30); for (let j = 0; j < 5; j++) cd += plt(c[0] - 30 + j * 15, c[1] + 26 + (j % 2) * 6, 7, j * 40); }
+        else if (i === 1) { cd += wbc(c[0], c[1], P ? 26 : 34); for (let j = 0; j < 4; j++) cd += germ(c[0] + (j - 1.5) * 22, c[1] + (P ? 34 : 46), j * 40); }
+        else { cd += rbc(c[0] - 20, c[1] - 6, 18, 0) + rbc(c[0] + 22, c[1] + 6, 18, 40); cd += `<path d="M${n1(c[0] - 40)} ${n1(c[1] + 36)}H${n1(c[0] + 40)}" style="fill:none;stroke:${RED_D};stroke-width:4;stroke-linecap:round"/><path d="M${n1(c[0] + 30)} ${n1(c[1] + 28)}L${n1(c[0] + 42)} ${n1(c[1] + 36)}L${n1(c[0] + 30)} ${n1(c[1] + 44)}" style="fill:none;stroke:${RED_D};stroke-width:4;stroke-linecap:round"/>`; }
+        if (P) cd += tag(x + cw * 0.38, y + ch * 0.36, t, { size: fs, display: true, anchor: 'start' }) + tag(x + cw * 0.38, y + ch * 0.66, part, { size: 14, anchor: 'start' });
+        else cd += tag(x + cw / 2, y + 34, t, { size: fs, display: true }) + tag(x + cw / 2, iy + ih + 34, part, { size: 14 });
+        s += `<g data-narr="${CARD[i]}">${cd}</g>`;
       });
     }
     return { svg: cwFrame(st, 'bt', s), head };

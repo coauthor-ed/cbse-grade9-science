@@ -12,7 +12,13 @@
       "text": {
         "en": "Work is done whenever a force is applied, even if nothing moves."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "probe": {
+        "en": "Push hard on a classroom wall. How far does the wall move in the direction of your push?"
+      },
+      "feedback": {
+        "en": "A force alone is not enough. Work needs the object to move along the force, and a wall you push on does not move."
+      }
     },
     {
       "id": "b",
@@ -37,6 +43,33 @@
     }
   ],
   "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Pushing on something always does work on it, whether it moves or not."
+      },
+      "feedback": {
+        "en": "Work needs the object to move along the force. A push on a wall that stays put does no work on the wall."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The bucket moves up, the same way as the lifting force."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The bucket gains height, and gaining height needs no force at all."
+      },
+      "feedback": {
+        "en": "Raising the bucket needs an upward force. That force, acting along the upward movement, is what does the work."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
   "explanation": {
     "en": "Lifting a bucket: the force is up and the bucket moves up, so the work is positive. Work needs a displacement, so a force alone does no work. A band held still is not moving, so it has no kinetic energy; it has potential energy. Energy can change from one form to another."
   },

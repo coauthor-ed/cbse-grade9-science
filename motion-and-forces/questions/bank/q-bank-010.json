@@ -1,0 +1,93 @@
+{
+  "id": "q-bank-010",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "distance-and-displacement",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each statement by the kind of quantity it gives."
+  },
+  "categories": [
+    {
+      "id": "scalar",
+      "label": {
+        "en": "Scalar: a number and a unit only"
+      }
+    },
+    {
+      "id": "vector",
+      "label": {
+        "en": "Vector: a number, a unit and a direction"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "A bus travels 30 km."
+      },
+      "correctCategoryId": "scalar"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "A bus ends 10 km north of its start."
+      },
+      "correctCategoryId": "vector"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "A cyclist covers 8 km on a round trip."
+      },
+      "correctCategoryId": "scalar"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "A ball ends 80 cm above where it was thrown."
+      },
+      "correctCategoryId": "vector"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "A girl walks 15 m and stops."
+      },
+      "correctCategoryId": "scalar"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "A runner's position changes by 60 m to the left."
+      },
+      "correctCategoryId": "vector"
+    }
+  ],
+  "explanation": {
+    "en": "A distance travelled needs only a number and a unit. A displacement needs a direction too. A change of position with a direction is a displacement."
+  },
+  "hints": [
+    {
+      "en": "Does the statement tell us which way the object moved?"
+    }
+  ],
+  "tags": [
+    "scalar",
+    "vector",
+    "distance",
+    "displacement"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:06.564Z"
+  }
+}

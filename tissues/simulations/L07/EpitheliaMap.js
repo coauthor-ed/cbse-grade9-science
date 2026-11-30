@@ -28,6 +28,8 @@ const SHAPE = { exch: 'one layer of thin, flat cells', prot: 'many layers, outer
 // spots in the body (local coords of the outline, 200 by 420)
 const SPOTS = { exch: [[72, 158], [128, 158], [104, 250]], prot: [[100, 57], [100, 112], [15, 236]], secr: [[84, 72], [116, 72], [132, 240], [185, 230]], sens: [[100, 40], [100, 57], [71, 40], [129, 40]], abso: [[100, 274]] };
 const STEP_JOB = { 1: 'exch', 2: 'prot', 3: 'secr', 4: 'sens', 5: 'abso' };
+// focus id of the 3D block on each job beat (the part the prose names: the layer, the layers, the cells)
+const BLOCK_ID = { 1: 'layer', 2: 'layers', 3: 'gland-cells', 4: 'receptor-cells', 5: 'lining-cells' };
 
 const CELL = mx('series-4', 'elev-peak', 26), CELL_D = mx('series-4', 'strata-6', 46), CELL_L = mx('series-4', 'elev-peak', 12);
 const CT = mx('series-4', 'elev-peak', 14), CT_D = mx('series-4', 'strata-6', 30);
@@ -241,7 +243,7 @@ export class EpitheliaMap extends SvgScene {
       const k = (H - 20) / 420, tx = W / 2 - 100 * k, ty = 10;
       const M = (p) => [tx + p[0] * k, ty + p[1] * k];
       s += `<g transform="translate(${n1(tx)} ${n1(ty)}) scale(${n1(k * 1000) / 1000})">${body(null, all)}</g>`;
-      for (const j of JOBS) for (const p of SPOTS[j]) s += all ? ring(M(p), j, true) : `<circle cx="${n1(M(p)[0])}" cy="${n1(M(p)[1])}" r="7" style="fill:${mx(TONE[j], 'elev-peak', 40)};stroke:${mx(TONE[j], INK, 60)};stroke-width:2;opacity:.55"/>`;
+      for (const j of JOBS) for (const p of SPOTS[j]) s += all ? ring(M(p), j, true) : `<circle data-narr="${j}" cx="${n1(M(p)[0])}" cy="${n1(M(p)[1])}" r="7" style="fill:${mx(TONE[j], 'elev-peak', 40)};stroke:${mx(TONE[j], INK, 60)};stroke-width:2;opacity:.55"/>`;
       if (all) {
         const pos = { exch: [M([72, 158]), 0.2, 'start'], prot: [M([15, 236]), 0.6, 'start'], secr: [M([116, 72]), 0.12, 'end'], sens: [M([71, 40]), 0.06, 'start'], abso: [M([100, 274]), 0.72, 'end'] };
         for (const j of JOBS) {
@@ -257,7 +259,7 @@ export class EpitheliaMap extends SvgScene {
     s += `<g transform="translate(${bx} ${by}) scale(${bk})">${body(job, false)}</g>`;
     for (const p of SPOTS[job]) s += ring(M(p), job, false);
     const X = P ? 120 : 250, Y = P ? 70 : 90, BW = P ? W - X - 40 : W - X - 70, BH = P ? 210 : 220;
-    s += block(job, X, Y, BW, BH);
+    s += `<g data-narr="${BLOCK_ID[step] ?? 'block'}">${block(job, X, Y, BW, BH)}</g>`;
     s += tag(X + BW / 2, Y + BH + (P ? 30 : 34), SHAPE[job], { size: fs, display: true, rim: mx(TONE[job], INK, 60) });
     s += tag(P ? W / 2 : X + BW / 2, Y + BH + (P ? 66 : 72), WHERE[job], { size: P ? 14 : fs });
     s += tag(X + BW / 2, P ? 24 : 30, NAME[job], { size: fs + 2, display: true, rim: mx(TONE[job], INK, 60) });

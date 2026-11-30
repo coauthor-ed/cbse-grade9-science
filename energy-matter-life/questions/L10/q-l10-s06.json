@@ -1,0 +1,78 @@
+{
+  "id": "q-l10-s06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "A student says, \"Global agreements on the environment never work.\" Which statement best answers the student?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "All three agreements failed, so the student is right"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The Montreal Protocol has started the recovery of the ozone layer."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "All three agreements worked equally well"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Kyoto and Paris have been less successful than Montreal."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Montreal worked; Kyoto and Paris did less well"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The record is mixed, so \"never\" is not correct."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Montreal failed; Kyoto and Paris cut CO2 as planned"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is the wrong way round."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The Montreal Protocol reduced the use of CFCs, and the ozone layer has started to recover. The Kyoto Protocol and the Paris Agreement, meant to reduce CO2 emissions, have been less successful. So one strong example shows that \"never\" is not correct."
+  },
+  "hints": [
+    {
+      "en": "Which agreement dealt with CFCs?"
+    },
+    {
+      "en": "Does one success change the word \"never\"?"
+    }
+  ],
+  "tags": [
+    "montreal-protocol",
+    "kyoto",
+    "paris-agreement",
+    "chlorofluorocarbons",
+    "ozone-hole",
+    "mission-life",
+    "india"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:23.060Z",
+    "reviewedBy": "review-bar"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "q-bank-034",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "chapterId": "iesc1-ch13",
+  "topicId": "atmosphere-layers-greenhouse",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each feature into the layer it belongs to."
+  },
+  "categories": [
+    {
+      "id": "tropo",
+      "label": {
+        "en": "Troposphere"
+      }
+    },
+    {
+      "id": "strato",
+      "label": {
+        "en": "Stratosphere"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-clouds",
+      "text": {
+        "en": "Clouds and rain form here"
+      },
+      "correctCategoryId": "tropo"
+    },
+    {
+      "id": "chip-colder",
+      "text": {
+        "en": "Air gets colder going up"
+      },
+      "correctCategoryId": "tropo"
+    },
+    {
+      "id": "chip-low",
+      "text": {
+        "en": "Starts at the ground, ends near 12 km"
+      },
+      "correctCategoryId": "tropo"
+    },
+    {
+      "id": "chip-ozone",
+      "text": {
+        "en": "The ozone layer is here"
+      },
+      "correctCategoryId": "strato"
+    },
+    {
+      "id": "chip-warmer",
+      "text": {
+        "en": "Air gets warmer going up"
+      },
+      "correctCategoryId": "strato"
+    },
+    {
+      "id": "chip-high",
+      "text": {
+        "en": "Reaches from 12 km to 50 km"
+      },
+      "correctCategoryId": "strato"
+    }
+  ],
+  "explanation": {
+    "en": "The troposphere runs from the ground to about 12 km. Weather forms here, and the air gets colder with height. The stratosphere runs from 12 km to 50 km. It holds the ozone layer, and the air gets warmer with height because ozone absorbs ultraviolet rays."
+  },
+  "hints": [
+    {
+      "en": "Start with the ground. Which layer is next to it?"
+    }
+  ],
+  "tags": [
+    "troposphere",
+    "stratosphere",
+    "classification"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "q-bank-103",
+  "type": "numeric-value@1",
+  "difficulty": "hard",
+  "chapterId": "iesc1-ch8",
+  "topicId": "isotopes-atomic-mass",
+  "bloomLevel": "analyze",
+  "stem": { "en": "One formula unit of magnesium chloride, $\\text{MgCl}_2$, has a magnesium-26 ion and two chloride ions. One chloride ion is chlorine-35, and the other is chlorine-37. Magnesium has atomic number 12 and chlorine 17. How many neutrons are in this formula unit?" },
+  "expectedValue": 52,
+  "tolerance": 0,
+  "unit": "neutrons",
+  "wrongValues": [
+    { "value": 98, "feedback": { "en": "That is the sum of the mass numbers. Mass numbers count protons too. Take the protons away." } },
+    { "value": 50, "feedback": { "en": "The two chloride ions are different isotopes. One has 18 neutrons and the other has 20." } },
+    { "value": 32, "feedback": { "en": "The 2 in the formula means two chloride ions. Count the neutrons in both." } }
+  ],
+  "explanation": { "en": "Forming an ion moves only electrons, so each nucleus keeps all its neutrons. Neutrons = mass number - atomic number. Magnesium-26: $26 - 12 = 14$. Chlorine-35: $35 - 17 = 18$. Chlorine-37: $37 - 17 = 20$. Total: $14 + 18 + 20 = 52$ neutrons." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-103.json" } ] },
+  "hints": [
+    { "en": "Does turning an atom into an ion change its nucleus?" },
+    { "en": "Find the neutrons in each of the three ions separately, then add." }
+  ],
+  "tags": ["isotopes", "neutrons", "formula-unit", "ions"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

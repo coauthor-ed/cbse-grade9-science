@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-030",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "organelles-and-cell-types",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Which set of parts is found in every cell, even in a bacterium?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Membrane, cytoplasm, nucleus"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A bacterium has no well-defined nucleus. Its genetic material lies in a nucleoid."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Membrane, cytoplasm, DNA"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. A bacterium is a complete cell with all three parts, though its genetic material has no membrane around it."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Wall, cytoplasm, DNA"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Animal cells have no cell wall. A cell wall is not found in every cell."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Membrane, mitochondria, DNA"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A bacterium has no membrane-bound organelles, so it has no mitochondria."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Every cell has a cell membrane, cytoplasm and genetic material. A bacterial cell has no well-defined nucleus, no cell wall in an animal cell, and no membrane-bound organelles. So a nucleus, a wall or mitochondria cannot be on the list for every cell."
+  },
+  "hints": [
+    {
+      "en": "Think of the simplest cell, the bacterium. Which parts does it still have?"
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19T12:37:26.631Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

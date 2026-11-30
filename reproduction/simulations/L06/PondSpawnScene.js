@@ -139,6 +139,24 @@ export class PondSpawnScene extends SimScene {
     this._built = false;
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. Beat 1 (S_RELEASE) is the
+  // establishing pond: the current is the open water left of the reed bed, the reeds the right edge.
+  // The two windows touch at the reed line and never overlap (recipe sec 2).
+  narrParts() {
+    const reedL = REED_X - 44;                 // left edge of the reed bed (the long blades reach here)
+    const reedR = REED_X + 76;                 // right edge of the reed bed
+    const reedT = SURFACE_Y - 80;              // seed heads lift above the water line
+    const reedB = MUD_Y + 10;                  // the stalks root in the mud
+    const curL = Math.max(0, WATER.x - 12);    // open water, left of the reeds
+    const curR = reedL - 12;                   // ...up to the reed window (they touch, never overlap)
+    const curT = SURFACE_Y - 12, curB = MUD_Y + 12;
+    const rX = Math.max(0, reedL - 12), rY = Math.max(0, reedT - 12);
+    return {
+      'current': [curL, curT, curR - curL, curB - curT],
+      'reeds': [rX, rY, Math.min(W, reedR + 12) - rX, Math.min(H, reedB + 12) - rY],
+    };
+  }
+
   noteRows() {
     return [];
   }

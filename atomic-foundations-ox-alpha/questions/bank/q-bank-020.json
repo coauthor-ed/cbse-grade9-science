@@ -1,0 +1,18 @@
+{
+  "id": "q-bank-020",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch8",
+  "topicId": "electron-discovery",
+  "bloomLevel": "analyze",
+  "assertion": { "en": "In Thomson's model, an atom contains electrons, yet the atom as a whole has no charge." },
+  "reason": { "en": "In Thomson's model, the electrons are spread all through the sphere, like seeds in a watermelon." },
+  "correctOptionId": "b",
+  "explanation": { "en": "Both statements are true. But the reason does not explain the assertion. Where the electrons sit does not make the atom neutral. The atom is neutral because the positive charge of the sphere equals the total negative charge of the electrons." },
+  "hints": [
+    { "en": "Is the reason about how much charge there is, or about where the electrons are?" }
+  ],
+  "tags": ["thomson-model", "neutrality"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

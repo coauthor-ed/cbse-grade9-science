@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-004",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "two-grains-elements",
+  "bloomLevel": "understand",
+  "stem": { "en": "Sodium is a soft metal. Chlorine is a poisonous gas. Yet salt, made of both, is safe to eat. What does this show?" },
+  "options": [
+    { "id": "a", "text": { "en": "Salt holds very little sodium" }, "feedback": { "en": "The amounts are not small. Salt has 23 g of sodium for every 35.5 g of chlorine." } },
+    { "id": "b", "text": { "en": "A compound has new properties" } },
+    { "id": "c", "text": { "en": "Salt is like sodium and chlorine" }, "feedback": { "en": "Salt is neither a soft metal nor a gas, and it is not poisonous." } },
+    { "id": "d", "text": { "en": "Cooking takes the poison away" }, "feedback": { "en": "Salt is safe even before cooking. Its elements have not been removed." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "Salt keeps none of the properties of sodium or chlorine. It is not a metal, not a gas and not poisonous. So the properties of a compound come from what its atoms do to each other. They are not simply the properties of its elements." },
+  "hints": [
+    { "en": "Does salt behave like a soft metal or like a gas?" }
+  ],
+  "tags": ["elements", "compounds", "properties"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

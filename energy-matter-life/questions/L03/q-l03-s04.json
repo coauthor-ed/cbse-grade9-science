@@ -1,0 +1,31 @@
+{
+  "id": "q-l03-s04",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A patch of crushed rock has an albedo of 0.25. What fraction of the sunlight falling on it does it absorb?"
+  },
+  "expectedValue": 0.75,
+  "tolerance": 0.005,
+  "unit": "of the sunlight",
+  "explanation": {
+    "en": "What a surface does not reflect, it absorbs. So the fraction absorbed is 1 - 0.25 = 0.75, which means the rock absorbs three quarters of the sunlight."
+  },
+  "hints": [
+    {
+      "en": "Reflected and absorbed fractions add up to 1."
+    }
+  ],
+  "tags": [
+    "albedo",
+    "absorption",
+    "table-13-1"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:45.721Z",
+    "reviewedBy": "review-bar"
+  }
+}

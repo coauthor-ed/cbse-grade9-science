@@ -30,7 +30,7 @@ export class PushLetGoScene extends CartLabScene {
   static BEAT_STEP_MAP = [[{ idx: 0, dwellMs: null }]];
   /** The predict mount (beat and count Number.MAX_SAFE_INTEGER) gets its own stage, SETUP. */
   static BEAT_MAPS = { [Number.MAX_SAFE_INTEGER]: [[{ idx: SETUP, dwellMs: null }]] };
-  static ARIA_LABEL = 'Push, then let go. A cart stands on a table with no friction. Your hand pushes it from behind with a steady force: the cart has a constant acceleration and its velocity keeps rising, and on the velocity-time graph the line rises straight. Then the hand lets go: the force is zero, so the acceleration becomes zero at once. The cart keeps the velocity it had at that instant: the dots it leaves at equal times are now equally spaced, and the graph turns flat.';
+  static ARIA_LABEL = 'Push, then let go. A cart stands on a table with no friction. Your hand pushes it from behind with a steady force for a short time, then lets go. The cart leaves dots at equal times, and a velocity-time graph is drawn.';
 
   isSetup() { return this.hostRole === 'setup' || this.cur === SETUP || this.cur === Number.MAX_SAFE_INTEGER; }
   busy() { return this.age < (this.isSetup() ? T0 + TP + 0.6 : T0 + TP + TG + 0.8); }

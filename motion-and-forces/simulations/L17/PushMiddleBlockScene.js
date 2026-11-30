@@ -58,9 +58,7 @@ export class PushMiddleBlockScene extends CanvasSimulation {
   static HEIGHT = H;
   static ARIA_LABEL =
     'Three blocks A, B, and C sit touching in a row on a frictionless floor. A hand pushes the middle block B ' +
-    'toward C. The scene shows B pressing into C and carrying it along, while block A is left behind entirely, ' +
-    'since contact forces only ever push and nothing pulls A after them. B and C accelerate together while A' +
-    's acceleration stays at zero throughout.';
+    'toward C. Step through the beats to see what each block does.';
 
   constructor(container, config) {
     super(container, config);

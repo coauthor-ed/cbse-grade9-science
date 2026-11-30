@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-075",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "first-law-and-inertia",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A bus at rest starts suddenly. Standing passengers lean backward. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The bus pulls them backward"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nothing pulls them back. The floor moves forward under their feet."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Their bodies tend to move on"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "They were at rest, so their bodies tend to stay at rest, not to move on."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The seats push them back"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Standing passengers are not touching the seats. The cause is the tendency of their bodies to stay at rest."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Bodies tend to stay at rest"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The feet move forward with the bus, but the body tends to stay at rest."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The feet are pulled forward with the bus by the floor. The upper body tends to stay at rest. So the passengers lean backward."
+  },
+  "hints": [
+    {
+      "en": "Were the passengers at rest or moving before the bus started?"
+    }
+  ],
+  "tags": [
+    "inertia",
+    "rest"
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:14.916Z"
+  }
+}

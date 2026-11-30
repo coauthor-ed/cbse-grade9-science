@@ -1,0 +1,90 @@
+{
+  "id": "q-bank-057",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "growth-and-cell-division",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each feature by the kind of cell division it describes."
+  },
+  "categories": [
+    {
+      "id": "cat-mitosis",
+      "label": {
+        "en": "Mitosis"
+      }
+    },
+    {
+      "id": "cat-meiosis",
+      "label": {
+        "en": "Meiosis"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Makes two daughter cells"
+      },
+      "correctCategoryId": "cat-mitosis"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "Makes four daughter cells"
+      },
+      "correctCategoryId": "cat-meiosis"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "Each new cell has the same chromosome number as the parent"
+      },
+      "correctCategoryId": "cat-mitosis"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "Each new cell has half the chromosome number of the parent"
+      },
+      "correctCategoryId": "cat-meiosis"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "Happens in the skin cells near a healing cut"
+      },
+      "correctCategoryId": "cat-mitosis"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "Happens in the cells of testes and ovaries"
+      },
+      "correctCategoryId": "cat-meiosis"
+    }
+  ],
+  "explanation": {
+    "en": "Mitosis makes two identical daughter cells with the same chromosome number as the parent. It is used for growth and repair, as in skin near a cut. Meiosis makes four gametes with half the chromosome number, in the reproductive organs such as testes and ovaries."
+  },
+  "hints": [
+    {
+      "en": "Which division is for growth and repair, and which is for making gametes?"
+    }
+  ],
+  "tags": [
+    "mitosis",
+    "meiosis"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:30.386Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

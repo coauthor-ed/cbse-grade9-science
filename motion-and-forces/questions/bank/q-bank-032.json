@@ -1,0 +1,96 @@
+{
+  "id": "q-bank-032",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "position-time-graphs",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Each chip describes a position-time graph. Sort it by what the motion is like."
+  },
+  "categories": [
+    {
+      "id": "cat-rest",
+      "label": {
+        "en": "At rest"
+      }
+    },
+    {
+      "id": "cat-constant",
+      "label": {
+        "en": "Constant velocity"
+      }
+    },
+    {
+      "id": "cat-changing",
+      "label": {
+        "en": "Changing velocity"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "A line parallel to the time axis"
+      },
+      "correctCategoryId": "cat-rest"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "A straight line that slopes up"
+      },
+      "correctCategoryId": "cat-constant"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "A smooth curve that gets steeper"
+      },
+      "correctCategoryId": "cat-changing"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "Equal displacements in equal times"
+      },
+      "correctCategoryId": "cat-constant"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "Displacements that grow in equal times"
+      },
+      "correctCategoryId": "cat-changing"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "The position stays the same"
+      },
+      "correctCategoryId": "cat-rest"
+    }
+  ],
+  "explanation": {
+    "en": "A flat line means the position does not change, so the object is at rest. A straight sloping line means equal displacements in equal times, so the velocity is constant. A curve means the displacements change, so the velocity changes."
+  },
+  "hints": [
+    {
+      "en": "Ask: does the position change? If it does, does it change by the same amount every second?"
+    }
+  ],
+  "tags": [
+    "position-time-graph",
+    "shape-of-graph"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:09.382Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

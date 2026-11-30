@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-092",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch9",
+  "topicId": "laws-explained",
+  "bloomLevel": "apply",
+  "stem": { "en": "Magnesium oxide has one magnesium atom for each oxygen atom. Use mass numbers Mg = 24 and O = 16. Find the percentage of magnesium by mass." },
+  "expectedValue": 60,
+  "tolerance": 0,
+  "unit": "%",
+  "wrongValues": [
+    { "value": 40, "feedback": { "en": "That is the percentage of oxygen. The question asks for magnesium." } },
+    { "value": 150, "feedback": { "en": "You divided magnesium by oxygen. Divide magnesium by the whole: magnesium plus oxygen." } }
+  ],
+  "explanation": { "en": "One magnesium atom and one oxygen atom have masses 24 and 16, so together 40. Magnesium is 24 out of 40. $24 \\div 40 \\times 100 = 60$. So magnesium oxide is 60% magnesium by mass, in every sample." },
+  "hints": [
+    { "en": "Find the mass of one magnesium atom plus one oxygen atom. What part of that is magnesium?" }
+  ],
+  "tags": ["constant-proportions", "mass-percentage", "calculation"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

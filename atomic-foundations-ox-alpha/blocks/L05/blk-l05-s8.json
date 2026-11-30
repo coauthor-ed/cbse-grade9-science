@@ -6,12 +6,125 @@
   },
   "simulation": {
     "src": "simulations/L05/NotationScene.js",
-    "position": "right"
+    "position": "right",
+    "whatIf": {
+      "id": "g-l05-atom",
+      "ask": {
+        "en": "This is a sodium-23 atom with 11 protons, 12 neutrons and 11 electrons. Pick one change to it, then say what happens to the element, the mass number and the overall charge."
+      },
+      "pick": "learner",
+      "params": {
+        "protons": 11,
+        "neutrons": 12,
+        "electrons": 11
+      },
+      "levers": [
+        {
+          "id": "addP",
+          "label": {
+            "en": "Add one proton"
+          },
+          "set": {
+            "protons": "protons + 1"
+          },
+          "why": {
+            "en": "12 protons is magnesium, because the proton count names the element. The mass number rises to 24 because a proton is counted in it. There are still 11 electrons, so one plus charge is left over: the atom is now a magnesium ion, Mg+, with a charge of +1. In its compounds magnesium usually forms Mg2+, but these numbers give +1."
+          }
+        },
+        {
+          "id": "addN",
+          "label": {
+            "en": "Add one neutron"
+          },
+          "set": {
+            "neutrons": "neutrons + 1"
+          },
+          "why": {
+            "en": "A neutron has no charge and does not change the number of protons, so the atom is still sodium. The mass number rises to 24, and the charge stays 0. It is a heavier sodium atom, not a new element."
+          },
+          "misconceptions": [
+            {
+              "output": "element",
+              "misconception": "isotope-is-new-element"
+            },
+            {
+              "output": "massNumber",
+              "misconception": "mass-from-protons-only"
+            }
+          ]
+        },
+        {
+          "id": "loseE",
+          "label": {
+            "en": "Take away one electron"
+          },
+          "set": {
+            "electrons": "electrons - 1"
+          },
+          "why": {
+            "en": "The proton count has not changed, so it is still sodium. Electrons are not counted in the mass number, so it stays 23. With 11 protons and only 10 electrons, one plus charge is left over, so the charge is +1: a sodium ion, Na+."
+          },
+          "misconceptions": [
+            {
+              "output": "element",
+              "misconception": "ion-changes-element"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "element",
+          "label": {
+            "en": "Element"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "sodium",
+              "label": {
+                "en": "Sodium"
+              },
+              "value": "sodium"
+            },
+            {
+              "id": "magnesium",
+              "label": {
+                "en": "Magnesium"
+              },
+              "value": "magnesium"
+            },
+            {
+              "id": "neon",
+              "label": {
+                "en": "Neon"
+              },
+              "value": "neon"
+            }
+          ]
+        },
+        {
+          "id": "massNumber",
+          "label": {
+            "en": "Mass number"
+          },
+          "kind": "number"
+        },
+        {
+          "id": "charge",
+          "label": {
+            "en": "Overall charge"
+          },
+          "kind": "number"
+        }
+      ]
+    }
   },
   "mediaStep": 0,
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
   }
 }

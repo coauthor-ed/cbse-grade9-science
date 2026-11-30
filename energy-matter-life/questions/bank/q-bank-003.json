@@ -1,0 +1,95 @@
+{
+  "id": "q-bank-003",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "topicId": "earth-spheres-linked",
+  "bloomLevel": "understand",
+  "template": {
+    "en": "Less snowfall in winter means less {a} for the lake in summer. With less water, the grass of the valley suffers, and grass is part of the {b}."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "meltwater"
+      ],
+      "options": [
+        {
+          "value": "rainwater",
+          "label": {
+            "en": "rainwater"
+          }
+        },
+        {
+          "value": "meltwater",
+          "label": {
+            "en": "meltwater"
+          }
+        },
+        {
+          "value": "sea water",
+          "label": {
+            "en": "sea water"
+          }
+        },
+        {
+          "value": "sunlight",
+          "label": {
+            "en": "sunlight"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "biosphere"
+      ],
+      "options": [
+        {
+          "value": "hydrosphere",
+          "label": {
+            "en": "hydrosphere"
+          }
+        },
+        {
+          "value": "geosphere",
+          "label": {
+            "en": "geosphere"
+          }
+        },
+        {
+          "value": "cryosphere",
+          "label": {
+            "en": "cryosphere"
+          }
+        },
+        {
+          "value": "biosphere",
+          "label": {
+            "en": "biosphere"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Snow melts and runs into the lake. When there is less snow, there is less meltwater, and the grass is a living thing, so it belongs to the biosphere."
+  },
+  "hints": [
+    {
+      "en": "Follow the water from the snow to the lake, and then to the grass."
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": [
+    "spheres",
+    "disturbance"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

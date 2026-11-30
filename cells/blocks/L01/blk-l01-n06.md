@@ -3,7 +3,7 @@
 <!-- STEP -->
 ## Similar cells form a tissue
 
-A group of similar cells that perform similar functions forms a **tissue**. The cells in this drawing lie side by side and do the same work.
+A group of similar cells that perform similar functions forms a **tissue**. The cells in <!-- CUE:focus.tissue -->this drawing lie side by side and do the same work.
 
 <!-- STEP -->
 ## Tissues form an organ

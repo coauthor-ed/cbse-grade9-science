@@ -1,0 +1,26 @@
+{
+  "id": "blk-l04-d01",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "board": "CBSE",
+  "topicId": "acceleration",
+  "markdown": {
+    "en": "# Suppose the acceleration pointed along the velocity\n\n<!-- STEP id=\"slow\" -->\nLet us test your idea. Here a girl rides forward at 8 m/s and slows to 0 m/s in 4 s. Her acceleration is $a = (0 - 8) \\div 4 = -2$ m/s$^2$.\n\nIf this acceleration pointed forward, along her velocity, each second would add 2 m/s: 8, 10, 12 m/s. She would speed up. But her speedometer falls: 8, 6, 4, 2, 0 m/s. Each second takes 2 m/s away.\n\n**When a body slows down, its velocity changes backward, so its acceleration points opposite to its velocity, even while the body still moves forward.**\n"
+  },
+  "simulation": {
+    "src": "simulations/L04/ConstantAccelScene.js",
+    "position": "right",
+    "world": "slowing"
+  },
+  "mediaStep": 0,
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

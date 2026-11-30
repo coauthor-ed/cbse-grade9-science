@@ -20,6 +20,9 @@
       "isCorrect": false,
       "feedback": {
         "en": "Hard parts of a plant are made of cells too."
+      },
+      "probe": {
+        "en": "Think of the cork that Hooke looked at. Was it alive, and what did he see in it?"
       }
     },
     {
@@ -49,7 +52,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Yes. A dead cell can leave its wall behind, as in cork."
+        "en": "Yes, that is right."
       }
     }
   ],
@@ -71,5 +74,32 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-08-01T05:21:48.858Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Only the living, growing parts of a plant are made of cells."
+      },
+      "feedback": {
+        "en": "Cork is a dead plant part, and Hooke still saw cell walls in it."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Bark is laid down from the soil, outside the plant's cells."
+      },
+      "feedback": {
+        "en": "The tree builds its bark itself. Nothing in the soil forms it."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A dead plant cell can leave its wall behind, as in cork."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

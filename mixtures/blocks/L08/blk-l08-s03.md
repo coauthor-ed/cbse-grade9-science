@@ -14,7 +14,7 @@ Go back to the three beakers from the first lesson and pass the thin beam throug
 <!-- STEP -->
 ## What the particles do to the light
 
-A beam goes straight ahead, so from the side none of its light reaches your eye. The particles in B and C scatter (spread) some of the light in all directions, and some of that reaches you.
+A <!-- CUE:focus.beam -->beam goes straight ahead, so from the side none of its light reaches your <!-- CUE:focus.eye -->eye. The <!-- CUE:focus.particles -->particles in B and C scatter (spread) some of the light in all directions, and some of that reaches you.
 
 The particles in milk are much smaller than chalk grains, but there are very many of them. The scattering of light by particles is called the **Tyndall effect**, after the scientist John Tyndall, who first explained it.
 

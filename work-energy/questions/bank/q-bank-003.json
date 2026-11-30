@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-003",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "work-constant-force",
+  "bloomLevel": "analyse",
+  "assertion": {
+    "en": "When a wooden block slides to rest on a rough horizontal floor, the frictional force does negative work on the block."
+  },
+  "reason": {
+    "en": "The frictional force acts in the direction opposite to the displacement of the sliding block."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true. Because friction opposes the displacement ($180^\\circ$ angle), the work done is negative ($W = -Fs$), so the Reason directly explains the Assertion."
+    },
+    "c": {
+      "en": "The Reason is true: kinetic friction opposes the relative motion and displacement of sliding surfaces."
+    },
+    "d": {
+      "en": "The Assertion is true: friction does negative work on the block, removing kinetic energy from it."
+    }
+  },
+  "explanation": {
+    "en": "When a force opposes the direction of displacement, the angle between them is $180^\\circ$. The displacement along the force is negative, so $W = -Fs$. Because the frictional force opposes the block's forward displacement, it does negative work on the block. Thus, both Assertion and Reason are true, and Reason is the correct explanation of Assertion."
+  },
+  "hints": [
+    {
+      "en": "Check the direction of the frictional force compared to the direction in which the block moves."
+    }
+  ],
+  "tags": [
+    "friction",
+    "negative-work",
+    "sign-of-work"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

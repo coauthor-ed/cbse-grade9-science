@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-047",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch8",
+  "topicId": "shells-valency",
+  "bloomLevel": "apply",
+  "stem": { "en": "A sulfur atom has 16 electrons. What is its electronic configuration?" },
+  "options": [
+    { "id": "a", "text": { "en": "2,14" }, "feedback": { "en": "L can hold only 8 electrons, so the rest must start the M-shell." } },
+    { "id": "b", "text": { "en": "2,6,8" }, "feedback": { "en": "Shells fill from the inside out. L must be full before M starts." } },
+    { "id": "c", "text": { "en": "2,8,6" } },
+    { "id": "d", "text": { "en": "2,8,8" }, "feedback": { "en": "That adds up to 18 electrons. The outer shell is not always full: sulfur has only 16." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "K takes 2 and L takes 8, which makes 10. The other 6 electrons go into M. So the configuration is 2,8,6." },
+  "hints": [
+    { "en": "Fill K, then L. How many of the 16 electrons are left for M?" }
+  ],
+  "tags": ["configuration", "sulfur"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

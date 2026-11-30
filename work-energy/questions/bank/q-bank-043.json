@@ -1,0 +1,31 @@
+{
+  "id": "q-bank-043",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "topicId": "power-and-energy-rate",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each unit: is it a unit of work and energy, or a unit of power?"
+  },
+  "categories": [
+    { "id": "energy", "label": { "en": "Work and energy" } },
+    { "id": "power", "label": { "en": "Power" } }
+  ],
+  "chips": [
+    { "id": "chip-hp", "text": { "en": "horsepower (hp)" }, "correctCategoryId": "power" },
+    { "id": "chip-j", "text": { "en": "joule (J)" }, "correctCategoryId": "energy" },
+    { "id": "chip-w", "text": { "en": "watt (W)" }, "correctCategoryId": "power" },
+    { "id": "chip-jps", "text": { "en": "joule per second" }, "correctCategoryId": "power" },
+    { "id": "chip-nxm", "text": { "en": "newton x metre" }, "correctCategoryId": "energy" },
+    { "id": "chip-wxs", "text": { "en": "watt x second" }, "correctCategoryId": "energy" }
+  ],
+  "explanation": {
+    "en": "Work is force x distance, so newton x metre is a joule. Power is work per second, so a joule per second is a watt. Horsepower is another unit of power, $1\\ \\mathrm{hp} = 746\\ \\mathrm{W}$. A watt for one second is a joule of work, so watt x second is a unit of energy."
+  },
+  "hints": [
+    { "en": "Work $= Fs$. Power $= W/t$. Which units have 'per second' in them?" }
+  ],
+  "tags": ["units", "power", "energy"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

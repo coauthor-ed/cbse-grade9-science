@@ -12,13 +12,82 @@
   },
   "simulation": {
     "src": "simulations/L14/BalancePairScene.js",
-    "position": "right"
+    "position": "right",
+    "whatIf": {
+      "id": "g-l14-pair",
+      "ask": {
+        "en": "You pull balance B with a force of 4 N while balance A is hooked to the wall. So B reads 4 N, A reads 4 N, and the difference between the two readings is $4 - 4 = 0$ N. Pick one change, then predict whether each reading goes up, goes down or stays the same."
+      },
+      "pick": "learner",
+      "params": {
+        "pull": 4
+      },
+      "levers": [
+        {
+          "id": "pull6",
+          "label": {
+            "en": "You pull B with 6 N instead of 4 N"
+          },
+          "set": {
+            "pull": 6
+          },
+          "why": {
+            "en": "B now reads 6 N. B pulls A with 6 N, and A pulls B back with an equal force, so A reads 6 N too. The difference is $6 - 6 = 0$ N."
+          },
+          "misconceptions": [
+            {
+              "output": "diff",
+              "misconception": "puller-exerts-bigger-force"
+            }
+          ]
+        },
+        {
+          "id": "pull2",
+          "label": {
+            "en": "You pull B with 2 N instead of 4 N"
+          },
+          "set": {
+            "pull": 2
+          },
+          "why": {
+            "en": "B now reads 2 N. The pull of A on B is still equal to the pull of B on A, so A reads 2 N. The difference is $2 - 2 = 0$ N."
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "id": "yours",
+          "label": {
+            "en": "Reading of balance B, the one you pull"
+          },
+          "unit": "N",
+          "tol": 0.01
+        },
+        {
+          "id": "fixed",
+          "label": {
+            "en": "Reading of balance A, hooked to the wall"
+          },
+          "unit": "N",
+          "tol": 0.01
+        },
+        {
+          "id": "diff",
+          "label": {
+            "en": "Difference between the two readings"
+          },
+          "unit": "N",
+          "tol": 0.01
+        }
+      ]
+    }
   },
   "mediaStep": 0,
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null

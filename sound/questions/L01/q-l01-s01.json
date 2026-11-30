@@ -12,28 +12,42 @@
       "text": {
         "en": "The sound gets softer but goes on, because the finger takes away only some of the band's movement."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Picture the finger pressed firmly on the band. How much of the band is left free to go on as it did before?"
+      }
     },
     {
       "id": "b",
       "text": {
         "en": "The sound stops at once, because the finger stops the band from moving to and fro."
       },
-      "isCorrect": true
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The sound stops at once."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "The sound stops at once, because the finger pushes the air out of the box."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "sound-is-pushed-air",
+      "feedback": {
+        "en": "Read the question again: the box still has air inside it. If the air has not changed, what has the finger changed?"
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "The sound stops at once, because a band that is touched is no longer stretched."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "stretched-makes-sound",
+      "feedback": {
+        "en": "Read the question again: the band is still stretched. If the stretch has not changed, what has the finger changed?"
+      }
     }
   ],
   "correctOptionId": "b",
@@ -58,5 +72,32 @@
     "flags": [],
     "reviewedAt": "2026-10-21T17:55:33.535Z",
     "reviewedBy": "review-bar"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The finger presses the band down, so it is no longer stretched enough to make a sound."
+      },
+      "feedback": {
+        "en": "The band is just as stretched under the finger as before. And a stretched band that nobody plucks makes no sound at all."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The stretch and the air in the box are both still there. Only the band's to-and-fro movement has gone, so that movement was making the sound."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The finger shuts the air in the box, so no air can flow out of it to make the sound."
+      },
+      "feedback": {
+        "en": "The finger is on the band, not over the box. And a sound is not a stream of air flowing out: no wind blows out of the box while it sounds."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

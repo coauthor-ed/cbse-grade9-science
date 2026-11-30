@@ -1,0 +1,439 @@
+{
+  "id": "q-l01-p01",
+  "type": "decision-problem@1",
+  "chapterId": "iesc1-ch7",
+  "title": {
+    "en": "The porter's work"
+  },
+  "hero": {
+    "en": "porter"
+  },
+  "stem": {
+    "en": "A railway porter lifts a jute bag from the platform floor onto his head. He walks along the level platform with it, and then lowers it onto a stall table.\n\n- Mass of the bag: {{p.m}} kg\n- Height of his head above the floor: {{p.h1}} m\n- Length of the walk along the level platform: {{p.d}} m\n- Height of the table top above the floor: {{p.ht}} m\n\nTake $g = {{p.g}}\\,\\text{m/s}^2$.\n\nHe moves the bag slowly and steadily all the time, so his hands hold it up with a force equal to its weight.\n\n> **Symbols:** $h_1$ height of his head, $d$ length of the walk, $h_t$ height of the table top."
+  },
+  "params": {
+    "m": 20,
+    "h1": 1.5,
+    "d": 40,
+    "ht": 1.0,
+    "g": 10
+  },
+  "simulation": {
+    "src": "simulations/L01/PorterWorkProblemScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The bag sits on the platform floor. The porter lifts it slowly onto his head, {{p.h1}} m above the floor."
+      },
+      "ask": {
+        "en": "How do you find the work the porter does on the bag while lifting it, in J?"
+      },
+      "options": [
+        {
+          "id": "mass",
+          "method": "mass",
+          "kind": "trap",
+          "misconception": "mass-used-as-force",
+          "label": {
+            "en": "Mass times the height: $W_1 = m \\times h_1$"
+          },
+          "work": [
+            {
+              "en": "Take the force on the bag as its mass: $F = {{claim.F}}$"
+            },
+            {
+              "en": "The bag rises $h_1 = {{p.h1}}\\,\\text{m}$, along that upward force"
+            },
+            {
+              "en": "$W_1 = {{claim.F}} \\times {{p.h1}}$ $= {{claim.W1}}\\,\\text{J}$"
+            }
+          ],
+          "result": {
+            "en": "It says the porter does {{claim.W1}} J of work while lifting the bag."
+          },
+          "contradiction": {
+            "en": "{{p.m}} kg is the mass of the bag, not a force, and work is force times distance. The force that holds the bag up is its weight: $mg = {{p.m}} \\times {{p.g}}$ $= {{truth.F}}\\,\\text{N}$. So the work while lifting is really ${{truth.F}}\\,\\text{N} \\times {{p.h1}}\\,\\text{m}$ $= {{truth.W1}}\\,\\text{J}$, not {{claim.W1}} J. The outlined arrow in the scene shows the real force."
+          }
+        },
+        {
+          "id": "mgh",
+          "method": "mgh",
+          "kind": "right",
+          "label": {
+            "en": "Weight times the height: $W_1 = mg \\times h_1$"
+          },
+          "work": [
+            {
+              "en": "The bag moves slowly and steadily, so the porter's force on it equals its weight: $F = mg$ $= {{p.m}} \\times {{p.g}}$ $= {{truth.F}}\\,\\text{N}$"
+            },
+            {
+              "en": "The force points up and the bag rises $h_1 = {{p.h1}}\\,\\text{m}$, along the force"
+            },
+            {
+              "en": "$W_1 = F \\times h_1$ $= {{truth.F}}\\,\\text{N} \\times {{p.h1}}\\,\\text{m}$ $= {{truth.W1}}\\,\\text{J}$"
+            }
+          ],
+          "result": {
+            "en": "The porter does {{truth.W1}} J of work on the bag while lifting it. The force and the movement point the same way, so this work is positive."
+          }
+        },
+        {
+          "id": "power",
+          "method": "power",
+          "kind": "dead",
+          "label": {
+            "en": "Power times time: $W_1 = P \\times t$"
+          },
+          "work": [
+            {
+              "en": "$W = P \\times t$ needs how fast the porter works and for how long."
+            },
+            {
+              "en": "The problem gives a mass and heights, but no time."
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: no time and no rate of working are given, so this cannot start. Use only what the problem gives: a mass, $g$ and a height."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "With the bag on his head, the porter walks {{p.d}} m along the level platform at a steady pace. His hands still hold the bag up with a force equal to its weight."
+      },
+      "ask": {
+        "en": "How do you find the work the porter does on the bag during the walk, in J?"
+      },
+      "options": [
+        {
+          "id": "carryd",
+          "method": "carryd",
+          "kind": "trap",
+          "misconception": "carrying-level-does-work",
+          "label": {
+            "en": "Weight times the walk: $W_2 = mg \\times d$"
+          },
+          "work": [
+            {
+              "en": "The porter holds the bag up with its weight: $mg = {{p.m}} \\times {{p.g}}$ $= {{truth.weight}}\\,\\text{N}$"
+            },
+            {
+              "en": "He carries it the whole walk, $d = {{p.d}}\\,\\text{m}$"
+            },
+            {
+              "en": "$W_2 = {{truth.weight}}\\,\\text{N} \\times {{p.d}}\\,\\text{m}$ $= {{claim.W2}}\\,\\text{J}$"
+            }
+          ],
+          "result": {
+            "en": "It says the porter does {{claim.W2}} J of work on the bag during the walk."
+          },
+          "contradiction": {
+            "en": "In $W = F \\times s$, $s$ is how far the bag moves along the force. The porter's force on the bag points straight up, but on the level walk the bag moves sideways: it goes {{truth.sUp}} m up or down. The {{p.d}} m are at right angles to the force, so they do not count. The work on the walk is really ${{truth.F}}\\,\\text{N} \\times {{truth.sUp}}\\,\\text{m}$ $= {{truth.W2}}\\,\\text{J}$, not {{claim.W2}} J. His legs and shoulders still get tired, but tiredness is not work done on the bag."
+          }
+        },
+        {
+          "id": "zero",
+          "method": "zero",
+          "kind": "right",
+          "label": {
+            "en": "The force times how far the bag moves up or down: $W_2 = F \\times s_{\\text{up}}$"
+          },
+          "work": [
+            {
+              "en": "The porter's force on the bag is still its weight, ${{truth.F}}\\,\\text{N}$, pointing straight up"
+            },
+            {
+              "en": "On the level platform the bag stays {{p.h1}} m above the floor the whole time, so it moves $s_{\\text{up}} = {{truth.sUp}}\\,\\text{m}$ along the force"
+            },
+            {
+              "en": "$W_2 = F \\times s_{\\text{up}}$ $= {{truth.F}}\\,\\text{N} \\times {{truth.sUp}}\\,\\text{m}$ $= {{truth.W2}}\\,\\text{J}$"
+            }
+          ],
+          "result": {
+            "en": "The porter does {{truth.W2}} J of work on the bag during the walk, however long the walk is. The force is up and the movement is sideways, at right angles to it."
+          }
+        },
+        {
+          "id": "push",
+          "method": "push",
+          "kind": "dead",
+          "label": {
+            "en": "A forward push times the walk: $W_2 = F_{\\text{push}} \\times d$"
+          },
+          "work": [
+            {
+              "en": "This needs the size of a forward push by the porter on the bag."
+            },
+            {
+              "en": "The problem gives no forward push: only the mass of the bag and the force that holds it up."
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: no forward force on the bag is given, so this cannot start. Use the force the problem does give, and ask how far the bag moves along it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "At the stall the porter lowers the bag slowly from his head onto the table, whose top is {{p.ht}} m above the floor."
+      },
+      "ask": {
+        "en": "How do you find the total work the porter does on the bag in the whole job, in J?"
+      },
+      "options": [
+        {
+          "id": "plus",
+          "method": "plus",
+          "kind": "trap",
+          "misconception": "work-always-positive",
+          "label": {
+            "en": "Count the lowering like the lift: $W_3 = mg \\times (h_1 - h_t)$, then add the three"
+          },
+          "work": [
+            {
+              "en": "The bag goes down $h_1 - h_t = {{p.h1}} - {{p.ht}}$ $= {{truth.drop}}\\,\\text{m}$"
+            },
+            {
+              "en": "$W_3 = {{truth.weight}}\\,\\text{N} \\times {{truth.drop}}\\,\\text{m}$ $= {{claim.W3}}\\,\\text{J}$"
+            },
+            {
+              "en": "Total: $W = {{claim.W1}} + {{claim.W2}} + {{claim.W3}}$ $= {{claim.total}}\\,\\text{J}$"
+            }
+          ],
+          "result": {
+            "en": "It says the porter does {{claim.total}} J of work on the bag in the whole job."
+          },
+          "contradiction": {
+            "en": "While lowering, the porter's force on the bag still points up, but the bag moves down. When the force and the movement point opposite ways, the work is negative: $W_3 = -{{truth.F}}\\,\\text{N} \\times {{truth.drop}}\\,\\text{m}$ $= {{truth.W3}}\\,\\text{J}$, not {{claim.W3}} J. So the total is really ${{truth.W1}} + {{truth.W2}} + ({{truth.W3}})$ $= {{truth.total}}\\,\\text{J}$, not {{claim.total}} J."
+          }
+        },
+        {
+          "id": "ke",
+          "method": "ke",
+          "kind": "dead",
+          "label": {
+            "en": "Use the bag's energy of motion at the end"
+          },
+          "work": [
+            {
+              "en": "This needs the speed of the bag at the end."
+            },
+            {
+              "en": "No speed is given: the porter moves the bag slowly and steadily, and it ends at rest on the table."
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: no speed is given, so this cannot start. Work out the work for each piece of the job from forces and distances, then add them."
+          }
+        },
+        {
+          "id": "minus",
+          "method": "minus",
+          "kind": "right",
+          "label": {
+            "en": "Give the lowering a minus sign: $W_3 = -mg \\times (h_1 - h_t)$, then add the three"
+          },
+          "work": [
+            {
+              "en": "The bag goes down $h_1 - h_t = {{p.h1}} - {{p.ht}}$ $= {{truth.drop}}\\,\\text{m}$, while the porter's force of ${{truth.F}}\\,\\text{N}$ points up",
+              "when": "!onFloor"
+            },
+            {
+              "en": "Here the table top is at the floor, so the bag goes all the way down: $h_1 - h_t = {{p.h1}} - {{p.ht}}$ $= {{truth.drop}}\\,\\text{m}$, while the porter's force of ${{truth.F}}\\,\\text{N}$ points up",
+              "when": "onFloor"
+            },
+            {
+              "en": "Force and movement point opposite ways, so the work is negative: $W_3 = -{{truth.F}}\\,\\text{N} \\times {{truth.drop}}\\,\\text{m}$ $= {{truth.W3}}\\,\\text{J}$"
+            },
+            {
+              "en": "Total: $W = W_1 + W_2 + W_3$ $= {{truth.W1}} + {{truth.W2}} + ({{truth.W3}})$ $= {{truth.total}}\\,\\text{J}$"
+            }
+          ],
+          "result": {
+            "en": "In the whole job the porter does {{truth.total}} J of work on the bag. The walk adds nothing, and the lowering takes back the work of the lift for the {{truth.drop}} m the bag comes down."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "m": 25,
+      "h1": 1.6,
+      "d": 30,
+      "ht": 1.0,
+      "g": 10
+    },
+    "stem": {
+      "en": "A new job: a heavier bag, a taller porter and a shorter walk.\n\n- Mass of the bag: {{p.m}} kg\n- Height of his head above the floor: {{p.h1}} m\n- Length of the walk along the level platform: {{p.d}} m\n- Height of the table top above the floor: {{p.ht}} m\n\nTake $g = {{p.g}}\\,\\text{m/s}^2$."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "W1",
+        "unit": "J",
+        "tol": 0.5,
+        "label": {
+          "en": "(a) work done by the porter on the bag while lifting it, in joules (J)"
+        },
+        "hints": [
+          {
+            "en": "What force holds the bag up when it moves slowly and steadily?"
+          },
+          {
+            "en": "Find the weight $mg$, then multiply by the height the bag rises."
+          }
+        ],
+        "work": [
+          {
+            "en": "Force on the bag: $F = mg$ $= {{p.m}} \\times {{p.g}}$ $= {{truth.F}}\\,\\text{N}$"
+          },
+          {
+            "en": "The bag rises $h_1 = {{p.h1}}\\,\\text{m}$, along the force"
+          },
+          {
+            "en": "$W_1 = {{truth.F}} \\times {{p.h1}}$ $= {{truth.W1}}\\,\\text{J}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "W2",
+        "unit": "J",
+        "tol": 0.5,
+        "label": {
+          "en": "(b) work done by the porter on the bag while walking, in joules (J)"
+        },
+        "hints": [
+          {
+            "en": "Which way does the porter's force on the bag point, and which way does the bag move on the walk?"
+          },
+          {
+            "en": "Count only how far the bag moves along the force."
+          }
+        ],
+        "work": [
+          {
+            "en": "The porter's force on the bag: ${{truth.F}}\\,\\text{N}$, straight up"
+          },
+          {
+            "en": "On the level walk the bag moves {{truth.sUp}} m up or down"
+          },
+          {
+            "en": "$W_2 = {{truth.F}} \\times {{truth.sUp}}$ $= {{truth.W2}}\\,\\text{J}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "total",
+        "unit": "J",
+        "tol": 0.5,
+        "label": {
+          "en": "(c) work done by the porter on the bag in the whole job, in joules (J)"
+        },
+        "hints": [
+          {
+            "en": "While lowering, which way does the force point, and which way does the bag move?"
+          },
+          {
+            "en": "Find the work while lowering with its sign, then add the three pieces."
+          }
+        ],
+        "work": [
+          {
+            "en": "The bag goes down ${{p.h1}} - {{p.ht}} = {{truth.drop}}\\,\\text{m}$ against the upward force"
+          },
+          {
+            "en": "$W_3 = -{{truth.F}} \\times {{truth.drop}}$ $= {{truth.W3}}\\,\\text{J}$"
+          },
+          {
+            "en": "Total: ${{truth.W1}} + {{truth.W2}} + ({{truth.W3}})$ $= {{truth.total}}\\,\\text{J}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "J",
+      "kJ"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "m",
+        "param": "m",
+        "values": [
+          10,
+          20,
+          30
+        ],
+        "unit": "kg",
+        "label": {
+          "en": "Mass of the bag"
+        }
+      },
+      {
+        "id": "d",
+        "param": "d",
+        "values": [
+          10,
+          40,
+          80
+        ],
+        "unit": "m",
+        "label": {
+          "en": "Length of the walk"
+        }
+      },
+      {
+        "id": "ht",
+        "param": "ht",
+        "values": [
+          0,
+          0.5,
+          1.0
+        ],
+        "unit": "m",
+        "label": {
+          "en": "Height of the table top"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "W1",
+      "W2",
+      "total"
+    ],
+    "rows": [
+      "W1",
+      "W2",
+      "total"
+    ]
+  },
+  "method": {
+    "en": "Split the job into pieces and find the work in each: $W = F \\times s$, where $s$ is how far the bag moves along the force. Moving slowly and steadily, the porter's force on the bag is its weight $mg$, pointing up. Lifting: the bag moves up, along the force, so the work is positive. Walking on level ground: the bag moves at right angles to the force, so the work is zero. Lowering: the bag moves down, against the force, so the work is negative. Add the pieces with their signs."
+  },
+  "explanation": {
+    "en": "(a) $W_1 = mg \\times h_1$. (b) The force is up and the bag moves sideways, so the porter does no work on the bag during the walk, whatever its length. (c) $W_3 = -mg(h_1 - h_t)$, and the total is $W_1 + W_2 + W_3 = mg\\,h_t$: only the bag's final rise above the floor counts."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": []
+  }
+}

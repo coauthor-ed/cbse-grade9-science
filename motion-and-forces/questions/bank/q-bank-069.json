@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-069",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "friction",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Is each statement about friction true or false?"
+  },
+  "statements": [
+    {
+      "id": "1",
+      "text": {
+        "en": "A box at rest does not move if your push is smaller than the friction."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "2",
+      "text": {
+        "en": "A coin stack slides farther on a smoother surface, because the friction is smaller."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "3",
+      "text": {
+        "en": "A larger spring balance reading while a block is pulled means a smaller force of friction."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "A larger reading means a larger force of friction. The reading is about equal to the friction."
+      }
+    },
+    {
+      "id": "4",
+      "text": {
+        "en": "The air also exerts a little friction on a moving box, but it is often too small to matter."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    }
+  ],
+  "explanation": {
+    "en": "Friction depends on the surfaces. Smaller friction lets an object go farther. When a block moves at a steady velocity, the spring balance reading is about equal to the friction, so a larger reading means larger friction."
+  },
+  "hints": [
+    {
+      "en": "What does the spring balance reading tell us about the friction?"
+    }
+  ],
+  "tags": [
+    "friction",
+    "spring-balance"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:14.147Z"
+  }
+}

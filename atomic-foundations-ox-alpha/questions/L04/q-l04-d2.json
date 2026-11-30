@@ -1,0 +1,56 @@
+{
+  "id": "q-l04-d2",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Suppose gold atoms were tiny hard solid balls packed close together. Which result would you expect behind a foil that is about 1000 atoms thick?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Almost no flashes straight behind the foil, because the balls would stop nearly every particle."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Most of the flashes straight behind the foil, because a particle can pass through a hard ball."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A hard solid ball would block a particle, not let it pass. Most flashes did come from straight behind the foil, and that is why atoms cannot be solid balls."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The same flashes as in the real experiment, because the foil is very thin."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The foil is thin to us, but it is about 1000 atoms thick. A particle meeting a solid ball in each of 1000 layers would almost certainly be stopped."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Solid balls in about 1000 layers would stop or turn aside nearly every particle. In the real experiment most particles went straight through, so atoms are not solid balls."
+  },
+  "hints": [
+    {
+      "en": "Think of the particle passing 1000 layers of hard balls. How likely is it to miss every one?"
+    }
+  ],
+  "tags": [
+    "gold-foil",
+    "solid-atom",
+    "refutation"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+    "flags": []
+  }
+}

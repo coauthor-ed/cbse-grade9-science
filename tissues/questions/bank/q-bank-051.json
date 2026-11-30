@@ -1,0 +1,84 @@
+{
+  "id": "q-bank-051",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "animal-tissues",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A neuron in a girl's arm sends messages to a muscle. A deep cut breaks its axon halfway along. The cell body and dendrites are not harmed. What happens now?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The axon terminals still pass the message on to the muscle."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The axon carries messages from the cell body to the axon terminals. With the axon broken, the message cannot get there."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The dendrites can no longer receive signals from other neurons."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The dendrites are not harmed, and receiving signals is their job. The break is in the axon, which comes later in the path."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The message reaches the muscle, but it arrives more slowly."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A broken axon is not a slower path. The message cannot cross the break, so it does not reach the axon terminals."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The dendrites still receive signals, but the muscle gets no message."
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Dendrites receive signals from other neurons, and they are not harmed. The axon is a long fibre that carries messages away from the cell body to the axon terminals. The axon terminals then transmit the message to other cells, such as a muscle. With the axon broken, the message cannot reach the axon terminals, so the muscle gets nothing."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-051.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Follow the message in order: dendrites, cell body, axon, axon terminals."
+    },
+    {
+      "en": "Which of these parts come before the break, and which come after it?"
+    }
+  ],
+  "tags": [
+    "neuron"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer D 2026-11-19: hard, key d; source chapter lines 583-592; path order dendrite -> cell body -> axon -> terminals follows from the chapter wording (axon carries messages from the cell body, ends at axon terminals) and lesson block blk-l07-s14"
+    ],
+    "reviewedAt": "2026-11-19T13:44:24.104Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

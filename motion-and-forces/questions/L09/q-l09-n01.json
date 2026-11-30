@@ -14,6 +14,22 @@
   "expectedValue": 18000,
   "tolerance": 1,
   "unit": "N",
+  "wrongValues": [
+    {
+      "value": 20000,
+      "tol": 1,
+      "feedback": {
+        "en": "This adds the forces of all 100 oarsmen as if they all rowed the same way. The 5 who row the other way push the boat backward, so their force works against the others."
+      }
+    },
+    {
+      "value": 19000,
+      "tol": 1,
+      "feedback": {
+        "en": "This counts only the 95 who row the right way. The 5 who row the other way still push the boat, backward, so their force counts too."
+      }
+    }
+  ],
   "explanation": {
     "en": "Forward: 95 x 200 N = 19000 N. Backward: 5 x 200 N = 1000 N. The forces are opposite, so subtract: 19000 N - 1000 N = 18000 N, forward."
   },
@@ -29,7 +45,8 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null

@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-020",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "meiosis-and-variation",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Put these events in order. They show how the chromosome number stays the same from parents to child."
+  },
+  "items": [
+    {
+      "id": "step-diploid-gonads",
+      "text": {
+        "en": "A cell in a parent's reproductive organ has the full number of chromosomes, in pairs."
+      }
+    },
+    {
+      "id": "step-meiotic-halving",
+      "text": {
+        "en": "Meiosis halves the number, so each gamete gets one chromosome from each pair."
+      }
+    },
+    {
+      "id": "step-fertilisation-fusion",
+      "text": {
+        "en": "A male gamete and a female gamete join, and the full number comes back in the zygote."
+      }
+    },
+    {
+      "id": "step-mitotic-development",
+      "text": {
+        "en": "The zygote divides again and again by mitosis and grows into a new individual."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-diploid-gonads",
+    "step-meiotic-halving",
+    "step-fertilisation-fusion",
+    "step-mitotic-development"
+  ],
+  "explanation": {
+    "en": "Parents' body cells have the full number of chromosomes, in pairs. Meiosis halves this number when gametes form. When two gametes join, the zygote gets the full number back. The zygote then divides many times by mitosis, and every new cell keeps that full number."
+  },
+  "hints": [
+    {
+      "en": "Gametes must form before they can join."
+    }
+  ],
+  "tags": [
+    "meiosis",
+    "fertilisation",
+    "zygote",
+    "mitosis"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: no 'embryo' before les-05; diploid/haploid/homologous replaced by plain words"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

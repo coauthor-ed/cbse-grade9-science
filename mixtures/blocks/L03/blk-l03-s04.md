@@ -14,7 +14,7 @@ Heat the beaker gently in a water bath and stir. Keep adding copper sulfate unti
 <!-- STEP -->
 ## Step 2: Filter while it is hot
 
-Pour the hot solution through filter paper into a clean beaker. Anything that does not dissolve stays on the paper, so insoluble impurities are removed here.
+Pour the hot solution through <!-- CUE:focus.filter -->filter paper into a clean beaker. Anything that does not dissolve stays on the paper, so insoluble impurities are removed here.
 
 The solution must be hot for this step. If it cools in the funnel, crystals start to form on the paper, and you lose your copper sulfate along with the dirt.
 
@@ -39,7 +39,7 @@ The two beakers hold the same compound, in about the same amount. **The speed of
 <!-- STEP -->
 ## Step 4: Filter, rinse and dry
 
-Filter the crystals out of the liquid. Rinse them with a little cold water, because cold water dissolves less of them than warm water would. The rinse carries away the solution left on their surface.
+Filter the <!-- CUE:focus.crystals -->crystals out of the liquid. Rinse them with a little cold water, because cold water dissolves less of them than warm water would. The rinse carries away the solution left on their surface.
 
 Then let the crystals dry on a watch glass.
 

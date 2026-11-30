@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-052",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "ultrasound-infrasound-and-sonar",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A fishing boat off the coast of Kochi sends an ultrasonic pulse vertically downwards into seawater to detect a school of fish. The speed of sound in seawater is $1500\\text{ m/s}$. The echo from the school of fish returns to the boat $0.60\\text{ s}$ after transmission. Calculate the depth of the school of fish in metres."
+  },
+  "expectedValue": 450,
+  "tolerance": 5,
+  "unit": "m",
+  "explanation": {
+    "en": "The ultrasonic pulse travels down to the fish and then returns back to the boat, covering twice the depth ($2d$) in the total round-trip time $t = 0.60\\text{ s}$:\n\n$$2d = v \\times t$$\n\n$$d = \\frac{v \\times t}{2} = \\frac{1500\\text{ m/s} \\times 0.60\\text{ s}}{2} = 450\\text{ m}$$\n\nThe school of fish is located at a depth of $450\\text{ m}$."
+  },
+  "hints": [
+    {
+      "en": "The sound pulse travels down and returns back to the boat, so the time to reach the fish is half of $0.60\\text{ s}$."
+    },
+    {
+      "en": "Multiply the speed of sound in seawater ($1500\\text{ m/s}$) by the one-way travel time ($0.30\\text{ s}$)."
+    }
+  ],
+  "tags": [
+    "ultrasound",
+    "echolocation",
+    "numerical",
+    "speed-of-sound"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 900,
+      "feedback": {
+        "en": "$900\\ \\mathrm{m}$ is the full path down and back. The fish are at half of that depth."
+      }
+    },
+    {
+      "value": 2500,
+      "feedback": {
+        "en": "This divides speed by time. Multiply speed and time, then halve."
+      }
+    }
+  ]
+}

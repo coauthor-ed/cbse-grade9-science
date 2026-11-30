@@ -59,9 +59,8 @@ export class MovablePulleyScene extends CanvasSimulation {
   static HEIGHT = H;
   static ARIA_LABEL =
     'A box hangs from a movable pulley. A string loops under that pulley: one end ties to a fixed point on the ' +
-    'ceiling, the other runs up and over a separate fixed pulley and down to a hand. The scene highlights both ' +
-    'string segments carrying the same tension, shows they together balance the box’s weight (2T equals W at ' +
-    'rest), and concludes that the pulling force needed is only half the box’s weight.';
+    'ceiling, the other runs up and over a separate fixed pulley and down to a hand. Step through the beats to ' +
+    'see the forces on the box and pulley.';
 
   constructor(container, config) {
     super(container, config);

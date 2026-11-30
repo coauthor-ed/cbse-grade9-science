@@ -1,0 +1,137 @@
+{
+  "id": "q-l08-s10",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "prompt": {
+    "en": "Explain the difference between the fast and the slow carbon cycle. Say what happens in each, how long each takes, and how burning fossil fuels joins them. (3 marks)"
+  },
+  "rubric": [
+    {
+      "id": "fast-cycle",
+      "label": {
+        "en": "The fast cycle runs over days to years: photosynthesis takes CO2 out of the air, and respiration and decomposition return it"
+      },
+      "level1": {
+        "en": "Start with the short loop. How does carbon leave the air, and how does it come back?"
+      },
+      "clue": {
+        "en": "Over days to years, plants take in CO2 by photosynthesis, and respiration and decomposition return it to the air."
+      },
+      "level2Template": {
+        "en": "The fast cycle runs over days to years: plants take in CO2 by ___, and respiration and decomposition return it."
+      },
+      "accepted": [
+        "photosynthesis",
+        "photosynthesise"
+      ]
+    },
+    {
+      "id": "slow-cycle",
+      "label": {
+        "en": "The slow cycle runs over millions of years: dead plants and animals are buried and become fossil fuels"
+      },
+      "level1": {
+        "en": "Now the long loop. What happens to dead plants and animals that get buried?"
+      },
+      "clue": {
+        "en": "Over millions of years, buried dead plants and animals are converted to fossil fuels such as coal, oil and gas."
+      },
+      "level2Template": {
+        "en": "Over millions of years, buried dead plants and animals become ___ such as coal, oil and gas."
+      },
+      "accepted": [
+        "fossil fuels",
+        "fossil fuel",
+        "coal",
+        "coal and oil"
+      ]
+    },
+    {
+      "id": "combustion-return",
+      "label": {
+        "en": "Burning fossil fuels returns their carbon to the air as CO2 in a very short time"
+      },
+      "level1": {
+        "en": "What do we do with these fuels, and where does their carbon go?"
+      },
+      "clue": {
+        "en": "Fossil fuels are burnt for energy. Their carbon returns to the air as CO2 on a very short time scale."
+      },
+      "level2Template": {
+        "en": "___ fossil fuels returns their carbon to the air as CO2 in a very short time."
+      },
+      "accepted": [
+        "burning",
+        "combustion"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The fast cycle moves carbon between air and living things over days to years. The slow cycle stores carbon in fossil fuels over millions of years. Burning those fuels returns it to the air in a very short time."
+  },
+  "hints": [
+    {
+      "en": "Write one line for each cycle: what happens, and how long it takes."
+    },
+    {
+      "en": "Then say what burning does to the carbon in coal."
+    }
+  ],
+  "tags": [
+    "carbon-cycle",
+    "timescale",
+    "fossil-fuels",
+    "descriptive"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:12.746Z",
+    "reviewedBy": "review-bar"
+  },
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "The plan"
+      },
+      "text": {
+        "en": "This answer has three parts: the fast cycle, the slow cycle, and what burning does."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "The fast cycle"
+      },
+      "text": {
+        "en": "The fast cycle runs over days to years: plants take in CO2 by ___, and respiration and decomposition return it."
+      },
+      "rubricId": "fast-cycle"
+    },
+    {
+      "eyebrow": {
+        "en": "The slow cycle"
+      },
+      "text": {
+        "en": "Over millions of years, buried dead plants and animals become ___ such as coal, oil and gas."
+      },
+      "rubricId": "slow-cycle"
+    },
+    {
+      "eyebrow": {
+        "en": "How burning joins them"
+      },
+      "text": {
+        "en": "___ fossil fuels returns their carbon to the air as CO2 in a very short time."
+      },
+      "rubricId": "combustion-return"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "answerMode": "text"
+}

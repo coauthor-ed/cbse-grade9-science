@@ -12,28 +12,41 @@
       "text": {
         "en": "Both waves carry the same energy, because they have the same frequency."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "The two waves do have the same frequency, but their density changes by different amounts. Which change from the average is the amplitude, and what does a larger amplitude carry?"
+      }
     },
     {
       "id": "b",
       "text": {
         "en": "Wave P has the larger amplitude, so it carries more energy."
       },
-      "isCorrect": true
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Wave P has the larger amplitude and carries more energy."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Wave P travels faster, because its density changes more."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "sound-speed-set-by-source",
+      "feedback": {
+        "en": "In the same air, sound travels at the same speed whatever its amplitude. A loud shout and a soft call from the same place reach you at the same time. What does the bigger change in density give wave P instead?"
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "Wave P has the longer wavelength, because its density changes more."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "The question says both waves have the same wavelength. The bigger change in density is a different property. Which one?"
+      }
     }
   ],
   "correctOptionId": "b",
@@ -59,5 +72,32 @@
     "flags": [],
     "reviewedAt": "2026-10-21T17:55:48.502Z",
     "reviewedBy": "review-bar"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A wave whose density changes more pushes the air harder, so it moves along faster."
+      },
+      "feedback": {
+        "en": "In the same air, a loud sound and a soft one from the same place reach you at the same time. The harder push gives more energy, not more speed."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The energy a wave carries is set by its frequency, so equal frequencies mean equal energy."
+      },
+      "feedback": {
+        "en": "Two waves with the same frequency can still differ in how much their density changes. That change, the amplitude, is what sets the energy."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The amplitude is the biggest change in density from the average, and a larger amplitude carries more energy."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-059",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "menstrual-cycle-and-pregnancy",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "How often should a sanitary pad be changed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Once a day, at bedtime"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is too long. Change pads every 4 to 6 hours."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Every 12 hours, morning and night"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is too long. Change pads every 4 to 6 hours."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only when the pad looks full"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Change by the clock, every 4 to 6 hours, not only when the pad is full."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Every 4 to 6 hours, or sooner if needed"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Change more often if the flow is heavy."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Pads should be changed every 4 to 6 hours, or more often if the flow is heavy. Wash hands with soap and water before and after changing a pad. Wrap a used pad in newspaper before putting it in a bin, and never flush it down the toilet."
+  },
+  "hints": [
+    {
+      "en": "Think of a number of hours, not a number of days."
+    }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: misstated source (said every 6 h at minimum; source: 4-6 h) and arithmetic-only; now a mcq on the source rule",
+      "P-018 2026-11-19: option ids a-d, key moved to d"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

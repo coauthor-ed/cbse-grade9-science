@@ -3,9 +3,9 @@
 <!-- STEP -->
 ## Growing up changes the body
 
-As a child grows into an adult, the reproductive organs mature and begin to make gametes: **sperm** in males and **eggs** in females.
+As a child grows into an adult, the reproductive organs mature and begin to make gametes: <!-- CUE:focus.sperm -->**sperm** in males and <!-- CUE:focus.egg -->**eggs** in females.
 
-Human beings reproduce sexually, so a new life needs both of these cells. When a sperm meets an egg inside the female body, they form a zygote.
+Human beings reproduce sexually, so a new life needs both of these cells. When a sperm meets an egg inside the female body, they form a <!-- CUE:focus.zygote -->zygote.
 
 <!-- STEP -->
 ## Three questions for this lesson

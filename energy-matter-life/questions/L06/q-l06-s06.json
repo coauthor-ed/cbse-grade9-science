@@ -1,0 +1,99 @@
+{
+  "id": "q-l06-s06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Air starts moving from a high pressure belt towards a low pressure belt on the turning Earth. What happens to its path over the ground?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It bends left in the north and right in the south."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The two sides are the wrong way round."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It stays straight from high pressure to low pressure."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Planetary winds follow curved paths, because the Earth rotates."
+      },
+      "misconception": "wind-straight-high-to-low"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It bends right in the north and left in the south."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The rotation of the Earth deflects it to opposite sides."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It bends to the right in both of the hemispheres."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "In the Southern Hemisphere it bends to the left, so this is not right."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The Earth's rotation deflects moving air from its straight path. Winds are deflected to the right in the Northern Hemisphere and to the left in the Southern Hemisphere, so they follow curved paths."
+  },
+  "hints": [
+    {
+      "en": "The two hemispheres deflect in opposite ways."
+    }
+  ],
+  "tags": [
+    "deflection",
+    "rotation",
+    "planetary-winds"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:55.057Z",
+    "reviewedBy": "review-bar"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The Earth turns under the moving air, so the air is deflected: to the right in the north and to the left in the south."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Pressure is the only thing that moves air, so the air must go in a straight line from high to low pressure."
+      },
+      "feedback": {
+        "en": "Pressure differences start the air moving. The rotation of the Earth then deflects the moving air, so the path curves."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The spin of the Earth pushes air towards the east in both hemispheres."
+      },
+      "feedback": {
+        "en": "The deflection is to the right in the Northern Hemisphere and to the left in the Southern Hemisphere. It is not the same in both."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

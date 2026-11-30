@@ -19,21 +19,38 @@
       "text": {
         "en": "Elements always combine in whole-number ratios by mass, such as 1:8 in water."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Mass ratios are not always whole numbers. Sodium and chlorine in salt combine as 23 to 35.5. The whole numbers in Dalton's argument count atoms, such as one or two oxygen atoms, not masses."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose elements always combined in whole-number ratios by mass. Salt has sodium and chlorine in the ratio 23 to 35.5 by mass. Does that fit with salt being a real compound?"
+        }
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Salt and sand can be separated again after mixing."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Mixtures can be separated whether matter is made of particles or is smooth. Oil and water separate, and nobody needs atoms to explain it. So separating a mixture cannot show that particles exist."
+      },
+      "probe": {
+        "en": "Could smooth matter, with no particles in it, also be separated from another material?"
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "Ash is lighter than wood, so tiny pieces must have flown away."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ash is lighter because gas left, but a gas could still be smooth matter. This result shows that something is lost, not that matter comes in separate pieces."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -53,6 +70,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Whole atoms give a jump from 16 g to exactly 32 g of oxygen, and smooth matter would give no reason for a jump in steps."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Anything that can be measured exactly on a balance must be made of particles."
+      },
+      "feedback": {
+        "en": "A balance measures mass, and smooth matter has a mass too. It is the whole-number steps in the masses that point to particles, not the fact that mass can be measured."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The masses in a compound are always whole numbers, so matter must come in pieces."
+      },
+      "feedback": {
+        "en": "The masses themselves are not always whole numbers, as 23 to 35.5 in salt shows. What is whole is the number of atoms that each mass stands for."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

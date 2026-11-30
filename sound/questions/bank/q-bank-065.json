@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-065",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "ultrasound-infrasound-and-sonar",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A bat flies straight towards a wall at a steady $10$ m/s. When it is $35$ m from the wall, it sends out one short ultrasonic click. The click reflects from the wall, and the bat hears the echo when the returning sound meets it. Take the speed of sound in air as $340$ m/s for every frequency. How long after the click does the bat hear the echo, in milliseconds?"
+  },
+  "expectedValue": 200,
+  "tolerance": 1,
+  "unit": "ms",
+  "wrongValues": [
+    {
+      "value": 206,
+      "feedback": {
+        "en": "You used $70 / 340$ s, as if the bat stayed where it clicked. But the bat keeps flying towards the wall, so the echo meets it before the sound gets back to the starting point."
+      }
+    },
+    {
+      "value": 212,
+      "feedback": {
+        "en": "You used $340 - 10 = 330$ m/s. The bat flies towards the returning sound, so the gap between them closes faster, at $340 + 10 = 350$ m/s."
+      }
+    },
+    {
+      "value": 103,
+      "feedback": {
+        "en": "That is about the time for the click to reach the wall. The echo still has to come back to the bat."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Let the echo meet the bat after $t$ s. In that time the bat flies $10t$ m and the sound travels $340t$ m. The sound goes $35$ m to the wall and then back to the bat, which is now $35 - 10t$ m from the wall. So $340t = 35 + (35 - 10t)$, which gives $350t = 70$ and $t = 0.2$ s $= 200$ ms. Check: the bat is then $33$ m from the wall, and $35 + 33 = 68$ m of sound path takes $68 / 340 = 0.2$ s."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-065.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "The bat does not wait at the place where it clicked. Where is it when the echo reaches it?"
+    },
+    {
+      "en": "Call the time $t$. Write the sound's path (to the wall and back to the bat) using $t$."
+    },
+    {
+      "en": "Together, the bat and the sound cover twice the $35$ m: $10t + 340t = 70$."
+    }
+  ],
+  "tags": [
+    "echolocation",
+    "echo",
+    "moving-listener",
+    "olympiad"
+  ],
+  "estimatedTimeSec": 210,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 olympiad tier 2026-11-19"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

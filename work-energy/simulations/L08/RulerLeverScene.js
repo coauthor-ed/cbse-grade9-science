@@ -48,7 +48,7 @@ export class RulerLeverScene extends SimScene {
   static BEAT_STEP_MAP = MAP2;
   static BEAT_MAPS = { 2: MAP2, 1: MAP1, 0: SETUP_MAP, [Number.MAX_SAFE_INTEGER]: SETUP_MAP };
   static NOTE_STAGE = -1;
-  static ARIA_LABEL = 'A 30 cm steel scale lies across a pencil on a desk, with a stapler on one end. With the pencil near the stapler end, one eraser dropped on the far end tips the scale and lifts the stapler. The pencil is the fixed point the scale turns about: the scale is a lever. With the pencil under the middle, both arms are equal and three erasers, as heavy as the stapler, are needed before the stapler lifts.';
+  static ARIA_LABEL = 'A 30 cm steel scale lies across a pencil on a desk, with a stapler on one end. With the pencil near the stapler end, one eraser dropped on the far end tips the scale and lifts the stapler. The pencil is the fixed point the scale turns about: the scale is a lever. Then the pencil is moved under the middle, so both arms are equal.';
   static CONTROLS = [{ type: 'button', id: 'again', label: 'Play again' }];
 
   get setupView() { return this.hostRole === 'setup' || !(this.stage <= 2); }

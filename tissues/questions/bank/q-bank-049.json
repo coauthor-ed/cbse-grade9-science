@@ -1,0 +1,117 @@
+{
+  "id": "q-bank-049",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "animal-tissues",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Sort each clue by the connective tissue it points to."
+  },
+  "categories": [
+    {
+      "id": "cat-bone",
+      "label": {
+        "en": "Bone"
+      }
+    },
+    {
+      "id": "cat-cartilage",
+      "label": {
+        "en": "Cartilage"
+      }
+    },
+    {
+      "id": "cat-tendon",
+      "label": {
+        "en": "Tendon"
+      }
+    },
+    {
+      "id": "cat-ligament",
+      "label": {
+        "en": "Ligament"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "Shelters the brain inside the skull"
+      },
+      "correctCategoryId": "cat-bone"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "If it breaks, the body loses strength and support"
+      },
+      "correctCategoryId": "cat-bone"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "Lets the ribs move when you breathe"
+      },
+      "correctCategoryId": "cat-cartilage"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "Cushions the backbone so you can bend safely"
+      },
+      "correctCategoryId": "cat-cartilage"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "Carries the pull of the biceps to the forearm"
+      },
+      "correctCategoryId": "cat-tendon"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "If it is cut, a muscle contracts but the bone stays still"
+      },
+      "correctCategoryId": "cat-tendon"
+    },
+    {
+      "id": "chip-7",
+      "text": {
+        "en": "Ties one bone to its neighbour"
+      },
+      "correctCategoryId": "cat-ligament"
+    },
+    {
+      "id": "chip-8",
+      "text": {
+        "en": "If it is torn, a joint may slip out of place"
+      },
+      "correctCategoryId": "cat-ligament"
+    }
+  ],
+  "explanation": {
+    "en": "Bone shelters the brain and gives the body strength and support. Cartilage lets the ribs move and cushions the backbone. A tendon connects muscle to bone, and a ligament connects bone to bone and keeps a joint in place."
+  },
+  "hints": [
+    {
+      "en": "Tendon and ligament both join things. Ask what each one joins."
+    }
+  ],
+  "tags": [
+    "connective tissue"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer D 2026-11-19: source chapter lines 520-542 (Table 3.4: bone, cartilage, tendon, ligament, dislocation), 684-686 (skull), 704-707 (vertebra cartilage disc), 709-714 (ribs joined by cartilage to spine and breast bone)"
+    ],
+    "reviewedAt": "2026-11-19T13:44:23.853Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-054",
+  "type": "sequence-order@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "growth-and-cell-division",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Put these events of mitosis in order, from the parent cell to two new cells."
+  },
+  "items": [
+    {
+      "id": "two",
+      "text": {
+        "en": "Two daughter cells form, each with the same number of chromosomes."
+      }
+    },
+    {
+      "id": "grow",
+      "text": {
+        "en": "The parent cell grows."
+      }
+    },
+    {
+      "id": "separate",
+      "text": {
+        "en": "The copies separate, and one of each goes to each new cell."
+      }
+    },
+    {
+      "id": "copy",
+      "text": {
+        "en": "The cell copies its DNA."
+      }
+    }
+  ],
+  "correctOrder": [
+    "grow",
+    "copy",
+    "separate",
+    "two"
+  ],
+  "explanation": {
+    "en": "A cell grows first. Before it divides, it copies its DNA, so each chromosome has an identical copy joined to it. The copies then separate, and one of each goes to each new cell. Two daughter cells form with the same chromosome number as the parent."
+  },
+  "hints": [
+    {
+      "en": "The DNA must be copied before the copies can be shared."
+    }
+  ],
+  "tags": [
+    "mitosis",
+    "cell-cycle"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:29.979Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

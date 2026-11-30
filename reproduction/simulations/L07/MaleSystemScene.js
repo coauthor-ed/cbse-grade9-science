@@ -80,7 +80,7 @@ export class MaleSystemScene extends SvgScene {
       const cw = P ? W - 28 : 420, chh = 156, cx = (W - cw) / 2, cy = (H - chh) / 2;
       s += panel(cx, cy, cw, chh);
       const hx = cx + cw * 0.78, hy = cy + 78;
-      s += spermSvg(hx, hy, 24, cw * 0.56, 0, { phase: 1 });
+      s += `<g data-narr="sperm">${spermSvg(hx, hy, 24, cw * 0.56, 0, { phase: 1 })}</g>`;
       s += tag(cx + cw - 10, cy + 26, 'Head: genetic material', { size: 15, display: true, anchor: 'end' }) + tag(cx + 12, cy + chh - 26, 'Long tail: swims', { size: 15, display: true, anchor: 'start' });
     }
     return { svg: frame(st, 'ms', s, { field: { a: 1, b: 8, seed: 5, k: 11 } }) };

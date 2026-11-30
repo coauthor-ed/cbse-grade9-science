@@ -1,0 +1,71 @@
+{
+  "id": "q-l08-s08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Which statement about carbon is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Carbon is about 49 per cent of a dry organism"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. This share is of an organism's dry weight."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The air holds about 71 per cent of global carbon"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the share in the oceans. The air holds about 1 per cent."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The oceans hold about 1 per cent of global carbon"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the share in the air. The oceans hold about 71 per cent."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Living things hold 49 per cent of global carbon"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The 49 per cent is a share of an organism's dry weight, not of global carbon."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Carbon is about 49 per cent of the dry weight of an organism. Of global carbon, about 71 per cent is in the oceans and about 1 per cent is in the atmosphere."
+  },
+  "hints": [
+    {
+      "en": "For each number, ask what it is a share of."
+    }
+  ],
+  "tags": [
+    "carbon-cycle",
+    "reservoirs",
+    "data-interpretation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:12.746Z",
+    "reviewedBy": "review-bar"
+  }
+}

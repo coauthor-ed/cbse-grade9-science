@@ -12,14 +12,25 @@
       "text": {
         "en": "The second does more work, because the climb takes longer."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "longer-means-more-work",
+      "feedback": {
+        "en": "This answer lets the time decide the work. The work done on the bag depends on its weight and on the height it rises. Does either of those change when the climb takes longer?"
+      }
     },
     {
       "id": "b",
       "text": {
         "en": "Both do the same work, so both have the same power."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "power-same-as-work",
+      "probe": {
+        "en": "Power is work divided by something. Is that something the same for the two people?"
+      },
+      "feedback": {
+        "en": "Power is not the work alone: it is the work done each second. Compare how many seconds each person takes."
+      }
     },
     {
       "id": "c",
@@ -33,7 +44,11 @@
       "text": {
         "en": "The first does three times the work, because the climb is faster."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "faster-does-more-work",
+      "feedback": {
+        "en": "This answer lets the speed of the climb change the work. The work done on the bag depends on its weight and on the height it rises. Does either of those change when you climb faster?"
+      }
     }
   ],
   "correctOptionId": "c",
@@ -55,5 +70,33 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-10-03T04:16:02.991Z"
-  }
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Power depends only on the work done, not on the time."
+      },
+      "feedback": {
+        "en": "Power is work divided by time, $P = W/t$. The same work in a third of the time gives three times the power."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The work is the bag's weight $\\times$ the height for both, and $P = W/t$ with a third of the time."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A climb that takes longer puts more work into the bag."
+      },
+      "feedback": {
+        "en": "The work on the bag is its weight $\\times$ the height. Neither depends on the time, so a slow climb does the same work as a fast one."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

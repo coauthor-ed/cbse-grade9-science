@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-088",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "mixed-review",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A made-up sea animal has these features:\n\n- a soft body\n- a hard shell in two parts, around the body\n- a muscular foot that it pushes into mud\n- no jointed legs\n\nWhich phylum fits it best?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Arthropoda, as a hard outer covering protects it" },
+      "isCorrect": false,
+      "feedback": { "en": "Arthropods have a hard outer skeleton and jointed legs. This animal has no jointed legs, and a shell is not that skeleton." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Annelida, as its soft body digs into mud" },
+      "isCorrect": false,
+      "feedback": { "en": "A soft body that digs is shared by many animals. Annelids are segmented worms with no shell and no muscular foot." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Mollusca, as it has a soft body and a muscular foot" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. A soft body with a muscular foot marks a mollusc. In many molluscs a shell protects that soft body." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Echinodermata, as it has hard parts and lives in the sea" },
+      "isCorrect": false,
+      "feedback": { "en": "Echinoderms have spiny skin and a hard skeleton inside the body. This animal's hard part is outside." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A hard covering tempts many students towards Arthropoda. But arthropods have jointed legs, and this animal has none. Its hard part is a shell around a soft body. A soft body with a muscular foot is the mark of Mollusca, and in many molluscs a shell protects the body. Echinoderms have their hard skeleton inside, and annelids have no shell or foot."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-088.json" } ]
+  },
+  "hints": [
+    { "en": "Which feature is shared by many phyla, and which belongs to one phylum only?" },
+    { "en": "Is the hard part inside or outside? Does the animal have jointed legs?" }
+  ],
+  "estimatedTimeSec": 90,
+  "tags": ["mixed-review", "animal-phyla", "mollusca"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

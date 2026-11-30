@@ -10,9 +10,13 @@
   {
    "id": "a",
    "text": {
-    "en": "New energy that the ball made when it struck the stumps."
+    "en": "New energy that the ball itself made when it struck the stumps."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "misconception": "energy-made-on-impact",
+   "feedback": {
+    "en": "A hit does not make energy. The ball can push the stumps over only because it is already moving, and it got that motion from the throw. A gentler throw gives the ball less energy, and the stumps get less."
+   }
   },
   {
    "id": "b",
@@ -26,14 +30,20 @@
    "text": {
     "en": "Energy that the stumps already had before they were hit."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "The stumps were standing still before the hit, so they had none of the energy that knocked them down. That energy arrived with the ball."
+   }
   },
   {
    "id": "d",
    "text": {
     "en": "Energy that stayed in the fielder's arm after the throw."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "Energy that stayed in the arm could not reach the stumps. Only the ball touched the stumps, so the energy came with the ball."
+   }
   }
  ],
  "correctOptionId": "b",
@@ -56,5 +66,32 @@
   "status": "human-approved",
   "flags": [],
   "reviewedAt": "2026-10-03T04:16:02.957Z"
- }
+ },
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "A hit is sudden and strong, so the energy is made at that moment."
+   },
+   "feedback": {
+    "en": "A collision passes energy on; it does not make more. A slower ball hits more weakly because it carries less energy from the throw."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "The stumps fall over, so the energy must have been in the stumps."
+   },
+   "feedback": {
+    "en": "Standing stumps have no energy of motion. They fall only after the ball pushes them, so the energy came from the ball."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "The fielder's force moved the ball, so it did work on the ball, and the ball carried that energy to the stumps."
+   }
+  }
+ ],
+ "correctReasonId": "r3"
 }

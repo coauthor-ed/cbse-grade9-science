@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-085",
+  "type": "semantic-descriptive@1",
+  "difficulty": "olympiad",
+  "topicId": "levers-and-classes",
+  "bloomLevel": "analyse",
+  "mode": "full-answer",
+  "prompt": {
+    "en": "A worker lifts one edge of a stone slab with a straight iron rod $1.6\\ \\mathrm{m}$ long. The rod rests on a small brick $0.2\\ \\mathrm{m}$ from its tip. The tip is under the slab, which presses down with $1400\\ \\mathrm{N}$. He pushes down at the far end. Ignore friction and the rod's weight. (a) Find the least effort that balances the slab. (b) His end moves down $21\\ \\mathrm{cm}$. How far does the slab's edge rise? (c) Show that his work equals the work done on the slab."
+  },
+  "rubric": [
+    {
+      "id": "effort",
+      "label": { "en": "Effort = 200 N (effort arm 1.4 m, load arm 0.2 m, MA = 7)" },
+      "level1": { "en": "Find the effort arm and the load arm. Then use effort x effort arm = load x load arm." },
+      "clue": { "en": "Effort arm = 1.6 - 0.2 = 1.4 m. Effort x 1.4 = 1400 x 0.2." },
+      "level2Template": { "en": "The least effort is ___." },
+      "accepted": ["200 N", "200", "200 newtons", "1400 x 0.2 / 1.4 = 200 N"]
+    },
+    {
+      "id": "rise",
+      "label": { "en": "The slab rises 3 cm (each end moves in proportion to its arm: 21 x 0.2 / 1.4)" },
+      "level1": { "en": "The rod turns about the brick. Each end moves in proportion to its distance from the brick." },
+      "clue": { "en": "The load arm is one seventh of the effort arm." },
+      "level2Template": { "en": "The slab's edge rises ___." },
+      "accepted": ["3 cm", "3", "0.03 m", "3 centimetres"]
+    },
+    {
+      "id": "work",
+      "label": { "en": "Both works are 42 J: 200 N x 0.21 m = 42 J and 1400 N x 0.03 m = 42 J" },
+      "level1": { "en": "Work = force x distance moved along the force, for each end." },
+      "clue": { "en": "Change the distances to metres: 0.21 m and 0.03 m." },
+      "level2Template": { "en": "Work in = work on the slab = ___." },
+      "accepted": ["42 J", "42", "42 joules", "both 42 J"]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": { "en": "Balance" },
+      "text": { "en": "Effort arm $1.4$ m, load arm $0.2$ m. Effort $\\times 1.4 = 1400 \\times 0.2$, so the effort is ___." },
+      "rubricId": "effort"
+    },
+    {
+      "eyebrow": { "en": "How far each end moves" },
+      "text": { "en": "The slab's end is $7$ times closer to the brick, so it moves $21 \\div 7$ = ___." },
+      "rubricId": "rise"
+    },
+    {
+      "eyebrow": { "en": "Work in and out" },
+      "text": { "en": "$200 \\times 0.21$ and $1400 \\times 0.03$ are both ___." },
+      "rubricId": "work"
+    }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "explanation": {
+    "en": "(a) The brick is the fulcrum. Load arm = 0.2 m, effort arm = 1.6 - 0.2 = 1.4 m. Effort x 1.4 = 1400 x 0.2 = 280, so the effort is 200 N (MA = 7). (b) The rod turns about the brick, so each end moves in proportion to its arm. The slab's end moves 21 x 0.2 / 1.4 = 3 cm. (c) Work in: 200 x 0.21 = 42 J. Work on the slab: 1400 x 0.03 = 42 J. They are equal: the lever cuts the force by 7 but makes the effort move 7 times as far."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-085.json" } ]
+  },
+  "hints": [
+    { "en": "The brick is the fulcrum. Measure both arms from it." },
+    { "en": "Each end of a straight rod moves in proportion to its distance from the fulcrum." },
+    { "en": "Change centimetres to metres before you work out the work in joules." }
+  ],
+  "tags": ["lever", "mechanical-advantage", "work-in-work-out"],
+  "estimatedTimeSec": 240,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

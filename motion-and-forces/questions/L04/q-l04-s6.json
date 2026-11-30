@@ -15,22 +15,24 @@
     {
       "id": "a",
       "text": {
-        "en": "+3 m/s², along the velocity"
+        "en": "+3 m/s², in the same direction as the velocity"
       },
       "isCorrect": false,
       "feedback": {
-        "en": "The velocity falls, so the change in velocity is negative: (8 - 20) / 4 = -3 m/s²."
-      }
+        "en": "Check your subtraction. Acceleration uses the final velocity minus the initial velocity. Which of 20 m/s and 8 m/s is the final velocity here?"
+      },
+      "misconception": "acceleration-always-along-motion"
     },
     {
       "id": "b",
       "text": {
-        "en": "-3 m/s², along the velocity"
+        "en": "-3 m/s², in the same direction as the velocity"
       },
       "isCorrect": false,
       "feedback": {
-        "en": "The size is right, but a minus sign means the acceleration is opposite to the velocity."
-      }
+        "en": "Check the direction you picked. The car is slowing down. If its acceleration pointed the same way as its velocity, would the car speed up or slow down?"
+      },
+      "misconception": "acceleration-always-along-motion"
     },
     {
       "id": "c",
@@ -60,9 +62,40 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The car still moves forward, so its acceleration points forward too."
+      },
+      "feedback": {
+        "en": "Acceleration points the way the velocity changes, not the way the car moves. The velocity goes from 20 m/s to 8 m/s, a change of $8 - 20 = -12$ m/s, so the change points backward while the car still moves forward."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Slowing down only makes the number negative; the acceleration still points along the motion."
+      },
+      "feedback": {
+        "en": "The minus sign is the direction. With the car's direction of motion as positive, $a = -3$ m/s$^2$ points the other way, opposite to the velocity."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The velocity gets smaller, so the change in velocity points backward, against the motion."
+      },
+      "feedback": {
+        "en": "Right. $a = (8 - 20) \\div 4 = -12 \\div 4 = -3$ m/s$^2$. The change in velocity points backward, so the acceleration points opposite to the velocity."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

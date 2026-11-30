@@ -1,0 +1,107 @@
+{
+  "id": "q-bank-036",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "velocity-time-graphs",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "The velocity-time graph of a train is a flat line at 8 m/s. What is true about its acceleration?"
+  },
+  "graph": {
+    "functions": [
+      {
+        "points": [
+          [
+            0,
+            8
+          ],
+          [
+            10,
+            8
+          ]
+        ],
+        "label": "train",
+        "color": "primary"
+      }
+    ],
+    "xDomain": [
+      0,
+      10
+    ],
+    "yDomain": [
+      0,
+      12
+    ],
+    "xStep": 2,
+    "yStep": 2,
+    "xLabel": "Time (s)",
+    "yLabel": "Velocity (m/s)",
+    "a11yCaption": "Velocity against time. A flat line at 8 m/s from 0 s to 10 s."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It is zero."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The slope of a flat line is zero, so the acceleration is zero."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It is 8 $\\text{m/s}^2$."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The 8 is the velocity, not the acceleration. The acceleration is the slope of the line."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It keeps growing."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A growing acceleration is not shown by a flat line. The velocity does not change here."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It is opposite to the velocity."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That happens when the line falls. This line does not fall."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The velocity stays at 8 m/s, so it does not change. The slope of the line is zero. The slope of a velocity-time graph is the acceleration, so the acceleration is zero."
+  },
+  "hints": [
+    {
+      "en": "What is the slope of a flat line?"
+    }
+  ],
+  "tags": [
+    "velocity-time-graph",
+    "constant-velocity",
+    "zero-acceleration"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:09.889Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

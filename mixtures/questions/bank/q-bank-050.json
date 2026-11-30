@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-050",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "choosing-methods",
+  "bloomLevel": "apply",
+  "stem": { "en": "A packet holds iron filings, sugar and sand mixed together. Put the steps in order to get all three back." },
+  "items": [
+    { "id": "1", "text": { "en": "Pass a magnet over the dry mixture" } },
+    { "id": "2", "text": { "en": "Stir what is left into water" } },
+    { "id": "3", "text": { "en": "Filter, so the sand stays on the paper" } },
+    { "id": "4", "text": { "en": "Gently evaporate the sugar water" } }
+  ],
+  "correctOrder": ["1", "2", "3", "4"],
+  "explanation": { "en": "The magnet works best while the mixture is dry, so it goes first. Then water dissolves the sugar but not the sand. The filter holds back the sand. Last, gentle heating drives off the water and leaves the sugar." },
+  "hints": [
+    { "en": "Which step is easiest while everything is still dry?" }
+  ],
+  "tags": ["choosing-methods", "order"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: old 050 (dissolve more salt -> heat the water) had a wrong key, since salt's solubility hardly changes with temperature; dropped and the id rewritten as an L09 sequence"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

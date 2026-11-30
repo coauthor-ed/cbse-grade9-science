@@ -29,11 +29,12 @@ export class MitosisStageScene extends SvgScene {
     const t = (a, b) => label(W / 2, 32, a, { size: P ? 19 : 24, display: true }) + (b ? label(W / 2, 56, b, { size: P ? 14 : 17 }) : '');
     if (step < 2) {
       const rx = W * 0.3, ry = H * 0.36;
-      s += `<g class="${step === 0 ? 'sv-pop' : ''}">${cellBody(cx, cy, Math.max(rx, ry), ry, { nr: ry * 0.8 })}</g>`;
+      s += `<g class="${step === 0 ? 'sv-pop' : ''}" data-narr="cell">${cellBody(cx, cy, Math.max(rx, ry), ry, { nr: ry * 0.8 })}</g>`;
       const gap = h * (step === 0 ? 0.62 : 0.9);
       COLS.forEach((c, i) => {
         const x = cx + (i - 1.5) * gap, r = (i % 2 ? 1 : -1) * 8;
-        s += step === 0 ? rod(x, cy, h, c, { rot: r }) : `<g class="sv-pop" style="--d:${i * 0.08}s">${doubled(x, cy, h, c, { rot: r })}</g>`;
+        if (step === 0) s += `<g data-narr="chromosome">${rod(x, cy, h, c, { rot: r })}</g>`;
+        else s += `<g class="sv-pop" data-narr="chromosome" style="--d:${i * 0.08}s">${doubled(x, cy, h, c, { rot: r })}</g>`;
       });
       s += step === 0 ? t('Four chromosomes', 'Drawn few, so that you can count') : t('Each one is copied');
     } else if (step === 2) {

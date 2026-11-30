@@ -108,6 +108,8 @@ export class CarromEnergyScene extends SimScene {
   draw(ctx, c) {
     const t = this.motionT ?? 0;
     const st = this.stateAt(t);
+    this.nfWhite = at(st.w);   // Focus: the two coins' places this frame
+    this.nfBlack = at(st.b);
     const done = !this.busy();
     drawBackdrop(ctx, c, 'plain');
     this.table(ctx, c);
@@ -116,6 +118,16 @@ export class CarromEnergyScene extends SimScene {
     this.pieces(ctx, c, st);
     if (done) this.arrows(ctx, c);
     this.bars(ctx, c, this.energies(st));
+  }
+
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn.
+  narrParts() {
+    const w = this.nfWhite, b = this.nfBlack;
+    return {
+      'white-coin': w ? [w.x - 28, w.y - 28, 56, 56] : null,
+      'black-coin': b ? [b.x - 32, b.y - 32, 64, 64] : null,
+      'black-bar': [586, 129, 70, 342],
+    };
   }
 
   pal(c) {

@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## Eight Phyla Side by Side
 
-Here are all eight phyla in your book's order. Three questions compare them: where does it live, how is its body organised, and what skeleton does it have?
+<!-- CUE:focus.all -->Here are all eight phyla in your book's order. Three questions compare them: where does it live, how is its body organised, and what skeleton does it have?
 
 Tap **Habitat**, **Level** or **Skeleton** to read one row across all eight.
 

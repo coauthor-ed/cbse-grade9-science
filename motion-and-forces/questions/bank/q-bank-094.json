@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-094",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "using-the-second-law",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Is each statement about force and stopping time true or false?"
+  },
+  "statements": [
+    {
+      "id": "1",
+      "text": {
+        "en": "For the same change in velocity, a longer time gives a smaller acceleration."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "2",
+      "text": {
+        "en": "For the same mass, a smaller acceleration needs a smaller force."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "3",
+      "text": {
+        "en": "A ball that stops in a shorter time needs a smaller force."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "A shorter time gives a larger acceleration. So a larger force is needed."
+      }
+    },
+    {
+      "id": "4",
+      "text": {
+        "en": "A coconut stops in a very short time, so the ground exerts a very large force on it."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    }
+  ],
+  "explanation": {
+    "en": "The acceleration is the change in velocity divided by the time. A longer time gives a smaller acceleration and a smaller force. A shorter time gives a larger acceleration and a larger force."
+  },
+  "hints": [
+    {
+      "en": "Think of the time as the number you divide by to get the acceleration."
+    }
+  ],
+  "tags": [
+    "force-and-stopping-time",
+    "second-law-of-motion"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:17.288Z"
+  }
+}

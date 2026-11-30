@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-004",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "work-constant-force",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "If the displacement of an object is zero, the scientific work done on it by any force is zero."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "Work done by a force is positive when the displacement is in the same direction as that force."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "When a porter carries a heavy trunk horizontally at constant height, the upward force of his head does positive work on the trunk."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "One joule of work is done when a force of $1\\ \\mathrm{N}$ moves an object through $1\\ \\mathrm{m}$ in the direction of the force."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Scientific work is given by $W = Fs$. When displacement is zero, $W = 0$. When force and displacement point the same way, work is positive. When a porter carries a trunk horizontally, his upward force is perpendicular ($90^\\circ$) to the horizontal displacement, so the upward force does zero work on the trunk. By definition, $1\\ \\mathrm{J} = 1\\ \\mathrm{N} \\times 1\\ \\mathrm{m}$."
+  },
+  "hints": [
+    {
+      "en": "Consider what happens when force and displacement are at right angles to each other."
+    },
+    {
+      "en": "Recall the definition of the SI unit of work, the joule."
+    }
+  ],
+  "tags": [
+    "zero-work",
+    "positive-work",
+    "joule-unit",
+    "perpendicular-force"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

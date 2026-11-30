@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-036",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "seed-plants-and-flowers",
+  "bloomLevel": "apply",
+  "stem": { "en": "A plant key has reached two plants: a pine and a mango tree. Which one question splits them?" },
+  "options": [
+    { "id": "a", "text": { "en": "Does it make seeds?" }, "isCorrect": false, "feedback": { "en": "Both make seeds, so both would take the same branch." } },
+    { "id": "b", "text": { "en": "Does it have xylem and phloem?" }, "isCorrect": false, "feedback": { "en": "Both have transport tissue, so this does not split them." } },
+    { "id": "c", "text": { "en": "Does it need water to reproduce?" }, "isCorrect": false, "feedback": { "en": "Neither needs water outside the body for fertilisation." } },
+    { "id": "d", "text": { "en": "Are its seeds inside a fruit?" }, "isCorrect": true, "feedback": { "en": "Yes. The mango encloses its seed in a fruit. The pine's seeds sit on its cone." } }
+  ],
+  "correctOptionId": "d",
+  "explanation": { "en": "A good key question gets a different answer for each plant. Pine and mango both make seeds, both have xylem and phloem, and neither needs water for fertilisation. Only the mango, an angiosperm, encloses its seeds in a fruit. The pine is a gymnosperm." },
+  "hints": [
+    { "en": "For each question, answer it for the pine, then for the mango. Do the answers differ?" }
+  ],
+  "tags": ["plant-key", "gymnosperm", "angiosperm"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

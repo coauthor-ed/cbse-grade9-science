@@ -1,0 +1,60 @@
+{
+  "id": "q-bank-034",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "meristem-to-permanent-cells",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Mark each statement about differentiation as true or false."
+  },
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "Differentiation is how a meristem becomes permanent tissue."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "Some new cells made by a meristem stay meristematic."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "A cell that has differentiated divides as fast as a meristem cell."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "Support, transport and storage are jobs of differentiated cells."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Meristem tissue makes new cells all the time. Some stay meristematic. Others lose the ability to divide, change in structure and function, and become permanent tissue. This change is called differentiation. These cells then do jobs such as support, transport or storage. A differentiated cell has lost the ability to divide, so it does not divide as fast as a meristem cell."
+  },
+  "estimatedTimeSec": 75,
+  "hints": [
+    {
+      "en": "Recall what happens to a cell when it stops dividing and takes up one job."
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer C 2026-11-19: st3 false; pattern TTFT; source chapter lines 203-211"
+    ],
+    "reviewedAt": "2026-11-19T13:44:22.054Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

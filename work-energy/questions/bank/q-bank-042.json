@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-042",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "power-and-energy-rate",
+  "bloomLevel": "analyse",
+  "assertion": {
+    "en": "A $750\\ \\mathrm{W}$ motor can do as much work as a $1500\\ \\mathrm{W}$ motor, if it runs for twice as long."
+  },
+  "reason": {
+    "en": "Power is the rate of doing work, so work done = power x time."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": { "en": "The Reason does explain it: $750 \\times 2t = 1500 \\times t$." },
+    "c": { "en": "The Reason is true. From $P = W/t$, we get $W = Pt$." },
+    "d": { "en": "The Assertion is true. Half the power for twice the time gives the same work." }
+  },
+  "explanation": {
+    "en": "From $P = W/t$, work is $W = Pt$. The $1500\\ \\mathrm{W}$ motor in $10\\ \\mathrm{s}$ does $15000\\ \\mathrm{J}$. The $750\\ \\mathrm{W}$ motor in $20\\ \\mathrm{s}$ also does $15000\\ \\mathrm{J}$. Both statements are true, and the Reason explains the Assertion."
+  },
+  "hints": [
+    { "en": "Rearrange $P = W/t$ to find the work." }
+  ],
+  "tags": ["power", "work-equals-power-times-time"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

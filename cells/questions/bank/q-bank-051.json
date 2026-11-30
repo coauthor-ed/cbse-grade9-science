@@ -1,0 +1,138 @@
+{
+  "id": "q-bank-051",
+  "type": "semantic-descriptive@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "energy-and-plastids",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 180,
+  "poolable": true,
+  "prompt": {
+    "en": "A leg muscle cell does much work. Another cell only stores food. Which cell needs more mitochondria? Explain why."
+  },
+  "rubric": [
+    {
+      "id": "muscle-work",
+      "label": {
+        "en": "The muscle cell does much work, and work needs energy"
+      },
+      "level1": {
+        "en": "What does a muscle cell do all day, and what does that work need?"
+      },
+      "clue": {
+        "en": "A muscle cell does a lot of work. Every activity of a cell takes energy."
+      },
+      "level2Template": {
+        "en": "The muscle cell does much work, so it needs a lot of ___."
+      },
+      "accepted": [
+        "energy",
+        "atp",
+        "more energy"
+      ]
+    },
+    {
+      "id": "mito-release",
+      "label": {
+        "en": "Mitochondria release the energy from food and store it as ATP"
+      },
+      "level1": {
+        "en": "Which organelle releases energy from food?"
+      },
+      "clue": {
+        "en": "Mitochondria break down glucose to release energy. The energy is stored as ATP, which the cell uses for most of its activities."
+      },
+      "level2Template": {
+        "en": "The organelles that release this energy from food are the ___."
+      },
+      "accepted": [
+        "mitochondria",
+        "mitochondrion"
+      ]
+    },
+    {
+      "id": "storage-less",
+      "label": {
+        "en": "The storage cell does little work, so it needs fewer mitochondria"
+      },
+      "level1": {
+        "en": "Does a cell that only stores food need as much energy as a muscle cell?"
+      },
+      "clue": {
+        "en": "A storage cell does less work, so it needs less energy, and so it needs fewer mitochondria."
+      },
+      "level2Template": {
+        "en": "The storage cell does less work, so it needs ___ mitochondria."
+      },
+      "accepted": [
+        "fewer",
+        "less",
+        "few",
+        "a smaller number of"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "Every job in a cell takes energy, and the cell uses ATP for most of its activities."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "First point"
+      },
+      "text": {
+        "en": "The muscle cell does much work, so it needs a lot of ___."
+      },
+      "rubricId": "muscle-work"
+    },
+    {
+      "eyebrow": {
+        "en": "Second point"
+      },
+      "text": {
+        "en": "The organelles that release this energy from food are the ___."
+      },
+      "rubricId": "mito-release"
+    },
+    {
+      "eyebrow": {
+        "en": "Third point"
+      },
+      "text": {
+        "en": "The storage cell does less work, so it needs ___ mitochondria."
+      },
+      "rubricId": "storage-less"
+    }
+  ],
+  "explanation": {
+    "en": "Every activity of a cell takes energy. Mitochondria release energy from food and store it as ATP, which the cell uses for most of its activities. A muscle cell does much more work than a storage cell, so it needs more mitochondria."
+  },
+  "hints": [
+    {
+      "en": "Which of the two cells does more work, and what does work need?"
+    },
+    {
+      "en": "Which organelle releases energy from food?"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "answerMode": "text",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:29.578Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

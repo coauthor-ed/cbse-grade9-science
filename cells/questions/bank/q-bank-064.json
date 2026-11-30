@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-064",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch2",
+  "topicId": "cell-theory-and-lifespan",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "What does programmed cell death do in a growing embryo?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Removes cells to shape the body"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Makes new cells for the fingers"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Programmed cell death removes cells. It does not make them. Cell division makes new cells."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Changes cancer cells to normal"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Programmed cell death is a natural, controlled process. It does not change cancer cells."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Happens only after an injury"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "It is a normal part of development. It happens in a healthy embryo with no injury."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Programmed cell death is a controlled way for cells to die. It is needed for normal development. In an embryo it removes the cells between the fingers, so the fingers become separate."
+  },
+  "hints": [
+    {
+      "en": "Think of what happens to the cells between the fingers."
+    }
+  ],
+  "tags": [
+    "programmed-cell-death",
+    "cell-lifespan"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:31.338Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

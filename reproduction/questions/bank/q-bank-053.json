@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-053",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "human-reproductive-systems",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "In the female reproductive system, the uterus opens into the vagina through a narrow passage. What is this passage called?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Cervix"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The cervix is the narrow passage between the uterus and the vagina."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Oviduct"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "An oviduct joins an ovary to the uterus. It is above the uterus, not below it."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Vas deferens"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The vas deferens is in the male body. It carries sperm from the testes."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Urethra"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "In the female body, the urethra carries urine. It is not part of the passage from the uterus."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The female reproductive system has a pair of ovaries, the oviducts, the uterus and the vagina. Each oviduct joins an ovary to the uterus. The uterus is a bag-like organ where a foetus develops, and it opens into the vagina through a narrow passage called the cervix."
+  },
+  "hints": [
+    {
+      "en": "Picture the uterus and follow the path downward from it."
+    }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: arithmetic-only numeric (5 x 23 chromosomes) replaced by a vas deferens mcq (source 11.5.3)",
+      "P-018 2026-11-19: vas deferens item repeated L07 s02/s03; replaced by the cervix (source 11.5.3); option ids a-d"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

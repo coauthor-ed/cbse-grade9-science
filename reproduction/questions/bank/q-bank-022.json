@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-022",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "meiosis-and-variation",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Kabir reads about a cell division. Each new cell gets only half the chromosomes of the parent cell, and the new cells are used only for reproduction. Which division is this, and where does it happen?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Meiosis, in an organ that makes gametes"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Meiosis halves the chromosome number, and its cells become gametes, such as sperm, eggs or the male gametes in pollen."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Mitosis, in skin that is healing a cut"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Mitosis keeps the chromosome number the same. Healing skin needs full cells, not gametes."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Mitosis, when a yeast cell forms a bud"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A yeast bud is a copy of its parent cell, with the same number of chromosomes."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Meiosis, in the roots of a growing plant"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "It is meiosis, but roots do not make gametes. In plants, gametes form in the pollen and the ovules."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Meiosis is the special cell division that forms gametes. It halves the chromosome number, from the full number in the parent cell to half in each new cell. These cells are used only for reproduction. Mitosis, as in healing or budding, keeps the number the same."
+  },
+  "hints": [
+    {
+      "en": "Think about which cell division makes cells only for reproduction."
+    },
+    {
+      "en": "Ask where in an animal or a plant gametes are made."
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: replaced the bead-pairs numeric (near repeat of L03 s01) with an mcq on telling meiosis from mitosis by result and place"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

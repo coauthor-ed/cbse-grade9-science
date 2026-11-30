@@ -1,0 +1,102 @@
+{
+  "id": "q-l10-s07",
+  "type": "mcq-single@2",
+  "_comment": "wave 5 draft (ai-draft; the lead rewrites every line). Place after q-l10-s04. Chapter: burning returns carbon as CO2; clearing forests adds CO2 to the air. The brief's 'some stays in the ash' is not in the chapter, so the key says 'Most of it' only.",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A forest is cleared and the trees are burnt. Where does the carbon in the wood go?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Most of it goes into the air as CO2"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Burning returns the carbon to the air as CO2."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Burning makes new carbon, so the air gets more carbon than the trees held"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Burning makes no new carbon. The air gets back the carbon that the trees took from it."
+      },
+      "misconception": "burnt-carbon-is-new"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The carbon is destroyed in the fire and is gone from the Earth for ever"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Carbon is not destroyed. It joins the air as CO2."
+      },
+      "misconception": "mass-lost-when-burning"
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It all stays on the ground as ash, and none of it goes into the air"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Most of the carbon leaves as CO2. It does not all stay in the ash."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The trees took their carbon from the air by photosynthesis. Burning joins it with oxygen and returns it to the air as CO2."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Burning changes the carbon into heat and light, so no carbon is left."
+      },
+      "feedback": {
+        "en": "Heat and light are energy, not matter. The carbon is still there, in the CO2."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Fire adds carbon of its own, so the air gets more than the trees held."
+      },
+      "feedback": {
+        "en": "Fire adds no carbon. The air gets back the carbon that the trees had taken from it."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The trees took their carbon from the air by photosynthesis. When they are burnt, the carbon returns to the air as CO2. This is one way that clearing forests adds CO2 to the air."
+  },
+  "hints": [
+    {
+      "en": "Where did the trees get their carbon in the first place?"
+    }
+  ],
+  "tags": [
+    "carbon-cycle",
+    "deforestation",
+    "combustion",
+    "co2"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-027",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "chromatography",
+  "bloomLevel": "understand",
+  "stem": { "en": "Why must the water level start below the ink spot on a chromatography strip?" },
+  "options": [
+    { "id": "a", "text": { "en": "So the colours are easy to see" }, "feedback": { "en": "The colours show up either way. The problem is where the ink goes." } },
+    { "id": "b", "text": { "en": "So the ink stays out of the jar" } },
+    { "id": "c", "text": { "en": "So the water climbs faster" }, "feedback": { "en": "The level does not set the speed. It decides whether the ink stays on the strip." } },
+    { "id": "d", "text": { "en": "So the paper does not tear" }, "feedback": { "en": "Wet paper is fine here. The risk is losing the ink into the water." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "If the water covers the spot, the ink dissolves straight into the water in the jar. The strip is left bare. With the level below the spot, the water reaches the ink only by climbing the paper, and it carries the colours up." },
+  "hints": [
+    { "en": "What happens to ink that sits under the water at the start?" }
+  ],
+  "tags": ["chromatography", "procedure"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged; options rewritten as sentences, feedback and explanation added"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

@@ -13,6 +13,83 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "whatIf": {
+    "id": "g-l02-sealed",
+    "ask": {
+      "en": "Before the soda drops in, the set-up reads 22.50 g. Pick one change, then predict what the balance reads when the fizzing stops."
+    },
+    "pick": "learner",
+    "params": {
+      "massBefore": 22.5,
+      "fromNothing": 0,
+      "escaped": 0,
+      "rearranged": 0
+    },
+    "derive": {
+      "massAfter": "massBefore + fromNothing - escaped"
+    },
+    "levers": [
+      {
+        "id": "sealed",
+        "label": {
+          "en": "Balloon fixed on"
+        },
+        "set": {
+          "rearranged": 1
+        },
+        "why": {
+          "en": "The same atoms are all still there, only joined in new ways. Nothing is added and nothing leaves, so the reading stays 22.50 g."
+        },
+        "misconceptions": [
+          {
+            "output": "massAfter",
+            "misconception": "mass-lost-when-burning"
+          }
+        ]
+      },
+      {
+        "id": "open",
+        "label": {
+          "en": "Flask left open"
+        },
+        "set": {
+          "escaped": 1.05
+        },
+        "why": {
+          "en": "The gas is made of real atoms with real mass. When it leaves through the open mouth it takes 1.05 g with it, so the reading falls to 21.45 g."
+        },
+        "misconceptions": [
+          {
+            "output": "massAfter",
+            "misconception": "gas-has-no-mass"
+          }
+        ]
+      },
+      {
+        "id": "appear",
+        "label": {
+          "en": "Suppose atoms could appear from nothing"
+        },
+        "set": {
+          "fromNothing": 1.05
+        },
+        "why": {
+          "en": "New atoms would bring new mass, so the reading would rise. No real reaction does this, which is what the Law of Conservation of Mass says."
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "id": "massAfter",
+        "label": {
+          "en": "Balance reading"
+        },
+        "unit": "g",
+        "tol": 0.01
+      }
+    ]
   }
 }

@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-095",
+  "type": "sequence-order@1",
+  "difficulty": "olympiad",
+  "chapterId": "iesc1-ch9",
+  "topicId": "laws-explained",
+  "bloomLevel": "evaluate",
+  "stem": { "en": "An element X forms two oxides. In oxide A, 2.8 g of X joins 1.6 g of oxygen. In oxide B, 4.2 g of X joins 4.8 g of oxygen. An X atom has mass 14 and an oxygen atom 16. Put the steps in order to find the atoms in each oxide. Work out B first, then A." },
+  "items": [
+    { "id": "a", "text": { "en": "In B, 4.2 g of X to 4.8 g of oxygen is 7:8 by mass" } },
+    { "id": "b", "text": { "en": "So A has one oxygen atom for every two X atoms" } },
+    { "id": "c", "text": { "en": "One X atom to one oxygen atom is 14:16, which is also 7:8" } },
+    { "id": "d", "text": { "en": "In A, 2.8 g of X joins 1.6 g of oxygen, so 4.2 g of X would join 2.4 g of oxygen" } },
+    { "id": "e", "text": { "en": "So B has one oxygen atom for each X atom" } },
+    { "id": "f", "text": { "en": "2.4 g is half of 4.8 g, so for the same X, A has half as many oxygen atoms as B" } }
+  ],
+  "correctOrder": ["a", "c", "e", "d", "f", "b"],
+  "explanation": { "en": "In B the mass ratio is 4.2:4.8, which is 7:8. One X atom to one oxygen atom is 14:16, also 7:8. So B has one oxygen atom for each X atom. In A, 2.8 g of X joins 1.6 g of oxygen. Scale it by 1.5: 4.2 g of X joins 2.4 g of oxygen. That is half the oxygen of B for the same X. So A has half as many oxygen atoms: one for every two X atoms." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-095.json" } ] },
+  "hints": [
+    { "en": "Write the mass ratio in B in its simplest form. Compare it with the mass of one X atom to one oxygen atom." },
+    { "en": "To compare A with B, take the same mass of X in both." },
+    { "en": "Half the oxygen for the same X means half as many oxygen atoms for each X atom." }
+  ],
+  "tags": ["constant-proportions", "whole-atoms", "two-oxides", "olympiad"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19 olympiad tier"], "reviewedAt": "2026-11-19" }
+}

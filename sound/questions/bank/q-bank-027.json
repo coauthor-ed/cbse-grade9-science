@@ -1,0 +1,52 @@
+{
+  "id": "q-bank-027",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "wave-characteristics-and-speed",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A sound source submerged in fresh water at $15^\\circ\\mathrm{C}$ vibrates at a frequency of $500\\ \\mathrm{Hz}$. Given that the speed of sound in water is $1500\\ \\mathrm{m/s}$, calculate the wavelength of this sound wave in water, in metres."
+  },
+  "expectedValue": 3,
+  "tolerance": 0.05,
+  "unit": "m",
+  "explanation": {
+    "en": "Using the wave speed relationship $v = \\nu \\lambda$, the wavelength is $\\lambda = \\frac{v}{\\nu}$. Substituting the given speed in water ($1500\\ \\mathrm{m/s}$) and frequency ($500\\ \\mathrm{Hz}$): $\\lambda = \\frac{1500\\ \\mathrm{m/s}}{500\\ \\mathrm{Hz}} = 3.0\\ \\mathrm{m}$."
+  },
+  "hints": [
+    {
+      "en": "Rearrange the wave equation $v = \\nu \\lambda$ to solve for wavelength: $\\lambda = \\frac{v}{\\nu}$."
+    },
+    {
+      "en": "Divide the speed of sound in water ($1500\\ \\mathrm{m/s}$) by the frequency ($500\\ \\mathrm{Hz}$)."
+    }
+  ],
+  "tags": [
+    "sound-in-water",
+    "wavelength",
+    "frequency",
+    "wave-equation",
+    "speed-in-liquids"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 0.33,
+      "feedback": {
+        "en": "This is $500 / 1500$, with speed and frequency swapped. Wavelength is speed divided by frequency."
+      }
+    },
+    {
+      "value": 750000,
+      "feedback": {
+        "en": "This multiplies speed and frequency. Divide them instead."
+      }
+    }
+  ]
+}

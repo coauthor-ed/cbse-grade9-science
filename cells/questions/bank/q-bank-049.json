@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-049",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "energy-and-plastids",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A mature plant cell has one large central vacuole. Which pair of jobs does it do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Makes sugar from sunlight"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sugar is made in the chloroplasts, not in the vacuole."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Stores water, keeps cell firm"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The vacuole stores water, and the water pressure keeps the plant cell firm."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Releases energy from food"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Mitochondria release energy from food. The vacuole does not."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Holds the DNA of the cell"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The DNA is in the chromosomes of the nucleus, not in the vacuole."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The central vacuole is filled with cell sap. It stores water, minerals, sugars and waste material. By storing much water, it keeps pressure inside the cell, and that pressure keeps a plant cell firm."
+  },
+  "hints": [
+    {
+      "en": "What fills the vacuole, and what does that do to the cell?"
+    }
+  ],
+  "tags": [
+    "vacuole",
+    "cell-sap"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:29.293Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

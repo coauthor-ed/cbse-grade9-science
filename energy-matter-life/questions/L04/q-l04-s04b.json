@@ -1,0 +1,98 @@
+{
+  "id": "q-l04-s04b",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "On a clear afternoon, a patch of dark soil and a patch of white sand lie side by side under the same sky. The air just above the dark soil is warmer than the air above the sand. What explains this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The dark soil absorbs more light and warms the air touching it"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The dark soil reflects less light, so it gets warmer, and it then warms the air above it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The Sun's rays heat the air directly as they pass through it, and more of this heat stays above dark soil"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Most sunlight passes through clear air. The air of the troposphere is heated from the Earth's surface, so the soil matters."
+      },
+      "misconception": "sun-heats-air-directly"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Dark soil makes heat of its own and gives it to the air"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The soil does not make heat. It warms only by absorbing the light that falls on it."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The air above both patches is equally warm, because the same rays pass through both"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The same rays arrive, but the air is warmed from below. The dark soil absorbs more of the light than the sand, so it warms its air more."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The ground takes in the sunlight, and the warm ground heats the air touching it. Dark soil takes in more, so it heats more."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The air takes in most of the sunlight as it passes through, so the air is the first thing to get warm."
+      },
+      "feedback": {
+        "en": "Only a part of the sunlight is taken in by the air. Most reaches the ground, and the air is heated mainly from the ground."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The dark soil gets more sunlight falling on it than the sand does."
+      },
+      "feedback": {
+        "en": "The same sunlight falls on both patches. The dark soil reflects less of it, so it absorbs more."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The air of the troposphere is heated from the Earth's surface. The dark soil reflects less light than the sand, so it absorbs more and gets warmer. It then warms the air that touches it."
+  },
+  "hints": [
+    {
+      "en": "Ask which gets warm first, the air or the ground."
+    }
+  ],
+  "tags": [
+    "troposphere",
+    "heating"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -19,7 +19,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "Cells can grow only up to a certain size, in both animals."
-      }
+      },
+      "misconception": "cells-cell-grows-without-limit"
     },
     {
       "id": "b",
@@ -28,7 +29,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Yes. A bigger body has more cells, not much bigger ones."
+        "en": "Yes, that is right."
       }
     },
     {
@@ -71,5 +72,32 @@
     "flags": [],
     "reviewedAt": "2026-08-01T05:17:13.953Z"
   },
-  "topicId": "cell-division-mechanism"
+  "topicId": "cell-division-mechanism",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A cell can keep on growing, so a big animal is built from giant cells."
+      },
+      "feedback": {
+        "en": "Cells can grow only up to a certain size, in a mouse and in an elephant alike."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Cells grow only up to a certain size, so a bigger body needs more of them."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Big animals have heavy cell walls that make up much of their bulk."
+      },
+      "feedback": {
+        "en": "Animal cells have no cell wall, so the extra size must come from somewhere else."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

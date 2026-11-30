@@ -1,0 +1,37 @@
+{
+  "id": "q-bank-086",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "topicId": "mixed-review",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Sort each organism into its kingdom. One of them is two organisms living together."
+  },
+  "categories": [
+    { "id": "monera", "label": { "en": "Monera" } },
+    { "id": "protista", "label": { "en": "Protista" } },
+    { "id": "fungi", "label": { "en": "Fungi" } },
+    { "id": "plantae", "label": { "en": "Plantae" } },
+    { "id": "animalia", "label": { "en": "Animalia" } },
+    { "id": "two", "label": { "en": "Two kingdoms together" } }
+  ],
+  "chips": [
+    { "id": "chip-rhizobium", "text": { "en": "Rhizobium, cells with no true nucleus" }, "correctCategoryId": "monera" },
+    { "id": "chip-euglena", "text": { "en": "Euglena, one cell that swims and makes food" }, "correctCategoryId": "protista" },
+    { "id": "chip-bread-mould", "text": { "en": "Bread mould, threads that absorb food" }, "correctCategoryId": "fungi" },
+    { "id": "chip-fern", "text": { "en": "A fern on a damp wall" }, "correctCategoryId": "plantae" },
+    { "id": "chip-earthworm", "text": { "en": "An earthworm in garden soil" }, "correctCategoryId": "animalia" },
+    { "id": "chip-lichen", "text": { "en": "A lichen on a rock" }, "correctCategoryId": "two" },
+    { "id": "chip-pine", "text": { "en": "A pine with seeds on cones" }, "correctCategoryId": "plantae" },
+    { "id": "chip-coral", "text": { "en": "A coral that catches food with tentacles" }, "correctCategoryId": "animalia" }
+  ],
+  "explanation": {
+    "en": "Rhizobium is a useful bacterium with no true nucleus, so it is in Monera. Euglena is one cell with a nucleus that moves and makes food, so it is a protist. Bread mould has threads and absorbs its food, so it is a fungus. A fern and a pine both make their own food and have true roots, stems and leaves, so both are plants. An earthworm and a coral both have many cells and depend on other organisms for food, so both are animals. A lichen is an alga and a fungus living together, so it holds two kingdoms."
+  },
+  "hints": [
+    { "en": "A lichen has a partner that makes food and a partner that protects. Are they one organism?" }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": ["mixed-review", "five-kingdoms", "lichen"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

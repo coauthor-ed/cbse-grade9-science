@@ -1,0 +1,101 @@
+{
+  "id": "q-bank-068",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "nitrogen-cycle",
+  "chapterId": "iesc1-ch13",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "How do animals get the nitrogen they need?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "By breathing in nitrogen gas"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nitrogen gas is not reactive, so animals cannot use it directly."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "By drinking nitrate in water"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Plants take up nitrate from the soil. Animals get their nitrogen from food."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "By fixing nitrogen in their gut"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Fixing bacteria live in root nodules and in the soil. Animals do not fix nitrogen."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "By eating plants or animals"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The food already holds nitrogen compounds."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Plants assimilate nitrogen compounds from the soil, and animals obtain nitrogen by consuming plants or other animals. No animal can use nitrogen gas from the air."
+  },
+  "hints": [
+    {
+      "en": "Think about what a cow or a tiger eats."
+    }
+  ],
+  "tags": [
+    "nitrogen-cycle",
+    "assimilation",
+    "animals"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "estimatedTimeSec": 60,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Animals obtain nitrogen by consuming plants or other animals, whose bodies already hold nitrogen compounds."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Animals breathe in air, and most of the air is nitrogen gas that their bodies use."
+      },
+      "feedback": {
+        "en": "Nitrogen gas is not reactive, so no animal can use it directly. Animals breathe in air for oxygen."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Bacteria inside animals change nitrogen gas into ammonia, as Rhizobium does in legumes."
+      },
+      "feedback": {
+        "en": "Rhizobium lives in the root nodules of legumes and Azotobacter in the soil. Animals get nitrogen from food."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

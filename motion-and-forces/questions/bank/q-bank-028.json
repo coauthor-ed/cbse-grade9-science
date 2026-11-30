@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-028",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "acceleration",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A stone is dropped from a tall building. Use $g = 9.8\\ \\text{m/s}^2$. What is its velocity after 5 s?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$9.8\\ \\text{m/s}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the velocity after only 1 s. The stone gains 9.8 m/s every second."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$1.96\\ \\text{m/s}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That divides g by the time. The velocity grows with time, so multiply."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$245\\ \\text{m/s}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That multiplies g by 5 two times. The stone gains 9.8 m/s in each of the 5 seconds."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$49\\ \\text{m/s}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. It gains 9.8 m/s each second, so after 5 s the velocity is 5 x 9.8 = 49 m/s."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The stone starts at 0 m/s. Its velocity rises by 9.8 m/s every second. After 5 s it is $5 \\times 9.8 = 49\\ \\text{m/s}$, downward."
+  },
+  "hints": [
+    {
+      "en": "How much velocity does the stone gain in each second?"
+    }
+  ],
+  "tags": [
+    "acceleration",
+    "free-fall"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:08.887Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

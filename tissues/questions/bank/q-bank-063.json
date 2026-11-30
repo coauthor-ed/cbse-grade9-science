@@ -1,0 +1,79 @@
+{
+  "id": "q-bank-063",
+  "type": "sequence-order@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "totipotency",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Put the steps of Steward's carrot experiment in order."
+  },
+  "items": [
+    {
+      "id": "d",
+      "text": {
+        "en": "Single cells divide and form a mass"
+      }
+    },
+    {
+      "id": "a",
+      "text": {
+        "en": "Tiny pieces are cut from the carrot phloem"
+      }
+    },
+    {
+      "id": "f",
+      "text": {
+        "en": "The plantlet is planted in soil"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Stirring frees single cells into the liquid"
+      }
+    },
+    {
+      "id": "e",
+      "text": {
+        "en": "A plantlet grows on agar"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The pieces are kept in a stirred liquid"
+      }
+    }
+  ],
+  "correctOrder": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+  ],
+  "explanation": {
+    "en": "Steward cut tiny pieces from the phloem and kept them in a stirred nutrient liquid. The stirring freed single cells. The single cells divided and formed a mass. A plantlet grew on agar. Later the plantlet was planted in soil and grew into an adult plant."
+  },
+  "hints": [
+    {
+      "en": "A plantlet is moved to soil only after it has roots and a shoot."
+    }
+  ],
+  "tags": [
+    "totipotency"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer E 2026-11-19: order a b c d e f; source chapter lines 738-760 (steps of the carrot regeneration figure)"
+    ],
+    "reviewedAt": "2026-11-19T13:44:25.559Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

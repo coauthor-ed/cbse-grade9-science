@@ -89,6 +89,21 @@ export class TyndallScene extends SimScene {
     drawVignette(ctx, c, 0.4);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. Stage 1 (the close-up):
+  // the beam (y 150, glow 64 wide, full width), the particles on it (x 30..650, y 124..176) and
+  // the eye (340,430 r 44). +12 -> below. The particles sit on the beam, so those two windows
+  // overlap; they are never lit together (one cue per part per beat).
+  narrParts() {
+    if (this.stage === 1) {
+      return {
+        'beam': [0, 106, 680, 88],
+        'particles': [18, 112, 644, 76],
+        'eye': [284, 374, 112, 112],
+      };
+    }
+    return {};
+  }
+
   // ---- beat 0 --------------------------------------------------------------------------------------
   _bench(ctx, c) {
     const y = 396, X = [130, 322, 514], W = 158, H = 240;

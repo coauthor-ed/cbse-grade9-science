@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## One Cell, Three Ways to Move
 
-Protista holds single-celled eukaryotes that live in water or moist places. You can see three common ones here, and each moves in its own way.
+Protista holds single-celled eukaryotes that live in water or moist places. You can see <!-- CUE:focus.amoeba+paramecium+euglena -->three common ones here, and each moves in its own way.
 
 - Amoeba pushes out parts of its body and flows into them.
 - Paramecium beats many tiny hairs called cilia.
@@ -10,7 +10,7 @@ Protista holds single-celled eukaryotes that live in water or moist places. You 
 <!-- STEP -->
 ## Making Food Does Not Mean Plant
 
-Some protists are autotrophic and others are heterotrophic. Euglena can be both. It photosynthesises in the light and absorbs food in the dark. Try both with the **Light** and **Dark** buttons.
+Some protists are autotrophic and others are heterotrophic. <!-- CUE:focus.euglena -->Euglena can be both. It photosynthesises in the light and absorbs food in the dark. <!-- CUE:focus.all -->Try both with the **Light** and **Dark** buttons.
 
 Euglena makes food, but it is one cell, so it is a protist and not a plant.
 
@@ -26,5 +26,5 @@ How can one cell carry out every life process, when your body uses billions of c
 
 Think about these two points:
 
-- Amoeba's one cell moves, feeds and grows. In your body, different cells do these jobs.
+- <!-- CUE:focus.amoeba -->Amoeba's one cell moves, feeds and grows. In your body, different cells do these jobs.
 - Every part of that cell is close to the water around it.

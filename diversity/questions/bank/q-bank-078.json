@@ -1,0 +1,32 @@
+{
+  "id": "q-bank-078",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "threats-and-conservation",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Each card names a threat. Sort it under the action that best answers it."
+  },
+  "categories": [
+    { "id": "mangroves", "label": { "en": "Keep mangroves along the coast" } },
+    { "id": "varieties", "label": { "en": "Grow several varieties of a crop" } },
+    { "id": "old-trees", "label": { "en": "Protect old trees with holes" } }
+  ],
+  "chips": [
+    { "id": "chip-storm-surge", "text": { "en": "Storm water floods a seaside village" }, "correctCategoryId": "mangroves" },
+    { "id": "chip-cyclone-coast", "text": { "en": "A cyclone often hits a low coast" }, "correctCategoryId": "mangroves" },
+    { "id": "chip-dry-spell", "text": { "en": "The rains may fail this year" }, "correctCategoryId": "varieties" },
+    { "id": "chip-pest", "text": { "en": "A pest attacks one kind of rice" }, "correctCategoryId": "varieties" },
+    { "id": "chip-nest-holes", "text": { "en": "Birds find too few holes to nest in" }, "correctCategoryId": "old-trees" },
+    { "id": "chip-timber", "text": { "en": "Big old trees are cut for wood" }, "correctCategoryId": "old-trees" }
+  ],
+  "explanation": {
+    "en": "Villages with more mangroves had less destruction in a super cyclone, so mangroves answer storms and floods on a coast. Different crop varieties have useful features like drought tolerance and pest resistance, so many varieties lower the risk of crop failure. Some birds nest only in holes in large, old trees, so these trees must be protected."
+  },
+  "hints": [
+    { "en": "For each card, ask what the threat takes away, then pick the action that gives it back." }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["threats", "conservation", "mangroves", "crop-varieties"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

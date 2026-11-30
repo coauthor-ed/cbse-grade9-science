@@ -30,7 +30,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "If no water left the leaves, less water would be pulled up from the roots, not more."
-      }
+      },
+      "misconception": "tis-less-loss-more-uptake"
     },
     {
       "id": "c",
@@ -71,5 +72,32 @@
     "importBatchId": "sprint-duolingo-kurzgesagt",
     "convertedFrom": "semantic-descriptive@1",
     "reviewedAt": "2026-08-31T00:00:00.000Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Carbon dioxide and water vapour pass through the same stomata, so a film that blocks one blocks both."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "No film lets light through, so the leaf would be left in the dark."
+      },
+      "feedback": {
+        "en": "The film in the question is clear, so light still reaches the leaf. The problem is the gas the film keeps out."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Keeping water in the leaves makes the roots take in more and more water."
+      },
+      "feedback": {
+        "en": "A leaf that loses no water does not make the roots take in more. Water moves into the plant as the leaves lose it, so a sealed plant would take in less."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

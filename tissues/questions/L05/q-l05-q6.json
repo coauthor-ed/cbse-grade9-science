@@ -26,12 +26,34 @@
         "en": "Support and transport come from permanent tissues, and only plant X makes many of them."
       },
       "level2Template": {
-        "en": "Plant ___ is more likely to grow into a tall, working plant."
+        "en": "___, because it has tissues to stand tall and carry water to its leaves."
       },
       "accepted": [
-        "X",
-        "plant X",
-        "the first plant"
+        "plant X will grow tall",
+        "plant X is more likely",
+        "plant X would grow tall",
+        "plant X grows tall",
+        "x will grow tall",
+        "x would grow tall",
+        "x grows tall",
+        "x will grow into a tall",
+        "x would grow into a tall",
+        "x is more likely to grow",
+        "x is more likely to become",
+        "x will be taller",
+        "x would be taller",
+        "x will be a tall",
+        "x would be a tall",
+        "x will become a tall",
+        "answer is plant X",
+        "it is plant X",
+        "plant X is the one",
+        "plant X is better",
+        "x, because the new cells",
+        "x, because its new cells",
+        "x, because many",
+        "plant x. its",
+        "plant x. in plant x"
       ]
     },
     {
@@ -46,14 +68,30 @@
         "en": "New cells must stop dividing and change in structure and function. This process has a name."
       },
       "level2Template": {
-        "en": "New cells must undergo ___ to become supporting and transport tissues."
+        "en": "In plant X, the new ___ such as xylem and supporting tissue."
       },
       "accepted": [
-        "differentiation",
-        "differentiate",
-        "become specialised",
-        "specialisation",
-        "become permanent tissue",
+        "cells differentiate into permanent tissues",
+        "in plant X, many new cells differentiate",
+        "in plant X, the new cells differentiate",
+        "in plant X, new cells differentiate",
+        "in plant X the new cells differentiate",
+        "plant X's new cells differentiate",
+        "plant X's cells differentiate",
+        "cells in plant X differentiate",
+        "differentiate into xylem and phloem",
+        "differentiate into permanent tissue",
+        "differentiate to form permanent tissue",
+        "differentiate and become permanent",
+        "differentiation into permanent tissue",
+        "cells must differentiate",
+        "must undergo differentiation",
+        "cells undergo differentiation",
+        "by differentiation",
+        "through differentiation",
+        "new cells become specialised",
+        "new cells become specialized",
+        "cells get specialised",
         "change in structure and function"
       ]
     },
@@ -69,16 +107,34 @@
         "en": "Cells that keep dividing stay small and alike, so plant Y would have no strong support and no transport tubes."
       },
       "level2Template": {
-        "en": "Plant Y would stay a soft mass of ___ cells, with no support or transport."
+        "en": "Plant ___ of small dividing cells, with nothing to hold it up and no tubes to carry water."
       },
       "accepted": [
-        "similar",
-        "dividing",
-        "meristematic",
-        "alike",
-        "undifferentiated",
-        "same",
-        "small"
+        "Y would be a soft mass",
+        "y would stay a soft mass",
+        "y will be a soft mass",
+        "y is a soft mass",
+        "y stays a soft mass",
+        "y would just be a soft mass",
+        "y would be a mass",
+        "y is a mass",
+        "y would stay a mass",
+        "y would be a heap",
+        "y is only a heap",
+        "y is a heap",
+        "y has no strong support",
+        "y would have no strong support",
+        "y has nothing to hold it up",
+        "y would have nothing to hold it up",
+        "y has no xylem",
+        "y would have no xylem",
+        "y has no transport",
+        "y would have no transport",
+        "y cannot stand",
+        "y would not be able to stand",
+        "y would fall",
+        "in plant y, almost all cells keep dividing, so they stay small and alike",
+        "cells keep dividing, so they stay small and alike"
       ]
     }
   ],
@@ -112,7 +168,7 @@
     }
   ],
   "thresholds": {
-    "high": 0.6,
+    "high": 0.87,
     "low": 0.4,
     "blank": 0.78
   },

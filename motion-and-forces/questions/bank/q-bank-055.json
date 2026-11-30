@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-055",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "uniform-circular-motion",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A toy train goes round a circular track of radius 14 m in 22 s, at steady speed. Find its speed, in m/s. Use $\\pi = 22/7$."
+  },
+  "expectedValue": 4,
+  "tolerance": 0.05,
+  "unit": "m/s",
+  "wrongValues": [
+    {
+      "value": 2,
+      "feedback": {
+        "en": "You used $\\pi R$ for the distance. One round is $2\\pi R$."
+      }
+    },
+    {
+      "value": 88,
+      "feedback": {
+        "en": "This is the distance of one round. Divide it by the time to get the speed."
+      }
+    },
+    {
+      "value": 0,
+      "feedback": {
+        "en": "You gave the average velocity over one round. The question asks for the speed."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "In one round the train covers the circumference: $2\\pi R = 2 \\times \\frac{22}{7} \\times 14 = 88\\ \\text{m}$. Speed $= 88\\ \\text{m} \\div 22\\ \\text{s} = 4\\ \\text{m/s}$."
+  },
+  "hints": [
+    {
+      "en": "First find the distance of one round. Then divide it by the time for one round."
+    }
+  ],
+  "tags": [
+    "uniform-circular-motion",
+    "speed",
+    "numeric"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:12.337Z"
+  }
+}

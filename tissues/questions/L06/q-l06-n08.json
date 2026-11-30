@@ -20,7 +20,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "Dead cells cannot squeeze or pump. Their thick walls only keep the tubes open."
-      }
+      },
+      "misconception": "tis-water-tubes-must-be-living"
     },
     {
       "id": "b",
@@ -40,7 +41,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "Roots can push water up only a little way. The main force comes from the leaves."
-      }
+      },
+      "misconception": "tis-roots-push-water-to-top"
     },
     {
       "id": "d",
@@ -66,5 +68,33 @@
     "reviewedAt": "2026-11-02T14:28:04.000Z",
     "importBatchId": "scene-polish-tissues-text-C",
     "flags": []
-  }
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The xylem tubes squeeze their walls to pump the water up, cell after cell."
+      },
+      "feedback": {
+        "en": "Dead cells cannot squeeze. Their thick walls only keep the tubes open."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The dead tubes only hold the water column; the pull starts where water leaves the living leaf cells."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The roots push the water all the way up, so the tubes only need to be open."
+      },
+      "feedback": {
+        "en": "Roots push water up only a little way. The main pull comes from water leaving the leaves."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

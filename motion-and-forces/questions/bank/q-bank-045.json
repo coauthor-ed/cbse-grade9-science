@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-045",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "kinematic-equations",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A bus moving at 8 m/s speeds up at 1.5 $\\text{m/s}^2$ for 6 s. Find its final velocity, in m/s."
+  },
+  "expectedValue": 17,
+  "tolerance": 0.1,
+  "unit": "m/s",
+  "wrongValues": [
+    {
+      "value": 9,
+      "feedback": {
+        "en": "You forgot the starting velocity. Add 8 m/s to the gain."
+      }
+    },
+    {
+      "value": 9.5,
+      "feedback": {
+        "en": "You added the acceleration once. The bus gains 1.5 m/s in every second, so multiply by the time."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Use $v = u + at$. The bus gains $1.5 \\times 6 = 9\\ \\text{m/s}$. So $v = 8 + 9 = 17\\ \\text{m/s}$."
+  },
+  "hints": [
+    {
+      "en": "How much velocity does the bus gain in 6 s? Add it to the starting velocity."
+    }
+  ],
+  "tags": [
+    "kinematic-equations",
+    "final-velocity",
+    "numeric"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:11.055Z"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "q-bank-071",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "classification-changes",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Each card says what a scientist learnt. Sort it under the kind of evidence that showed it."
+  },
+  "categories": [
+    { "id": "fossils", "label": { "en": "Fossils in rock layers" } },
+    { "id": "dna", "label": { "en": "Comparing DNA" } },
+    { "id": "body", "label": { "en": "Looking at body features" } }
+  ],
+  "chips": [
+    { "id": "chip-older-fossil", "text": { "en": "Which of two fossil plants lived earlier" }, "correctCategoryId": "fossils" },
+    { "id": "chip-long-history", "text": { "en": "That a living frog belongs to a very old family" }, "correctCategoryId": "fossils" },
+    { "id": "chip-lookalike-microbes", "text": { "en": "That two look-alike microbes are not close relatives" }, "correctCategoryId": "dna" },
+    { "id": "chip-common-ancestry", "text": { "en": "Which organisms share a common ancestry" }, "correctCategoryId": "dna" },
+    { "id": "chip-jointed-legs", "text": { "en": "That a spider has jointed legs" }, "correctCategoryId": "body" },
+    { "id": "chip-flowers", "text": { "en": "That a plant bears flowers" }, "correctCategoryId": "body" }
+  ],
+  "explanation": {
+    "en": "Fossils are preserved remains found in layers of rock. In undisturbed rock, a lower layer is older, so fossils show which organism lived earlier and how old a family is. DNA carries the instructions of a cell. Organisms with similar DNA are considered to share a common ancestry, so DNA can split two microbes that look alike. Jointed legs and flowers can be seen by looking at the body."
+  },
+  "hints": [
+    { "en": "Which kind of evidence can show age? Which can see deep inside two look-alike cells?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["classification-changes", "fossils", "dna", "evidence"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-029",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "topicId": "chromatography",
+  "bloomLevel": "remember",
+  "stem": { "en": "Put the steps of a paper chromatography run in order." },
+  "items": [
+    { "id": "1", "text": { "en": "Draw a pencil line 2 cm from the bottom of the strip" } },
+    { "id": "2", "text": { "en": "Put a spot of ink in the middle of the line" } },
+    { "id": "3", "text": { "en": "Stand the strip in a thin layer of water, below the spot" } },
+    { "id": "4", "text": { "en": "Watch the colours separate as the water climbs" } },
+    { "id": "5", "text": { "en": "Take the strip out, dry it and count the spots" } }
+  ],
+  "correctOrder": ["1", "2", "3", "4", "5"],
+  "explanation": { "en": "The pencil line marks where every colour starts, so it comes first, and the spot goes on it. The strip then stands in water that is below the spot. As the water climbs, the colours separate. Last, dry the strip and count the spots." },
+  "hints": [
+    { "en": "Where does the spot go, and what must already be on the strip?" }
+  ],
+  "tags": ["chromatography", "procedure"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged; 4 steps -> 5, explanation added"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

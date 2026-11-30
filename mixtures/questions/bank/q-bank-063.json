@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-063",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "choosing-methods",
+  "bloomLevel": "apply",
+  "stem": { "en": "A tanker brings muddy, salty water to a village. People need clean water to drink. Which plan works?" },
+  "options": [
+    { "id": "a", "text": { "en": "Filter, then distil" } },
+    { "id": "b", "text": { "en": "Filter only" }, "feedback": { "en": "The filter removes the mud, but the dissolved salt passes through." } },
+    { "id": "c", "text": { "en": "Evaporate it to dryness" }, "feedback": { "en": "Evaporation keeps the salt and loses the water, the part people need." } },
+    { "id": "d", "text": { "en": "Distil, then filter" }, "feedback": { "en": "The mud would sit in the hot flask. And the water collected is already clear." } }
+  ],
+  "correctOptionId": "a",
+  "explanation": { "en": "The mud is in grains, so a filter holds it back. The salt is dissolved, so it passes through the filter. Distillation of the clear liquid then boils off the water and cools it back, while the salt stays in the flask. Filtering first keeps mud out of the hot flask." },
+  "hints": [
+    { "en": "Which part does a filter stop, and which part passes through?" }
+  ],
+  "tags": ["choosing-methods", "distillation", "filtration"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: new item for L09"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

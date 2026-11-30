@@ -1,0 +1,76 @@
+{
+  "id": "q-l08-s05",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each process: does it take CO2 out of the air, or put CO2 into the air?"
+  },
+  "categories": [
+    {
+      "id": "takes-out",
+      "label": {
+        "en": "Takes CO2 out of the air"
+      },
+      "tone": 1
+    },
+    {
+      "id": "puts-back",
+      "label": {
+        "en": "Puts CO2 back into the air"
+      },
+      "tone": 2
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-photosynthesis",
+      "text": {
+        "en": "Photosynthesis in a green plant"
+      },
+      "correctCategoryId": "takes-out"
+    },
+    {
+      "id": "chip-respiration",
+      "text": {
+        "en": "Respiration in a plant or animal"
+      },
+      "correctCategoryId": "puts-back"
+    },
+    {
+      "id": "chip-decomposition",
+      "text": {
+        "en": "Decomposition of a dead animal"
+      },
+      "correctCategoryId": "puts-back"
+    },
+    {
+      "id": "chip-ocean-absorption",
+      "text": {
+        "en": "Ocean water absorbing CO2"
+      },
+      "correctCategoryId": "takes-out"
+    }
+  ],
+  "explanation": {
+    "en": "Photosynthesis and ocean water both take CO2 out of the air. Respiration and decomposition both put CO2 back into it."
+  },
+  "hints": [
+    {
+      "en": "Follow the carbon. Is it going into a leaf or the sea, or coming out of something?"
+    }
+  ],
+  "tags": [
+    "carbon-cycle",
+    "photosynthesis",
+    "respiration",
+    "decomposition",
+    "classification"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:12.746Z",
+    "reviewedBy": "review-bar"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "id": "q-l09-s05",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "prompt": {
+    "en": "Explain the processes involved in the nitrogen cycle. How would life on Earth be affected if nitrogen were not cycled?"
+  },
+  "rubric": [
+    {
+      "id": "fixation",
+      "label": {
+        "en": "Nitrogen fixation: bacteria convert nitrogen gas from the air into ammonia, and lightning fixes a tiny amount"
+      },
+      "level1": {
+        "en": "How does nitrogen get out of the air and into the soil?"
+      },
+      "clue": {
+        "en": "Nitrogen gas is rather non-reactive. Rhizobium in legume root nodules and Azotobacter in the soil convert it into ammonia, and lightning fixes a tiny amount as nitrogen oxides."
+      },
+      "level2Template": {
+        "en": "Nitrogen enters the soil by ___: bacteria such as Rhizobium and Azotobacter convert nitrogen gas into ammonia."
+      },
+      "accepted": [
+        "nitrogen fixation",
+        "fixation",
+        "nitrogen-fixing bacteria",
+        "rhizobium",
+        "azotobacter",
+        "ammonia",
+        "lightning",
+        "nitrogen oxides",
+        "root nodules"
+      ]
+    },
+    {
+      "id": "nitrification",
+      "label": {
+        "en": "Nitrification: Nitrosomonas converts ammonia into nitrite, and Nitrobacter converts nitrite into nitrate"
+      },
+      "level1": {
+        "en": "What happens to the ammonia next?"
+      },
+      "clue": {
+        "en": "Nitrosomonas converts ammonia into nitrite, and Nitrobacter converts nitrite into nitrate."
+      },
+      "level2Template": {
+        "en": "In nitrification, ammonia becomes ___ and then ___."
+      },
+      "accepted": [
+        "nitrification",
+        "nitrifying bacteria",
+        "nitrosomonas",
+        "nitrobacter",
+        "nitrite",
+        "nitrate",
+        "ammonia to nitrite",
+        "nitrite to nitrate",
+        "soluble"
+      ]
+    },
+    {
+      "id": "cycling-and-its-loss",
+      "label": {
+        "en": "Plants assimilate nitrogen compounds, animals eat, decomposers return ammonia, denitrifying bacteria return nitrogen gas; without cycling, soil nitrogen would run out and proteins could not be made"
+      },
+      "level1": {
+        "en": "How does nitrogen come back after living things use it, and what would happen if it did not?"
+      },
+      "clue": {
+        "en": "Plants assimilate nitrogen compounds and animals get nitrogen by eating. Decomposers return ammonia to the soil (ammonification), and Pseudomonas converts some nitrate back to nitrogen gas (denitrification). Without this, usable nitrogen in the soil would run out, and proteins and nucleic acids could not be made."
+      },
+      "level2Template": {
+        "en": "Nitrogen comes back through ___ (decomposers return ammonia) and ___ (nitrate becomes nitrogen gas); without cycling, usable nitrogen would ___."
+      },
+      "accepted": [
+        "assimilation",
+        "ammonification",
+        "denitrification",
+        "decomposers",
+        "pseudomonas",
+        "nitrogen gas",
+        "waste",
+        "dead matter",
+        "balance",
+        "run out",
+        "run out of the soil",
+        "cannot be used directly",
+        "starved",
+        "no life"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "To begin"
+      },
+      "text": {
+        "en": "The nitrogen cycle is the movement of nitrogen between air, soil, water and organisms."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Into the soil"
+      },
+      "text": {
+        "en": "Nitrogen-fixing bacteria such as Rhizobium and Azotobacter convert atmospheric nitrogen into ammonia, and lightning fixes a tiny amount as nitrogen oxides."
+      },
+      "rubricId": "fixation"
+    },
+    {
+      "eyebrow": {
+        "en": "Into a usable form"
+      },
+      "text": {
+        "en": "Nitrosomonas converts ammonia into nitrite, and Nitrobacter converts nitrite into nitrate."
+      },
+      "rubricId": "nitrification"
+    },
+    {
+      "eyebrow": {
+        "en": "Round the loop"
+      },
+      "text": {
+        "en": "Plants assimilate these compounds and animals get nitrogen by eating. Decomposers return ammonia to the soil, and Pseudomonas converts some nitrate back into nitrogen gas."
+      },
+      "rubricId": "cycling-and-its-loss"
+    },
+    {
+      "eyebrow": {
+        "en": "Without the cycle"
+      },
+      "text": {
+        "en": "Without this cycling, usable nitrogen in the soil would run out, so proteins and nucleic acids could not be made and life could not go on."
+      },
+      "rubricId": "cycling-and-its-loss"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "answerMode": "text",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:17.834Z",
+    "reviewedBy": "review-bar"
+  }
+}

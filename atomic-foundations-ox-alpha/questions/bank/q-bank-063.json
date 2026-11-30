@@ -1,0 +1,25 @@
+{
+  "id": "q-bank-063",
+  "type": "statement-judgment@1",
+  "difficulty": "hard",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ions-ionic-formulae",
+  "bloomLevel": "evaluate",
+  "stem": { "en": "Use these ions: $\\text{NH}_4^{+}$, $\\text{K}^{+}$, $\\text{Ca}^{2+}$, $\\text{Zn}^{2+}$, $\\text{OH}^{-}$, $\\text{NO}_3^{-}$, $\\text{O}^{2-}$ and $\\text{SO}_4^{2-}$. Iron is ferric. Is each formula written correctly?" },
+  "statements": [
+    { "id": "1", "text": { "en": "Ammonium sulfate is $(\\text{NH}_4)_2\\text{SO}_4$." }, "isTrue": true, "modelCorrection": null },
+    { "id": "2", "text": { "en": "Calcium hydroxide is $\\text{CaOH}_2$." }, "isTrue": false, "modelCorrection": { "en": "Two hydroxide ions need brackets: $\\text{Ca}(\\text{OH})_2$. $\\text{CaOH}_2$ would mean one oxygen and two hydrogens." } },
+    { "id": "3", "text": { "en": "Ferric nitrate is $\\text{Fe}(\\text{NO}_3)_3$." }, "isTrue": true, "modelCorrection": null },
+    { "id": "4", "text": { "en": "Zinc oxide is $\\text{Zn}_2\\text{O}_2$." }, "isTrue": false, "modelCorrection": { "en": "Divide both subscripts by the common factor 2. Zinc oxide is ZnO." } },
+    { "id": "5", "text": { "en": "Potassium sulfate is $\\text{K}_2\\text{SO}_4$." }, "isTrue": true, "modelCorrection": null }
+  ],
+  "explanation": { "en": "Check each formula in two ways: do the charges add up to zero, and is it written in the usual form? Ammonium sulfate has two $\\text{NH}_4^{+}$ for one $\\text{SO}_4^{2-}$, so the brackets are needed. $\\text{CaOH}_2$ has no brackets, so it shows one oxygen and two hydrogens, not two hydroxide ions. Ferric iron is $\\text{Fe}^{3+}$, so it needs three nitrate ions. $\\text{Zn}_2\\text{O}_2$ balances, but it is not the simplest ratio. Potassium sulfate has two $\\text{K}^{+}$ and one sulfate ion, which needs no brackets." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-063.json" } ] },
+  "hints": [
+    { "en": "First check that the charges in each formula add up to zero." },
+    { "en": "Then check two more things: brackets around two or more of the same group, and the simplest ratio." }
+  ],
+  "tags": ["criss-cross", "brackets", "common-factor", "formulae"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

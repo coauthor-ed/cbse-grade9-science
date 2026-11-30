@@ -1,0 +1,31 @@
+{
+  "id": "q-bank-081",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "covalent-bonds",
+  "bloomLevel": "apply",
+  "stem": { "en": "The name of each compound ends in one of these words. Sort the formulas by the end of the name." },
+  "categories": [
+    { "id": "mono", "label": { "en": "... monoxide" } },
+    { "id": "di", "label": { "en": "... dioxide" } },
+    { "id": "tri", "label": { "en": "... trioxide" } },
+    { "id": "penta", "label": { "en": "... pentoxide" } }
+  ],
+  "chips": [
+    { "id": "chip-no", "text": { "en": "NO" }, "correctCategoryId": "mono" },
+    { "id": "chip-n2o", "text": { "en": "N\u2082O" }, "correctCategoryId": "mono" },
+    { "id": "chip-so2", "text": { "en": "SO\u2082" }, "correctCategoryId": "di" },
+    { "id": "chip-no2", "text": { "en": "NO\u2082" }, "correctCategoryId": "di" },
+    { "id": "chip-so3", "text": { "en": "SO\u2083" }, "correctCategoryId": "tri" },
+    { "id": "chip-n2o3", "text": { "en": "N\u2082O\u2083" }, "correctCategoryId": "tri" },
+    { "id": "chip-p2o5", "text": { "en": "P\u2082O\u2085" }, "correctCategoryId": "penta" }
+  ],
+  "explanation": { "en": "Count only the oxygen atoms. One oxygen gives monoxide, 2 give dioxide, 3 give trioxide and 5 give pentoxide. The first element has its own prefix. NO is nitrogen monoxide, but N\u2082O is dinitrogen monoxide. In the same way, NO\u2082 is nitrogen dioxide, N\u2082O\u2083 is dinitrogen trioxide and P\u2082O\u2085 is diphosphorus pentoxide." },
+  "hints": [
+    { "en": "Look only at the number after O. A missing number means one atom." }
+  ],
+  "tags": ["naming", "prefixes", "covalent-compounds"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

@@ -10,7 +10,8 @@
   "options": [
     {
       "id": "a",
-      "text": "The displacement"
+      "text": "The displacement",
+      "misconception": "vt-slope-is-displacement"
     },
     {
       "id": "b",
@@ -18,7 +19,8 @@
     },
     {
       "id": "c",
-      "text": "The velocity"
+      "text": "The velocity",
+      "misconception": "vt-slope-is-velocity"
     }
   ],
   "correctOptionId": "b",
@@ -31,9 +33,40 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The slope and the area both come from the same line, so both tell how far the car goes."
+      },
+      "feedback": {
+        "en": "The slope and the area are two different things. The slope compares how much the line rises with the time it takes. Watch what the rise is measured in."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "On a position-time graph the slope gave the velocity, so it gives the velocity here too."
+      },
+      "feedback": {
+        "en": "On a position-time graph the rise is a change in position. Look at which axis the rise is read on here."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The rise is a change in velocity, so the slope says how much the velocity changes in each second."
+      },
+      "feedback": {
+        "en": "That is the idea to test. Watch the rise and the run on the second car's line."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-016",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "crystallization",
+  "bloomLevel": "understand",
+  "stem": { "en": "Copper sulfate crystals are filtered out. Why are they rinsed with a little cold water, not warm water?" },
+  "options": [
+    { "id": "a", "text": { "en": "Cold water makes them grow" }, "feedback": { "en": "The rinse is quick. It only washes off the liquid left on the surface." } },
+    { "id": "b", "text": { "en": "They dissolve less in cold water" } },
+    { "id": "c", "text": { "en": "Warm water boils them away" }, "feedback": { "en": "Warm water would dissolve some crystals. It would not turn them into vapour." } },
+    { "id": "d", "text": { "en": "Cold water is purer" }, "feedback": { "en": "Both are the same water. The difference is how much copper sulfate each can dissolve." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "The rinse washes away the solution left on the crystals. Cold water can dissolve less copper sulfate than warm water, so less of your crystals is lost in the rinse." },
+  "hints": [
+    { "en": "Does warm water dissolve more or less copper sulfate than cold water?" }
+  ],
+  "tags": ["crystallization", "procedure"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten (old item taught non-crystalline solids, not in the chapter)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

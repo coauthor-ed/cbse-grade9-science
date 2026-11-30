@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-031",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "chapterId": "iesc1-ch13",
+  "topicId": "atmosphere-layers-greenhouse",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Which pair shows the two main gases of air and their shares?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Oxygen 78%, nitrogen 21%"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The two gases are the right ones, but the shares are the wrong way round. Nitrogen is the larger share."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Nitrogen 78%, oxygen 21%"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Nitrogen is about 78 per cent and oxygen about 21 per cent of air."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Oxygen 78%, carbon dioxide 21%"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Carbon dioxide is only a tiny part of the air. Nitrogen is the second gas, and the largest."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Nitrogen 50%, oxygen 50%"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The two shares are far from equal. Nitrogen is about 78 per cent and oxygen about 21 per cent."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Air is mainly nitrogen, about 78 per cent, and oxygen, about 21 per cent. The rest is small amounts of argon, carbon dioxide, water vapour and other gases."
+  },
+  "hints": [
+    {
+      "en": "Nitrogen is the larger share. Oxygen comes second."
+    }
+  ],
+  "tags": [
+    "atmosphere",
+    "composition"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

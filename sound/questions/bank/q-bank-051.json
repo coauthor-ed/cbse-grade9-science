@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-051",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "ultrasound-infrasound-and-sonar",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "In Kaziranga, researchers record the very low calls that elephants use to communicate. In which frequency range are these infrasonic calls?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Below $20\\text{ Hz}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Infrasound is defined as sound waves with frequencies below $20\\text{ Hz}$. Elephants communicate using infrasound as low as $5\\text{ Hz}$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Between $20\\text{ Hz}$ and $20{,}000\\text{ Hz}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This range is the human audible spectrum, whereas elephant communication uses infrasound below $20\\text{ Hz}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Between $20{,}000\\text{ Hz}$ and $40{,}000\\text{ Hz}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Frequencies above $20{,}000\\text{ Hz}$ are ultrasonic, whereas elephant communication signals are infrasonic."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Above $50{,}000\\text{ Hz}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Frequencies above $50{,}000\\text{ Hz}$ are high-frequency ultrasound; elephant communication occurs at frequencies below $20\\text{ Hz}$."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Sound with frequencies below $20\\text{ Hz}$ is classified as infrasonic sound or infrasound. Elephants communicate using infrasound with frequencies as low as $5\\text{ Hz}$, which can travel long distances without being absorbed by tall grass. Frequencies between $20\\text{ Hz}$ and $20\\text{ kHz}$ form the human audible range, while frequencies above $20\\text{ kHz}$ are ultrasonic."
+  },
+  "hints": [
+    {
+      "en": "Recall the lower boundary of human hearing: what frequency marks the limit below which sounds are called infrasonic?"
+    }
+  ],
+  "tags": [
+    "infrasound",
+    "frequency-range",
+    "animal-communication"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: rhinoceros infrasound is not in the chapter; chapter names elephants"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

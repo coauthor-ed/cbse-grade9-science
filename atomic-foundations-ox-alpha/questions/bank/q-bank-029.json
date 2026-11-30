@@ -1,0 +1,41 @@
+{
+  "id": "q-bank-029",
+  "type": "semantic-descriptive@1",
+  "chapterId": "iesc1-ch8",
+  "difficulty": "medium",
+  "topicId": "gold-foil-nucleus",
+  "bloomLevel": "understand",
+  "prompt": { "en": "Before the gold foil experiment, Thomson's model was accepted. It predicted that almost every alpha particle would pass nearly straight through the foil. Explain this prediction in two points:\n1. Why the positive charge of a gold atom gives only a weak push.\n2. Why the electrons of the gold atoms cannot turn an alpha particle much." },
+  "rubric": [
+    {
+      "id": "spread",
+      "label": { "en": "Says the positive charge is spread evenly over the whole atom, so a passing particle never meets much of it in one place and the push stays weak" },
+      "level1": { "en": "In Thomson's model, where is the positive charge of the atom?" },
+      "clue": { "en": "The positive charge is spread thinly through the whole atom, like the red flesh of a watermelon." },
+      "level2Template": { "en": "The positive charge is ___ over the whole atom, so a particle never meets much of it in one place, and the push stays weak." },
+      "accepted": ["spread", "spread out", "spread evenly", "spread thinly"]
+    },
+    {
+      "id": "light-electrons",
+      "label": { "en": "Says an alpha particle is fast and thousands of times heavier than an electron, so the light electrons hardly turn it" },
+      "level1": { "en": "Compare the mass of an alpha particle with the mass of an electron." },
+      "clue": { "en": "A fast, heavy particle is hardly moved off its path by much lighter particles." },
+      "level2Template": { "en": "An alpha particle is fast and thousands of times ___ than an electron, so the electrons hardly turn it." },
+      "accepted": ["heavier", "more massive", "bigger in mass"]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "Point 1: The positive charge" }, "text": { "en": "The positive charge is ___ over the whole atom, so a particle never meets much of it in one place, and the push stays weak." }, "rubricId": "spread" },
+    { "eyebrow": { "en": "Point 2: The electrons" }, "text": { "en": "An alpha particle is fast and thousands of times ___ than an electron, so the electrons hardly turn it." }, "rubricId": "light-electrons" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "mode": "full-answer",
+  "explanation": { "en": "In Thomson's model the positive charge is spread evenly through the whole atom. A passing alpha particle never meets much of it in one place, so the push on it is weak. The electrons are negative, but each is very light. An alpha particle is fast and thousands of times heavier, so the electrons hardly turn it. With only weak pushes on every side, each particle should go nearly straight, bending a little at most." },
+  "hints": [
+    { "en": "Think about where Thomson put the positive charge." },
+    { "en": "Then compare how heavy an alpha particle is with how heavy an electron is." }
+  ],
+  "tags": ["thomson-model", "gold-foil", "prediction"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

@@ -3,7 +3,7 @@
 <!-- STEP -->
 ## A playground
 
-Three children stand on one platform. Three slides go down to the ground. The blue slide curls round, the red one goes straight down, and the purple one waves.
+Three children stand on one platform. Three slides go down to the ground. The <!-- CUE:focus.blue-slide -->blue slide curls round, the <!-- CUE:focus.red-slide -->red one goes straight down, and the <!-- CUE:focus.purple-slide -->purple one waves.
 
 <!-- STEP -->
 ## Think about these

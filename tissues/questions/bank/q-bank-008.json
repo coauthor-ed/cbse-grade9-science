@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-008",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "organs-and-organ-systems",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "The heart is an organ. What makes it an organ?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "One group of similar cells"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "One group of similar cells is a tissue. The heart has muscle tissue, nervous tissue and blood."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Many organs working together"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Many organs working together form an organ system. The heart is a single organ."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "More than one tissue in one part"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "One cell that does every job"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "One cell doing every job is how an amoeba lives. The heart is built from many cells."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "More than one type of tissue working together in one part of the body forms an organ. In the heart, muscle tissue, nervous tissue and blood work together to pump blood."
+  },
+  "hints": [
+    {
+      "en": "Count the types of tissue in the heart. An organ has more than one."
+    }
+  ],
+  "tags": [
+    "organ"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:18.892Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

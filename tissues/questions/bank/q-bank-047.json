@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-047",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "animal-tissues",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 45,
+  "stem": {
+    "en": "Blood has a liquid part and a part made of cells. What is the liquid part called?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Plasma"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Platelets"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Platelets are small cell pieces that help blood to clot. They are not the liquid."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Haemoglobin"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Haemoglobin is an iron-rich protein inside red blood cells. It gives blood its red colour."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Formed elements"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The formed elements are the red cells, white cells and platelets. They are the part made of cells."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Plasma is the liquid part of blood. The formed elements are the red blood cells, white blood cells and platelets."
+  },
+  "hints": [
+    {
+      "en": "One part is liquid and the other part is cells. Which name is the liquid?"
+    }
+  ],
+  "tags": [
+    "blood"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer D 2026-11-19: key a; source chapter lines 481-484, 490-502 (plasma, formed elements, haemoglobin, platelets); the word plasma-as-liquid is carried by lesson block blk-l07-n02"
+    ],
+    "reviewedAt": "2026-11-19T13:44:23.611Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -19,13 +19,19 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "The speed is constant, but the direction of the velocity keeps changing. A change in direction is a change in velocity."
+        "en": "Its speed is constant, that part is true. Is the speed the only thing that can change about the motion?"
+      },
+      "misconception": "steady-speed-no-acceleration",
+      "whatIf": {
+        "text": {
+          "en": "With no acceleration, the velocity of the rim point would never change. Which way would the point move next, and would it still go round the circle?"
+        }
       }
     },
     {
       "id": "b",
       "text": {
-        "en": "It is accelerating, because the direction of its velocity keeps changing."
+        "en": "It is accelerating, because its direction keeps changing."
       },
       "isCorrect": true,
       "feedback": {
@@ -39,8 +45,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "A change in speed is one kind of acceleration. A change in direction alone is another."
-      }
+        "en": "Speeding up or slowing down is one way to accelerate. Is it the only way the velocity of the rim point can change?"
+      },
+      "misconception": "steady-speed-no-acceleration"
     }
   ],
   "correctOptionId": "b",
@@ -59,9 +66,40 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "To accelerate is to speed up, so a point moving at a steady speed is not accelerating."
+      },
+      "feedback": {
+        "en": "Speeding up is one kind of acceleration. Acceleration is any change in velocity, and velocity has a direction as well as a size."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Velocity includes the direction of motion, and the rim point's direction is different at every point of the circle."
+      },
+      "feedback": {
+        "en": "Right. The speed stays the same, but the direction keeps changing, so the velocity keeps changing. A changing velocity is an acceleration."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The point comes back to where it started after every turn, so its motion does not change."
+      },
+      "feedback": {
+        "en": "Coming back to the start tells you about the displacement over a whole turn. At each moment on the way round, the point is moving in a new direction."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

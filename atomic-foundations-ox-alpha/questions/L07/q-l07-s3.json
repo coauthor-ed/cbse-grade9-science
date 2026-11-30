@@ -24,6 +24,37 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "wrongValues": [
+    {
+      "value": 64,
+      "tol": 0,
+      "feedback": {
+        "en": "64 comes from multiplying 2 × 4 = 8 first and then squaring it. The rule is 2n², so square n first and then multiply by 2."
+      }
+    },
+    {
+      "value": 8,
+      "tol": 0,
+      "feedback": {
+        "en": "8 is the limit for an outermost shell. This question says the N-shell is not the outermost one, so the 2n² rule applies instead."
+      }
+    },
+    {
+      "value": 16,
+      "tol": 0,
+      "feedback": {
+        "en": "16 is n² on its own, which is 4 × 4. The rule is 2n², so that 16 still has to be multiplied by 2."
+      }
+    },
+    {
+      "value": 18,
+      "tol": 0,
+      "feedback": {
+        "en": "18 is the limit of the M-shell, which has n = 3. The N-shell is the fourth shell, so put n = 4 into the rule."
+      }
+    }
+  ]
 }

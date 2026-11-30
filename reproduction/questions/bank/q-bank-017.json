@@ -1,0 +1,52 @@
+{
+  "id": "q-bank-017",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "meiosis-and-variation",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Meera reads that each root cell of a pea plant has 14 chromosomes, in 7 pairs. The plant makes male gametes in its pollen by meiosis. How many chromosomes does each male gamete carry?"
+  },
+  "expectedValue": 7,
+  "tolerance": 0,
+  "unit": "chromosomes",
+  "explanation": {
+    "en": "In meiosis, the chromosomes of each pair separate, so each gamete gets only one chromosome from each pair. The pea body cell has 7 pairs, so each male gamete has 7 chromosomes, half of 14."
+  },
+  "hints": [
+    {
+      "en": "A gamete gets one chromosome from each pair."
+    },
+    {
+      "en": "How many pairs are there?"
+    }
+  ],
+  "wrongValues": [
+    {
+      "value": 14,
+      "feedback": {
+        "en": "A gamete does not carry the full body number. Meiosis separates each pair."
+      }
+    },
+    {
+      "value": 3.5,
+      "feedback": {
+        "en": "You halved the number of pairs. A gamete gets one chromosome from each pair, so count the pairs."
+      }
+    }
+  ],
+  "tags": [
+    "chromosome-number",
+    "pea-plant",
+    "pollen"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: stem split into short sentences (lint long-sentence); diploid/haploid symbols dropped from learner text"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-025",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "meristems-and-growth",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Goats eat the tops of the grass in a field. After some days, the grass is tall again. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "New cells grow at the cut tip"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. The cut end stays flat and does not grow a new tip."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Cells in the leaves divide"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. Leaf cells have a job to do, such as making food. They do not make the blade longer."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Old cells stretch upward"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. Stretching adds no new cells. New cells are needed for regrowth."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Dividing cells near the base"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. A zone of dividing cells near the base is left after grazing. It pushes the blade up from below."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The tips of the grass are eaten, so the apical meristem is gone. Grass has an intercalary meristem at the base of an internode, just above a node. These dividing cells make new cells and push the blade up from below."
+  },
+  "hints": [
+    {
+      "en": "The tips are gone. Which meristem is left lower down?"
+    }
+  ],
+  "tags": [
+    "intercalary-meristem",
+    "regrowth"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:20.975Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

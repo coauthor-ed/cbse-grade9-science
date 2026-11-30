@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-001",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "sound-production-and-vibration",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "In a science lab in Pune, Aarav hangs a light table-tennis ball from a thread. He strikes a tuning fork on a rubber pad. Then he gently touches one prong to the ball. What happens to the ball, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It stays still, because a sounding fork does not move; only the sound moves."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The prongs do move, too fast to see. A sounding fork is a vibrating fork."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It is pushed away again and again, because the prong is moving to and fro."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is pushed away only once, by the force of the strike on the pad."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The strike is over before the prong touches the ball. The prong keeps vibrating, so it pushes the ball again and again."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It moves only after the fork has stopped making sound."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "When the fork stops making sound, it has stopped vibrating. Then there is nothing to push the ball."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A sounding tuning fork is vibrating. Its prongs move to and fro too fast to see. Each time the prong moves out, it pushes the light ball away. So the ball is pushed again and again. This shows that the fork is vibrating while it makes sound."
+  },
+  "hints": [
+    {
+      "en": "What are the prongs doing while the fork makes sound?"
+    },
+    {
+      "en": "A movement that is too fast to see can still push a light ball."
+    }
+  ],
+  "tags": [
+    "vibration",
+    "tuning-fork",
+    "sound-production"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: absurd distractors (electrical attraction, metal cannot pass into plastic) replaced with misconception distractors; stem shortened"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

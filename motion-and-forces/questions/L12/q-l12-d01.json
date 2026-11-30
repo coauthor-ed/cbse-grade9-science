@@ -1,0 +1,97 @@
+{
+  "id": "q-l12-d01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "second-law-of-motion",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A shopkeeper pushes two handcarts on a smooth floor, one after the other, each with a net force of 60 N. The empty handcart has a mass of 20 kg and gets an acceleration of $60 / 20 = 3$ m/s². The loaded handcart has a mass of 60 kg. What acceleration does the loaded handcart get, in m/s²?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "3 m/s²"
+      },
+      "isCorrect": false,
+      "misconception": "same-force-same-acceleration",
+      "feedback": {
+        "en": "The force is the same 60 N, but the loaded handcart has three times the mass. The same force does not give every mass the same acceleration."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "1 m/s²"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. 1 m/s²."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "9 m/s²"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This multiplies 3 m/s² by 3. But a larger mass gets a smaller acceleration from the same force: $a = F / m$."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The acceleration is set by the push alone, and the push is 60 N both times."
+      },
+      "feedback": {
+        "en": "The loaded cart in the lesson fell behind the plain one, with the same pull from the cup. The mass matters as well as the push."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The 60 N now has to speed up 60 kg, so $a = 60 / 60$."
+      },
+      "feedback": {
+        "en": "Right. Three times the mass with the same force gives a third of the acceleration: $3 / 3 = 1$ m/s²."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A heavier load presses harder on the wheels, so each push moves it more."
+      },
+      "feedback": {
+        "en": "Pressing harder on the wheels does not push the cart forward. Only the 60 N push does, and it has more mass to speed up."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "From $a = F / m$, the loaded handcart gets $60 / 60 = 1$ m/s². Three times the mass with the same force gives one third of the acceleration."
+  },
+  "hints": [
+    {
+      "en": "Use $a = F / m$ with the mass of the loaded handcart."
+    }
+  ],
+  "tags": [
+    "second-law-of-motion"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

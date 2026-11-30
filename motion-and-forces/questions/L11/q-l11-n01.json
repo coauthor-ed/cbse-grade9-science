@@ -20,6 +20,10 @@
       "isCorrect": false,
       "feedback": {
         "en": "A moving object with no net force does not stop. It keeps its velocity, so (ii) is possible too."
+      },
+      "misconception": "force-needed-to-keep-moving",
+      "probe": {
+        "en": "Remember the ball rolling on the floor with no friction at the start of the lesson. No net force acted on it. What did it do?"
       }
     },
     {
@@ -29,7 +33,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Right. With no net force, the velocity does not change: it stays zero, or it stays constant."
+        "en": "Right. Both (i) and (ii) are possible."
       }
     },
     {
@@ -56,11 +60,42 @@
     "first-law-of-motion"
   ],
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "No net force means zero acceleration, so the velocity cannot change."
+      },
+      "feedback": {
+        "en": "Right. A velocity that cannot change stays zero, or stays at the same constant value."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "With no net force, nothing keeps a moving object going, so it must come to rest."
+      },
+      "feedback": {
+        "en": "The ball on the floor with no friction kept going with no net force on it. A net force is needed to stop a moving object, not to keep it moving."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "With no net force, nothing controls the motion, so any kind of motion can happen."
+      },
+      "feedback": {
+        "en": "With no net force the velocity cannot change at all. A constant acceleration changes the velocity every second, and that needs a net force."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

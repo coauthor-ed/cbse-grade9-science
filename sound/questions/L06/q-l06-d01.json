@@ -1,0 +1,101 @@
+{
+  "id": "q-l06-d01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "_comment": "P-144 check inside the refute detour L06-d-too-soon (misconception every-reflection-is-echo).",
+  "stem": {
+    "en": "You clap once in an open place, facing three tall walls: one 2 m away, one 10 m away and one 25 m away. Sound travels at 340 m/s. Which wall's reflection can you hear as an echo?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "All three, because every wall reflects the clap."
+      },
+      "isCorrect": false,
+      "misconception": "every-reflection-is-echo",
+      "feedback": {
+        "en": "Each wall does reflect the clap. Work out how long after the clap each reflection is back, out and back, and compare it with 0.1 s."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Only the 2 m wall, because the nearest reflection is the loudest."
+      },
+      "isCorrect": false,
+      "misconception": "louder-reflection-is-the-echo",
+      "feedback": {
+        "en": "The 2 m wall's reflection is back after $4 \\div 340 \\approx 0.01$ s. Is that long enough to hear it apart from the clap?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only the 25 m wall, because it is the only one far enough away."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Only the 25 m wall's reflection is heard as an echo."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "None, because a wall is too small to give an echo."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Size is not the test. Work out the time out and back for the 25 m wall and compare it with 0.1 s."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Out and back, the sound travels twice the distance to each wall. 2 m wall: $4 \\div 340 \\approx 0.01$ s. 10 m wall: $20 \\div 340 \\approx 0.06$ s. 25 m wall: $50 \\div 340 \\approx 0.15$ s. Only the 25 m wall's reflection is back 0.1 s or more after the clap, so only it is heard as an echo. The other two merge with the clap."
+  },
+  "hints": [
+    {
+      "en": "How far does the sound travel to each wall and back?"
+    },
+    {
+      "en": "Time = distance / speed. Compare each time with 0.1 s."
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The farthest wall reflects the clap more strongly than the near ones."
+      },
+      "feedback": {
+        "en": "All three walls reflect well. The difference is the time: the far wall's reflection comes back later."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Its reflection travels 25 m out and 25 m back, so it is back about $50 \\div 340 \\approx 0.15$ s after the clap, more than 0.1 s; the other two are back sooner than 0.1 s."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Only a wall more than 34 m away can give an echo."
+      },
+      "feedback": {
+        "en": "34 m is the out-and-back distance for 0.1 s. The wall itself needs to be only half of that, 17 m, away."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "tags": [
+    "echo",
+    "detour"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": []
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "q-l06-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Part of the air sinking near 30 degrees does not return to the equator. What happens to it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It stays on the ground at 30 degrees and does not move any further."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Air keeps moving: part of it flows on along the surface."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It rises back straight up over 30 degrees, into the same place it came from."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Pressure is high at 30 degrees because air sinks there, not because it rises."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It climbs high above the poles, and stays there above the cold polar air."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Air sinks at the poles. The very cold air there is dense."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It moves along the surface towards the pole and rises near 60 degrees."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. It meets cold air from the polar regions, and this forms the sub-polar low."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A part of the sinking air moves towards the poles along the surface. Around 60 degrees north and south it meets cold polar air and rises again, which forms the sub-polar low pressure belts."
+  },
+  "hints": [
+    {
+      "en": "Follow the air along the ground, away from the equator."
+    }
+  ],
+  "tags": [
+    "sub-polar-low",
+    "circulation",
+    "pressure-belts"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:55.057Z",
+    "reviewedBy": "review-bar"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Part of the sinking air moves on along the ground towards the pole. Near 60 degrees it meets cold polar air and rises, so pressure is low there."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Air that sinks at 30 degrees must go back up at 30 degrees, so it rises again over the same place."
+      },
+      "feedback": {
+        "en": "Air that sinks makes high pressure at 30 degrees. It then flows away along the surface, and it rises where it meets cold polar air, near 60 degrees."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The cold polar air is light, so the air from 30 degrees goes up over the poles."
+      },
+      "feedback": {
+        "en": "Polar air is very cold, so it is dense and it sinks at the poles. The air from 30 degrees rises earlier, near 60 degrees."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

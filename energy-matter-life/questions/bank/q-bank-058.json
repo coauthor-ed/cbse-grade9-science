@@ -1,0 +1,97 @@
+{
+  "id": "q-bank-058",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "chapterId": "iesc1-ch13",
+  "topicId": "water-carbon-cycles",
+  "estimatedTimeSec": 60,
+  "template": {
+    "en": "In the fast carbon cycle, plants use sunlight to turn $\\text{CO}_2$ from the air into {a}. This process is called {b}."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "glucose"
+      ],
+      "options": [
+        {
+          "value": "coal",
+          "label": {
+            "en": "coal"
+          }
+        },
+        {
+          "value": "glucose",
+          "label": {
+            "en": "glucose"
+          }
+        },
+        {
+          "value": "oil",
+          "label": {
+            "en": "oil"
+          }
+        },
+        {
+          "value": "carbonate rock",
+          "label": {
+            "en": "carbonate rock"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "photosynthesis"
+      ],
+      "options": [
+        {
+          "value": "respiration",
+          "label": {
+            "en": "respiration"
+          }
+        },
+        {
+          "value": "decomposition",
+          "label": {
+            "en": "decomposition"
+          }
+        },
+        {
+          "value": "absorption",
+          "label": {
+            "en": "absorption"
+          }
+        },
+        {
+          "value": "photosynthesis",
+          "label": {
+            "en": "photosynthesis"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "In the fast cycle, which takes days to years, plants use sunlight to turn $\\text{CO}_2$ into glucose by photosynthesis. Coal and oil belong to the slow cycle, which takes millions of years."
+  },
+  "hints": [
+    {
+      "en": "The fast cycle is the one that takes days to years."
+    }
+  ],
+  "tags": [
+    "carbon-cycle",
+    "fast-cycle",
+    "photosynthesis"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

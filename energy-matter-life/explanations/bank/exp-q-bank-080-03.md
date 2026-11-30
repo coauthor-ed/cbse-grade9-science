@@ -1,0 +1,1 @@
+**Step 3 - Transpiration and soil.** Transpiration is the release of water vapour by plants. With no plants it falls, and this can lead to less local rainfall. Without tree roots to hold the soil together, soil erosion increases. The only option with less oxygen, more CO$_2$, less transpiration and more soil loss is the one with those four changes together.

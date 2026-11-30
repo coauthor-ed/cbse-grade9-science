@@ -1,0 +1,91 @@
+{
+  "id": "q-bank-049",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "topicId": "ocean-currents-gulf-stream",
+  "chapterId": "iesc1-ch13",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Seen from above, which way does a gyre turn in the Northern Hemisphere?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Counter clockwise"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Counter clockwise is the turn in the Southern Hemisphere."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Clockwise"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Gyres turn clockwise in the Northern Hemisphere."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Straight from equator to pole"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The rotation of the Earth deflects moving water, so it follows a circular path and not a straight line."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The rotation of the Earth deflects moving water masses and forms large circular patterns called gyres. They turn clockwise in the Northern Hemisphere and counter clockwise in the Southern Hemisphere."
+  },
+  "hints": [
+    {
+      "en": "The two hemispheres turn in opposite ways."
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The rotation of the Earth deflects the moving water, so its path bends into a circle."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Warm water always goes straight to the pole, so it has to come back round in a loop."
+      },
+      "feedback": {
+        "en": "The water is bent by the rotation of the Earth all the time. It does not go straight first and then loop back."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The continents make the water turn the same way in both hemispheres."
+      },
+      "feedback": {
+        "en": "Continents only block and redirect currents. The turning direction is opposite in the two hemispheres."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "tags": [
+    "gyres",
+    "deflection",
+    "earth-rotation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

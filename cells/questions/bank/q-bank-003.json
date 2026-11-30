@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-003",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch2",
+  "topicId": "cell-and-organisation",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Think about breathing. Put these in order, from the smallest to the largest."
+  },
+  "items": [
+    {
+      "id": "system",
+      "text": {
+        "en": "The respiratory system"
+      }
+    },
+    {
+      "id": "cell",
+      "text": {
+        "en": "A single cell"
+      }
+    },
+    {
+      "id": "organ",
+      "text": {
+        "en": "The trachea"
+      }
+    },
+    {
+      "id": "tissue",
+      "text": {
+        "en": "A group of similar cells that work together"
+      }
+    }
+  ],
+  "correctOrder": [
+    "cell",
+    "tissue",
+    "organ",
+    "system"
+  ],
+  "explanation": {
+    "en": "Similar cells working together form a tissue. Different tissues form an organ. Several organs working together form an organ system."
+  },
+  "hints": [
+    {
+      "en": "Start with the basic unit of life."
+    }
+  ],
+  "tags": [
+    "levels-of-organisation"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:23.134Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

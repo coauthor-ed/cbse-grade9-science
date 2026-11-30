@@ -1,0 +1,68 @@
+{
+  "id": "q-bank-072",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "meiosis-and-variation",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Each male gamete of Plant P has 6 chromosomes. Each root cell of Plant Q has 18 chromosomes. In meiosis, each gamete gets one chromosome from each pair, chosen by chance. Count only the ways the pairs can sort. How many times as many kinds of gametes can Plant Q make as Plant P?"
+  },
+  "expectedValue": 8,
+  "tolerance": 0,
+  "explanation": {
+    "en": "A gamete has one chromosome from each pair, so Plant P's gamete with 6 chromosomes means P has 6 pairs. A root cell has the full set, so Plant Q's 18 chromosomes make 9 pairs. Each pair doubles the number of kinds. P makes 2 multiplied by itself 6 times, which is 64 kinds. Q makes 2 multiplied by itself 9 times, which is 512 kinds. 512 divided by 64 is 8. Each of Q's 3 extra pairs doubles the count: 2 x 2 x 2 = 8."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-072.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "First find how many pairs each plant has. A gamete and a root cell give you this in different ways."
+    },
+    {
+      "en": "Each pair doubles the number of kinds of gametes."
+    },
+    {
+      "en": "How many more pairs does Plant Q have? Each extra pair doubles the count once."
+    }
+  ],
+  "wrongValues": [
+    {
+      "value": 3,
+      "feedback": {
+        "en": "You took the difference in pairs. Each extra pair doubles the kinds of gametes, so use a power of 2."
+      }
+    },
+    {
+      "value": 1.5,
+      "feedback": {
+        "en": "You divided the pairs of Q by the pairs of P. Each extra pair doubles the kinds of gametes."
+      }
+    },
+    {
+      "value": 4096,
+      "feedback": {
+        "en": "You used the root cell number as if it were the gamete number. Count pairs first."
+      }
+    }
+  ],
+  "tags": [
+    "chromosome-pairs",
+    "gamete-combinations",
+    "variation"
+  ],
+  "estimatedTimeSec": 150,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 olympiad tier 2026-11-19: new item; pairs from a gamete vs from a body cell, then doubling per pair (slips: 3 from 18/6, 4096 from 18-6 pairs)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-087",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "second-law-and-weight",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A box has a weight of 98 N on Earth. On a planet, g is half its value on Earth. What is the weight of the same box on that planet?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "196 N"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That doubles the weight. A smaller g gives a smaller weight."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "98 N"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The weight is mg. When g changes, the weight changes too."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "49 N"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The weight is mg, so it halves when g halves."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "4.9 N"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That divides by 20. Only g halves, so the weight halves."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The weight is W = mg. The mass m is the same box. When g is half, W is half of 98 N, which is 49 N."
+  },
+  "hints": [
+    {
+      "en": "Use W = mg. The same box is used, so m does not change."
+    }
+  ],
+  "tags": [
+    "weight",
+    "gravitational-force"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:16.420Z"
+  }
+}

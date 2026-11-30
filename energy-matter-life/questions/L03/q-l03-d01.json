@@ -1,0 +1,100 @@
+{
+  "id": "q-l03-d01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A tray of ice and a tray of crushed rock sit under the same lamp for one hour. Which tray takes in more of the light as heat?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The crushed rock, because it reflects less and absorbs more"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Rock has a lower albedo than ice, so it absorbs a larger share of the same light."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The ice, because a high albedo means more light is taken in"
+      },
+      "isCorrect": false,
+      "misconception": "high-albedo-absorbs-more",
+      "feedback": {
+        "en": "A high albedo means more is reflected. Ice reflects 0.50 to 0.70 of the light, so it absorbs only 0.30 to 0.50."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both warm the same, because the lamp is the same"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The lamp is the same, but each surface absorbs a different share of its light."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The ice, because more light falls on it"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The same light falls on both trays. Albedo does not change what arrives."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Rock reflects 0.25 to 0.30 and absorbs about 0.70, while ice absorbs only 0.30 to 0.50."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Ice has the higher albedo, so it takes in more light."
+      },
+      "feedback": {
+        "en": "A higher albedo means more light is reflected, so less is absorbed."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Ice is colder at the start, so it cannot warm."
+      },
+      "feedback": {
+        "en": "Ice can warm. What counts here is the share of light each surface absorbs."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The fraction absorbed is 1 minus the albedo. Ice absorbs 0.30 to 0.50 and crushed rock absorbs 0.70 to 0.75 of the same light, so the rock warms more."
+  },
+  "hints": [
+    {
+      "en": "Work out 1 minus the albedo for each surface."
+    }
+  ],
+  "tags": [
+    "albedo",
+    "ice",
+    "crushed-rock",
+    "detour"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

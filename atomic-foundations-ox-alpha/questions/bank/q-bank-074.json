@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-074",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-conduction",
+  "bloomLevel": "understand",
+  "stem": { "en": "A grain of salt dissolves in a glass of water. Is each statement true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "The oxygen end of a water molecule turns towards a Na\u207a ion." }, "isTrue": true, "modelCorrection": null },
+    { "id": "2", "text": { "en": "The water makes new ions out of the salt." }, "isTrue": false, "modelCorrection": { "en": "The ions were already in the dry crystal. Water only sets them free." } },
+    { "id": "3", "text": { "en": "Ions on the surface of the crystal are pulled away first." }, "isTrue": true, "modelCorrection": null },
+    { "id": "4", "text": { "en": "A single water molecule holds an ion very strongly." }, "isTrue": false, "modelCorrection": { "en": "One water molecule attracts an ion only weakly. Many of them surround the ion together." } },
+    { "id": "5", "text": { "en": "Each freed ion moves about with water molecules around it." }, "isTrue": true, "modelCorrection": null }
+  ],
+  "explanation": { "en": "The oxygen end of a water molecule is slightly negative, so it turns towards Na\u207a. One water molecule pulls only weakly, but many work together. Surface ions have fewer neighbours holding them, so they leave first. Each freed ion moves with water molecules around it. The water did not make these ions. They were in the crystal all along." },
+  "hints": [
+    { "en": "Which end of a water molecule is slightly negative? Were the ions there before the water came?" }
+  ],
+  "tags": ["dissolving", "ions", "water"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

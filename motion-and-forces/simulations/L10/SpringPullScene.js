@@ -27,7 +27,7 @@ export class SpringPullScene extends CoinStackScene {
   static MODE = 'pull';
   static BEAT_STEP_MAP = [[{ idx: 0, dwellMs: null }], [{ idx: 1, dwellMs: null }]];
   static BEAT_MAPS = { [Number.MAX_SAFE_INTEGER]: [[{ idx: SETUP, dwellMs: null }]] };
-  static ARIA_LABEL = 'A wooden block is pulled with a spring balance lying flat on a table. You pull with slowly increasing force: the pointer climbs, and friction at the bottom of the block grows just as much, so the block stays still. When the block just starts to move, it then slides at a steady velocity: the pull and friction are equal and the net force is zero, so the reading is about equal to the force of friction. On three surfaces, wood, laminate and marble, the reading is largest on wood and smallest on marble, the surface where the coin stack went farthest.';
+  static ARIA_LABEL = 'A wooden block is pulled with a spring balance lying flat on a table; the pointer shows the pull in newtons. The pull grows slowly until the block just starts to move. This is done on three surfaces: wood, laminate and marble.';
 
   isSetup() { return this.hostRole === 'setup' || this.cur === SETUP || this.cur === Number.MAX_SAFE_INTEGER; }
   busy() { return this.isSetup() ? this.age < 0.5 : this.age < (this.cur === 0 ? 4.9 : 2.8); }

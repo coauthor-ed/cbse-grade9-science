@@ -1,0 +1,26 @@
+{
+  "id": "blk-l03-d01",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "average-speed-and-velocity",
+  "board": "CBSE",
+  "markdown": {
+    "en": "# Suppose the two averages were always equal\n\n<!-- STEP id=\"swim\" -->\nLet us test your idea with Sarang's swim. He swims two lengths of the 25 m pool, $25 + 25 = 50$ m, in 50 s. His average speed is $50 \\div 50 = 1$ m/s.\n\nIf the two averages were always equal, his average velocity would be 1 m/s too. But he ends at the wall he started from, so his displacement is 0 m, and his average velocity is $0 \\div 50 = 0$ m/s.\n\n**Average speed uses the distance travelled, 50 m. Average velocity uses the displacement, 0 m. Here the two lengths are different, so the two averages are different.**\n"
+  },
+  "simulation": {
+    "src": "simulations/L03/PoolLapScene.js",
+    "position": "right",
+    "world": "book"
+  },
+  "mediaStep": 0,
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

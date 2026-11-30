@@ -19,14 +19,24 @@
       "text": {
         "en": "0, because electrons are the only charged particles in the atom."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "If the sphere had no charge, the atom would be left with the charge of its 6 electrons, which is -6. An atom is neutral, so the sphere must carry +6 to cancel it."
+      },
+      "probe": {
+        "en": "Add up the charge of the 6 electrons first. If the sphere had no charge, what would the total charge of the whole atom be?"
+      },
+      "misconception": "atom-has-only-negative-charge"
     },
     {
       "id": "c",
       "text": {
         "en": "+1, because the atom has only one positive sphere."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "The number of spheres does not set the charge. One sphere can carry any amount of positive charge, and here it must carry +6 to cancel the six electrons."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -46,6 +56,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The six electrons carry -6 in all, and the atom is neutral, so the sphere must carry +6 to make the total zero."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "An atom needs more positive charge than negative charge, or the electrons would escape."
+      },
+      "feedback": {
+        "en": "An atom has equal positive and negative charge, so it is neutral. If the positive charge were larger, the atom would be positive overall, not neutral."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Each electron needs its own +1 charge placed beside it, so the sphere is divided into 6 parts."
+      },
+      "feedback": {
+        "en": "The total is what matters, not a part for each electron. The charges add up to zero because +6 equals the six -1 charges together, wherever the charge sits in the sphere."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

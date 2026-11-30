@@ -17,9 +17,12 @@ const BAND = 'M535 140L612 158C690 225 735 300 745 355L660 490L430 498L345 368C3
 const INSIDE = 'M535 165C600 200 690 270 722 358L650 472L440 482L368 368C410 290 470 215 535 165Z';
 const PORTS = [[612, 158], [745, 355], [660, 490], [430, 498], [345, 368], [428, 198]];
 const PORE = [660, 490], OUT = [806, 650], NL = [508, 345];
+// the lit region of the painted nucleus, one id per beat (narration.md 8c): the mask shows this part at full strength
+const ZONE = ['membrane', 'nucleolus', 'subunits', 'chromatin'];
 
 export class NucleusTour extends SvgScene {
   static BEAT_STEP_MAP = [one(0), one(1), one(2), one(3)];
+  static BEAT_MAPS = { 1: [one(2)] }; // 1-step detour blk-l06-d1: the Send subunits beat only
   static WIDTH = 680; static HEIGHT = 500; static PORTRAIT_WIDTH = 322; static PORTRAIT_HEIGHT = 470;
   static ARIA_LABEL = 'A painted nucleus cut open, showing a double nuclear membrane with pores, a dense round nucleolus, thin threads of chromatin, and endoplasmic reticulum wrapped around it.';
   static CONTROLS = [];
@@ -76,7 +79,7 @@ export class NucleusTour extends SvgScene {
     ][step];
     g += `<g transform="translate(${n1(M.ox)} ${n1(M.oy)}) scale(${n1(M.s * 1000) / 1000})"><image href="${SRC}" width="1024" height="768" opacity=".46"/>`
       + `<mask id="nt-m" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="768"><rect width="1024" height="768" style="fill:black"/>${lit}</mask>`
-      + `<g mask="url(#nt-m)"><image href="${SRC}" width="1024" height="768"/></g></g>`;
+      + `<g mask="url(#nt-m)"${ZONE[step] ? ` data-narr="${ZONE[step]}"` : ''}><image href="${SRC}" width="1024" height="768"/></g></g>`;
     g += '<g data-anim="w"></g>';
     const X = M.x, Y = M.y;
     if (step === 0) {

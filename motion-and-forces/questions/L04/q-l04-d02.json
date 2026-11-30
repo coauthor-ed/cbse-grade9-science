@@ -1,0 +1,99 @@
+{
+  "id": "q-l04-d02",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "board": "CBSE",
+  "topicId": "acceleration",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "An aeroplane flies straight and level at a steady 900 km/h for 10 minutes. What is its acceleration during those 10 minutes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Very large, because 900 km/h is very fast"
+      },
+      "isCorrect": false,
+      "misconception": "fast-means-accelerating",
+      "feedback": {
+        "en": "900 km/h is a large velocity. But it does not change: $900 - 900 = 0$ km/h in 10 minutes, so the acceleration is zero."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "900 km/h in every minute"
+      },
+      "isCorrect": false,
+      "misconception": "fast-means-accelerating",
+      "feedback": {
+        "en": "If 900 km/h were added every minute, the plane would be at $900 + 900 = 1800$ km/h after 1 minute. Its reading stays 900 km/h, so nothing is added and the acceleration is zero."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Zero"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Its velocity stays 900 km/h, so the change is $900 - 900 = 0$ and the acceleration is 0."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A plane at 900 km/h covers a huge distance each minute, so it must be accelerating."
+      },
+      "feedback": {
+        "en": "A huge distance each minute is a large velocity. Acceleration asks whether that velocity changes, and here it stays 900 km/h."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Its velocity stays the same, so the change in velocity is zero."
+      },
+      "feedback": {
+        "en": "Right. $900 - 900 = 0$ km/h in 10 minutes, so the acceleration is 0."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Its speed is added to itself every minute it flies."
+      },
+      "feedback": {
+        "en": "Then the reading would rise: 900, 1800, 2700 km/h. It stays at 900 km/h, so the acceleration is 0."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Acceleration = change in velocity / time. The velocity stays 900 km/h in the same direction, so the change is 0 and the acceleration is 0."
+  },
+  "hints": [
+    {
+      "en": "Does the plane's velocity change during the 10 minutes?"
+    }
+  ],
+  "tags": [
+    "acceleration",
+    "steady-speed"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-026",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "meristems-and-growth",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 90,
+  "shuffle": true,
+  "statements": [
+    {
+      "id": "count-rings",
+      "text": {
+        "en": "Counting the annual rings on a cut trunk helps estimate the age of the tree."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "wide-ring-poor",
+      "text": {
+        "en": "A wide ring shows a year with poor conditions for growth."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "A wide ring shows a year with good conditions for growth. A narrow ring shows a year with poor conditions."
+      }
+    },
+    {
+      "id": "ring-both-sides",
+      "text": {
+        "en": "The ring of dividing cells makes new cells towards the inside and the outside."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "dicot-girth",
+      "text": {
+        "en": "The stems of dicot plants such as neem and teak grow thicker with time."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "A ring of dividing cells, the lateral meristem, adds new cells on both sides, so the stem grows wider. Each year makes one annual ring. A wide ring means a good year for growth, and a narrow ring means a poor year."
+  },
+  "hints": [
+    {
+      "en": "A tree grows more in a good year. What would its ring look like?"
+    }
+  ],
+  "tags": [
+    "lateral-meristem",
+    "annual-rings"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:21.091Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

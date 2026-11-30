@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-065",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-crystal",
+  "bloomLevel": "remember",
+  "stem": { "en": "Pick one chloride ion deep inside a salt crystal. How many sodium ions are its nearest neighbours?" },
+  "options": [
+    { "id": "a", "text": { "en": "6, all at the same distance" } },
+    { "id": "b", "text": { "en": "1, its own partner" }, "feedback": { "en": "There are no separate pairs. No one neighbour is closer than the others." } },
+    { "id": "c", "text": { "en": "2, one on each side" }, "feedback": { "en": "The crystal is a 3-D pattern. Count above, below, in front and behind too." } },
+    { "id": "d", "text": { "en": "4, in one flat sheet" }, "feedback": { "en": "The crystal is not flat. Add the ions above and below." } }
+  ],
+  "correctOptionId": "a",
+  "explanation": { "en": "In the salt crystal, each chloride ion has six sodium ions around it. They sit above, below, left, right, in front and behind. All six are at the same distance, so none of them is its partner. Each sodium ion has six chloride ions around it in the same way." },
+  "hints": [
+    { "en": "Think in three directions: up and down, left and right, front and back." }
+  ],
+  "tags": ["crystal", "lattice", "neighbours"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-050",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "animal-tissues",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "smooth-gut",
+      "text": {
+        "en": "Smooth muscle moves food slowly along the intestine."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "skeletal-fibre",
+      "text": {
+        "en": "Skeletal muscle fibres have one nucleus and show no bands."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Skeletal muscle fibres have many nuclei and show light and dark bands."
+      }
+    },
+    {
+      "id": "cardiac-heart",
+      "text": {
+        "en": "Cardiac muscle is found only in the heart."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "skeletal-voluntary",
+      "text": {
+        "en": "Skeletal muscles are attached to the skeleton and make voluntary movements."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Smooth muscle moves food slowly along the intestine. Skeletal muscle is attached to the skeleton, makes voluntary movements, and its fibres have many nuclei and show bands. Cardiac muscle is found only in the heart."
+  },
+  "hints": [
+    {
+      "en": "Ask which muscle is found where, and what its fibres look like."
+    }
+  ],
+  "tags": [
+    "muscle types"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer D 2026-11-19: false statement is the 2nd; source chapter lines 545-564"
+    ],
+    "reviewedAt": "2026-11-19T13:44:23.975Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

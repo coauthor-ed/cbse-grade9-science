@@ -30,9 +30,19 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "wrongValues": [
+    {
+      "value": 25,
+      "tol": 0.1,
+      "feedback": {
+        "en": "25 m is $5 \\times 5$, the area of the whole rectangle under 5 m/s. The car starts from rest, so the area under its line is a triangle, half of that rectangle."
+      }
+    }
+  ]
 }

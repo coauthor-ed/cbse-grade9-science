@@ -32,7 +32,12 @@ export class NetForceBlockScene extends SimScene {
   static BEAT_STEP_MAP = [[{ idx: 0, dwellMs: null }], [{ idx: 1, dwellMs: null }]];
   /** The predict mount (beat and count Number.MAX_SAFE_INTEGER) gets its own stage, SETUP. */
   static BEAT_MAPS = { [Number.MAX_SAFE_INTEGER]: [[{ idx: SETUP, dwellMs: null }]] };
-  static ARIA_LABEL = 'Forces on a wooden block on a table. Three cases: 10 N and 6 N both to the right give a net force of 16 N to the right; 10 N to the right and 6 N to the left give 4 N to the right; 6 N to the right and 10 N to the left give 4 N to the left. Each block slides a little in the direction of its net force. Then a bicycle handlebar seen from above: equal and opposite forces on its two ends turn it about its centre, though the net force is zero.';
+  /** P-144: the setup aria names the two forces only, never their net (asked on the predict). */
+  static ariaFor(setup = false) {
+    return setup ? 'A wooden block lies on a table. Two forces act on it along the table: 10 N to the right on its right face and 6 N to the left on its left face. The arrows are drawn to scale. The block is still.'
+      : 'Forces on a wooden block on a table. Three cases: 10 N and 6 N both to the right give a net force of 16 N to the right; 10 N to the right and 6 N to the left give 4 N to the right; 6 N to the right and 10 N to the left give 4 N to the left. Each block slides a little in the direction of its net force. Then a bicycle handlebar seen from above: equal and opposite forces on its two ends turn it about its centre, though the net force is zero.';
+  }
+  static ARIA_LABEL = NetForceBlockScene.ariaFor(true);
 
   constructor(container, config) { super(container, config); this.cur = 0; }
   enter(stage) { this.cur = stage; }
@@ -40,7 +45,18 @@ export class NetForceBlockScene extends SimScene {
   get key() { return this.isSetup() ? -1 : this.cur >= 1 ? 1 : 0; }
   busy() { const k = this.key; return k === -1 ? this.age < 0.9 : k === 0 ? this.age < T0 + 2 * STEP + GROW + SLIDE + 0.3 : this.age < 3.6; }
 
+  /** The canvas names what this stage shows (no pixels change). */
+  syncAria() {
+    const cv = this._canvas;
+    if (!cv) return;
+    const txt = this.constructor.ariaFor(this.isSetup());
+    if (cv.getAttribute('aria-label') === txt) return;
+    cv.setAttribute('role', 'img');
+    cv.setAttribute('aria-label', txt);
+  }
+
   draw(ctx, c) {
+    this.syncAria();
     drawBackdrop(ctx, c, 'dots');
     const k = this.key;
     if (k === -1) return this.setupBlock(ctx, c);

@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-013",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "topicId": "two-to-five-kingdoms",
+  "bloomLevel": "understand",
+  "assertion": {
+    "en": "A white fungus growing on damp bread is not a plant, although it stays in one place."
+  },
+  "reason": {
+    "en": "The fungus makes no food. It absorbs nutrients from the bread around it."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": { "en": "Both are true, and the Reason is the reason. A plant makes its own food, so a fungus that absorbs food cannot be a plant." },
+    "c": { "en": "The Reason is true. The fungus has no green parts and makes no food. It absorbs nutrients from the bread." },
+    "d": { "en": "The Assertion is true. A fungus is not a plant, even though it does not move." }
+  },
+  "explanation": {
+    "en": "A plant makes its own food by photosynthesis. The fungus on the bread makes no food and absorbs nutrients from around it. So the way it feeds explains why it is not a plant, even though it stays in one place like a plant."
+  },
+  "hints": [
+    { "en": "How does a plant get its food? How does the fungus get its food?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["fungi", "nutrition"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

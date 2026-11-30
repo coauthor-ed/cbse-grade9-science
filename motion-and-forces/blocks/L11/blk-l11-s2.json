@@ -18,7 +18,8 @@
     },
     {
       "id": "c",
-      "text": "It stops at once."
+      "text": "It stops at once.",
+      "misconception": "force-needed-to-keep-moving"
     }
   ],
   "correctOptionId": "b",
@@ -29,11 +30,42 @@
     "role": "setup"
   },
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Pedalling is what keeps a bicycle going, so it cannot move once the pedalling stops."
+      },
+      "feedback": {
+        "en": "A moving bicycle does not need a push to keep it moving. Its motion changes only when a net force acts on it."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "With nothing pushing it now, no force acts on the bicycle along the road."
+      },
+      "feedback": {
+        "en": "Friction from the road and the air still acts along the road, against the motion of the bicycle."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Friction from the road and the air still acts against the motion, and nothing balances it now."
+      },
+      "feedback": {
+        "en": "Right. An unbalanced force against the motion lowers the speed bit by bit, until the bicycle is at rest."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

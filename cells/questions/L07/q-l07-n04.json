@@ -46,18 +46,19 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Yes. Leucoplasts are colourless, so they give the petal no colour."
+        "en": "Yes, that is right."
       }
     },
     {
       "id": "d",
       "text": {
-        "en": "Chlorophyll in the petal, which reflects all the white light that falls on it."
+        "en": "Chloroplasts that have faded, since every plastid is a chloroplast."
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Chlorophyll is green. A white petal does not get its colour from it."
-      }
+        "en": "A plastid need not be a chloroplast. Some never hold any pigment."
+      },
+      "misconception": "cells-plastids-all-green"
     }
   ],
   "correctOptionId": "c",
@@ -68,5 +69,32 @@
     {
       "en": "Which plastids have no pigment?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Leucoplast is the name of a white pigment found in petals."
+      },
+      "feedback": {
+        "en": "A leucoplast is a plastid, not a pigment. It is colourless."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Leucoplasts hold no pigment, so they add no colour to the petal."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Every plastid is a chloroplast, and in a white petal they have lost their green."
+      },
+      "feedback": {
+        "en": "Chromoplasts and leucoplasts are plastids too, and they are not chloroplasts."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

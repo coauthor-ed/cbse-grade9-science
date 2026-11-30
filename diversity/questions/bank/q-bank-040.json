@@ -1,0 +1,31 @@
+{
+  "id": "q-bank-040",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "simple-animals",
+  "bloomLevel": "understand",
+  "stem": { "en": "Sort each feature into the phylum it belongs to." },
+  "categories": [
+    { "id": "porifera", "label": { "en": "Porifera" } },
+    { "id": "cnidaria", "label": { "en": "Cnidaria" } },
+    { "id": "platyhelminthes", "label": { "en": "Platyhelminthes" } },
+    { "id": "nematoda", "label": { "en": "Nematoda" } }
+  ],
+  "chips": [
+    { "id": "chip-pores", "text": { "en": "Pores all over a body fixed in place" }, "correctCategoryId": "porifera" },
+    { "id": "chip-no-tissues", "text": { "en": "Many cells, but no tissues" }, "correctCategoryId": "porifera" },
+    { "id": "chip-tentacles", "text": { "en": "Tentacles catch prey" }, "correctCategoryId": "cnidaria" },
+    { "id": "chip-tissue-one-opening", "text": { "en": "Tissue level, one opening" }, "correctCategoryId": "cnidaria" },
+    { "id": "chip-flat-diffusion", "text": { "en": "Flat body; gases pass by diffusion" }, "correctCategoryId": "platyhelminthes" },
+    { "id": "chip-organ-one-opening", "text": { "en": "Organ level, one opening" }, "correctCategoryId": "platyhelminthes" },
+    { "id": "chip-mouth-anus", "text": { "en": "Mouth at one end, anus at the other" }, "correctCategoryId": "nematoda" },
+    { "id": "chip-cylinder", "text": { "en": "Long, round body with no segments" }, "correctCategoryId": "nematoda" }
+  ],
+  "explanation": { "en": "Sponges (Porifera) have pores and many cells, but no tissues. Cnidarians have tissues, catch prey with tentacles and use one opening. Flatworms (Platyhelminthes) have organs but still one opening, and their flat body lets gases pass by diffusion. Roundworms (Nematoda) have a long, cylindrical body with a mouth and an anus." },
+  "hints": [
+    { "en": "Hydra and a flatworm both have one opening. What else tells them apart?" }
+  ],
+  "tags": ["porifera", "cnidaria", "platyhelminthes", "nematoda", "sorting"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

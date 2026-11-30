@@ -1,0 +1,104 @@
+{
+  "id": "q-l10-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A city warns people about ozone in the air on a sunny afternoon, yet the ozone layer protects life. Which statement is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Ozone in the street has fallen from the ozone layer"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Street ozone forms at ground level, from vehicle exhaust and sunlight."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Ozone in the street is harmless, unlike high ozone"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ground level ozone is harmful for health. That is the reason for the warning."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "They are two different gases with the same name"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "They are one gas. Only the place differs."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "One gas: it helps high up and harms down here"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. In the stratosphere it blocks UV, and at street level it harms health."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "It is the same gas. High up it absorbs harmful UV rays. Near the ground it forms from vehicle exhaust and sunlight, and it harms health."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Ozone high up protects us because it reflects the Sun's light back to space."
+      },
+      "feedback": {
+        "en": "Ozone high up absorbs harmful UV rays. It does not reflect the sunlight back."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The ozone we breathe in the street is ozone that has come down from the layer above."
+      },
+      "feedback": {
+        "en": "Street ozone is made at street level, from vehicle exhaust and sunlight. It does not come down from the layer."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Ozone in the stratosphere blocks harmful UV radiation and protects life. Near the ground, vehicle exhaust reacts with sunlight to form smog and ozone, which harms health. It is the same gas in two different places."
+  },
+  "hints": [
+    {
+      "en": "Is there one gas here, or two?"
+    },
+    {
+      "en": "Where does ozone in a city street come from?"
+    }
+  ],
+  "tags": [
+    "ozone",
+    "smog",
+    "stratosphere",
+    "ultraviolet",
+    "vehicular-emissions",
+    "pollution"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:23.060Z",
+    "reviewedBy": "review-bar"
+  }
+}

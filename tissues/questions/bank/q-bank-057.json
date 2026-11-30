@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-057",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "bones-muscles-joints",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "skull-protect",
+      "text": {
+        "en": "The skull protects the brain, the eyes and the ears."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "spine-cushion",
+      "text": {
+        "en": "A cartilage disc between the vertebrae acts as a cushion and lets us bend."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "ribs-fixed",
+      "text": {
+        "en": "The rib cage cannot move at all, because its ribs are made of bone."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The ribs are joined to the spine and breastbone by flexible cartilage. So the rib cage can expand and contract when we breathe."
+      }
+    },
+    {
+      "id": "skeleton-pull",
+      "text": {
+        "en": "The skeleton gives the muscles firm bones to pull on."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "The skull protects the brain, the eyes and the ears. Cartilage discs between the vertebrae cushion the spine and let us bend. The ribs join the spine and the breastbone by flexible cartilage, so the rib cage can move when we breathe."
+  },
+  "hints": [
+    {
+      "en": "Think of how the ribs and the spine move when you breathe in and when you bend."
+    }
+  ],
+  "tags": [
+    "skeletal system"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer D 2026-11-19: false statement is the 3rd; source chapter lines 684-686, 704-707, 709-714; last statement from chapter 601-604 and lesson block blk-l08-s10"
+    ],
+    "reviewedAt": "2026-11-19T13:44:24.811Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

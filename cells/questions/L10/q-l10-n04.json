@@ -37,17 +37,21 @@
       "isCorrect": false,
       "feedback": {
         "en": "The water would be moving into the hollow, not into the potato."
+      },
+      "probe": {
+        "en": "In the raw potato cup, where did the water gather: inside the potato, or in the hollow with the sugar?"
       }
     },
     {
       "id": "c",
       "text": {
-        "en": "Sugar does not dissolve in a boiled potato cup."
+        "en": "Sugar soaks into the raw potato cells, and boiling stops it."
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Sugar still dissolves. The change is in the potato cells."
-      }
+        "en": "Look where the water gathers. Which one moved: the sugar or the water?"
+      },
+      "misconception": "solute-crosses-membrane"
     },
     {
       "id": "d",
@@ -56,7 +60,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Yes. Osmosis needs a working selectively permeable membrane."
+        "en": "Yes, that is right."
       }
     }
   ],
@@ -68,5 +72,32 @@
     {
       "en": "What must water pass through to reach the hollow?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Water reaches the hollow only through living cells with working membranes."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The sugar has to move into the potato cells before water can follow it."
+      },
+      "feedback": {
+        "en": "The sugar stays in the hollow. Only the water crosses the cell membranes."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A boiled potato is already full of water, so it cannot pass any on."
+      },
+      "feedback": {
+        "en": "The water collects in the hollow, so how much water the potato holds does not decide it."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

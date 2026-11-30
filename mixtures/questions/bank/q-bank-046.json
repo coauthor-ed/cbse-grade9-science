@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-046",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "topicId": "colloids",
+  "bloomLevel": "analyse",
+  "stem": { "en": "Each card is one test result. Which kind of mixture could give it, and no other kind?" },
+  "categories": [
+    { "id": "solution", "label": { "en": "Only a solution" } },
+    { "id": "colloid", "label": { "en": "Only a colloid" } },
+    { "id": "suspension", "label": { "en": "Only a suspension" } }
+  ],
+  "chips": [
+    { "id": "chip-nobeam", "text": { "en": "No beam path is seen from the side" }, "correctCategoryId": "solution" },
+    { "id": "chip-1nm", "text": { "en": "Particles smaller than 1 nm" }, "correctCategoryId": "solution" },
+    { "id": "chip-beam-pass", "text": { "en": "Shows a beam, and passes through filter paper unchanged" }, "correctCategoryId": "colloid" },
+    { "id": "chip-200nm", "text": { "en": "Particles about 200 nm across" }, "correctCategoryId": "colloid" },
+    { "id": "chip-settle", "text": { "en": "A layer forms at the bottom after an hour" }, "correctCategoryId": "suspension" },
+    { "id": "chip-paper", "text": { "en": "Grains are left on the filter paper" }, "correctCategoryId": "suspension" }
+  ],
+  "explanation": { "en": "A solution's particles are under 1 nm, too small to scatter light, so no beam is seen. A colloid's particles, 1 to 1000 nm, scatter a beam but are small enough to pass through paper. Only a suspension, over 1000 nm, settles or leaves grains on the paper." },
+  "hints": [
+    { "en": "Which kinds show a beam? Of those, which one passes the filter?" }
+  ],
+  "tags": ["colloids", "tyndall-effect", "mixture-tests"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten as results-to-kind (lesson q-l08-s03 sorts samples)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

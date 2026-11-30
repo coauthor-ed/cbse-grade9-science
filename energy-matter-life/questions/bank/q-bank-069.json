@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-069",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "nitrogen-cycle",
+  "chapterId": "iesc1-ch13",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A maize plant gets its nitrogen from soil bacteria. Put the steps in order, from nitrogen gas in the air to the plant, and leave out the card that does not belong."
+  },
+  "items": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Azotobacter in the soil changes N$_2$ from the air into ammonia (NH$_3$)."
+      }
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "Nitrosomonas changes the ammonia into nitrite (NO$_2^-$)."
+      }
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "Nitrobacter changes the nitrite into nitrate (NO$_3^-$)."
+      }
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "The maize plant takes up the nitrate from the soil."
+      }
+    }
+  ],
+  "correctOrder": [
+    "c1",
+    "c2",
+    "c3",
+    "c4"
+  ],
+  "decoys": [
+    {
+      "id": "d1",
+      "text": {
+        "en": "Pseudomonas changes the ammonia into nitrite."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Nitrogen fixation comes first: Azotobacter turns N$_2$ into ammonia. Then nitrification has two parts, Nitrosomonas (ammonia to nitrite) and Nitrobacter (nitrite to nitrate). The plant then takes up the nitrate. Pseudomonas does not belong: it changes nitrate back into nitrogen gas."
+  },
+  "tags": [
+    "nitrogen-cycle",
+    "fixation",
+    "nitrification",
+    "assimilation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "estimatedTimeSec": 90,
+  "hints": [
+    {
+      "en": "Begin with nitrogen gas in the air. Then follow each change until the plant takes up the product."
+    }
+  ]
+}

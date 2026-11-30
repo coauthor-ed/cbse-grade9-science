@@ -3,7 +3,7 @@
 <!-- STEP -->
 ## Find the wavelength
 
-This graph shows a sound wave in steel. From one crest to the next is 50 m, so λ = 50 m.
+<!-- CUE:focus.graph -->This graph shows a sound wave in steel. From one <!-- CUE:focus.wavelength -->crest to the next is 50 m, so λ = 50 m.
 
 Sound travels through steel at 5000 m/s.
 

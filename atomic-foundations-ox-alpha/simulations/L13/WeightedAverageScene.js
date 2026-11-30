@@ -37,6 +37,25 @@ export class WeightedAverageScene extends SimScene {
   static ARIA_LABEL = 'A plank marked from 35 to 37 u balances on a pivot. With one atom of each isotope the pivot is at 36, but the table '
     + 'says 35.5. When the mix is three atoms of chlorine-35 to one of chlorine-37, the pivot moves to 35.5. A field of 100 dots stands for '
     + '10 lakh atoms, 7.5 lakh of 35 u and 2.5 lakh of 37 u: each one tapped is 35 or 37, and none is 35.5.';
+  // What-if grid truth (blk-l13-s3 simulation.whatIf, P-085): pure, no this. a atoms of chlorine-35 and b of
+  // chlorine-37 average to (35a + 37b) / (a + b), to one decimal place; every atom keeps 17 protons, so it is chlorine.
+  static outcome({ a = 3, b = 1 } = {}) {
+    let x = Math.max(0, Number(a) || 0), y = Math.max(0, Number(b) || 0);
+    if (x + y < 1) { x = 1; y = 0; }
+    return { average: Math.round(((35 * x + 37 * y) / (x + y)) * 10) / 10, element: 'chlorine' };
+  }
+  // Two worlds so the grid's a / b params are declared world params (worlds-audit). No content names them;
+  // applyWorldParams only stores the counts the plank already draws (no new art).
+  static WORLDS = {
+    nature: { label: { en: 'Mix found in nature' }, params: { a: 3, b: 1 } },
+    even: { label: { en: 'Equal mix' }, params: { a: 1, b: 1 } },
+  };
+  applyWorldParams(rest) {
+    if (rest && rest.a != null) this._a = Math.max(0, Number(rest.a) || 0);
+    if (rest && rest.b != null) this._b = Math.max(0, Number(rest.b) || 0);
+    if (this._a + this._b < 1) this._a = 1;
+    this.animateFor?.();                             // a parked loop must redraw the new counts
+  }
 
   constructor(container, config) {
     super(container, config);

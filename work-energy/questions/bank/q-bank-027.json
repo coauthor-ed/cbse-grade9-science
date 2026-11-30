@@ -1,0 +1,96 @@
+{
+  "id": "q-bank-027",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "potential-energy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Classify each situation into the type of potential energy it demonstrates, or identify if no potential energy is stored."
+  },
+  "categories": [
+    {
+      "id": "gravitational",
+      "label": {
+        "en": "Gravitational potential energy"
+      }
+    },
+    {
+      "id": "elastic",
+      "label": {
+        "en": "Elastic potential energy"
+      }
+    },
+    {
+      "id": "not-stored",
+      "label": {
+        "en": "Not stored as potential energy"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-water-tank",
+      "text": {
+        "en": "Water stored in an overhead tank on the roof of a house"
+      },
+      "correctCategoryId": "gravitational"
+    },
+    {
+      "id": "chip-slingshot",
+      "text": {
+        "en": "The stretched rubber band of a catapult held ready to fire"
+      },
+      "correctCategoryId": "elastic"
+    },
+    {
+      "id": "chip-rough-floor",
+      "text": {
+        "en": "A heavy wooden chest dragged across a rough concrete floor at steady speed"
+      },
+      "correctCategoryId": "not-stored"
+    },
+    {
+      "id": "chip-crane-beam",
+      "text": {
+        "en": "A steel girder suspended at rest $15\\ \\mathrm{m}$ above a construction site"
+      },
+      "correctCategoryId": "gravitational"
+    },
+    {
+      "id": "chip-drawn-bow",
+      "text": {
+        "en": "The bent arms and pulled string of an archer's bow before release"
+      },
+      "correctCategoryId": "elastic"
+    },
+    {
+      "id": "chip-sliding-puck",
+      "text": {
+        "en": "A metal block sliding against friction to a halt on a level tabletop"
+      },
+      "correctCategoryId": "not-stored"
+    }
+  ],
+  "explanation": {
+    "en": "Gravitational potential energy is stored by separating interacting masses vertically against gravity (water in an overhead roof tank, a steel girder suspended $15\\ \\mathrm{m}$ high). Elastic potential energy is stored when an object is deformed from its equilibrium shape (stretched rubber band of a catapult, bent arms of an archer's bow). Work done against friction (dragging a chest across a rough floor, a block sliding to a halt) is dissipated as thermal energy and sound; it is not stored as potential energy."
+  },
+  "hints": [
+    {
+      "en": "Check whether energy is stored because of vertical height, altered shape, or if work is dissipated against friction without being stored."
+    }
+  ],
+  "tags": [
+    "potential-energy",
+    "elastic-potential-energy",
+    "gravitational-potential-energy",
+    "friction",
+    "classification"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

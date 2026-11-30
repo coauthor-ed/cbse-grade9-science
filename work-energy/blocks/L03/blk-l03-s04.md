@@ -12,11 +12,11 @@ $$W = F \times s = ma \times \frac{v^2 - u^2}{2a} = \tfrac{1}{2}m(v^2 - u^2)$$
 <!-- STEP -->
 ## Starting from rest
 
-If the object starts at rest, $u = 0$. Its kinetic energy is
+If the object starts at rest, $u = 0$. <!-- CUE:focus.card -->Its kinetic energy is
 
 $$K = \tfrac{1}{2}mv^2$$
 
-Here $m$ is the mass in kg and $v$ the speed in m/s, so $K$ is in joules. Check with the trolley: $\tfrac{1}{2} \times 2 \times 3^2 = 9$ J.
+Here $m$ is the mass in kg and $v$ the speed in m/s, so $K$ is in joules. Check with the <!-- CUE:focus.trolley -->trolley: <!-- CUE:focus.k-bar -->$\tfrac{1}{2} \times 2 \times 3^2 = 9$ J.
 
 <!-- STEP -->
 ## Speeding up and slowing down

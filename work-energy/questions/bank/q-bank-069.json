@@ -1,0 +1,39 @@
+{
+  "id": "q-bank-069",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "energy-dissipation-and-synthesis",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": { "en": "A machine with an MA of $4$ gives out four times the work put into it." },
+      "isTrue": false
+    },
+    {
+      "id": "st2",
+      "text": { "en": "A simple machine can make a force larger, but it cannot give out more energy than it takes in." },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": { "en": "A hot iron passes energy to a cooler cloth as heat, without doing work on it." },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": { "en": "Energy can change from one form to another, but the total energy stays the same." },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "An MA of $4$ means the load is four times the effort. The effort moves four times as far, so the work out is at most the work in. That statement is false. A machine can multiply force but not energy: true. Energy can pass from a hotter body to a colder one as heat, with no work done: true. Energy changes form, but the total stays the same: true."
+  },
+  "hints": [
+    { "en": "MA compares forces. Does it compare work too?" },
+    { "en": "Work is one way to pass energy. Heat is another." }
+  ],
+  "tags": ["conservation-of-energy", "simple-machines", "heat"],
+  "estimatedTimeSec": 80,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

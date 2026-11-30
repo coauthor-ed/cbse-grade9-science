@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-039",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "suspensions",
+  "bloomLevel": "apply",
+  "stem": { "en": "Two thin tubes of blood are taped to one paperfuge disc. Tube X is near the edge, tube Y near the centre. Which separates first?" },
+  "options": [
+    { "id": "a", "text": { "en": "X, the tube near the edge" } },
+    { "id": "b", "text": { "en": "Y, the tube near the centre" }, "feedback": { "en": "Near the centre the blood moves in a small circle, so the outward push is weaker." } },
+    { "id": "c", "text": { "en": "Both at the same moment" }, "feedback": { "en": "They turn at the same speed, but the push also depends on how far each is from the centre." } },
+    { "id": "d", "text": { "en": "Neither, a disc is too slow" }, "feedback": { "en": "A paperfuge spins fast enough. The push does not depend on what does the turning." } }
+  ],
+  "correctOptionId": "a",
+  "explanation": { "en": "The outward push depends on how fast the blood turns and how far it is from the centre. Both tubes turn together, but X is further out, so it gets the stronger push. Its red cells pack at the far end sooner. Y separates too, only more slowly." },
+  "hints": [
+    { "en": "The push depends on two things. Which one differs between the tubes?" }
+  ],
+  "tags": ["centrifugation", "paperfuge"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged id; new angle (distance from the centre) after lesson-overlap with q-l07-s01 on slow spin; off-source 'rhythmic' removed"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

@@ -34,8 +34,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Proteins are made on ribosomes, not in the nucleus."
-      }
+        "en": "Look at the healthy parts in this cell. Which of them builds a protein?"
+      },
+      "misconception": "cells-proteins-made-in-nucleus"
     },
     {
       "id": "c",
@@ -50,9 +51,12 @@
     {
       "id": "d",
       "text": {
-        "en": "Proteins are made but not packaged into vesicles."
+        "en": "The proteins are still made, but they are not packaged into vesicles to be sent out."
       },
-      "isCorrect": true
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes, that is right."
+      }
     }
   ],
   "correctOptionId": "d",
@@ -63,5 +67,32 @@
     {
       "en": "Which job does the Golgi apparatus do on the route out?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Ribosomes still build the proteins, but the Golgi packs them into vesicles to send out."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Ribosomes must wait for the Golgi apparatus before they can start building."
+      },
+      "feedback": {
+        "en": "Ribosomes on healthy rough ER build proteins without waiting for the Golgi."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "With the Golgi gone, the nucleus has to take over building the proteins."
+      },
+      "feedback": {
+        "en": "The nucleus holds the instructions. It does not build proteins."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

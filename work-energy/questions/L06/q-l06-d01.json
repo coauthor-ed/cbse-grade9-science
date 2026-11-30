@@ -1,0 +1,103 @@
+{
+  "id": "q-l06-d01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "_comment": "P-144 06A check inside the refute detour L06-d-faster-same-work (misconception faster-does-more-work).",
+  "stem": {
+    "en": "A lift raises a 500 kg load up the same 12 m shaft twice: once in 20 s and once in 40 s. Take $g = 10\\ \\mathrm{m/s^2}$. Which is right?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The faster lift does 60 000 J and the slower 30 000 J."
+      },
+      "isCorrect": false,
+      "misconception": "faster-does-more-work",
+      "feedback": {
+        "en": "That lets the speed change the work. The work is $mgh = 500\\times10\\times12$ $= 60\\,000$ J both times, because the load and the height are the same."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Each does 60 000 J; the faster has twice the power."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. $W = 500\\times10\\times12 = 60\\,000$ J both times. $P = 60\\,000\\div20 = 3000$ W and $60\\,000\\div40 = 1500$ W."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Each does 60 000 J, and both have the same power."
+      },
+      "isCorrect": false,
+      "misconception": "power-same-as-work",
+      "feedback": {
+        "en": "The work is the same, but the times are not. $P = W/t$: $60\\,000\\div20 = 3000$ W and $60\\,000\\div40 = 1500$ W."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The slower lift does more work, as it runs longer."
+      },
+      "isCorrect": false,
+      "misconception": "longer-means-more-work",
+      "feedback": {
+        "en": "Running longer does not add work. The same load up the same 12 m takes $mgh = 60\\,000$ J whatever the time."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The work is $mgh = 500\\times10\\times12$ $= 60\\,000$ J for both lifts: the time is not in it. The power is $P = W/t$: $60\\,000\\div20 = 3000$ W for the faster lift and $60\\,000\\div40 = 1500$ W for the slower one. Half the time, twice the power."
+  },
+  "hints": [
+    {
+      "en": "Does the time appear in $mgh$?"
+    },
+    {
+      "en": "$P = W/t$."
+    }
+  ],
+  "tags": [
+    "power",
+    "work",
+    "detour"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": []
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A faster lift pushes harder, so it does more work."
+      },
+      "feedback": {
+        "en": "At a steady speed the lift pulls with the load's weight either way. The work is weight $\\times$ height, $60\\,000$ J both times."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "$mgh$ has no time in it, and $P = W/t$ doubles when $t$ halves."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The same work always means the same power."
+      },
+      "feedback": {
+        "en": "Power is work divided by time. The same work in half the time is twice the power."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-109",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "gravity-and-equal-forces",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A book rests on a table. The Earth pulls the book down. Which force is the third-law partner of this pull?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The book's pull on the Earth"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The Earth pulls the book, and the book pulls the Earth with an equal force."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The table's push on the book"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This force acts on the book too. It balances the pull of the Earth. It is not the partner."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The book's push on the table"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is the partner of the push of the table on the book, not of the pull of the Earth."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The Earth's pull on the table"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This force acts on the table. The partner of the Earth's pull on the book acts on the Earth."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The two forces of a third-law pair act on different objects. The Earth pulls the book, so the partner is the pull of the book on the Earth. The push of the table acts on the book, and it only balances the Earth's pull."
+  },
+  "hints": [
+    {
+      "en": "A partner force acts on the other object of the pair. Which object is that here?"
+    }
+  ],
+  "tags": [
+    "third-law-of-motion",
+    "gravitational-force"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:19.172Z"
+  }
+}

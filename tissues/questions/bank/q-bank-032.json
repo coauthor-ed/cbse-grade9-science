@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-032",
+  "type": "assertion-reason@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "meristem-to-permanent-cells",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "assertion": {
+    "en": "In a growing root, large vacuoles appear in a cell only after it stops dividing."
+  },
+  "reason": {
+    "en": "A cell needs a large vacuole before it can divide."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "Check the Reason. Cells that divide have dense cytoplasm and generally no vacuoles, so a large vacuole is not needed."
+    },
+    "b": {
+      "en": "The Reason is false, so it cannot be a reason for anything. Dividing cells generally have no vacuoles."
+    },
+    "d": {
+      "en": "The Assertion is true. Cells near the tip have no large vacuole, and older cells farther back do."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is true. Meristem cells divide and generally have no vacuoles. Large vacuoles appear later, as a cell stops dividing, grows bigger and matures. The Reason is false. A dividing cell does not need a large vacuole. Its space is filled with dense cytoplasm and a large nucleus."
+  },
+  "estimatedTimeSec": 75,
+  "hints": [
+    {
+      "en": "Think of a cell near the root tip and one farther back. Which one has a large vacuole?"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer C 2026-11-19: key c (A true, R false); A from chapter lines 199-200 plus lesson L05 s8 (vacuoles appear as a cell stops dividing, matures)"
+    ],
+    "reviewedAt": "2026-11-19T13:44:21.807Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

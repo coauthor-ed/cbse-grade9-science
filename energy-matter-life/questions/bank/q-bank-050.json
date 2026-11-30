@@ -1,0 +1,94 @@
+{
+  "id": "q-bank-050",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "ocean-currents-gulf-stream",
+  "chapterId": "iesc1-ch13",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Sort each influence on ocean water by what it does to the water."
+  },
+  "categories": [
+    {
+      "id": "drag",
+      "label": {
+        "en": "Drags the surface water along"
+      }
+    },
+    {
+      "id": "density",
+      "label": {
+        "en": "Changes how dense the water is"
+      }
+    },
+    {
+      "id": "bend",
+      "label": {
+        "en": "Bends the moving water into gyres"
+      }
+    },
+    {
+      "id": "block",
+      "label": {
+        "en": "Blocks and redirects the flow"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-winds",
+      "text": {
+        "en": "Strong planetary winds"
+      },
+      "correctCategoryId": "drag"
+    },
+    {
+      "id": "chip-temperature",
+      "text": {
+        "en": "The temperature of the water"
+      },
+      "correctCategoryId": "density"
+    },
+    {
+      "id": "chip-salinity",
+      "text": {
+        "en": "The salt in the water"
+      },
+      "correctCategoryId": "density"
+    },
+    {
+      "id": "chip-rotation",
+      "text": {
+        "en": "The rotation of the Earth"
+      },
+      "correctCategoryId": "bend"
+    },
+    {
+      "id": "chip-continents",
+      "text": {
+        "en": "A continent across the path"
+      },
+      "correctCategoryId": "block"
+    }
+  ],
+  "explanation": {
+    "en": "Winds drag the surface water by friction. Temperature and salinity change how dense the water is, so they decide whether it stays near the surface or sinks. The rotation of the Earth deflects moving water into gyres. Continents block and redirect the currents."
+  },
+  "hints": [
+    {
+      "en": "Ask whether each influence starts the water moving, changes its density, bends it, or gets in its way."
+    }
+  ],
+  "tags": [
+    "ocean-currents",
+    "salinity",
+    "gyres"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

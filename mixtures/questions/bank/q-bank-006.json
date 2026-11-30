@@ -1,0 +1,17 @@
+{
+  "id": "q-bank-006",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "mixture-tests",
+  "bloomLevel": "understand",
+  "assertion": { "en": "A laser beam passed through clear salt water shows no path when seen from the side." },
+  "reason": { "en": "Dissolved salt leaves no particles big enough to scatter the light." },
+  "correctOptionId": "a",
+  "explanation": { "en": "You see the path of a beam only when some of its light is scattered towards your eye. In salt water the salt has dissolved, so nothing scatters the light and no path is seen. The reason explains the assertion." },
+  "hints": [
+    { "en": "What must happen to the light before any of it reaches your eye from the side?" }
+  ],
+  "tags": ["solution", "scattering"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten for L01 (was a two-statement judgment with dead fields)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

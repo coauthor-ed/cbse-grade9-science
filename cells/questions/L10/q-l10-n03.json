@@ -27,7 +27,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "Chromoplasts hold pigments other than chlorophyll."
-      }
+      },
+      "misconception": "cells-plastids-all-green"
     },
     {
       "id": "b",
@@ -46,7 +47,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Yes. That difference gives leaves and fruits their different colours."
+        "en": "Yes, that is right."
       }
     },
     {
@@ -68,5 +69,32 @@
     {
       "en": "What does the Greek word chroma mean?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Every plastid is green, so every plastid holds chlorophyll."
+      },
+      "feedback": {
+        "en": "Leucoplasts in a potato have no colour, and chromoplasts are not green."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Leaves are green but many fruits are not, so their plastids hold different pigments."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Only chloroplasts hold a pigment; the other plastids are empty stores."
+      },
+      "feedback": {
+        "en": "Leucoplasts have no pigment, but chromoplasts do: they colour fruits and flowers."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

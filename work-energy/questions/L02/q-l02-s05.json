@@ -12,7 +12,15 @@
    "text": {
     "en": "By heat flowing through the air in space."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "whatIf": {
+    "text": {
+     "en": "Suppose heat had to flow through air to reach us. The space between the Sun and the Earth is almost empty, so there would be almost nothing to carry it, and the Earth would stay cold. Yet sunlight still warms the ground every day."
+    }
+   },
+   "feedback": {
+    "en": "Heat by contact needs matter to flow through, and space is nearly empty. So this cannot be how the Sun's energy crosses the gap."
+   }
   },
   {
    "id": "b",
@@ -56,5 +64,32 @@
   "status": "human-approved",
   "flags": [],
   "reviewedAt": "2026-10-03T04:16:02.961Z"
- }
+ },
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "Space is nearly empty, and this way of moving energy needs no matter to travel through."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "Heat always flows from hot to cold, so heat must cross space the same way it warms a spoon."
+   },
+   "feedback": {
+    "en": "A spoon warms by touching the hot tea. The Sun touches nothing here, and space has almost no matter to carry heat by contact."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "The Sun is so strong that it pushes on the Earth and does work on it."
+   },
+   "feedback": {
+    "en": "Work needs a force that moves the Earth along it. The Earth is not being pushed forward by the Sun to warm it."
+   }
+  }
+ ],
+ "correctReasonId": "r1"
 }

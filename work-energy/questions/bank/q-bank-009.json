@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-009",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "work-energy-theorem-and-forms",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Which of the following statements correctly expresses the work-energy theorem for an object displaced by an applied net force?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The work done by the net force on an object equals the change in the kinetic energy of the object."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Work done on an object transfers energy to or from it, so net work equals the change in kinetic energy ($W = \\Delta K$)."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The work done on an object always equals its final kinetic energy, regardless of how fast it moved initially."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Work done equals the difference between final and initial kinetic energy ($K_f - K_i$), not just final kinetic energy."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The work done on an object is equal to the product of its mass and acceleration."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Mass multiplied by acceleration is force ($F = ma$), not work."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "An object cannot possess kinetic energy unless a force is actively doing work on it at that instant."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A body coasting at constant velocity possesses kinetic energy even though no net force acts and no work is currently being done on it."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The work-energy theorem states that the work done by the net force acting on a body is equal to the change in its kinetic energy: $W = \\Delta K = K_f - K_i$. Work is the process by which energy is transferred into or out of the body."
+  },
+  "hints": [
+    {
+      "en": "Think of work done as the change in an object's energy balance."
+    }
+  ],
+  "tags": [
+    "work-energy-theorem",
+    "kinetic-energy",
+    "definition"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

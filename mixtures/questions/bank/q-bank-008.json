@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-008",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "concentration-solubility",
+  "bloomLevel": "apply",
+  "stem": { "en": "Asha dissolves 24 g of sugar in 176 g of water. What is the mass by mass percentage of sugar?" },
+  "options": [
+    { "id": "a", "text": { "en": "13.6 %" }, "feedback": { "en": "This divides by the water alone. The bottom of the fraction must be the whole solution." } },
+    { "id": "b", "text": { "en": "24 %" }, "feedback": { "en": "24 g would be 24 % only if the solution had a mass of 100 g. Here it is 200 g." } },
+    { "id": "c", "text": { "en": "12 %" } },
+    { "id": "d", "text": { "en": "88 %" }, "feedback": { "en": "That is the share of water, not of sugar." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "Mass of solution = 24 g + 176 g = 200 g. Mass by mass percentage = (24 g / 200 g) x 100 = 12 %." },
+  "hints": [
+    { "en": "First find the mass of the whole solution." }
+  ],
+  "tags": ["concentration", "mass-by-mass"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged id; new numbers (old 15 g in 135 g gave the lesson's 10 %), feedback and explanation added"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

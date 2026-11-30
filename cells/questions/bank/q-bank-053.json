@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-053",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "growth-and-cell-division",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A cell has 14 chromosomes. It copies its DNA, then divides by mitosis. How many chromosomes do the two daughter cells have together?"
+  },
+  "expectedValue": 28,
+  "tolerance": 0,
+  "unit": "chromosomes",
+  "wrongValues": [
+    {
+      "value": 14,
+      "feedback": {
+        "en": "This is the number in one daughter cell. Add the second daughter cell."
+      }
+    },
+    {
+      "value": 56,
+      "feedback": {
+        "en": "This counts the copies as extra chromosomes. The copies separate, and one of each goes to each new cell."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Mitosis gives two daughter cells with the same number of chromosomes as the parent. The copies separate, and one of each goes to each daughter cell. So each daughter cell has 14, and the two together have 28."
+  },
+  "hints": [
+    {
+      "en": "Find the number in one daughter cell first. Think about how the copies are shared."
+    }
+  ],
+  "tags": [
+    "mitosis",
+    "chromosome-number"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:29.843Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

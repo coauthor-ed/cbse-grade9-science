@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-070",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-crystal",
+  "bloomLevel": "understand",
+  "stem": { "en": "Why is a salt crystal hard, and why does it melt only when very hot?" },
+  "options": [
+    { "id": "a", "text": { "en": "Each ion pairs with one partner" }, "feedback": { "en": "The crystal has no separate pairs. One pair alone would not hold the whole grain together." } },
+    { "id": "b", "text": { "en": "Its ions are too tight to shake" }, "feedback": { "en": "The ions do shake a little where they sit. They just cannot travel." } },
+    { "id": "c", "text": { "en": "Each ion attracts six neighbours" } },
+    { "id": "d", "text": { "en": "Its atoms share their electrons" }, "feedback": { "en": "In salt one electron moved from sodium to chlorine. The particles are ions, held by opposite charges." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "Each ion attracts all six of its neighbours at once, and they attract theirs, all through the grain. So the grain is hard. To melt it, ions must be pulled away from all their neighbours. That takes a great deal of energy, so salt melts only when very hot." },
+  "hints": [
+    { "en": "How many neighbours pull on each ion, and in how many directions?" }
+  ],
+  "tags": ["crystal", "melting", "attraction"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

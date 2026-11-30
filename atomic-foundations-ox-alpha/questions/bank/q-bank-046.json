@@ -1,0 +1,25 @@
+{
+  "id": "q-bank-046",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "chapterId": "iesc1-ch8",
+  "topicId": "bohr-stability",
+  "bloomLevel": "analyze",
+  "stem": { "en": "In an atom, going from K up to L takes 6 units of energy. Going from L up to M takes 2 units. An electron has been lifted to M. It returns to K by any route. Which flash energy can never appear?" },
+  "options": [
+    { "id": "a", "text": { "en": "2 units" }, "feedback": { "en": "A fall from M to L gives out exactly 2 units, so this flash can appear." } },
+    { "id": "b", "text": { "en": "6 units" }, "feedback": { "en": "A fall from L to K gives out exactly 6 units, so this flash can appear." } },
+    { "id": "c", "text": { "en": "8 units" }, "feedback": { "en": "A fall can skip a shell. M straight to K gives out the whole difference, $6 + 2 = 8$ units, as one flash." } },
+    { "id": "d", "text": { "en": "4 units" } }
+  ],
+  "correctOptionId": "d",
+  "explanation": { "en": "Take K as 0. Then L is at 6 and M is at 8. The possible falls are M to L (2 units), L to K (6 units) and M straight to K (8 units). Each flash is the difference between two levels. No two levels differ by 4, so a flash of 4 units never appears." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-046.json" } ] },
+  "hints": [
+    { "en": "Give each shell a height, with K at 0. Where are L and M?" },
+    { "en": "List every fall from a higher shell to a lower one. Can a fall skip a shell?" }
+  ],
+  "tags": ["energy-level", "jumps", "flash-energy"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

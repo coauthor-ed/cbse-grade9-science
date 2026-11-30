@@ -8,4 +8,4 @@ Its body is called a thallus. Water, nutrients and gases pass straight across th
 <!-- STEP -->
 ## The Limit of a Simple Body
 
-This simple body works well in water, and it spreads easily there. On land, nothing carries water to the parts that do not touch it. Press **Lift out of the water** and watch.
+<!-- CUE:focus.thallus -->This simple body works well in water, and it spreads easily there. On land, nothing carries water to the parts that do not touch it. <!-- CUE:focus.all -->Press **Lift out of the water** and watch.

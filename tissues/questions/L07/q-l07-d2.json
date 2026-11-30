@@ -1,0 +1,100 @@
+{
+  "id": "q-l07-d2",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "tissue-function",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "The skin has many layers of cells. The lining of the lungs has only one layer of thin, flat cells. Why are they so different?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The lungs need a stronger lining than the skin, and one thin layer is the strongest kind."
+      },
+      "isCorrect": false,
+      "misconception": "tis-lining-gives-strength",
+      "feedback": {
+        "en": "No. One thin layer is the weakest kind of lining, not the strongest. Think about what crosses it in the lungs."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Skin must resist rubbing and germs; gases must cross the lung lining fast."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Many layers protect the skin, and one thin layer gives gases only a short way to cross in the lungs."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The skin holds the body up, so it needs extra layers; the lungs hold nothing up."
+      },
+      "isCorrect": false,
+      "misconception": "tis-lining-gives-strength",
+      "feedback": {
+        "en": "No. The skin covers and protects; it does not hold the body up. Support comes from tissues such as bone."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Gases cross many layers faster than one, so the skin takes in air for the body."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. More layers make a longer way to cross, so gases would cross more slowly. The skin is there to protect."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Each lining has a structure that suits its job. The skin faces rubbing and germs, so it has many layers of cells. In the lungs, oxygen must pass into the blood, so the lining is a single layer of thin, flat cells that gives it only a short way to cross."
+  },
+  "hints": [
+    {
+      "en": "What does each lining have to do: keep things out, or let things through?"
+    }
+  ],
+  "tags": [],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A thicker lining is always better, so the lungs would be better off with many layers too."
+      },
+      "feedback": {
+        "en": "More layers would give gases a longer way to cross. Think about what the lungs must let through."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Every lining is built for strength, and the skin is simply bigger than the lungs."
+      },
+      "feedback": {
+        "en": "Size is not the reason. Each lining has a structure that suits its job."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Each lining is built for its job: many layers to protect, one thin layer for a short way across."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "authoring": {
+    "status": "human-approved",
+    "importBatchId": "P-144-23-build-07",
+    "flags": []
+  }
+}

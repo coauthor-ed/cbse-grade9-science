@@ -50,6 +50,9 @@
       "isCorrect": false,
       "feedback": {
         "en": "Not always. If the object never turns back, the two are equal."
+      },
+      "probe": {
+        "en": "Picture a run from O straight to A, 100 m, with no turning back. How far does she travel, and how long is the arrow from O to where she stops?"
       }
     }
   ],
@@ -69,9 +72,40 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Displacement always leaves out some of the path, so it is always the smaller one."
+      },
+      "feedback": {
+        "en": "It leaves out a part only when the object turns back. A run from O straight to A covers 100 m, and the arrow from O to A is also 100 m long."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Displacement is the straight line from start to end, and no path between two points is shorter than that line."
+      },
+      "feedback": {
+        "en": "Yes. A path that never turns back lies along that line, so the two are equal. Any turning back adds metres to the path but not to the line."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Distance and displacement are both measured in metres, so displacement can be at most as large as the distance."
+      },
+      "feedback": {
+        "en": "Sharing a unit says nothing about which is larger: 5 m and 500 m are both in metres. The reason is that the straight line from start to end is the shortest way between them."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

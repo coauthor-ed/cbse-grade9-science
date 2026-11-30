@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-045",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "echo-and-reverberation",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "On a warm afternoon in Delhi, the speed of sound in air is $344\\ \\mathrm{m/s}$. A student requires a time interval of at least $0.10\\ \\mathrm{s}$ between the original sound and its reflection to perceive a distinct echo. Calculate the minimum distance in metres from a flat wall needed to hear an echo, correct to 1 decimal place."
+  },
+  "expectedValue": 17.2,
+  "tolerance": 0.1,
+  "unit": "m",
+  "explanation": {
+    "en": "To hear a distinct echo, the reflected sound must reach the ear at least $0.10\\ \\mathrm{s}$ after the original sound. In $0.10\\ \\mathrm{s}$, sound travels a total round-trip distance of $2d = v \\times t = 344\\ \\mathrm{m/s} \\times 0.10\\ \\mathrm{s} = 34.4\\ \\mathrm{m}$. Therefore, the minimum distance from the listener to the reflecting wall is $d = 34.4 / 2 = 17.2\\ \\mathrm{m}$."
+  },
+  "hints": [
+    {
+      "en": "Calculate the total distance sound travels in $0.10\\ \\mathrm{s}$ using distance = speed × time."
+    },
+    {
+      "en": "Divide this total distance by $2$ because the sound makes a round trip to the wall and back."
+    }
+  ],
+  "tags": [
+    "echo",
+    "minimum-distance",
+    "persistence-of-hearing",
+    "speed-of-sound"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 34.4,
+      "feedback": {
+        "en": "$34.4\\ \\mathrm{m}$ is the round-trip path. The wall is at half of that distance."
+      }
+    },
+    {
+      "value": 3440,
+      "feedback": {
+        "en": "This divides $344$ by $0.10$. Distance is speed multiplied by time."
+      }
+    }
+  ]
+}

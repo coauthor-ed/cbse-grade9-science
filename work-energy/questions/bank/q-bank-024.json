@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-024",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "potential-energy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A toy car uses a wind-up steel spring. When the key is turned, the spring is wound into tight coils. What form of energy is stored in the wound spring?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Elastic potential energy"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Turning the key deforms the spring coils, doing work that is stored as elastic potential energy."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Kinetic energy"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The wound spring is stationary while held in place, so it does not possess kinetic energy."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Gravitational potential energy"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The energy is stored by changing the shape of the spring, not by raising it to a height above the ground."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Thermal energy"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The work done deforms the spring reversibly, storing mechanical potential energy rather than heating it up."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "When an external force winds or compresses a spring, work is done to deform its shape. This work is stored in the deformed spring as elastic potential energy. When released, this stored energy can do work by unwinding and propelling the toy car."
+  },
+  "hints": [
+    {
+      "en": "Think about whether the energy is stored because of the spring's speed, its height, or its altered shape."
+    },
+    {
+      "en": "Energy stored in a body due to deformation or change in shape is called elastic potential energy."
+    }
+  ],
+  "tags": [
+    "potential-energy",
+    "elastic-potential-energy",
+    "deformation",
+    "spring"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

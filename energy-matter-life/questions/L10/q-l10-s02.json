@@ -1,0 +1,105 @@
+{
+  "id": "q-l10-s02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A small green plant stays in a sealed glass jar in deep shade for a day. The oxygen in the jar falls a little, and the carbon dioxide rises a little. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Respiration uses more oxygen than photosynthesis makes"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. In weak light, photosynthesis cannot keep up with respiration."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Photosynthesis uses oxygen and gives out carbon dioxide"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is the wrong way round. Photosynthesis uses CO2 and gives out oxygen."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Oxygen leaks out through the glass of the jar"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The jar is sealed, so no gas can leave it."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Plants only make oxygen, so the readings are wrong"
+      },
+      "misconception": "plants-do-not-respire",
+      "isCorrect": false,
+      "feedback": {
+        "en": "Plants also respire, so these readings are what we should expect."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "In deep shade the plant makes little food by photosynthesis, but its cells keep respiring. So it uses more oxygen than it makes."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Plants respire only at night, so in the deep shade the plant uses oxygen."
+      },
+      "feedback": {
+        "en": "Plants respire by day and by night. Deep shade only slows photosynthesis."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "In weak light, photosynthesis takes in oxygen and gives out carbon dioxide."
+      },
+      "feedback": {
+        "en": "Photosynthesis always takes in CO2 and gives out oxygen. In weak light it is only slow."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Plants respire all the time, using oxygen and releasing carbon dioxide. Photosynthesis does the opposite, but it needs light. In deep shade it is too slow to keep up with respiration, so oxygen falls and carbon dioxide rises."
+  },
+  "hints": [
+    {
+      "en": "A plant does two opposite things with gases. Name them."
+    },
+    {
+      "en": "Which of the two needs light?"
+    }
+  ],
+  "tags": [
+    "oxygen-cycle",
+    "respiration",
+    "photosynthesis",
+    "plants",
+    "balance"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:23.060Z",
+    "reviewedBy": "review-bar"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "q-l08-s06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A lump of coal is burnt in a stove. Which statement about its carbon is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It is new carbon, made as the coal burns"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Burning makes no new carbon. This carbon was in the air long ago."
+      },
+      "misconception": "burnt-carbon-is-new"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It was in the air long ago, and returns as CO2"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Plants took it from the air, and burning releases it as CO2."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is destroyed, and leaves the cycle for ever"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Carbon is not destroyed. It joins the air as CO2."
+      },
+      "misconception": "mass-lost-when-burning"
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It all stays behind in the ash of the stove"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Most of the carbon leaves as CO2. It does not stay in the ash."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Dead plants were buried and became coal over millions of years. Burning the coal releases that carbon as CO2 in a very short time, so it joins the fast cycle again."
+  },
+  "hints": [
+    {
+      "en": "Where did the plants that became coal get their carbon?"
+    }
+  ],
+  "tags": [
+    "carbon-cycle",
+    "fossil-fuels",
+    "timescale",
+    "combustion"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:12.746Z",
+    "reviewedBy": "review-bar"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Plants took the carbon from the air by photosynthesis long ago, and burning gives the same carbon back to the air as CO2."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Burning joins the carbon with oxygen and makes carbon that did not exist before."
+      },
+      "feedback": {
+        "en": "The carbon is not new. It was taken from the air long ago."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Fire destroys carbon, so the carbon in the air is a different carbon."
+      },
+      "feedback": {
+        "en": "Carbon is not destroyed. It joins the air as CO2."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

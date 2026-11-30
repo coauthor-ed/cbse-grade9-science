@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-044",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "topicId": "winds-local-planetary",
+  "chapterId": "iesc1-ch13",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "After sunset, a mountain breeze blows down the slopes into the valley."
+  },
+  "reason": {
+    "en": "At night the slopes stay warmer than the valley floor, so the air over them is light."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "The Reason is not true, so it cannot explain the Assertion. The slopes lose heat faster than the valley floor."
+    },
+    "b": {
+      "en": "The Reason is false. The slopes become cooler than the valley floor after sunset."
+    },
+    "c": {
+      "en": "Yes. The Assertion is true, and the Reason is false."
+    },
+    "d": {
+      "en": "The Assertion is true. A mountain breeze does blow down the slopes after sunset."
+    }
+  },
+  "explanation": {
+    "en": "After sunset the slopes lose heat faster and become cooler than the valley floor. The air over the slopes becomes cooler and denser, and it flows down into the valley. This flow is the mountain breeze. So the Assertion is true, but the Reason is false."
+  },
+  "hints": [
+    {
+      "en": "Judge each statement alone first. After sunset, which cools faster: the slopes or the valley floor?"
+    }
+  ],
+  "tags": [
+    "mountain-breeze",
+    "local-winds",
+    "uneven-heating"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

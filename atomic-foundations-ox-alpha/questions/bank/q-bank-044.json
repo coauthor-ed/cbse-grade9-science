@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-044",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch8",
+  "topicId": "bohr-stability",
+  "bloomLevel": "analyze",
+  "assertion": { "en": "In Rutherford's model, a revolving electron should spiral into the nucleus." },
+  "reason": { "en": "The positive nucleus pulls the negative electron towards it all the time." },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": { "en": "The pull only bends the electron's path. It takes no energy away. The Earth is pulled by the Sun all the time, and its path does not shrink." },
+    "c": { "en": "The Reason is true. The nucleus and the electron have opposite charges, so the nucleus does pull on the electron." },
+    "d": { "en": "The Assertion is true. Older physics predicts that the electron in Rutherford's atom spirals in." }
+  },
+  "explanation": { "en": "Both statements are true. But a pull that only turns a moving object takes no energy from it. The real cause is the charge: an accelerating charge gives out light. That light carries energy away, so the electron spirals in." },
+  "hints": [
+    { "en": "The Sun pulls the Earth all the time too. Does the Earth spiral into the Sun?" }
+  ],
+  "tags": ["rutherford-model", "radiation", "misconception-force-vs-radiation"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

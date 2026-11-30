@@ -22,7 +22,17 @@
       "blockRef": "blocks/L02/blk-l02-s3.json"
     },
     {
-      "blockRef": "questions/L02/q-l02-q1.json"
+      "blockRef": "questions/L02/q-l02-q1.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "tis-near-is-enough": "detours/L02-d-close-not-joined.json",
+          "tis-arrangement-irrelevant": "detours/L02-d-same-tissues.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L02/blk-l02-s5.json"

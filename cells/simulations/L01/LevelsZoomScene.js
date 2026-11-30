@@ -69,7 +69,7 @@ export class LevelsZoomScene extends SvgScene {
     if (lit === 'cell') {
       s += animalCell(cx, cy - 4, Math.min(W, H) * 0.4, { seed: 9 }) + label(cx, H - 18, 'the cell: still the unit', { size, display: true });
     } else if (lit === 'tissue') {
-      s += sheet(cx, cy - 4, W * 0.86, H * 0.74, 20, lit) + label(cx, H - 18, 'tissue: similar cells, similar work', { size, display: true });
+      s += `<g data-narr="tissue">${sheet(cx, cy - 4, W * 0.86, H * 0.74, 20, lit)}</g>` + label(cx, H - 18, 'tissue: similar cells, similar work', { size, display: true });
     } else if (lit === 'organ') {
       const k = H / 372;
       s += `<g transform="translate(${n1(cx)} ${n1(H * 0.06)}) scale(${n1(k)})">${lungs()}</g>` + label(cx, H - 14, 'organ: the lungs hold several tissues', { size, display: true });

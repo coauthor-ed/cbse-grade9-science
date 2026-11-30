@@ -1,0 +1,106 @@
+{
+  "id": "q-l10-s01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Scientists keep measuring the sea while CO2 in the air keeps rising and the water keeps warming. Which pair of changes do they expect?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Less acidic water, and warm water takes up more"
+      },
+      "misconception": "warm-sea-takes-more-co2",
+      "isCorrect": false,
+      "feedback": {
+        "en": "CO2 makes sea water more acidic, and warm water takes up less of it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Less acidic water, and warm water takes up less"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The second part is right, but dissolved CO2 makes the water more acidic."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "More acidic water, and warm water takes up more"
+      },
+      "misconception": "warm-sea-takes-more-co2",
+      "isCorrect": false,
+      "feedback": {
+        "en": "The first part is right, but warm water takes up less CO2."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "More acidic water, and warm water takes up less"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Both changes harm the sea and its living things."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The sea takes in CO2, and dissolved CO2 makes the water more acidic. Warmer water has less capacity to take up CO2, like a warm soda that loses its fizz faster."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Sea water becomes more acidic because it gets warmer."
+      },
+      "feedback": {
+        "en": "Warmth does not make the water acidic. It is the extra CO2 that the sea takes in."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The sea takes in oxygen from the air, and that makes the water more acidic."
+      },
+      "feedback": {
+        "en": "It is the extra CO2 that the sea takes in which makes the water more acidic."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "CO2 absorbed by the sea makes the water more acidic, which could threaten plankton and coral reefs. Warmer water has less capacity to absorb CO2, so the ocean becomes a less effective carbon sink."
+  },
+  "hints": [
+    {
+      "en": "There are two separate changes. Take them one at a time."
+    },
+    {
+      "en": "Does warm soda hold its gas better or worse than cold soda?"
+    }
+  ],
+  "tags": [
+    "carbon-cycle",
+    "carbon-sink",
+    "ocean",
+    "acidity",
+    "plankton",
+    "warming"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:23.060Z",
+    "reviewedBy": "review-bar"
+  }
+}

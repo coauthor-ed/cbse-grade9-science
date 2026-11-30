@@ -29,7 +29,11 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "No. A muscle that contracts with no tendon and no bone only bunches up. The pull must reach a bone that can move at a joint."
+        "en": "No. Think back to the arm with the cut tendon. The biceps still contracted. Did the bag leave the floor?"
+      },
+      "misconception": "tis-movement-is-muscles-alone",
+      "probe": {
+        "en": "When the biceps shortens, what does its pull have to reach before the forearm moves?"
       }
     },
     {
@@ -72,5 +76,33 @@
   "correctOptionId": "a",
   "explanation": {
     "en": "Lifting a bag needs every link in the chain. Nervous tissue sends the instruction, the muscle contracts, the tendon passes the pull to the bone, and the bone moves at a joint. Remove any one of these, and the bag stays on the floor."
-  }
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Only muscles can make a pull, and a pull is all that a movement needs."
+      },
+      "feedback": {
+        "en": "The pull is needed, but it is not enough. With the tendon cut, the biceps still pulled and the bag stayed on the floor."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Joints bend by themselves, so the muscles only have to hold the bones steady."
+      },
+      "feedback": {
+        "en": "A joint lets bones move, but it cannot move them. A muscle has to pull on the bone."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Each part does one job in a chain: a signal, a pull, the pull passed to a bone, and movement at a joint. Take one away and the bag stays down."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

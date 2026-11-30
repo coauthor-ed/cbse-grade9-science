@@ -1,0 +1,1 @@
+**Step 1 - Oxygen released.** Only photosynthesis releases oxygen into the air, and the trees that did this are gone. Burning does not make oxygen. It uses oxygen. So the oxygen released by the land goes down, which removes the option that says "more".

@@ -30,7 +30,7 @@ First guess which method will separate brass, then try each one on each metal:
 <!-- STEP -->
 ## Why nothing works
 
-An alloy is a solid solution: the metals are mixed evenly all the way through. Each method needs a difference between parts that are apart from one another, and here there are no such parts.
+<!-- CUE:focus.alloy -->An alloy is a solid solution: the metals are mixed evenly all the way through. Each method needs a difference between parts that are apart from one another, and here there are no such parts.
 
 **Physical methods cannot separate the components of an alloy.**
 

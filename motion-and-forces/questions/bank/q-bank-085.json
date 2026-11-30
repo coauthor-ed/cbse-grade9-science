@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-085",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "second-law-and-weight",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Is each statement about weight true or false?"
+  },
+  "statements": [
+    {
+      "id": "1",
+      "text": {
+        "en": "Weight is the force with which the Earth pulls an object."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "2",
+      "text": {
+        "en": "A heavier object falls with a larger acceleration than a lighter one."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The acceleration g does not depend on the mass of the object. Both fall with the same acceleration."
+      }
+    },
+    {
+      "id": "3",
+      "text": {
+        "en": "A mass of 1 kg has a weight of 9.8 N."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "4",
+      "text": {
+        "en": "The weight of an object of mass m is found from W = mg."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    }
+  ],
+  "explanation": {
+    "en": "Weight is the pull of the Earth, found from F = mg. A 1 kg mass weighs 9.8 N. The value of g does not depend on the mass, so a heavy and a light object fall with the same acceleration."
+  },
+  "hints": [
+    {
+      "en": "Does g change when the mass changes?"
+    }
+  ],
+  "tags": [
+    "weight",
+    "mass"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:16.180Z"
+  }
+}

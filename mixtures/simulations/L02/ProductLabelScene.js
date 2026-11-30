@@ -1,6 +1,7 @@
 import { DomSimulation } from 'simulations/base/DomSimulation.js';
 import { esc } from 'simulations/base/SimUi.js';
 import { SIM_LOOK_DOM_CSS, noteLineHtml, burst } from 'simulations/base/kit/SimLookDom.js';
+import { na } from 'simulations/base/kit/SimNarration.js';
 import {
   flowTabsHtml, flowStageHtml, flowDeckHtml, flowChoiceHtml, setFlowChoice, flowCompareHtml,
   showFlowPanel, bindFlow,
@@ -80,13 +81,13 @@ const GLYPH = {
 const MARK = { yes: '\u2713', no: '\u2717' };
 
 /** A bottle: cap, neck, a glass body with liquid, and the printed sticker in front. */
-function bottleHtml({ tone, sticker, stamp = '', tall = 0, slices = '', cls = '' }) {
+function bottleHtml({ tone, sticker, stamp = '', tall = 0, slices = '', cls = '', narr = '' }) {
   const body = tall ? ` style="--tall:${tall}px"` : '';
   return `<div class="pl-bottle ${cls}" style="--c:var(--sim-series-${tone})">
     <span class="pl-bottle__cap"></span><span class="pl-bottle__neck"></span>
     <div class="pl-bottle__body"${body}>${slices || '<span class="pl-bottle__liquid"></span>'}
       <span class="pl-bottle__shine"></span>
-      ${sticker ? `<div class="pl-sticker">${sticker}</div>` : ''}
+      ${sticker ? `<div class="pl-sticker"${na(narr)}>${sticker}</div>` : ''}
     </div>
     ${stamp ? `<span class="pl-stamp">${esc(stamp)}</span>` : ''}
   </div>`;
@@ -397,7 +398,7 @@ export class ProductLabelScene extends DomSimulation {
       + `<span class="pl-nrow__pip" aria-hidden="true"></span><span class="pl-nrow__name">${esc(n.name)}</span>`
       + `<span class="pl-nrow__g">${esc(fmt(n.g))} g</span></button>`).join('');
     const pouch = `<div class="pl-pouch"><div class="pl-pouch__brand">MILK POWDER</div>`
-      + `<div class="pl-pouch__label"><div class="pl-per"><span>Nutrition</span><span>per 100 g</span></div>${rows}</div></div>`;
+      + `<div class="pl-pouch__label"${na('table')}><div class="pl-per"><span>Nutrition</span><span>per 100 g</span></div>${rows}</div></div>`;
 
     // Lay the tapped nutrients into 100 squares, in the order they were tapped.
     const cells = [];
@@ -525,7 +526,7 @@ export class ProductLabelScene extends DomSimulation {
     const phone = this.root?.classList.contains('sim-dom-root--portrait');
     const tall = phone ? Math.round((ml / 100) * 14 + 4) : Math.round((ml / 100) * 22 + 78);
     const sticker = `${pctHtml('5', ['w', 'v'])}<span class="pl-sticker__name">Glucose</span>`;
-    const bottle = bottleHtml({ tone: 1, sticker, tall, slices, stamp: `${ml} mL` });
+    const bottle = bottleHtml({ tone: 1, sticker, tall, slices, stamp: `${ml} mL`, narr: 'label' });
 
     let side;
     if (!this._sizeGuess) {

@@ -1,0 +1,141 @@
+{
+  "id": "q-bank-023",
+  "type": "semantic-descriptive@1",
+  "difficulty": "hard",
+  "topicId": "meiosis-and-variation",
+  "bloomLevel": "analyse",
+  "prompt": {
+    "en": "Answer three parts about meiosis. (a) How does it stop the chromosome number from doubling in every generation? (b) How does it make gametes differ from each other? (c) Why does this difference matter for a species?"
+  },
+  "rubric": [
+    {
+      "id": "halving-chromosome-number",
+      "label": {
+        "en": "Meiosis halves the chromosome number in gametes, so joining two gametes gives back the full number, not double."
+      },
+      "level1": {
+        "en": "What happens to the chromosome number when a gamete is made, and again when two gametes join?"
+      },
+      "clue": {
+        "en": "Each human gamete has 23 chromosomes. Two gametes join, so the zygote has 46, the same as the parents."
+      },
+      "level2Template": {
+        "en": "Meiosis halves the chromosome number in each gamete, so when two gametes join, the zygote gets back the ___."
+      },
+      "accepted": [
+        "full number",
+        "full number of chromosomes",
+        "original number",
+        "same number as the parents",
+        "normal number"
+      ]
+    },
+    {
+      "id": "independent-segregation",
+      "label": {
+        "en": "The chromosomes of each pair separate at random, so each gamete gets a different mix."
+      },
+      "level1": {
+        "en": "Each gamete gets one chromosome from each pair. Is it always the same one?"
+      },
+      "clue": {
+        "en": "Which chromosome of a pair goes into a gamete is a matter of chance, and this happens for every pair."
+      },
+      "level2Template": {
+        "en": "The chromosomes of each pair separate at random, so each gamete gets a different ___ of chromosomes."
+      },
+      "accepted": [
+        "mix",
+        "combination",
+        "set",
+        "mixture"
+      ]
+    },
+    {
+      "id": "survival-and-adaptation",
+      "label": {
+        "en": "Variation means some individuals can survive a change in their surroundings, so the species goes on."
+      },
+      "level1": {
+        "en": "If every member of a species were the same, what would happen when the surroundings changed?"
+      },
+      "clue": {
+        "en": "When individuals differ, some of them may cope with a new disease or a change in weather."
+      },
+      "level2Template": {
+        "en": "Because individuals differ, some of them can ___ when their surroundings change, so the species survives."
+      },
+      "accepted": [
+        "adapt",
+        "survive",
+        "cope",
+        "adapt better"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "(a) Same number"
+      },
+      "text": {
+        "en": "Meiosis halves the chromosome number in each gamete, so when two gametes join, the zygote gets back the ___."
+      },
+      "rubricId": "halving-chromosome-number"
+    },
+    {
+      "eyebrow": {
+        "en": "(b) New mixes"
+      },
+      "text": {
+        "en": "The chromosomes of each pair separate at random, so each gamete gets a different ___ of chromosomes."
+      },
+      "rubricId": "independent-segregation"
+    },
+    {
+      "eyebrow": {
+        "en": "(c) Why it matters"
+      },
+      "text": {
+        "en": "Because individuals differ, some of them can ___ when their surroundings change, so the species survives."
+      },
+      "rubricId": "survival-and-adaptation"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "Meiosis halves the chromosome number: a human gamete has 23, not 46. Two gametes join, so the zygote has 46 again, and the number stays the same from one generation to the next. In meiosis, the chromosomes of each pair separate at random, so each gamete carries a different mix. This variation means some individuals can adapt when surroundings change, which helps the species survive."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-023.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Answer three things: the number, the mix, and why the mix matters."
+    }
+  ],
+  "tags": [
+    "meiosis",
+    "chromosome-number",
+    "variation",
+    "adaptation"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: prompt split into three short parts (was one 39-word sentence); rubric and slide in plain words"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

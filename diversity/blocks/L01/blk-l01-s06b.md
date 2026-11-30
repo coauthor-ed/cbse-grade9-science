@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## From Broad to Detailed
 
-Here is the answer to our question. Scientists often look at broad, easily visible features first, and then at more detailed ones. Your book gives seven criteria. Tap each one to see what it says about a tiger:
+<!-- CUE:focus.all -->Here is the answer to our question. Scientists often look at broad, easily visible features first, and then at more detailed ones. Your book gives seven criteria. Tap each one to see what it says about a tiger:
 
 - External features
 - Mode of nutrition

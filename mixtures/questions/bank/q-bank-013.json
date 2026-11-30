@@ -1,0 +1,21 @@
+{
+  "id": "q-bank-013",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "concentration-solubility",
+  "bloomLevel": "understand",
+  "stem": { "en": "Solubility in g per 100 g of water:\nPotassium nitrate: 21 at 10 \u00b0C, 45 at 30 \u00b0C, 106 at 60 \u00b0C.\nCommon salt: 36 at 10 \u00b0C, 36.3 at 30 \u00b0C, 37 at 60 \u00b0C.\nIs each statement true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "At 60 \u00b0C, 106 g of potassium nitrate can dissolve in 100 g of water." }, "isTrue": true },
+    { "id": "2", "text": { "en": "From 10 \u00b0C to 60 \u00b0C, the solubility of common salt rises by more than 10 g." }, "isTrue": false },
+    { "id": "3", "text": { "en": "At 10 \u00b0C, common salt dissolves more than potassium nitrate." }, "isTrue": true },
+    { "id": "4", "text": { "en": "Potassium nitrate is less soluble at 60 \u00b0C than at 30 \u00b0C." }, "isTrue": false }
+  ],
+  "explanation": { "en": "Read each value with its temperature. Potassium nitrate rises from 21 g to 106 g, a very large rise. Common salt goes only from 36 g to 37 g, a rise of 1 g. At 10 \u00b0C salt (36 g) is more soluble than potassium nitrate (21 g), but by 30 \u00b0C potassium nitrate is ahead (45 g against 36.3 g)." },
+  "hints": [
+    { "en": "A solubility is only complete with its temperature. Find the right column first." }
+  ],
+  "tags": ["solubility", "table", "temperature"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten for L02 (old 013 keyed frost as crystallization, contradicting L03); values copied from the chapter's solubility table"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

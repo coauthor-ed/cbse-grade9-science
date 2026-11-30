@@ -1,0 +1,42 @@
+{
+  "id": "q-bank-035",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "pollination-and-fertilisation",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "A flower with dull petals, no scent and no nectar cannot be pollinated."
+  },
+  "reason": {
+    "en": "In plants such as wheat, light pollen is carried by wind to a long, feathery stigma."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "Check the Assertion. Bright colour, scent and nectar attract insects, but wind needs none of them."
+    },
+    "b": {
+      "en": "The Assertion is false. Wheat flowers are dull, and yet they are pollinated by wind."
+    },
+    "c": {
+      "en": "It is the other way round. The Reason is true, and it shows that the Assertion is false."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is false. Colour, scent and nectar attract insects and birds, but not every flower needs them. The Reason is true. In wheat, maize and rice, wind carries light, small pollen to a long, feathery stigma that traps it. These dull flowers are still pollinated."
+  },
+  "hints": [
+    {
+      "en": "Does every flower need an animal to carry its pollen?"
+    }
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: new angle away from L05 s02/s03 (pollen counts): dull flowers are still wind-pollinated; Assertion false, Reason true, key d"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "blk-l06-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L06/blk-l06-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Up the slopes, as it did by day"
+    },
+    {
+      "id": "b",
+      "text": "It stops until the Sun rises"
+    },
+    {
+      "id": "c",
+      "text": "Down the slopes into the valley"
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L06/HillValleyScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:55.057Z",
+    "reviewedBy": "review-bar"
+  }
+}

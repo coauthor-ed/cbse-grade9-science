@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-097",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "isotopes-atomic-mass",
+  "bloomLevel": "apply",
+  "stem": { "en": "Find the molecular mass of ammonia, $\\text{NH}_3$, in u. Atomic masses: N = 14 u, H = 1 u." },
+  "expectedValue": 17,
+  "tolerance": 0,
+  "unit": "u",
+  "wrongValues": [
+    { "value": 15, "feedback": { "en": "The small 3 means three hydrogen atoms. Count each of them." } },
+    { "value": 45, "feedback": { "en": "The 3 belongs to hydrogen only. There is one nitrogen atom." } }
+  ],
+  "explanation": { "en": "One ammonia molecule has 1 nitrogen atom and 3 hydrogen atoms. Molecular mass = $14 + (1 \\times 3) = 17$ u." },
+  "hints": [
+    { "en": "Count the atoms of each element in one molecule. Then add their masses." }
+  ],
+  "tags": ["molecular-mass", "calculation"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

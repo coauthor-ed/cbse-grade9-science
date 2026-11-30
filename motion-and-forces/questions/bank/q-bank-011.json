@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-011",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "distance-and-displacement",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Right of O is positive. Kabir starts at O, walks 70 m right, then 90 m left. Find his displacement, in m."
+  },
+  "expectedValue": -20,
+  "tolerance": 0.1,
+  "unit": "m",
+  "wrongValues": [
+    {
+      "value": 20,
+      "feedback": {
+        "en": "Dropped the sign. He ends on the left of O, so the displacement is negative."
+      }
+    },
+    {
+      "value": 160,
+      "feedback": {
+        "en": "Added the two walks. That is the distance travelled, not the displacement."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "He ends at 70 m - 90 m = -20 m from O. The minus sign shows he is on the left of O. His displacement is -20 m. His distance travelled is 160 m."
+  },
+  "hints": [
+    {
+      "en": "Where does he end, compared with O? Which side of O is that?"
+    }
+  ],
+  "tags": [
+    "displacement",
+    "sign",
+    "numeric"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:06.713Z"
+  }
+}

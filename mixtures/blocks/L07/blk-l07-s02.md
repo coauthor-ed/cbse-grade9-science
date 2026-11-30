@@ -3,7 +3,7 @@
 <!-- STEP -->
 ## The tube lies on its side
 
-Each tube hangs in a small bucket on the arm of a part called the rotor. When the rotor starts to turn, the buckets swing out until the tubes lie almost **horizontal**, with their bottoms pointing away from the centre.
+Each <!-- CUE:focus.tube -->tube hangs in a small bucket on the arm of a part called the <!-- CUE:focus.rotor -->rotor. When the rotor starts to turn, the buckets swing out until the tubes lie almost **horizontal**, with their bottoms pointing away from the centre.
 
 Now turn up the speed and watch the mud. It moves along the tube to the far end, and that far end is the bottom of the tube.
 

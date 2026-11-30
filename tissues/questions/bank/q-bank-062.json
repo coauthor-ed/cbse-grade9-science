@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-062",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "totipotency",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Steward put single carrot phloem cells in a nutrient medium. What did he find?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "They made only a mass of cells."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. The mass formed first, but it went on to form roots, a shoot and a whole plant."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "They grew into whole plants."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The cells divided into a mass, and the mass grew into a complete carrot plant."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "They stayed as single cells."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. Phloem cells do not divide inside the carrot, but in the medium they began to divide."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "They died in the medium."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. The medium had sugars and hormones, and the cells divided and grew."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Steward kept single phloem cells of a carrot in a nutrient medium with sugars and hormones. The cells divided and formed a mass of cells. The mass then grew into a complete carrot plant."
+  },
+  "hints": [
+    {
+      "en": "Think about what happened after the cells first formed a mass."
+    }
+  ],
+  "tags": [
+    "totipotency"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer E 2026-11-19: key b; source chapter lines 738-745"
+    ],
+    "reviewedAt": "2026-11-19T13:44:25.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

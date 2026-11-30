@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-046",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "animal-phyla-and-chordates",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Riya puts a leech and a prawn in one phylum, because both bodies are made of segments. What is wrong with her rule?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A leech has no segments at all" },
+      "isCorrect": false,
+      "feedback": { "en": "A leech is a segmented worm, so its body does have segments. The problem is elsewhere." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Only worms can have segments" },
+      "isCorrect": false,
+      "feedback": { "en": "Arthropods have segmented bodies too. A prawn, a crab and an insect all do." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "One shared feature is too little" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. A phylum is decided by a set of features, not by one feature two animals share." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Water animals have no segments" },
+      "isCorrect": false,
+      "feedback": { "en": "Where an animal lives does not remove its segments. Both animals here have them." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Both bodies are made of segments, so Riya's first look is right. But a group is decided by a set of features. The prawn also has jointed legs and a hard outer covering, like a crab. So it belongs to Arthropoda. The leech has neither. It is a segmented worm, in Annelida."
+  },
+  "hints": [
+    { "en": "Look past the segments. Which other features does a prawn have?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["annelida", "arthropoda", "segments"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

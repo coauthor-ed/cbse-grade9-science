@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-011",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "sound-propagation-and-media",
+  "bloomLevel": "analyse",
+  "assertion": {
+    "en": "Two astronauts standing a few metres apart on the Moon cannot hear each other speak without their radios."
+  },
+  "reason": {
+    "en": "Sound needs a medium to travel, and the Moon has no air around it."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true. With no air, there is nothing between the astronauts to carry the sound. So R does explain A."
+    },
+    "c": {
+      "en": "R is true. Sound needs a medium, and the Moon has no air."
+    },
+    "d": {
+      "en": "A is true. With no air between them, the astronauts cannot hear each other directly."
+    }
+  },
+  "explanation": {
+    "en": "Both A and R are true, and R explains A. Sound needs a medium to travel. The Moon has no air, so the space between the astronauts is nearly a vacuum. Nothing carries the sound of their voices, so they talk through the radios in their spacesuits."
+  },
+  "hints": [
+    {
+      "en": "What does sound need in order to travel?"
+    },
+    {
+      "en": "Is there air between the two astronauts?"
+    }
+  ],
+  "tags": [
+    "vacuum",
+    "moon",
+    "medium-requirement"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: 'mechanical wave' (L03) removed from R and feedback; radio-wave physics removed from the explanation"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

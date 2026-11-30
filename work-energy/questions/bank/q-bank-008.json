@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-008",
+  "type": "semantic-descriptive@1",
+  "difficulty": "hard",
+  "topicId": "work-constant-force",
+  "bloomLevel": "analyse",
+  "mode": "full-answer",
+  "prompt": {
+    "en": "A bullock pulls a loaded cart along a level village road. The rope pulls the cart forward with a force of $400\\ \\mathrm{N}$. The cart moves $25\\ \\mathrm{m}$ forward. The rope also pulls back on the bullock with $400\\ \\mathrm{N}$, and the bullock also walks $25\\ \\mathrm{m}$ forward. Find the work done by the rope on the cart. Find the work done by the rope on the bullock. Explain why one is positive and the other negative."
+  },
+  "rubric": [
+    {
+      "id": "work-on-cart",
+      "label": { "en": "Work by the rope on the cart is +10000 J (force and displacement in the same direction)" },
+      "level1": { "en": "The pull on the cart and the cart's displacement point the same way. Use W = Fs." },
+      "clue": { "en": "400 N forward times 25 m forward gives positive work." },
+      "level2Template": { "en": "The rope does ___ of work on the cart." },
+      "accepted": ["10000 J", "+10000 J", "10000", "10000 joules", "positive 10000 J"]
+    },
+    {
+      "id": "work-on-bullock",
+      "label": { "en": "Work by the rope on the bullock is -10000 J" },
+      "level1": { "en": "The rope pulls the bullock backward, but the bullock moves forward." },
+      "clue": { "en": "The force is 400 N and the displacement is 25 m, in opposite directions." },
+      "level2Template": { "en": "The rope does ___ of work on the bullock." },
+      "accepted": ["-10000 J", "-10000", "minus 10000 J", "negative 10000 J", "-10000 joules"]
+    },
+    {
+      "id": "sign-reason",
+      "label": { "en": "Explains the signs: on the cart the force is along the displacement; on the bullock it is opposite to the displacement" },
+      "level1": { "en": "Compare the direction of each force with the direction its body moves." },
+      "clue": { "en": "Work is negative when the force acts opposite to the displacement." },
+      "level2Template": { "en": "On the bullock, the rope's pull acts ___ to its displacement, so the work is negative." },
+      "accepted": ["opposite", "in the opposite direction", "against", "backward", "opposite direction"]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": { "en": "Work on the cart" },
+      "text": { "en": "The pull and the displacement both point forward, so $W = 400 \\times 25$ = ___." },
+      "rubricId": "work-on-cart"
+    },
+    {
+      "eyebrow": { "en": "Work on the bullock" },
+      "text": { "en": "The pull is backward and the bullock moves forward, so the work is ___." },
+      "rubricId": "work-on-bullock"
+    },
+    {
+      "eyebrow": { "en": "Why the signs differ" },
+      "text": { "en": "Both forces have the same size. On the bullock the force acts ___ to the displacement, so its work is negative." },
+      "rubricId": "sign-reason"
+    }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "explanation": {
+    "en": "On the cart: the force is forward and the cart moves forward, so W = 400 x 25 = +10000 J. On the bullock: the rope pulls back with 400 N while the bullock moves 25 m forward, so W = -400 x 25 = -10000 J. The two forces are equal in size and opposite in direction. Work is positive when the force is along the displacement and negative when it is opposite."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-008.json" } ]
+  },
+  "hints": [
+    { "en": "Work is $W = Fs$ when the force and displacement are along the same line." },
+    { "en": "Give the work a minus sign when the force acts opposite to the displacement." }
+  ],
+  "tags": ["positive-work", "negative-work", "pair-of-forces"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

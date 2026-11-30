@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-020",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "distillation",
+  "bloomLevel": "remember",
+  "stem": { "en": "In a distillation set-up, what is the job of the water condenser?" },
+  "options": [
+    { "id": "a", "text": { "en": "To cool the vapour into liquid" } },
+    { "id": "b", "text": { "en": "To measure the temperature" }, "feedback": { "en": "That is the thermometer's job, with its bulb level with the side arm." } },
+    { "id": "c", "text": { "en": "To filter the mixture" }, "feedback": { "en": "Distillation does not filter anything. It boils, cools and collects." } },
+    { "id": "d", "text": { "en": "To heat the mixture" }, "feedback": { "en": "The burner heats the flask. The condenser does the opposite job." } }
+  ],
+  "correctOptionId": "a",
+  "explanation": { "en": "Vapour leaves the flask and passes down the inner tube of the condenser. Cold water around the tube cools the vapour, and it turns back into liquid, which drips into the conical flask." },
+  "hints": [
+    { "en": "The vapour must turn back into liquid before it can be collected." }
+  ],
+  "tags": ["distillation", "apparatus"],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged; feedback and explanation added"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

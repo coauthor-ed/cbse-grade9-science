@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-008",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "balance-laws-dalton",
+  "bloomLevel": "apply",
+  "stem": { "en": "In a sealed flask, 2.5 g of zinc reacts with 120.0 g of hydrochloric acid. Find the total mass inside afterwards, in g." },
+  "expectedValue": 122.5,
+  "tolerance": 0.05,
+  "unit": "g",
+  "wrongValues": [
+    { "value": 120, "feedback": { "en": "You left out the zinc. The total mass includes the zinc and the acid." } },
+    { "value": 117.5, "feedback": { "en": "You subtracted the zinc. Mass is conserved, so add the two masses." } }
+  ],
+  "explanation": { "en": "The flask is sealed, so the hydrogen cannot escape. Mass at the start = 120.0 g + 2.5 g = 122.5 g. Matter is neither created nor destroyed in a chemical reaction. The reaction makes hydrogen gas, but it stays inside. So the total mass is still 122.5 g." },
+  "hints": [
+    { "en": "The flask is sealed. Can anything enter or leave it?" }
+  ],
+  "tags": ["conservation-of-mass", "closed-system"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

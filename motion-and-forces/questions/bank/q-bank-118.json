@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-118",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "free-body-diagrams-and-pulleys",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A book rests on a table. Which forces does its free-body diagram show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Weight only"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The table touches the book. The table pushes up on it, so there is a second arrow."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Weight and normal force"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Weight pulls down. The table pushes up with the normal force. The two arrows cancel."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Weight, normal force, tension"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Tension is drawn only where a string pulls the book. Here there is no string."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Normal force only"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Weight is always present. It pulls the book straight down."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Weight is always on the diagram. The normal force is drawn where the book presses on a surface. No string pulls the book, so there is no tension. Weight and normal force are equal and opposite, so the book stays at rest."
+  },
+  "hints": [
+    {
+      "en": "Which forces always act? Which act only where the book touches something?"
+    }
+  ],
+  "tags": [
+    "free-body-diagram",
+    "normal-force"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:20.298Z"
+  }
+}

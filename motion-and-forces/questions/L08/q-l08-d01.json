@@ -1,0 +1,98 @@
+{
+  "id": "q-l08-d01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "uniform-circular-motion",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Priya cycles round a circular track. Her speedometer reads 18 km/h all the way. Compare her velocity at the north end of the track with her velocity at the south end."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The same velocity, because her speed is the same."
+      },
+      "isCorrect": false,
+      "misconception": "steady-speed-no-acceleration",
+      "feedback": {
+        "en": "Her speed is the same, 18 km/h at both ends. But at the north end she rides one way and at the south end the opposite way. Velocity includes the direction."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Different: same speed, opposite directions."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Same speed, opposite directions, so two different velocities. Her velocity changed on the way round, so she was accelerating."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Different speeds, because turning slows her down."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The speedometer reads 18 km/h all the way, so her speed does not change. Look at the direction she rides in at each end."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "At the two ends of the track Priya moves at the same speed, 18 km/h, in opposite directions. Velocity has a size and a direction, so her velocity is different at the two ends. A change in velocity is an acceleration, even at a steady speed."
+  },
+  "hints": [
+    {
+      "en": "Which way is she riding at the north end, and which way at the south end?"
+    }
+  ],
+  "tags": [
+    "uniform-circular-motion",
+    "acceleration"
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A steady speedometer reading means nothing about her motion changes."
+      },
+      "feedback": {
+        "en": "The speedometer shows only her speed. It does not show which way she is riding."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "At the two ends she rides in opposite directions, and velocity includes the direction."
+      },
+      "feedback": {
+        "en": "Right. Same size, opposite directions: two different velocities."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Going round a bend always makes a cycle go slower."
+      },
+      "feedback": {
+        "en": "Here the reading stays at 18 km/h on the bends too, so her speed does not drop."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

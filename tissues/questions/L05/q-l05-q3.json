@@ -26,20 +26,39 @@
         "en": "A mature plant cell has one large central vacuole. An animal cell has small vacuoles or none at all."
       },
       "level2Template": {
-        "en": "The ___ cell will have the larger vacuole, because it has a large central vacuole."
+        "en": "A mature ___ that fills most of the cell."
       },
       "accepted": [
-        "plant",
-        "plant cell",
-        "the plant cell",
         "plant cell has a large central vacuole",
-        "large central vacuole"
+        "plant cell has one large central vacuole",
+        "plant cell has a big central vacuole",
+        "plant cell has one big central vacuole",
+        "plant cell has one large vacuole",
+        "plant cells have a large central vacuole",
+        "plant cells have one large central vacuole",
+        "plant cells have larger vacuoles",
+        "plant cell will have the larger vacuole",
+        "plant cell will have a larger vacuole",
+        "plant cell will have the bigger vacuole",
+        "plant cell will have a bigger vacuole",
+        "plant cell will have the larger",
+        "plant cell has the larger",
+        "plant cell has a larger",
+        "plant cell has the bigger",
+        "plant cell has a bigger",
+        "larger vacuole is in the plant cell",
+        "the plant cell, since it has one big vacuole",
+        "the plant cell, because it has one large",
+        "plant cells, because they have a large",
+        "the plant cell, because it has a large",
+        "answer is the plant cell",
+        "it is the plant cell"
       ]
     },
     {
       "id": "mature-assumption",
       "label": {
-        "en": "Assumes a mature plant cell, not a meristem cell"
+        "en": "Assumes the plant cell is mature, fully grown and no longer dividing"
       },
       "level1": {
         "en": "Would your answer be true for every plant cell? Think of the cells near a root tip."
@@ -48,16 +67,36 @@
         "en": "In meristem cells, vacuoles are generally absent. So the answer is true only for a mature, permanent plant cell."
       },
       "level2Template": {
-        "en": "I am assuming that the plant cell is a ___ cell, not a meristem cell."
+        "en": "I am assuming that the ___ and has finished growing."
       },
       "accepted": [
-        "mature",
-        "permanent",
-        "mature permanent",
-        "grown",
-        "differentiated",
-        "not dividing",
-        "old"
+        "plant cell is mature",
+        "plant cell is a mature",
+        "plant cell is fully grown",
+        "plant cell is permanent",
+        "plant cell is a permanent",
+        "plant cell is old",
+        "plant cell is no longer dividing",
+        "plant cell has stopped dividing",
+        "plant cell is not dividing",
+        "plant cell has finished growing",
+        "plant cell is differentiated",
+        "the cell is mature",
+        "the cell is a mature",
+        "the cell is fully grown",
+        "the cell is permanent",
+        "the cell is a permanent",
+        "the cell is no longer dividing",
+        "the cell has stopped dividing",
+        "the cell has finished growing",
+        "assuming it is mature",
+        "assume it is mature",
+        "assuming it is a mature",
+        "assuming it is fully grown",
+        "assume it is fully grown",
+        "assuming a mature plant cell",
+        "assume a mature plant cell",
+        "assumes a mature plant cell"
       ]
     }
   ],
@@ -82,7 +121,7 @@
     }
   ],
   "thresholds": {
-    "high": 0.6,
+    "high": 0.95,
     "low": 0.4,
     "blank": 0.78
   },

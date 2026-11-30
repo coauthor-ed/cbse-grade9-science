@@ -1,0 +1,285 @@
+{
+  "id": "q-bank-047",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "animal-reproductive-strategies",
+  "bloomLevel": "analyze",
+  "passageTitle": {
+    "en": "How young animals get their first food"
+  },
+  "passage": {
+    "en": "Arjun makes a table about four animals he sees near his village. The numbers are rough, typical values.\n\n| Animal | Young at a time | How the young one starts life | First food of the young one |\n|---|---|---|---|\n| Fly | about 100 eggs | hatches as a larva (maggot) | rotten food and manure |\n| Frog | thousands of eggs | hatches as a larva (tadpole) | food it finds in the pond |\n| Pigeon | 2 eggs | hatches as a chick | yolk in the egg, then fed by parents |\n| Goat | 1 or 2 kids | grows inside the mother | the mother's body, then her milk |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-047-i1",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "Which animals in the table have a young one that must feed itself soon after hatching?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Pigeon and goat"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "These young ones are fed by their parents, with food or with milk."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Frog and pigeon"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The pigeon chick is fed by its parents. Only the frog's tadpole fits here."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Fly and frog"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Yes. Both hatch as larvae, and each larva finds its own food."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "All four animals"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The goat kid drinks milk and the pigeon chick is fed, so not all four."
+            }
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": {
+          "en": "The fly and the frog hatch as larvae: a maggot and a tadpole. A larva gets its own food, such as rotten food or food in a pond. The pigeon chick and the goat kid are fed by their parents."
+        },
+        "hints": [
+          {
+            "en": "Read the last column of the table."
+          },
+          {
+            "en": "Look for who feeds the young one."
+          }
+        ]
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-047-i2",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "A fly maggot eats rotten food and grows fast, and later it changes into an adult fly. What is the maggot stage for?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "To gather enough food before the adult body forms"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Yes. The larva is a feeding stage. Once it has enough food, it changes into the adult."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "To lay eggs before it becomes an adult"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "A larva does not lay eggs. Only the adult fly reproduces."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "To stay inside the egg until it is grown"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The maggot has already hatched. It feeds outside the egg."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "To clean the rotten food for its parents"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The maggot eats to grow itself. Its parents do not care for it."
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "An insect egg has only enough yolk to make a larva. The larva gets food by eating organic wastes such as rotten food and manure, and it grows. This is a feeding stage. Once enough food is stored, its body changes into the adult."
+        },
+        "hints": [
+          {
+            "en": "Think about what a larva does most of the time."
+          },
+          {
+            "en": "What does the adult do that the larva does not?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-047-i3",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "A goat kid drinks its mother's milk for some weeks after birth. Which statement fits this?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The kid hatched from an egg with little yolk."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "A goat kid does not hatch from an egg. It grows inside its mother."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The kid is a larva that will change shape later."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "A kid is born looking like a small goat. It has no larva stage."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The kid can find all its own food from birth."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "If it could, it would not need its mother's milk."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Mammals feed their young on milk after birth."
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Yes. Mammals usually feed their young on milk for some time after birth."
+            }
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": {
+          "en": "In mammals, the zygote grows inside the mother's body. After birth, mammals usually feed their young on milk for some time. The goat kid needs this care before it can find its own food."
+        },
+        "hints": [
+          {
+            "en": "Look at the table row for the goat. How does the kid get food?"
+          },
+          {
+            "en": "Which animals feed their young on milk?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "i4",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-047-i4",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "Which pattern does the whole table show?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The more young at a time, the more care each gets."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "It is the other way round. The fly and the frog have the most young and give no care."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Fewer young at a time go with more food from the parent."
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Yes. The pigeon and the goat have one or two young, and feed each one well."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Every young animal is fed by its parents."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The maggot and the tadpole find their own food."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The number of young has nothing to do with feeding."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Look again: the two animals with few young are the two that feed them."
+            }
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": {
+          "en": "A mother cannot give a large store of food to thousands of eggs. So animals with many eggs give each one just enough yolk to make a larva that feeds itself. Animals with few young give each one much more: plenty of yolk and feeding, or growth inside the mother and then milk."
+        },
+        "hints": [
+          {
+            "en": "Compare the first column with the last column."
+          },
+          {
+            "en": "Look at which animals have few young at a time."
+          }
+        ]
+      }
+    }
+  ],
+  "estimatedTimeSec": 300,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: passage gave the blanks and cited textbook table: now copies the chapter table exactly; i1 (unit \"\", percent-of-N) and i2 (percent-of-N) replaced by table-reading mcqs; i3/i4 distractors no longer absurd",
+      "P-018 2026-11-19: set replaced. The old table was the L06 s02 table and i2-i4 repeated L06 s02-s04 keys. New table: how the young of a fly, frog, pigeon and goat get their first food (source 11.4); keys c a d b; no grouped numbers inside maths"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

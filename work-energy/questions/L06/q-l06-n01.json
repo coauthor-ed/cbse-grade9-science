@@ -56,5 +56,32 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-03T12:26:50.051Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A bigger job always needs a bigger power."
+      },
+      "feedback": {
+        "en": "Power is energy divided by time. Twice the energy over twice the time gives the same power."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "$U = mgh$ doubles when $h$ doubles, and $P = E/t$ is twice the energy over twice the time."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The same load needs the same energy, whatever the height."
+      },
+      "feedback": {
+        "en": "The energy gained is $U = mgh$. Twice the height gives twice the energy."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

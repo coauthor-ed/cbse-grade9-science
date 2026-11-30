@@ -112,4 +112,16 @@ export class WombTimelapseScene extends SimScene {
       pill(ctx, c, '2 The young must survive', W / 2, 96, { bg: ink, ink: snow, size: 28, display: true });
     }
   }
+
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. Beat 4 (stage 3) shows the
+  // two challenges as two stacked pills at the top; each window takes its pill and they touch at
+  // y 70 (the pills are only 52 px apart, so 12 px round each would overlap - they touch instead).
+  narrParts() {
+    if ((this._b ?? 0) !== 3) return { 'gametes': null, 'survive': null };
+    const w = 460, x = W / 2 - w / 2;   // both pills are centred; 460 covers the size-28 display text + pad + 12
+    return {
+      'gametes': [x, 10, w, 60],       // pill 1 centre y 44: window y 10..70
+      'survive': [x, 70, w, 60],       // pill 2 centre y 96: window y 70..130 (touch, never overlap)
+    };
+  }
 }

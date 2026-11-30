@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-111",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "forces-on-a-system",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Two carts are tied by a string and pulled together. We want one acceleration for both. What do we take as one system?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Only the cart that is pulled"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The other cart moves too. The system must include both carts."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Only the string"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The string is only a link. The system must include both carts."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both carts and the string"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Both carts and the string together accelerate like one object."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The floor and the pulled cart"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The floor is not part of the moving carts. Take both carts and the string."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "We take both carts and the string as one system. Then only the forces from outside the system matter, and the two carts accelerate like one object."
+  },
+  "hints": [
+    {
+      "en": "Which objects move together with the same acceleration?"
+    }
+  ],
+  "tags": [
+    "system-of-objects"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:19.420Z"
+  }
+}

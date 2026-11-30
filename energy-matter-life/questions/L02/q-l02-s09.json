@@ -1,0 +1,100 @@
+{
+  "id": "q-l02-s09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Two astronauts float outside a space station, with no air around them. One shines a torch at the other and also shouts. What reaches the second astronaut?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both the light and the shout"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The light arrives, but sound needs a medium, and there is no air."
+      },
+      "misconception": "sound-needs-no-medium"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The shout only"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "It is the other way round: sound is the wave that needs a medium."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Neither of them"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Light needs no medium, so it does cross empty space."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The light only"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Light is an EM wave and needs no medium, but sound does."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Light is an electromagnetic wave, so it travels through a vacuum. Sound is a mechanical wave and needs a medium such as air, so the shout does not cross the empty gap."
+  },
+  "hints": [
+    {
+      "en": "Which of these two waves needs a medium?"
+    }
+  ],
+  "tags": [
+    "electromagnetic-waves",
+    "medium",
+    "vacuum",
+    "sound"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:40.729Z",
+    "reviewedBy": "review-bar"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Light is an EM wave and needs no medium. Sound is a mechanical wave and needs a medium, and there is no air."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Light and sound are both waves, so both cross empty space."
+      },
+      "feedback": {
+        "en": "Only EM waves travel through a vacuum. Sound waves are mechanical waves and need a medium."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The astronauts are too far apart to hear a shout."
+      },
+      "feedback": {
+        "en": "Distance is not the reason. With no air between them, the shout cannot travel at all, however close they are."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

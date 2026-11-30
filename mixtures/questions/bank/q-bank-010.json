@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-010",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "concentration-solubility",
+  "bloomLevel": "apply",
+  "stem": { "en": "30 mL of alcohol is mixed with water to make 250 mL of a cleaning liquid. Find the % v/v of alcohol." },
+  "expectedValue": 12,
+  "tolerance": 0.05,
+  "unit": "% v/v",
+  "wrongValues": [
+    { "value": 0.12, "feedback": { "en": "You forgot to multiply by 100. The fraction 30 / 250 must become a percentage." } },
+    { "value": 13.64, "feedback": { "en": "You divided by the volume of water only (220 mL). Divide by the whole solution, 250 mL." } }
+  ],
+  "explanation": { "en": "Volume by volume percentage = (volume of solute / volume of solution) x 100 = (30 mL / 250 mL) x 100 = 12 % v/v." },
+  "hints": [
+    { "en": "Both amounts are volumes. Divide the alcohol by the whole solution." }
+  ],
+  "tags": ["concentration", "volume-by-volume"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged id; changed from a second % m/m plug-in to % v/v (coverage gap)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

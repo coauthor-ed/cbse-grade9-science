@@ -1,12 +1,12 @@
 <!-- STEP -->
 ## A Cell With No Nucleus
 
-You might expect every cell in your body to have a nucleus. A mature **red blood cell** in humans does not have one. This cell is called enucleate.
+You might expect every cell in your body to have a nucleus. A mature <!-- CUE:focus.rbc -->**red blood cell** in humans does not have one. This cell is called enucleate.
 
 <!-- STEP -->
 ## More Room for Haemoglobin
 
-With no nucleus, there is more space for **haemoglobin**, the substance that carries oxygen. So each cell can transport more oxygen to all the cells of the body. The red dots in the picture stand for haemoglobin.
+With no nucleus, there is more space for **haemoglobin**, the substance that carries oxygen. So each cell can transport more oxygen to all the cells of the body. The <!-- CUE:focus.haemoglobin -->red dots in the picture stand for haemoglobin.
 
 <!-- STEP -->
 ## What It Costs

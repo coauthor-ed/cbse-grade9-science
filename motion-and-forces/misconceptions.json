@@ -1,0 +1,563 @@
+{
+  "version": 1,
+  "note": "P-135 (les-07). Ids not in the kit list yet (no kit id fits); added through the bundle file (P-086 route). ai-draft.",
+  "ids": [
+    {
+      "id": "stopping-distance-proportional-to-speed",
+      "topic": "motion",
+      "en": "Twice the speed gives twice the braking distance",
+      "card": {
+        "title": "Twice as fast, twice as far",
+        "killedBy": "With the same brakes, a car at 30 m/s needs 112.5 m to stop, which is four times the 28.1 m of a car at 15 m/s, because the braking distance depends on the speed squared."
+      }
+    },
+    {
+      "id": "kinematics-for-any-motion",
+      "topic": "motion",
+      "en": "The equations of motion work for any motion, even when the acceleration changes",
+      "card": {
+        "title": "One equation for every trip",
+        "killedBy": "On a curved velocity-time graph the slope keeps changing, so no single value of a fits the whole trip; the trip has to be split into parts that each have a constant a."
+      }
+    },
+    {
+      "id": "speed-units-not-converted",
+      "topic": "motion",
+      "en": "A speed in km/h can go straight into an equation with metres and seconds",
+      "card": {
+        "title": "72 km/h is 72 m/s",
+        "killedBy": "A bus at 72 m/s would be going at 72 x 3.6 = 259 km/h, faster than any bus; 72 km/h is only 72 / 3.6 = 20 m/s."
+      }
+    },
+    {
+      "id": "average-speed-is-mean-of-speeds",
+      "topic": "motion",
+      "en": "Average speed is the mean of the speeds on the parts of a trip",
+      "card": {
+        "title": "The mean of the speeds",
+        "killedBy": "A bus speeds up for 10 s, runs 30 s at 20 m/s and brakes for 10 s. It covers 800 m in 50 s, so its average speed is 800 / 50 = 16 m/s. The mean of its part speeds, 10, 20 and 10 m/s, is only 13.3 m/s, because the 20 m/s part lasts longest."
+      }
+    },
+    {
+      "id": "average-speed-uses-part-of-the-time",
+      "topic": "motion",
+      "en": "Average speed is the total distance divided by the time of only one part of the trip, such as the time at full speed or the time spent moving",
+      "card": {
+        "title": "Only part of the time",
+        "killedBy": "A bus speeds up for 10 s, runs 30 s at 20 m/s and brakes for 10 s. It covers 800 m in 50 s, so its average speed is 800 / 50 = 16 m/s. Dividing by the 30 s of the steady run gives 800 / 30 = 26.7 m/s, faster than its top speed of 20 m/s, and no average can be more than the top speed."
+      }
+    },
+    {
+      "id": "force-needed-to-keep-moving",
+      "topic": "motion",
+      "en": "A force is always needed to keep an object moving",
+      "example": "An object moving with a constant velocity needs a net force to keep it moving",
+      "card": {
+        "title": "Pushing-to-move rule",
+        "killedBy": "A block on a floor with no friction kept its velocity with no push at all; a force is needed to change a velocity, not to keep it.",
+        "who": "Aristotle, about 350 BCE"
+      }
+    },
+    {
+      "id": "lurch-needs-a-push",
+      "topic": "motion",
+      "en": "When a bus brakes or starts, some force pushes the passengers forward or back",
+      "example": "A passenger lurches forward when the bus brakes, so the brakes or the air must push her forward",
+      "card": {
+        "title": "Nobody pushed you",
+        "killedBy": "When the bus brakes, the floor, the seats and the air all slow down with it and nothing pushes her forward; her body only keeps the velocity it had while the bus slows under her."
+      }
+    },
+    {
+      "id": "speed-velocity-same",
+      "topic": "motion",
+      "en": "Average speed and the size of average velocity are always equal, so distance and displacement can stand in for each other",
+      "example": "Sarang swims to the far end of a 25 m pool and back in 50 s. A learner says his average speed and average velocity are both 1 m/s.",
+      "card": {
+        "title": "Speed and velocity always match",
+        "killedBy": "Sarang swims 50 m in 50 s but ends where he started: his average speed is 50 / 50 = 1 m/s, while his displacement is 0 m, so his average velocity is 0 m/s."
+      },
+      "authoring": {
+        "status": "approved",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "applied-force-is-net-force",
+      "topic": "motion",
+      "en": "The force you apply is the net force, so friction can be left out when finding the acceleration",
+      "example": "Asha pushes a 40 kg crate with 100 N while friction is 60 N. A learner says a = 100 / 40 = 2.5 m/s^2.",
+      "card": {
+        "title": "The push is the whole force",
+        "killedBy": "Friction pushes back with 60 N, so the net force is 100 - 60 = 40 N and a = 40 / 40 = 1 m/s^2, not 2.5 m/s^2."
+      },
+      "authoring": {
+        "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "distance-uses-final-speed",
+      "topic": "motion",
+      "en": "Distance is the final speed times the time, even when the object starts from rest and speeds up",
+      "example": "A crate goes from rest to 4 m/s in 4 s. A learner says it moves 4 x 4 = 16 m.",
+      "card": {
+        "title": "Distance from the end speed",
+        "killedBy": "The crate's speed grows evenly from 0 to 4 m/s, so its average speed is (0 + 4) / 2 = 2 m/s and it moves 2 x 4 = 8 m, not 16 m."
+      },
+      "authoring": {
+        "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "fast-means-accelerating",
+      "topic": "motion",
+      "en": "A body that moves fast has a large acceleration",
+      "example": "A bus moves at a steady 54 km/h on a straight highway. A learner says its acceleration is large because it is moving fast.",
+      "card": {
+        "title": "Fast means accelerating",
+        "killedBy": "The bus's speedometer stays at 54 km/h: the change in velocity is 54 - 54 = 0 km/h, so its acceleration is 0, while a scooter going from 0 to 20 km/h in 5 s accelerates at about 1.1 m/s2."
+      },
+      "authoring": {
+        "status": "approved",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "acceleration-always-along-motion",
+      "topic": "motion",
+      "en": "Acceleration always points the way the body moves, even when it slows down",
+      "example": "A car slows from 20 m/s to 8 m/s in 4 s. A learner says its acceleration points forward, along its motion.",
+      "card": {
+        "title": "Acceleration follows the motion",
+        "killedBy": "The car's velocity falls from 20 m/s to 8 m/s in 4 s: a = (8 - 20) / 4 = -3 m/s2. The minus sign means the acceleration points backward, opposite to the velocity, while the car still moves forward."
+      },
+      "authoring": {
+        "status": "approved",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "cushion-makes-it-lighter",
+      "topic": "motion",
+      "en": "A soft cushion, packing or mat protects a body by making it lighter or taking away some of its weight",
+      "example": "An athlete lands on a thick mat. A learner says the mat reduces her weight, so the landing hurts less.",
+      "card": {
+        "title": "The cushion makes it lighter",
+        "killedBy": "The packing does not change the mass of the glass, and the mat does not change the athlete's weight. Both make the stop take a longer time, so the acceleration is smaller and F = ma gives a smaller force."
+      },
+      "authoring": {
+        "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "hanging-mass-falls-freely",
+      "topic": "motion",
+      "en": "A block hanging on a string over a pulley falls freely, at g, as if the string were not there",
+      "example": "A 2 kg block hangs on a string tied over a pulley to a 5 kg block on a smooth table. A learner says the hanging block falls at 9.8 m/s^2.",
+      "card": {
+        "title": "It just falls",
+        "killedBy": "The string pulls up on the hanging block while it drags the 5 kg block along. Its 19.6 N weight speeds up 5 + 2 = 7 kg, so a = 19.6 / 7 = 2.8 m/s^2, much less than 9.8 m/s^2."
+      },
+      "authoring": {
+        "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "system-acceleration-uses-one-mass",
+      "topic": "motion",
+      "en": "When a force moves two objects that are joined together, the acceleration is worked out from only one of the two masses (the pulled object or the dragged object) instead of the total mass",
+      "example": "A 15 N force pulls a 4 kg box on a smooth floor, with a 1 kg box tied behind it. A learner says a = 15 / 4 = 3.75 m/s^2, or a = 15 / 1 = 15 m/s^2. With a 2 kg block hanging over a pulley from a 5 kg block on a table, the same belief gives a = 19.6 / 5 = 3.92 m/s^2.",
+      "card": {
+        "title": "Only one of the two masses",
+        "killedBy": "Joined objects move together, so the force has to speed up both masses: divide by the total mass. 15 N on 4 kg + 1 kg gives a = 15 / 5 = 3 m/s^2; 19.6 N on 5 kg + 2 kg gives a = 19.6 / 7 = 2.8 m/s^2."
+      },
+      "authoring": {
+        "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "tension-equals-weight-always",
+      "topic": "motion",
+      "en": "The tension in a string always equals the weight of the block hanging on it, even when that block speeds up",
+      "example": "A 2 kg block hangs on a string tied over a pulley to a 5 kg block on a smooth table. A learner says the tension is 2 x 9.8 = 19.6 N.",
+      "card": {
+        "title": "Tension is the weight",
+        "killedBy": "If the tension were 19.6 N, the forces on the 2 kg hanging block would cancel and it could not speed up. The string pulls the 5 kg table block with T = 5 x 2.8 = 14 N, less than the weight."
+      },
+      "authoring": {
+        "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "scale-reads-true-weight",
+      "topic": "motion",
+      "en": "A scale always reads your true weight, even in an accelerating lift",
+      "example": "A 60 kg person stands on a scale in a lift that accelerates upward at 1 m/s^2. A learner says the scale still reads 60 x 9.8 = 588 N.",
+      "card": {
+        "title": "The scale reads the push",
+        "killedBy": "The scale reads the push N it gives the person. To speed 60 kg upward at 1 m/s^2, N = 60 x (9.8 + 1) = 648 N, more than the 588 N weight; accelerating downward at 1 m/s^2, N = 60 x 8.8 = 528 N."
+      },
+      "authoring": {
+        "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "heavier-falls-faster",
+      "topic": "motion",
+      "en": "A heavier object falls faster than a lighter one in the same place",
+      "example": "Two chains of the same length lie on a smooth table with 2/5 of each hanging over the edge. A learner says the chain with twice the mass slides off faster.",
+      "card": {
+        "title": "Heavy-falls-first rule",
+        "killedBy": "Twice the mass gives twice the hanging weight, but that pull has twice the mass to move: a = (2/5) x 9.8 = 3.92 m/s^2 for both chains, so they slide off together.",
+        "who": "Aristotle, about 350 BCE"
+      },
+      "authoring": {
+        "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "same-start-same-velocity",
+      "topic": "motion",
+      "en": "Two bodies that start from the same place at the same time move at the same velocity",
+      "example": "Joggers P and Q start together from the origin; a learner says they move at the same velocity because both lines start at the origin.",
+      "card": {
+        "title": "Same-start rule",
+        "killedBy": "P and Q both start at the origin, yet at 5 s P is at 15 m and Q at 6 m: P moves at 3 m/s, Q at 1.2 m/s."
+      },
+      "authoring": {
+        "status": "approved",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "graph-height-is-velocity",
+      "topic": "motion",
+      "en": "On a position-time graph, the higher line (or the height read off it) is the faster motion",
+      "example": "A position-time line is flat at 40 m; a learner says the vehicle moves at 40 m/s.",
+      "card": {
+        "title": "Higher-line rule",
+        "killedBy": "Car A's line runs from 60 m to 80 m in 10 s and car B's from 0 m to 50 m: A's line is higher, but A moves at 2 m/s and B at 5 m/s."
+      },
+      "authoring": {
+        "status": "approved",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "velocity-is-position-over-time",
+      "topic": "motion",
+      "en": "Velocity is the position divided by the time at one point, even when the line does not start at O",
+      "example": "A car is at 30 m at 1 s and 90 m at 4 s; a learner gives its velocity as 90 / 4 = 22.5 m/s.",
+      "card": {
+        "title": "One-point rule",
+        "killedBy": "A bicycle stays at 25 m for 20 s: 25 / 20 = 1.25 m/s, but its position never changes, so its velocity is 0 m/s."
+      },
+      "authoring": {
+        "status": "approved",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "catch-up-adds-speeds",
+      "topic": "motion",
+      "en": "When one body chases another the same way, the gap closes at the sum of their speeds",
+      "example": "A bus 100 m ahead moves at 10 m/s and a car follows at 15 m/s; a learner says the car catches up in 100 / 25 = 4 s.",
+      "card": {
+        "title": "Add-the-speeds rule",
+        "killedBy": "After 1 s the car is at 15 m and the bus at 110 m: the gap falls by 15 - 10 = 5 m, not 25 m, so the car needs 20 s."
+      },
+      "authoring": {
+        "status": "approved",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "movable-pulley-full-weight",
+      "topic": "motion",
+      "en": "A movable pulley gives no help: the one string you pull holds the whole weight of the load",
+      "example": "A 10 kg box (weight 98 N) hangs from a movable pulley and you pull with 55 N. A learner says the net force is 55 - 98 = -43 N, so the box would sink.",
+      "card": {
+        "title": "One string holds it all",
+        "killedBy": "The box hangs from two pieces of string, each pulling up with 55 N: 2 x 55 = 110 N is more than 98 N, so the net force is 12 N and the box speeds up at 12 / 10 = 1.2 m/s^2."
+      },
+      "authoring": {
+        "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "string-pulled-equals-lift-height",
+      "topic": "motion",
+      "en": "With a movable pulley, the hand pulls as much string as the load rises",
+      "example": "A box on a movable pulley rises 2.4 m. A learner says 2.4 m of string passed through the hand.",
+      "card": {
+        "title": "Hand moves as far as the load",
+        "killedBy": "Both pieces of string under the pulley get 2.4 m shorter, so 2 x 2.4 = 4.8 m of string passes through the hand."
+      },
+      "authoring": {
+        "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "movable-pulley-halves-string",
+      "topic": "motion",
+      "en": "A movable pulley halves the string you pull, just as it halves the force",
+      "example": "A box on a movable pulley rises 0.8 m. A learner says only 0.4 m of string passed through the hand.",
+      "card": {
+        "title": "Half the force, half the string",
+        "killedBy": "Both pieces of string under the pulley get 0.8 m shorter, so 2 x 0.8 = 1.6 m passes through the hand. Half the force costs twice the string."
+      },
+      "authoring": {
+        "status": "approved",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "vt-slope-is-velocity",
+      "topic": "motion",
+      "en": "The slope of a velocity-time graph gives the velocity, as on a position-time graph",
+      "example": "A cyclist's velocity-time line falls from 15 m/s to 5 m/s in 20 s. A learner says its slope gives the velocity, 10 m/s.",
+      "card": {
+        "title": "Slope is always velocity",
+        "killedBy": "A velocity-time line flat at 10 m/s for 20 s has slope 0 / 20 = 0, yet the body moves at 10 m/s the whole time. The slope is the change in velocity per second: (5 - 15) / 20 = -0.5 m/s2, the acceleration."
+      },
+      "authoring": {
+        "status": "approved",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "vt-slope-is-displacement",
+      "topic": "motion",
+      "en": "The slope of a velocity-time graph gives the displacement (slope and area swapped)",
+      "example": "A cyclist's velocity-time line falls from 15 m/s to 5 m/s in 20 s. A learner says its slope gives the displacement, 200 m.",
+      "card": {
+        "title": "Slope and area swapped",
+        "killedBy": "A car goes from 0 to 8 m/s in 4 s. Its slope is 8 / 4 = 2 in m/s per s, which is m/s2, not m. The area, 1/2 x 4 x 8 = 16 m, is the displacement."
+      },
+      "authoring": {
+        "status": "approved",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "same-force-same-acceleration",
+      "topic": "motion",
+      "en": "The same force gives every object the same acceleration, whatever its mass",
+      "example": "The same cup pulls a cart and a cart of double mass, so both get the same acceleration",
+      "card": {
+        "title": "Same pull, different carts",
+        "killedBy": "The same pull from the cup gave the cart with double the mass a smaller acceleration; a 60 N push gives a 20 kg handcart 3 m/s² but a 60 kg one only $60 / 60 = 1$ m/s²."
+      }
+    },
+    {
+      "id": "displacement-is-distance",
+      "topic": "motion",
+      "en": "Displacement is the length of the path travelled, the same as the distance",
+      "example": "An athlete runs from O to A, 100 m away, and back to O. A learner says her displacement is 200 m.",
+      "card": {
+        "title": "Displacement counts every metre",
+        "killedBy": "She runs 100 m + 100 m = 200 m, but she stops at O where she started, so the arrow from start to end has no length: her displacement is 0 m while her distance is 200 m."
+      },
+      "authoring": {
+        "status": "approved",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "puller-exerts-bigger-force",
+      "topic": "motion",
+      "en": "In a force pair, the object that pulls or pushes exerts the larger force",
+      "example": "A horse pulls a cart. A learner says the horse pulls a little harder than the cart pulls back.",
+      "card": {
+        "title": "Both balances read the same",
+        "killedBy": "Two hooked spring balances, one pulled by your hand and one held by the wall, always show the same reading: 2 N, 6 N, 4 N. Each pulls the other with an equal and opposite force."
+      },
+      "authoring": {
+        "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "pair-forces-cancel",
+      "topic": "motion",
+      "en": "The two forces of a third-law pair cancel each other, because they are equal and opposite",
+      "example": "A horse pulls a cart. A learner says the cart pulls the horse back just as hard, so the two pulls cancel and the cart cannot move.",
+      "card": {
+        "title": "Equal and opposite, so they cancel",
+        "killedBy": "Balance B pulls A and A pulls B with 4 N each, but one force acts on A and the other acts on B. Forces cancel only when they act on the same object. The cart speeds up when the pull of the horse on the cart is bigger than the friction on the cart."
+      },
+      "authoring": {
+        "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "rocket-needs-air",
+      "topic": "motion",
+      "en": "A rocket moves by pushing on the air or the ground behind it",
+      "example": "A spacecraft far out in space cannot change its velocity, because there is no air for it to push on.",
+      "card": {
+        "title": "Rockets fly in empty space",
+        "killedBy": "The engine pushes gas out one way, and the gas pushes the rocket the other way, like the balloon on the thread. A spacecraft does this in empty space, with no ground or air."
+      },
+      "authoring": {
+        "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "position-needs-no-sign",
+      "topic": "motion",
+      "en": "A position is just a distance from O; which side of O it is on does not matter",
+      "example": "An athlete 30 m to the left of O is written at 30 m, the same as one 30 m to the right.",
+      "card": {
+        "title": "A position needs a side",
+        "killedBy": "Write both athletes as 30 m and they look like one place. Yet one stands at -30 m and the other at +30 m, and they are 30 + 30 = 60 m apart."
+      },
+      "authoring": {
+        "status": "approved",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "rest-is-absolute",
+      "topic": "motion",
+      "en": "A body is at rest or in motion in itself, whatever it is compared with",
+      "example": "A driver who sits still in a moving car is said to be at rest, without asking: at rest from what?",
+      "card": {
+        "title": "At rest from what?",
+        "killedBy": "A book on a desk keeps the same distance from the desk, so with the classroom as the reference point it is at rest. The Earth carries the desk and the book around the Sun, so with the Sun as the reference point the book is in motion."
+      },
+      "authoring": {
+        "status": "approved",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "bigger-object-bigger-force",
+      "topic": "motion",
+      "en": "In a collision the bigger object pushes harder on the smaller one",
+      "example": "A loaded hand cart hits an empty one. A learner says the loaded cart pushes harder.",
+      "card": {
+        "title": "Big-pushes-harder idea",
+        "killedBy": "The fruit and the Earth pull each other equally, and a 5 kg gun and its 0.1 kg bullet push each other with 2 N each way. A bigger mass changes the acceleration, not the force."
+      },
+      "authoring": {
+        "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "smaller-partner-exerts-no-force",
+      "topic": "motion",
+      "en": "A small or light object exerts no force back on a big one",
+      "example": "A fruit falls to the Earth. A learner says the fruit does not pull the Earth at all.",
+      "card": {
+        "title": "The fruit pulls the Earth too",
+        "killedBy": "A compass needle pulls the magnet as hard as the magnet pulls it, and the fruit pulls the Earth as hard as the Earth pulls it. The big partner only moves too little to see."
+      },
+      "authoring": {
+        "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "forces-add-ignoring-direction",
+      "topic": "motion",
+      "en": "Forces on a body add up as plain numbers, whichever way each one acts",
+      "example": "A block is pushed with 10 N to the right and 6 N to the left. A learner says the net force on it is 16 N.",
+      "card": {
+        "title": "Opposite forces work against each other",
+        "killedBy": "A block pushed with 5 N to the right and 5 N to the left does not move at all. If forces simply added up, it would feel 10 N and slide. Forces the same way add; forces in opposite directions subtract."
+      },
+      "authoring": {
+        "status": "approved",
+        "flags": [
+          "P-144"
+        ]
+      }
+    },
+    {
+      "id": "steady-speed-no-acceleration",
+      "topic": "motion",
+      "en": "A body moving at a steady speed has no acceleration, even if its direction changes",
+      "example": "A point on a spinning wheel goes round at a constant speed. A learner says it is not accelerating, because its speed does not change.",
+      "card": {
+        "title": "Turning is accelerating",
+        "killedBy": "Velocity has a size and a direction. A stone whirled on a string at a steady speed still has its velocity changed at every moment, because its direction changes; let go of the string and it flies off straight. A change in direction alone is a change in velocity, so it is an acceleration."
+      },
+      "authoring": {
+        "status": "approved",
+        "flags": [
+          "P-144"
+        ]
+      }
+    }
+  ]
+}

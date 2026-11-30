@@ -1,0 +1,39 @@
+{
+  "id": "q-bank-076",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "classification-changes",
+  "bloomLevel": "understand",
+  "prompt": { "en": "Bacteria were once grouped with Amoeba in Protista. Later they got their own kingdom, Monera. Explain in two points why this change does not mean that bacteria changed:\n1. What changed, and what stayed the same.\n2. What new evidence led to the change." },
+  "rubric": [
+    {
+      "id": "explanation-changed",
+      "label": { "en": "States that the bacteria stayed the same; what changed was the way people grouped them, that is, our explanation of how organisms are related" },
+      "level1": { "en": "Did the bacteria become different, or did the people studying them learn more?" },
+      "clue": { "en": "Classification is a human way of grouping. The organisms stay as they are." },
+      "level2Template": { "en": "The bacteria stayed the same. Only our ___ of how they are related changed." },
+      "accepted": ["explanation", "grouping", "classification", "way of grouping", "understanding"]
+    },
+    {
+      "id": "nucleus-evidence",
+      "label": { "en": "Explains that better microscopes showed that bacteria have no true nucleus while Amoeba has one, so the two were split into different kingdoms" },
+      "level1": { "en": "What did better microscopes show inside the two kinds of cell?" },
+      "clue": { "en": "Amoeba has a true nucleus. Bacteria do not." },
+      "level2Template": { "en": "Better microscopes showed that bacteria have no true ___, while Amoeba has one, so they were placed apart." },
+      "accepted": ["nucleus", "true nucleus", "membrane-bound nucleus"]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "Point 1: What changed" }, "text": { "en": "The bacteria stayed the same. Only our ___ of how they are related changed." }, "rubricId": "explanation-changed" },
+    { "eyebrow": { "en": "Point 2: The new evidence" }, "text": { "en": "Better microscopes showed that bacteria have no true ___, while Amoeba has one, so they were placed apart." }, "rubricId": "nucleus-evidence" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "mode": "full-answer",
+  "explanation": { "en": "Bacteria did not change when they were moved to Monera. What changed was our explanation of how they are related to other organisms. As microscopes improved, scientists saw that Amoeba has a true nucleus but bacteria do not. Both are one-celled, but they are very different, so bacteria were given a kingdom of their own. When classification changes, science is working with better evidence." },
+  "hints": [
+    { "en": "Think about who learnt something new: the bacteria, or the scientists." }
+  ],
+  "tags": ["classification-changes", "monera", "microscope"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

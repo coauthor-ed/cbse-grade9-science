@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## Build a Plant Key
 
-Five plants, one goal: a key that sends each plant to its own group. Pick a question and the board splits the plants.
+Five plants, one goal: a key that sends each plant to its own group. <!-- CUE:focus.all -->Pick a question and the board splits the plants.
 
 <!-- STEP -->
 ## Test Every Route

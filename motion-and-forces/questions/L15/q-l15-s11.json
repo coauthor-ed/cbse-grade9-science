@@ -15,12 +15,13 @@
     {
       "id": "a",
       "text": {
-        "en": "The horse pulls a little harder than the cart pulls back."
+        "en": "They do cancel, as they are equal and opposite. The cart moves only because the horse is heavier."
       },
       "isCorrect": false,
       "feedback": {
-        "en": "By the third law, the two forces are always equal. They do not cancel for a different reason."
-      }
+        "en": "These two forces do not cancel, and the mass of the horse is not the reason the cart moves. Ask which object each of the two pulls acts on."
+      },
+      "misconception": "pair-forces-cancel"
     },
     {
       "id": "b",
@@ -39,7 +40,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Right. Forces cancel only when they act on the same object."
+        "en": "Right. You found where each force of the pair acts."
       }
     }
   ],
@@ -56,11 +57,42 @@
     "third-law-of-motion"
   ],
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Two forces cancel whenever they are equal and opposite."
+      },
+      "feedback": {
+        "en": "Equal and opposite forces cancel only when both act on one object. Here the cart feels only one of the two forces."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Forces cancel only when they act on one and the same object."
+      },
+      "feedback": {
+        "en": "Right. The pull on the cart and the pull on the horse are never added together, because each object feels only one of them."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The cart is lighter than the horse, so the pull of the cart counts for less."
+      },
+      "feedback": {
+        "en": "A force does not count for less because the object is light. The two pulls are equal, whatever the masses."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

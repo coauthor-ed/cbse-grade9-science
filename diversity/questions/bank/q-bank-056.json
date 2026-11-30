@@ -1,0 +1,26 @@
+{
+  "id": "q-bank-056",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "vertebrate-classes",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Is each statement about body covering and breathing true or false?"
+  },
+  "statements": [
+    { "id": "1", "text": { "en": "A lizard has feathers that cover its body." }, "isTrue": false },
+    { "id": "2", "text": { "en": "A fish takes in oxygen from the water with its gills." }, "isTrue": true },
+    { "id": "3", "text": { "en": "An adult frog breathes with lungs and through its moist skin." }, "isTrue": true },
+    { "id": "4", "text": { "en": "A mammal that lives in the sea breathes with gills." }, "isTrue": false },
+    { "id": "5", "text": { "en": "A sparrow and a lizard both breathe with lungs." }, "isTrue": true }
+  ],
+  "explanation": {
+    "en": "A lizard has dry scales, and a bird has feathers. A fish uses its gills to take in oxygen dissolved in water. An adult frog breathes with lungs and through its moist skin. Mammals breathe with lungs, even those that live in the sea, so a dolphin must come up for air. Birds and reptiles both breathe with lungs."
+  },
+  "hints": [
+    { "en": "Does living in water change how a mammal breathes?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["vertebrates", "body-covering", "breathing"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

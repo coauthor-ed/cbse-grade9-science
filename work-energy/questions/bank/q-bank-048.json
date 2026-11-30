@@ -1,0 +1,56 @@
+{
+  "id": "q-bank-048",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "simple-machines-pulleys-inclines",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A movable pulley with a mechanical advantage of $2$ raises a $350\\ \\mathrm{N}$ sack of grain by $2\\ \\mathrm{m}$. Ignore friction. The rope is pulled through $4\\ \\mathrm{m}$. How much work, in joules, does the effort do?"
+  },
+  "expectedValue": 700,
+  "tolerance": 1,
+  "unit": "J",
+  "explanation": {
+    "en": "Effort $= \\text{load}/\\text{MA} = 350/2 = 175\\ \\mathrm{N}$. Work by the effort $= 175 \\times 4 = 700\\ \\mathrm{J}$. This equals the work done on the sack, $350 \\times 2 = 700\\ \\mathrm{J}$. The pulley makes the force smaller, not the work."
+  },
+  "hints": [
+    {
+      "en": "Find the effort from $\\text{MA} = \\text{load}/\\text{effort}$."
+    },
+    {
+      "en": "Multiply the effort by the length of rope pulled."
+    }
+  ],
+  "tags": [
+    "pulley",
+    "mechanical-advantage",
+    "work-unchanged"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 350,
+      "feedback": {
+        "en": "This multiplies the effort by the load distance. The effort moves through the rope length, $4\\ \\mathrm{m}$."
+      }
+    },
+    {
+      "value": 1400,
+      "feedback": {
+        "en": "This multiplies the load by the rope length. Use the effort of $175\\ \\mathrm{N}$ for $4\\ \\mathrm{m}$."
+      }
+    },
+    {
+      "value": 175,
+      "feedback": {
+        "en": "This is the effort force. Work is force multiplied by distance."
+      }
+    }
+  ]
+}

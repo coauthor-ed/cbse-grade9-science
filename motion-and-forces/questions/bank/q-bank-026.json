@@ -1,0 +1,47 @@
+{
+  "id": "q-bank-026",
+  "type": "assertion-reason@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "acceleration",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 60,
+  "assertion": {
+    "en": "A stone dropped from rest has zero acceleration at the instant of release."
+  },
+  "reason": {
+    "en": "At that instant, the velocity of the stone is zero."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "The Assertion is false. The stone already gains velocity at a steady rate from the first instant."
+    },
+    "b": {
+      "en": "The Assertion is false. The stone already gains velocity at a steady rate from the first instant."
+    },
+    "c": {
+      "en": "The Reason is true. The velocity at the instant of release is zero."
+    }
+  },
+  "explanation": {
+    "en": "The velocity is zero at release, but it gains 9.8 m/s every second from the start. So the acceleration is $9.8\\ \\text{m/s}^2$, not zero. Acceleration depends on how quickly velocity changes, not on the velocity itself."
+  },
+  "hints": [
+    {
+      "en": "Does acceleration depend on the velocity, or on how fast the velocity changes?"
+    }
+  ],
+  "tags": [
+    "acceleration",
+    "free-fall"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:08.624Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

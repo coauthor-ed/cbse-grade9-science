@@ -1,0 +1,27 @@
+{
+  "id": "q-bank-051",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "mixture-tests",
+  "bloomLevel": "apply",
+  "stem": { "en": "Sort each mixture into the right bin." },
+  "categories": [
+    { "id": "hom", "label": { "en": "Homogeneous" } },
+    { "id": "het", "label": { "en": "Heterogeneous" } }
+  ],
+  "chips": [
+    { "id": "chip-soda", "text": { "en": "Soda water" }, "correctCategoryId": "hom" },
+    { "id": "chip-vinegar", "text": { "en": "Vinegar" }, "correctCategoryId": "hom" },
+    { "id": "chip-sugar", "text": { "en": "Well-stirred sugar water" }, "correctCategoryId": "hom" },
+    { "id": "chip-mud", "text": { "en": "Muddy water" }, "correctCategoryId": "het" },
+    { "id": "chip-sand", "text": { "en": "Sand stirred in water" }, "correctCategoryId": "het" },
+    { "id": "chip-milk", "text": { "en": "Packet milk" }, "correctCategoryId": "het" }
+  ],
+  "explanation": { "en": "Soda water, vinegar and sugar water are solutions: uniform throughout, with no separate particles. Mud and sand can be seen and they settle. Packet milk looks even, but a beam shows its particles, so it is heterogeneous." },
+  "hints": [
+    { "en": "Which one looks even but still shows a beam path?" }
+  ],
+  "tags": ["homogeneous", "heterogeneous"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged id, 2 chips -> 6, moved to L01"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

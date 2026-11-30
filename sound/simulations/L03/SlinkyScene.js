@@ -55,6 +55,18 @@ export class SlinkyScene extends SimScene {
     this.waveProbe = { t, red: sl.marked && { x: +sl.marked.x.toFixed(1), mean: meanX }, regions: regs.map((g) => ({ kind: g.kind, x: +g.x.toFixed(1) })) };
   }
 
+  /** Focus parts (canvasFocus.js), design px, for the frame just drawn. The red turn follows its wire. */
+  narrParts() {
+    // The red turn swings about its own place: the window holds still over its whole range
+    // (mean +/- amplitude) rather than jiggling with it; b2 adds the range bracket under the coil.
+    const mean = SL.x1 + MARK * SL.spacing, amp = (this.stage === 0 ? PULSE : SINE).ampAt(MARK * SL.spacing) + 16;
+    const low = this.stage >= 2 ? 52 : 14;
+    return {
+      'red-turn': [mean - amp, SL.y - SL.ry - 14, amp * 2, SL.ry * 2 + 14 + low],
+      'slinky': [SL.x1 - 14, SL.y - SL.ry - 62, SL.x2 - SL.x1 + 28, SL.ry * 2 + 124],
+    };
+  }
+
   /** b2: the slinky dimmed, the red turn's wire at full strength with the kit's mean line + range bracket. */
   focusRed(ctx, c, F, t) {
     const o = { ...SL, field: F, t, mark: MARK, fixedEnd: 'right' };

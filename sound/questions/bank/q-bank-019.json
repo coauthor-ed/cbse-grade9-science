@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-019",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "longitudinal-waves",
+  "bloomLevel": "analyse",
+  "assertion": {
+    "en": "In a longitudinal sound wave travelling through air, a compression is a region of both high density and high pressure."
+  },
+  "reason": {
+    "en": "A source moving forward crowds the air particles next to it into a smaller space. So more particles are packed into each part of that space."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true, but the Reason directly explains why compressions have high density and high pressure: crowding particles into a smaller volume raises density and collision frequency."
+    },
+    "c": {
+      "en": "The Reason is true, not false. Pushing air particles into a smaller volume directly increases particle density and pressure."
+    },
+    "d": {
+      "en": "The Assertion is true, not false. Compressions are by definition regions of elevated density and pressure."
+    }
+  },
+  "explanation": {
+    "en": "Both the Assertion and Reason are true, and the Reason correctly explains the Assertion. When a vibrating object moves forward, it crowds the air particles directly in front of it into a smaller volume. This increased number of particles per unit volume constitutes higher density, and the resulting frequent particle collisions create higher pressure."
+  },
+  "hints": [
+    {
+      "en": "First determine if each statement is scientifically accurate on its own."
+    },
+    {
+      "en": "Then consider whether crowding air molecules into a smaller volume is the physical cause of higher density and pressure."
+    }
+  ],
+  "tags": [
+    "compression",
+    "density-and-pressure",
+    "assertion-reason"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: Reason shortened (register, 28 words); key unchanged"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

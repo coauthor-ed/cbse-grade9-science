@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-017",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch13",
+  "topicId": "albedo-surface-heating",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Albedo is the fraction of sunlight that a surface reflects. Which of these surfaces has the highest albedo?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Ocean water"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ocean water absorbs a lot of sunlight, so its albedo is low."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Ice"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ice has a high albedo, 0.50 to 0.70, but fresh snow reflects even more."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Snow"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Snow reflects 0.80 to 0.90 of the sunlight that falls on it."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Crushed rock"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Crushed rock reflects only 0.25 to 0.30 of the sunlight."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "explanation": {
+    "en": "Snow reflects 0.80 to 0.90 of the sunlight, ice 0.50 to 0.70 and crushed rock 0.25 to 0.30. Ocean water absorbs most of the sunlight, so its albedo is low."
+  },
+  "hints": [
+    {
+      "en": "The surface that reflects the largest share of the light has the highest albedo."
+    }
+  ],
+  "tags": [
+    "albedo",
+    "snow-and-ice"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

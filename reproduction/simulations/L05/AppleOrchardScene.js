@@ -5,6 +5,7 @@ import { label, words, ART_INK } from '../shared/PlantArt.js';
 import { frame, phoneMin, appleTree, beeHive, bee, backdrop, FLOWER_COLOURS as C } from '../shared/FlowerArt.js';
 
 const DATA = { A: { set: 26, drop: 35, sets: 52, fell: 18, kept: 34 }, B: { set: 40, drop: 8, sets: 80, fell: 6, kept: 74 } };
+const BAR_ID = { set: { A: 'set-a', B: 'set-b' }, drop: { A: 'drop-a', B: 'drop-b' } };
 
 export class AppleOrchardScene extends SvgScene {
   static BEAT_STEP_MAP = [[{ idx: 0 }], [{ idx: 1 }], [{ idx: 2 }], [{ idx: 3 }]];
@@ -56,7 +57,7 @@ export class AppleOrchardScene extends SvgScene {
           a += words(gx, H - 12, name, { size: 18, ink: 'var(--sim-label)' });
           ['A', 'B'].forEach((k, i) => {
             const v = DATA[k][key], x = gx + (i - 0.5) * (w + 16), h = Math.min(v, 40) * u * (key === 'drop' ? 1 : 1);
-            a += `<rect class="sv-grow" x="${x - w / 2}" y="${base - h}" width="${w}" height="${h}" rx="6" style="fill:var(--sim-series-${i ? 3 : 2});stroke:${ART_INK};stroke-width:2.5;--d:${0.1 * i}s"/>`;
+            a += `<g data-narr="${BAR_ID[key][k]}"><rect class="sv-grow" x="${x - w / 2}" y="${base - h}" width="${w}" height="${h}" rx="6" style="fill:var(--sim-series-${i ? 3 : 2});stroke:${ART_INK};stroke-width:2.5;--d:${0.1 * i}s"/></g>`;
             a += words(x, base - h - 6, `${v}%`, { size: 19, display: true, ink: 'var(--sim-label)' }) + words(x, base + 20, k, { size: 16, ink: 'var(--sim-label)' });
           });
         });

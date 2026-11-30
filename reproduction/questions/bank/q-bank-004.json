@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-004",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "vegetative-propagation",
+  "bloomLevel": "understand",
+  "assertion": {
+    "en": "Tissue culture from the shoot tip gives farmers many healthy banana plantlets."
+  },
+  "reason": {
+    "en": "Each plantlet made by tissue culture gets a mix of characters from two parent plants."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "Check the Reason. All the plantlets come from one plant, so there is no mix from two parents."
+    },
+    "b": {
+      "en": "The Reason is false. Tissue culture uses only one parent plant."
+    },
+    "d": {
+      "en": "The Assertion is true. Shoot-tip culture gives many healthy plantlets and helps remove virus-infected plants."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is true. Farmers get many healthy plantlets grown from the shoot tip, and this helps remove virus-infected plants. The Reason is false. Tissue culture is asexual reproduction: all the plantlets come from one plant, so each is a copy of that parent."
+  },
+  "hints": [
+    {
+      "en": "Check each sentence on its own first. Then ask if the Reason explains the Assertion."
+    },
+    {
+      "en": "Think about how many plants tissue culture starts from."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: Reason was not in the chapter (Q-116 004); rewritten from source 11.1 tissue culture box, key now c",
+      "P-018 2026-11-19: Reason no longer uses gamete/egg cell (taught in les-03); now 'mix from two parents', still false"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

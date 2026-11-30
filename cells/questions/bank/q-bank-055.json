@@ -1,0 +1,47 @@
+{
+  "id": "q-bank-055",
+  "type": "assertion-reason@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "growth-and-cell-division",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "In mitosis, a cell copies its DNA before it divides."
+  },
+  "reason": {
+    "en": "The copying is done so that each daughter cell gets half of the DNA."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "Check the Reason. In mitosis each daughter cell gets the same DNA as the parent, not half of it."
+    },
+    "b": {
+      "en": "The Reason is not true. Half the number of chromosomes is the result of meiosis, not mitosis."
+    },
+    "d": {
+      "en": "The Assertion is true. The cell copies its DNA first, and then the copies are shared."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is true. The cell copies its DNA first, so each chromosome has an identical copy. The Reason is false. In mitosis the copies separate, and each daughter cell gets the same DNA and the same number of chromosomes as the parent. Halving happens in meiosis."
+  },
+  "hints": [
+    {
+      "en": "Does a daughter cell made by mitosis get half the parent's DNA, or all of it?"
+    }
+  ],
+  "tags": [
+    "mitosis",
+    "dna-copy"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:30.114Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

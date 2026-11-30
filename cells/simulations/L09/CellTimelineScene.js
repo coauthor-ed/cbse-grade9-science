@@ -45,7 +45,7 @@ export class CellTimelineScene extends SvgScene {
 
   card(x, y, w, h, d, on, P) {
     const fill = on ? mx('strata-1', 'elev-peak', 34) : mx('strata-1', 'elev-peak', 18), rim = on ? mx('gold', 'strata-6', 76) : mx('strata-3', 'elev-peak', 56);
-    let s = `<g opacity="${on ? 1 : 0.62}"><rect x="${n1(x - w / 2)}" y="${n1(y - h / 2 + 4)}" width="${w}" height="${h}" rx="14" style="fill:${rim}"/><rect x="${n1(x - w / 2)}" y="${n1(y - h / 2)}" width="${w}" height="${h}" rx="14" style="fill:${fill};stroke:${rim};stroke-width:2.4"/>`;
+    let s = `<g opacity="${on ? 1 : 0.62}" data-narr="${d.art}"><rect x="${n1(x - w / 2)}" y="${n1(y - h / 2 + 4)}" width="${w}" height="${h}" rx="14" style="fill:${rim}"/><rect x="${n1(x - w / 2)}" y="${n1(y - h / 2)}" width="${w}" height="${h}" rx="14" style="fill:${fill};stroke:${rim};stroke-width:2.4"/>`;
     const tx = x - w / 2 + (P ? 58 : 50), k = P ? 0.82 : 1;
     if (!P) s += thumb(d.art, x - w / 2 + 34, y - 8, k * 0.8);
     else s += thumb(d.art, x - w / 2 + 28, y, k * 0.86);

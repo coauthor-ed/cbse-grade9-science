@@ -1,0 +1,103 @@
+{
+  "id": "q-bank-035",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "position-time-graphs",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "The lines of objects A and B cross at 5 s. What does the crossing point tell you?"
+  },
+  "graph": {
+    "functions": [
+      {
+        "expression": "10 + x",
+        "label": "A",
+        "color": "muted"
+      },
+      {
+        "expression": "3*x",
+        "label": "B",
+        "color": "primary"
+      }
+    ],
+    "xDomain": [
+      0,
+      8
+    ],
+    "yDomain": [
+      0,
+      30
+    ],
+    "xStep": 1,
+    "yStep": 5,
+    "xLabel": "Time (s)",
+    "yLabel": "Position (m)",
+    "a11yCaption": "Position against time for two objects on a straight road. A starts at 10 m and rises slowly. B starts at 0 m and rises faster. The lines cross at 5 s."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "They have equal velocity then."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Equal velocity would mean equal steepness. The two lines have different slopes."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "They are at the same place then."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. At 5 s both lines show the same position, 15 m."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Their velocities stay equal."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The slopes are different all along, so the velocities are never equal."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "They have both stopped."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A stopped object has a flat line. Both lines still slope upward."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A point on a position-time line gives the position at that time. Where the two lines cross, both objects have the same position at the same time. Here B has caught up with A at 15 m."
+  },
+  "hints": [
+    {
+      "en": "Read the position of A and the position of B at 5 s."
+    }
+  ],
+  "tags": [
+    "position-time-graph",
+    "comparison",
+    "crossing-point"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:09.757Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

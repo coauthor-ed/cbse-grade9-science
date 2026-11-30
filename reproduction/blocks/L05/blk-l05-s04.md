@@ -28,6 +28,6 @@ The fertilised egg is called a **zygote**, and it later develops into an **embry
 <!-- STEP -->
 ## If the tube is blocked
 
-Pollination and fertilisation are different events. Here the style is blocked. The grain still lands and the tube still starts, but the male gamete cannot reach the egg cell, so no zygote forms.
+Pollination and fertilisation are different events. Here <!-- CUE:focus.style -->the style is blocked. The grain still lands and the tube still starts, but the male gamete cannot reach <!-- CUE:focus.egg -->the egg cell, so no zygote forms.
 
 **A pollinated flower is not always a fertilised flower.**

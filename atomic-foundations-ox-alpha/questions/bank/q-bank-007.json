@@ -1,0 +1,41 @@
+{
+  "id": "q-bank-007",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch9",
+  "topicId": "two-grains-elements",
+  "bloomLevel": "evaluate",
+  "prompt": { "en": "A friend says, \"Salt tastes salty because it is made of salty stuff.\" Use the elements in salt to explain why this idea fails." },
+  "rubric": [
+    {
+      "id": "elements",
+      "label": { "en": "Names the elements in salt, sodium and chlorine, and says neither is salty (sodium is a soft metal, chlorine a poisonous gas)" },
+      "level1": { "en": "Which two elements is salt made of?" },
+      "clue": { "en": "Salt is made of sodium, a soft metal, and chlorine, a poisonous green gas. Neither of them is salty." },
+      "level2Template": { "en": "Salt is made of sodium and ___, and neither of these elements is salty." },
+      "accepted": ["chlorine", "chlorine gas"]
+    },
+    {
+      "id": "atoms-together",
+      "label": { "en": "Says the salty taste comes from what the atoms do to each other, so a compound's properties are not simply those of its elements" },
+      "level1": { "en": "If the taste is not in sodium or chlorine, where must it come from?" },
+      "clue": { "en": "The taste appears only when the atoms of sodium and chlorine come together." },
+      "level2Template": { "en": "The salty taste comes from what the sodium and chlorine ___ do to each other, not from the elements themselves." },
+      "accepted": ["atoms", "atoms in salt", "particles"]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "What salt is made of" }, "text": { "en": "Salt is made of sodium and ___, and neither of these elements is salty." }, "rubricId": "elements" },
+    { "eyebrow": { "en": "Where the taste comes from" }, "text": { "en": "The salty taste comes from what the sodium and chlorine ___ do to each other, not from the elements themselves." }, "rubricId": "atoms-together" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "mode": "full-answer",
+  "explanation": { "en": "Salt is made of sodium and chlorine. Sodium is a soft metal that bursts into flame on water. Chlorine is a poisonous green gas. Neither is salty. So the salty taste is not stored in its elements. It appears when their atoms come together, from what the atoms do to each other." },
+  "hints": [
+    { "en": "Name the two elements in salt. Is either of them salty?" },
+    { "en": "If neither element is salty, where must the taste come from?" }
+  ],
+  "tags": ["elements", "compounds", "properties"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

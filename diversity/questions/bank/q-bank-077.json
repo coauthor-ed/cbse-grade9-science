@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-077",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "threats-and-conservation",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A survey lists a lake bird every year. The reeds it nests in are being cut. Why does the list not show it is safe?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It shows presence, not its needs" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. A bird can be present while what it depends on is being lost." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "A count in the wrong season" },
+      "isCorrect": false,
+      "feedback": { "en": "The count may be right. It still says nothing about the reeds." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Reeds always grow back in a year" },
+      "isCorrect": false,
+      "feedback": { "en": "Cutting can be faster than growing back. The nests may be lost." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Being listed protects the bird" },
+      "isCorrect": false,
+      "feedback": { "en": "A list only records the bird. It does not protect its nest place." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A survey list shows which species are present. It does not show whether what they depend on will last. This bird needs reeds to nest. If the reeds go, fewer young may be raised, even while adults are still seen."
+  },
+  "hints": [
+    { "en": "What does the bird need that the list does not record?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["threats", "habitat-loss", "present-not-safe"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

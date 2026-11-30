@@ -1,6 +1,6 @@
 {
   "id": "q-l03-q3",
-  "type": "semantic-descriptive@1",
+  "type": "semantic-descriptive@2",
   "subject": "science",
   "grade": 9,
   "chapterId": "iesc1-ch3",
@@ -26,13 +26,53 @@
         "en": "A muscle stays tight only while it keeps using energy, and it gets tired."
       },
       "level2Template": {
-        "en": "To hold the tree up, muscle would have to keep using ___ all the time."
+        "en": "Holding a load, a ___."
       },
       "accepted": [
-        "energy",
-        "a steady supply of energy",
-        "energy day and night",
-        "food energy"
+        "muscle would keep using energy all the time",
+        "muscle would keep using energy",
+        "muscle keeps using energy",
+        "muscles keep using energy",
+        "muscle uses energy all the time",
+        "muscles use energy all the time",
+        "muscle would use energy all the time",
+        "muscle would use energy the whole time",
+        "muscle needs energy all the time",
+        "muscles need energy all the time",
+        "muscle needs a steady supply of energy",
+        "muscle would need energy day and night",
+        "muscle needs energy day and night",
+        "muscle has to burn food",
+        "muscle has to keep burning food",
+        "muscle keeps burning food",
+        "muscle burns food all the time",
+        "muscle would get tired",
+        "muscles would get tired",
+        "muscle would soon get tired",
+        "muscle would tire",
+        "muscle gets tired",
+        "muscles get tired",
+        "muscle would tire out",
+        "only while it keeps using energy",
+        "only while it keeps burning food",
+        "while it keeps burning food"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "wi-muscle-holds",
+          "anchors": [
+            "muscle is strong, so it could hold the tree up well",
+            "muscle could hold the tree upright as well as a cell wall does",
+            "muscle can stay tight and hold the tree up for many years"
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "What does your arm muscle use the whole time it holds a heavy bag out?"
+            }
+          },
+          "tag": "tis-muscle-holds-plant"
+        }
       ]
     },
     {
@@ -47,14 +87,36 @@
         "en": "Once it is made, a cell wall stays stiff by itself."
       },
       "level2Template": {
-        "en": "A cell wall stays stiff by itself, so it holds the plant up without ___."
+        "en": "Once it is made, a cell ___."
       },
       "accepted": [
-        "using energy",
-        "using any energy",
-        "any energy",
-        "working",
-        "getting tired"
+        "wall holds the plant up without using any energy",
+        "wall holds the plant up without any energy",
+        "wall holds the tree up without using any energy",
+        "wall holds the tree up without using energy",
+        "wall holds it up without using energy",
+        "wall keeps its shape without using any energy",
+        "wall keeps its shape without using energy",
+        "wall keeps its shape without energy",
+        "wall stays stiff without using any energy",
+        "wall stays stiff without using energy",
+        "walls stay stiff without using energy",
+        "wall stays stiff by itself",
+        "wall is stiff by itself",
+        "wall is stiff on its own",
+        "wall keeps its shape by itself",
+        "wall needs no energy",
+        "wall uses no energy",
+        "wall does not need energy",
+        "wall does not use energy",
+        "walls need no energy",
+        "walls do not need energy",
+        "wall doesn't need energy",
+        "wall never gets tired",
+        "wall does not get tired",
+        "walls do not get tired",
+        "wall holds without using energy",
+        "wall holds without any energy"
       ]
     }
   ],
@@ -79,8 +141,8 @@
     }
   ],
   "thresholds": {
-    "high": 0.6,
-    "low": 0.4,
+    "high": 0.82,
+    "low": 0.45,
     "blank": 0.78
   },
   "authoring": {
@@ -89,5 +151,6 @@
     "reviewedAt": "2026-08-31T00:00:00.000Z",
     "importBatchId": "sprint-duolingo-kurzgesagt"
   },
-  "answerMode": "text"
+  "answerMode": "text",
+  "selfMark": true
 }

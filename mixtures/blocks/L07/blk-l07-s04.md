@@ -10,9 +10,9 @@ The idea comes from a common toy: a button spinning on a loop of thread. You may
 <!-- STEP -->
 ## Pull the handles
 
-Pull the handles apart and let them come back, again and again, in a steady rhythm. The string winds and unwinds, and the disc spins very fast.
+Pull the handles apart and let them come back, again and again, in a steady rhythm. The string winds and unwinds, and the <!-- CUE:focus.disc -->disc spins very fast.
 
-Now watch the thin tube. The red blood cells are denser than the plasma, so they move outwards and pack at the far end. Pale plasma is left near the centre.
+Now watch the thin <!-- CUE:focus.tube -->tube. The red blood cells are denser than the plasma, so they move outwards and pack at the far end. Pale plasma is left near the centre.
 
 **This is the same separation as in the electric machine, done by hand.**
 

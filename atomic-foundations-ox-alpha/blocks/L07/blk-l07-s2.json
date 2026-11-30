@@ -2,16 +2,104 @@
   "id": "blk-l07-s2",
   "type": "content-block@1",
   "markdown": {
-    "en": "# Building the First Eighteen Atoms\n\n<!-- STEP id=\"h-he\" -->\n## Hydrogen and Helium\n\nEach element has one more proton and one more electron than the element before it, so we can build the atoms in order. Hydrogen has 1 electron, in K. Helium has 2, and now K is full, because K holds only 2.\n\n<!-- STEP id=\"li-ne\" -->\n## Lithium to Neon\n\nLithium has 3 electrons. K is already full, so the third electron starts the L-shell, and the configuration is 2,1. Each element after that adds one more electron to L, until neon reaches 2,8 and L is full.\n\n<!-- STEP id=\"na-ar\" -->\n## Sodium to Argon\n\nSodium's eleventh electron cannot go into K or L, since both are full, so it starts the M-shell: 2,8,1. M then fills one electron at a time, up to argon at 2,8,8.\n\n<!-- STEP id=\"takeaway\" -->\n## A Pattern Repeats\n\nLook at where each row ends and begins. Helium, neon and argon each end a row with a full outer shell, and lithium and sodium each begin a row with one electron alone in a new shell.\n\n**A full outer shell is followed by one electron alone in a new shell, again and again.**\n\nTap any element and read its configuration. We will soon see why this repeating pattern matters."
+    "en": "# Building the First Eighteen Atoms\n\n<!-- STEP id=\"h-he\" -->\n## Hydrogen and Helium\n\nEach element has one more proton and one more electron than the element before it, so we can build the atoms in order. Hydrogen has 1 electron, in K. Helium has 2, and now K is full, because K holds only 2.\n\n<!-- STEP id=\"li-ne\" -->\n## Lithium to Neon\n\nLithium has 3 electrons. K is already full, so the third electron starts the L-shell, and the configuration is 2,1. Each element after that adds one more electron to L, until neon reaches 2,8 and L is full.\n\n<!-- STEP id=\"na-ar\" -->\n## Sodium to Argon\n\nSodium's eleventh electron cannot go into K or L, since both are full, so it starts the M-shell: 2,8,1. M then fills one electron at a time, up to argon at 2,8,8.\n\n<!-- STEP id=\"takeaway\" -->\n<!-- CUE:focus.all -->\n## A Pattern Repeats\n\nLook at where each row ends and begins. Helium, neon and argon each end a row with a full outer shell, and lithium and sodium each begin a row with one electron alone in a new shell.\n\n**A full outer shell is followed by one electron alone in a new shell, again and again.**\n\nTap any element and read its configuration. We will soon see why this repeating pattern matters."
   },
   "simulation": {
     "src": "simulations/L07/AtomBuilderScene.js",
-    "position": "right"
+    "position": "right",
+    "whatIf": {
+      "id": "g-l07-atom",
+      "ask": {
+        "en": "This is sodium, with 11 protons and 11 electrons, written 2,8,1. Pick one change. Each change adds or removes protons and electrons together, so the atom stays neutral. Then say what happens to the outermost shell and to the number of electrons in it."
+      },
+      "pick": "learner",
+      "params": {
+        "z": 11
+      },
+      "levers": [
+        {
+          "id": "next",
+          "label": {
+            "en": "One more proton and one more electron"
+          },
+          "set": {
+            "z": "z + 1"
+          },
+          "why": {
+            "en": "11 + 1 = 12 protons is magnesium, with 12 electrons. K takes 2 and L takes 8, so the other 2 go into M and the configuration is 2,8,2. The outermost shell is still M, and it now holds 2 electrons instead of 1."
+          }
+        },
+        {
+          "id": "six",
+          "label": {
+            "en": "Six more protons and six more electrons"
+          },
+          "set": {
+            "z": "z + 6"
+          },
+          "why": {
+            "en": "11 + 6 = 17 protons is chlorine, with 17 electrons. K takes 2 and L takes 8, so 7 go into M and the configuration is 2,8,7. M can hold 8 here, so all six extra electrons fit in it, and the outermost shell is still M."
+          }
+        },
+        {
+          "id": "back",
+          "label": {
+            "en": "One fewer proton and one fewer electron"
+          },
+          "set": {
+            "z": "z - 1"
+          },
+          "why": {
+            "en": "11 - 1 = 10 protons is neon, with 10 electrons. K takes 2 and L takes the other 8, so nothing is left for M and the configuration is 2,8. The outermost shell is now L, and it is full with 8."
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "id": "outerShell",
+          "label": {
+            "en": "Outermost shell"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "k",
+              "label": {
+                "en": "K"
+              },
+              "value": "K"
+            },
+            {
+              "id": "l",
+              "label": {
+                "en": "L"
+              },
+              "value": "L"
+            },
+            {
+              "id": "m",
+              "label": {
+                "en": "M"
+              },
+              "value": "M"
+            }
+          ]
+        },
+        {
+          "id": "valence",
+          "label": {
+            "en": "Electrons in the outermost shell"
+          },
+          "kind": "number"
+        }
+      ]
+    }
   },
   "mediaStep": 0,
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
   }
 }

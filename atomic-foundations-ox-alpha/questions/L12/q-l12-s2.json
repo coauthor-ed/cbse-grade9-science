@@ -10,7 +10,7 @@
     {
       "id": "a",
       "text": {
-        "en": "No. The atoms of the ethanol left as carbon dioxide and water vapour. If you caught and weighed these gases, the mass would all be there."
+        "en": "No. The ethanol burned with oxygen from the air, and its atoms left as carbon dioxide and water vapour. If you caught these gases, their mass would equal the ethanol plus the oxygen that was used."
       },
       "isCorrect": true
     },
@@ -19,14 +19,24 @@
       "text": {
         "en": "Yes. 10 g of matter has gone, and the law says that cannot happen."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "mass-lost-when-burning",
+      "probe": {
+        "en": "The open flask also seemed to lose mass. Where did that mass go, and could the same thing be happening in this beaker?"
+      },
+      "feedback": {
+        "en": "An empty beaker shows only what stayed behind. The ethanol burned into carbon dioxide and water vapour, which are gases and drifted away, just as the carbon dioxide left the open flask. No matter was destroyed."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "No, because burning is a physical change, so the law does not apply to it."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Burning is a chemical change, because new substances form. The law applies to every chemical change, so it applies here as well."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -46,6 +56,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "No atom is destroyed when something burns. The atoms only join in new ways, so the total mass of everything stays the same."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Gases weigh nothing, so the gases that leave do not count."
+      },
+      "feedback": {
+        "en": "Gases have mass. When the carbon dioxide left the open flask, the reading fell. The gases from burning have mass in the same way, so they have to be counted."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The law holds only in a closed container."
+      },
+      "feedback": {
+        "en": "The law holds in every chemical change, open or closed. A closed container only lets you weigh everything that is produced, so you can see the law at work. In an open beaker the same atoms are present, but some of them leave."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

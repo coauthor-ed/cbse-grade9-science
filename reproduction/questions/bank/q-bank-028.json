@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-028",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "flower-structure-and-whorls",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "The pistil has three parts. Which list gives them from top to bottom?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Stigma, style, ovary"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Pollen lands on the stigma at the top, and the style joins it to the ovary below."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Ovary, style, stigma"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is bottom to top. The ovary is at the base."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Stigma, filament, ovary"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The filament is part of the stamen, not the pistil."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Anther, style, ovary"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The anther is part of the stamen, not the pistil."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The pistil is the female part of the flower. Its top is the stigma, which receives pollen. The style is a thin tube that joins the stigma to the ovary. The ovary at the base holds the ovules."
+  },
+  "hints": [
+    {
+      "en": "Start from the part where pollen lands."
+    }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: option ids a-d with isCorrect"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

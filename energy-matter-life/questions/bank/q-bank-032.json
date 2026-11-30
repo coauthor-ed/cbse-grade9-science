@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-032",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "chapterId": "iesc1-ch13",
+  "topicId": "atmosphere-layers-greenhouse",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Take nitrogen as 78 per cent of air. How much nitrogen is there in 300 litres of air, in litres?"
+  },
+  "expectedValue": 234,
+  "tolerance": 0.5,
+  "unit": "litres",
+  "explanation": {
+    "en": "78 per cent means 78 parts in every 100. So the nitrogen is 78 / 100 x 300 = 234 litres."
+  },
+  "hints": [
+    {
+      "en": "Change 78 per cent to a fraction of the air, then multiply by 300."
+    }
+  ],
+  "tags": [
+    "atmosphere",
+    "composition",
+    "percentage"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "wrongValues": [
+    {
+      "value": 66,
+      "tol": 0.5,
+      "feedback": {
+        "en": "66 litres is the share that is not nitrogen (22 per cent). Use 78 per cent."
+      }
+    },
+    {
+      "value": 78,
+      "tol": 0.5,
+      "feedback": {
+        "en": "78 is the percentage, not the amount. Take 78 per cent of 300 litres."
+      }
+    }
+  ]
+}

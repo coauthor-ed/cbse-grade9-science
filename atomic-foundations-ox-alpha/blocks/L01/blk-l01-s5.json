@@ -2,7 +2,7 @@
   "id": "blk-l01-s5",
   "type": "content-block@1",
   "markdown": {
-    "en": "<!-- STEP id=\"guess\" -->\n# Is Salt Made of Salty Stuff?\n\n## The Obvious Idea\n\nThe obvious idea is that salt tastes salty because it is made of salty stuff, and sugar tastes sweet because it is made of sweet stuff. Many people think this, and it sounds sensible. We can test it, because we know what each grain is made of.\n\n<!-- STEP id=\"break\" -->\n## What the Grains Are Made Of\n\nEvery substance is built from atoms, and each kind of atom is called an **element**. Salt contains **sodium**, a soft metal that bursts into flame on water, and **chlorine**, a poisonous green gas. Sugar contains **carbon**, the black solid in charcoal, and two colourless gases, **hydrogen** and **oxygen**.\n\nNone of these is salty or sweet. Salt does not burst into flame and sugar is not black, so the obvious idea fails.\n\n<!-- STEP id=\"takeaway\" -->\n## Only About 118 Kinds of Atoms\n\nOnly about 118 elements are known, yet they build every substance around us, from salt to skin to stars. The taste of salt was never stored inside sodium or inside chlorine, so it must appear when their atoms come together.\n\n**The properties of a substance are not simply the properties of what it is made of. They must come from what its atoms do to each other.**"
+    "en": "<!-- STEP id=\"guess\" -->\n# Is Salt Made of Salty Stuff?\n\n## The Obvious Idea\n\nThe obvious idea is that salt tastes salty because it is made of salty stuff, and sugar tastes sweet because it is made of sweet stuff. Many people think this, and it sounds sensible. We can test it, because we know what each grain is made of.\n\n<!-- STEP id=\"break\" -->\n<!-- CUE:focus.all -->\n## What the Grains Are Made Of\n\nEvery substance is built from atoms, and each kind of atom is called an **element**. Salt contains **sodium**, a soft metal that bursts into flame on water, and **chlorine**, a poisonous green gas. Sugar contains **carbon**, the black solid in charcoal, and two colourless gases, **hydrogen** and **oxygen**.\n\nNone of these is salty or sweet. Salt does not burst into flame and sugar is not black, so the obvious idea fails.\n\n<!-- STEP id=\"takeaway\" -->\n## Only About 118 Kinds of Atoms\n\nOnly about 118 elements are known, yet they build every substance around us, from salt to skin to stars. The taste of salt was never stored inside sodium or inside chlorine, so it must appear when their atoms come together.\n\n**The properties of a substance are not simply the properties of what it is made of. They must come from what its atoms do to each other.**"
   },
   "simulation": {
     "src": "simulations/L01/IngredientGridScene.js",
@@ -12,6 +12,47 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": "guess",
+      "ask": {
+        "en": "Salt is made from two other substances. Do you expect salt to be like the two it is made from?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Yes. It should be like them, because it is made of them."
+          },
+          "tag": "compound-like-its-elements",
+          "reply": {
+            "en": "That is the obvious idea, and it is a fair one to start with. The next step tells you what the ingredients of salt are really like, so you can check it."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "No. It could be quite different from both of them."
+          },
+          "reply": {
+            "en": "That is a possible answer, and the next step gives evidence to decide it. Compare what you find there with what salt is like."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "I cannot tell until I know what the two substances are like."
+          },
+          "reply": {
+            "en": "That is a good way to think, because the answer depends on evidence. The next step tells you what the ingredients of salt are like."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ]
 }

@@ -10,7 +10,7 @@
     {
       "id": "a",
       "text": {
-        "en": "3, because it tends to lose its 3 valence electrons, which leaves the full L-shell on the outside."
+        "en": "3, because it tends to lose its 3 valence electrons."
       },
       "isCorrect": true
     },
@@ -19,14 +19,23 @@
       "text": {
         "en": "5, because it gains 5 electrons so that its outer shell reaches 8."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "probe": {
+        "en": "Aluminium has 3 valence electrons. Is that fewer than 4, or more than 4?"
+      },
+      "feedback": {
+        "en": "Gaining electrons to reach 8 is what an atom with more than 4 valence electrons tends to do. Aluminium has only 3 valence electrons, fewer than 4, so it tends to lose them instead."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "0, because its L-shell already has a full octet of 8."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "L is full, but it is an inner shell here. Only the outermost shell counts, and that is M, which holds 3 electrons and is not full. So aluminium does react, and its valency is not 0."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -46,6 +55,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Only the electrons in the outermost shell take part, and M holds 3 of them, which is below 4."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Aluminium has 13 electrons in all, so its valency is the number of electrons it has."
+      },
+      "feedback": {
+        "en": "The valency of aluminium is not 13. Valency depends on the outermost shell only, and the 10 electrons in K and L are inner electrons that do not take part."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Its outermost shell is the third shell, so the valency is 3."
+      },
+      "feedback": {
+        "en": "The number of the shell does not give the valency. Magnesium, 2,8,2, also has M as its outermost shell, and its valency is 2. What counts is how many electrons are in that shell."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

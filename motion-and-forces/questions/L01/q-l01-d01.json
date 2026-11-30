@@ -1,0 +1,99 @@
+{
+  "id": "q-l01-d01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "linear-motion",
+  "board": "CBSE",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Meena sits in her seat in a train that moves past a platform. Her brother stands still on the platform. With respect to her brother, is Meena at rest or in motion?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "At rest, as she does not leave her seat"
+      },
+      "isCorrect": false,
+      "misconception": "rest-is-absolute",
+      "feedback": {
+        "en": "She stays in her seat, so she is at rest with respect to the train. Her distance from her brother keeps changing, so with respect to him she is in motion."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "She is in motion with respect to him"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Here her brother is the reference point."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only the train moves; a passenger in it is at rest"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "She is at rest with respect to the train, but the train carries her along. Her distance from her brother keeps changing, so with respect to him she is in motion."
+      },
+      "misconception": "rest-is-absolute"
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "She is not walking, so she cannot be in motion from any point."
+      },
+      "feedback": {
+        "en": "Not walking keeps her distance from her seat the same. Her distance from the platform still changes as the train moves."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Her distance from her brother keeps changing as the train moves."
+      },
+      "feedback": {
+        "en": "Yes. A position that changes with time, measured from her brother, means motion with respect to him."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Only the train has an engine, so only the train is in motion."
+      },
+      "feedback": {
+        "en": "An engine is not needed. Her position from the platform changes because the train carries her."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Measured from the train, Meena's position does not change: she is at rest. Measured from her brother on the platform, her position changes: she is in motion."
+  },
+  "hints": [
+    {
+      "en": "Does Meena's distance from her brother change as the train moves?"
+    }
+  ],
+  "tags": [
+    "rest-and-motion",
+    "reference-point"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

@@ -15,6 +15,13 @@
  * b2 the two astronauts at the station (drawAstronaut, radio on). No sound arcs. The chest
  *    radio units light in turn and a thin dashed radio-wave line runs from the one speaking
  *    to the other. Tags "radio devices" (once) and "no medium" in the gap between helmets.
+ * What-if grid (P-144 G2, blk-l02-s02 whatIf, shown at b2): params air (0..1, 1 = the full jar),
+ * rod (0|1: the bell hangs from a metal rod fixed to the lid knob), hard (0|1: the hammer strikes
+ * much harder). outcome({ air, rod, hard }) -> { heard: full|fainter|none, strikes: 'yes' }; the
+ * rod carries the sound out faintly even with almost no air, a harder strike does not.
+ * applyWorldParams holds the jar view (the b0/b1 look) at those params on any beat: dots, arcs
+ * and the air bar from air, the rod drawn with faint arcs from the knob, harder strike marks and
+ * a tag for hard; hammer still striking, pump at rest. A new beat drops the held world.
  */
 import { SimScene } from 'simulations/base/kit/SimScene.js';
 import { alpha, mix, lighten, darken, luma, mulberry32, ellipse, pill, rr, clamp01, drawVignette } from 'simulations/base/kit/SimLook.js';
@@ -34,6 +41,7 @@ const LAYERS = 9, S0 = 15;          // air dots: 9 layers on a 45 px grid, toget
 const RANK = [0, 5, 3, 7, 1, 8, 4, 2, 6];   // the order the layers go (spread out over the jar)
 const GAUGE = { x: 612, y: 150, w: 34, h: 210 };
 
+const num = (v, lo, hi) => { const n = Number(v); return Number.isFinite(n) ? Math.max(lo, Math.min(hi, n)) : null; };
 const smooth = (u) => { const k = clamp01(u); return k * k * (3 - 2 * k); };
 // exponential pump-down / let-in from a to b over dur, exactly b at dur
 const expo = (a, b, u, k = 3.2) => { const q = clamp01(u); return b + (a - b) * (Math.exp(-k * q) - Math.exp(-k)) / (1 - Math.exp(-k)); };
@@ -50,13 +58,55 @@ export class BellJarScene extends SimScene {
   static BEAT_STEP_MAP = [[{ idx: 0, dwellMs: null }], [{ idx: 1, dwellMs: null }], [{ idx: 2, dwellMs: null }]];
   static ARIA_LABEL = 'A large glass bell jar on a lab bench with an electric bell inside; its hammer keeps striking. A vacuum pump draws the air out: the dots of air inside thin out, the sound arcs outside fade, and an air bar falls. With almost no air the hammer still strikes but no sound leaves the jar; when the valve lets air back in, the dots and the sound return. Then two astronauts at a space station talk through radio units on their suits, with no medium between their helmets.';
 
+  static PARAMS = { air: 1, rod: 0, hard: 0 };
+  static WORLDS = {
+    full: { label: { en: 'The jar full of air' }, params: { air: 1, rod: 0, hard: 0 } },
+    rod: { label: { en: 'Bell on a metal rod, almost all the air pumped out' }, params: { air: 0.05, rod: 1, hard: 0 } },
+    hard: { label: { en: 'Almost all the air pumped out, hammer striking harder' }, params: { air: 0.05, rod: 0, hard: 1 } },
+  };
+  /** Pure: the grid's truth. air 1 = the full jar; rod 1 = a solid path from the bell to the lid. */
+  static outcome({ air = 1, rod = 0 } = {}) {
+    const a = Number(air);
+    return { heard: a >= 0.95 ? 'full' : (Number(rod) >= 0.5 || a >= 0.2) ? 'fainter' : 'none', strikes: 'yes' };
+  }
+
   constructor(container, config) {
     super(container, config);
     this.cur = 0;
     this._jarPoly = null;
+    this._held = null;              // a what-if world { air, rod, hard }, or null (the beat's own loop)
   }
 
-  enter(stage) { this.cur = Math.max(0, Math.min(2, stage | 0)); }
+  enter(stage) {
+    const s = Math.max(0, Math.min(2, stage | 0));
+    if (s !== this.cur && this._held !== null) { this._held = null; this._aria(); }
+    this.cur = s;
+  }
+
+  /** A what-if world: hold the jar view at this air amount; a missing key keeps the current one. */
+  applyWorldParams(p = {}) {
+    const h = { ...BellJarScene.PARAMS, ...(this._held || {}) };
+    for (const k of ['air', 'rod', 'hard']) { const v = num(p[k], 0, 1); if (v !== null) h[k] = v; }
+    this._held = h;
+    this._aria();
+    this.repaint?.();
+  }
+  worldValues() {
+    const h = this._held ?? BellJarScene.PARAMS;
+    return { ...super.worldValues(), air: h.air, rod: h.rod, hard: h.hard, ...BellJarScene.outcome(h) };
+  }
+  _aria() { this._canvas?.setAttribute?.('aria-label', this.ariaFor()); }
+  /** The accessible name for the world on screen: it names the change, the picture shows the rest. */
+  ariaFor() {
+    const h = this._held;
+    if (h === null) return BellJarScene.ARIA_LABEL;
+    const a = h.air;
+    const how = a >= 0.95 ? 'full of air, as at the start' : a >= 0.3 ? 'with about half of its air pumped out' : 'with almost all of its air pumped out';
+    const rod = h.rod >= 0.5 ? ' The bell hangs from a metal rod fixed to the lid.' : '';
+    const hard = h.hard >= 0.5 ? ' The hammer strikes much harder than before.' : '';
+    return `The bell jar on the lab bench, ${how}.${rod}${hard} The hammer keeps striking the bell. The dots show the air left inside, `
+      + 'the air bar shows how much is left, and the arcs show the sound that leaves the jar.';
+  }
   busy() { return true; }
 
   // ---- the model: everything from the beat and its time -------------------------------
@@ -80,15 +130,18 @@ export class BellJarScene extends SimScene {
   }
 
   draw(ctx, c) {
-    const t = this.age;
-    if (this.cur === 2) { this._space(ctx, c, t); return; }
+    const t = this.age, held = this._held;
+    if (this.cur === 2 && held === null) { this._space(ctx, c, t); return; }
     const dark = luma(c.bgDeep) < 0.5;
-    const st = this._state(t);
+    const st = held === null ? this._state(t) : { air: held.air, pump: 0, pumping: false, valve: false, valveK: 0, veil: 0 };
+    const rodOn = held !== null && held.rod >= 0.5, hardOn = held !== null && held.hard >= 0.5;
     this._room(ctx, c, dark);
     this._bench(ctx, c, dark);
     const j = drawBellJar(ctx, c, { x: JAR.x, y: BENCH.y, w: JAR.w, h: JAR.h, standH: JAR.standH, hammer: t * STRIKES, ring: 1, pump: st.pump });
     this._air(ctx, c, j, st.air);
-    this._strikeMarks(ctx, c, j.strike, t);
+    if (rodOn) this._rod(ctx, c, j, t);
+    this._strikeMarks(ctx, c, j.strike, t, hardOn);
+    if (hardOn) pill(ctx, c, 'struck much harder', JAR.x, 46, { ...LBL, bg: c.warning, ink: c.bgDeep });
     // sound leaves the jar only as strongly as there is air to carry it
     const k = clamp01((st.air - 0.12) / 0.88);
     if (k > 0.01) {
@@ -96,6 +149,8 @@ export class BellJarScene extends SimScene {
       drawSoundArcs(ctx, c, { x: g.x, y: g.y, dir: Math.PI + 0.12, spread: 0.85, n: 3, wavelength: 34, t, r0, strength: k });
       drawSoundArcs(ctx, c, { x: g.x, y: g.y, dir: -0.55, spread: 0.7, n: 3, wavelength: 34, t: t + 0.3, r0, strength: k });
     }
+    // with the rod, the vibration goes up the solid rod to the lid, and faint sound leaves from there
+    if (rodOn) drawSoundArcs(ctx, c, { x: JAR.x, y: BENCH.y - JAR.standH - JAR.h - 22, dir: -Math.PI / 2, spread: 0.9, n: 3, wavelength: 30, t, r0: 26, strength: 0.32 });
     this._gauge(ctx, c, st.air);
     if (st.valve && j.outlet) {
       const o = j.outlet;
@@ -109,22 +164,46 @@ export class BellJarScene extends SimScene {
 
   // the hammer visibly striking (FC2 2026-11-03): swing marks beside the hammer head all the
   // time, and a short contact flash on the bell rim at each hit (phase 0), with or without air
-  _strikeMarks(ctx, c, S, t) {
+  // hard (what-if world): more and thicker swing marks and a bigger, longer flash
+  _strikeMarks(ctx, c, S, t, hard = false) {
     if (!S) return;
-    const u = (t * STRIKES) % 1, hit = u < 0.16 ? 1 - u / 0.16 : 0;
+    const u = (t * STRIKES) % 1, hit = u < (hard ? 0.24 : 0.16) ? 1 - u / (hard ? 0.24 : 0.16) : 0;
+    const K = hard ? 1.7 : 1;
     ctx.save(); ctx.lineCap = 'round';
-    ctx.strokeStyle = alpha(c.label, 0.55); ctx.lineWidth = 3;
-    for (const r of [22, 32]) { ctx.beginPath(); ctx.arc(S.x, S.y, r, 0.25, 1.05); ctx.stroke(); }
+    ctx.strokeStyle = alpha(c.label, hard ? 0.75 : 0.55); ctx.lineWidth = hard ? 4.5 : 3;
+    for (const r of (hard ? [22, 32, 42, 52] : [22, 32])) { ctx.beginPath(); ctx.arc(S.x, S.y, r, 0.25, 1.05); ctx.stroke(); }
     if (hit > 0) {
-      const g = ctx.createRadialGradient(S.x, S.y, 1, S.x, S.y, 26);
+      const g = ctx.createRadialGradient(S.x, S.y, 1, S.x, S.y, 26 * K);
       g.addColorStop(0, alpha(lighten(c.warning, 0.4), 0.95 * hit)); g.addColorStop(1, alpha(c.warning, 0));
-      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(S.x, S.y, 26, 0, Math.PI * 2); ctx.fill();
-      ctx.strokeStyle = alpha(c.warning, hit); ctx.lineWidth = 3;
-      for (const a of [-0.9, -0.3, 0.3]) {
-        ctx.beginPath(); ctx.moveTo(S.x + 12 * Math.cos(a), S.y + 12 * Math.sin(a)); ctx.lineTo(S.x + 24 * Math.cos(a), S.y + 24 * Math.sin(a)); ctx.stroke();
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(S.x, S.y, 26 * K, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = alpha(c.warning, hit); ctx.lineWidth = hard ? 4.5 : 3;
+      for (const a of (hard ? [-1.2, -0.75, -0.3, 0.15, 0.6] : [-0.9, -0.3, 0.3])) {
+        ctx.beginPath(); ctx.moveTo(S.x + 12 * Math.cos(a), S.y + 12 * Math.sin(a)); ctx.lineTo(S.x + 24 * K * Math.cos(a), S.y + 24 * K * Math.sin(a)); ctx.stroke();
       }
     }
     ctx.restore();
+  }
+
+  // what-if world rod: a metal rod from the lid knob down to the top of the gong, with short
+  // ticks along it at each strike (the vibration running up the solid) and a 'metal rod' tag
+  _rod(ctx, c, j, t) {
+    const G = j.bell, gr = JAR.w / 2 * 0.42;
+    const a = { x: JAR.x, y: BENCH.y - JAR.standH - JAR.h - 4 }, b = { x: G.x, y: G.y - gr * 0.92 - 4 };
+    const steel = mix(c.labelMuted, c.bgSurface, 0.25);
+    ctx.save(); ctx.lineCap = 'round';
+    ctx.strokeStyle = darken(steel, 0.55); ctx.lineWidth = 12;
+    ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+    ctx.strokeStyle = lighten(steel, 0.3); ctx.lineWidth = 6;
+    ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+    // a tick runs up the rod after each strike
+    const u = (t * STRIKES) % 1, q = smooth(u / 0.5);
+    if (u < 0.5) {
+      const px = b.x + (a.x - b.x) * q, py = b.y + (a.y - b.y) * q;
+      ctx.strokeStyle = alpha(c.warning, 1 - 0.5 * q); ctx.lineWidth = 3;
+      for (const s of [-1, 1]) { ctx.beginPath(); ctx.moveTo(px + s * 7, py); ctx.lineTo(px + s * 14, py); ctx.stroke(); }
+    }
+    ctx.restore();
+    pill(ctx, c, 'metal rod', a.x + 16, a.y + 58, { ...LBL, align: 'left', bg: c.raised, ink: c.label });
   }
 
   // ---- lab ------------------------------------------------------------------------------

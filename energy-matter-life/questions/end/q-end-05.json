@@ -1,0 +1,69 @@
+{
+  "id": "q-end-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A student says, \"Plants make oxygen, so plants never need oxygen.\" What is wrong with this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Plant cells use oxygen for respiration at all times. Photosynthesis is a second process that releases oxygen."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. A plant does both, and it uses oxygen even while it gives out oxygen."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Nothing is wrong. Only animals use oxygen."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Plants and animals both use oxygen for respiration."
+      },
+      "misconception": "plants-do-not-respire"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Plants use oxygen only at night, and never by day."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Plant cells respire all the time, by day and by night."
+      },
+      "misconception": "plants-do-not-respire"
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Plants use oxygen only when they are cut down and burnt."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Respiration is a slow release of energy in living cells. It is not burning."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Plants respire like all living things, and they restore oxygen through photosynthesis. Both go on in the same plant."
+  },
+  "tags": [
+    "end",
+    "respiration",
+    "oxygen",
+    "plants"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

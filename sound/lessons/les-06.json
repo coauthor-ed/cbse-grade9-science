@@ -35,6 +35,12 @@
       "blockRef": "questions/L06/q-l06-s07.json"
     },
     {
+      "blockRef": "blocks/L06/blk-l06-p00.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-p01.json"
+    },
+    {
       "blockRef": "blocks/L06/blk-l06-s07.json"
     },
     {
@@ -47,7 +53,16 @@
       "blockRef": "questions/L06/q-l06-s03.json"
     },
     {
-      "blockRef": "questions/L06/q-l06-n01.json"
+      "blockRef": "questions/L06/q-l06-n01.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "every-reflection-is-echo": "detours/L06-d-too-soon.json",
+          "default": null
+        },
+        "unless": "retired",
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "questions/L06/q-l06-s05.json"

@@ -25,7 +25,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "Tails are repelled by water. They lie between the two layers, away from water."
-      }
+      },
+      "misconception": "lipid-tails-face-water"
     },
     {
       "id": "b",
@@ -63,5 +64,32 @@
     {
       "en": "Which word in the name of the model describes movement?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The tails sit against the water on both sides, so the membrane can let water through."
+      },
+      "feedback": {
+        "en": "Tails repel water. In the membrane they lie between the two layers of heads, away from the water."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Its lipids and proteins are not fixed in place: they keep moving within the layer."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "It is mostly made of protein, and proteins are always soft and changing shape."
+      },
+      "feedback": {
+        "en": "The membrane is mainly a double layer of lipids, with proteins set in it."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

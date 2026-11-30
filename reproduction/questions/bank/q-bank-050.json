@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-050",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "human-reproductive-systems",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Put these events in order, from the release of an egg to the start of pregnancy."
+  },
+  "items": [
+    {
+      "id": "item-ovulation",
+      "text": {
+        "en": "An ovary releases a mature egg."
+      }
+    },
+    {
+      "id": "item-oviduct-transit",
+      "text": {
+        "en": "The egg moves into the oviduct."
+      }
+    },
+    {
+      "id": "item-fertilisation",
+      "text": {
+        "en": "A sperm fuses with the egg in the oviduct, and a zygote forms."
+      }
+    },
+    {
+      "id": "item-mitotic-divisions",
+      "text": {
+        "en": "The zygote divides again and again by mitosis as it moves to the uterus."
+      }
+    },
+    {
+      "id": "item-implantation",
+      "text": {
+        "en": "It attaches to the thick inner lining of the uterus."
+      }
+    }
+  ],
+  "correctOrder": [
+    "item-ovulation",
+    "item-oviduct-transit",
+    "item-fertilisation",
+    "item-mitotic-divisions",
+    "item-implantation"
+  ],
+  "explanation": {
+    "en": "An ovary releases a mature egg, which travels into the oviduct. If a sperm fuses with it there, a zygote forms. The zygote divides many times by mitosis while it travels to the uterus. It then implants into the thick inner lining of the uterus, which is rich in blood vessels. This implantation marks the beginning of pregnancy."
+  },
+  "hints": [
+    {
+      "en": "Start at the ovary and end where the zygote settles."
+    },
+    {
+      "en": "Fertilisation must happen before the zygote divides."
+    }
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: plain words (no vascular, embedding, fallopian in steps); order unchanged"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

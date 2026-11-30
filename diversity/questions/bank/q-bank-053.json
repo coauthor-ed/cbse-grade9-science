@@ -1,0 +1,33 @@
+{
+  "id": "q-bank-053",
+  "type": "sequence-order@1",
+  "difficulty": "olympiad",
+  "topicId": "animal-phyla-and-chordates",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "A small sea organism has many cells. It feeds on bits of food that the water brings in. As an adult it lives fixed to a rock. Water flows in and out through two openings. Its young form swims, and has a flexible rod along its body. The adult loses this rod. It never has a backbone. Put the reasoning steps in order, from its kingdom to its final group."
+  },
+  "items": [
+    { "id": "1", "text": { "en": "It has many cells and gets food from other organisms, so it is an animal." } },
+    { "id": "2", "text": { "en": "As a fixed animal with water flowing through it, the adult first looks like a sponge." } },
+    { "id": "3", "text": { "en": "But a sponge never has a notochord, and the young form of this animal has one." } },
+    { "id": "4", "text": { "en": "A notochord at least once in life is enough, so it is a chordate, not in Porifera." } },
+    { "id": "5", "text": { "en": "Among chordates, it never has a backbone, so it is not a vertebrate." } },
+    { "id": "6", "text": { "en": "So it is a protochordate, in the same group as Amphioxus." } }
+  ],
+  "correctOrder": ["1", "2", "3", "4", "5", "6"],
+  "explanation": {
+    "en": "Start with the kingdom: many cells and food from other organisms make it an animal. The fixed adult with water flowing through looks like a sponge, but one look is not enough. Its young form has a notochord, and a sponge never has one. A chordate needs a notochord only at least once in life, so losing it later does not matter. It is a chordate. Inside Chordata, it has no backbone, so it is not a vertebrate. That leaves the protochordates, with Amphioxus."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-053.json" } ]
+  },
+  "hints": [
+    { "en": "The adult has no rod. Does a chordate need one all through life?" },
+    { "en": "Which question comes first: chordate or vertebrate?" }
+  ],
+  "estimatedTimeSec": 180,
+  "tags": ["chordata", "notochord", "protochordate", "porifera", "olympiad"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

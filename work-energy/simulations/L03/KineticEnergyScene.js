@@ -170,6 +170,16 @@ export class KineticEnergyScene extends SimScene {
     else this.threeRows(ctx, c);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn.
+  narrParts() {
+    if (this.stage !== 3) return {};
+    return {
+      'card': [38, 16, 424, 136],
+      'trolley': [103, 288, 334, 176],
+      'k-bar': [437, 138, 221, 320],
+    };
+  }
+
   // -- s03 ----------------------------------------------------------------------
   labFloor(ctx, c, gy) {
     drawFloor(ctx, c, gy, { seams: false });

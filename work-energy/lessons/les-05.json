@@ -29,7 +29,16 @@
       "blockRef": "blocks/L05/blk-l05-n01.json"
     },
     {
-      "blockRef": "questions/L05/q-l05-s02.json"
+      "blockRef": "questions/L05/q-l05-s02.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "mechanical-energy-always-conserved": "detours/L05-d-air-takes-energy.json",
+          "default": null
+        },
+        "unless": "retired",
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L05/blk-l05-s06.json"
@@ -50,10 +59,16 @@
       "blockRef": "questions/L05/q-l05-s05.json"
     },
     {
+      "blockRef": "questions/L05/q-l05-t01.json"
+    },
+    {
       "blockRef": "blocks/L05/blk-l05-s10.json"
     },
     {
       "blockRef": "questions/L05/q-l05-n02.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-t02.json"
     },
     {
       "blockRef": "questions/L05/q-l05-n03.json"
@@ -69,6 +84,12 @@
     },
     {
       "blockRef": "blocks/L05/blk-l05-s13.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-p00.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-p01.json"
     }
   ],
   "flow": {},

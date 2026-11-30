@@ -1,0 +1,191 @@
+{
+  "id": "q-l10-s04",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "prompt": {
+    "en": "What are the impacts of deforestation on the Earth's oxygen and carbon cycles? What are the other consequences of deforestation?"
+  },
+  "rubric": [
+    {
+      "id": "oxygen-and-carbon",
+      "label": {
+        "en": "Less photosynthesis: less carbon dioxide is taken from the air and less oxygen is released"
+      },
+      "level1": {
+        "en": "What do trees do to carbon dioxide and oxygen, and what changes when they are gone?"
+      },
+      "clue": {
+        "en": "Clearing forests decreases photosynthesis, so less CO2 is removed from the air and less O2 is released."
+      },
+      "level2Template": {
+        "en": "With fewer trees there is less ___, so less CO2 is taken from the air and less oxygen is released."
+      },
+      "accepted": [
+        "photosynthesis",
+        "decreased photosynthesis",
+        "less photosynthesis",
+        "carbon dioxide",
+        "co2",
+        "oxygen",
+        "o2",
+        "respiration",
+        "combustion",
+        "less carbon dioxide",
+        "more carbon dioxide",
+        "carbon cycle",
+        "oxygen cycle",
+        "balance",
+        "disrupted"
+      ]
+    },
+    {
+      "id": "water",
+      "label": {
+        "en": "Less transpiration can reduce local rainfall, and rain runs off bare ground fast, so rivers rise quickly after rain and run low in dry months"
+      },
+      "level1": {
+        "en": "What do leaves do for the local rain, and what happens to rain on bare ground?"
+      },
+      "clue": {
+        "en": "Reduced transpiration can lead to a decline in local rainfall. Rain runs off bare ground quickly, so rivers flood after rain and run low in dry months."
+      },
+      "level2Template": {
+        "en": "Fewer trees means less ___, which can reduce local rainfall, and more rain becomes ___."
+      },
+      "accepted": [
+        "transpiration",
+        "reduced transpiration",
+        "less transpiration",
+        "rainfall",
+        "local rainfall",
+        "precipitation",
+        "river",
+        "run off",
+        "runoff",
+        "infiltration",
+        "hydrosphere",
+        "water cycle",
+        "flood",
+        "floods",
+        "run-off",
+        "rivers rise",
+        "low in dry months"
+      ]
+    },
+    {
+      "id": "albedo-and-soil",
+      "label": {
+        "en": "Surface albedo changes, and soil erosion can increase once roots no longer hold the soil"
+      },
+      "level1": {
+        "en": "What changes about the surface, and what happens to the soil?"
+      },
+      "clue": {
+        "en": "Clearing forests alters surface albedo. Without tree roots to hold the soil together, soil erosion could increase."
+      },
+      "level2Template": {
+        "en": "Clearing trees alters surface ___, and without roots soil ___ could increase."
+      },
+      "accepted": [
+        "albedo",
+        "surface albedo",
+        "reflects",
+        "reflection",
+        "absorbs",
+        "energy",
+        "temperature",
+        "soil erosion",
+        "erosion",
+        "soil",
+        "roots"
+      ]
+    },
+    {
+      "id": "habitat-and-biodiversity",
+      "label": {
+        "en": "Habitats are destroyed over time and many species lose their homes, so biodiversity falls"
+      },
+      "level1": {
+        "en": "What happens to the plants and animals that lived in the forest?"
+      },
+      "clue": {
+        "en": "Over time, habitats could be destroyed, leading to a decline in biodiversity as many species lose their natural homes."
+      },
+      "level2Template": {
+        "en": "Over time ___ could be destroyed, so ___ declines."
+      },
+      "accepted": [
+        "habitat",
+        "habitats",
+        "habitat loss",
+        "biodiversity",
+        "species",
+        "extinct",
+        "extinction",
+        "wildlife",
+        "biosphere",
+        "decline"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "The cycles"
+      },
+      "text": {
+        "en": "A forest takes carbon dioxide out of the air and puts oxygen back, so clearing it changes both cycles."
+      },
+      "rubricId": "oxygen-and-carbon"
+    },
+    {
+      "eyebrow": {
+        "en": "Less photosynthesis"
+      },
+      "text": {
+        "en": "Clearing forests decreases photosynthesis, so less carbon dioxide is removed from the air and less oxygen is released."
+      },
+      "rubricId": "oxygen-and-carbon"
+    },
+    {
+      "eyebrow": {
+        "en": "Less water"
+      },
+      "text": {
+        "en": "Reduced transpiration can lead to a decline in local rainfall. Rain then runs off bare ground fast, so rivers rise quickly after rain and run low in dry months."
+      },
+      "rubricId": "water"
+    },
+    {
+      "eyebrow": {
+        "en": "Surface and soil"
+      },
+      "text": {
+        "en": "Deforestation also alters surface albedo, and without tree roots to hold the soil together, soil erosion could increase."
+      },
+      "rubricId": "albedo-and-soil"
+    },
+    {
+      "eyebrow": {
+        "en": "Living things"
+      },
+      "text": {
+        "en": "Over time habitats could be destroyed, leading to a decline in biodiversity as many species lose their natural homes."
+      },
+      "rubricId": "habitat-and-biodiversity"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "answerMode": "text",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:23.060Z",
+    "reviewedBy": "review-bar"
+  }
+}

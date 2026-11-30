@@ -36,7 +36,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Yes. Cutting the same volume into small pieces gives far more surface."
+        "en": "Yes, that is right."
       }
     },
     {
@@ -68,5 +68,32 @@
     {
       "en": "Compare the surface of one big ball with that of many small balls made from the same material."
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Small mitochondria can move faster to the parts of the cell that need energy."
+      },
+      "feedback": {
+        "en": "Moving is not what the question compares. Think about where the reactions take place."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Many small pieces hold more material in total than one big piece."
+      },
+      "feedback": {
+        "en": "The question fixes the total volume as equal in both cells."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The reactions need surface, and the same volume cut into many small pieces has more surface in total."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

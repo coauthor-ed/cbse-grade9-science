@@ -1,0 +1,29 @@
+{
+  "id": "q-bank-042",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch8",
+  "topicId": "bohr-stability",
+  "bloomLevel": "understand",
+  "stem": { "en": "Each model of the atom failed to explain something. Sort each finding under the model that could not explain it." },
+  "categories": [
+    { "id": "dalton", "label": { "en": "Dalton's model" } },
+    { "id": "thomson", "label": { "en": "Thomson's model" } },
+    { "id": "rutherford", "label": { "en": "Rutherford's model" } },
+    { "id": "bohr", "label": { "en": "Bohr's model" } }
+  ],
+  "chips": [
+    { "id": "chip-parts", "text": { "en": "An atom has smaller parts inside it" }, "correctCategoryId": "dalton" },
+    { "id": "chip-electrons", "text": { "en": "Electrons come out of atoms of many elements" }, "correctCategoryId": "dalton" },
+    { "id": "chip-bounce", "text": { "en": "A few alpha particles bounce straight back" }, "correctCategoryId": "thomson" },
+    { "id": "chip-stable", "text": { "en": "Atoms are stable and do not collapse" }, "correctCategoryId": "rutherford" },
+    { "id": "chip-paths", "text": { "en": "Electrons do not follow fixed paths" }, "correctCategoryId": "bohr" }
+  ],
+  "explanation": { "en": "Dalton's atom was a solid ball with no parts, so electrons coming out of atoms did not fit it. Thomson's spread-out positive charge could not turn an alpha particle back. Rutherford's revolving electrons should give out light and spiral in, so his atom could not be stable. Bohr's fixed paths were later replaced by electron clouds." },
+  "hints": [
+    { "en": "For each finding, ask which model it first proved wrong." }
+  ],
+  "tags": ["atom-models", "limitations"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "q-bank-074",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "chromatography",
+  "bloomLevel": "evaluate",
+  "stem": { "en": "Ink P and ink Q are spotted side by side on one pencil line and run in water. P gives a yellow spot near the top and a blue spot low down. Q gives a yellow spot at exactly the same height as P's yellow, and a red spot in the middle. Which conclusion is best?" },
+  "options": [
+    { "id": "a", "text": { "en": "P and Q certainly contain the same yellow dye." }, "feedback": { "en": "Same height in one solvent is a clue, not proof. Two different dyes can travel the same distance." } },
+    { "id": "b", "text": { "en": "The yellows may be one dye. A run in another solvent that dissolves both can test this." } },
+    { "id": "c", "text": { "en": "The two yellows must be different dyes, because the inks are different." }, "feedback": { "en": "Two different inks can share a dye. Nothing on this strip rules that out." } },
+    { "id": "d", "text": { "en": "P holds exactly two dyes and Q holds exactly two dyes." }, "feedback": { "en": "Spot counts give a lowest number. A spot can hide two dyes that move together." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "Each dye moves at its own speed in a given solvent and paper. Two yellows at the same height could be one dye, or two dyes that happen to move at the same speed. So the strip cannot prove they are the same. A second run in another solvent, such as alcohol, can help: if the two yellows now end at different heights, they are different dyes. The spot counts say only 'at least two' for each ink." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-074.json" } ] },
+  "hints": [
+    { "en": "Can two different dyes end up at the same height?" },
+    { "en": "What could you change in a second run to tell them apart?" }
+  ],
+  "tags": ["chromatography", "interpreting", "olympiad"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "human-approved", "flags": ["P-018 olympiad tier 2026-11-19"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

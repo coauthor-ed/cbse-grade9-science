@@ -14,7 +14,15 @@
       "blockRef": "blocks/L06/blk-l06-s05.json"
     },
     {
-      "blockRef": "questions/L06/q-l06-q4.json"
+      "blockRef": "questions/L06/q-l06-q4.json",
+      "fork": {
+        "on": "option",
+        "paths": {
+          "c": "detours/L06-d-chromatin-coils.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L06/blk-l06-s07.json"
@@ -50,7 +58,16 @@
       "blockRef": "blocks/L05/blk-l05-s11a.json"
     },
     {
-      "blockRef": "questions/L05/q-l05-q1.json"
+      "blockRef": "questions/L05/q-l05-q1.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "cells-proteins-made-in-nucleus": "detours/L06-d-nucleus-factory.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "questions/L05/q-l05-q5.json"

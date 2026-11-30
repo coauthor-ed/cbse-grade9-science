@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-075",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "classification-changes",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "A student says: \"Plant X was described in 1820 and plant Y in 1990. So the group of X is older than the group of Y.\"\n\nFossils of both groups lie in the same undisturbed rock layers. All four facts below are true. Which one shows that the claim is false?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Plant Y was first found in a far forest in 1990." },
+      "isCorrect": false,
+      "feedback": { "en": "This explains why Y was described late. It still says nothing about how old either group is." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Plant X has a simpler body than plant Y." },
+      "isCorrect": false,
+      "feedback": { "en": "Older layers generally hold simpler forms, but a look alone cannot date a group. This does not settle it." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Plant X grows in many more places than plant Y." },
+      "isCorrect": false,
+      "feedback": { "en": "Where a plant grows today tells nothing about the age of its group." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Fossils of Y's group lie in lower rock layers than X's." },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. A lower layer in undisturbed rock is older. So Y's group was on Earth before X's group." }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The student judges age from the year of description. That year only records when people described each plant. To break the claim, a fact must speak about age. Fossils do. In undisturbed rock, a lower layer is older, so fossils of Y's group below those of X's group show that Y's group is older. A late find, a simpler look or a wide spread does not show age."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-075.json" } ]
+  },
+  "hints": [
+    { "en": "The year of description is a fact about people. Which fact is about the age of a group?" },
+    { "en": "A fact that only explains the late date does not make the claim false." }
+  ],
+  "estimatedTimeSec": 90,
+  "tags": ["classification-changes", "description-date", "fossils", "rock-layers"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

@@ -18,11 +18,11 @@ import { esc } from 'simulations/base/SimUi.js';
 
 const DEG = '\u00b0';
 const LIQ = [
-  { name: 'Acetone', bp: 56, tone: 2 },
-  { name: 'Chloroform', bp: 61, tone: 5 },
-  { name: 'Alcohol', bp: 78, tone: 3 },
-  { name: 'Benzene', bp: 80, tone: 6 },
-  { name: 'Water', bp: 100, tone: 1 },
+  { id: 'acetone', name: 'Acetone', bp: 56, tone: 2 },
+  { id: 'chloroform', name: 'Chloroform', bp: 61, tone: 5 },
+  { id: 'alcohol', name: 'Alcohol', bp: 78, tone: 3 },
+  { id: 'benzene', name: 'Benzene', bp: 80, tone: 6 },
+  { id: 'water', name: 'Water', bp: 100, tone: 1 },
 ];
 const AX_MIN = 40, AX_MAX = 110, RULE = 25;
 const WATER = 4;
@@ -192,7 +192,7 @@ export class BoilingGapScene extends SvgScene {
         : { x: L.x(l.bp), y: L.tubeY + (i % 2 ? 76 : -66) };
       const text = L.p ? `${l.name} ${l.bp}` : `${l.name} ${l.bp} ${DEG}C`;
       out += chip(text, pos.x, pos.y, { tone: l.tone, cls: 'bgs-pick' })
-        .replace('<span ', `<span role="button" tabindex="0" aria-pressed="${on}" data-bgs="${i}" `);
+        .replace('<span ', `<span data-narr="${l.id}" role="button" tabindex="0" aria-pressed="${on}" data-bgs="${i}" `);
     });
     if (this.pick.length === 2 && this.beat >= 1) {
       const v = verdictOf(this.pick[0], this.pick[1]);

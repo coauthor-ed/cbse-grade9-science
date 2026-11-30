@@ -1,0 +1,26 @@
+{
+  "id": "blk-l04-d02",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "board": "CBSE",
+  "topicId": "acceleration",
+  "markdown": {
+    "en": "# Suppose a fast body had a large acceleration\n\n<!-- STEP id=\"steady\" -->\nLet us test your idea. This girl rides at a steady 10 m/s for 4 s. If moving fast meant a large acceleration, her speedometer would climb every second. Watch it: 10, 10, 10, 10, 10 m/s.\n\nThe change in velocity is $10 - 10 = 0$ m/s, so $a = 0 \\div 4 = 0$ m/s$^2$. Every bar in the strip is the same length.\n\n**Acceleration tells how quickly the velocity changes, not how fast the body moves.**\n"
+  },
+  "simulation": {
+    "src": "simulations/L04/ConstantAccelScene.js",
+    "position": "right",
+    "world": "steady"
+  },
+  "mediaStep": 0,
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

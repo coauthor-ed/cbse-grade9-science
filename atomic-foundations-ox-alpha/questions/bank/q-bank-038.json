@@ -1,0 +1,25 @@
+{
+  "id": "q-bank-038",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch8",
+  "difficulty": "hard",
+  "topicId": "protons-neutrons",
+  "bloomLevel": "analyze",
+  "stem": { "en": "Four atoms are described by what is in each nucleus.\nAtom W: 6 protons, 8 neutrons.\nAtom X: 7 protons, 7 neutrons.\nAtom Y: 6 protons, 6 neutrons.\nAtom Z: 7 protons, 8 neutrons.\nWhich two atoms belong to the same element?" },
+  "options": [
+    { "id": "a", "text": { "en": "W and X" }, "feedback": { "en": "W and X share a mass number of 14. But W has 6 protons and X has 7, so they are different elements." } },
+    { "id": "b", "text": { "en": "W and Z" }, "feedback": { "en": "W and Z have the same number of neutrons. Neutrons do not decide the element." } },
+    { "id": "c", "text": { "en": "W and Y" } },
+    { "id": "d", "text": { "en": "X and Y" }, "feedback": { "en": "Each has equal protons and neutrons, but X has 7 protons and Y has 6. Different elements." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "The element is decided by the number of protons, the atomic number. W and Y both have 6 protons, so both are carbon. Their neutrons differ, so their mass numbers differ: 14 and 12. W and X share a mass number, but a mass number does not decide the element." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-038.json" } ] },
+  "hints": [
+    { "en": "Only one of the two numbers in each nucleus decides the element. Which one?" },
+    { "en": "Look only at the protons. Which two atoms match?" }
+  ],
+  "tags": ["atomic-number", "mass-number", "element"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

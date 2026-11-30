@@ -31,8 +31,8 @@ A funnel works only on immiscible liquids, because miscible liquids have no laye
 <!-- STEP -->
 ## What if the densities are the same?
 
-Your textbook asks a good question here. Suppose two immiscible liquids have the same density. Neither one sinks and neither one floats, so no neat layers form. One liquid just hangs as blobs in the other, wherever it was poured.
+Your textbook asks a good question here. Suppose two immiscible liquids have the same density. Neither one sinks and neither one floats, so no neat layers form. One liquid just hangs as <!-- CUE:focus.funnel -->blobs in the other, wherever it was poured.
 
-There is no lower layer for the stopcock to release.
+There is no lower layer for the <!-- CUE:focus.stopcock -->stopcock to release.
 
 **The funnel uses a difference in density. With no difference, it has nothing to work with.**

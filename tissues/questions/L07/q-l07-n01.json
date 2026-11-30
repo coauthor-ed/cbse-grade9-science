@@ -30,7 +30,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "No. One thin layer of cells is not strong. Strength and support come from connective tissues such as bone."
-      }
+      },
+      "misconception": "tis-lining-gives-strength"
     },
     {
       "id": "c",
@@ -76,5 +77,33 @@
     "flags": [],
     "reviewedBy": null,
     "reviewedAt": "2026-11-02T14:28:04.000Z"
-  }
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A single thin layer is the strongest kind of lining, so it holds the organ firm."
+      },
+      "feedback": {
+        "en": "One thin layer of cells tears easily. Strength and support come from other tissues, such as bone."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A thin lining stores less food, so the organ stays light."
+      },
+      "feedback": {
+        "en": "These linings do not store food. Think about what has to pass across them."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Materials must cross these linings, and a thin layer gives them only a short way to go."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

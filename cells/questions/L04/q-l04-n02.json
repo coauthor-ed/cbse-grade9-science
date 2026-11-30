@@ -52,7 +52,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "Water leaves a cell for a more concentrated solution, so the cell would not gain water."
-      }
+      },
+      "misconception": "strong-solution-gives-water"
     }
   ],
   "correctOptionId": "a",
@@ -63,5 +64,32 @@
     {
       "en": "Which cell has no rigid layer, and what did it do in sugar?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A strong solution has a lot to give, so water moves from it into the cell."
+      },
+      "feedback": {
+        "en": "Water leaves a cell for a solution that has more solute than the cell."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A flexible wall holds on to water more tightly, so the cell keeps its size."
+      },
+      "feedback": {
+        "en": "Being flexible does not stop osmosis. Water still leaves the cell."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Water leaves the cell, and with no rigid layer outside, nothing holds the outline in place."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

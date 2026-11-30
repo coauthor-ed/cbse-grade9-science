@@ -6,7 +6,7 @@ Asexual reproduction is also seen in bacteria, amoeba, yeast, hydra and sponge. 
 <!-- STEP -->
 ## Look at one drop
 
-After 1-2 hours, place a small drop on a glass slide, cover it with a coverslip and look through a compound microscope. You will see many small round cells.
+After 1-2 hours, place a small drop on a glass slide, cover it with a coverslip and <!-- CUE:focus.view -->look through a compound microscope. You will see many <!-- CUE:focus.cells -->small round cells.
 
 <!-- STEP -->
 ## Small round outgrowths

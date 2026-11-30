@@ -1,0 +1,90 @@
+{
+  "id": "blk-l05-w01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05/blk-l05-w01.md",
+  "simulation": {
+    "src": "simulations/L04/PitchLoudnessScene.js",
+    "position": "below",
+    "whatIf": {
+      "ask": {
+        "en": "The same source sends out this wave. What if you change how it vibrates? Pick a change."
+      },
+      "pick": "learner",
+      "params": {
+        "frequency": 20,
+        "amplitude": 40
+      },
+      "levers": [
+        {
+          "id": "faster",
+          "label": {
+            "en": "The source vibrates twice as fast"
+          },
+          "set": {
+            "frequency": 40
+          },
+          "why": {
+            "en": "The source now vibrates twice as many times each second, so the frequency is 2 times the start. Twice as many crests fit on the same stretch of air, and you hear a higher pitch. It is not struck any harder, so each crest swings just as far from the average: the amplitude is 1 times the start, and the sound is no louder."
+          },
+          "misconceptions": [
+            {
+              "output": "aRatio",
+              "misconception": "louder-means-higher"
+            }
+          ]
+        },
+        {
+          "id": "harder",
+          "label": {
+            "en": "The source is struck twice as hard"
+          },
+          "set": {
+            "amplitude": 80
+          },
+          "why": {
+            "en": "A harder strike makes the source vibrate further from its place, not more times each second. Each crest now swings twice as far from the average, so the amplitude is 2 times the start and the sound is louder. The crests sit just as far apart, so the frequency is 1 times the start and the pitch stays the same."
+          },
+          "misconceptions": [
+            {
+              "output": "fRatio",
+              "misconception": "louder-means-higher"
+            }
+          ]
+        },
+        {
+          "id": "both",
+          "label": {
+            "en": "Both at once"
+          },
+          "set": {
+            "frequency": 40,
+            "amplitude": 80
+          },
+          "why": {
+            "en": "Each change sets its own dial. Vibrating twice as fast makes the frequency 2 times the start, so the pitch is higher. Striking twice as hard makes the amplitude 2 times the start, so the sound is louder. Neither change moves the other dial."
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "id": "fRatio",
+          "label": {
+            "en": "Frequency (pitch), times the start"
+          },
+          "kind": "number"
+        },
+        {
+          "id": "aRatio",
+          "label": {
+            "en": "Amplitude (loudness), times the start"
+          },
+          "kind": "number"
+        }
+      ]
+    }
+  },
+  "authoring": {
+    "status": "approved",
+    "flags": []
+  }
+}

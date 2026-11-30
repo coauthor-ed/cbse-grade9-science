@@ -23,7 +23,7 @@ Your textbook says that separation is not always simple. Parting those last thre
 <!-- STEP -->
 ## The differences you know
 
-Every separation uses a difference between the parts. Here are the ones you have used.
+Every separation uses a difference between the parts. <!-- CUE:focus.card -->Here are the ones you have used.
 
 | Difference between the parts | Methods that use it |
 |---|---|
@@ -35,7 +35,7 @@ Every separation uses a difference between the parts. Here are the ones you have
 | Magnetism | A magnet |
 | Only one part sublimes | Sublimation |
 
-Tap each difference and see what it can do for this glass.
+<!-- CUE:focus.all -->Tap each difference and see what it can do for this glass.
 
 <!-- STEP -->
 ## What each method cannot do

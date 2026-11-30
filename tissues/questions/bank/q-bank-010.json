@@ -1,0 +1,109 @@
+{
+  "id": "q-bank-010",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "organs-and-organ-systems",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Which level of organisation is each of these?"
+  },
+  "categories": [
+    {
+      "id": "cat-tissue",
+      "label": {
+        "en": "Tissue"
+      }
+    },
+    {
+      "id": "cat-organ",
+      "label": {
+        "en": "Organ"
+      }
+    },
+    {
+      "id": "cat-system",
+      "label": {
+        "en": "Organ system"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "Phloem"
+      },
+      "correctCategoryId": "cat-tissue"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "Nervous tissue"
+      },
+      "correctCategoryId": "cat-tissue"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "Epithelial tissue of the stomach"
+      },
+      "correctCategoryId": "cat-tissue"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "The lungs"
+      },
+      "correctCategoryId": "cat-organ"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "The windpipe"
+      },
+      "correctCategoryId": "cat-organ"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "The nose"
+      },
+      "correctCategoryId": "cat-organ"
+    },
+    {
+      "id": "chip-7",
+      "text": {
+        "en": "The digestive system"
+      },
+      "correctCategoryId": "cat-system"
+    },
+    {
+      "id": "chip-8",
+      "text": {
+        "en": "The respiratory system"
+      },
+      "correctCategoryId": "cat-system"
+    }
+  ],
+  "explanation": {
+    "en": "A tissue is a group of similar cells, such as phloem or nervous tissue. An organ is made of more than one tissue working together, such as the lungs, the windpipe and the nose. An organ system is a group of organs doing one big job, such as digestion or breathing."
+  },
+  "hints": [
+    {
+      "en": "A tissue is made of cells, an organ of tissues, and a system of organs."
+    }
+  ],
+  "tags": [
+    "levels of organisation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:19.136Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

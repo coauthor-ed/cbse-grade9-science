@@ -1,0 +1,101 @@
+{
+  "id": "q-l03-d02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "_comment": "P-134 check inside the refute detour L03-d-energy-used-up (misconception ke-used-up-by-moving).",
+  "stem": {
+    "en": "A train runs at a steady 20 m/s along a level track for 10 km. How does its kinetic energy at the end compare with its kinetic energy at the start?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It is less."
+      },
+      "isCorrect": false,
+      "misconception": "ke-used-up-by-moving",
+      "feedback": {
+        "en": "The speed is steady and the mass is the same, so $K=\\tfrac12 mv^2$ has not changed."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It is zero."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The train is still moving at 20 m/s, so its kinetic energy is not zero."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is the same."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The mass and the speed are the same at both ends, so $K$ is the same."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It is more."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nothing speeds the train up. The engine's push only balances the air and track drag, so the net work is zero."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The mass and the speed are the same at the end as at the start, so $K=\\tfrac12 mv^2$ is the same. The net force on the train is zero, so the net work is zero and the energy does not change."
+  },
+  "hints": [
+    {
+      "en": "Which two quantities decide $K$?"
+    },
+    {
+      "en": "Did either of them change between the start and the end?"
+    }
+  ],
+  "tags": [
+    "kinetic-energy",
+    "detour"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T17:23:45.166Z"
+  },
+  "reasons": [
+    {
+      "id": "r2",
+      "text": {
+        "en": "A long run uses up some of the kinetic energy."
+      },
+      "feedback": {
+        "en": "Moving a long way does not use up kinetic energy. The engine's push balances the drag, so the net work is zero and $K$ stays the same."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The engine keeps adding energy, so $K$ grows."
+      },
+      "feedback": {
+        "en": "The engine's push only balances the air and track drag. The speed does not change, so $K$ does not change."
+      }
+    },
+    {
+      "id": "r1",
+      "text": {
+        "en": "The mass and the speed are the same at both ends, and $K$ depends only on those two."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

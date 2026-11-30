@@ -19,7 +19,12 @@
    "text": {
     "en": "Both balls land at the same speed."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "whatIf": {
+    "text": {
+     "en": "Suppose both balls landed at the same speed. Then they would land with the same kinetic energy. With no air, all of each ball's starting potential energy $mgh$ turns into kinetic energy. Do the two balls start with the same $mgh$?"
+    }
+   }
   },
   {
    "id": "c",
@@ -38,11 +43,11 @@
  ],
  "correctOptionId": "a",
  "explanation": {
-  "en": "The landing speed is v = sqrt(2gh), so it depends on the height. The higher ball starts with more potential energy, and all of it becomes kinetic energy, so it lands faster. The mass cancels, so it is not needed. (Twice the height gives about 1.4 times the speed, not twice.)"
+  "en": "The landing speed is $v = \\sqrt{2gh}$, so it depends on the height. The higher ball starts with more potential energy, and all of it becomes kinetic energy, so it lands faster. The mass cancels, so it is not needed. (Twice the height gives about 1.4 times the speed, not twice.)"
  },
  "hints": [
   {
-   "en": "Use mgh = 1/2 mv^2."
+   "en": "Use $mgh = \\tfrac{1}{2}mv^2$."
   },
   {
    "en": "Which quantity is different for the two balls?"
@@ -56,5 +61,32 @@
   "status": "human-approved",
   "flags": [],
   "reviewedAt": "2026-10-03T04:16:02.987Z"
- }
+ },
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "Every ball falls with the same acceleration, so all balls land at the same speed."
+   },
+   "feedback": {
+    "en": "The acceleration is the same, but the higher ball falls further, so it gains more speed. The landing speed is $v = \\sqrt{2gh}$, and $h$ is different."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "The higher ball starts with more potential energy, and all of it becomes kinetic energy."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "You need the mass to find each ball's energy, so you cannot tell without it."
+   },
+   "feedback": {
+    "en": "The mass is on both sides of $mgh = \\tfrac{1}{2}mv^2$ and cancels, so the speed does not need it."
+   }
+  }
+ ],
+ "correctReasonId": "r2"
 }

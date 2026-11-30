@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-024",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "flower-structure-and-whorls",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "In a class in Bhopal, Rohan takes a mustard flower apart. He starts at the outside and works in towards the centre. In which order does he find the four parts?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Petals, sepals, stamens, pistil"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The green sepals are the outermost ring. The petals sit inside them."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Sepals, petals, stamens, pistil"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Green sepals outside, then coloured petals, then the stamens, and the pistil at the centre."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Sepals, stamens, petals, pistil"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The petals come before the stamens. The stamens are the third ring from the outside."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Pistil, stamens, petals, sepals"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is the order from the inside out. Rohan works from the outside in."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A complete flower has four parts. From the outside in, they are the sepals, which protect the bud, the coloured petals, the stamens, which make pollen, and the pistil at the centre, which holds the ovules."
+  },
+  "hints": [
+    {
+      "en": "Which part wraps a flower while it is still a bud?"
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: stem split into short sentences; key moved to b; arrows and off-source words (angiosperm, receptacle) removed"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

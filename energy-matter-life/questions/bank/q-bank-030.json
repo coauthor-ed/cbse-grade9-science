@@ -1,0 +1,115 @@
+{
+  "id": "q-bank-030",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch13",
+  "topicId": "latitude-earth-shape",
+  "difficulty": "olympiad",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "Imagine a planet like the Earth, but its axis is not tilted. It is still a sphere. Which statement about a town at $60^{\\circ}$ N is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Its days get longer in summer, but the Sun's rays strike it at the same angle all year"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Without a tilt the length of daytime does not change through the year either."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Day length and the Sun's angle stay fixed, so it has no seasons and stays cooler than the equator"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The tilt gives the seasons and the changing day length, and the sphere still spreads the rays thin at $60^{\\circ}$ N."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It becomes as warm as the equator, because every latitude now gets the rays at the same angle"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The sphere, not the tilt, makes the angle of the rays change with latitude."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Its summers are longer than on Earth, because without a tilt the rays reach it more directly"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Without a tilt there are no summers and winters at all."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The sphere still spreads the rays over more ground at $60^{\\circ}$ N, and with no tilt nothing changes through the year."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "With no tilt, the rays strike every latitude at the same angle."
+      },
+      "feedback": {
+        "en": "The angle depends on the shape of the Earth. A sphere gives a different angle at each latitude."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "With no tilt, the town is nearer to the Sun, so it is warmer."
+      },
+      "feedback": {
+        "en": "The tilt does not change the distance from the Sun in any way that matters."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The tilt of the axis gives the seasons and the changing length of daytime, so without it neither changes. The spherical shape still spreads the rays over more ground at $60^{\\circ}$ N than at the equator, so the town stays cooler."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-030-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-030-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-030-03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Separate what the tilt causes from what the spherical shape causes."
+    }
+  ],
+  "tags": [
+    "latitude",
+    "tilt",
+    "earth-shape"
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

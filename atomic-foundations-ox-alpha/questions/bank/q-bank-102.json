@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-102",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch8",
+  "topicId": "isotopes-atomic-mass",
+  "bloomLevel": "analyze",
+  "assertion": { "en": "Some chlorine atoms have a mass of 35.5 u." },
+  "reason": { "en": "Chlorine is a mix of two isotopes, with about 3 atoms of chlorine-35 for every 1 atom of chlorine-37." },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": { "en": "No single atom can have 35.5 u. A nucleus holds whole protons and whole neutrons." },
+    "b": { "en": "No single atom can have 35.5 u. A nucleus holds whole protons and whole neutrons." },
+    "c": { "en": "The reason is true: in nature, about three in four chlorine atoms are chlorine-35." }
+  },
+  "explanation": { "en": "Every chlorine atom has a mass of 35 u or 37 u, because a nucleus holds whole particles. So the assertion is false. The reason is true. With 3 atoms of 35 u to 1 atom of 37 u, four atoms weigh $105 + 37 = 142$ u. The average is $142 \\div 4 = 35.5$ u. So 35.5 u is an average, not the mass of any atom." },
+  "hints": [
+    { "en": "Can a nucleus hold half a neutron? Then what masses can one chlorine atom have?" }
+  ],
+  "tags": ["weighted-average", "isotopes", "chlorine"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

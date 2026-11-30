@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-023",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "longitudinal-waves",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "In a lab in Chandigarh, a candle flame stands just in front of a loudspeaker. The speaker plays a steady, deep hum. The flame flickers quickly towards the speaker and away from it, but it does not blow out. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The air particles move to and fro about their own places; the air does not flow one way."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. In a sound wave the particles only vibrate about their places, along the way the sound travels. So the flame is pushed to and fro."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Air flows out of the speaker in a steady stream, but too gently to blow the flame out."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A steady stream would bend the flame one way only. A flame that moves both towards and away shows air moving to and fro."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The air particles vibrate up and down, across the way the sound travels."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is a transverse wave, like a wave on a rope. Sound is longitudinal: the particles move along the way the sound travels, towards and away from the speaker."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Each compression carries the same air particles from the speaker to the flame, then carries them back."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Compressions travel on, but the particles in them do not travel with them. Each particle stays near its own place."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Sound is a longitudinal wave. Compressions and rarefactions travel from the speaker, but each air particle only vibrates to and fro about its own place. The particles move along the line from the speaker to the flame. So the flame is pushed towards the speaker and away from it again and again. There is no steady flow of air, so the flame does not blow out."
+  },
+  "hints": [
+    {
+      "en": "A breeze moves air one way. Does the flame move one way only?"
+    },
+    {
+      "en": "In a sound wave, do the particles travel with the wave?"
+    }
+  ],
+  "tags": [
+    "particle-oscillation",
+    "longitudinal-sound"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: 'low-frequency tone' and 'crests and troughs' (L04/L05 terms) removed; absurd distractors (wick absorbs air, heat repels air) replaced with misconceptions; stem shortened"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

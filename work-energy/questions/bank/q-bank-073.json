@@ -1,0 +1,33 @@
+{
+  "id": "q-bank-073",
+  "type": "assertion-reason@1",
+  "difficulty": "olympiad",
+  "topicId": "work-energy-theorem-and-forms",
+  "bloomLevel": "evaluate",
+  "assertion": {
+    "en": "A ball is thrown straight up and caught again at the same height. If there is no air, it comes back with the same energy of motion it was thrown with."
+  },
+  "reason": {
+    "en": "Over the whole trip up and down, gravity does zero total work on the ball."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": { "en": "The Reason does explain the Assertion. Work done on the ball equals the change in its energy. Zero total work means zero change, so the ball comes back with the same energy." },
+    "c": { "en": "The Reason is true. On the way up, gravity pulls down while the ball moves up: negative work. On the way down, the same force over the same distance does equal positive work. They cancel." },
+    "d": { "en": "The Assertion is true. Without air, gravity is the only force doing work after the throw, and its total work over the trip is zero, so the ball's energy of motion is the same at the catch." }
+  },
+  "explanation": {
+    "en": "Going up, gravity acts down while the ball moves up, so gravity does negative work, weight times height. Coming down the same height, gravity acts along the motion and does the same amount of positive work. The total is zero. Work done on an object equals the change in its energy. So the ball's energy of motion at the catch is the same as at the throw. Both statements are true, and the Reason explains the Assertion."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-073.json" } ]
+  },
+  "hints": [
+    { "en": "Find the sign of gravity's work on the way up, and on the way down." },
+    { "en": "Work done on an object equals the change in its energy." }
+  ],
+  "tags": ["work-energy-theorem", "sign-of-work", "round-trip"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

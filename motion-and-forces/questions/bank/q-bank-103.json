@@ -1,0 +1,135 @@
+{
+  "id": "q-bank-103",
+  "type": "semantic-descriptive@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "third-law",
+  "difficulty": "medium",
+  "bloomLevel": "explain",
+  "estimatedTimeSec": 180,
+  "poolable": true,
+  "mode": "full-answer",
+  "prompt": {
+    "en": "A gun fires a bullet forward. At the same time the gun moves backward. Explain why."
+  },
+  "rubric": [
+    {
+      "id": "push-on-bullet",
+      "label": {
+        "en": "The gun pushes the bullet forward"
+      },
+      "level1": {
+        "en": "In which direction does the gun push the bullet?"
+      },
+      "clue": {
+        "en": "The bullet leaves the gun and goes forward. So the gun pushes it forward."
+      },
+      "level2Template": {
+        "en": "The gun pushes the bullet ___."
+      },
+      "accepted": [
+        "forward",
+        "forwards",
+        "ahead"
+      ]
+    },
+    {
+      "id": "third-law",
+      "label": {
+        "en": "By the third law, the bullet pushes the gun backward with an equal and opposite force"
+      },
+      "level1": {
+        "en": "What does the third law say the bullet does to the gun?"
+      },
+      "clue": {
+        "en": "When one object exerts a force on a second object, the second object exerts an equal and opposite force on the first."
+      },
+      "level2Template": {
+        "en": "By the third law, the bullet pushes the gun backward with an ___ and opposite force."
+      },
+      "accepted": [
+        "equal",
+        "equal in magnitude",
+        "equal size"
+      ]
+    },
+    {
+      "id": "different-objects",
+      "label": {
+        "en": "The two forces act on different objects, so they do not cancel, and the gun moves backward"
+      },
+      "level1": {
+        "en": "Do the two forces act on the same object? What does that mean for the gun?"
+      },
+      "clue": {
+        "en": "One force acts on the bullet and the other acts on the gun. So they do not balance. The force on the gun is not cancelled."
+      },
+      "level2Template": {
+        "en": "The two forces act on ___ objects, so they do not cancel each other, and the gun moves backward."
+      },
+      "accepted": [
+        "different",
+        "two different",
+        "separate"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "First point"
+      },
+      "text": {
+        "en": "The gun pushes the bullet ___."
+      },
+      "rubricId": "push-on-bullet"
+    },
+    {
+      "eyebrow": {
+        "en": "Second point"
+      },
+      "text": {
+        "en": "By the third law, the bullet pushes the gun backward with an ___ and opposite force."
+      },
+      "rubricId": "third-law"
+    },
+    {
+      "eyebrow": {
+        "en": "Third point"
+      },
+      "text": {
+        "en": "The two forces act on ___ objects, so they do not cancel each other, and the gun moves backward."
+      },
+      "rubricId": "different-objects"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "answerMode": "text",
+  "hints": [
+    {
+      "en": "The gun and the bullet push on each other. Which law of motion is about this?"
+    },
+    {
+      "en": "Look at which object each of the two forces acts on."
+    }
+  ],
+  "explanation": {
+    "en": "The gun pushes the bullet forward. By the third law, the bullet pushes the gun backward with an equal and opposite force. The two forces act on different objects, so they do not cancel. The force on the gun makes it move backward."
+  },
+  "tags": [
+    "third-law-of-motion",
+    "action-reaction"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:18.412Z"
+  }
+}

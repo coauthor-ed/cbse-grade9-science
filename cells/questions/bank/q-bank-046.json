@@ -1,0 +1,95 @@
+{
+  "id": "q-bank-046",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "energy-and-plastids",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each job or feature by the plastid that has it."
+  },
+  "categories": [
+    {
+      "id": "cat-chloroplast",
+      "label": {
+        "en": "Chloroplast"
+      }
+    },
+    {
+      "id": "cat-chromoplast",
+      "label": {
+        "en": "Chromoplast"
+      }
+    },
+    {
+      "id": "cat-leucoplast",
+      "label": {
+        "en": "Leucoplast"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Absorbs sunlight in a leaf cell"
+      },
+      "correctCategoryId": "cat-chloroplast"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "Gives a ripe tomato its red colour"
+      },
+      "correctCategoryId": "cat-chromoplast"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "Stores starch in a taro cell"
+      },
+      "correctCategoryId": "cat-leucoplast"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "Holds the green pigment chlorophyll"
+      },
+      "correctCategoryId": "cat-chloroplast"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "Stores oils or proteins as food"
+      },
+      "correctCategoryId": "cat-leucoplast"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "Has a bright colour that attracts pollinators"
+      },
+      "correctCategoryId": "cat-chromoplast"
+    }
+  ],
+  "explanation": {
+    "en": "A chloroplast holds chlorophyll and absorbs sunlight. A chromoplast holds a yellow, orange or red pigment, which gives bright colours to flowers and fruits and attracts pollinators. A leucoplast has no pigment and stores food such as starch, oils or proteins."
+  },
+  "hints": [
+    {
+      "en": "Which plastid has a green pigment, which has another colour, and which has none?"
+    }
+  ],
+  "tags": [
+    "plastids"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:28.891Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

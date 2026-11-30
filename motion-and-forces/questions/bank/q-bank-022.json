@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-022",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "acceleration",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 40,
+  "stem": {
+    "en": "What does the acceleration of an object tell us?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "How quickly its velocity changes"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Acceleration is the change in velocity divided by the time interval."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "How fast it is moving"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is its speed. A bus at a steady high speed has zero acceleration."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "How far it has moved"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is distance or displacement, not acceleration."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "How long it has been moving"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the time interval. It is only part of the acceleration formula."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Acceleration depends on how quickly the velocity changes, not on how fast the object moves."
+  },
+  "hints": [
+    {
+      "en": "Acceleration is the change in velocity divided by the time interval."
+    }
+  ],
+  "tags": [
+    "acceleration"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:08.125Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -12,6 +12,7 @@ Courses for [CoAuthor](https://coauthor-ed.github.io/coauthor/), an offline-capa
 - Reproduction: How Life Continues (`reproduction`)
 - From a Shimmering Band to a Bat's Echo (`sound`)
 - Work, Energy, and Simple Machines (`work-energy`)
+- Earth as a System: Energy, Matter, and Life (`energy-matter-life`)
 
 ## Add these courses
 1. Open the app: https://coauthor-ed.github.io/coauthor/

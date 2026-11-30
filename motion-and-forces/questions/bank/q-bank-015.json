@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-015",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "speed-and-velocity",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 40,
+  "stem": {
+    "en": "Which one is the average speed of a moving object?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Displacement divided by time"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the average velocity. Average speed uses the distance travelled."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Total distance divided by time"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Average speed is the total distance travelled divided by the time interval."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The speed at the last instant"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The average covers the whole time interval, not one instant."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The direction of its motion"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Speed has no direction. It is only a number with a unit."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Average speed is the total distance travelled divided by the time interval. It has no direction."
+  },
+  "hints": [
+    {
+      "en": "Think of how far it went in all, and how long that took."
+    }
+  ],
+  "tags": [
+    "average-speed"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:07.246Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

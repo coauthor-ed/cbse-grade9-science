@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-067",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "nitrogen-cycle",
+  "chapterId": "iesc1-ch13",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Which process puts nitrogen gas back into the air?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Nitrification"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nitrification changes ammonia into nitrite and then nitrate. It makes no gas."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Nitrogen fixation"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Fixation does the opposite: it takes nitrogen gas out of the air."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Denitrification"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Bacteria such as Pseudomonas change nitrate back into nitrogen gas."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Ammonification"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ammonification returns ammonia to the soil. The nitrogen stays in the soil."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Denitrifying bacteria such as Pseudomonas convert some nitrate back into nitrogen gas, which goes into the air. This completes the cycle."
+  },
+  "hints": [
+    {
+      "en": "Which step ends with N$_2$ and not with a compound?"
+    }
+  ],
+  "tags": [
+    "nitrogen-cycle",
+    "denitrification"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "confidence": true,
+  "estimatedTimeSec": 60
+}

@@ -1,0 +1,148 @@
+{
+  "id": "q-bank-016",
+  "type": "semantic-descriptive@1",
+  "difficulty": "hard",
+  "topicId": "sound-propagation-and-media",
+  "bloomLevel": "analyse",
+  "prompt": {
+    "en": "Inside a space station there is air. Two astronauts there talk normally. Later, they work outside on a spacewalk, close together but not touching. Now they cannot hear each other without their radios. Then one astronaut presses her helmet against the other's helmet and speaks. He hears her faintly.\nExplain these three results in three points:\n1. Why they can talk inside the station.\n2. Why they cannot hear each other outside, though they are close.\n3. Why he can hear her faintly when the helmets touch."
+  },
+  "rubric": [
+    {
+      "id": "air-is-medium",
+      "label": {
+        "en": "Says that the air inside the station is a medium that carries the sound"
+      },
+      "level1": {
+        "en": "What is there between the astronauts inside the station?"
+      },
+      "clue": {
+        "en": "Sound needs a material to travel through, and inside the station there is air."
+      },
+      "level2Template": {
+        "en": "Inside the station, the air is a ___ that carries the sound from one astronaut to the other."
+      },
+      "accepted": [
+        "medium",
+        "material medium",
+        "medium for sound"
+      ]
+    },
+    {
+      "id": "space-vacuum",
+      "label": {
+        "en": "Says that space outside is nearly a vacuum, so nothing carries the sound"
+      },
+      "level1": {
+        "en": "What is there between the astronauts outside the station?"
+      },
+      "clue": {
+        "en": "Outside the station there is almost no air or any other matter."
+      },
+      "level2Template": {
+        "en": "Outside, space is nearly a ___, so there is no matter to carry the sound between them."
+      },
+      "accepted": [
+        "vacuum",
+        "complete vacuum",
+        "empty space"
+      ]
+    },
+    {
+      "id": "solid-helmets-carry",
+      "label": {
+        "en": "Says that the touching helmets are solid and carry the sound from one to the other"
+      },
+      "level1": {
+        "en": "When the helmets touch, what joins one astronaut to the other?"
+      },
+      "clue": {
+        "en": "Sound can travel through solids, and the helmets are solid."
+      },
+      "level2Template": {
+        "en": "When the helmets touch, the sound travels through the ___ helmets, so it can pass from one astronaut to the other."
+      },
+      "accepted": [
+        "solid",
+        "hard solid",
+        "solid glass and metal"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Point 1: Inside the station"
+      },
+      "text": {
+        "en": "Inside the station, the air is a ___ that carries the sound from one astronaut to the other."
+      },
+      "rubricId": "air-is-medium"
+    },
+    {
+      "eyebrow": {
+        "en": "Point 2: Outside, close together"
+      },
+      "text": {
+        "en": "Outside, space is nearly a ___, so there is no matter to carry the sound between them."
+      },
+      "rubricId": "space-vacuum"
+    },
+    {
+      "eyebrow": {
+        "en": "Point 3: Helmets touching"
+      },
+      "text": {
+        "en": "When the helmets touch, the sound travels through the ___ helmets, so it can pass from one astronaut to the other."
+      },
+      "rubricId": "solid-helmets-carry"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "Sound needs a medium to travel. Inside the station, the air is the medium, so the astronauts talk normally. Outside, space is nearly a vacuum: there is no matter between them, so being close does not help. When the helmets touch, there is a path made of matter: her voice travels through the air in her helmet, the two solid helmets, and the air in his helmet. Sound travels through solids, so he hears her, though faintly."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-016-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-016-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-016-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "For each case, ask: is there any matter between the two astronauts?"
+    },
+    {
+      "en": "Sound can travel through solids, liquids and gases, but not through a vacuum."
+    },
+    {
+      "en": "What touches what when the helmets are pressed together?"
+    }
+  ],
+  "tags": [
+    "medium-requirement",
+    "vacuum",
+    "solids"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: rewritten for les-02; old points used 'mechanical wave' and particle motion (L03) and why solids are faster (L04, off-source reason); new angle: helmets touching"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

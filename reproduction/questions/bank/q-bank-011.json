@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-011",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "asexual-spores-budding-mitosis",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Put these events in the life of a bread mould in order, from first to last."
+  },
+  "items": [
+    {
+      "id": "step-settle",
+      "text": {
+        "en": "A spore floating in the air lands on a moist slice of bread."
+      }
+    },
+    {
+      "id": "step-mycelium",
+      "text": {
+        "en": "The spore grows long threads, called hyphae, across the bread."
+      }
+    },
+    {
+      "id": "step-sporangia",
+      "text": {
+        "en": "Some threads grow upward, and a round sac full of spores forms at each tip."
+      }
+    },
+    {
+      "id": "step-burst",
+      "text": {
+        "en": "The sacs burst open, and millions of new spores drift off in the air."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-settle",
+    "step-mycelium",
+    "step-sporangia",
+    "step-burst"
+  ],
+  "explanation": {
+    "en": "A spore needs warmth (about 25 to 35 degrees Celsius) and moisture. On moist bread it grows into long threads called hyphae. Some threads carry round sacs at their tips, and many spores form inside each sac. When the sacs burst, the light spores float away on air currents, ready to start new moulds."
+  },
+  "hints": [
+    {
+      "en": "A bread mould grows from a spore and ends by making more spores."
+    },
+    {
+      "en": "Ask which step needs the spore to land on the bread first."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: no 'germinate'/'dispersal' before les-05; plain words; temperature range written as text"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

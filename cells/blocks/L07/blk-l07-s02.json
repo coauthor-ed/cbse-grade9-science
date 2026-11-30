@@ -2,7 +2,7 @@
   "id": "blk-l07-s02",
   "type": "content-block@1",
   "markdown": {
-    "en": "<!-- STEP -->\n## Why not keep growing?\n\nEverything a cell takes in or gives out must cross its surface, and every part inside depends on that supply. Two things matter, then: how much surface a cell has, and how much inside that surface must serve. We use a cube here because it is easy to count.\n\n<!-- STEP -->\n## Double the width\n\nPress **Double the width**. The cube is 2 units wide now. Its surface is 4 times as large, but its inside is 8 times as large, so each part of the inside has less surface to serve it.\n\n<!-- STEP -->\n## Many small cells\n\nPress **Split into small cells**. The same 8 units of inside are now 8 small cubes, and together they have 2 times the surface of the large cube.\n\n**Small cells have more surface for what is inside them.**\n\n<!-- STEP -->\n## A model, not a measurement\n\nThese cubes are a model and do not measure a real cell. They show one reason why cells stay small, and why a cell holds many small mitochondria and not one giant one. A growing body gets its new cells in one way only, and that is by division."
+    "en": "<!-- STEP -->\n## Why not keep growing?\n\nEverything a cell takes in or gives out must cross its surface, and every part inside depends on that supply. Two things matter, then: how much surface a cell has, and how much inside that surface must serve. We use a <!-- CUE:focus.cube -->cube here because it is easy to count.\n\n<!-- STEP -->\n## Double the width\n\nPress **Double the width**. The cube is 2 units wide now. Its surface is 4 times as large, but its inside is 8 times as large, so each part of the inside has less surface to serve it.\n\n<!-- STEP -->\n## Many small cells\n\nPress **Split into small cells**. The same 8 units of inside are now 8 small cubes, and together they have 2 times the surface of the large cube.\n\n**Small cells have more surface for what is inside them.**\n\n<!-- STEP -->\n## A model, not a measurement\n\nThese cubes are a model and do not measure a real cell. They show one reason why cells stay small, and why a cell holds many small mitochondria and not one giant one. A growing body gets its new cells in one way only, and that is by division."
   },
   "authoring": {
     "status": "human-approved",
@@ -15,6 +15,86 @@
   "topicId": "cell-lifespan",
   "simulation": {
     "src": "simulations/L08/SizeLimitScene.js",
-    "position": "right"
+    "position": "right",
+    "whatIf": {
+      "id": "g-l08-size-limit",
+      "ask": {
+        "en": "Here the cube is 2 units wide. Its surface is 6 × 2 × 2 = 24 and its inside is 2 × 2 × 2 = 8, so there are 24 ÷ 8 = 3 units of surface for each unit of inside. Pick one change to the width. Then say whether the surface, the inside and the surface for each unit of inside go up, go down or stay the same."
+      },
+      "pick": "learner",
+      "levers": [
+        {
+          "id": "w3",
+          "label": {
+            "en": "Make the width 3"
+          },
+          "set": {
+            "width": 3
+          },
+          "why": {
+            "en": "Surface: 6 × 3 × 3 = 54, up from 24. Inside: 3 × 3 × 3 = 27, up from 8. Both grow, but the inside grows faster, so each unit of inside now has 54 ÷ 27 = 2 units of surface, down from 3."
+          },
+          "misconceptions": [
+            {
+              "output": "ratio",
+              "misconception": "cells-cell-grows-without-limit"
+            }
+          ]
+        },
+        {
+          "id": "w4",
+          "label": {
+            "en": "Make the width 4"
+          },
+          "set": {
+            "width": 4
+          },
+          "why": {
+            "en": "Surface: 6 × 4 × 4 = 96, up from 24. Inside: 4 × 4 × 4 = 64, up from 8. The inside grows faster again, so each unit of inside now has 96 ÷ 64 = 1.5 units of surface, down from 3. A bigger cube has more surface, but less for each part inside."
+          },
+          "misconceptions": [
+            {
+              "output": "ratio",
+              "misconception": "cells-cell-grows-without-limit"
+            }
+          ]
+        },
+        {
+          "id": "w1",
+          "label": {
+            "en": "Make the width 1"
+          },
+          "set": {
+            "width": 1
+          },
+          "why": {
+            "en": "Surface: 6 × 1 × 1 = 6, down from 24. Inside: 1 × 1 × 1 = 1, down from 8. The inside shrinks faster, so each unit of inside now has 6 ÷ 1 = 6 units of surface, up from 3."
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "id": "surface",
+          "label": {
+            "en": "Surface"
+          },
+          "kind": "number"
+        },
+        {
+          "id": "inside",
+          "label": {
+            "en": "Inside"
+          },
+          "kind": "number"
+        },
+        {
+          "id": "ratio",
+          "label": {
+            "en": "Surface for each unit of inside"
+          },
+          "kind": "number"
+        }
+      ]
+    }
   }
 }

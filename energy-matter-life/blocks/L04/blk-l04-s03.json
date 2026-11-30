@@ -1,0 +1,74 @@
+{
+  "id": "blk-l04-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s03.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L04/CurvedEarthScene.js",
+    "position": "right",
+    "world": "round",
+    "worlds": [
+      "round",
+      "flat",
+      "pole"
+    ],
+    "breakIt": [
+      {
+        "id": "bi-round",
+        "world": "flat",
+        "goal": {
+          "en": "Find a latitude where each square metre gets half as much sunlight as the equator."
+        },
+        "when": {
+          "shape": "round",
+          "perM2": {
+            "min": 0.45,
+            "max": 0.55
+          }
+        },
+        "done": {
+          "en": "Yes. At 60 degrees the beam covers 2 square metres, so each square metre gets half."
+        }
+      },
+      {
+        "id": "bi-flat",
+        "world": "pole",
+        "goal": {
+          "en": "Make the 80 degree ground get as much sunlight as the equator."
+        },
+        "when": {
+          "shape": "flat",
+          "lat": 80,
+          "perM2": 1
+        },
+        "done": {
+          "en": "Yes. A flat face square to the rays has no slant, so no place gets less than another."
+        }
+      },
+      {
+        "id": "bi-pole",
+        "world": "round",
+        "goal": {
+          "en": "Find a place where each square metre gets about one sixth of the equator's sunlight."
+        },
+        "when": {
+          "shape": "round",
+          "perM2": {
+            "min": 0.15,
+            "max": 0.2
+          }
+        },
+        "done": {
+          "en": "Yes. At 80 degrees the beam covers about 6 square metres."
+        }
+      }
+    ]
+  },
+  "mediaStep": 0,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:50.185Z",
+    "reviewedBy": "review-bar"
+  }
+}

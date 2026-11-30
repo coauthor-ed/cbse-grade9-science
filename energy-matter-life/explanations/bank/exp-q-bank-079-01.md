@@ -1,0 +1,1 @@
+**Step 1 - The oxygen cycle.** Plants restore oxygen through photosynthesis, using sunlight, water and CO$_2$ to make glucose. When a large forest is cleared, there is less photosynthesis, so less oxygen is released into the air.

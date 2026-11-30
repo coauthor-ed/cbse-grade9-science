@@ -20,6 +20,9 @@
       "isCorrect": false,
       "feedback": {
         "en": "The car has not reached the gate, so it is on the negative side of O."
+      },
+      "probe": {
+        "en": "Which side of the gate is the car on, and which side of the gate is positive?"
       }
     },
     {
@@ -29,7 +32,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Right. The car is 15 km from O, on the side opposite to the positive direction."
+        "en": "Right. The toll gate is O, so the position is measured from the gate."
       }
     },
     {
@@ -40,7 +43,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "A position needs a direction too. Without the sign, we cannot tell which side of the gate the car is on."
-      }
+      },
+      "misconception": "position-needs-no-sign"
     }
   ],
   "correctOptionId": "b",
@@ -60,9 +64,40 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The car is 15 km from the gate, and a position needs only that distance."
+      },
+      "feedback": {
+        "en": "15 km tells how far the car is, not which side of the gate it is on. A car 15 km past the gate is also 15 km from it, yet the two cars are $15 + 15 = 30$ km apart."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The car is 15 km from O, on the side opposite to the positive direction."
+      },
+      "feedback": {
+        "en": "Yes. 15 km on the negative side of O is written -15 km."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Distances along a road are always counted forward, so a position is always positive."
+      },
+      "feedback": {
+        "en": "Positions are counted from O both ways. Past the gate they get a plus sign; before the gate, a minus sign."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

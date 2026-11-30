@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-061",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "bones-muscles-joints",
+  "difficulty": "olympiad",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 180,
+  "stem": {
+    "en": "An adult woman has 21 kg of muscle and 8.4 kg of bone. For adult women, muscle is 30 to 40 per cent of body weight, and bone is 12 to 15 per cent. Both ranges must hold. Find her least possible body weight in kg."
+  },
+  "expectedValue": 56,
+  "tolerance": 0,
+  "unit": "kg",
+  "wrongValues": [
+    {
+      "value": 52.5,
+      "tol": 0,
+      "feedback": {
+        "en": "52.5 kg uses the muscle range only. At that weight her bone would be more than 15 per cent of body weight."
+      }
+    },
+    {
+      "value": 70,
+      "tol": 0,
+      "feedback": {
+        "en": "70 kg is the greatest weight that fits both ranges. The question asks for the least."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Muscle gives 21 / 0.40 = 52.5 kg as the least weight and 21 / 0.30 = 70 kg as the greatest. Bone gives 8.4 / 0.15 = 56 kg as the least weight and 8.4 / 0.12 = 70 kg as the greatest. Both must hold, so the least weight is the larger of the two least values, which is 56 kg."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-061-1.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-061-2.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-061-3.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "A bigger body weight makes each per cent smaller. Find the weights that fit the muscle range first."
+    },
+    {
+      "en": "Do the same for bone, then keep only the weights that fit both ranges."
+    }
+  ],
+  "tags": [
+    "body weight",
+    "percentage",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer D 2026-11-19: olympiad, expected 56 (checked: muscle 52.5..70, bone 56..70, overlap 56..70); source chapter lines 608-611, 622-624. Web search off, calibrated from source. Insight: reverse the percentage to a weight range for each part, then intersect"
+    ],
+    "reviewedAt": "2026-11-19T13:44:25.313Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

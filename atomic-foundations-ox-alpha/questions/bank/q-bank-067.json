@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-067",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-crystal",
+  "bloomLevel": "understand",
+  "stem": { "en": "These statements are about what the formula NaCl tells us. Is each one true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "NaCl names one pair of ions that stays apart from the rest." }, "isTrue": false, "modelCorrection": { "en": "The crystal has no separate pairs. Each ion has six equally close neighbours." } },
+    { "id": "2", "text": { "en": "NaCl says there is one $\\text{Na}^{+}$ for every $\\text{Cl}^{-}$ in the crystal." }, "isTrue": true, "modelCorrection": null },
+    { "id": "3", "text": { "en": "NaCl does not show the charges on the ions." }, "isTrue": true, "modelCorrection": null },
+    { "id": "4", "text": { "en": "A grain of salt holds only one formula unit." }, "isTrue": false, "modelCorrection": { "en": "A formula unit is one $\\text{Na}^{+}$ and one $\\text{Cl}^{-}$. A grain holds far more ions than you can count." } },
+    { "id": "5", "text": { "en": "$\\text{MgCl}_2$ also gives a ratio of ions, not a molecule." }, "isTrue": true, "modelCorrection": null }
+  ],
+  "explanation": { "en": "NaCl gives the ratio of ions in the crystal: one $\\text{Na}^{+}$ for every $\\text{Cl}^{-}$. It does not name a pair, because no ion has a partner. The charges are not written in the formula of a compound. One formula unit is just one $\\text{Na}^{+}$ and one $\\text{Cl}^{-}$, and a grain holds a huge number of ions. Magnesium chloride is also made of ions, so $\\text{MgCl}_2$ gives the ratio 1:2." },
+  "hints": [
+    { "en": "Does any ion in the crystal have one partner that is closer than the rest?" }
+  ],
+  "tags": ["formula-unit", "crystal", "ratio"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

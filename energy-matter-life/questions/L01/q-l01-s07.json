@@ -1,0 +1,137 @@
+{
+  "id": "q-l01-s07",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "prompt": {
+    "en": "Describe how the spheres of the Earth are interconnected, using a mountain valley as your example. Show with an example how a disturbance in one sphere leads to changes in others."
+  },
+  "rubric": [
+    {
+      "id": "names-the-five",
+      "label": {
+        "en": "Names the five spheres and says what each one is made of"
+      },
+      "level1": {
+        "en": "Which five parts of the Earth can you name, and what is each one made of - solid, liquid, frozen, air, or alive?"
+      },
+      "clue": {
+        "en": "Geosphere is solid rock and soil, hydrosphere is liquid water, cryosphere is frozen water, atmosphere is the air, biosphere is living things and their habitats."
+      },
+      "level2Template": {
+        "en": "The five spheres are the geosphere (___), the hydrosphere (___), the cryosphere (___), the atmosphere (___) and the biosphere (___)."
+      },
+      "accepted": [
+        "geosphere",
+        "hydrosphere",
+        "cryosphere",
+        "atmosphere",
+        "biosphere",
+        "solid rock and soil",
+        "liquid water",
+        "frozen water",
+        "the air",
+        "living things"
+      ]
+    },
+    {
+      "id": "shared-water",
+      "label": {
+        "en": "Says the spheres share the same water rather than holding separate supplies"
+      },
+      "level1": {
+        "en": "Is the snow on the peak a different supply from the water in the lake, or the same water at a different moment?"
+      },
+      "clue": {
+        "en": "A snowpack is the store that feeds the lake - the same water, held solid on the mountain and liquid in the valley, so matter moves from one sphere to another and is never used up."
+      },
+      "level2Template": {
+        "en": "The spheres are not separate stores: the snow on the peak is ___ , and the water in the lake is ___."
+      },
+      "accepted": [
+        "the same water",
+        "the store that feeds the lake",
+        "the same substance",
+        "solid and liquid",
+        "meltwater",
+        "matter is moved from one sphere to another",
+        "matter moves between the spheres",
+        "never used up"
+      ]
+    },
+    {
+      "id": "disturbance-chain",
+      "label": {
+        "en": "Gives a worked example of a disturbance passing across spheres"
+      },
+      "level1": {
+        "en": "Take one change and follow it: what starts, and which other parts of the Earth does it reach?"
+      },
+      "clue": {
+        "en": "Less snowfall over a few winters means less stored water in the snowpack, so less meltwater reaches the lake, so less water is left to grow the grass the sheep eat."
+      },
+      "level2Template": {
+        "en": "For example, ___ in the cryosphere leads to ___ in the hydrosphere and then to ___ in the biosphere."
+      },
+      "accepted": [
+        "less snowfall",
+        "less snow",
+        "a smaller snowpack",
+        "less stored water",
+        "less meltwater",
+        "a lower lake",
+        "less water in the lake",
+        "thinner grass",
+        "less grass",
+        "less food for the sheep"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "The five names first"
+      },
+      "text": {
+        "en": "The Earth's surface can be divided into five interacting spheres: the geosphere (solid rock and soil), the hydrosphere (liquid water), the cryosphere (frozen water), the atmosphere (the air) and the biosphere (living things and their habitats)."
+      },
+      "rubricId": "names-the-five"
+    },
+    {
+      "eyebrow": {
+        "en": "They are not separate stores"
+      },
+      "text": {
+        "en": "These are not five separate boxes. The snow on the peak is ___ , and the water in the lake is ___ , so matter passes from one sphere to another and is never used up."
+      },
+      "rubricId": "shared-water"
+    },
+    {
+      "eyebrow": {
+        "en": "A disturbance does not stay put"
+      },
+      "text": {
+        "en": "A disturbance in one sphere can therefore lead to changes in others: ___ in the cryosphere leads to ___ in the hydrosphere, and then to ___ in the biosphere."
+      },
+      "rubricId": "disturbance-chain"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "tags": [
+    "sphere-interaction",
+    "disturbance",
+    "review-15",
+    "descriptive"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:36.081Z",
+    "reviewedBy": "review-bar"
+  },
+  "answerMode": "text"
+}

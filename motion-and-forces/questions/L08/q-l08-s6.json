@@ -30,9 +30,26 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "wrongValues": [
+    {
+      "value": 1.57,
+      "tol": 0.01,
+      "feedback": {
+        "en": "This uses half the circle, $\\pi R$, as the distance. In one round the child goes all the way round the circle, a distance of $2\\pi R$."
+      }
+    },
+    {
+      "value": 0,
+      "tol": 0.01,
+      "feedback": {
+        "en": "Zero is the average velocity over one round, because the child is back at the start. The question asks for the average speed: the whole distance travelled divided by the time."
+      }
+    }
+  ]
 }

@@ -1,0 +1,99 @@
+{
+  "id": "q-l07-s02b",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Warm water leaves the equator and moves towards a cold pole. Why does a gyre not just run straight along a line from the equator to the pole?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The water flows straight from the warm place to the cold place"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is not what happens. The Earth's rotation deflects moving water, so its path is not straight."
+      },
+      "misconception": "wind-straight-high-to-low"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The Earth's rotation bends moving water to the right in the north"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The same deflection that bends the winds bends moving water, so gyres are circles and not straight lines."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Continents are the only thing that bends the water, and in an open ocean it would go straight"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Continents do block and redirect currents, but they do not start the circle. The rotation of the Earth deflects the moving water."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Cold polar water pushes the warm water back along the same line"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Colder, denser water does flow back towards the equator, but at deeper levels. What curves the surface water is the rotation of the Earth."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Moving water is turned by the Earth's rotation. The turn is to the right in the north, so the path curves into a circle."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Wind pushes the water in one direction, so the water has no reason to curve."
+      },
+      "feedback": {
+        "en": "Winds drag the surface water, but the rotation then deflects the moving water, just as it deflects the winds."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Warm water is lighter, so it floats over the cold water and slides sideways."
+      },
+      "feedback": {
+        "en": "Warm surface water does travel towards the poles, but that does not make it curve. The curve comes from the rotation of the Earth."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The rotation of the Earth deflects moving water, to the right in the Northern Hemisphere and to the left in the Southern Hemisphere. So the water follows a curve, and the curves join into gyres. Continents then change the paths but do not start the circle."
+  },
+  "hints": [
+    {
+      "en": "Think of what the rotation of the Earth does to winds. Does it do the same to water?"
+    }
+  ],
+  "tags": [
+    "gyres",
+    "rotation",
+    "ocean-currents"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

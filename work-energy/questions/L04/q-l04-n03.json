@@ -19,21 +19,31 @@
       "text": {
         "en": "Only the trolley, because it is pushed the whole time."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Being pushed does not by itself change the potential energy. Look at $U = mgh$: which of $m$, $g$ and $h$ changes for the trolley?"
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Both, because a force does work on each of them."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "work-always-stored",
+      "feedback": {
+        "en": "This answer counts all work as stored. A force does work on both, but potential energy is $mgh$. Which of the two ends higher than it started?"
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "Neither, because both move at a steady speed."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "A steady speed tells you the kinetic energy does not change. It says nothing about the height. Does either one rise?"
+      }
     }
   ],
   "correctOptionId": "a",
@@ -56,5 +66,32 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-03T12:26:50.051Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "$U = mgh$ changes only when the height changes, and only the box rises."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Any force that does work on a body stores energy in it."
+      },
+      "feedback": {
+        "en": "On the level corridor the push works against friction, and the trolley stays at the same height, so its $mgh$ stays the same."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A body moving at a steady speed cannot gain any energy."
+      },
+      "feedback": {
+        "en": "A steady speed keeps the kinetic energy the same. Potential energy depends on the height, and the box's height grows."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

@@ -36,8 +36,8 @@ export class PakkeRecordWarningScene extends BioStage {
     g += `<path d="M${tx + 30 * s} ${by + 16}L${tx + 150 * s} ${by + 6}" ${stroke(lc('barkDark'), 11, 'stroke-linecap:round')}/>`;
     g += hornbill(bx + 12, by + 2, s * 0.56);
     if (lost) g += pill(P ? W - 92 : W * 0.3, 30, 'A made-up case', { size: 15, on: true });
-    if (P) g += this._list(10, gy + 14, W - 20, true);
-    else g += this._list(W - 214, lost ? 62 : 62, 200, false);
+    if (P) g += `<g data-narr="list">${this._list(10, gy + 14, W - 20, true)}</g>`;
+    else g += `<g data-narr="list">${this._list(W - 214, lost ? 62 : 62, 200, false)}</g>`;
     return g;
   }
 }

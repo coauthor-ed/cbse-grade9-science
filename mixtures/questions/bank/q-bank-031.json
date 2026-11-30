@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-031",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "immiscible-sublimation-alloys",
+  "bloomLevel": "apply",
+  "stem": { "en": "Which method is best for separating naphthalene from sand?" },
+  "options": [
+    { "id": "a", "text": { "en": "Filtration" }, "feedback": { "en": "Both are dry solids. A filter needs a liquid with grains in it." } },
+    { "id": "b", "text": { "en": "Distillation" }, "feedback": { "en": "Distillation separates liquids that mix, or a solvent from a solution." } },
+    { "id": "c", "text": { "en": "Sublimation" } },
+    { "id": "d", "text": { "en": "Chromatography" }, "feedback": { "en": "Chromatography finds dyes in tiny amounts. It cannot take a solid out of sand." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "Naphthalene sublimes: on gentle heating it changes straight into vapour, and the vapour turns back into a solid on a cool funnel. Sand does not sublime, so it stays in the dish." },
+  "hints": [
+    { "en": "Which of the two changes straight into vapour when heated gently?" }
+  ],
+  "tags": ["sublimation"],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged; feedback and explanation added"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

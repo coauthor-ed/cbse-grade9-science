@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-078",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "chapterId": "iesc1-ch13",
+  "topicId": "oxygen-cycle-human-impact",
+  "stem": {
+    "en": "A heavy storm washes fertiliser from farms into a coastal bay. Arrange the events in order, first to last."
+  },
+  "items": [
+    {
+      "id": "step-runoff",
+      "text": {
+        "en": "Rain carries fertiliser nitrates into the bay."
+      }
+    },
+    {
+      "id": "step-bloom",
+      "text": {
+        "en": "Algae grow fast and spread across the water."
+      }
+    },
+    {
+      "id": "step-die",
+      "text": {
+        "en": "The algae die and begin to break down."
+      }
+    },
+    {
+      "id": "step-oxygen",
+      "text": {
+        "en": "The oxygen dissolved in the water is used up."
+      }
+    },
+    {
+      "id": "step-fish",
+      "text": {
+        "en": "Fish in the bay die."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-runoff",
+    "step-bloom",
+    "step-die",
+    "step-oxygen",
+    "step-fish"
+  ],
+  "explanation": {
+    "en": "Nitrates feed the algae, which spread in a bloom. When the algae die, their breakdown uses up the oxygen in the water, and the fish die for lack of oxygen."
+  },
+  "hints": [
+    {
+      "en": "The fish do not die from the nitrates themselves. Ask what they lack."
+    },
+    {
+      "en": "The oxygen falls only after the algae have died."
+    }
+  ],
+  "tags": [
+    "eutrophication",
+    "algal-bloom"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

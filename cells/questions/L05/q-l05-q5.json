@@ -21,9 +21,12 @@
     {
       "id": "a",
       "text": {
-        "en": "Rough ER and Golgi apparatus."
+        "en": "A large amount of rough ER, together with a large and very well-developed Golgi apparatus."
       },
-      "isCorrect": true
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes, that is right."
+      }
     },
     {
       "id": "b",
@@ -53,6 +56,12 @@
       "isCorrect": false,
       "feedback": {
         "en": "The nucleolus makes ribosomal subunits, not secreted proteins."
+      },
+      "misconception": "cells-proteins-made-in-nucleus",
+      "whatIf": {
+        "text": {
+          "en": "Suppose the nucleolus built every protein the cell sends out. Then where would the route of a protein begin? On the route slide, where did the chain of the protein start to grow?"
+        }
       }
     }
   ],
@@ -64,5 +73,32 @@
     {
       "en": "Which ER carries ribosomes?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Proteins are stored in large vacuoles, so a cell that makes many needs big vacuoles."
+      },
+      "feedback": {
+        "en": "Animal cells have no large central vacuole. Proteins leave the cell in vesicles."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The nucleolus builds the proteins, so a cell that sends out many needs a large one."
+      },
+      "feedback": {
+        "en": "The nucleolus makes the parts of ribosomes, not the proteins that leave the cell."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Ribosomes on rough ER build the proteins, and the Golgi packs them to be sent out."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

@@ -19,14 +19,29 @@
       "text": {
         "en": "Most alpha particles passed straight through, because Thomson's atom is a solid ball that should have stopped them."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "atoms-are-tiny-solids",
+      "feedback": {
+        "en": "Thomson's atom is not a hard ball. Its positive charge is spread thinly, so the model expects most particles to pass straight through. This result fitted Thomson's model well."
+      },
+      "probe": {
+        "en": "In Thomson's picture the positive charge is spread through the atom like the red flesh of a watermelon. Would a fast particle be stopped by that spread-out charge, or go on through?"
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Some alpha particles bent a little, because Thomson's model says a particle can never bend at all."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Thomson's atom has positive charge spread through it, and positive charge pushes a positive particle a little. So the model expects some bending, and this result fitted it."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose Thomson's model said a particle could never bend. Then the positive charge spread through his atom would give no push at all. But positive charge always pushes a positive particle. Could his model really say that?"
+        }
+      }
     }
   ],
   "correctOptionId": "a",
@@ -46,6 +61,35 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Charge spread through the whole atom gives only a weak push, and a weak push cannot turn a fast particle back."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Thomson's atom has no electrons to pull the particle back."
+      },
+      "feedback": {
+        "en": "Thomson's atom does have electrons. But an electron has only about 1/1836 of the mass of a hydrogen atom, so it cannot turn a fast alpha particle back. The trouble is the weak positive push."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The atoms in gold foil are too far apart for the particles to feel them."
+      },
+      "feedback": {
+        "en": "In a solid foil the atoms are close together, and the particles pass through the atoms themselves. The trouble is the strength of the push inside an atom, not the distance between atoms."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

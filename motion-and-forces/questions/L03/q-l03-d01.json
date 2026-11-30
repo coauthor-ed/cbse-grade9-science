@@ -1,0 +1,99 @@
+{
+  "id": "q-l03-d01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "average-speed-and-velocity",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A bus goes 40 km east in 1 h. Then it comes 20 km back west in 1 h. What are its average speed and the size of its average velocity for the 2 h, in km/h?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "30 km/h and 30 km/h"
+      },
+      "isCorrect": false,
+      "misconception": "speed-velocity-same",
+      "feedback": {
+        "en": "The average speed is right: $40 + 20 = 60$ km in 2 h is $60 \\div 2 = 30$ km/h. But the bus ends only $40 - 20 = 20$ km east of where it started, so its displacement is 20 km and its average velocity is $20 \\div 2 = 10$ km/h east."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "30 km/h and 10 km/h"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Distance $= 40 + 20 = 60$ km, so average speed $= 60 \\div 2 = 30$ km/h. Displacement $= 40 - 20 = 20$ km east, so average velocity $= 20 \\div 2 = 10$ km/h east."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "10 km/h and 10 km/h"
+      },
+      "isCorrect": false,
+      "misconception": "speed-velocity-same",
+      "feedback": {
+        "en": "The average velocity is right: the bus ends $40 - 20 = 20$ km east, so $20 \\div 2 = 10$ km/h. But average speed uses all the road the bus covers, $40 + 20 = 60$ km, so it is $60 \\div 2 = 30$ km/h."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Both averages divide by 2 h, so they come out the same."
+      },
+      "feedback": {
+        "en": "The time is the same, but the lengths are not: the distance is $40 + 20 = 60$ km and the displacement is $40 - 20 = 20$ km. So the averages are 30 km/h and 10 km/h."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The bus turned back, so the distance is more than the size of the displacement."
+      },
+      "feedback": {
+        "en": "Right. Distance 60 km, displacement 20 km, the same 2 h: $60 \\div 2 = 30$ km/h and $20 \\div 2 = 10$ km/h."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The bus ends east of where it started, so both averages use the 20 km."
+      },
+      "feedback": {
+        "en": "Only the average velocity uses where the bus ends, 20 km east. Average speed uses all the road it covers, 60 km, so it is $60 \\div 2 = 30$ km/h."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Average speed = distance / time = $(40 + 20) \\div 2 = 30$ km/h. Average velocity = displacement / time = $(40 - 20) \\div 2 = 10$ km/h east. They differ because the bus turned back."
+  },
+  "hints": [
+    {
+      "en": "Work out the distance and the displacement first. Are they the same?"
+    }
+  ],
+  "tags": [
+    "average-speed",
+    "average-velocity"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

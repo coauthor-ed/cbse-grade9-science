@@ -1,0 +1,93 @@
+{
+  "id": "q-bank-031",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "position-time-graphs",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The graph shows a jogger on a straight path. Find her velocity between P and Q, in m/s."
+  },
+  "graph": {
+    "functions": [
+      {
+        "expression": "4 + 3*x",
+        "label": "jogger",
+        "color": "primary"
+      }
+    ],
+    "points": [
+      {
+        "x": 2,
+        "y": 10,
+        "label": "P (2 s, 10 m)"
+      },
+      {
+        "x": 8,
+        "y": 28,
+        "label": "Q (8 s, 28 m)"
+      }
+    ],
+    "xDomain": [
+      0,
+      10
+    ],
+    "yDomain": [
+      0,
+      40
+    ],
+    "xStep": 2,
+    "yStep": 10,
+    "xLabel": "Time (s)",
+    "yLabel": "Position (m)",
+    "a11yCaption": "A straight position-time line. Point P is at 2 s and 10 m. Point Q is at 8 s and 28 m."
+  },
+  "expectedValue": 3,
+  "tolerance": 0.05,
+  "unit": "m/s",
+  "wrongValues": [
+    {
+      "value": 3.5,
+      "feedback": {
+        "en": "You divided the position at Q by the time at Q. Use the change in position and the change in time."
+      }
+    },
+    {
+      "value": 2.25,
+      "feedback": {
+        "en": "You divided the change in position by the time at Q. Use the change in time, 8 s - 2 s."
+      }
+    },
+    {
+      "value": 18,
+      "feedback": {
+        "en": "That is the change in position. Divide it by the change in time."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Velocity is the slope. The change in position is 28 m - 10 m = 18 m. The change in time is 8 s - 2 s = 6 s. The velocity is 18 m / 6 s = 3 m/s."
+  },
+  "hints": [
+    {
+      "en": "Find the change in position and the change in time between P and Q."
+    },
+    {
+      "en": "Velocity = change in position / change in time."
+    }
+  ],
+  "tags": [
+    "position-time-graph",
+    "slope",
+    "velocity"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:09.256Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

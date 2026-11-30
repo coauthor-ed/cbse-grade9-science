@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-021",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch8",
+  "topicId": "electron-discovery",
+  "bloomLevel": "analyze",
+  "stem": { "en": "A hydrogen atom has one electron. The electron has about 1/1836 of the atom's mass. Where must almost all the mass be?" },
+  "options": [
+    { "id": "a", "text": { "en": "In the fast-moving electron" }, "feedback": { "en": "Moving fast does not add mass. The electron is only about 1/1836 of the atom's mass." } },
+    { "id": "b", "text": { "en": "Shared equally by all its parts" }, "feedback": { "en": "The parts are not equal. The electron has only a tiny share of the mass." } },
+    { "id": "c", "text": { "en": "In the space between the parts" }, "feedback": { "en": "Mass belongs to matter, not to empty space. The mass must sit in a part of the atom." } },
+    { "id": "d", "text": { "en": "In the positive part of the atom" } }
+  ],
+  "correctOptionId": "d",
+  "explanation": { "en": "The electron has only about 1/1836 of the atom's mass. So about 1835 parts out of 1836 are somewhere else. The atom's only other part is its positive part. So almost all the mass must be in the positive part." },
+  "hints": [
+    { "en": "If the electron has 1 part in 1836, how much is left? Which other part does the atom have?" }
+  ],
+  "tags": ["electron", "mass", "reasoning"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

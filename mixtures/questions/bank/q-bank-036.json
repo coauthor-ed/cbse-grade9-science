@@ -1,0 +1,21 @@
+{
+  "id": "q-bank-036",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "immiscible-sublimation-alloys",
+  "bloomLevel": "understand",
+  "stem": { "en": "Crushed camphor and sand are heated gently in a china dish under a cotton-plugged funnel. Is each statement true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "The camphor changes straight into vapour, without melting." }, "isTrue": true },
+    { "id": "2", "text": { "en": "The vapour turning back into a solid on the cool funnel is called deposition." }, "isTrue": true },
+    { "id": "3", "text": { "en": "Taking out the cotton plug makes more camphor collect on the funnel." }, "isTrue": false },
+    { "id": "4", "text": { "en": "Naphthalene and common salt could be separated in the same way." }, "isTrue": true }
+  ],
+  "explanation": { "en": "Camphor sublimes: below its melting point it changes straight into vapour. On the cooler funnel the vapour becomes solid again, which is deposition. Without the plug, some vapour escapes, so less camphor collects. Naphthalene also sublimes and salt does not, so the same set-up works for them." },
+  "hints": [
+    { "en": "Where does the vapour go if the nozzle is open?" }
+  ],
+  "tags": ["sublimation", "deposition"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged id; 2 statements -> 4, off-source 'vaporize' removed"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "q-l11-d02",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "inertia",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A lorry carries a loose wooden box on its open back. The lorry moves at a steady speed. The driver brakes hard, and the box slides forward. Why does the box slide forward?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The box keeps moving with its old velocity while the lorry slows."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. That is why the box slides forward."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The brakes push the box forward through the floor of the lorry as it stops."
+      },
+      "isCorrect": false,
+      "misconception": "lurch-needs-a-push",
+      "feedback": {
+        "en": "The brakes slow the wheels and the lorry. They push nothing forward. The friction from the floor on the box even acts backward."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The air rushing past the lorry pushes the box forward."
+      },
+      "isCorrect": false,
+      "misconception": "lurch-needs-a-push",
+      "feedback": {
+        "en": "The air rushing past a moving lorry pushes things backward, not forward. The box slides forward because nothing slows it as fast as the lorry slows."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Nothing acts on the box in the forward direction; it simply keeps the velocity it had."
+      },
+      "feedback": {
+        "en": "Right. This is inertia: the box tends to keep its state of motion. Only friction from the floor acts on it, backward, and it is too weak to stop the box as fast as the lorry."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "When a vehicle stops, the stopping force passes on to everything it carries."
+      },
+      "feedback": {
+        "en": "The stopping force acts backward on the lorry. Passed on to the box, it could only slow the box down, never push it forward."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A moving box carries a forward force along with it."
+      },
+      "feedback": {
+        "en": "A moving box carries no force. A force on the box must come from something else, and nothing pushes the box forward."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "This is inertia. The lorry slows down, but the box tends to keep moving with its old velocity. Friction from the floor is too weak to stop it as fast, so it slides forward."
+  },
+  "hints": [
+    {
+      "en": "Which slows down first when the driver brakes: the lorry or the box?"
+    }
+  ],
+  "tags": [
+    "inertia"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

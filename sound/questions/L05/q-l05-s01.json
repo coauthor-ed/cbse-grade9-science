@@ -12,28 +12,42 @@
       "text": {
         "en": "Wave A is louder, and wave B has the higher pitch."
       },
-      "isCorrect": true
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Wave A is louder, and wave B has the higher pitch."
+      }
     },
     {
       "id": "b",
       "text": {
         "en": "Wave B is louder, and wave B has the higher pitch."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "louder-means-higher",
+      "feedback": {
+        "en": "You made wave B both the louder and the higher one. Does a wave with a higher frequency always have a bigger change in density?"
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Wave A is louder, and wave A has the higher pitch."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "louder-means-higher",
+      "feedback": {
+        "en": "You made wave A both the louder and the higher one. Wave A's density changes more. Does that tell you how many times each second it vibrates?"
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "Both waves are equally loud, and wave B has the higher pitch."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "The question says wave A's density changes much more from the average than wave B's. Can two waves with such different changes sound equally loud?"
+      }
     }
   ],
   "correctOptionId": "a",
@@ -60,5 +74,32 @@
     "flags": [],
     "reviewedAt": "2026-10-21T17:55:53.398Z",
     "reviewedBy": "review-bar"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The louder wave is always the higher one, because loudness and pitch go together."
+      },
+      "feedback": {
+        "en": "Thunder is very loud and very low. A mosquito's whine is soft and high. Loudness and pitch are set by two different properties."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Loudness is set by the amplitude, the change in density, and pitch is set by the frequency."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The wave with the higher frequency carries more energy, so it is louder."
+      },
+      "feedback": {
+        "en": "The energy of a sound wave goes with its amplitude. A low note can be loud and a high note can be soft."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

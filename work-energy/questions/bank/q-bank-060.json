@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-060",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "levers-and-classes",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A lever lifts a heavy box using an effort that is only one-quarter of the box's weight. If the box rises by $5\\ \\mathrm{cm}$, how far does the effort end of the lever move?"
+  },
+  "options": [
+    {
+      "id": "opt-20",
+      "text": {
+        "en": "$20\\ \\mathrm{cm}$"
+      },
+      "feedback": {
+        "en": "Correct! The lever reduces force by a factor of $4$ ($\\text{MA} = 4$), so by conservation of work, the effort must move through $4$ times the load distance: $4 \\times 5\\ \\mathrm{cm} = 20\\ \\mathrm{cm}$."
+      }
+    },
+    {
+      "id": "opt-5",
+      "text": {
+        "en": "$5\\ \\mathrm{cm}$"
+      },
+      "feedback": {
+        "en": "If the effort moved the same distance as the load, the work input would be only one-quarter of the work output, which violates conservation of energy."
+      }
+    },
+    {
+      "id": "opt-1-25",
+      "text": {
+        "en": "$1.25\\ \\mathrm{cm}$"
+      },
+      "feedback": {
+        "en": "Dividing the distance by $4$ would mean applying less force over less distance, creating energy out of nowhere."
+      }
+    },
+    {
+      "id": "opt-80",
+      "text": {
+        "en": "$80\\ \\mathrm{cm}$"
+      },
+      "feedback": {
+        "en": "The distance scales inversely with the force ratio ($4$), not by $16$."
+      }
+    }
+  ],
+  "correctOptionId": "opt-20",
+  "explanation": {
+    "en": "For an ideal lever, work input equals work output: $\\text{Effort} \\times s_{\\text{effort}} = \\text{Load} \\times s_{\\text{load}}$. Here, the effort is one-quarter of the load: $\\text{Effort} = \\frac{1}{4}\\text{Load}$, which means $\\text{MA} = \\frac{\\text{Load}}{\\text{Effort}} = 4$. Therefore, the effort distance must be $4$ times the load distance: $s_{\\text{effort}} = 4 \\times s_{\\text{load}} = 4 \\times 5\\ \\mathrm{cm} = 20\\ \\mathrm{cm}$. Levers trade distance for force."
+  },
+  "hints": [
+    {
+      "en": "Recall that a machine cannot produce more work than is put into it: $\\text{Effort} \\times \\text{effort distance} = \\text{Load} \\times \\text{load distance}$."
+    },
+    {
+      "en": "If the effort is divided by $4$, the distance must be multiplied by $4$."
+    }
+  ],
+  "tags": [
+    "levers",
+    "work-trade-off",
+    "distance-effort",
+    "conservation-of-work"
+  ],
+  "estimatedTimeSec": 65,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

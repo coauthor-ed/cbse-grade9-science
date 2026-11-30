@@ -1,0 +1,98 @@
+{
+  "id": "q-l04-t02",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "board": "CBSE",
+  "topicId": "acceleration",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A bus on a straight road speeds up from 18 km/h to 54 km/h in 5 s. What is its acceleration, in m/s$^2$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "7.2 m/s$^2$"
+      },
+      "isCorrect": false,
+      "misconception": "speed-units-not-converted",
+      "feedback": {
+        "en": "$(54 - 18) \\div 5 = 7.2$ uses km/h with seconds, so it is 7.2 km/h gained per second, not m/s$^2$. Convert first: 18 km/h $= 18 \\times 1000 \\div 3600 = 5$ m/s and 54 km/h $= 54 \\times 1000 \\div 3600 = 15$ m/s. Then $a = (15 - 5) \\div 5 = 2$ m/s$^2$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "2 m/s$^2$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. 18 km/h $= 18 \\times 1000 \\div 3600 = 5$ m/s and 54 km/h $= 54 \\times 1000 \\div 3600 = 15$ m/s, so $a = (15 - 5) \\div 5 = 10 \\div 5 = 2$ m/s$^2$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "3 m/s$^2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$15 \\div 5 = 3$ divides only the final velocity by the time. The bus did not start from rest: it was already at 18 km/h $= 5$ m/s. The change is $15 - 5 = 10$ m/s, so $a = 10 \\div 5 = 2$ m/s$^2$."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Subtract the two speeds in km/h and divide by 5 s; the unit does not matter."
+      },
+      "feedback": {
+        "en": "The unit matters. $(54 - 18) \\div 5 = 7.2$ is in km/h per second. In m/s$^2$ the velocities must be in m/s: 5 m/s and 15 m/s, so $a = (15 - 5) \\div 5 = 2$ m/s$^2$."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Both velocities must first be put in m/s: 5 m/s and 15 m/s."
+      },
+      "feedback": {
+        "en": "Right. $18 \\times 1000 \\div 3600 = 5$ m/s and $54 \\times 1000 \\div 3600 = 15$ m/s. Then $a = (15 - 5) \\div 5 = 2$ m/s$^2$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The bus ends at 54 km/h, which is 15 m/s, and 15 m/s is gained in 5 s."
+      },
+      "feedback": {
+        "en": "Only part of that is gained. The bus already had 18 km/h $= 5$ m/s at the start, so it gains $15 - 5 = 10$ m/s in 5 s, and $a = 10 \\div 5 = 2$ m/s$^2$."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Put both velocities in m/s first: $u = 18 \\times 1000 \\div 3600 = 5$ m/s, $v = 54 \\times 1000 \\div 3600 = 15$ m/s. Then $a = (v - u) \\div t = (15 - 5) \\div 5 = 2$ m/s$^2$."
+  },
+  "hints": [
+    {
+      "en": "Change both velocities to m/s before you subtract."
+    }
+  ],
+  "tags": [
+    "acceleration",
+    "unit-conversion"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

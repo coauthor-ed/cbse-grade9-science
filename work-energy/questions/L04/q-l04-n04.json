@@ -12,14 +12,25 @@
       "text": {
         "en": "The force on the ball is zero there, and its acceleration is zero."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "whatIf": {
+        "text": {
+          "en": "Suppose the force on the ball were zero at the top. Then nothing would pull it down, and it would stay up there, at rest, for as long as you watched. Does a ball thrown up ever stay at the top?"
+        }
+      },
+      "feedback": {
+        "en": "At the top the ball stops for an instant. Does gravity stop pulling it there?"
+      }
     },
     {
       "id": "b",
       "text": {
         "en": "The force on the ball is zero, and its kinetic energy is zero."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Its kinetic energy is zero there, yes. Is the force on it zero too?"
+      }
     },
     {
       "id": "c",
@@ -33,7 +44,10 @@
       "text": {
         "en": "Its acceleration is zero there, and its potential energy is the largest."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Its potential energy is the largest there, yes. Can its acceleration be zero while gravity still pulls on it?"
+      }
     }
   ],
   "correctOptionId": "c",
@@ -57,5 +71,32 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-03T12:26:50.051Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "It stops for an instant at the top, but gravity still pulls it down with $mg$."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "When a body stops, the force on it must be zero."
+      },
+      "feedback": {
+        "en": "A body can stop for an instant while a force still acts. At the top, gravity still pulls the ball down with its weight, so it falls back."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "At the highest point, both its energies are the largest."
+      },
+      "feedback": {
+        "en": "The ball stops there, so its kinetic energy is zero, not the largest."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

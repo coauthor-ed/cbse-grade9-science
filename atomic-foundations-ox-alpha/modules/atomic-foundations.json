@@ -99,8 +99,16 @@
       }
     }
   ],
+  "entryCheck": {
+    "questions": [
+      "questions/entry/q-entry-01.json",
+      "questions/entry/q-entry-02.json",
+      "questions/entry/q-entry-03.json"
+    ]
+  },
   "authoring": {
     "status": "human-approved",
-    "reviewedAt": "2026-10-30"
+    "reviewedAt": "2026-10-30",
+    "flags": []
   }
 }

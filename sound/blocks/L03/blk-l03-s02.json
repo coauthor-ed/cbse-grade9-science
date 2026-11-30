@@ -5,7 +5,8 @@
   "options": [
     {
       "id": "a",
-      "text": "Air particles from near the fork."
+      "text": "Air particles from near the fork.",
+      "misconception": "sound-carries-the-air-along"
     },
     {
       "id": "b",
@@ -13,11 +14,13 @@
     },
     {
       "id": "c",
-      "text": "Some of the metal of the fork."
+      "text": "Some of the metal of the fork.",
+      "misconception": "sound-carries-bits-of-source"
     },
     {
       "id": "d",
-      "text": "A steady stream of pushed air."
+      "text": "A steady stream of pushed air.",
+      "misconception": "sound-is-pushed-air"
     }
   ],
   "correctOptionId": "b",
@@ -32,5 +35,32 @@
     "flags": [],
     "reviewedAt": "2026-10-21T17:55:43.190Z",
     "reviewedBy": "review-bar"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Each time the prongs move out, they blow a little air across the room towards you."
+      },
+      "feedback": {
+        "en": "Think of the slinky: when you pushed your end, did the turns near your hand run along to your friend? Does the air next to a prong get any further?"
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A vibrating fork slowly wears away, and tiny bits of it fly off in all directions."
+      },
+      "feedback": {
+        "en": "A tuning fork can be struck every day for years and still weigh the same. If no metal is lost, can bits of it be what you hear?"
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Like the red turn on the slinky, the air next to the fork only moves to and fro about its own place."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

@@ -1,0 +1,88 @@
+{
+  "id": "q-bank-041",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "animal-reproductive-strategies",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each animal by where its eggs are fertilised."
+  },
+  "categories": [
+    {
+      "id": "external",
+      "label": {
+        "en": "External fertilisation"
+      }
+    },
+    {
+      "id": "internal",
+      "label": {
+        "en": "Internal fertilisation"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-rohu",
+      "text": {
+        "en": "A rohu fish in a village pond"
+      },
+      "correctCategoryId": "external"
+    },
+    {
+      "id": "chip-bullfrog",
+      "text": {
+        "en": "A frog laying eggs in a monsoon puddle"
+      },
+      "correctCategoryId": "external"
+    },
+    {
+      "id": "chip-catla",
+      "text": {
+        "en": "A catla fish releasing eggs in a river"
+      },
+      "correctCategoryId": "external"
+    },
+    {
+      "id": "chip-lizard",
+      "text": {
+        "en": "A garden lizard laying eggs in soil"
+      },
+      "correctCategoryId": "internal"
+    },
+    {
+      "id": "chip-robin",
+      "text": {
+        "en": "An Indian robin sitting on eggs in a nest"
+      },
+      "correctCategoryId": "internal"
+    },
+    {
+      "id": "chip-cow",
+      "text": {
+        "en": "A cow giving birth to a calf"
+      },
+      "correctCategoryId": "internal"
+    }
+  ],
+  "explanation": {
+    "en": "Fish such as rohu and catla, and frogs, release eggs into water, and the male releases sperm over them. This is external fertilisation. In reptiles such as the garden lizard, in birds such as the robin, and in mammals such as the cow, fertilisation takes place inside the female's body."
+  },
+  "hints": [
+    {
+      "en": "External fertilisation means the egg and sperm meet outside the body."
+    },
+    {
+      "en": "Think about where each animal's egg and sperm meet."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: plain words (no bullfrog, spawning, incubating)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

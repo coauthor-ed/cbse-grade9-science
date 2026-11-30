@@ -75,7 +75,7 @@ export class PushWallScene extends SimScene {
   static DRAGGABLE = false;
   static NOTE_STAGE = -1;
   static CONTROLS = [];
-  static ARIA_LABEL = 'A student pushes hard on a brick wall with both palms; a force arrow points into the wall. The wall does not move from its floor mark: displacement 0 m, so the work is 0 J. Then a puck slides a distance s across smooth ice with no force on it: F = 0, W = 0. Then the student pushes again and the muscles of the upper arm glow warm: energy is used inside the body, but the work on the wall is still 0 J.';
+  static ARIA_LABEL = 'A student pushes hard on a brick wall with both palms; a force arrow points into the wall. Then a puck slides a distance s across smooth ice. Then the student pushes on the wall again and the muscles of the upper arm glow warm.';
 
   enter() {
     this.motionT = 0;

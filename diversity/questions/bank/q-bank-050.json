@@ -1,0 +1,25 @@
+{
+  "id": "q-bank-050",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "animal-phyla-and-chordates",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Is each statement about a starfish true or false?"
+  },
+  "statements": [
+    { "id": "1", "text": { "en": "A starfish has a hard skeleton inside its body." }, "isTrue": true },
+    { "id": "2", "text": { "en": "A starfish has a backbone." }, "isTrue": false },
+    { "id": "3", "text": { "en": "A starfish is a chordate, because its hard parts are inside." }, "isTrue": false },
+    { "id": "4", "text": { "en": "A sea urchin is in the same phylum as a starfish." }, "isTrue": true }
+  ],
+  "explanation": {
+    "en": "A starfish is in Echinodermata, with sea urchins. Its hard skeleton is inside, made of calcium carbonate plates. But plates are not a notochord, and a starfish has no backbone. So it stays with the non-chordates."
+  },
+  "hints": [
+    { "en": "Hard parts inside, a notochord and a backbone are three separate questions." }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["echinodermata", "notochord"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

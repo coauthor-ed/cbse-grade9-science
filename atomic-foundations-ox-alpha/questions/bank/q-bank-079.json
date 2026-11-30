@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-079",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "covalent-bonds",
+  "bloomLevel": "remember",
+  "stem": { "en": "Two atoms are joined by a single covalent bond. What do they share?" },
+  "options": [
+    { "id": "a", "text": { "en": "A pair of protons" }, "feedback": { "en": "Protons stay in each nucleus. Only electrons take part in a bond." } },
+    { "id": "b", "text": { "en": "An electron moved for good" }, "feedback": { "en": "An electron that moves for good makes ions. That is an ionic bond, not a covalent one." } },
+    { "id": "c", "text": { "en": "A pair of electrons" } },
+    { "id": "d", "text": { "en": "One electron, from one atom" }, "feedback": { "en": "In a single bond, each atom gives one electron. Together they make one shared pair." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "In a covalent bond, each atom shares one electron, so the two electrons form a shared pair. The pair stays between the two nuclei and attracts both. No electron leaves its atom for good, so no ions form." },
+  "hints": [
+    { "en": "How many electrons does each atom give to a single bond?" }
+  ],
+  "tags": ["covalent-bond", "shared-pair"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

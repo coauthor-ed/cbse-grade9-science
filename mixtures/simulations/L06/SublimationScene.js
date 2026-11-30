@@ -195,6 +195,16 @@ export class SublimationScene extends SimScene {
     this._hint(ctx, c);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. The china dish (rim y 330,
+  // x 188..492, floor 344) and the funnel (194..486, 120..334) with its inner wall. +12, trimmed
+  // to 330 so the two windows touch at the rim instead of overlapping.
+  narrParts() {
+    return {
+      'dish': [176, 330, 328, 56],
+      'funnel': [182, 108, 316, 222],
+    };
+  }
+
   _stand(ctx, c) {
     // tripod: two splayed legs and a back leg, under the gauze
     ctx.strokeStyle = mix(c.stroke, c.bgDeep, 0.15); ctx.lineWidth = 5; ctx.lineCap = 'round';

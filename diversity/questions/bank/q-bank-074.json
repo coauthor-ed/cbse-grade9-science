@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-074",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "classification-changes",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Two soil microbes look the same under a microscope. A scientist finds that their DNA is very different. What should she do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Group them by their DNA" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. Organisms with similar DNA share a common ancestry. Very different DNA means they may not be close relatives." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Keep them together by looks" },
+      "isCorrect": false,
+      "feedback": { "en": "Looks can hide deep differences. DNA goes deeper than an outline can." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Throw out the DNA result" },
+      "isCorrect": false,
+      "feedback": { "en": "A result that disagrees with looks is new evidence, not a mistake." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Group them by their soil" },
+      "isCorrect": false,
+      "feedback": { "en": "Where an organism lives does not decide its group." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "DNA carries the instructions for a cell's growth and function. Organisms with similar DNA are considered to share a common ancestry. Two microbes can look alike and still differ deep inside. So the scientist should group them by their DNA, not by their looks or where they live."
+  },
+  "hints": [
+    { "en": "Which shows more: an outline, or the instructions inside the cell?" }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": ["classification-changes", "dna", "microbes"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

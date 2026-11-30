@@ -12,7 +12,10 @@
  *               A reading chip beside each window. Rest: 4 N, 4 N.
  *   b1 'law'    same picture at 4 N; the balances lit in their tones, wall, table and hand dimmed; arrow tags
  *               "on A", "on B" and an "equal and opposite" chip above the joint.
- * Frames depend on beat and age only.
+ * What-if (g-l14-pair on blk-l15-s3, P-144 followup): param pull (N, the pull on B). Pure static outcome() gives
+ *   yours (B), fixed (A) and diff. applyWorldParams() moves both pointers together from the last reading to the new
+ *   pull (eased, 0.9 s) on the 'law' beat; the aria then names the world's reading. The setup never shows a reading.
+ * Frames depend on beat, age and the what-if pull only.
  */
 import { SimScene } from 'simulations/base/kit/SimScene.js';
 import { drawBackdrop, clamp01, inOutSine, alpha, darken, lighten, mix, rr } from 'simulations/base/kit/SimLook.js';
@@ -41,17 +44,37 @@ function readingAt(a) {
 export class BalancePairScene extends SimScene {
   static BEAT_STEP_MAP = [[{ idx: 0, dwellMs: null }], [{ idx: 1, dwellMs: null }]];
   static BEAT_MAPS = { [Number.MAX_SAFE_INTEGER]: [[{ idx: SETUP, dwellMs: null }]] };
-  static ARIA_LABEL = 'Two identical spring balances lie flat on a table, hooked together. The left balance, A, is hooked to a wall. Your hand pulls the right balance, B. As you pull harder or more gently, the reading goes 2 newtons, 6 newtons, then 4 newtons, and both balances always show the same reading. Two equal arrows at the joined hooks: B pulls A to the right, and A pulls B to the left. The two forces act on two different balances.';
+  static ARIA_LABEL = 'Two identical spring balances lie flat on a table, hooked together. The left balance, A, is hooked to a wall. Your hand pulls the right balance, B. Each balance has a pointer and a scale in newtons.';
 
-  constructor(container, config) { super(container, config); this.cur = 0; }
+  /** Pure: both balances read the pull; the difference is always zero (third law). */
+  static outcome({ pull = R_END } = {}) {
+    const p = Number(pull);
+    if (!Number.isFinite(p) || p < 0 || p > MAX) throw new Error('balance pair outcome: pull out of range');
+    return { yours: p, fixed: p, diff: 0 };
+  }
+
+  constructor(container, config) { super(container, config); this.cur = 0; this.pull = R_END; this.pullFrom = R_END; }
+
+  applyWorldParams(rest) {
+    const p = Number(rest?.pull);
+    if (!Number.isFinite(p)) return;
+    this.pullFrom = this.pull; this.pull = Math.max(0, Math.min(MAX, p));
+    this._k.age = 0;
+    const cv = this._canvas;
+    if (cv) { cv.setAttribute('role', 'img'); cv.setAttribute('aria-label', `Your hand pulls balance B with ${this.pull} newtons. Both balances read ${this.pull} newtons: B pulls A and A pulls B with equal forces in opposite directions.`); }
+    this.animateFor?.(2500);
+  }
+  worldValues() { return { ...super.worldValues(), pull: this.pull, ...BalancePairScene.outcome({ pull: this.pull }) }; }
+  /** The reading on the law beat: the what-if pull, eased in from the last one. */
+  lawReading(a) { return this.pullFrom + (this.pull - this.pullFrom) * ease(a, 0.2, 0.9); }
   enter(stage) { this.cur = stage; }
   isSetup() { return this.hostRole === 'setup' || this.cur === SETUP || this.cur === Number.MAX_SAFE_INTEGER; }
-  busy() { return this.isSetup() ? this.age < 0.5 : this.age < (this.cur === 0 ? T0 + 3 * STEP + 0.4 : 1.0); }
+  busy() { return this.isSetup() ? this.age < 0.5 : this.age < (this.cur === 0 ? T0 + 3 * STEP + 0.4 : 1.3); }
 
   draw(ctx, c) {
     drawBackdrop(ctx, c, 'dots');
     const setup = this.isSetup(), law = !setup && this.cur >= 1, a = this.age;
-    const rd = setup ? 0 : law ? R_END : readingAt(a);
+    const rd = setup ? 0 : law ? this.lawReading(a) : readingAt(a);
     const dim = law ? 1 - 0.62 * ease(a, 0.2, 0.5) : 1;
     const s = clamp01(rd / MAX) * SPAN;
     // A: ring on the wall hook, axis to the right. B: hook meets A's hook, ring to the right in your fist.

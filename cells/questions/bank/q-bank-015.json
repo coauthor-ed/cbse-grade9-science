@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-015",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "diffusion-and-osmosis",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Onions are frying in a kitchen. Soon the smell reaches a room far away. What explains this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Air pushes all the particles"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Smell spreads even in still air. Particles move by themselves."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Net movement from low to high"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is the wrong way round. The kitchen has more particles than the far room."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Net movement from high to low"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A membrane lets the smell pass"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Diffusion needs no membrane. Only osmosis needs one."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The smell particles are crowded in the kitchen and few in the far room. More particles move out of the crowd than into it. This net movement from higher to lower concentration is diffusion, and it needs no membrane."
+  },
+  "hints": [
+    {
+      "en": "Where are the smell particles more crowded, in the kitchen or in the far room?"
+    }
+  ],
+  "tags": [
+    "diffusion",
+    "concentration-gradient"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:24.650Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

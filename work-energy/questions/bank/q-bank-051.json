@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-051",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "simple-machines-pulleys-inclines",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A smooth plank $4.5\\ \\mathrm{m}$ long is used as a ramp to push a trolley up to a platform $1.5\\ \\mathrm{m}$ high. The loaded trolley weighs $480\\ \\mathrm{N}$. What effort along the ramp, in newtons, is needed to push the trolley at a steady speed?"
+  },
+  "expectedValue": 160,
+  "tolerance": 1,
+  "unit": "N",
+  "explanation": {
+    "en": "For an inclined plane, the ideal mechanical advantage is $\\text{MA} = \\frac{L}{h} = \\frac{4.5\\ \\mathrm{m}}{1.5\\ \\mathrm{m}} = 3$. The effort required along the ramp is $\\text{Effort} = \\frac{\\text{Load}}{\\text{MA}} = \\frac{480\\ \\mathrm{N}}{3} = 160\\ \\mathrm{N}$. Alternatively, using work conservation: $F' \\times L = \\text{Load} \\times h \\implies F' \\times 4.5 = 480 \\times 1.5 = 720 \\implies F' = \\frac{720}{4.5} = 160\\ \\mathrm{N}$."
+  },
+  "hints": [
+    {
+      "en": "Calculate the mechanical advantage of the ramp using $\\text{MA} = \\frac{\\text{length}}{\\text{height}}$."
+    },
+    {
+      "en": "Divide the weight of the trolley ($480\\ \\mathrm{N}$) by the mechanical advantage."
+    }
+  ],
+  "tags": [
+    "simple-machines",
+    "inclined-plane",
+    "effort",
+    "mechanical-advantage"
+  ],
+  "estimatedTimeSec": 65,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 1440,
+      "feedback": {
+        "en": "This multiplies the load by the mechanical advantage. The ramp makes the effort smaller, so divide."
+      }
+    },
+    {
+      "value": 106.7,
+      "feedback": {
+        "en": "This divides the load by the ramp length. Divide by the mechanical advantage, length over height."
+      }
+    },
+    {
+      "value": 480,
+      "feedback": {
+        "en": "This is the whole weight. The ramp lets you use a smaller force."
+      }
+    }
+  ]
+}

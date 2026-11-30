@@ -12,28 +12,43 @@
       "text": {
         "en": "You would hear the bang a little after the flash."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "sound-needs-no-medium",
+      "feedback": {
+        "en": "Thunder on Earth does come after the lightning, carried by the air. What would carry the bang across space to you?"
+      }
     },
     {
       "id": "b",
       "text": {
-        "en": "You would hear no bang at all, because space has no medium to carry sound."
+        "en": "You would hear no bang at all."
       },
-      "isCorrect": true
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. You would see the flash but hear no bang at all."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "You would hear a fainter bang at the same moment."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "sound-needs-no-medium",
+      "feedback": {
+        "en": "In the bell jar, what made the ringing fainter as the pump worked? How much of that is there out in space?"
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "You would hear the bang only if the explosion was very large."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "sound-needs-no-medium",
+      "feedback": {
+        "en": "A bigger explosion pushes harder on whatever is around it. What is around the spacecraft for it to push on?"
+      }
     }
   ],
   "correctOptionId": "b",
@@ -56,5 +71,32 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-04T02:19:57.643Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The bang travels more slowly than the flash, so it reaches you a little later."
+      },
+      "feedback": {
+        "en": "On Earth that is true, because the air carries the bang. What would carry it across space?"
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The bang spreads out over a huge distance, so it reaches you only weakly."
+      },
+      "feedback": {
+        "en": "Spreading out does make a sound weaker. But in the bell jar the bell stayed in the same place, and still the ringing faded as the air was pumped out. What was lost?"
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "There is almost no matter between the spacecraft and you to carry a sound, however large the explosion."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

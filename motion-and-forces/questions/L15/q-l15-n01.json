@@ -20,6 +20,9 @@
       "isCorrect": false,
       "feedback": {
         "en": "The sailor's feet push on the boat, so a force acts on it."
+      },
+      "probe": {
+        "en": "To jump forward, the sailor pushes off with her feet. What do her feet push on?"
       }
     },
     {
@@ -56,9 +59,10 @@
     "third-law-of-motion"
   ],
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null

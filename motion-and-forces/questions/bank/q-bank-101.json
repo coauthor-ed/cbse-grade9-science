@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-101",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "third-law",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A swimmer pushes the water backwards with her hands. Which force moves her forward?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Gravity pulling her down"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Gravity acts downwards. It does not push her forward."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Her hands pushing the water back"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This force acts on the water, not on her. It cannot move her."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Water pushing her hands forward"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The water pushes her hands forward with an equal force."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The air pushing on her body"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "She moves because of the water she pushes, not because of the air."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "She pushes the water backwards. By the third law, the water pushes her hands forwards with an equal force. This force acts on her, so it moves her forward."
+  },
+  "hints": [
+    {
+      "en": "Which force acts on the swimmer, and which acts on the water?"
+    }
+  ],
+  "tags": [
+    "third-law-of-motion",
+    "action-reaction"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:18.160Z"
+  }
+}

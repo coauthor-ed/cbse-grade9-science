@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-018",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "speed-and-velocity",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "shuffle": true,
+  "statements": [
+    {
+      "id": "s-speed-direction",
+      "text": {
+        "en": "Average speed has only a number and a unit, with no direction."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s-velocity-sign",
+      "text": {
+        "en": "On a straight line, the sign of the velocity shows its direction."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s-uniform",
+      "text": {
+        "en": "In uniform motion, an object covers unequal distances in equal times."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "In uniform motion, an object covers equal distances in equal times."
+      }
+    },
+    {
+      "id": "s-unit",
+      "text": {
+        "en": "Speed and velocity are both measured in m/s."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Speed has no direction. Velocity has a direction, shown by + or - on a straight line. Both use m/s. Uniform motion means equal distances in equal times."
+  },
+  "hints": [
+    {
+      "en": "Check what uniform motion means."
+    }
+  ],
+  "tags": [
+    "speed",
+    "velocity",
+    "uniform-motion"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:07.635Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

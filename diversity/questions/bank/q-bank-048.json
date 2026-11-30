@@ -1,0 +1,26 @@
+{
+  "id": "q-bank-048",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "animal-phyla-and-chordates",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Is each statement about arthropods true or false?"
+  },
+  "statements": [
+    { "id": "1", "text": { "en": "Arthropods have jointed legs." }, "isTrue": true },
+    { "id": "2", "text": { "en": "The hard skeleton of an arthropod is on the outside of its body." }, "isTrue": true },
+    { "id": "3", "text": { "en": "A tiger has jointed legs, so it is an arthropod." }, "isTrue": false },
+    { "id": "4", "text": { "en": "In an arthropod, every segment does the same job." }, "isTrue": false },
+    { "id": "5", "text": { "en": "Crabs and spiders are both arthropods." }, "isTrue": true }
+  ],
+  "explanation": {
+    "en": "Arthropods have jointed legs and a hard outer skeleton. Crabs, spiders and insects are all arthropods. A tiger has jointed legs too, but its skeleton is inside its body, so one shared feature does not make it an arthropod. In an arthropod, different segments do different jobs."
+  },
+  "hints": [
+    { "en": "Jointed legs are only part of the set. Where is the skeleton?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["arthropoda"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

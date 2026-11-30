@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-001",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "position-and-reference",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Meena marks the bus stop on a straight village road. She measures every house from it. What is the bus stop?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The distance travelled"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Distance travelled is the length of the path covered. The bus stop is a fixed point."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "An instant"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "An instant is a single reading of a clock. It is not a place."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The reference point"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. We measure the distance and direction of each house from this fixed point."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The time interval"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A time interval is the time between two clock readings. It is not a place."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "To describe a position, we first choose a fixed point. This fixed point is the reference point. Each house is described by its distance and direction from the bus stop."
+  },
+  "hints": [
+    {
+      "en": "Which fixed point do we measure every position from?"
+    }
+  ],
+  "tags": [
+    "reference-point",
+    "position"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:05.365Z"
+  }
+}

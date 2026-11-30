@@ -1,0 +1,39 @@
+{
+  "id": "q-bank-018",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "monera-protista-fungi",
+  "bloomLevel": "remember",
+  "statements": [
+    {
+      "id": "st1",
+      "text": { "en": "Some bacteria can break down oil that has spilled into soil or water." },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": { "en": "If bacteria are found inside an animal's body, the animal must be sick." },
+      "isTrue": false
+    },
+    {
+      "id": "st3",
+      "text": { "en": "No member of Monera can make its own food." },
+      "isTrue": false
+    },
+    {
+      "id": "st4",
+      "text": { "en": "Harmful bacteria cause disease, but many other bacteria are useful to people." },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Bacteria live in many places, even inside healthy human bodies and in the gut of cows. So finding them does not mean sickness. Some bacteria are harmful, but many are useful, and some break down oil. Cyanobacteria are in Monera too, and they make their own food by photosynthesis."
+  },
+  "hints": [
+    { "en": "Think of one useful kind of bacteria and one harmful kind from the chapter." },
+    { "en": "Recall how different members of Monera get their food." }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["monera", "bacteria"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

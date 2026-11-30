@@ -1,0 +1,24 @@
+{
+  "id": "q-bank-051",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch8",
+  "topicId": "shells-valency",
+  "bloomLevel": "apply",
+  "stem": { "en": "An atom has atomic number 15. How many valence electrons does it have?" },
+  "expectedValue": 5,
+  "tolerance": 0,
+  "unit": "electrons",
+  "wrongValues": [
+    { "value": 7, "feedback": { "en": "7 puts 6 in L. But L holds 8 before M starts: the configuration is 2,8,5." } },
+    { "value": 15, "feedback": { "en": "15 is the total number of electrons. Valence electrons are only those in the outermost shell." } },
+    { "value": 3, "feedback": { "en": "3 is the number of electrons the atom needs to reach 8. The question asks how many it has." } }
+  ],
+  "explanation": { "en": "A neutral atom has as many electrons as its atomic number, so 15. K takes 2 and L takes 8, which makes 10. The other 5 go into M, so the configuration is 2,8,5. The outermost shell, M, holds 5 valence electrons." },
+  "hints": [
+    { "en": "First find the number of electrons. Then fill K and L, and see what is left for M." }
+  ],
+  "tags": ["valence-electrons", "configuration"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

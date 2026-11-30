@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-047",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "kinematic-equations",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A truck moves at 72 km/h. The driver brakes, and the acceleration is -5 $\\text{m/s}^2$. Find the distance the truck travels before it stops, in m."
+  },
+  "expectedValue": 40,
+  "tolerance": 0.5,
+  "unit": "m",
+  "wrongValues": [
+    {
+      "value": 518.4,
+      "feedback": {
+        "en": "You used 72 without changing km/h to m/s. Change it to 20 m/s first."
+      }
+    },
+    {
+      "value": 80,
+      "feedback": {
+        "en": "You left out the 2 in $2as$."
+      }
+    },
+    {
+      "value": -40,
+      "feedback": {
+        "en": "You put a positive acceleration. The truck slows down, so $a$ is negative and the distance is positive."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Change the speed: $72\\ \\text{km/h} = 20\\ \\text{m/s}$. The truck stops, so $v = 0$. Use $v^2 = u^2 + 2as$: $0 = 20^2 + 2 \\times (-5) \\times s$, so $10s = 400$ and $s = 40\\ \\text{m}$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-047.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Change 72 km/h into m/s first. Which equation has no time in it?"
+    },
+    {
+      "en": "The truck stops, so the final velocity is 0. The acceleration is negative."
+    }
+  ],
+  "tags": [
+    "kinematic-equations",
+    "stopping-distance",
+    "numeric"
+  ],
+  "estimatedTimeSec": 150,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:11.310Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

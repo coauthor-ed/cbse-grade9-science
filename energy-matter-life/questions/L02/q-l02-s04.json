@@ -1,0 +1,34 @@
+{
+  "id": "q-l02-s04",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Under a clear sky, one square metre of ground receives solar energy at 1000 watts per square metre. How much energy, in kilojoules, does that patch receive in 5 minutes?"
+  },
+  "expectedValue": 300,
+  "tolerance": 1,
+  "unit": "kJ",
+  "explanation": {
+    "en": "1000 watts is 1000 joules every second. Five minutes is 300 s, so E = 1000 x 1 x 300 = 300000 J = 300 kJ."
+  },
+  "hints": [
+    {
+      "en": "Change 5 minutes into seconds before you multiply."
+    },
+    {
+      "en": "There are 1000 J in a kilojoule."
+    }
+  ],
+  "tags": [
+    "insolation",
+    "energy-calculation",
+    "units"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:40.729Z",
+    "reviewedBy": "review-bar"
+  }
+}

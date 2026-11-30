@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-044",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "echo-and-reverberation",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Arjun stands facing a high mountain cliff during a trek in Manali. He fires a starter pistol and hears the echo reflected from the cliff after $1.8\\ \\mathrm{s}$. Taking the speed of sound in the mountain air as $330\\ \\mathrm{m/s}$, calculate the distance to the cliff in metres."
+  },
+  "expectedValue": 297,
+  "tolerance": 1,
+  "unit": "m",
+  "explanation": {
+    "en": "The sound travels to the cliff and reflects back to Arjun, covering twice the distance to the cliff: $2d = v \\times t$. With $v = 330\\ \\mathrm{m/s}$ and $t = 1.8\\ \\mathrm{s}$, the total round-trip distance is $2d = 330\\ \\mathrm{m/s} \\times 1.8\\ \\mathrm{s} = 594\\ \\mathrm{m}$. Therefore, the one-way distance to the cliff is $d = 594 / 2 = 297\\ \\mathrm{m}$."
+  },
+  "hints": [
+    {
+      "en": "The sound travels out to the cliff and returns, covering twice the distance between Arjun and the cliff."
+    },
+    {
+      "en": "Calculate total distance using $2d = v \\times t$, then divide by $2$ to find $d$."
+    }
+  ],
+  "tags": [
+    "echo",
+    "speed-of-sound",
+    "round-trip-distance",
+    "reflection"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 594,
+      "feedback": {
+        "en": "$594\\ \\mathrm{m}$ is the full path to the cliff and back. The cliff is half of that distance."
+      }
+    },
+    {
+      "value": 183.3,
+      "feedback": {
+        "en": "This divides the speed by the time. Distance is speed multiplied by time, then halved."
+      }
+    }
+  ]
+}

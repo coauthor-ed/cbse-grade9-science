@@ -1,0 +1,72 @@
+{
+  "id": "q-l08-s07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A graph of CO2 in the air rises year after year, with a small dip inside every year. What causes the yearly dip?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Instruments drift in the summer heat"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The dip is real. It appears the same way every year in the air itself."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Volcanoes rest for part of each year"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Volcanoes do not follow a yearly pattern like this."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Northern plants absorb CO2 in summer"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Plant growth in the northern summer takes CO2 out of the air."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The Sun gives out less light in summer"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The Sun's output does not fall every summer. Plants are the cause."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The dips come from yearly plant growth in the Northern Hemisphere, which absorbs CO2. For the rest of the year the amount climbs again."
+  },
+  "hints": [
+    {
+      "en": "What takes CO2 out of the air, and in which season does it grow most?"
+    }
+  ],
+  "tags": [
+    "keeling-curve",
+    "carbon-cycle",
+    "seasons",
+    "graph-reading"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:12.746Z",
+    "reviewedBy": "review-bar"
+  }
+}

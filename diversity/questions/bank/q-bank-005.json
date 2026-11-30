@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-005",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "biodiversity-and-grouping",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "Valley Q has many endemic species. Almost none of its habitat has been lost. So it is not a biodiversity hotspot."
+  },
+  "reason": {
+    "en": "Any region with a long list of species also has many endemic species."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": { "en": "The Reason is false. A long list can be made of species that also live naturally in other places." },
+    "b": { "en": "The Reason is false, not true. Many species on a long list may be found naturally in other regions too." },
+    "d": { "en": "The Assertion is true. A hotspot also needs significant habitat loss, and Valley Q has lost almost none." }
+  },
+  "explanation": {
+    "en": "The Assertion is true. A hotspot must meet two conditions: many endemic species and significant habitat loss. Valley Q meets only the first, so it is not a hotspot. The Reason is false. A long list may hold species that live naturally in other places too. So a long list does not show many endemic species."
+  },
+  "hints": [
+    { "en": "Check the two conditions of a hotspot one by one for Valley Q. Then ask if a long list must be endemic." }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": ["hotspot"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

@@ -12,7 +12,11 @@
    "text": {
     "en": "Yes. Better bearings would remove all the losses."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "misconception": "perpetual-fails-by-wear",
+   "feedback": {
+    "en": "Better bearings make friction smaller, but never zero, and the air still pushes back. However well the machine is made, each turn changes a little energy into heat."
+   }
   },
   {
    "id": "b",
@@ -26,17 +30,51 @@
    "text": {
     "en": "Yes. Such machines fail only because materials wear out."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "misconception": "perpetual-fails-by-wear",
+   "feedback": {
+    "en": "Wear is a separate problem. A machine whose parts never wore out would still lose some energy as heat and sound at each turn."
+   }
   },
   {
    "id": "d",
    "text": {
     "en": "No. Machines run for ever only when nothing is attached."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "With nothing attached, the bearings and the air still take a little energy at each turn, so the machine still slows and stops."
+   }
   }
  ],
  "correctOptionId": "b",
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "Friction can be made smaller but never zero, and the energy it takes becomes heat."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "A clever enough design could make up for the losses from inside the machine itself."
+   },
+   "feedback": {
+    "en": "Making up the losses would need energy from somewhere. Inside the machine there is no source: every part only passes energy on, or loses some."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "Machines stop because their energy is used up and gone for good."
+   },
+   "feedback": {
+    "en": "The energy is not gone. It is in the warm bearings and the air around them, as heat and sound. It just cannot turn the machine again."
+   }
+  }
+ ],
+ "correctReasonId": "r1",
  "explanation": {
   "en": "Friction and air resistance can be made smaller, but never zero. At every turn some mechanical energy becomes heat and sound, and nothing replaces it. So every real machine slows and stops, however well it is made."
  },

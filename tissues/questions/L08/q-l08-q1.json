@@ -26,16 +26,51 @@
         "en": "The muscle has done its part. Ask whether anything now joins it to the bone."
       },
       "level2Template": {
-        "en": "When the biceps contracts, the forearm ___."
+        "en": "When the biceps contracts, the ___."
       },
       "accepted": [
-        "does not move",
-        "does not lift",
-        "stays down",
-        "does not rise",
-        "will not move",
-        "stays still",
-        "does not bend"
+        "forearm does not lift",
+        "forearm does not move",
+        "forearm does not rise",
+        "forearm does not go up",
+        "forearm does not bend",
+        "forearm will not lift",
+        "forearm will not move",
+        "forearm will not rise",
+        "forearm will not go up",
+        "forearm won't lift",
+        "forearm won't move",
+        "forearm doesn't lift",
+        "forearm doesn't move",
+        "forearm doesn't go up",
+        "forearm cannot lift",
+        "forearm cannot move",
+        "forearm can't move",
+        "forearm stays down",
+        "forearm stays still",
+        "forearm stays where it is",
+        "forearm remains still",
+        "forearm just hangs",
+        "forearm hangs down",
+        "arm does not lift",
+        "arm does not move",
+        "arm will not lift",
+        "arm won't lift",
+        "arm doesn't lift",
+        "arm stays down",
+        "arm cannot lift",
+        "nothing happens to the forearm",
+        "nothing happens to the arm",
+        "no movement of the forearm",
+        "it does not lift",
+        "it will not lift",
+        "it won't lift",
+        "it doesn't lift",
+        "it cannot lift",
+        "it does not go up",
+        "it does not rise",
+        "it stays down",
+        "it just hangs"
       ]
     },
     {
@@ -50,15 +85,40 @@
         "en": "A tendon joins a muscle to a bone. When the muscle contracts, the tendon passes its pull on to the bone."
       },
       "level2Template": {
-        "en": "The tendon normally ___ the pull of the muscle to the bone, so without it the pull goes nowhere."
+        "en": "Normally the ___ of the muscle to the bone, so without it the pull goes nowhere."
       },
       "accepted": [
-        "transmits",
-        "passes",
-        "carries",
-        "transfers",
-        "passes on",
-        "gives"
+        "tendon passes the pull",
+        "tendon transmits the pull",
+        "tendon carries the pull",
+        "tendon transfers the pull",
+        "tendon passes on the pull",
+        "tendon gives the pull",
+        "tendon connects the muscle to the bone",
+        "tendon connects it to the bone",
+        "tendon links the muscle to the bone",
+        "tendon links it to the bone",
+        "tendon joins the muscle to the bone",
+        "tendon normally links",
+        "tendon normally connects",
+        "tendon normally passes",
+        "tendon is what passes",
+        "pull cannot reach the bone",
+        "pull can't reach the bone",
+        "pull does not reach the bone",
+        "pull never reaches the bone",
+        "pull cannot get to the bone",
+        "pull is not passed to the bone",
+        "pull is not passed on to the bone",
+        "bone is never pulled",
+        "bone is not pulled",
+        "nothing pulls the bone",
+        "pulls on nothing",
+        "nothing to travel along",
+        "has nothing to travel",
+        "nothing to carry the pull",
+        "no path to the bone",
+        "pull has no path"
       ]
     }
   ],
@@ -83,8 +143,8 @@
     }
   ],
   "thresholds": {
-    "high": 0.6,
-    "low": 0.4,
+    "high": 0.89,
+    "low": 0.45,
     "blank": 0.78
   },
   "authoring": {

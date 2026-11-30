@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-007",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch2",
+  "topicId": "cell-and-organisation",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Several different tissues are organised together. What do they form?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "An organ"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A single cell"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A cell is the smallest level. Tissues are made of cells, not the other way round."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "An organ system"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "An organ system is made of several organs, not directly of tissues."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A bigger tissue"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A tissue is made of similar cells. Different tissues together make an organ."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Different tissues are organised to form an organ. Several organs working together then form an organ system."
+  },
+  "hints": [
+    {
+      "en": "Which level comes just above a tissue?"
+    }
+  ],
+  "tags": [
+    "tissue",
+    "organ"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:23.637Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

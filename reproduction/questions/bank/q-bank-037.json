@@ -1,0 +1,48 @@
+{
+  "id": "q-bank-037",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "pollination-and-fertilisation",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A sunflower is pollinated by insects. Suppose one sunflower releases 30,000 pollen grains, and 1,000 seeds form. How many pollen grains are released for each seed formed?"
+  },
+  "expectedValue": 30,
+  "tolerance": 0,
+  "unit": "grains per seed",
+  "explanation": {
+    "en": "Pollen grains for each seed = 30,000 / 1,000 = 30. A wind-pollinated grass can release 10,000 grains or more for each seed. Insects carry pollen to other flowers, so far less pollen is wasted."
+  },
+  "hints": [
+    {
+      "en": "Divide the number of pollen grains by the number of seeds."
+    }
+  ],
+  "wrongValues": [
+    {
+      "value": 0.033,
+      "feedback": {
+        "en": "You divided the seeds by the pollen grains. Divide the pollen grains by the seeds."
+      }
+    },
+    {
+      "value": 31000,
+      "feedback": {
+        "en": "You added the two numbers. Divide the pollen grains by the seeds."
+      }
+    }
+  ],
+  "tags": [
+    "pollen-to-seed-ratio",
+    "insect-pollination"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: thin percent-of-N (pollen germination in sugar solution, not in the chapter) replaced by the chapter's pollen-to-seed ratio for an insect-pollinated flower (source Table 11.3 ranges; L05 s02 does the wind case)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

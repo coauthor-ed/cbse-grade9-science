@@ -26,13 +26,36 @@
         "en": "The pull must reach the forearm bone, and only the tendon can carry it there."
       },
       "level2Template": {
-        "en": "A stronger muscle gives a bigger pull, but without the tendon the pull still cannot reach the ___."
+        "en": "A stronger muscle gives a bigger pull, but without the tendon the ___."
       },
       "accepted": [
-        "bone",
-        "forearm bone",
-        "forearm",
-        "bones"
+        "pull still cannot reach the bone",
+        "pull still can't reach the bone",
+        "pull still does not reach the bone",
+        "pull still doesn't reach the bone",
+        "pull still never reaches the bone",
+        "still cannot reach the bone",
+        "still can't reach the bone",
+        "still does not reach the bone",
+        "still never reaches the bone",
+        "still cannot get to the bone",
+        "bigger pull cannot reach the bone",
+        "stronger pull cannot reach the bone",
+        "bigger pull still cannot",
+        "stronger pull still cannot",
+        "cannot reach the bone without the tendon",
+        "cannot reach the bone because the tendon",
+        "cannot reach the bone as the tendon",
+        "cannot reach the bone since the tendon",
+        "pull still goes nowhere",
+        "pull goes nowhere",
+        "no longer attached to the bone",
+        "not attached to the bone",
+        "nothing to travel through",
+        "no path to the bone",
+        "has no path to",
+        "pull has no path",
+        "cannot pass to the bone"
       ]
     },
     {
@@ -47,14 +70,38 @@
         "en": "Even a small pull lifts the forearm when the tendon is whole. What is missing is the connection."
       },
       "level2Template": {
-        "en": "The problem is not a weak pull but a missing ___ between muscle and bone."
+        "en": "The ___ between muscle and bone, not a weak pull."
       },
       "accepted": [
-        "link",
-        "connection",
-        "tendon",
-        "path",
-        "joining"
+        "problem is a missing link",
+        "not a weak pull",
+        "not a weak muscle",
+        "not the strength",
+        "strength is not the problem",
+        "muscle is not the problem",
+        "the muscle is fine",
+        "strength changes nothing",
+        "strength does not matter",
+        "strength doesn't matter",
+        "strength does not help",
+        "not about strength",
+        "problem is the missing link",
+        "problem is a missing connection",
+        "problem is a broken link",
+        "problem is the cut tendon",
+        "problem is the tendon",
+        "cut tendon is the problem",
+        "the tendon is the missing link",
+        "missing link is the tendon",
+        "tendon is what is cut",
+        "no connection between muscle and bone",
+        "no link between muscle and bone",
+        "muscle is not connected to the bone",
+        "break in the connection",
+        "link is missing",
+        "link is broken",
+        "connection is broken",
+        "connection is missing"
       ]
     }
   ],
@@ -79,8 +126,8 @@
     }
   ],
   "thresholds": {
-    "high": 0.6,
-    "low": 0.4,
+    "high": 0.94,
+    "low": 0.45,
     "blank": 0.78
   },
   "authoring": {

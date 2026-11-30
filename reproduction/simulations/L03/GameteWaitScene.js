@@ -26,7 +26,7 @@ export class GameteWaitScene extends SvgScene {
     const W = st.W, H = st.H, P = st.portrait, step = this.stepIndex, y = H * 0.54, r = P ? 76 : 112, ex = W * 0.68, k = P ? 0.92 : 1.3;
     let s = microField(W, H, { tone: 'warm', seed: 4 });
     if (step < 2) {
-      s += egg(ex, y, r) + sperm(W * (P ? 0.32 : 0.28), y, k, { wave: step ? 4 : 0 });
+      s += `<g data-narr="egg">${egg(ex, y, r)}</g><g data-narr="sperm">${sperm(W * (P ? 0.32 : 0.28), y, k, { wave: step ? 4 : 0 })}</g>`;
       s += label(ex, y + 8, '23', { size: P ? 22 : 28, display: true }) + label(W * (P ? 0.32 : 0.28) + 6, y - 28 * k, '23', { size: P ? 20 : 26, display: true });
       s += label(W * 0.26, y + 48 * k, 'Sperm', { size: 17, display: true }) + (step ? label(W * 0.26, y + 48 * k + 22, 'Alone: no new person', { size: 14 }) : '') + label(ex, y + r + 28 > H - 8 ? H - 12 : y + r + 28, 'Egg', { size: 17, display: true });
       s += (step ? label(ex, 58, 'Alone: no new person', { size: 14 }) : '') + label(W / 2, 32, step ? 'Neither grows alone' : 'Two different cells', { size: P ? 20 : 24, display: true }) + (step ? '' : label(W / 2, 56, 'Not to scale', { size: P ? 14 : 16 }));

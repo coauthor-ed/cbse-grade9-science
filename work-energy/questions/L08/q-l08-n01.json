@@ -1,60 +1,100 @@
 {
-  "id": "q-l08-n01",
-  "type": "mcq-single@2",
-  "difficulty": "medium",
-  "bloomLevel": "apply",
-  "stem": {
-    "en": "A child sits on one side of a seesaw with sliding seats. An adult who weighs twice as much as the child sits on the other side. The seesaw is balanced. Where is the adult sitting?"
+ "id": "q-l08-n01",
+ "type": "mcq-single@2",
+ "difficulty": "medium",
+ "bloomLevel": "apply",
+ "stem": {
+  "en": "A child sits on one side of a seesaw with sliding seats. An adult who weighs three times as much as the child sits on the other side. The seesaw is balanced. Where is the adult sitting?"
+ },
+ "options": [
+  {
+   "id": "a",
+   "text": {
+    "en": "At three times the child's distance from the fulcrum."
+   },
+   "isCorrect": false,
+   "misconception": "heavier-sits-further",
+   "probe": {
+    "en": "Suppose the child sits 2 m from the fulcrum. Work out weight $\\times$ distance for the child, then for the adult at the seat you picked. Are they equal?"
+   },
+   "feedback": {
+    "en": "Three times the weight at three times the distance gives $3W \\times 3d = 9Wd$, nine times the child's $W \\times d$. The adult's side would drop."
+   }
   },
-  "options": [
-    {
-      "id": "a",
-      "text": {
-        "en": "At twice the child's distance from the fulcrum."
-      },
-      "isCorrect": false
-    },
-    {
-      "id": "b",
-      "text": {
-        "en": "At the same distance from the fulcrum as the child."
-      },
-      "isCorrect": false
-    },
-    {
-      "id": "c",
-      "text": {
-        "en": "At half the child's distance from the fulcrum."
-      },
-      "isCorrect": true
-    },
-    {
-      "id": "d",
-      "text": {
-        "en": "At a quarter of the child's distance from the fulcrum."
-      },
-      "isCorrect": false
-    }
-  ],
-  "correctOptionId": "c",
-  "explanation": {
-    "en": "For balance, weight x distance is the same on both sides. The adult's weight is twice the child's, so the adult's distance must be half the child's: 2W x d/2 = W x d."
+  {
+   "id": "b",
+   "text": {
+    "en": "At the same distance from the fulcrum as the child."
+   },
+   "isCorrect": false,
+   "feedback": {
+    "en": "At equal distances the heavier side wins: $3W \\times d$ is more than $W \\times d$, so the adult's side would drop."
+   }
   },
-  "hints": [
-    {
-      "en": "Weight x distance must be equal on both sides."
-    },
-    {
-      "en": "If the weight doubles, what must happen to the distance?"
-    }
-  ],
-  "tags": [
-    "lever",
-    "seesaw"
-  ],
-  "authoring": {
-    "status": "human-approved",
-    "flags": [],
-    "reviewedAt": "2026-11-03T12:26:50.051Z"
+  {
+   "id": "c",
+   "text": {
+    "en": "At a third of the child's distance from the fulcrum."
+   },
+   "isCorrect": true
+  },
+  {
+   "id": "d",
+   "text": {
+    "en": "At half the child's distance from the fulcrum."
+   },
+   "isCorrect": false,
+   "feedback": {
+    "en": "At half the distance the adult gives $3W \\times \\tfrac{d}{2} = 1.5\\,Wd$, more than the child's $W \\times d$. The adult's side would drop."
+   }
   }
+ ],
+ "correctOptionId": "c",
+ "explanation": {
+  "en": "For balance, weight $\\times$ distance is the same on both sides. The adult's weight is three times the child's, so the adult's distance must be a third of the child's: $3W \\times \\tfrac{d}{3} = W \\times d$."
+ },
+ "hints": [
+  {
+   "en": "Weight $\\times$ distance must be equal on both sides."
+  },
+  {
+   "en": "If the weight is three times as large, what must happen to the distance?"
+  }
+ ],
+ "tags": [
+  "lever",
+  "seesaw"
+ ],
+ "authoring": {
+  "status": "human-approved",
+  "flags": [],
+  "reviewedAt": "2026-11-03T12:26:50.051Z"
+ },
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "The heavier person must sit further out to lift the lighter one."
+   },
+   "feedback": {
+    "en": "Further out makes the heavier side's weight $\\times$ distance larger still, so that side drops."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "Three times the weight needs half the distance."
+   },
+   "feedback": {
+    "en": "Check: $3W \\times \\tfrac{d}{2} = 1.5\\,Wd$, more than $W \\times d$. Three times the weight needs a third of the distance."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "$3W \\times \\tfrac{d}{3} = W \\times d$, so weight $\\times$ distance match."
+   }
+  }
+ ],
+ "correctReasonId": "r3"
 }

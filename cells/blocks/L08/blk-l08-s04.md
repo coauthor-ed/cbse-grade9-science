@@ -13,6 +13,6 @@ In 1665, **Robert Hooke** looked at a thin slice of cork through a microscope of
 <!-- STEP -->
 ## Boxes called cells
 
-Hooke saw small box-like compartments, and he named them "cells". The word means small rooms, like those of monks.
+Hooke saw small <!-- CUE:focus.boxes -->box-like compartments, and he named them "cells". The word means small rooms, like those of monks.
 
 Cork is dead tissue, so these boxes were empty: he was seeing only the walls. Living cells would not be seen properly for some years.

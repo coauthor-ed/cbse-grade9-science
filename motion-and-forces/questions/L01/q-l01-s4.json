@@ -9,47 +9,54 @@
   "difficulty": "medium",
   "bloomLevel": "evaluate",
   "stem": {
-    "en": "A driver sits in a car that moves along a straight road. Which statement is correct?"
+    "en": "Two buses, A and B, move side by side along a straight road at the same speed. Asha sits in bus A and looks across at bus B. With respect to Asha, which statement about bus B is correct?"
   },
   "options": [
     {
       "id": "a",
       "text": {
-        "en": "The driver is at rest with respect to the road."
+        "en": "It is in motion, at the speed it moves along the road."
       },
       "isCorrect": false,
       "feedback": {
-        "en": "The driver's position from a point on the road changes with time, so the driver is in motion with respect to the road."
+        "en": "Measured from the road, bus B is in motion. Measured from Asha, its distance stays the same as the two buses move together, so with respect to her it is at rest."
+      },
+      "misconception": "rest-is-absolute",
+      "whatIf": {
+        "text": {
+          "en": "Suppose bus B were in motion with respect to Asha. Then its distance from her would keep changing, and it would pull ahead of her window or drop behind it. What does Asha actually see as the two buses move side by side?"
+        }
       }
     },
     {
       "id": "b",
       "text": {
-        "en": "The driver is in motion with respect to the car."
+        "en": "Bus B is at rest, though it moves along the road."
       },
-      "isCorrect": false,
+      "isCorrect": true,
       "feedback": {
-        "en": "The driver's position from the car seat does not change, so the driver is at rest with respect to the car."
+        "en": "Right. Here Asha is the reference point."
       }
     },
     {
       "id": "c",
       "text": {
-        "en": "The driver is at rest with respect to the car and in motion with respect to the road."
+        "en": "A moving bus is in motion, whatever point we measure from."
       },
-      "isCorrect": true,
+      "isCorrect": false,
       "feedback": {
-        "en": "Right. Rest and motion depend on the reference point we choose."
-      }
+        "en": "Measured from Asha, bus B's distance does not change with time, so with respect to her it is at rest. A body is at rest or in motion only with respect to a reference point."
+      },
+      "misconception": "rest-is-absolute"
     }
   ],
-  "correctOptionId": "c",
+  "correctOptionId": "b",
   "explanation": {
-    "en": "With the car as the reference point, the driver's position does not change: the driver is at rest. With the road as the reference point, the position changes: the driver is in motion."
+    "en": "With Asha as the reference point, bus B's position does not change: it is at rest. With the road as the reference point, its position changes: it is in motion."
   },
   "hints": [
     {
-      "en": "Does the driver's position change from the car? From the road?"
+      "en": "As the two buses move side by side, does bus B's distance from Asha change?"
     }
   ],
   "tags": [
@@ -59,9 +66,40 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Bus B covers many metres of road every second, so it is moving."
+      },
+      "feedback": {
+        "en": "That is its motion measured from the road. Measured from Asha, the same window of bus B stays right across from her."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Only a body that is itself still can be a reference point, and Asha is moving."
+      },
+      "feedback": {
+        "en": "Any body can be a reference point, moving or still. We only measure positions from it."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Bus B's distance from Asha stays the same, while its distance from a tree by the road keeps changing."
+      },
+      "feedback": {
+        "en": "Yes. At rest or in motion always depends on the reference point we measure from."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

@@ -40,9 +40,10 @@ export class BlightRowScene extends SvgScene {
   }
   destroy() { this.ctl?.destroy(); super.destroy(); }
 
-  row(W, y, q, n, spec) {
+  row(W, y, q, n, spec, narr = '') {
     let s = '';
-    for (let i = 0; i < n; i++) { const o = spec(i); s += svgRosePlant(W * (i + 0.5) / n, y, q, { blooms: o.sick ? 0 : 2, seed: 2, ...o }); }
+    const one = (i) => { const o = spec(i); return `<g${narr ? ` data-narr="${narr}"` : ''}>${svgRosePlant(W * (i + 0.5) / n, y, q, { blooms: o.sick ? 0 : 2, seed: 2, ...o })}</g>`; };
+    for (let i = 0; i < n; i++) s += one(i);
     return s;
   }
   paint(st) {
@@ -50,7 +51,7 @@ export class BlightRowScene extends SvgScene {
     if (step === 2) {
       const my = Math.round(H * 0.5), q = P ? 0.5 : 0.76, m = Math.min(n, 5);
       let s = sky(W, my, { warm: 0.4 }) + hills(W, my * 0.5) + field(W, H, my * 0.5, { vanish: W * 0.5 });
-      s += this.row(W, my - 10, q, m, () => ({ tint: 'red', sick: 0.92 })) + this.row(W, H - 18, q, m, (i) => ({ tint: SEED[i][0], sick: SEED[i][1] ? 0.92 : 0, seed: 2 + i }));
+      s += this.row(W, my - 10, q, m, () => ({ tint: 'red', sick: 0.92 }), 'copy') + this.row(W, H - 18, q, m, (i) => ({ tint: SEED[i][0], sick: SEED[i][1] ? 0.92 : 0, seed: 2 + i }), 'seed');
       s += label(W * 0.26, 26, 'Copies of one bush', { size: P ? 15 : 18, display: true }) + label(W * 0.26, my + 26, 'Grown from seed', { size: P ? 15 : 18, display: true });
       return { svg: frame(st, 'bl', s) };
     }
@@ -58,7 +59,7 @@ export class BlightRowScene extends SvgScene {
     let s = sky(W, H * 0.46, { warm: 0.5, sun: [W * 0.8, 30] }) + hills(W, H * 0.44) + field(W, H, H * 0.44, { vanish: W * 0.5 });
     s += this.row(W, H * 0.52, q * 0.4, n + 2, () => ({ tint: 'red' }));
     const sick = step === 3 ? 0 : this._sick;
-    s += this.row(W, gy + 4, q, n, (i) => ({ tint: 'red', sick: i < sick ? 0.92 : 0 }));
+    s += this.row(W, gy + 4, q, n, (i) => ({ tint: 'red', sick: i < sick ? 0.92 : 0 }), step === 1 || step === 3 ? 'plant' : '');
     const t = step === 3 ? 'One good variety, in large numbers' : `${sick} of ${n} plants sick`;
     s += label(W / 2, 34, t, { size: P ? 19 : 24, display: true });
     return { svg: frame(st, 'bl', s) };

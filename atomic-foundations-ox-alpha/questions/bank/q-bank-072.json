@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-072",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-conduction",
+  "bloomLevel": "apply",
+  "stem": { "en": "Dry salt crystals sit between two electrodes, and the bulb stays dark. You may not add water. What will make the bulb glow?" },
+  "options": [
+    { "id": "a", "text": { "en": "Grind the crystals to a powder" }, "feedback": { "en": "A powder is still a solid. Its ions are still held in place, so the bulb stays dark." } },
+    { "id": "b", "text": { "en": "Heat the salt until it melts" } },
+    { "id": "c", "text": { "en": "Press the crystals closer" }, "feedback": { "en": "Packing the ions closer does not free them. They still cannot move, so no charge travels." } },
+    { "id": "d", "text": { "en": "Use a bigger heap of crystals" }, "feedback": { "en": "More solid salt means more ions, but every one is still held in place. The bulb stays dark." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "Solid salt already has Na\u207a and Cl\u207b ions, but they are held in place. A current needs charges that can move. Melting breaks up the crystal, so the ions are free to move. Molten salt lights the bulb with no water at all." },
+  "hints": [
+    { "en": "The ions are already there. What would let them move?" }
+  ],
+  "tags": ["conductivity", "molten", "ionic-compounds"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

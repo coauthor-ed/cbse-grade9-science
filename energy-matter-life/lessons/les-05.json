@@ -1,0 +1,81 @@
+{
+  "id": "les-05",
+  "lessonId": "les-05",
+  "type": "lesson",
+  "title": {
+    "en": "What does the atmosphere do for us?"
+  },
+  "chapterId": "iesc1-ch13",
+  "blocks": [
+    {
+      "blockRef": "blocks/L05/blk-l05-s01.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s02.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s02b.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s03.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s03.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s04.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s05.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s05.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s06.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s06.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-a01.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s07.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s07.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "ozone-reflects-sunlight": "detours/L05-d-ozone-absorbs.json",
+          "default": null
+        },
+        "unless": "retired",
+        "rejoin": "next"
+      }
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s09.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s09.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s09b.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s10.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s11.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "review-bar",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:02.298Z"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "q-bank-080",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "covalent-bonds",
+  "bloomLevel": "apply",
+  "stem": { "en": "A water molecule has one oxygen atom joined to two hydrogen atoms. How many shared pairs are in one molecule?" },
+  "expectedValue": 2,
+  "tolerance": 0,
+  "unit": "pairs",
+  "wrongValues": [
+    { "value": 1, "feedback": { "en": "One pair gives oxygen only 1 more electron, but it needs 2. Each hydrogen atom shares its own pair with oxygen." } },
+    { "value": 3, "feedback": { "en": "3 is the number of atoms. Count the bonds instead: one pair joins each hydrogen atom to the oxygen atom." } },
+    { "value": 4, "feedback": { "en": "4 is the number of shared electrons. Each pair holds 2 electrons, so 4 electrons make 2 pairs." } }
+  ],
+  "explanation": { "en": "Oxygen needs 2 more electrons, and each hydrogen atom needs 1. One pair cannot satisfy both. So each hydrogen atom shares one pair with the oxygen atom. One molecule has 2 shared pairs, with 4 electrons in them." },
+  "hints": [
+    { "en": "How many bonds join the hydrogen atoms to the oxygen atom? Each bond is one shared pair." }
+  ],
+  "tags": ["covalent-bond", "water", "shared-pair"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-022",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "longitudinal-waves",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A student strikes a drum. Put these events in order, from first to last."
+  },
+  "items": [
+    {
+      "id": "step-strike",
+      "text": {
+        "en": "The stick hits the drum skin."
+      }
+    },
+    {
+      "id": "step-forward",
+      "text": {
+        "en": "The skin moves forward and makes a compression in the air."
+      }
+    },
+    {
+      "id": "step-back",
+      "text": {
+        "en": "The skin moves back and makes a rarefaction next to it."
+      }
+    },
+    {
+      "id": "step-reach",
+      "text": {
+        "en": "Compressions and rarefactions reach the listener."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-strike",
+    "step-forward",
+    "step-back",
+    "step-reach"
+  ],
+  "explanation": {
+    "en": "The stick sets the skin vibrating. Moving forward, the skin crowds the air into a compression. Moving back, it leaves a rarefaction. Repeated vibrations send compressions and rarefactions through the air to the listener."
+  },
+  "hints": [
+    {
+      "en": "Follow one vibration of the skin: forward, then back."
+    }
+  ],
+  "tags": [
+    "wave-generation",
+    "propagation-mechanism",
+    "chronological-sequence"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: sequence was ambiguous (compression passing on vs skin moving back); steps rewritten"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

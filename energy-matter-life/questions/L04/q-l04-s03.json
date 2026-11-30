@@ -1,0 +1,100 @@
+{
+  "id": "q-l04-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "In June, a town at 65° north has about 22 hours of daylight each day, yet it stays much cooler than Chennai. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The town is much further from the Sun in June"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The difference in distance is far too small to matter."
+      },
+      "misconception": "seasons-from-distance"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Cold air over the town blocks most of the sunlight"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Cold air does not block sunlight. The Sun shines for most of the day there."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "In June the axis leans the north away from the Sun"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "In June the north leans towards the Sun, which is why the day is so long."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Its low Sun spreads the rays over more ground"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. A long day cannot make up for rays that are spread thin all day."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Long days bring many hours of sunlight, but at 65° north the Sun stays low in the sky. Its rays spread over more ground, so each square metre gets much less. Chennai has a high Sun in June."
+  },
+  "hints": [
+    {
+      "en": "Length of day is one thing. How high does the Sun climb there?"
+    }
+  ],
+  "tags": [
+    "latitude",
+    "tilt",
+    "length-of-the-day",
+    "seasons"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:50.185Z",
+    "reviewedBy": "review-bar"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "At 65 degrees north the Sun stays low all day, so its rays spread over more ground and each square metre gets little."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "In June the Earth is much further from the Sun, so the town gets weak sunlight."
+      },
+      "feedback": {
+        "en": "The distance changes very little through the year. The Earth is nearest the Sun in early January, in the middle of Delhi's winter."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Many hours of daylight always make a place warm, so the town should be warmer."
+      },
+      "feedback": {
+        "en": "Hours of daylight matter, but a low Sun spreads its rays over more ground. A long day cannot make up for that."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

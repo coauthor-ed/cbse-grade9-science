@@ -1,0 +1,316 @@
+{
+  "version": "2026-11-27",
+  "note": "P-134/P-137 (ai-draft). L03 ids, local to this bundle until they move into docs/misconceptions-science.json.",
+  "ids": [
+    {
+      "id": "ke-linear-in-speed",
+      "topic": "motion",
+      "en": "Twice the speed gives twice the kinetic energy",
+      "example": "A car at twice the speed stops in twice the distance",
+      "card": {
+        "title": "Straight-line energy",
+        "killedBy": "With the same brakes, a car at twice the speed needs four times the distance to stop, so it carries four times the energy."
+      }
+    },
+    {
+      "id": "ke-mass-squared",
+      "topic": "motion",
+      "en": "Mass is squared in kinetic energy, just like speed",
+      "example": "Twice the mass gives four times the energy",
+      "card": {
+        "title": "Squared mass",
+        "killedBy": "Two identical cars side by side at the same speed carry exactly twice the energy of one car: mass adds up, it is not squared."
+      }
+    },
+    {
+      "id": "ke-used-up-by-moving",
+      "topic": "motion",
+      "en": "A body moving at a steady speed uses up its kinetic energy as it goes",
+      "example": "A car at a steady speed has less energy further down the road",
+      "card": {
+        "title": "Used-up motion",
+        "killedBy": "A car at a steady 60 km/h has the same kinetic energy at the tree and at the pump: K depends only on mass and speed, and it changes only when a net force does work."
+      }
+    },
+    {
+      "id": "ke-speed-only",
+      "topic": "motion",
+      "en": "Kinetic energy depends only on speed, so bodies at the same speed have the same kinetic energy",
+      "example": "A 1 kg ball and a 3 kg ball at the same speed have the same kinetic energy",
+      "card": {
+        "title": "Speed only",
+        "killedBy": "Stop a bicycle and a loaded truck, both at 10 m/s, with the same brakes: the truck needs a much longer distance, because it carries far more energy. Kinetic energy is half the mass times the speed squared, so it grows with the mass too."
+      }
+    },
+    {
+      "id": "ke-can-be-negative",
+      "topic": "motion",
+      "en": "Negative work can make kinetic energy negative",
+      "example": "Braking does negative work, so the car's kinetic energy becomes negative",
+      "card": {
+        "title": "Negative energy of motion",
+        "killedBy": "Kinetic energy is half the mass times the speed squared. The mass is positive and a square is never negative, so kinetic energy is never less than zero. Braking takes energy away only until the car stops, with zero kinetic energy."
+      }
+    },
+    {
+      "id": "deceleration-is-speed-lost",
+      "topic": "motion",
+      "en": "The deceleration (force divided by mass) is the whole speed lost, not the speed lost in each second",
+      "example": "A 3000 N force on a 1000 kg car takes 3 m/s off its speed over the wet stretch",
+      "card": {
+        "title": "Speed lost each second",
+        "killedBy": "Force divided by mass is in metres per second squared: the car loses that much speed in every second. The speed lost over a stretch depends on how long the car spends there, so with no time given use work and energy, force times distance."
+      }
+    },
+    {
+      "id": "one-force-whole-path",
+      "topic": "motion",
+      "en": "One force can be used for a whole path, even where the force changes along it",
+      "example": "Divide all of the car's energy by the dry braking force, although the first part of the road is wet",
+      "card": {
+        "title": "One force for the whole road",
+        "killedBy": "Work is force times distance on each stretch. A wet stretch at 3000 N and a dry stretch at 4000 N take different energy per metre, so add the work of each stretch in turn."
+      }
+    },
+    {
+      "id": "speed-falls-evenly-with-distance",
+      "topic": "motion",
+      "en": "Under a steady braking force the speed falls evenly with distance",
+      "example": "Halfway through the stop, the car is taken to be at half its speed",
+      "card": {
+        "title": "Speed and distance under braking",
+        "killedBy": "A steady force takes the same energy off in every metre, so the kinetic energy falls evenly with distance, not the speed. Speed goes as the square root of the kinetic energy: with a quarter of the energy left, the car still has half its speed."
+      }
+    },
+    {
+      "id": "work-without-motion",
+      "topic": "motion",
+      "en": "A force does work whenever it acts, even if nothing moves",
+      "example": "Holding a heavy barbell still above the head does work on it",
+      "card": {
+        "title": "Work without moving",
+        "killedBy": "A steel stand can hold the same barbell still for a whole day with no food or fuel. Work is force times displacement, and a still barbell has zero displacement, so no work is done on it, however hard or long the push."
+      }
+    },
+    {
+      "id": "carrying-level-does-work",
+      "topic": "motion",
+      "en": "Carrying a load across level ground does work against its weight",
+      "example": "A porter carrying a bag along a level platform does work on the bag with his upward push",
+      "card": {
+        "title": "Carrying on the level",
+        "killedBy": "The hands push the load up, but on level ground the load moves only sideways. It has no displacement along the upward force, so that force does no work on it."
+      }
+    },
+    {
+      "id": "work-always-positive",
+      "topic": "motion",
+      "en": "Work is always positive, even when the force acts against the motion",
+      "example": "The goalkeeper's hands do positive work on the ball they stop",
+      "card": {
+        "title": "Always positive work",
+        "killedBy": "When a force points against the motion, the work is negative. Friction on a sliding coin points back while the coin moves forward, so friction does negative work on it."
+      }
+    },
+    {
+      "id": "mass-used-as-force",
+      "topic": "motion",
+      "en": "The mass in kg can be used as the force in N, so work = mass x distance",
+      "example": "Lifting a 3 kg box by 2 m is taken as 3 x 2 = 6 J",
+      "card": {
+        "title": "Mass as force",
+        "killedBy": "Mass is in kg and force is in N. To lift a 3 kg box slowly you push with its weight, mg = 3 x 10 = 30 N, so lifting it 2 m takes 30 x 2 = 60 J, not 6 J."
+      }
+    },
+    {
+      "id": "faster-does-more-work",
+      "topic": "energy",
+      "en": "Doing a job faster means doing more work",
+      "example": "Running up the stairs is taken to do more work on the bag than walking up",
+      "card": {
+        "title": "Faster work",
+        "killedBy": "A bag carried up 3 m holds $mgh = 240$ J at the top whether the climb took 10 s or 50 s: the time is not in $mgh$, so speed changes the power, not the work."
+      }
+    },
+    {
+      "id": "longer-means-more-work",
+      "topic": "energy",
+      "en": "Taking longer over a job means doing more work",
+      "example": "A slow lift is taken to do more work than a quick one on the same load",
+      "card": {
+        "title": "Longer work",
+        "killedBy": "The same load lifted to the same height gains the same $mgh$ however long it takes: the extra time lowers the power, it adds no work."
+      }
+    },
+    {
+      "id": "power-same-as-work",
+      "topic": "energy",
+      "en": "Equal work means equal power, whatever the time taken",
+      "example": "Two people who lift the same bag up the same stairs are taken to have the same power",
+      "card": {
+        "title": "Power is just work",
+        "killedBy": "Power is work per second: 240 J in 10 s is 24 W, the same 240 J in 50 s is only 4.8 W."
+      }
+    },
+    {
+      "id": "kmh-used-as-ms",
+      "topic": "motion",
+      "en": "A speed in km/h can go into a formula as if it were m/s",
+      "example": "36 km/h is put into $\\tfrac12 mv^2$ as 36",
+      "card": {
+        "title": "Raw km/h",
+        "killedBy": "Joules are built from kg, m and s: 36 km/h is 10 m/s, and using 36 in $v^2$ makes the energy about 13 times too big."
+      }
+    },
+    {
+      "id": "ke-no-half",
+      "topic": "motion",
+      "en": "Kinetic energy is m v squared, with no half",
+      "example": "A 100 kg scooter at 10 m/s is given $100\\times10^2 = 10\\,000$ J",
+      "card": {
+        "title": "Missing half",
+        "killedBy": "The work a force does to bring a body from rest to $v$ is $\\tfrac12 mv^2$; without the half every answer is twice too big."
+      }
+    },
+    {
+      "id": "machine-makes-energy",
+      "topic": "energy",
+      "en": "A clever machine or a substance can give out more energy than went into it",
+      "example": "A crowbar is said to give out more work at the rock than the hand puts in",
+      "card": {
+        "title": "Energy from nowhere",
+        "killedBy": "A crowbar gives a larger force at the rock, but the rock rises a shorter distance than the hand moves down. Push 100 N through 0.5 m and you put in 50 J; a 500 N rock rises only 0.1 m, so it also gets 50 J. Ignoring friction, work out equals work in."
+      }
+    },
+    {
+      "id": "machine-saves-work",
+      "topic": "energy",
+      "en": "A machine that needs less force also needs less work",
+      "example": "A lever or a ramp is taken to make the job need less work, not only less force",
+      "card": {
+        "title": "Less force, less work",
+        "killedBy": "A machine trades force for distance. The effort is smaller, but it moves further, so effort x effort distance equals load x load distance. Ignoring friction the work is the same as lifting straight up."
+      }
+    },
+    {
+      "id": "heavier-sits-further",
+      "topic": "motion",
+      "en": "To balance, the heavier load must sit further from the pivot",
+      "example": "An adult twice the child's weight is placed at twice the child's distance on a seesaw",
+      "card": {
+        "title": "Heavier further out",
+        "killedBy": "Balance needs weight x distance equal on both sides. Twice the weight at twice the distance gives four times the turning effect, so that side drops. Twice the weight must sit at half the distance."
+      }
+    },
+    {
+      "id": "ma-ratio-inverted",
+      "topic": "motion",
+      "en": "Mechanical advantage is the short length over the long one",
+      "example": "A lever with arms 0.9 m and 0.3 m is given MA = 0.3 / 0.9, about 0.33",
+      "card": {
+        "title": "Ratio upside down",
+        "killedBy": "MA = load / effort = effort arm / load arm. A lever that helps you has a long effort arm, so its MA is more than 1: arms 0.9 m and 0.3 m give MA = 3, not about 0.33."
+      }
+    },
+    {
+      "id": "lever-arm-whole-length",
+      "topic": "motion",
+      "en": "A lever's effort arm is the whole length of the bar",
+      "example": "A 1.2 m crowbar with its fulcrum 0.3 m from the rock is given an effort arm of 1.2 m",
+      "card": {
+        "title": "Whole bar as arm",
+        "killedBy": "An arm is measured from the fulcrum, not from the end of the bar. With the fulcrum 0.3 m from the rock end of a 1.2 m bar, the effort arm is 1.2 - 0.3 = 0.9 m."
+      }
+    },
+    {
+      "id": "ramp-more-work",
+      "topic": "energy",
+      "en": "Pushing up a longer ramp needs more work than lifting straight up",
+      "example": "A box pushed 3 m up a ramp to a 1 m platform is said to need three times the work of lifting it 1 m",
+      "card": {
+        "title": "Longer path, more work",
+        "killedBy": "On a smooth ramp the push is smaller by the same factor that the path is longer. A 300 N box up a 3 m ramp to 1 m needs a 100 N push: 100 x 3 = 300 J, the same as 300 x 1 for a straight lift."
+      }
+    },
+    {
+      "id": "work-always-stored",
+      "topic": "energy",
+      "en": "Work done on a body is always stored in it as potential energy",
+      "example": "A box dragged 5 m across a rough floor is said to hold the work as stored energy",
+      "card": {
+        "title": "All work is stored",
+        "killedBy": "Let go of a dragged box: nothing pushes it back. Work against friction goes into heat and sound. Only a change of height or shape stores energy: lifting a 20 kg box by 1.5 m stores 20 x 10 x 1.5 = 300 J, and it falls back when let go."
+      }
+    },
+    {
+      "id": "pe-depends-on-path",
+      "topic": "energy",
+      "en": "The potential energy gained depends on the path taken, not only the height",
+      "example": "A student who climbs the stairs is said to gain more potential energy than one who takes the lift to the same roof",
+      "card": {
+        "title": "Longer way up, more energy",
+        "killedBy": "U = mgh has the mass, g and the height in it, and nothing for the path. A 60 kg student 20 m up gains 60 x 10 x 20 = 12 000 J by lift or by stairs."
+      }
+    },
+    {
+      "id": "mechanical-energy-always-conserved",
+      "topic": "motion",
+      "en": "Kinetic plus potential energy stays the same even when friction acts",
+      "example": "Same speed after a rough patch",
+      "card": {
+        "title": "Never-lost motion",
+        "killedBy": "A trolley on a rough patch slows down while the floor warms; the lost motion shows up as heat."
+      }
+    },
+    {
+      "id": "kinematics-on-curved-path",
+      "topic": "motion",
+      "en": "A body sliding down a curved track moves like a freely falling one, so kinematics formulas apply along it",
+      "example": "v^2 = 2 g h used for a trolley on a bent slide",
+      "card": {
+        "title": "Free-fall slide",
+        "killedBy": "On a curve the track pushes the body sideways all the way down; only the energy account skips the path."
+      }
+    },
+    {
+      "id": "force-same-as-energy",
+      "topic": "motion",
+      "en": "A force and an energy are the same kind of quantity, so one can replace the other",
+      "example": "Height found as energy divided by the friction force",
+      "card": {
+        "title": "Force-energy swap",
+        "killedBy": "Force x distance is energy; a newton and a joule never stand in for each other."
+      }
+    },
+    {
+      "id": "energy-made-on-impact",
+      "topic": "energy",
+      "en": "A moving body makes new energy when it strikes something",
+      "example": "A cricket ball creates the energy that knocks the stumps over at the moment it hits them",
+      "card": {
+        "title": "Energy made on impact",
+        "killedBy": "Throw the same ball gently and it barely shakes the stumps; throw it hard and they fly. The hit can only pass on the energy that the work of the throw gave the ball. A collision moves energy from one body to another; it never makes more."
+      }
+    },
+    {
+      "id": "perpetual-fails-by-wear",
+      "topic": "energy",
+      "en": "A machine that runs for ever fails only because it is badly made or wears out",
+      "example": "A wheel meant to turn for ever is said to need only better bearings or stronger parts",
+      "card": {
+        "title": "Better parts, for ever?",
+        "killedBy": "Even a brand-new machine with oiled bearings rubs and pushes air at every turn, and each turn changes a little mechanical energy into heat and sound. Friction can shrink but never reach zero, and nothing puts the energy back, so every real machine slows and stops."
+      }
+    },
+    {
+      "id": "energy-used-up",
+      "topic": "energy",
+      "en": "Energy gets used up and vanishes when a thing slows or stops",
+      "example": "a marble run down to rest",
+      "card": {
+        "title": "Energy runs out",
+        "killedBy": "With rubbing on, the missing climb shows up as warmth in the track; climb, speed and warmth always add up to exactly the fall."
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "q-bank-028",
+  "type": "numeric-value@1",
+  "chapterId": "iesc1-ch13",
+  "topicId": "latitude-earth-shape",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A 1 kW beam of sunlight spreads over $5\\ \\text{m}^2$ of ground near a pole for 1 hour. Find the energy on each $\\text{m}^2$, in kJ."
+  },
+  "expectedValue": 720,
+  "tolerance": 0.5,
+  "unit": "kJ",
+  "wrongValues": [
+    {
+      "value": 3600,
+      "feedback": {
+        "en": "That is the energy of the whole beam. Divide it by the $5\\ \\text{m}^2$ it is spread over."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "1 kW is 1000 J every second. In 1 hour (3600 s) the beam gives $1000 \\times 3600 = 3\\,600\\,000$ J, which is 3600 kJ. Spread over $5\\ \\text{m}^2$, each $\\text{m}^2$ gets $3600 \\div 5 = 720$ kJ."
+  },
+  "hints": [
+    {
+      "en": "First find the energy of the whole beam in 1 hour. Then share it over the area."
+    }
+  ],
+  "tags": [
+    "latitude",
+    "energy-per-area"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

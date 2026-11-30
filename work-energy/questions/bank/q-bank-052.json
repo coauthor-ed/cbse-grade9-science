@@ -1,0 +1,84 @@
+{
+  "id": "q-bank-052",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "simple-machines-pulleys-inclines",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "At a building site in Pune, a pulley system has a mechanical advantage of $2$. A worker of mass $60\\ \\mathrm{kg}$ hangs his whole weight on the rope. Hanging, he can pull down with at most his own weight. Take $g = 10\\ \\mathrm{m/s^2}$. What is the heaviest load he can raise, and can he raise a $150\\ \\mathrm{kg}$ crate?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$120\\ \\mathrm{kg}$; no, the crate stays on the ground"
+      },
+      "feedback": {
+        "en": "Right. His pull is at most $600\\ \\mathrm{N}$. With $\\text{MA} = 2$ the load can be $1200\\ \\mathrm{N}$, which is $120\\ \\mathrm{kg}$. The crate weighs $1500\\ \\mathrm{N}$, so it does not rise."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$60\\ \\mathrm{kg}$; no, the crate stays on the ground"
+      },
+      "feedback": {
+        "en": "That is true only for a fixed pulley, where $\\text{MA} = 1$. Here $\\text{MA} = 2$, so the load can be twice his pull: $1200\\ \\mathrm{N}$, or $120\\ \\mathrm{kg}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$30\\ \\mathrm{kg}$; no, the crate stays on the ground"
+      },
+      "feedback": {
+        "en": "You divided by the mechanical advantage. $\\text{MA} = \\text{load} / \\text{effort}$, so load $= \\text{MA} \\times \\text{effort} = 2 \\times 600\\ \\mathrm{N} = 1200\\ \\mathrm{N}$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$300\\ \\mathrm{kg}$; yes, the crate rises"
+      },
+      "feedback": {
+        "en": "You doubled the crate, not his pull. The load he can raise is $2 \\times 600\\ \\mathrm{N} = 1200\\ \\mathrm{N}$, or $120\\ \\mathrm{kg}$. The crate needs $750\\ \\mathrm{N}$ of effort, more than his $600\\ \\mathrm{N}$."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "His largest pull is his weight: $60 \\times 10 = 600\\ \\mathrm{N}$. Mechanical advantage is load divided by effort, so the largest load is $2 \\times 600 = 1200\\ \\mathrm{N}$, which is $120\\ \\mathrm{kg}$. The crate weighs $150 \\times 10 = 1500\\ \\mathrm{N}$. It needs an effort of $1500 / 2 = 750\\ \\mathrm{N}$. He can give only $600\\ \\mathrm{N}$, so the crate stays on the ground."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-052.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Find the worker's weight with $W = mg$. That is the largest pull he can give by hanging."
+    },
+    {
+      "en": "Mechanical advantage is load divided by effort. So the largest load is $\\text{MA} \\times$ his largest pull."
+    },
+    {
+      "en": "Change that load back to kilograms and compare it with $150\\ \\mathrm{kg}$."
+    }
+  ],
+  "tags": [
+    "simple-machines",
+    "pulley",
+    "movable-pulley",
+    "mechanical-advantage"
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

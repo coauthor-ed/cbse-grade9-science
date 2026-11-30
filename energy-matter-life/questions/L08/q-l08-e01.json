@@ -1,0 +1,169 @@
+{
+  "id": "q-l08-e01",
+  "type": "sequence-order@1",
+  "_comment": "wave 4 draft: the module's one teach-Quill chain (book Q9, carbon path of burnt coal). Quill's wrong belief: burnt-carbon-is-new. Mounts CarbonSlowCycleScene (role setup). Beats per brief: 0 slow cycle, 1 burning; check against the rebuilt scene (the stub lists beat 2 as a hold, not the ocean).",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A lump of coal is burnt in a stove. Put the path of its carbon in order, from the plants to the air, and leave out the two cards that do not belong."
+  },
+  "items": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Plants took CO2 from the air by photosynthesis, long ago."
+      }
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "The plants died and were buried, and over millions of years they became coal."
+      }
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "The coal is dug out and burnt in a stove."
+      }
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "The burning releases the carbon as CO2 into the air."
+      }
+    }
+  ],
+  "correctOrder": [
+    "c1",
+    "c2",
+    "c3",
+    "c4"
+  ],
+  "decoys": [
+    {
+      "id": "d1",
+      "text": {
+        "en": "Burning coal makes new carbon."
+      }
+    },
+    {
+      "id": "d2",
+      "text": {
+        "en": "The carbon in coal is destroyed when it burns and is gone for ever."
+      }
+    }
+  ],
+  "cardBeat": {
+    "c1": 0,
+    "c2": 0,
+    "c3": 1,
+    "c4": 1,
+    "d1": 1,
+    "d2": 1
+  },
+  "rateBefore": {
+    "en": "Before you build the path: how well could you explain where the carbon of burnt coal goes?"
+  },
+  "rateAfter": {
+    "en": "Now that you built the path: how well could you explain it to a friend?"
+  },
+  "simulation": {
+    "src": "simulations/L08/CarbonSlowCycleScene.js",
+    "role": "setup",
+    "position": "right"
+  },
+  "teach": {
+    "ask": {
+      "en": "Quill thinks a stove makes new carbon when it burns coal. Build the true path of the carbon to teach Quill, then test Quill."
+    },
+    "prompt": {
+      "en": "Pick the cards that belong, in order from first step to last."
+    },
+    "quiz": [
+      {
+        "id": "tq1",
+        "question": {
+          "en": "Where does the carbon come from when coal burns in a stove?"
+        },
+        "needs": [
+          "c1",
+          "c4"
+        ],
+        "inOrder": true,
+        "right": {
+          "en": "The carbon was taken from the air by plants long ago. Burning gives it back to the air as CO2."
+        },
+        "wrong": {
+          "en": "Coal is new carbon that the stove makes as it burns."
+        },
+        "missingNote": {
+          "en": "Show Quill where the carbon was first, and where it goes when the coal burns."
+        },
+        "orderNote": {
+          "en": "The plants must take the carbon from the air before the burning returns it."
+        }
+      },
+      {
+        "id": "tq2",
+        "question": {
+          "en": "How did the carbon get into the coal?"
+        },
+        "needs": [
+          "c1",
+          "c2"
+        ],
+        "inOrder": true,
+        "right": {
+          "en": "Plants took in CO2 from the air. They died and were buried, and over millions of years they became coal."
+        },
+        "wrong": {
+          "en": "The carbon was always in the rock. It has nothing to do with plants or the air."
+        },
+        "missingNote": {
+          "en": "Link the plants and the air to the coal."
+        },
+        "orderNote": {
+          "en": "The plants must take in the CO2 before they are buried."
+        }
+      },
+      {
+        "id": "tq3",
+        "question": {
+          "en": "When the coal is burnt, is its carbon gone for ever?"
+        },
+        "needs": [
+          "c3",
+          "c4"
+        ],
+        "inOrder": true,
+        "right": {
+          "en": "No. Burning releases the carbon as CO2 into the air, and it joins the fast cycle again."
+        },
+        "wrong": {
+          "en": "Yes. The carbon is destroyed when the coal burns, and it is gone."
+        },
+        "missingNote": {
+          "en": "Show Quill what the burning does to the carbon."
+        },
+        "orderNote": {
+          "en": "The coal must be burnt before the carbon is released as CO2."
+        }
+      }
+    ]
+  },
+  "explanation": {
+    "en": "Plants took CO2 from the air long ago. The dead plants were buried and became coal over millions of years. Burning the coal releases that same carbon as CO2 in a very short time, so it joins the fast cycle again. Burning makes no new carbon, and it does not destroy any."
+  },
+  "tags": [
+    "carbon-cycle",
+    "slow-cycle",
+    "fossil-fuels",
+    "burning"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

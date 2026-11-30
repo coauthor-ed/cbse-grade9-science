@@ -1,0 +1,117 @@
+{
+  "id": "q-bank-046",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "animal-tissues",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Which animal tissue does each job? Sort the jobs."
+  },
+  "categories": [
+    {
+      "id": "cat-epithelial",
+      "label": {
+        "en": "Epithelial tissue"
+      }
+    },
+    {
+      "id": "cat-connective",
+      "label": {
+        "en": "Connective tissue"
+      }
+    },
+    {
+      "id": "cat-muscular",
+      "label": {
+        "en": "Muscular tissue"
+      }
+    },
+    {
+      "id": "cat-nervous",
+      "label": {
+        "en": "Nervous tissue"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "Covers the outside of the body"
+      },
+      "correctCategoryId": "cat-epithelial"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "Keeps germs from entering the body"
+      },
+      "correctCategoryId": "cat-epithelial"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "Holds and supports other tissues"
+      },
+      "correctCategoryId": "cat-connective"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "Carries gases and nutrients to all parts"
+      },
+      "correctCategoryId": "cat-connective"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "Shortens to make a movement"
+      },
+      "correctCategoryId": "cat-muscular"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "Forms the muscle of the heart wall"
+      },
+      "correctCategoryId": "cat-muscular"
+    },
+    {
+      "id": "chip-7",
+      "text": {
+        "en": "Receives and passes on messages"
+      },
+      "correctCategoryId": "cat-nervous"
+    },
+    {
+      "id": "chip-8",
+      "text": {
+        "en": "Acts as the control centre of the body"
+      },
+      "correctCategoryId": "cat-nervous"
+    }
+  ],
+  "explanation": {
+    "en": "Epithelial tissue covers the body and keeps germs out. Connective tissue holds and supports other tissues and carries gases and nutrients. Muscular tissue shortens to make movement, and nervous tissue receives and passes on messages."
+  },
+  "hints": [
+    {
+      "en": "Match each job to what the tissue name suggests: cover, connect, move or send messages."
+    }
+  ],
+  "tags": [
+    "animal tissues"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer D 2026-11-19: source chapter lines 409-415 (epithelial), 453-462 (connective, blood carries), 546-564 (muscle), 571-592 (nervous)"
+    ],
+    "reviewedAt": "2026-11-19T13:44:23.493Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

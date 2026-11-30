@@ -1,0 +1,48 @@
+{
+  "id": "q-bank-037",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "pitch-loudness-and-hearing",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "A sound of larger amplitude always has a higher pitch."
+  },
+  "reason": {
+    "en": "A sound wave of larger amplitude carries more energy."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "The Assertion is false. Pitch depends on frequency, not amplitude."
+    },
+    "b": {
+      "en": "The Assertion is false. Pitch depends on frequency, not amplitude."
+    },
+    "c": {
+      "en": "Check again. The Assertion is false, and the Reason is true."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is false: pitch depends on frequency. A larger amplitude makes a sound louder, not higher. The Reason is true: a wave with a larger amplitude carries more energy, so it can travel a larger distance before it fades."
+  },
+  "hints": [
+    {
+      "en": "Consider how the energy carried by a wave depends on amplitude, and what happens to that energy as sound spreads over larger distances."
+    }
+  ],
+  "tags": [
+    "amplitude",
+    "loudness",
+    "energy",
+    "distance"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: key spread: Assertion now false (pitch vs amplitude), key d"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

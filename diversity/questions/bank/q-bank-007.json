@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-007",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "biodiversity-and-grouping",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Riya has photos of ten pond animals and wants to group them. Put her steps in order, from first to last."
+  },
+  "items": [
+    { "id": "step-choose", "text": { "en": "Choose one criterion, such as body covering." } },
+    { "id": "step-name", "text": { "en": "Write what each group holds under that criterion." } },
+    { "id": "step-sort", "text": { "en": "Place each animal in a group, using only what the photo shows." } },
+    { "id": "step-check", "text": { "en": "Check each placement against the rule of its group." } },
+    { "id": "step-redo", "text": { "en": "If a placement fails, change the rule or move the animal, and check again." } }
+  ],
+  "correctOrder": ["step-choose", "step-name", "step-sort", "step-check", "step-redo"],
+  "explanation": {
+    "en": "A grouping starts with a criterion, because the groups depend on it. Riya then says what each group holds, so the rule is clear. Next she places each animal using only the evidence in the photo. She checks every placement, and if one fails, she fixes the rule or the placement and checks again."
+  },
+  "hints": [
+    { "en": "What must you decide before you can put any animal in a group?" },
+    { "en": "Think about what makes a grouping clear to another person." }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": ["criterion", "grouping"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

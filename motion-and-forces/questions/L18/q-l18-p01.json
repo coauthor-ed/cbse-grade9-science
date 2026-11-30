@@ -1,0 +1,425 @@
+{
+  "id": "q-l18-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "TODO-science-movable-pulleys-g9",
+  "board": "CBSE",
+  "bloomLevel": "analyze",
+  "hero": {
+    "en": "box"
+  },
+  "title": {
+    "en": "Lifting a box with a movable pulley"
+  },
+  "stem": {
+    "en": "A box hangs from a light movable pulley. One end of the string is tied to the ceiling; the string runs down, under the pulley and up to your hand. You pull the free end up with a steady force, and the box starts at rest.\n\n- Mass of the box: {{p.M}} kg\n- Your steady pull on the free end: {{p.T}} N\n- Time of the pull: {{p.t}} s\n\nTake $g = {{p.g}}\\,\\text{N/kg}$."
+  },
+  "params": {
+    "M": 10,
+    "T": 55,
+    "t": 2,
+    "g": 9.8,
+    "u": 0
+  },
+  "simulation": {
+    "src": "simulations/L18/MovablePulleyProblemScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The pulley and the string are light, so their weight can be left out."
+      },
+      "ask": {
+        "en": "How do you find the acceleration of the box, in $\\text{m/s}^2$?"
+      },
+      "options": [
+        {
+          "id": "one",
+          "method": "one",
+          "kind": "trap",
+          "misconception": "movable-pulley-full-weight",
+          "label": {
+            "en": "$a = \\dfrac{T - W}{M}$"
+          },
+          "work": [
+            {
+              "en": "The box's weight: $W = M g = {{p.M}} \\times {{p.g}} = {{claim.W}}\\,\\text{N}$"
+            },
+            {
+              "en": "Take your pull as the only string holding the box up: net force $= T - W = {{p.T}} - {{claim.W}} = {{claim.net}}\\,\\text{N}$"
+            },
+            {
+              "en": "$a = \\dfrac{ {{claim.net}} }{ {{p.M}} } = {{claim.a}}\\,\\text{m/s}^2$"
+            }
+          ],
+          "result": {
+            "en": "It says $a = {{claim.a}}\\,\\text{m/s}^2$. The minus sign means the box would speed up downward."
+          },
+          "contradiction": {
+            "en": "The string runs under the pulley, so the box hangs from two pieces of string, and each one pulls up with your ${{p.T}}\\,\\text{N}$. The upward pull is $2 \\times {{p.T}}$, so the net force is $2 \\times {{p.T}} - {{truth.W}} = {{truth.net}}\\,\\text{N}$ and $a = {{truth.net}} \\div {{p.M}} = {{truth.a}}\\,\\text{m/s}^2$."
+          }
+        },
+        {
+          "id": "noweight",
+          "method": "noweight",
+          "kind": "trap",
+          "misconception": "applied-force-is-net-force",
+          "label": {
+            "en": "$a = \\dfrac{2T}{M}$"
+          },
+          "work": [
+            {
+              "en": "Two pieces of string hold the box, each pulling up with ${{p.T}}\\,\\text{N}$"
+            },
+            {
+              "en": "Take that upward pull as the force that speeds up the box: $2 \\times {{p.T}} = {{claim.net}}\\,\\text{N}$"
+            },
+            {
+              "en": "$a = \\dfrac{ {{claim.net}} }{ {{p.M}} } = {{claim.a}}\\,\\text{m/s}^2$"
+            }
+          ],
+          "result": {
+            "en": "It says $a = {{claim.a}}\\,\\text{m/s}^2$."
+          },
+          "contradiction": {
+            "en": "The box's weight, ${{p.M}} \\times {{p.g}} = {{truth.W}}\\,\\text{N}$, pulls it down the whole time, so it must come off the upward pull: net force $= {{claim.net}} - {{truth.W}} = {{truth.net}}\\,\\text{N}$ and $a = {{truth.net}} \\div {{p.M}} = {{truth.a}}\\,\\text{m/s}^2$."
+          }
+        },
+        {
+          "id": "two",
+          "method": "two",
+          "kind": "right",
+          "label": {
+            "en": "$a = \\dfrac{2T - W}{M}$"
+          },
+          "work": [
+            {
+              "en": "The box's weight: $W = M g = {{p.M}} \\times {{p.g}} = {{truth.W}}\\,\\text{N}$"
+            },
+            {
+              "en": "Two pieces of string hold the box, each pulling up with ${{p.T}}\\,\\text{N}$: net force $= 2 \\times {{p.T}} - {{truth.W}} = {{truth.net}}\\,\\text{N}$",
+              "when": "!held"
+            },
+            {
+              "en": "Two pieces of string hold the box, each pulling up with ${{p.T}}\\,\\text{N}$: $2T$ equals $W$, so the net force is ${{truth.net}}\\,\\text{N}$ and the box hangs still",
+              "when": "held"
+            },
+            {
+              "en": "$a = \\dfrac{ {{truth.net}} }{ {{p.M}} } = {{truth.a}}\\,\\text{m/s}^2$"
+            }
+          ],
+          "result": {
+            "en": "The box's acceleration is $a = {{truth.a}}\\,\\text{m/s}^2$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "The box starts from rest and speeds up evenly for {{p.t}} s."
+      },
+      "ask": {
+        "en": "How do you find how high the box rises, in metres?"
+      },
+      "options": [
+        {
+          "id": "half",
+          "method": "half",
+          "kind": "right",
+          "label": {
+            "en": "$s = ut + \\tfrac{1}{2} a t^2$"
+          },
+          "work": [
+            {
+              "en": "The box starts from rest, so $u = {{p.u}}$; $a = {{truth.a}}\\,\\text{m/s}^2$ and $t = {{p.t}}\\,\\text{s}$"
+            },
+            {
+              "en": "$s = ut + \\tfrac{1}{2} a t^2 = {{p.u}} + \\tfrac{1}{2} \\times {{truth.a}} \\times {{p.t}}^2$"
+            },
+            {
+              "en": "$s = {{truth.s}}\\,\\text{m}$"
+            },
+            {
+              "en": "The box hangs still, so it rises ${{truth.s}}\\,\\text{m}$",
+              "when": "held"
+            }
+          ],
+          "result": {
+            "en": "In ${{p.t}}\\,\\text{s}$ the box rises ${{truth.s}}\\,\\text{m}$."
+          }
+        },
+        {
+          "id": "steady",
+          "method": "steady",
+          "kind": "dead",
+          "label": {
+            "en": "$s = v t$"
+          },
+          "work": [
+            {
+              "en": "$s = vt$ needs one steady speed $v$, but the box starts from rest and speeds up"
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: the speed is not steady. You know the starting speed, the acceleration and the time, ${{p.t}}\\,\\text{s}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "The left end of the string stays tied to the ceiling, and the string does not stretch. Now watch your hand."
+      },
+      "ask": {
+        "en": "How do you find how much string passes through your hand, in metres?"
+      },
+      "options": [
+        {
+          "id": "same",
+          "method": "same",
+          "kind": "trap",
+          "misconception": "string-pulled-equals-lift-height",
+          "label": {
+            "en": "$L = s$"
+          },
+          "work": [
+            {
+              "en": "The box rises $s = {{claim.s}}\\,\\text{m}$"
+            },
+            {
+              "en": "Your hand and the box are on the same string, so take your hand to move as far as the box"
+            },
+            {
+              "en": "$L = s = {{claim.L}}\\,\\text{m}$"
+            }
+          ],
+          "result": {
+            "en": "It says $L = {{claim.L}}\\,\\text{m}$."
+          },
+          "contradiction": {
+            "en": "When the box rises ${{truth.s}}\\,\\text{m}$, the piece of string on the left of the pulley gets ${{truth.s}}\\,\\text{m}$ shorter, and so does the piece on the right. Both lengths come out through your hand: $L = 2 \\times {{truth.s}} = {{truth.L}}\\,\\text{m}$."
+          }
+        },
+        {
+          "id": "double",
+          "method": "double",
+          "kind": "right",
+          "label": {
+            "en": "$L = 2s$"
+          },
+          "work": [
+            {
+              "en": "The box, and the pulley with it, rises $s = {{truth.s}}\\,\\text{m}$"
+            },
+            {
+              "en": "The piece of string on each side of the pulley gets $s$ shorter, and that string has to go somewhere: out through your hand"
+            },
+            {
+              "en": "$L = 2s = 2 \\times {{truth.s}} = {{truth.L}}\\,\\text{m}$"
+            }
+          ],
+          "result": {
+            "en": "Your hand pulls ${{truth.L}}\\,\\text{m}$ of string."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "M": 12,
+      "T": 63,
+      "t": 3,
+      "g": 9.8,
+      "u": 0
+    },
+    "stem": {
+      "en": "A heavier box, a stronger pull and a longer time, on the same kind of pulley.\n\n- Mass of the box: {{p.M}} kg\n- Your steady pull on the free end: {{p.T}} N\n- Time of the pull: {{p.t}} s\n\nTake $g = {{p.g}}\\,\\text{N/kg}$."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "a",
+        "unit": "m/s^2",
+        "units": [
+          "m/s^2"
+        ],
+        "tol": 0.05,
+        "label": {
+          "en": "(a) acceleration of the box, in $\\text{m/s}^2$"
+        },
+        "hints": [
+          {
+            "en": "How many pieces of string pull up on the box, and what pulls it down?"
+          },
+          {
+            "en": "Net force $= 2T - W$; divide it by the mass."
+          }
+        ],
+        "work": [
+          {
+            "en": "$W = {{p.M}} \\times {{p.g}} = {{truth.W}}\\,\\text{N}$; net force $= 2 \\times {{p.T}} - {{truth.W}} = {{truth.net}}\\,\\text{N}$"
+          },
+          {
+            "en": "$a = \\dfrac{ {{truth.net}} }{ {{p.M}} }$"
+          },
+          {
+            "en": "$a = {{truth.a}}\\,\\text{m/s}^2$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "s",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.05,
+        "label": {
+          "en": "(b) how high the box rises in {{p.t}} s, in m"
+        },
+        "hints": [
+          {
+            "en": "The box starts from rest and speeds up evenly. Which equation links distance, acceleration and time?"
+          },
+          {
+            "en": "Use $s = ut + \\tfrac{1}{2} a t^2$ with $u = {{p.u}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "From rest, $u = {{p.u}}$; $a = {{truth.a}}\\,\\text{m/s}^2$ and $t = {{p.t}}\\,\\text{s}$"
+          },
+          {
+            "en": "$s = {{p.u}} + \\tfrac{1}{2} \\times {{truth.a}} \\times {{p.t}}^2$"
+          },
+          {
+            "en": "$s = {{truth.s}}\\,\\text{m}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "L",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.1,
+        "label": {
+          "en": "(c) how much string passes through your hand in that time, in m"
+        },
+        "hints": [
+          {
+            "en": "When the box rises, which pieces of string get shorter?"
+          },
+          {
+            "en": "Both pieces under the pulley get shorter by the rise of the box."
+          }
+        ],
+        "work": [
+          {
+            "en": "Each piece of string under the pulley gets ${{truth.s}}\\,\\text{m}$ shorter"
+          },
+          {
+            "en": "$L = 2 \\times {{truth.s}}$"
+          },
+          {
+            "en": "$L = {{truth.L}}\\,\\text{m}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m/s^2",
+      "m",
+      "m"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "T",
+        "param": "T",
+        "values": [
+          54,
+          55,
+          60
+        ],
+        "unit": "N",
+        "label": {
+          "en": "Your pull"
+        }
+      },
+      {
+        "id": "M",
+        "param": "M",
+        "values": [
+          8,
+          10,
+          11
+        ],
+        "unit": "kg",
+        "label": {
+          "en": "Mass of the box"
+        }
+      },
+      {
+        "id": "t",
+        "param": "t",
+        "values": [
+          1,
+          2,
+          3
+        ],
+        "unit": "s",
+        "label": {
+          "en": "Time"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "W",
+      "net"
+    ],
+    "rows": [
+      "a",
+      "s",
+      "L"
+    ]
+  },
+  "method": {
+    "en": "Under a movable pulley the box hangs from two pieces of string, each pulling up with your pull $T$, while its weight $W = Mg$ pulls down: $a = \\dfrac{2T - W}{M}$. From rest it rises $s = \\tfrac{1}{2} a t^2$. Both pieces of string get $s$ shorter, so your hand pulls $L = 2s$."
+  },
+  "explanation": {
+    "en": "(a) Count both pieces of string under the pulley, and take the weight off: $a = (2T - W)/M$, not $(T - W)/M$ and not $2T/M$. (b) The box speeds up from rest, so use $s = \\tfrac{1}{2} a t^2$, not $s = vt$. (c) Both pieces of string shorten by $s$, so the hand pulls $2s$, not $s$."
+  },
+  "tags": [
+    "movable-pulleys",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-030",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "meristem-to-permanent-cells",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "An onion root cell is small, with a thin wall and a large nucleus. Where is it most likely from?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Far behind the root tip"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Cells far behind the tip are longer and have stopped dividing. They are not small and thin-walled."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The root hairs on the surface"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Root hairs grow out of epidermis cells that already have a job: taking in water and minerals."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Right near the root tip"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Cells near the tip are meristem cells. They are small, thin-walled and have a large nucleus."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A thick-walled support tissue"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Support cells have thick walls. This cell has a thin wall, so it still divides."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Meristem cells are small, have thin walls, a large nucleus and dense cytoplasm. They divide again and again. In a root, they are found near the tip. Cells farther back have stopped dividing and have changed."
+  },
+  "hints": [
+    {
+      "en": "Which cells in a root keep dividing?"
+    }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer C 2026-11-19: key c; source chapter 3.2.3 meristem cell features (lines 197-201)"
+    ],
+    "reviewedAt": "2026-11-19T13:44:21.570Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

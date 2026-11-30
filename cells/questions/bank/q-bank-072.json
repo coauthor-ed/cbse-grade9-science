@@ -1,0 +1,92 @@
+{
+  "id": "q-bank-072",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "chapter-review-osmosis",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Water gathers in the hollow of a raw potato cup that holds sugar. A student asks if living cells are needed for this. Which extra cup answers her question, and what would it show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A raw cup with no sugar. No water would show that living cells are needed."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This cup differs in the sugar, not in the cells. It tells us whether sugar matters."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A boiled cup with no sugar. No water would show that living cells are needed."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This cup changes two things at once, the cells and the sugar. No water could be due to either."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "A raw cup with salt. Water would show that living cells are needed."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Salt and sugar are both solutes, and both cups hold living cells. It does not test the cells."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A boiled cup with sugar. No water would show that living cells are needed."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Only the cells differ. Boiling kills them, so the membranes stop working."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A fair test changes one thing only. The new cup must hold sugar like the first cup and differ only in having dead cells. If no water gathers, the working membranes of living cells are needed for osmosis."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-072-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-072-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-072-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "The student wants to test one thing: the cells. Keep everything else the same as the first cup."
+    },
+    {
+      "en": "How can you make the cells of a potato cup non-living?"
+    }
+  ],
+  "tags": [
+    "osmosis",
+    "fair-test",
+    "control"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19T12:37:32.459Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

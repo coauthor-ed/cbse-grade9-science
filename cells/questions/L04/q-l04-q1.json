@@ -24,8 +24,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "The wall is permeable to water and some dissolved minerals. It does not pick out what a cell needs."
-      }
+        "en": "Check what the table said about the permeability of the wall. Does it pick out what the cell needs?"
+      },
+      "misconception": "wall-controls-entry"
     },
     {
       "id": "b",
@@ -41,8 +42,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "The wall does not control entry in this way. Selective permeability belongs to the membrane."
-      }
+        "en": "A substance entering a plant cell meets the wall first and the membrane next. Check the table: which of the two picks what gets in?"
+      },
+      "misconception": "wall-controls-entry"
     },
     {
       "id": "d",
@@ -63,5 +65,32 @@
     {
       "en": "Which layer is called selectively permeable?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The wall lets water and minerals pass; the membrane lets some substances in and blocks others."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The outermost layer is the first thing a substance meets, so it must be the layer that decides."
+      },
+      "feedback": {
+        "en": "Meeting a layer first does not make it the one that chooses. The wall lets water and minerals pass freely."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The wall stops large molecules, so the membrane only has to sort the small ones."
+      },
+      "feedback": {
+        "en": "The wall does not choose what the cell takes in; the membrane just inside it does. Water and some dissolved minerals pass the wall freely."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

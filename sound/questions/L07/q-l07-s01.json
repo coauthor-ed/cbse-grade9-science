@@ -40,6 +40,33 @@
   "explanation": {
     "en": "The whistle makes ultrasound, above 20 kHz. Humans hear only up to about 20 kHz, so the person hears nothing. Dogs can detect ultrasound, so the dog hears it."
   },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A dog has sharper ears than a person, so it picks up sounds that are too faint for us."
+      },
+      "feedback": {
+        "en": "The person is right at the whistle, and the dog is 30 m away. If the sound were only faint, who should hear it better?"
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The whistle's sound is too deep for people: it vibrates fewer than 20 times a second."
+      },
+      "feedback": {
+        "en": "Fewer than 20 vibrations a second is a slow, deep rumble. Does a small, shrill whistle vibrate slowly or very fast?"
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "People hear only from about 20 Hz to 20 kHz. The whistle vibrates faster than our upper limit, but dogs can hear sounds that high."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
   "hints": [
     {
       "en": "Humans hear from about 20 Hz to 20 kHz. Which side of that range is the whistle on?"

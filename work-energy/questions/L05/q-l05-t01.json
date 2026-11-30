@@ -1,0 +1,98 @@
+{
+ "id": "q-l05-t01",
+ "type": "mcq-single@2",
+ "difficulty": "medium",
+ "bloomLevel": "apply",
+ "_comment": "P-144 05A thinking layer. New item after q-l05-n04: kinematics-on-curved-path trap.",
+ "stem": {
+  "en": "A water park has a smooth slide that curves and twists all the way down. Its top is 5 m above the pool. Ignore friction. Which is the best way to find a rider's speed at the bottom?"
+ },
+ "options": [
+  {
+   "id": "a",
+   "text": {
+    "en": "Use $v = u + at$, with $a = g$ all along the slide."
+   },
+   "isCorrect": false,
+   "misconception": "kinematics-on-curved-path",
+   "feedback": {
+    "en": "On a curved slide the rider does not fall freely. The slope keeps changing, so the acceleration along the slide is not $g$ and is not steady, and you do not know the time either."
+   }
+  },
+  {
+   "id": "b",
+   "text": {
+    "en": "Use $v^2 = 2gL$, with $L$ the length of the slide."
+   },
+   "isCorrect": false,
+   "misconception": "kinematics-on-curved-path",
+   "feedback": {
+    "en": "The rider does not fall through the whole length $L$. Only the height of 5 m turns potential energy into kinetic energy."
+   }
+  },
+  {
+   "id": "c",
+   "text": {
+    "en": "Use energy: $mgh = \\tfrac{1}{2}mv^2$, with $h = 5$ m."
+   },
+   "isCorrect": true
+  },
+  {
+   "id": "d",
+   "text": {
+    "en": "First find the rider's mass, then work out the speed."
+   },
+   "isCorrect": false,
+   "feedback": {
+    "en": "The mass is on both sides of $mgh = \\tfrac{1}{2}mv^2$ and cancels, so riders of any mass reach the same speed."
+   }
+  }
+ ],
+ "correctOptionId": "c",
+ "explanation": {
+  "en": "With no friction, all the potential energy becomes kinetic energy: $mgh = \\tfrac{1}{2}mv^2$, so $v = \\sqrt{2gh}$ $= \\sqrt{2 \\times 10 \\times 5}$ $= \\sqrt{100}$ $= 10$ m/s. Only the height appears. The shape and length of the slide do not, and the mass cancels. Formulas such as $v = u + at$ need a steady acceleration, which a curved slide does not give."
+ },
+ "hints": [
+  {
+   "en": "Which formula uses only the start and the end, not the path in between?"
+  },
+  {
+   "en": "Does the shape of the slide appear in $mgh = \\tfrac{1}{2}mv^2$?"
+  }
+ ],
+ "tags": [
+  "conservation",
+  "speed"
+ ],
+ "authoring": {
+  "status": "human-approved",
+  "flags": []
+ },
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "Along the slide the rider falls freely, so the falling-body formulas work."
+   },
+   "feedback": {
+    "en": "The slide pushes on the rider and the slope keeps changing, so the rider does not fall freely. The acceleration along the slide changes all the way down."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "The energy method needs only the height, and the rest of the path does not matter."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "The longer the slide, the faster the rider ends up, so the length must be used."
+   },
+   "feedback": {
+    "en": "Without friction a long slide and a short one from the same height give the same speed. The length does not appear in $mgh = \\tfrac{1}{2}mv^2$."
+   }
+  }
+ ],
+ "correctReasonId": "r2"
+}

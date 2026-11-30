@@ -1,0 +1,100 @@
+{
+  "id": "q-bank-031",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "organelles-and-cell-types",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Sort each description by the part of the cell it fits."
+  },
+  "categories": [
+    {
+      "id": "ribosome",
+      "label": {
+        "en": "Ribosome"
+      }
+    },
+    {
+      "id": "golgi",
+      "label": {
+        "en": "Golgi apparatus"
+      }
+    },
+    {
+      "id": "lysosome",
+      "label": {
+        "en": "Lysosome"
+      }
+    },
+    {
+      "id": "ser",
+      "label": {
+        "en": "Smooth ER"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "Some of these lie free in the cytoplasm and make proteins."
+      },
+      "correctCategoryId": "ribosome"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "Stacks of flat sacs sort proteins and lipids before they leave."
+      },
+      "correctCategoryId": "golgi"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "It is a sac of enzymes that clears out worn-out parts."
+      },
+      "correctCategoryId": "lysosome"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "A cell that makes fats and hormones has much of this network, with no ribosomes on it."
+      },
+      "correctCategoryId": "ser"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "It puts proteins into vesicles that move to the cell edge."
+      },
+      "correctCategoryId": "golgi"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "Its enzymes break down unwanted proteins, carbohydrates and fats."
+      },
+      "correctCategoryId": "lysosome"
+    }
+  ],
+  "explanation": {
+    "en": "Ribosomes are the sites of protein synthesis. The Golgi apparatus modifies, sorts and packages proteins and lipids into vesicles. A lysosome is a sac of enzymes that breaks down unwanted materials and worn-out parts. Smooth ER has no ribosomes and is involved in the synthesis and storage of fats and hormones."
+  },
+  "hints": [
+    {
+      "en": "Read what each description says the part does, then match it to the part that does this job."
+    },
+    {
+      "en": "Notice which description mentions ribosomes being absent."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19T12:37:26.762Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

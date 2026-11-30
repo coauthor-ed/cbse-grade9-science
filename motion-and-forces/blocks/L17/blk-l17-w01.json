@@ -1,0 +1,96 @@
+{
+  "id": "blk-l17-w01",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "TODO-science-apparent-weight-g9",
+  "board": "CBSE",
+  "markdown": {
+    "en": "## Change one thing\n\nThe scale reads the push $N$ of the scale on the person, never the weight $mg$. Try it on a new person.\n"
+  },
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  },
+  "whatIf": {
+    "id": "g-l17-lift",
+    "ask": {
+      "en": "Now think about a different, lighter person: 50 kg, not the 60 kg person in the last two questions. They stand on the same kind of scale in a lift, with $g = 9.8$ N/kg. When their lift is still, the scale reads $N = 50 \\times 9.8 = 490$ N. Pick one change, then predict whether the scale reading $N$ goes up, goes down or stays the same."
+    },
+    "pick": "learner",
+    "params": {
+      "m": 50,
+      "g": 9.8,
+      "a": 0
+    },
+    "derive": {
+      "N": "m * (g + a)"
+    },
+    "levers": [
+      {
+        "id": "up1",
+        "label": {
+          "en": "The lift accelerates upward at $1\\,\\text{m/s}^2$"
+        },
+        "set": {
+          "a": 1
+        },
+        "why": {
+          "en": "$N = m(g + a) = 50 \\times (9.8 + 1)$ $= 50 \\times 10.8 = 540$ N. The weight is still $50 \\times 9.8 = 490$ N; the scale pushes up $540 - 490 = 50$ N more, which is the $50 \\times 1 = 50$ N net force that speeds the person up. The scale reads the push, not the weight."
+        },
+        "misconceptions": [
+          {
+            "output": "N",
+            "misconception": "scale-reads-true-weight"
+          }
+        ]
+      },
+      {
+        "id": "down1",
+        "label": {
+          "en": "The lift accelerates downward at $1\\,\\text{m/s}^2$"
+        },
+        "set": {
+          "a": -1
+        },
+        "why": {
+          "en": "Downward counts as $a = -1$: $N = 50 \\times (9.8 - 1) = 50 \\times 8.8 = 440$ N. The weight is still 490 N; the scale pushes up $490 - 440 = 50$ N less, leaving a net force of $50 \\times 1 = 50$ N downward. The scale reads the push, not the weight."
+        },
+        "misconceptions": [
+          {
+            "output": "N",
+            "misconception": "scale-reads-true-weight"
+          }
+        ]
+      },
+      {
+        "id": "child",
+        "label": {
+          "en": "A 30 kg child stands on the scale instead, and the lift accelerates upward at $1\\,\\text{m/s}^2$"
+        },
+        "set": {
+          "m": 30,
+          "a": 1
+        },
+        "why": {
+          "en": "$N = 30 \\times (9.8 + 1) = 30 \\times 10.8 = 324$ N. The child's weight is $30 \\times 9.8 = 294$ N, and the scale pushes $324 - 294 = 30$ N more, the $30 \\times 1 = 30$ N net force that speeds the child up."
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "id": "N",
+        "label": {
+          "en": "Scale reading $N$"
+        },
+        "unit": "N",
+        "tol": 0.5
+      }
+    ]
+  }
+}

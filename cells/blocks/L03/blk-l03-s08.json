@@ -13,6 +13,108 @@
   "markdownRef": "blocks/L03/blk-l03-s08.md",
   "simulation": {
     "src": "simulations/L03/OsmosisTankScene.js",
-    "position": "right"
+    "position": "right",
+    "whatIf": {
+      "id": "g-l03-osmosis",
+      "ask": {
+        "en": "Here the right side has 12 sugar and the left has 6, and the net flow has stopped with the right side higher. Pick one change to the sugar on the right. Once the net flow stops again, does the right side stay higher, or does that change? If it changes, say which way. Also say what happens to the sugar on the left."
+      },
+      "pick": "learner",
+      "levers": [
+        {
+          "id": "s4",
+          "label": {
+            "en": "Right side: 4 sugar"
+          },
+          "set": {
+            "sugar": 4
+          },
+          "why": {
+            "en": "Sugar never crosses the membrane, so the left keeps its 6. Now the right has less sugar than the left, so it has more water for each bit of sugar. Water crosses to the left more often than it comes back, until the two sides are equally dilute. The left side ends higher."
+          },
+          "misconceptions": [
+            {
+              "output": "sugarLeft",
+              "misconception": "solute-crosses-membrane"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "label": {
+            "en": "Right side: 6 sugar"
+          },
+          "set": {
+            "sugar": 6
+          },
+          "why": {
+            "en": "Sugar never crosses the membrane, so the left keeps its 6. With 6 sugar on each side, the two sides are equally dilute when their water is equal. Water still crosses both ways, but equally, so neither side ends higher."
+          },
+          "misconceptions": [
+            {
+              "output": "sugarLeft",
+              "misconception": "solute-crosses-membrane"
+            }
+          ]
+        },
+        {
+          "id": "s16",
+          "label": {
+            "en": "Right side: 16 sugar"
+          },
+          "set": {
+            "sugar": 16
+          },
+          "why": {
+            "en": "Sugar never crosses the membrane, so the left keeps its 6. The right now has even more sugar than before, so even less water for each bit of sugar. More water crosses to the right than comes back, and the right side ends higher, higher than with 12."
+          },
+          "misconceptions": [
+            {
+              "output": "sugarLeft",
+              "misconception": "solute-crosses-membrane"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "higher",
+          "label": {
+            "en": "Which side ends higher"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "left",
+              "label": {
+                "en": "Left"
+              },
+              "value": "left"
+            },
+            {
+              "id": "right",
+              "label": {
+                "en": "Right"
+              },
+              "value": "right"
+            },
+            {
+              "id": "neither",
+              "label": {
+                "en": "Neither: equal"
+              },
+              "value": "neither"
+            }
+          ]
+        },
+        {
+          "id": "sugarLeft",
+          "label": {
+            "en": "Sugar on the left"
+          },
+          "kind": "number"
+        }
+      ]
+    }
   }
 }

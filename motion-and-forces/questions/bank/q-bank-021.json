@@ -1,0 +1,55 @@
+{
+  "id": "q-bank-021",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "speed-and-velocity",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "A bus goes 30 km east, then 10 km west, in 2 h in all. Taking east as positive, find its average velocity, in km/h."
+  },
+  "expectedValue": 10,
+  "tolerance": 0.1,
+  "unit": "km/h",
+  "wrongValues": [
+    {
+      "value": 20,
+      "feedback": {
+        "en": "Used the total distance of 40 km, which gives the average speed."
+      }
+    },
+    {
+      "value": 15,
+      "feedback": {
+        "en": "Left out the 10 km travelled back west."
+      }
+    },
+    {
+      "value": 40,
+      "feedback": {
+        "en": "Used the total distance and forgot to divide by the time."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Displacement = 30 km - 10 km = 20 km east. Average velocity = 20 km / 2 h = 10 km/h, towards the east."
+  },
+  "hints": [
+    {
+      "en": "Find the displacement first. The trip back west cancels part of it."
+    }
+  ],
+  "tags": [
+    "average-velocity",
+    "numeric"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:08.002Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

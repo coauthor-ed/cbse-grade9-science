@@ -1,0 +1,57 @@
+{
+  "id": "q-end-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "At noon on a hot day, the air just above a black tarred road is hotter than the air 50 m higher up. What is the best explanation?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The road takes in sunlight and gets hot, and then it warms the air that touches it."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The lower air is heated from the surface, so it is warmest near the ground."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Sunlight heats the low air more than the high air as it passes through, so the road is not the cause."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The air takes in little of the passing sunlight. The road heats the air above it."
+      },
+      "misconception": "sun-heats-air-directly"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The road is nearer to the Sun than the high air is."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The 50 m height makes no real difference to the distance from the Sun. The cause is the hot road."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The surface absorbs the sunlight and warms the air above it. In the troposphere, temperature falls as you go higher."
+  },
+  "tags": [
+    "end",
+    "troposphere",
+    "heating"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

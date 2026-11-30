@@ -1,0 +1,71 @@
+{
+  "id": "q-l07-s01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "The Gulf Stream carries warm water from the southern part of the North American east coast. Where does its extension, the North Atlantic Drift, flow?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "South along the coast of Africa"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the way cooler water returns. The Drift flows north-east."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "West into the Pacific Ocean"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "North America and South America block that way. The Drift flows east across the Atlantic."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "To the north-west coast of Europe"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. It crosses the Atlantic and reaches north-west Europe."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "South to the tip of South America"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The Drift moves away from the equator, towards the north-east."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The Gulf Stream crosses the Atlantic, and its extension, the North Atlantic Drift, flows towards the north-west coast of Europe."
+  },
+  "hints": [
+    {
+      "en": "Warm water from the equator travels towards the poles. Which of these goes north?"
+    }
+  ],
+  "tags": [
+    "ocean-currents",
+    "gulf-stream",
+    "map-reading"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:07.482Z",
+    "reviewedBy": "review-bar"
+  }
+}

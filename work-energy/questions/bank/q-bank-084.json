@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-084",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "levers-and-classes",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A see-saw plank is $4\\ \\mathrm{m}$ long, with its fulcrum at the middle. The plank alone balances. Ravi ($30\\ \\mathrm{kg}$) sits at the left end. Asha ($20\\ \\mathrm{kg}$) sits on the right, $1.5\\ \\mathrm{m}$ from the fulcrum. Tara ($25\\ \\mathrm{kg}$) also sits on the right. How far from the fulcrum, in metres, must Tara sit for the see-saw to balance?"
+  },
+  "expectedValue": 1.2,
+  "tolerance": 0.01,
+  "unit": "m",
+  "explanation": {
+    "en": "Ravi sits at the end, $2\\ \\mathrm{m}$ from the fulcrum. His turning effect is $30 \\times 2 = 60$ (in kg m). On the right, Asha gives $20 \\times 1.5 = 30$. Tara must give the rest: $60 - 30 = 30$. So $25 \\times d = 30$, and $d = 1.2\\ \\mathrm{m}$. Weights are mass times $g$ on both sides, so $g$ cancels."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-084.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Ravi is at the end of a $4\\ \\mathrm{m}$ plank. How far is he from the middle?"
+    },
+    {
+      "en": "For balance, the turning effects on the two sides must be equal. Two children on one side add up."
+    },
+    {
+      "en": "Mass times distance works here, since $g$ is the same on both sides."
+    }
+  ],
+  "tags": [
+    "lever",
+    "principle-of-moments",
+    "two-loads"
+  ],
+  "estimatedTimeSec": 150,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 2.4,
+      "feedback": {
+        "en": "This leaves out Asha. Her turning effect of $30$ also acts on the right side."
+      }
+    },
+    {
+      "value": 3.6,
+      "feedback": {
+        "en": "This adds Asha's turning effect to Ravi's. Asha is on the other side, so her $30$ is taken from Ravi's $60$."
+      }
+    }
+  ]
+}

@@ -30,9 +30,40 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "wrongValues": [
+    {
+      "value": 66,
+      "tol": 0.5,
+      "feedback": {
+        "en": "This uses 2 as the time of the first part. 2 minutes is $2 \\times 60 = 120$ s, so change it to seconds first."
+      }
+    },
+    {
+      "value": 720,
+      "tol": 0.5,
+      "feedback": {
+        "en": "720 m is only the first part, $6 \\times 120$. The car keeps moving for 6 s more while it speeds up: add the area under that part too."
+      }
+    },
+    {
+      "value": 738,
+      "tol": 0.5,
+      "feedback": {
+        "en": "For the second part you added only the triangle, $\\frac{1}{2} \\times 6 \\times 6 = 18$ m. The car already moves at 6 m/s in those 6 s, so there is a rectangle under the triangle as well."
+      }
+    },
+    {
+      "value": 756,
+      "tol": 0.5,
+      "feedback": {
+        "en": "For the second part you added only the rectangle, $6 \\times 6 = 36$ m. The velocity rises from 6 m/s to 12 m/s, so there is a triangle on top of that rectangle as well."
+      }
+    }
+  ]
 }

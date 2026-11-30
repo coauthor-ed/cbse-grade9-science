@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-069",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "contraception-and-reproductive-health",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "At a health centre in Pune, a doctor places a Copper-T for Kavita. Which statement about it is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It sits in the uterus and may sometimes irritate it."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. A Copper-T is a device placed in the uterus to avoid pregnancy. It may sometimes irritate the uterus."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It is a tablet that she must take once a week."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A weekly tablet is an oral pill. A Copper-T is placed in the body by a doctor."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It blocks her oviducts, so it is a kind of surgery."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Blocking the oviducts is done by surgery. A Copper-T is placed inside the uterus instead."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It sits in the vagina and blocks sperm like a condom."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A Copper-T is placed in the uterus, not the vagina. Condoms and vaginal covers are the barriers."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Intra-uterine devices, such as the Copper-T, are placed in the uterus to avoid pregnancy, though they may sometimes irritate the uterus. Barriers such as condoms stop sperm reaching the egg. Oral pills change the release of eggs. Surgery blocks the vas deferens or the oviducts."
+  },
+  "hints": [
+    {
+      "en": "Where in the body is a Copper-T placed?"
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: key option no longer claims implantation mechanism (not in chapter); ref removed from hint; options shortened to similar length (key was the only short one)",
+      "P-018 2026-11-19: 'no STI protection' repeated L08 s06; new angle: where a Copper-T sits and its side effect (source 11.5.10); option ids a-d"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

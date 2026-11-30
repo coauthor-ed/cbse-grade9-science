@@ -1,0 +1,26 @@
+{
+  "id": "q-bank-053",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "colloids",
+  "bloomLevel": "remember",
+  "stem": { "en": "Sort each emulsion by what is spread through what." },
+  "categories": [
+    { "id": "ow", "label": { "en": "Oil drops in water" } },
+    { "id": "wo", "label": { "en": "Water drops in oil" } }
+  ],
+  "chips": [
+    { "id": "chip-milk", "text": { "en": "Packet milk" }, "correctCategoryId": "ow" },
+    { "id": "chip-vanishing", "text": { "en": "Vanishing cream" }, "correctCategoryId": "ow" },
+    { "id": "chip-butter", "text": { "en": "Butter" }, "correctCategoryId": "wo" },
+    { "id": "chip-lotion", "text": { "en": "Body lotion" }, "correctCategoryId": "wo" },
+    { "id": "chip-cold", "text": { "en": "Cold cream" }, "correctCategoryId": "wo" }
+  ],
+  "explanation": { "en": "In milk and vanishing cream, tiny drops of oil or fat are spread through water. In butter, body lotion and cold cream, tiny drops of water are spread through oil or fat." },
+  "hints": [
+    { "en": "Butter is mostly fat. Is the fat the drops, or what the drops sit in?" }
+  ],
+  "tags": ["emulsions"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged id; 5 chips from the lesson's lists"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

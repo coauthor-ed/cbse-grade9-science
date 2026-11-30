@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-050",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch8",
+  "topicId": "shells-valency",
+  "bloomLevel": "understand",
+  "stem": { "en": "These statements are about how electrons fill the shells. Is each one true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "The outermost shell of an atom can hold up to 18 electrons." }, "isTrue": false, "modelCorrection": { "en": "The outermost shell holds at most 8 electrons, or 2 if it is the K-shell." } },
+    { "id": "2", "text": { "en": "The L-shell starts to fill only after the K-shell holds 2 electrons." }, "isTrue": true, "modelCorrection": null },
+    { "id": "3", "text": { "en": "In a sodium atom, 2,8,1, one electron alone has started the M-shell." }, "isTrue": true, "modelCorrection": null },
+    { "id": "4", "text": { "en": "An atom with 10 electrons has 2 in K, 4 in L and 4 in M." }, "isTrue": false, "modelCorrection": { "en": "L fills before M starts, so 10 electrons sit as 2 in K and 8 in L: 2,8." } },
+    { "id": "5", "text": { "en": "Neon and argon each have 8 electrons in their outermost shell." }, "isTrue": true, "modelCorrection": null }
+  ],
+  "explanation": { "en": "Shells fill from the inside out, so L starts only when K is full with 2. An atom with 10 electrons is therefore 2,8. Sodium, 2,8,1, has one electron alone in M. The outermost shell stops at 8, even when the shell has room for more. Neon is 2,8 and argon is 2,8,8, so each has 8 in its outermost shell." },
+  "hints": [
+    { "en": "Recall the three rules: the $2n^2$ limit, the limit of 8 for the outermost shell, and the filling order." }
+  ],
+  "tags": ["filling-rules", "configuration", "octet"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

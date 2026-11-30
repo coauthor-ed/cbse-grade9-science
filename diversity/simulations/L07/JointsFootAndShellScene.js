@@ -86,10 +86,10 @@ export class JointsFootAndShellScene extends SvgScene {
     if (step === 2) {
       const cx = W * 0.5, cy = H * (P ? 0.54 : 0.56), a = fitBio('Snail', cx, cy, P ? 300 : 460, P ? 200 : 290), k = a.k, X = (u) => a.ox + u * k, Y = (v) => a.oy + v * k;
       g += `<path d="M0 ${n1(Y(2))}H${W}V${H}H0Z" ${fill(lc('grassDark'))}/>` + a.svg;
-      g += tag(P ? 66 : cx - 240, 34, X(-20), Y(-44), 'Shell');
-      g += tag(P ? W - 62 : cx + 240, 34, X(62), Y(-26), 'Head');
-      g += tag(P ? W * 0.5 : cx + 40, H - 14, X(14), Y(-3), 'Muscular foot', { line: lc('white') });
-      g += tag(P ? 104 : cx - 216, H - (P ? 62 : 80), X(-26), Y(-16), 'Hump, under the shell', { line: ink });
+      g += `<g data-narr="shell">${tag(P ? 66 : cx - 240, 34, X(-20), Y(-44), 'Shell')}</g>`;
+      g += `<g data-narr="head">${tag(P ? W - 62 : cx + 240, 34, X(62), Y(-26), 'Head')}</g>`;
+      g += `<g data-narr="foot">${tag(P ? W * 0.5 : cx + 40, H - 14, X(14), Y(-3), 'Muscular foot', { line: lc('white') })}</g>`;
+      g += `<g data-narr="hump">${tag(P ? 104 : cx - 216, H - (P ? 62 : 80), X(-26), Y(-16), 'Hump, under the shell', { line: ink })}</g>`;
     }
     if (step === 3) {
       const o = fitBio('Octopus', P ? W * 0.5 : W * 0.34, P ? 112 : H * 0.5, P ? 280 : 400, P ? 180 : 320);

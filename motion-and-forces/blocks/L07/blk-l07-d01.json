@@ -1,0 +1,27 @@
+{
+  "id": "blk-l07-d01",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "stopping-distance",
+  "board": "CBSE",
+  "markdown": {
+    "en": "# Suppose twice as fast is twice as far\n\n<!-- STEP id=\"slow\" -->\nLet us test your idea. The slow car moves at 54 km/h, which is 15 m/s. With brakes of $-4$ m/s² it stops in $15^2 \\div 8 = 225 \\div 8 = 28.125$ m, about 28.1 m.\n\nIf twice the speed gave twice the distance, the fast car would stop in $2 \\times 28.125 = 56.25$ m, about 56.3 m.\n\n<!-- STEP id=\"fast\" -->\nIn the picture the fast car, at 108 km/h or 30 m/s, does stop in 56.3 m, and 2 of the slow car's strips fill its distance. But look at its brakes: here they are twice as strong, $-8$ m/s². With them, $0 = 30^2 - 16s$, so $s = 900 \\div 16 = 56.25$ m.\n\n**The fast car goes only twice as far if its brakes are twice as strong. The question gave both cars the same brakes, $-4$ m/s².**\n"
+  },
+  "simulation": {
+    "src": "simulations/L07/StoppingScene.js",
+    "position": "right",
+    "world": "twiceBrakes"
+  },
+  "mediaStep": 0,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-135"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null,
+    "reviewedAt": "2026-11-27T17:26:49.225Z"
+  }
+}

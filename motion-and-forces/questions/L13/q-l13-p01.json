@@ -1,0 +1,427 @@
+{
+  "id": "q-l13-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "second-law-of-motion",
+  "board": "CBSE",
+  "bloomLevel": "analyze",
+  "hero": {
+    "en": "crate"
+  },
+  "title": {
+    "en": "Asha's crate"
+  },
+  "stem": {
+    "en": "A crate is at rest on a level floor. Asha pushes it with a steady force for a few seconds.\n\n- Mass of the crate: {{p.m}} kg\n- Steady push on the crate: {{p.P}} N\n- Time of the push: {{p.t}} s\n- Most friction the floor can give: {{p.f}} N\n\nOnce the crate slides, the friction is {{p.f}} N."
+  },
+  "params": {
+    "P": 100,
+    "f": 60,
+    "m": 40,
+    "t": 4,
+    "u": 0
+  },
+  "simulation": {
+    "src": "simulations/L13/CratePushProblemScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "Two forces act on the crate along the floor: Asha's push forward and the floor's friction backward. Nobody has measured a speed or a distance."
+      },
+      "ask": {
+        "en": "How do you find the acceleration of the crate, in $\\text{m/s}^2$?"
+      },
+      "options": [
+        {
+          "id": "pushonly",
+          "method": "pushonly",
+          "kind": "trap",
+          "misconception": "applied-force-is-net-force",
+          "label": {
+            "en": "$a = \\dfrac{F}{m}$ with $F$ = the push, ${{p.P}}\\,\\text{N}$"
+          },
+          "work": [
+            {
+              "en": "Take Asha's push as the force that speeds the crate up: $F = {{p.P}}\\,\\text{N}$"
+            },
+            {
+              "en": "$a = \\dfrac{F}{m} = \\dfrac{ {{p.P}} }{ {{p.m}} }$"
+            },
+            {
+              "en": "$a = {{claim.a}}\\,\\text{m/s}^2$"
+            }
+          ],
+          "result": {
+            "en": "It says $a = {{claim.a}}\\,\\text{m/s}^2$."
+          },
+          "contradiction": {
+            "en": "The push is not the only force on the crate. The floor's friction pushes back on it, up to ${{p.f}}\\,\\text{N}$. Only what is left of the push changes the motion: net force $= {{p.P}} - {{truth.fr}} = {{truth.net}}\\,\\text{N}$, so $a = {{truth.net}} \\div {{p.m}} = {{truth.a}}\\,\\text{m/s}^2$."
+          }
+        },
+        {
+          "id": "vt",
+          "method": "vt",
+          "kind": "dead",
+          "label": {
+            "en": "$a = \\dfrac{v - u}{t}$"
+          },
+          "work": [
+            {
+              "en": "$a = \\dfrac{v - u}{t}$ needs $v$, the speed of the crate at ${{p.t}}\\,\\text{s}$"
+            },
+            {
+              "en": "Nothing in the problem gives that speed, so this has two unknowns, $a$ and $v$"
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: no speed is given or found yet. The problem gives forces and a mass, so start from those."
+          }
+        },
+        {
+          "id": "net",
+          "method": "net",
+          "kind": "right",
+          "label": {
+            "en": "$a = \\dfrac{F}{m}$ with $F$ = push minus friction"
+          },
+          "work": [
+            {
+              "en": "The push is ${{p.P}}\\,\\text{N}$ forward. Friction acts backward and is at most ${{p.f}}\\,\\text{N}$"
+            },
+            {
+              "en": "The push is more than the largest friction, so the crate slides and friction is ${{truth.fr}}\\,\\text{N}$: $F_{\\text{net}} = {{p.P}} - {{truth.fr}} = {{truth.net}}\\,\\text{N}$",
+              "when": "!stays"
+            },
+            {
+              "en": "The push is not more than the largest friction, so friction matches it: net force ${{truth.net}}\\,\\text{N}$, the crate stays at rest",
+              "when": "stays"
+            },
+            {
+              "en": "$a = \\dfrac{F_{\\text{net}}}{m} = \\dfrac{ {{truth.net}} }{ {{p.m}} }$"
+            },
+            {
+              "en": "$a = {{truth.a}}\\,\\text{m/s}^2$"
+            }
+          ],
+          "result": {
+            "en": "The net force of ${{truth.net}}\\,\\text{N}$ gives the crate $a = {{truth.a}}\\,\\text{m/s}^2$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Now you know the crate's acceleration: the change in its speed each second. The push lasts {{p.t}} s."
+      },
+      "ask": {
+        "en": "How do you find the speed of the crate at the end of {{p.t}} s, in m/s?"
+      },
+      "options": [
+        {
+          "id": "uat",
+          "method": "uat",
+          "kind": "right",
+          "label": {
+            "en": "$v = u + at$"
+          },
+          "work": [
+            {
+              "en": "The crate starts from rest, so $u = {{p.u}}$. Its acceleration is $a = {{truth.a}}\\,\\text{m/s}^2$ for $t = {{p.t}}\\,\\text{s}$"
+            },
+            {
+              "en": "$v = u + at = {{p.u}} + {{truth.a}} \\times {{p.t}}$"
+            },
+            {
+              "en": "$v = {{truth.v}}\\,\\text{m/s}$"
+            }
+          ],
+          "result": {
+            "en": "With $a = {{truth.a}}\\,\\text{m/s}^2$ for ${{p.t}}\\,\\text{s}$, the crate's speed at the end of the push is ${{truth.v}}\\,\\text{m/s}$."
+          }
+        },
+        {
+          "id": "st",
+          "method": "st",
+          "kind": "dead",
+          "label": {
+            "en": "$v = \\dfrac{s}{t}$"
+          },
+          "work": [
+            {
+              "en": "$v = \\dfrac{s}{t}$ needs the distance $s$, and no distance is found yet"
+            },
+            {
+              "en": "Also, $s \\div t$ gives the average speed over the whole time, which is not always the speed at the end"
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: no distance is known yet, and $\\dfrac{s}{t}$ would give an average speed, not the speed at ${{p.t}}\\,\\text{s}$. You already know $u$, $a$ and $t$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "The crate starts from rest, and its acceleration stays the same for the whole {{p.t}} s."
+      },
+      "ask": {
+        "en": "How do you find the distance the crate moves in {{p.t}} s, in metres?"
+      },
+      "options": [
+        {
+          "id": "vtime",
+          "method": "vtime",
+          "kind": "trap",
+          "misconception": "distance-uses-final-speed",
+          "label": {
+            "en": "$s = v \\times t$ with the speed at ${{p.t}}\\,\\text{s}$"
+          },
+          "work": [
+            {
+              "en": "Take the speed at the end of the push: $v = {{truth.v}}\\,\\text{m/s}$"
+            },
+            {
+              "en": "$s = v \\times t = {{truth.v}} \\times {{p.t}}$"
+            },
+            {
+              "en": "$s = {{claim.s}}\\,\\text{m}$"
+            },
+            {
+              "en": "Here the crate never moves, so this answer is the true distance, but only by luck",
+              "when": "stays"
+            }
+          ],
+          "result": {
+            "en": "It says $s = {{claim.s}}\\,\\text{m}$."
+          },
+          "contradiction": {
+            "en": "$s = v \\times t$ uses the end speed as if the crate had it for the whole time. A crate that starts from rest and speeds up at a steady rate has an average speed of half its end speed: $\\tfrac12 ({{p.u}} + {{truth.v}}) = {{truth.vmean}}\\,\\text{m/s}$, so $s = {{truth.vmean}} \\times {{p.t}} = {{truth.s}}\\,\\text{m}$. If the crate never moves, both ways give no distance at all; once it moves, only the average speed gives the right distance."
+          }
+        },
+        {
+          "id": "half",
+          "method": "half",
+          "kind": "right",
+          "label": {
+            "en": "$s = ut + \\tfrac12 at^2$"
+          },
+          "work": [
+            {
+              "en": "$u = {{p.u}}$, $a = {{truth.a}}\\,\\text{m/s}^2$ and $t = {{p.t}}\\,\\text{s}$, so $t^2 = {{truth.tsq}}\\,\\text{s}^2$"
+            },
+            {
+              "en": "$s = ut + \\tfrac12 at^2 = {{p.u}} \\times {{p.t}} + \\tfrac12 \\times {{truth.a}} \\times {{truth.tsq}}$"
+            },
+            {
+              "en": "$s = {{truth.s}}\\,\\text{m}$"
+            },
+            {
+              "en": "Check: the average speed is $\\tfrac12 ({{p.u}} + {{truth.v}}) = {{truth.vmean}}\\,\\text{m/s}$, and ${{truth.vmean}} \\times {{p.t}} = {{truth.s}}\\,\\text{m}$"
+            }
+          ],
+          "result": {
+            "en": "The crate moves ${{truth.s}}\\,\\text{m}$ in ${{p.t}}\\,\\text{s}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "P": 150,
+      "f": 50,
+      "m": 50,
+      "t": 5
+    },
+    "stem": {
+      "en": "A new crate, a bigger push and a longer time.\n\n- Mass of the crate: {{p.m}} kg\n- Steady push on the crate: {{p.P}} N\n- Time of the push: {{p.t}} s\n- Most friction the floor can give: {{p.f}} N\n\nOnce the crate slides, the friction is {{p.f}} N."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "a",
+        "unit": "m/s^2",
+        "units": [
+          "m/s^2"
+        ],
+        "tol": 0.05,
+        "label": {
+          "en": "(a) acceleration of the crate, in $\\text{m/s}^2$"
+        },
+        "hints": [
+          {
+            "en": "Two forces act along the floor. Which one is left over to speed the crate up?"
+          },
+          {
+            "en": "Find the net force, push minus friction, then use $a = \\dfrac{F}{m}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "$F_{\\text{net}} = {{p.P}} - {{truth.fr}} = {{truth.net}}\\,\\text{N}$"
+          },
+          {
+            "en": "$a = \\dfrac{F_{\\text{net}}}{m} = \\dfrac{ {{truth.net}} }{ {{p.m}} }$"
+          },
+          {
+            "en": "$a = {{truth.a}}\\,\\text{m/s}^2$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "v",
+        "unit": "m/s",
+        "units": [
+          "m/s",
+          "km/h"
+        ],
+        "tol": 0.1,
+        "label": {
+          "en": "(b) speed of the crate at the end of {{p.t}} s, in m/s"
+        },
+        "hints": [
+          {
+            "en": "The crate starts from rest and gains the same speed every second."
+          },
+          {
+            "en": "Use $v = u + at$ with $u = {{p.u}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "$u = {{p.u}}$, $a = {{truth.a}}\\,\\text{m/s}^2$, $t = {{p.t}}\\,\\text{s}$"
+          },
+          {
+            "en": "$v = u + at = {{p.u}} + {{truth.a}} \\times {{p.t}}$"
+          },
+          {
+            "en": "$v = {{truth.v}}\\,\\text{m/s}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "s",
+        "unit": "m",
+        "units": [
+          "m",
+          "cm"
+        ],
+        "tol": 0.2,
+        "label": {
+          "en": "(c) distance the crate moves in that time, in m"
+        },
+        "hints": [
+          {
+            "en": "The speed is not the same the whole time. It starts at zero."
+          },
+          {
+            "en": "Use $s = ut + \\tfrac12 at^2$, or the average speed times the time."
+          }
+        ],
+        "work": [
+          {
+            "en": "$t^2 = {{p.t}} \\times {{p.t}} = {{truth.tsq}}\\,\\text{s}^2$"
+          },
+          {
+            "en": "$s = ut + \\tfrac12 at^2 = {{p.u}} \\times {{p.t}} + \\tfrac12 \\times {{truth.a}} \\times {{truth.tsq}}$"
+          },
+          {
+            "en": "$s = {{truth.s}}\\,\\text{m}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m/s^2",
+      "m/s",
+      "m"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "P",
+        "param": "P",
+        "values": [
+          60,
+          100,
+          120
+        ],
+        "unit": "N",
+        "label": {
+          "en": "Push"
+        }
+      },
+      {
+        "id": "f",
+        "param": "f",
+        "values": [
+          30,
+          60,
+          100
+        ],
+        "unit": "N",
+        "label": {
+          "en": "Largest friction"
+        }
+      },
+      {
+        "id": "m",
+        "param": "m",
+        "values": [
+          25,
+          40,
+          80
+        ],
+        "unit": "kg",
+        "label": {
+          "en": "Mass of the crate"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "net"
+    ],
+    "rows": [
+      "a",
+      "v",
+      "s"
+    ]
+  },
+  "method": {
+    "en": "First find the net force: the push minus the friction, because only what is left of the push changes the motion. Then $a = \\dfrac{F_{\\text{net}}}{m}$. From rest, $v = u + at$ gives the speed at the end, and $s = ut + \\tfrac12 at^2$ gives the distance, because the speed grows from zero and is not the end speed the whole time."
+  },
+  "explanation": {
+    "en": "(a) Take away the friction from the push to get the net force, then divide by the mass. (b) Use $v = u + at$; the crate starts from rest, so $u$ is zero. (c) Use $s = ut + \\tfrac12 at^2$; the average speed is half the end speed, so $v \\times t$ gives twice the real distance."
+  },
+  "tags": [
+    "second-law-of-motion",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

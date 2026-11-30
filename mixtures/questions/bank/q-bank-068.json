@@ -1,0 +1,24 @@
+{
+  "id": "q-bank-068",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "concentration-solubility",
+  "bloomLevel": "analyse",
+  "stem": { "en": "A shop mixes 300 g of a 10 % m/m salt solution with 200 g of a 25 % m/m salt solution. The mixture is then heated until 100 g of water has evaporated. No salt comes out of the solution. What is the mass by mass percentage of salt now?" },
+  "expectedValue": 20,
+  "tolerance": 0.05,
+  "unit": "% m/m",
+  "wrongValues": [
+    { "value": 17.5, "feedback": { "en": "This averages the two percentages. The two solutions have different masses, so add the grams of salt instead." } },
+    { "value": 16, "feedback": { "en": "This forgets the 100 g of water that evaporated." } }
+  ],
+  "explanation": { "en": "Salt in the first solution = 10 % of 300 g = 30 g. Salt in the second = 25 % of 200 g = 50 g. Total salt = 80 g in 500 g of solution. After 100 g of water leaves, the solution has a mass of 400 g, and the salt is still 80 g. Percentage = (80 g / 400 g) x 100 = 20 % m/m." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-068.json" } ] },
+  "hints": [
+    { "en": "Find the grams of salt in each solution first." },
+    { "en": "Evaporation removes only water. What happens to the mass of salt, and to the mass of the solution?" }
+  ],
+  "tags": ["concentration", "mass-by-mass", "olympiad"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "human-approved", "flags": ["P-018 olympiad tier 2026-11-19"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

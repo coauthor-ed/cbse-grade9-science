@@ -24,7 +24,17 @@
       "blockRef": "blocks/L01/blk-l01-s03.json"
     },
     {
-      "blockRef": "questions/L01/q-l01-s01.json"
+      "blockRef": "questions/L01/q-l01-s01.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "sound-is-pushed-air": "detours/L01-d-still-band.json",
+          "stretched-makes-sound": "detours/L01-d-still-band.json",
+          "default": null
+        },
+        "unless": "retired",
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L01/blk-l01-s04.json"

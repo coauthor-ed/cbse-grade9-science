@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-053",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch8",
+  "topicId": "shells-valency",
+  "bloomLevel": "analyze",
+  "assertion": { "en": "An atom with 6 valence electrons has a valency of 2." },
+  "reason": { "en": "It tends to gain 2 electrons, which completes an octet in its outermost shell." },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": { "en": "Valency is the number of electrons gained, lost or shared to reach 8. Gaining 2 is exactly why the valency is 2." },
+    "c": { "en": "The Reason is true. With more than 4 valence electrons, an atom tends to gain enough to reach 8, and $6 + 2 = 8$." },
+    "d": { "en": "The Assertion is true. Losing 6 electrons is much harder than gaining 2, so the valency is 2, not 6." }
+  },
+  "explanation": { "en": "An atom with 6 valence electrons has more than 4, so it tends to gain electrons. It needs 2 more to reach 8. Valency is the number of electrons gained to complete the octet, so the valency is 2. The Reason explains the Assertion." },
+  "hints": [
+    { "en": "Is 6 more or fewer than 4? What does the atom tend to do?" }
+  ],
+  "tags": ["valency", "octet"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

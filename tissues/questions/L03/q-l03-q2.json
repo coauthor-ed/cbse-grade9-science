@@ -26,13 +26,39 @@
         "en": "Most cells in a grown plant are specialised for their own job, and they no longer divide."
       },
       "level2Template": {
-        "en": "Most cells in the tree are specialised for their own job, so they no longer ___."
+        "en": "Riya is wrong: ___."
       },
       "accepted": [
-        "divide",
-        "keep dividing",
-        "make new cells",
-        "divide to make new cells"
+        "most cells in the tree are specialised and no longer divide",
+        "most cells are specialised and no longer divide",
+        "most cells are specialised and do not divide",
+        "most cells are specialised and have stopped dividing",
+        "most cells are specialised and cannot divide",
+        "most of its cells are specialised and no longer divide",
+        "most of the cells are specialised and do not divide",
+        "most cells no longer divide",
+        "most cells have stopped dividing",
+        "most cells stop dividing",
+        "most cells do not divide",
+        "most cells cannot divide",
+        "most cells don't divide",
+        "most of the cells do not divide",
+        "most of its cells do not divide",
+        "most cells in the tree do not divide",
+        "most cells in the tree no longer divide",
+        "most cells do not divide any more",
+        "most cells are too specialised to divide",
+        "specialised cells do not divide",
+        "specialised cells no longer divide",
+        "specialised cells have stopped dividing",
+        "specialised cells cannot divide",
+        "specialised cells stop dividing",
+        "most cells have a special job and have stopped dividing",
+        "most cells have a special job and no longer divide",
+        "most cells have a special job and do not divide",
+        "most of the cells in the tree do not divide",
+        "most of the cells in a tree do not divide",
+        "most of the cells in a neem tree do not divide"
       ]
     },
     {
@@ -47,13 +73,43 @@
         "en": "A plant has a few small groups of cells that keep dividing all its life."
       },
       "level2Template": {
-        "en": "The new cells come from a few small groups of cells that keep ___."
+        "en": "Riya is wrong: ___, a few small groups of cells that keep dividing."
       },
       "accepted": [
-        "dividing",
-        "on dividing",
-        "dividing all the time",
-        "dividing all their life"
+        "new cells come from meristematic tissue",
+        "new cells come from the meristematic tissue",
+        "new cells come from meristematic cells",
+        "new cells come from the meristem",
+        "new cells come from meristems",
+        "cells come from meristematic tissue",
+        "cells come from the meristem",
+        "new cells are made by meristematic tissue",
+        "new cells are made by the meristem",
+        "meristematic tissue makes new cells",
+        "meristematic cells make new cells",
+        "meristems make new cells",
+        "meristematic tissue keeps dividing",
+        "meristematic cells keep dividing",
+        "meristematic tissue that keeps dividing",
+        "new cells come from a few small groups of cells",
+        "new cells come from a few groups of cells",
+        "a few small groups of cells that keep dividing",
+        "a few groups of cells that keep dividing",
+        "only a few cells divide",
+        "only a few groups divide",
+        "only a few groups of cells",
+        "new cells come from the growing tips",
+        "new cells come from the tips",
+        "new cells are made at the tips",
+        "new cells are made at the tip of the stem",
+        "new cells are made at the growing tips",
+        "cells at the tips of the root and shoot keep dividing",
+        "cells at the tips keep dividing",
+        "growth comes from meristems",
+        "growth comes from the meristem",
+        "growth comes from meristematic tissue",
+        "meristems at the tips",
+        "meristematic tissue at the tips"
       ]
     }
   ],
@@ -78,8 +134,8 @@
     }
   ],
   "thresholds": {
-    "high": 0.6,
-    "low": 0.4,
+    "high": 0.91,
+    "low": 0.45,
     "blank": 0.78
   },
   "authoring": {

@@ -1,0 +1,26 @@
+{
+  "id": "blk-l07-d03",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "kinematic-equations",
+  "board": "CBSE",
+  "markdown": {
+    "en": "# Suppose one value of a worked\n\n<!-- STEP id=\"curve\" -->\nIf one value of $a$ worked for the whole trip, the speed would go up by the same amount every second, and the velocity-time graph would be a straight line.\n\nOn the left graph, a straight line, the slope triangle has a run of 1 s and a rise of 2 m/s wherever it sits: one value of $a$, 2 m/s². On the right graph, a curve, the same 1 s triangle grows as it slides along: its rise is 0.7 m/s, then 2.0 m/s, then 3.3 m/s. These triangles sit at other times than the first and fourth seconds, so their rises differ from the 0.5 and 3.5 m/s in the question.\n\nThe right graph is the scooter's. It starts at 1 m/s and reaches 9 m/s at 4 s, so $1 + 0.5 \\times 4 = 3$ m/s is far too small. **On a curve no single value of $a$ fits, so $v = u + at$ cannot be used for the whole trip.**\n"
+  },
+  "simulation": {
+    "src": "simulations/L07/ValidityScene.js",
+    "position": "right"
+  },
+  "mediaStep": 0,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-135"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null,
+    "reviewedAt": "2026-11-27T17:26:49.225Z"
+  }
+}

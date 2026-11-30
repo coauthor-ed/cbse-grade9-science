@@ -1,0 +1,103 @@
+{
+  "id": "q-l09-s02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A soil test on Monday finds much ammonia and little nitrate. On Saturday it finds little ammonia and much nitrate. Which bacteria caused this change, in the right order?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Nitrobacter, then Nitrosomonas"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is the wrong order. Nitrobacter starts from nitrite, which comes from the work of Nitrosomonas."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Rhizobium, then Azotobacter"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Both of these fix nitrogen gas into ammonia. Neither one makes nitrate."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Pseudomonas, then Rhizobium"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Pseudomonas turns nitrate into nitrogen gas, which takes nitrate away."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Nitrosomonas, then Nitrobacter"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Ammonia becomes nitrite, and nitrite becomes nitrate."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "This change is nitrification. Nitrosomonas converts ammonia into nitrite, and Nitrobacter then converts nitrite into nitrate."
+  },
+  "hints": [
+    {
+      "en": "Which process turns ammonia into nitrate?"
+    },
+    {
+      "en": "Ask which compound each bacterium starts from."
+    }
+  ],
+  "tags": [
+    "nitrogen-cycle",
+    "nitrification",
+    "nitrosomonas",
+    "nitrobacter",
+    "pseudomonas"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:17.834Z",
+    "reviewedBy": "review-bar"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Ammonia must become nitrite before nitrite can become nitrate, so the bacteria that make nitrite work first."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Nitrobacter works on nitrogen gas, so it must act first."
+      },
+      "feedback": {
+        "en": "Nitrobacter works on nitrite. The nitrite is made from ammonia by Nitrosomonas."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Bacteria that fix nitrogen gas make the nitrate, so they act first."
+      },
+      "feedback": {
+        "en": "Fixing makes ammonia from N2. Here the ammonia was already in the soil on Monday, and it changed into nitrate: that is nitrification."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

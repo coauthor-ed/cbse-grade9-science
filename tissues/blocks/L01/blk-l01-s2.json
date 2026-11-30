@@ -10,7 +10,8 @@
   "options": [
     {
       "id": "a",
-      "text": "Plan A, because every person can do every job, so no job has to wait for one group."
+      "text": "Plan A, because every person can do every job, so no job has to wait for one group.",
+      "misconception": "tis-every-cell-every-job"
     },
     {
       "id": "b",
@@ -18,7 +19,8 @@
     },
     {
       "id": "c",
-      "text": "Both plans equally, because both have the same 200 people doing the same jobs."
+      "text": "Both plans equally, because both have the same 200 people doing the same jobs.",
+      "misconception": "tis-cell-count-decides"
     }
   ],
   "correctOptionId": "b",
@@ -32,5 +34,6 @@
     "src": "media/L01/tissues-L01S02.jpg",
     "alt": "Two Indian village scenes: a small village with a one-room school and a few children, and a larger village with many brick houses and many children.",
     "position": "above"
-  }
+  },
+  "confidence": true
 }

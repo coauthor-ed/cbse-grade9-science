@@ -24,7 +24,7 @@ This difference between male and female gametes is seen across most animals.
 
 Pictures often draw the two cells at similar sizes, and that is misleading. A human egg can just be seen without a microscope, but a sperm head is far smaller.
 
-The figure now keeps both cells at roughly one scale, so the sperm looks tiny next to the egg.
+<!-- CUE:focus.all -->The figure now keeps both cells at roughly one scale, so the sperm looks tiny next to the egg.
 
 <!-- STEP -->
 ## Eggs are not made fresh each month

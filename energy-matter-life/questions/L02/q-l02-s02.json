@@ -1,0 +1,115 @@
+{
+  "id": "q-l02-s02",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Sort each band of the Sun's radiation by what happens to it."
+  },
+  "categories": [
+    {
+      "id": "stopped-high",
+      "label": {
+        "en": "Stopped high in the air, above the ozone layer"
+      }
+    },
+    {
+      "id": "stopped-ozone",
+      "label": {
+        "en": "Mostly taken by the ozone layer"
+      }
+    },
+    {
+      "id": "reaches-lights",
+      "label": {
+        "en": "Reaches the ground; plants use it to make food"
+      }
+    },
+    {
+      "id": "reaches-warms",
+      "label": {
+        "en": "Reaches the ground; mostly warms it"
+      }
+    },
+    {
+      "id": "too-weak",
+      "label": {
+        "en": "Gets through, but too weak to warm much"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-gamma",
+      "text": {
+        "en": "Gamma rays"
+      },
+      "correctCategoryId": "stopped-high"
+    },
+    {
+      "id": "chip-xrays",
+      "text": {
+        "en": "X-rays"
+      },
+      "correctCategoryId": "stopped-high"
+    },
+    {
+      "id": "chip-uv",
+      "text": {
+        "en": "Ultraviolet"
+      },
+      "correctCategoryId": "stopped-ozone"
+    },
+    {
+      "id": "chip-visible",
+      "text": {
+        "en": "Visible light"
+      },
+      "correctCategoryId": "reaches-lights"
+    },
+    {
+      "id": "chip-ir",
+      "text": {
+        "en": "Infrared"
+      },
+      "correctCategoryId": "reaches-warms"
+    },
+    {
+      "id": "chip-micro",
+      "text": {
+        "en": "Microwaves"
+      },
+      "correctCategoryId": "too-weak"
+    },
+    {
+      "id": "chip-radio",
+      "text": {
+        "en": "Radio waves"
+      },
+      "correctCategoryId": "too-weak"
+    }
+  ],
+  "explanation": {
+    "en": "The upper atmosphere filters most gamma rays and X-rays, and the ozone layer absorbs most short wavelength UV. Visible light reaches the surface and drives photosynthesis. Infrared warms the surface. Microwaves and radio waves carry too little energy to warm the Earth significantly."
+  },
+  "hints": [
+    {
+      "en": "Start with the two shortest wavelengths. Where are they stopped?"
+    },
+    {
+      "en": "Plants use one band for photosynthesis. Which band can you see?"
+    }
+  ],
+  "tags": [
+    "electromagnetic-spectrum",
+    "insolation",
+    "ultraviolet",
+    "infrared"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:40.729Z",
+    "reviewedBy": "review-bar"
+  }
+}

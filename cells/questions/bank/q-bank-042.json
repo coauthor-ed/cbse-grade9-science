@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-042",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "nucleus-and-protein-path",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A bacterium has no well-defined nucleus. Where is its DNA?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It has no DNA at all."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A bacterium has DNA. It does not need a nucleus to have it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "In a region called the nucleoid"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The DNA is one circular molecule in the nucleoid, with no membrane around it."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Inside a mitochondrion"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A bacterium has no membrane-bound organelles, so it has no mitochondrion."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Inside its cell wall"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The cell wall is the outer covering of the cell. The DNA lies in the cytoplasm, in the nucleoid."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A prokaryotic cell has no well-defined nucleus, but it still has DNA. The DNA is a single circular molecule with specific proteins, and the region that holds it is called the nucleoid."
+  },
+  "hints": [
+    {
+      "en": "Having no nucleus does not mean having no DNA."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19T12:37:28.334Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

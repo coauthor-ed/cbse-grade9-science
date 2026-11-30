@@ -1,0 +1,60 @@
+{
+  "id": "q-bank-052",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "human-reproductive-systems",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "In the human male, the urethra is a common passage for urine and sperm."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "In humans, a sperm usually meets the egg inside the uterus."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "Millions of sperm enter the female body, but a zygote forms when one sperm fuses with the egg."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "From puberty onwards, the ovaries release hundreds of mature eggs every month."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "Statement 1 is true: the vas deferens opens into the urethra, a common passage for urine and sperm. Statement 2 is false: a sperm usually meets the egg in the oviduct, and the zygote then travels to the uterus. Statement 3 is true: millions of sperm enter, but a zygote forms when one sperm fuses with the egg. Statement 4 is false: from puberty, usually one mature egg is released every month, from one of the ovaries."
+  },
+  "hints": [
+    {
+      "en": "Think about where sperm and egg meet, and how many eggs are released each month."
+    }
+  ],
+  "tags": [
+    "urethra",
+    "fertilisation-site",
+    "ovum-structure",
+    "ovulation"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: no menstruation/menstrual cycle before les-08; st3 (egg size, same as 051 Reason) now 'millions enter, one fuses'; plain words; pattern TFTF"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

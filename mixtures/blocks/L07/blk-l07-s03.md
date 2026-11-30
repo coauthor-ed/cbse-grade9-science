@@ -3,9 +3,9 @@
 <!-- STEP -->
 ## Before the spin
 
-This tube holds blood with a small amount of a chemical added, which stops it from clotting. It is dark red, and it looks the same from top to bottom.
+This <!-- CUE:focus.tube -->tube holds blood with a small amount of a chemical added, which stops it from clotting. It is dark red, and it looks the same from top to bottom.
 
-To keep the rotor balanced, a tube of water goes in on the opposite side. How many layers do you expect to see after one minute: one, two or three?
+To keep the rotor balanced, a <!-- CUE:focus.water-tube -->tube of water goes in on the opposite side. How many layers do you expect to see after one minute: one, two or three?
 
 <!-- STEP -->
 ## After the spin
@@ -21,7 +21,7 @@ There are three layers. From the top:
 <!-- STEP -->
 ## The thin pale layer
 
-Move the lens over the thin layer. White blood cells fight infection, and platelets help a cut to stop bleeding, so these two do very different jobs.
+Move the <!-- CUE:focus.lens -->lens over the thin layer. White blood cells fight infection, and platelets help a cut to stop bleeding, so these two do very different jobs.
 
 They end up together because both are denser than plasma and less dense than red blood cells. White blood cells are the largest cells here, but they do not go furthest out, because the spin depends on density and not on size.
 

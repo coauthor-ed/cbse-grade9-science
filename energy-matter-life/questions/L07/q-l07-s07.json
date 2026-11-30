@@ -1,0 +1,132 @@
+{
+  "id": "q-l07-s07",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "prompt": {
+    "en": "Explain what makes ocean water move. Say what starts the surface water moving, what bends it into circles, and what sends some of it down to deeper levels. (3 marks)"
+  },
+  "rubric": [
+    {
+      "id": "winds-drag-surface",
+      "label": {
+        "en": "Planetary winds drag the surface water by friction, and this sets surface currents moving"
+      },
+      "level1": {
+        "en": "Something has to start the surface water moving. What blows across the sea all the time?"
+      },
+      "clue": {
+        "en": "Strong planetary winds drag the surface water along because of friction. That sets surface currents moving."
+      },
+      "level2Template": {
+        "en": "Strong planetary ___ drag the surface water along by friction."
+      },
+      "accepted": [
+        "winds",
+        "planetary winds",
+        "wind",
+        "the winds",
+        "wind drag"
+      ]
+    },
+    {
+      "id": "rotation-deflects-into-gyres",
+      "label": {
+        "en": "The Earth's rotation deflects the moving water, and this forms large circles called gyres"
+      },
+      "level1": {
+        "en": "Moving water curves into circles. What bends it, the same way it bends the winds?"
+      },
+      "clue": {
+        "en": "The Earth's rotation deflects moving water to the right in the north and to the left in the south. This forms large circles called gyres."
+      },
+      "level2Template": {
+        "en": "The Earth's ___ deflects moving water and forms the large circles called gyres."
+      },
+      "accepted": [
+        "rotation",
+        "the rotation",
+        "Earth's rotation",
+        "spin",
+        "turning of the Earth"
+      ]
+    },
+    {
+      "id": "dense-water-sinks-and-returns",
+      "label": {
+        "en": "Cold water and water with higher salinity are denser, so they sink and move at deeper levels"
+      },
+      "level1": {
+        "en": "Some water goes down instead of staying at the surface. What makes it heavy enough to sink?"
+      },
+      "clue": {
+        "en": "Cold water and water with higher salinity are denser. They sink and move at deeper levels, back towards the equator."
+      },
+      "level2Template": {
+        "en": "Cold water and water with higher salinity are denser, so they ___ and move at deeper levels."
+      },
+      "accepted": [
+        "sink",
+        "sinks",
+        "go down",
+        "move down",
+        "sink down"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "The plan"
+      },
+      "text": {
+        "en": "This answer has three parts: what starts the water, what bends it, and what takes some of it down."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "What starts the water"
+      },
+      "text": {
+        "en": "Strong planetary ___ drag the surface water along by friction."
+      },
+      "rubricId": "winds-drag-surface"
+    },
+    {
+      "eyebrow": {
+        "en": "What bends it into circles"
+      },
+      "text": {
+        "en": "The Earth's ___ deflects moving water and forms the large circles called gyres."
+      },
+      "rubricId": "rotation-deflects-into-gyres"
+    },
+    {
+      "eyebrow": {
+        "en": "What sends some of it down"
+      },
+      "text": {
+        "en": "Cold water and water with higher salinity are denser, so they ___ and move at deeper levels."
+      },
+      "rubricId": "dense-water-sinks-and-returns"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "tags": [
+    "ocean-currents",
+    "gyres",
+    "salinity"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:07.482Z",
+    "reviewedBy": "review-bar"
+  },
+  "answerMode": "text"
+}

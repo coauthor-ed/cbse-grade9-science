@@ -20,7 +20,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "The weight of the athlete does not change."
-      }
+      },
+      "misconception": "cushion-makes-it-lighter"
     },
     {
       "id": "b",
@@ -35,11 +36,11 @@
     {
       "id": "c",
       "text": {
-        "en": "She stops more slowly, so the force is smaller."
+        "en": "The mat makes the force on her smaller."
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Right. The soft mat makes the stop take a longer time, so the force on her body is smaller."
+        "en": "Right. The force on her body is smaller on the mat."
       }
     }
   ],
@@ -56,11 +57,41 @@
     "force-and-stopping-time"
   ],
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
       "polish-2026-11-09"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The mat gives way, so she takes longer to stop and a smaller force stops her."
+      },
+      "feedback": {
+        "en": "Right. She comes down with the same velocity either way. On the mat that velocity drops to zero over a longer time, so her acceleration is smaller, and $F = ma$ gives a smaller force on her body."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The soft mat takes some of her weight, so she lands with less weight on her legs."
+      },
+      "feedback": {
+        "en": "Her mass and her weight are the same on a mat, on sand or on hard ground. The mat changes how long her stop takes: a longer stop needs a smaller force."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The mat is soft, so there is no force on her at all when she lands."
+      },
+      "feedback": {
+        "en": "The mat still has to stop her, and stopping a moving body always needs a force. The mat makes that force smaller, not zero, by making the stop take longer."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

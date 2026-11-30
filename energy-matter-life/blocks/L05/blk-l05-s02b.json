@@ -1,0 +1,45 @@
+{
+  "id": "blk-l05-s02b",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05/blk-l05-s02b.md",
+  "simulation": {
+    "src": "simulations/L05/AirlessGroundScene.js",
+    "position": "below",
+    "whatIf": {
+      "ask": {
+        "en": "The Sun stays the same. What if the Earth had no air at all? Pick the change."
+      },
+      "pick": "learner",
+      "levers": [
+        {
+          "id": "noair",
+          "label": {
+            "en": "Take all the air away"
+          },
+          "set": {
+            "air": 0
+          },
+          "why": {
+            "en": "With no air, the heat from the ground goes straight out to space. The Earth's average would be about -18 degrees C instead of about 15 degrees C."
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "id": "avgTemp",
+          "label": {
+            "en": "Average temperature of the Earth, in degrees C"
+          },
+          "kind": "number",
+          "tol": 3
+        }
+      ]
+    }
+  },
+  "poeRole": "explain",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-02T00:39:49.435Z"
+  }
+}

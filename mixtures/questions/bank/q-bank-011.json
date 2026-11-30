@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-011",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "concentration-solubility",
+  "bloomLevel": "apply",
+  "stem": { "en": "At 40 \u00b0C, 40 g of potassium chloride dissolves in 100 g of water. 75 g goes into 150 g of water at 40 \u00b0C. How much stays undissolved?" },
+  "expectedValue": 15,
+  "tolerance": 0.05,
+  "unit": "g",
+  "wrongValues": [
+    { "value": 35, "feedback": { "en": "You took away only the 40 g of the first example. 150 g of water holds more than 40 g." } },
+    { "value": 60, "feedback": { "en": "60 g is what dissolves. The question asks for what stays undissolved, so subtract it from 75 g." } }
+  ],
+  "explanation": { "en": "100 g of water can hold 40 g, so 150 g of water can hold 40 g x 1.5 = 60 g. The student added 75 g, so 75 g - 60 g = 15 g stays at the bottom. The solution above it is saturated." },
+  "hints": [
+    { "en": "How much can 150 g of water hold, if 100 g holds 40 g?" },
+    { "en": "Subtract what can dissolve from what was added." }
+  ],
+  "tags": ["solubility", "saturated-solution"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten (was an SD with its question hidden in stem and an object rubric)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

@@ -10,7 +10,7 @@ Plug the nozzle of a glass funnel with cotton and turn the funnel upside down ov
 <!-- STEP -->
 ## Heat it gently
 
-Heat the dish gently for a few minutes, and watch the dish and the inner wall of the funnel.
+Heat the <!-- CUE:focus.dish -->dish gently for a few minutes, and watch the dish and the inner wall of the <!-- CUE:focus.funnel -->funnel.
 
 You might expect the camphor to melt first, as ice and wax do. It does not. No liquid appears at all, yet the camphor slowly leaves the dish, and a white solid builds up on the inner wall of the funnel. The sand stays in the dish.
 

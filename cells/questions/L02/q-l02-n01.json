@@ -46,8 +46,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Check the conversion. 1 mm is 1000 µm, so 0.1 mm is 100 µm. Being above a limit would also make cells easy to see."
-      }
+        "en": "Check the change from mm to µm again."
+      },
+      "misconception": "micro-milli-factor"
     }
   ],
   "correctOptionId": "c",
@@ -71,5 +72,41 @@
     "flags": [],
     "reviewedAt": "2026-11-02T09:14:33.000Z",
     "reviewedBy": "owner"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Cells have no colour, and the eye cannot see a thing that has no colour."
+      },
+      "feedback": {
+        "en": "A large clear thing, like a glass marble, can still be seen. Here size sets the limit."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "1 mm is 100 µm, so 0.1 mm is 10 µm, and most cells are close to that size."
+      },
+      "feedback": {
+        "en": "1 mm is 1000 µm: three ten-times steps on the scale, not two."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "1 mm is 1000 µm, so 0.1 mm is 100 µm, and most cells are no larger than that."
+      }
+    },
+    {
+      "id": "r4",
+      "text": {
+        "en": "0.1 mm is 100 µm, and every cell is smaller than 100 µm, so no cell can ever be seen without a microscope."
+      },
+      "feedback": {
+        "en": "Not every cell is that small. A fish egg is one cell, and you can see it with your eye."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

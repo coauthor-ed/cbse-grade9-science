@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-060",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "chapterId": "iesc1-ch13",
+  "topicId": "water-carbon-cycles",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Carbon in the air goes through a grass plant and a goat, and then comes back to the air. Put the steps in order."
+  },
+  "items": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "The grass takes in $\\text{CO}_2$ from the air by photosynthesis."
+      }
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "A goat eats the grass, so the carbon is now in the goat."
+      }
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "The goat dies."
+      }
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "Decomposition breaks down its body."
+      }
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "The carbon returns to the air as $\\text{CO}_2$."
+      }
+    }
+  ],
+  "correctOrder": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5"
+  ],
+  "explanation": {
+    "en": "In the fast carbon cycle, plants turn $\\text{CO}_2$ into glucose by photosynthesis. An animal that eats the plant takes in this carbon. When the animal dies, decomposition returns the carbon to the air as $\\text{CO}_2$."
+  },
+  "hints": [
+    {
+      "en": "Start with the process that takes $\\text{CO}_2$ out of the air."
+    }
+  ],
+  "tags": [
+    "carbon-cycle",
+    "fast-cycle"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

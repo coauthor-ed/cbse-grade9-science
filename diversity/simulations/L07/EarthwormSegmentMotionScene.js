@@ -81,7 +81,7 @@ export class EarthwormSegmentMotionScene extends SvgScene {
         g += `<rect x="${ax}" y="${n1(y - ih)}" width="${bx - ax}" height="${n1(ih * 2)}" rx="${n1(ih * 0.7)}" ${fill(mx(lc('sea'), lc('white'), 0.42), `stroke:${WORM_INK.WORM_D};stroke-width:3`)}/>`;
         for (let i = 2; i < n - 1; i += 2) g += `<path d="M${n1(xs[i])} ${n1(y - ih + 2)}V${n1(y + ih - 2)}" ${stroke(WORM_INK.WORM_D, 2.5, 'opacity:0.55')}/>`;
         g += `<path d="M${ax + 4} ${n1(y)}H${bx - 4}" ${stroke(mx(lc('red'), lc('wood'), 0.3), n1(ih * 0.62), 'stroke-linecap:round')}/>`;
-        g += tag(W * 0.3, 26, W * 0.3, y - ih * 0.62, 'Body cavity', { line: lc('white') }) + tag(W * 0.66, 26, W * 0.66, y, 'Gut', { line: lc('white') });
+        g += `<g data-narr="body-cavity">${tag(W * 0.3, 26, W * 0.3, y - ih * 0.62, 'Body cavity', { line: lc('white') })}</g><g data-narr="gut">${tag(W * 0.66, 26, W * 0.66, y, 'Gut', { line: lc('white') })}</g>`;
         g += tag(W * 0.5, H - 18, W * 0.5, y + h0 * 0.86, 'Body wall', { line: lc('white') });
       }
     }

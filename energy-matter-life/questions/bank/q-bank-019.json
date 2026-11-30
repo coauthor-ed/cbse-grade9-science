@@ -1,0 +1,88 @@
+{
+  "id": "q-bank-019",
+  "type": "match-categorize@1",
+  "chapterId": "iesc1-ch13",
+  "topicId": "albedo-surface-heating",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each surface by whether it has a high albedo or a low albedo."
+  },
+  "categories": [
+    {
+      "id": "high",
+      "label": {
+        "en": "High albedo"
+      }
+    },
+    {
+      "id": "low",
+      "label": {
+        "en": "Low albedo"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-snow",
+      "text": {
+        "en": "Snow"
+      },
+      "correctCategoryId": "high"
+    },
+    {
+      "id": "chip-ice",
+      "text": {
+        "en": "Ice"
+      },
+      "correctCategoryId": "high"
+    },
+    {
+      "id": "chip-white-clothes",
+      "text": {
+        "en": "A white shirt"
+      },
+      "correctCategoryId": "high"
+    },
+    {
+      "id": "chip-black-soil",
+      "text": {
+        "en": "Black soil"
+      },
+      "correctCategoryId": "low"
+    },
+    {
+      "id": "chip-ocean",
+      "text": {
+        "en": "Ocean water"
+      },
+      "correctCategoryId": "low"
+    },
+    {
+      "id": "chip-dark-clothes",
+      "text": {
+        "en": "A dark shirt"
+      },
+      "correctCategoryId": "low"
+    }
+  ],
+  "explanation": {
+    "en": "Snow, ice and white clothes reflect a large share of the sunlight, so their albedo is high. Black soil, ocean water and dark clothes absorb more sunlight, so their albedo is low and they heat up faster."
+  },
+  "hints": [
+    {
+      "en": "Ask which surfaces reflect most of the light and which absorb most of it."
+    }
+  ],
+  "tags": [
+    "albedo",
+    "surfaces"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

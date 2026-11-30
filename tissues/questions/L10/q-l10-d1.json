@@ -1,0 +1,103 @@
+{
+  "id": "q-l10-d1",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "cell-division",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A nursery has one rose bush with deep red, sweet-smelling flowers. Workers grow plantlets from it by tissue culture: some from small bits of its leaves, some from small bits of its stem. What flowers will the grown plants most likely have?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Red flowers only on plants from stem bits, since flowers grow on the stem and not on the leaves."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. Steward's cell came from the root, yet it grew a stem and flowers. The leaf cells and stem cells of this bush carry the same characters."
+      },
+      "misconception": "tis-clones-differ"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "No flowers on plants from leaf bits, since leaf cells can only make more leaves."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. A mass of cells from one part can form roots, a shoot and a whole plant, as the carrot root cell did."
+      },
+      "misconception": "tis-mass-makes-only-own-kind"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Deep red, sweet-smelling flowers like the parent, from leaf and stem bits alike."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. All the cells of this bush carry its characters, so every plantlet grows into a copy of it."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A mix of new colours, since cells grown in a lab take up new characters from the medium."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. The medium gives food and hormones to grow and divide. It does not change what kind of plant the cells make."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Every cell of one plant carries the same characters. Bits of leaf and bits of stem from the rose bush both grow into whole plants, and each plant has deep red, sweet-smelling flowers like the parent bush."
+  },
+  "hints": [
+    {
+      "en": "What did a single cell from a carrot root grow into?"
+    }
+  ],
+  "tags": [
+    "tissue-culture",
+    "detour"
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A cell carries the characters of only the part it was cut from."
+      },
+      "feedback": {
+        "en": "A cell from the carrot root gave a stem, leaves and flowers too."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "All cells of one plant carry the same characters, so any bit grows into a copy."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The sugars and hormones in the medium give the cells new characters."
+      },
+      "feedback": {
+        "en": "The medium feeds the cells and starts division. It does not change what kind of plant grows."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "authoring": {
+    "status": "human-approved",
+    "importBatchId": "P-144-29-build-10",
+    "flags": []
+  }
+}

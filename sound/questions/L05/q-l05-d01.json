@@ -1,0 +1,103 @@
+{
+  "id": "q-l05-d01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "_comment": "P-144 check inside the refute detour L05-d-two-dials (misconception louder-means-higher).",
+  "stem": {
+    "en": "A mosquito whines softly near your ear. Its wings beat about 600 times each second. At the same time, thunder rumbles very loudly, with a frequency of about 50 Hz. Which sound has the higher pitch?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The thunder, because it is much louder."
+      },
+      "isCorrect": false,
+      "misconception": "louder-means-higher",
+      "feedback": {
+        "en": "The thunder is far louder. Is the thunder's rumble a shrill sound or a deep one?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The thunder, because it shakes far more air."
+      },
+      "isCorrect": false,
+      "misconception": "louder-means-higher",
+      "feedback": {
+        "en": "Shaking more air means a bigger change in density, a larger amplitude. Does that change how many times each second the air vibrates?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The mosquito, because its frequency is higher."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The mosquito's whine has the higher pitch."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The mosquito, because a soft sound is always higher."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A soft beat on a big drum is soft and still low. What sets the pitch of a sound?"
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Pitch is set by frequency. The mosquito's wings beat about 600 times each second, so its whine is about 600 Hz, far more than the thunder's 50 Hz. So the mosquito has the higher pitch. The thunder is louder because its amplitude is larger, but amplitude sets the loudness, not the pitch."
+  },
+  "hints": [
+    {
+      "en": "Which property sets the pitch: amplitude or frequency?"
+    },
+    {
+      "en": "Compare 600 Hz with 50 Hz."
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The thunder is far away, and the distance makes its pitch lower."
+      },
+      "feedback": {
+        "en": "A bell sounds fainter as you walk away from it, but its note does not get lower. Distance changes the loudness, not the pitch."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Pitch is set by frequency, and 600 Hz is far more than 50 Hz, however soft the whine is."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A soft sound is always higher than a loud one."
+      },
+      "feedback": {
+        "en": "A soft beat on a big drum is soft and low. Loudness and pitch are set by two different properties."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "tags": [
+    "easy",
+    "pitch",
+    "loudness",
+    "detour"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": []
+  }
+}

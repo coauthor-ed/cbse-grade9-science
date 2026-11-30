@@ -1,0 +1,86 @@
+{
+  "id": "q-bank-065",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "contraception-and-reproductive-health",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A baby has just been born in a family in Bihar. Sort each kind of care by who it is mainly for."
+  },
+  "categories": [
+    {
+      "id": "cat-baby",
+      "label": {
+        "en": "Care for the newborn baby"
+      }
+    },
+    {
+      "id": "cat-mother",
+      "label": {
+        "en": "Care for the mother"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-warm",
+      "text": {
+        "en": "Kept warm and handled gently"
+      },
+      "correctCategoryId": "cat-baby"
+    },
+    {
+      "id": "chip-vaccine",
+      "text": {
+        "en": "Vaccinated on time"
+      },
+      "correctCategoryId": "cat-baby"
+    },
+    {
+      "id": "chip-milk",
+      "text": {
+        "en": "Fed on breast milk"
+      },
+      "correctCategoryId": "cat-baby"
+    },
+    {
+      "id": "chip-food",
+      "text": {
+        "en": "Nutritious food and enough rest"
+      },
+      "correctCategoryId": "cat-mother"
+    },
+    {
+      "id": "chip-habits",
+      "text": {
+        "en": "No smoking or alcohol"
+      },
+      "correctCategoryId": "cat-mother"
+    },
+    {
+      "id": "chip-asha",
+      "text": {
+        "en": "Talking to an ASHA worker when she feels low after the birth"
+      },
+      "correctCategoryId": "cat-mother"
+    }
+  ],
+  "explanation": {
+    "en": "After birth, a baby needs special care: it is kept warm, handled gently, vaccinated on time and fed on breast milk. The mother's well-being matters as much. She needs nutritious food and rest, and should avoid smoking and alcohol. Some mothers feel low and tired after the birth. This can be treated, so she should talk to a doctor, nurse or ASHA worker. The health of the mother and the baby are closely connected."
+  },
+  "hints": [
+    {
+      "en": "Ask who needs this care: the one just born, or the one who gave birth."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: wrong key (CDRI weekly pill keyed hormonal; source says non-hormonal) and repeat of lesson q-l08-s05; replaced by a sexual vs emotional maturity sort (source 11.5.9)",
+      "P-018 2026-11-19: maturity sort repeated L09 s02 idea; replaced by a newborn vs mother care sort (source 11.5.7 and the post-birth care box)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

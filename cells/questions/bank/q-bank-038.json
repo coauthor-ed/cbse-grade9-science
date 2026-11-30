@@ -1,0 +1,100 @@
+{
+  "id": "q-bank-038",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "nucleus-and-protein-path",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Sort each description by the part of the nucleus it fits."
+  },
+  "categories": [
+    {
+      "id": "membrane",
+      "label": {
+        "en": "Nuclear membrane"
+      }
+    },
+    {
+      "id": "nucleolus",
+      "label": {
+        "en": "Nucleolus"
+      }
+    },
+    {
+      "id": "chromatin",
+      "label": {
+        "en": "Chromatin"
+      }
+    },
+    {
+      "id": "chromosome",
+      "label": {
+        "en": "Chromosomes"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "It has pores that let material pass between the nucleus and the cytoplasm."
+      },
+      "correctCategoryId": "membrane"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "Ribosomal subunits are made inside this dense round body."
+      },
+      "correctCategoryId": "nucleolus"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "In a cell that is not dividing, DNA is part of this entangled mass of threads."
+      },
+      "correctCategoryId": "chromatin"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "These rod-shaped structures are seen only when the cell is about to divide."
+      },
+      "correctCategoryId": "chromosome"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "It is a double layer that covers the nucleus."
+      },
+      "correctCategoryId": "membrane"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "It is a round body inside the nucleus, and its subunits leave through the pores."
+      },
+      "correctCategoryId": "nucleolus"
+    }
+  ],
+  "explanation": {
+    "en": "The nuclear membrane is a double layer with pores. The nucleolus is a dense round body where ribosomal subunits are made. Chromatin is an entangled mass of thread-like material that holds the DNA of a cell that is not dividing. When the cell is about to divide, the chromatin is organised into rod-shaped chromosomes."
+  },
+  "hints": [
+    {
+      "en": "Look for words such as pores, double layer, dense round body and rod-shaped."
+    },
+    {
+      "en": "Think about when the DNA is seen as threads and when as rods."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19T12:37:27.746Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

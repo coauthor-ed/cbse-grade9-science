@@ -1,0 +1,71 @@
+{
+  "id": "q-l04-s01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Suppose the Earth were a flat disc facing the Sun squarely all year, instead of a sphere. How would the pattern of sunlight across it change?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Every part would get the rays at the same angle"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. A flat face square to the rays has no slant anywhere, so sunlight does not change from middle to rim."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The rim would be colder, as the poles are now"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The rim is no more slanted than the centre, so its rays do not spread any more."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The centre would get far more sunlight than the rim"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Parallel rays meet the centre and the rim at the same angle, so each square metre gets the same."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The disc would reflect all the sunlight into space"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Its shape does not change how much light it reflects, so it would still absorb sunlight."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "On a sphere, the ground slants more and more away from the rays towards the poles, so the same rays spread over more ground. A flat disc square to the rays has no such slant, so every part receives them at the same angle."
+  },
+  "hints": [
+    {
+      "en": "Parallel rays fall on a flat face. Is any part of the face more slanted than another?"
+    }
+  ],
+  "tags": [
+    "latitude",
+    "shape-of-the-earth",
+    "insolation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:50.185Z",
+    "reviewedBy": "review-bar"
+  }
+}

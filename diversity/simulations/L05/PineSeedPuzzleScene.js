@@ -16,7 +16,7 @@ export class PineSeedPuzzleScene extends BioStage {
     s += `<path d="M${W * 0.25} ${H * 0.37}L${W * 0.3} ${H * 0.28}L${W * 0.36} ${H * 0.38}ZM${W * 0.76} ${H * 0.32}L${W * 0.82} ${H * 0.2}L${W * 0.88} ${H * 0.31}Z" ${fill(lc('white'))}/>`;
     s += `<rect y="${gy}" width="${W}" height="${H - gy}" ${fill(lc('whiteShade'))}/>` + svgBio('PineTree', tx, gy + 4, k);
     const c = P ? 86 : 110, cx = W * 0.72, cy = H * 0.5;
-    s += `<circle cx="${cx}" cy="${cy}" r="${c}" ${fill(lc('white'), `stroke:${INK};stroke-width:6`)}/>` + svgBio('Cone', cx, cy, (c * 1.6) / 68);
+    s += `<g data-narr="cone"><circle cx="${cx}" cy="${cy}" r="${c}" ${fill(lc('white'), `stroke:${INK};stroke-width:6`)}/>` + svgBio('Cone', cx, cy, (c * 1.6) / 68) + '</g>';
     return s + pill(cx, cy + c + 2, 'Cone', { on: true });
   }
   _scale(st) {

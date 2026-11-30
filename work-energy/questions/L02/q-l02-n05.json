@@ -19,12 +19,18 @@
    "text": {
     "en": "It is stored as kinetic energy, which keeps growing as she rides."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "probe": {
+    "en": "Her speed stays the same the whole way. Does her kinetic energy grow, shrink or stay the same?"
+   },
+   "feedback": {
+    "en": "At a steady speed the bicycle's kinetic energy is not growing, so the energy from her muscles cannot be piling up as motion. It has to leave the bicycle some other way."
+   }
   },
   {
    "id": "d",
    "text": {
-    "en": "It is stored as potential energy, because the bicycle presses on the road."
+    "en": "It is stored as potential energy, because the bicycle presses down hard on the road."
    },
    "isCorrect": false
   },
@@ -57,5 +63,32 @@
   "status": "human-approved",
   "flags": [],
   "reviewedAt": "2026-10-03T04:16:03.007Z"
- }
+ },
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "Energy put into a moving bicycle always piles up as kinetic energy."
+   },
+   "feedback": {
+    "en": "It piles up only while she speeds up. At a steady speed the kinetic energy stays the same, so the energy must be going somewhere else."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "Her kinetic energy is not growing, so the energy leaves as warmth in her body, the bicycle and the air, with a little sound."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "A moving bicycle is noisy, so sound must take the largest share."
+   },
+   "feedback": {
+    "en": "The chain and tyres make some noise, but sound carries only a very small share. Most of the energy warms her body, the parts that rub and the air."
+   }
+  }
+ ],
+ "correctReasonId": "r2"
 }

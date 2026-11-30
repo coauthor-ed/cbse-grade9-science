@@ -1,0 +1,32 @@
+{
+  "id": "q-bank-011",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "two-to-five-kingdoms",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Each card is a finding about an organism. Sort each finding under the test it answers."
+  },
+  "categories": [
+    { "id": "level", "label": { "en": "Level of organisation" } },
+    { "id": "cell-type", "label": { "en": "Cell type" } },
+    { "id": "nutrition", "label": { "en": "Mode of nutrition" } }
+  ],
+  "chips": [
+    { "id": "chip-many-cells", "text": { "en": "Many cells working together" }, "correctCategoryId": "level" },
+    { "id": "chip-one-cell", "text": { "en": "The whole body is one cell" }, "correctCategoryId": "level" },
+    { "id": "chip-no-membrane", "text": { "en": "Genetic material lies loose, with no membrane" }, "correctCategoryId": "cell-type" },
+    { "id": "chip-true-nucleus", "text": { "en": "A nucleus with a membrane around it" }, "correctCategoryId": "cell-type" },
+    { "id": "chip-makes-food", "text": { "en": "Makes its own food by photosynthesis" }, "correctCategoryId": "nutrition" },
+    { "id": "chip-depends", "text": { "en": "Depends on other organisms for food" }, "correctCategoryId": "nutrition" }
+  ],
+  "explanation": {
+    "en": "Level of organisation asks whether the body is one cell (unicellular) or many cells (multicellular). Cell type asks whether there is a nucleus with a membrane (eukaryote) or not (prokaryote). Mode of nutrition asks whether the organism makes its own food (autotrophic) or depends on others (heterotrophic)."
+  },
+  "hints": [
+    { "en": "For each card, ask: is this about cells, the nucleus, or food?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["five-kingdom", "criteria"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

@@ -37,7 +37,7 @@ export class SystemScene extends SimScene {
   static MODE = 'boxes';
   static BEAT_STEP_MAP = [[{ idx: 0, dwellMs: null }], [{ idx: 1, dwellMs: null }]];
   static BEAT_MAPS = { [Number.MAX_SAFE_INTEGER]: [[{ idx: SETUP, dwellMs: null }]] };
-  static ARIA_LABEL = 'Two boxes on a smooth floor with no friction, tied by a string: Box 2 on the left with mass m2, Box 1 on the right with mass m1. A force F pulls Box 1 to the right and both boxes speed up together; dots left at equal times spread out. Then the tension T: on Box 1 it acts to the left, on Box 2 to the right, equal. Then a dashed outline round both boxes and the string marks one system: T is an internal force and fades; F is the external force, and a = F / (m1 + m2).';
+  static ARIA_LABEL = 'Two boxes on a smooth floor with no friction, tied by a string: Box 2 on the left with mass m2, Box 1 on the right with mass m1. A force F pulls Box 1 to the right and both boxes speed up together; dots left at equal times spread out.';
 
   constructor(container, config) { super(container, config); this.cur = 0; }
   enter(stage) { this.cur = stage; }

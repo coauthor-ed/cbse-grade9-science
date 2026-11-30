@@ -1,0 +1,136 @@
+{
+  "id": "q-bank-054",
+  "type": "semantic-descriptive@1",
+  "difficulty": "hard",
+  "topicId": "human-reproductive-systems",
+  "bloomLevel": "analyse",
+  "prompt": {
+    "en": "A human sperm and a human egg are very different cells. State three ways in which they differ. For each, say how the difference suits the cell's job."
+  },
+  "rubric": [
+    {
+      "id": "size-and-nutrients",
+      "label": {
+        "en": "Size and food: the sperm is very small with no stored food; the egg is large because it stores food"
+      },
+      "level1": {
+        "en": "Compare the size of the two cells and what each carries inside."
+      },
+      "clue": {
+        "en": "A sperm carries almost nothing but its genetic material. The egg is large because it holds a store of food."
+      },
+      "level2Template": {
+        "en": "A sperm is very small and has no stored food, but the egg is large because it contains ___."
+      },
+      "accepted": [
+        "stored nutrients",
+        "stored food",
+        "food",
+        "nutrients",
+        "a store of food"
+      ]
+    },
+    {
+      "id": "motility-and-locomotion",
+      "label": {
+        "en": "Movement: the sperm swims with its tail to reach the egg; the egg cannot move by itself"
+      },
+      "level1": {
+        "en": "Which of the two cells travels to meet the other?"
+      },
+      "clue": {
+        "en": "A sperm has a long tail and swims through the female body. The egg is carried along the oviduct."
+      },
+      "level2Template": {
+        "en": "A sperm swims with its long tail to reach the egg, but the egg ___."
+      },
+      "accepted": [
+        "cannot move by itself",
+        "cannot swim",
+        "does not move by itself",
+        "is non-motile"
+      ]
+    },
+    {
+      "id": "production-numbers",
+      "label": {
+        "en": "Number: millions of sperm, so that at least one reaches the egg; usually one egg a month"
+      },
+      "level1": {
+        "en": "How many of each are made or released at a time?"
+      },
+      "clue": {
+        "en": "Millions of sperm set out, and most never reach the egg. The ovaries usually release one egg each month."
+      },
+      "level2Template": {
+        "en": "Millions of sperm are made so that at least one reaches the egg, but usually only ___ mature egg is released each month."
+      },
+      "accepted": [
+        "one",
+        "1",
+        "a single",
+        "one single"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Size and food"
+      },
+      "text": {
+        "en": "A sperm is very small and has no stored food, but the egg is large because it contains ___."
+      },
+      "rubricId": "size-and-nutrients"
+    },
+    {
+      "eyebrow": {
+        "en": "Movement"
+      },
+      "text": {
+        "en": "A sperm swims with its long tail to reach the egg, but the egg ___."
+      },
+      "rubricId": "motility-and-locomotion"
+    },
+    {
+      "eyebrow": {
+        "en": "Number"
+      },
+      "text": {
+        "en": "Millions of sperm are made so that at least one reaches the egg, but usually only ___ mature egg is released each month."
+      },
+      "rubricId": "production-numbers"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "Sperm and eggs differ in size, number and movement. A sperm is very small, has no stored food, swims with a long tail, and is made in millions, so at least one can reach the egg. An egg is large because it stores food for the zygote, it cannot move by itself, and usually only one is released each month."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-054.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Compare size and food, movement, and how many are made."
+    }
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: textbook ref removed from hint",
+      "P-018 2026-11-19: prompt, rubric and slide in plain words (no flagellar, microscopic, locomotion, dimorphism); slide rewritten to match"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

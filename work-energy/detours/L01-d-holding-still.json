@@ -1,0 +1,23 @@
+{
+  "id": "L01-d-holding-still",
+  "type": "detour@1",
+  "kind": "refute",
+  "_comment": "P-144. Fork on q-l01-n01 misconception work-without-motion. Suppose holding still did work, follow it (work grows with time), test it with a stand that holds the same barbell, then why she is tired, then a check question.",
+  "blocks": [
+    {
+      "blockRef": "blocks/L01/blk-l01-d1a.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-d1b.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-d1c.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-d01.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved"
+  }
+}

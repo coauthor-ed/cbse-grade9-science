@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-046",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "animal-reproductive-strategies",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A carp in a river releases thousands of eggs. A monkey has one baby at a time. Why can both ways keep the species going?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The carp guards all its young, so it can raise thousands."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A carp does not guard its young. Most of its eggs and young are lost."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Internal fertilisation rarely works, so the monkey has one baby."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Internal fertilisation works well, because the gametes meet in a protected place inside the body."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Many carp eggs are lost, so many are laid; the monkey protects one."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Carp eggs are washed away or eaten, so laying many means some survive. The monkey baby grows inside its mother and is fed on milk, so one is likely to survive."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Each carp egg has more food than a monkey baby gets inside its mother."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A fish egg has only a little yolk. A young monkey is fed by its mother's body, and then on milk."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "In external fertilisation, many eggs are destroyed by water currents or eaten by other animals, so a carp lays thousands and a few survive. In mammals such as the monkey, the young one grows inside the mother, and after birth it is fed on milk. Its chance of survival is high, so one baby at a time is enough."
+  },
+  "hints": [
+    {
+      "en": "Think about how many young survive in each way."
+    },
+    {
+      "en": "What does each parent do to protect its young?"
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: key no longer the longest option; distractors are real mistakes; stem shortened",
+      "P-018 2026-11-19: key moved to c; feedback in plain words (no gestation, lactation, mortality, predation)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

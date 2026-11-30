@@ -26,7 +26,13 @@
       "text": {
         "en": "The sound stops, because only the stem can carry the sound into the air."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "probe": {
+        "en": "Think of the water test. Which part of the fork made the rings spread out on the water?"
+      },
+      "feedback": {
+        "en": "The stem is only a handle. The prongs are the parts that vibrate, and a hand holding a prong tightly keeps it still."
+      }
     },
     {
       "id": "d",
@@ -58,5 +64,32 @@
     "flags": [],
     "reviewedAt": "2026-10-21T17:55:33.535Z",
     "reviewedBy": "review-bar"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The sound leaves the fork only through its stem, and a hand on a prong blocks that way out."
+      },
+      "feedback": {
+        "en": "In the water test, it was a prong that made the rings, not the stem. Which part is really vibrating?"
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The hand soaks up the sound as it comes out of the fork, the way a cushion softens a knock."
+      },
+      "feedback": {
+        "en": "The hand is not in front of the fork, it is on a prong. What does a tight grip do to the prong itself?"
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The prongs are the parts that vibrate. A tight hand holds one still, so the fork cannot vibrate and makes no sound."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

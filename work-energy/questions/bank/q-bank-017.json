@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-017",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "kinetic-energy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A football of mass $0.4\\ \\mathrm{kg}$ is kicked across a grass pitch at a speed of $15\\ \\mathrm{m/s}$. Calculate its kinetic energy, in joules."
+  },
+  "expectedValue": 45,
+  "tolerance": 0.1,
+  "unit": "J",
+  "explanation": {
+    "en": "Using $K = \\frac{1}{2}mv^2$: substitute $m = 0.4\\ \\mathrm{kg}$ and $v = 15\\ \\mathrm{m/s}$ to get $K = \\frac{1}{2} \\times 0.4\\ \\mathrm{kg} \\times (15\\ \\mathrm{m/s})^2 = 0.2 \\times 225 = 45\\ \\mathrm{J}$."
+  },
+  "hints": [
+    {
+      "en": "Use the formula $K = \\frac{1}{2}mv^2$."
+    },
+    {
+      "en": "Square the speed first: $15^2 = 225$."
+    }
+  ],
+  "tags": [
+    "kinetic-energy",
+    "calculation",
+    "joules"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 90,
+      "feedback": {
+        "en": "This leaves out the half. Kinetic energy is $\\frac{1}{2}mv^2$."
+      }
+    },
+    {
+      "value": 3,
+      "feedback": {
+        "en": "This forgets to square the speed. Use $v^2$, not $v$."
+      }
+    }
+  ]
+}

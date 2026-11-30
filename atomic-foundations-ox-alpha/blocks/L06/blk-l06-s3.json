@@ -5,15 +5,23 @@
   "options": [
     {
       "id": "a",
-      "text": "It moves most of the way to L and stays in the gap between the two shells."
+      "text": "It moves most of the way to L and stays in the gap between the two shells.",
+      "misconception": "energy-any-amount",
+      "feedback": {
+        "en": "Bohr's rule says an electron can be in a shell but never between two shells. Taking in part of the energy for a jump would leave the electron in the gap, and the rule does not allow a place there."
+      }
     },
     {
       "id": "b",
-      "text": "It stays in K, because 9 units is not the exact difference."
+      "text": "It stays in K."
     },
     {
       "id": "c",
-      "text": "It jumps to L anyway and takes the missing unit later."
+      "text": "It jumps to L anyway and takes the missing unit later.",
+      "misconception": "energy-any-amount",
+      "feedback": {
+        "en": "Bohr's rule says the electron must take in energy equal to the difference between the shells. A jump that is paid for with less than that difference does not meet the rule, and nothing in the rule says the missing energy can be paid later."
+      }
     }
   ],
   "correctOptionId": "b",
@@ -21,6 +29,35 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Bohr's rule asks for exactly the difference between two shells, and 9 units is not 10, so the rule for a jump is not met."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "An electron can take in any amount of energy, so 9 units moves it nine tenths of the way."
+      },
+      "feedback": {
+        "en": "Under Bohr's rule the electron can only be in a shell, never in the gap between two. So it cannot take in a part of the difference and stop part of the way."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The pulse is only 1 unit short, which is close enough to count."
+      },
+      "feedback": {
+        "en": "The rule asks for exactly the difference, not something close to it. A jump to the next shell is made in full or not at all."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

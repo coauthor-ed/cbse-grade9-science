@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-025",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "potential-energy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A builder lifts a sack of cement of mass $25\\ \\mathrm{kg}$ vertically from the ground onto a scaffolding platform $3.2\\ \\mathrm{m}$ high. Taking $g = 10\\ \\mathrm{m/s}^2$, calculate the gravitational potential energy gained by the sack, in joules."
+  },
+  "expectedValue": 800,
+  "tolerance": 0.5,
+  "unit": "J",
+  "explanation": {
+    "en": "Gravitational potential energy gained is given by $U = mgh$. Substituting $m = 25\\ \\mathrm{kg}$, $g = 10\\ \\mathrm{m/s}^2$, and vertical height $h = 3.2\\ \\mathrm{m}$ gives $U = 25\\ \\mathrm{kg} \\times 10\\ \\mathrm{m/s}^2 \\times 3.2\\ \\mathrm{m} = 800\\ \\mathrm{J}$."
+  },
+  "hints": [
+    {
+      "en": "Use the formula for gravitational potential energy: $U = mgh$."
+    },
+    {
+      "en": "Multiply mass ($25\\ \\mathrm{kg}$), acceleration due to gravity ($10\\ \\mathrm{m/s}^2$), and height ($3.2\\ \\mathrm{m}$)."
+    }
+  ],
+  "tags": [
+    "potential-energy",
+    "gravitational-potential-energy",
+    "mgh",
+    "numerical"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 784,
+      "feedback": {
+        "en": "This uses $g = 9.8$, but the question says to take $g = 10\\ \\mathrm{m/s}^2$."
+      }
+    },
+    {
+      "value": 80,
+      "feedback": {
+        "en": "This leaves out $g$. Use $U = mgh$."
+      }
+    },
+    {
+      "value": 250,
+      "feedback": {
+        "en": "This is the weight of the sack only. Multiply by the height $3.2\\ \\mathrm{m}$."
+      }
+    }
+  ]
+}

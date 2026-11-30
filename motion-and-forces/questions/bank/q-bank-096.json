@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-096",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "using-the-second-law",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A truck of mass 5000 kg moves at 20 m/s. The brakes give 8000 N against the motion. Road friction adds 2000 N against the motion. How long does the truck take to stop, in seconds?"
+  },
+  "expectedValue": 10,
+  "tolerance": 0.1,
+  "unit": "s",
+  "wrongValues": [
+    {
+      "value": 12.5,
+      "tol": 0.1,
+      "feedback": {
+        "en": "You left out the road friction. It also acts against the motion, so add it to the brake force."
+      }
+    },
+    {
+      "value": 16.7,
+      "tol": 0.1,
+      "feedback": {
+        "en": "You subtracted the friction. Both forces act against the motion, so they add."
+      }
+    },
+    {
+      "value": 2,
+      "tol": 0.05,
+      "feedback": {
+        "en": "This is the acceleration. The time is the change in speed divided by it."
+      }
+    },
+    {
+      "value": 40,
+      "tol": 0.5,
+      "feedback": {
+        "en": "You multiplied the speed by the acceleration. Divide the change in speed by the acceleration."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The two forces act together against the motion. The net force is $8000 + 2000 = 10000\\ \\text{N}$. So $a = 10000 / 5000 = 2\\ \\text{m/s}^2$. The speed falls from 20 m/s to 0, so $t = 20 / 2 = 10\\ \\text{s}$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-096.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Add the two forces that act against the motion. Then find the size of the acceleration."
+    },
+    {
+      "en": "The time is the change in speed divided by the acceleration."
+    }
+  ],
+  "tags": [
+    "second-law-of-motion",
+    "force-and-stopping-time",
+    "numeric"
+  ],
+  "estimatedTimeSec": 150,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:17.535Z"
+  }
+}

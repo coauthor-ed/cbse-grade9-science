@@ -231,7 +231,7 @@ export class MixtureLedgerScene extends DomSimulation {
         `<td class="ml-c${st ? ` is-${st}` : ''}${st && this._fresh === x.id ? ' is-new' : ''}" style="--k:${i}">${st ? esc(x.obs[s.id]) : ''}</td>`).join('')}</tr>`;
     }).join('');
     const ladder = this._ladder ? '<span class="ml-ladder" aria-hidden="true"><span>particle size grows</span></span>' : '';
-    const table = `<div class="ml-tablebox">${ladder}<table class="ml-table"><thead><tr><th></th>${SAMPLES.map((s) =>
+    const table = `<div class="ml-tablebox">${ladder}<table class="ml-table" data-narr="table"><thead><tr><th></th>${SAMPLES.map((s) =>
       `<th scope="col">${esc(s.id)}: ${esc(s.col)}</th>`).join('')}</tr></thead><tbody>${body}</tbody></table></div>`;
 
     return `<div class="ml-bench">${beakers}</div><div class="ml-probes">${probes}</div>`

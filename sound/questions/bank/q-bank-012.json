@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-012",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "sound-propagation-and-media",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "You can hear a neighbour hammering a nail into the other side of a brick wall, because sound can travel through the wall."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "A frog under the water of a pond cannot hear a stone dropped into the pond, because water does not carry sound."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "The material that sound travels through is called a medium."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "A sound can cross a vacuum if the source vibrates hard enough."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "Sound travels through solids, liquids and gases. The material it travels through is called a medium. So a brick wall carries the hammering, and pond water carries the splash to the frog. A vacuum has no matter at all, so there is nothing to carry the sound, however hard the source vibrates."
+  },
+  "hints": [
+    {
+      "en": "Can sound travel through solids and liquids, or only through air?"
+    },
+    {
+      "en": "What is there in a vacuum to carry a sound?"
+    }
+  ],
+  "tags": [
+    "medium",
+    "vacuum",
+    "solids-liquids-gases"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: statements on particle motion (L03), steel vs air speed and temperature (L04) replaced with L02 ideas; was too early for les-02"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

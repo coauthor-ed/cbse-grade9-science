@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-033",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "seed-plants-and-flowers",
+  "bloomLevel": "understand",
+  "stem": { "en": "These statements are about flowering plants. Is each one true or false?" },
+  "shuffle": true,
+  "statements": [
+    { "id": "1", "text": { "en": "Flowers help spread seeds to new places." }, "isTrue": false, "modelCorrection": { "en": "Fruits help spread seeds. Flowers attract pollinators." } },
+    { "id": "2", "text": { "en": "Flowers attract pollinators that carry pollen." }, "isTrue": true },
+    { "id": "3", "text": { "en": "In an angiosperm, a fruit forms around the seeds." }, "isTrue": true },
+    { "id": "4", "text": { "en": "Angiosperms need a film of water for fertilisation." }, "isTrue": false, "modelCorrection": { "en": "Gymnosperms and angiosperms do not need water for fertilisation. Ferns and mosses do." } },
+    { "id": "5", "text": { "en": "Birds, wind and water can all carry seeds away." }, "isTrue": true }
+  ],
+  "explanation": { "en": "Flowers attract pollinators, which carry pollen from flower to flower. A fruit forms around the seeds and helps spread them. Insects, birds, other animals, wind and water can carry seeds to new places. Angiosperms do not need water outside the body for fertilisation." },
+  "hints": [
+    { "en": "Which part moves pollen, and which part helps move seeds?" }
+  ],
+  "tags": ["angiosperm", "flowers", "fruits", "dispersal"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-099",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "third-law",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Is each statement about action and reaction true or false?"
+  },
+  "statements": [
+    {
+      "id": "1",
+      "text": {
+        "en": "The two forces of a pair always occur together."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "2",
+      "text": {
+        "en": "The two forces of a pair cancel each other, as they are equal and opposite."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The two forces act on two different objects. So they do not cancel each other."
+      }
+    },
+    {
+      "id": "3",
+      "text": {
+        "en": "Two magnets exert equal and opposite forces on each other."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "4",
+      "text": {
+        "en": "When a bat hits a ball, the ball also pushes on the bat with an equal force."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    }
+  ],
+  "explanation": {
+    "en": "The third law applies to every pair of interacting objects, whether they touch or not. The two forces are equal and opposite, but they act on different objects. Forces cancel only when they act on the same object."
+  },
+  "hints": [
+    {
+      "en": "On which object does each force of the pair act?"
+    }
+  ],
+  "tags": [
+    "third-law-of-motion",
+    "action-reaction"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:17.911Z"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "q-bank-061",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "longitudinal-waves",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "An earthquake starts at one place deep under the ground. Its longitudinal wave and its transverse wave leave at the same moment and travel the same path to a seismograph in Shillong. Take the longitudinal wave's speed as $6$ km/s and the transverse wave's speed as $4$ km/s, both steady. The seismograph records the transverse wave $20$ s after the longitudinal wave. How far is the seismograph from the place where the earthquake started?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$40$ km"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "You multiplied the $20$ s gap by the difference in speeds, $6 - 4 = 2$ km/s. The gap is a difference in travel times, not a distance the slower wave lost at $2$ km/s from the start. Write each travel time as distance / speed."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$120$ km"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$6 \\times 20 = 120$ km is how far the longitudinal wave goes in $20$ s. But the $20$ s is only the gap between the times the two waves arrive, not the travel time of either wave."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$240$ km"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. The longitudinal wave takes $240 / 6 = 40$ s and the transverse wave takes $240 / 4 = 60$ s. The gap is $60 - 40 = 20$ s."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$80$ km"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$4 \\times 20 = 80$ km is how far the transverse wave goes in $20$ s. The $20$ s is only the gap between the times the two waves arrive. Each wave travels much longer than that."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Let the distance be $d$ km. The longitudinal wave takes $d / 6$ s and the transverse wave takes $d / 4$ s. The gap is $d / 4 - d / 6 = d / 12$ s. So $d / 12 = 20$, and $d = 240$ km. Check: $240 / 6 = 40$ s and $240 / 4 = 60$ s, a gap of $20$ s."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-061.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "The $20$ s is not the travel time of either wave. It is the difference between their two travel times."
+    },
+    {
+      "en": "Call the distance $d$. Write each travel time as $d$ divided by that wave's speed."
+    },
+    {
+      "en": "Set (time of the slow wave) minus (time of the fast wave) equal to $20$ s and solve for $d$."
+    }
+  ],
+  "tags": [
+    "longitudinal-wave",
+    "transverse-wave",
+    "earthquake",
+    "time-gap",
+    "olympiad"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 olympiad tier 2026-11-19"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

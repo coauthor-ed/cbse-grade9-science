@@ -5,7 +5,8 @@
   "options": [
     {
       "id": "a",
-      "text": "In both places."
+      "text": "In both places.",
+      "misconception": "every-reflection-is-echo"
     },
     {
       "id": "b",
@@ -13,7 +14,8 @@
     },
     {
       "id": "c",
-      "text": "Only in the small room."
+      "text": "Only in the small room.",
+      "misconception": "louder-reflection-is-the-echo"
     },
     {
       "id": "d",
@@ -32,5 +34,32 @@
     "flags": [],
     "reviewedAt": "2026-10-21T17:55:58.326Z",
     "reviewedBy": "review-bar"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Every hard surface sends the clap back as a second sound you can hear."
+      },
+      "feedback": {
+        "en": "Room walls are hard and do reflect the clap, as the cliff does. But being reflected and being heard as a separate sound are not the same thing."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A reflection from walls 2 m away gets back almost at once, but one from a far cliff takes much longer."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Sound reflects only from very large surfaces, like a cliff, not from the walls of a room."
+      },
+      "feedback": {
+        "en": "Sound bounces off any hard surface, small walls too. The walls of the room do reflect the clap."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

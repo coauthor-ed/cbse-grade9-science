@@ -1,0 +1,114 @@
+{
+  "id": "q-bank-029",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "position-time-graphs",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "The graph shows an auto-rickshaw on a straight road. What does the flat part, from 2 s to 5 s, show?"
+  },
+  "graph": {
+    "functions": [
+      {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            20
+          ],
+          [
+            5,
+            20
+          ],
+          [
+            7,
+            40
+          ]
+        ],
+        "label": "auto-rickshaw",
+        "color": "primary"
+      }
+    ],
+    "xDomain": [
+      0,
+      8
+    ],
+    "yDomain": [
+      0,
+      50
+    ],
+    "xStep": 1,
+    "yStep": 10,
+    "xLabel": "Time (s)",
+    "yLabel": "Position (m)",
+    "a11yCaption": "Position against time. The line rises from 0 m to 20 m in the first 2 s, stays at 20 m from 2 s to 5 s, then rises to 40 m at 7 s."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It has a constant velocity."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A constant velocity needs the position to change. Here the position stays at 20 m."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It is moving faster."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Moving faster would make the line steeper, not flat."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is back at the start."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The start is at 0 m. This part of the line is at 20 m."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It is at rest at 20 m."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The position does not change from 2 s to 5 s, so it is at rest."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "In the flat part the position stays at 20 m. A flat line on a position-time graph means the object is at rest."
+  },
+  "hints": [
+    {
+      "en": "Look at the position at 2 s and at 5 s. Do the two values differ?"
+    }
+  ],
+  "tags": [
+    "position-time-graph",
+    "rest"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:09.009Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "q-bank-029",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "meristems-and-growth",
+  "difficulty": "olympiad",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 180,
+  "stem": {
+    "en": "A teak tree has these trunk widths. At ages 5, 10, 20, 25, 30 and 40 years the widths are 4, 8, 24, 28, 32 and 40 cm. A second teak is also 4 cm across at 5 years. It grows by the same number of cm every year, equal to the first tree's yearly growth from 5 to 10 years. How many cm wider is the first tree than the second at 40 years?"
+  },
+  "expectedValue": 8,
+  "tolerance": 0,
+  "unit": "cm",
+  "wrongValues": [
+    {
+      "value": 16,
+      "tol": 0,
+      "feedback": {
+        "en": "16 is the growth of the first tree from 10 to 20 years only. The second tree also grows in those years."
+      }
+    },
+    {
+      "value": 36,
+      "tol": 0,
+      "feedback": {
+        "en": "36 is the growth of the first tree from 5 to 40 years. Subtract the growth of the second tree too."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "From 5 to 10 years the first tree grew 4 cm in 5 years, which is 0.8 cm a year. The second tree grows 0.8 cm a year for 35 years, which is 28 cm, so it is 32 cm across at 40 years. The first tree is 40 cm across. The difference is 8 cm."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-029-1.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-029-2.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-029-3.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "First find how many cm the first tree grew each year from 5 to 10 years."
+    },
+    {
+      "en": "The second tree grows that amount for all the years from 5 to 40."
+    }
+  ],
+  "tags": [
+    "girth",
+    "growth-rate"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:21.449Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

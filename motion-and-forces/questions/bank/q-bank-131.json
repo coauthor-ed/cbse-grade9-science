@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-131",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "movable-pulleys",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "You pull in 3 m of string on a movable pulley rig. How far does the box rise?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "3 m"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That would need one segment. Here two segments shorten, so the box rises less than 3 m."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "6 m"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "You doubled the string. The box rises less than the string you pull."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "0.75 m"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "You halved the distance twice. Halve it only once."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "1.5 m"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The hand pulls in twice the rise of the box, so the box rises 3 / 2 = 1.5 m."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Both supporting segments shorten by the distance the box rises. The string pulled in at the hand is twice that distance. So the box rises $3 / 2 = 1.5\\ \\text{m}$."
+  },
+  "hints": [
+    {
+      "en": "How much string is pulled in for each 1 m the box rises?"
+    }
+  ],
+  "tags": [
+    "movable-pulley",
+    "mechanical-advantage"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:21.947Z"
+  }
+}

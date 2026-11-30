@@ -1,0 +1,36 @@
+{
+  "id": "blk-l08-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L08/blk-l08-s02.md",
+  "simulation": {
+    "src": "simulations/L08/WaterCycleScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": "One hour: more water arrives at once"
+    },
+    {
+      "id": "b",
+      "text": "Both the same: the same rain fell"
+    },
+    {
+      "id": "c",
+      "text": "One week: more of it soaks in"
+    },
+    {
+      "id": "d",
+      "text": "Neither: rain never gets that deep"
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:12.746Z",
+    "reviewedBy": "review-bar"
+  }
+}

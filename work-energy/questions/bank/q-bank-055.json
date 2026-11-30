@@ -1,0 +1,42 @@
+{
+  "id": "q-bank-055",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "levers-and-classes",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A gardener uses a wheelbarrow. The wheel is the fulcrum. The soil sits in the tray, and she lifts the handles. What lies in the middle?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The fulcrum" },
+      "feedback": { "en": "The wheel is the fulcrum, and it is at the front end, not in the middle." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The effort" },
+      "feedback": { "en": "Her hands lift at the handles, which are at the back end." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The load" },
+      "feedback": { "en": "Right. Wheel, then soil, then handles. The load is in the middle, so it is a Class II lever." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It depends on the weight of soil" },
+      "feedback": { "en": "The order of the three parts is fixed by the shape of the barrow, not by how much soil is in it." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Going from front to back: the wheel (fulcrum), the soil (load), the handles (effort). The load is in the middle. That makes a wheelbarrow a Class II lever."
+  },
+  "hints": [
+    { "en": "List the three parts from the front of the barrow to the back." }
+  ],
+  "tags": ["lever", "class-2-lever"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

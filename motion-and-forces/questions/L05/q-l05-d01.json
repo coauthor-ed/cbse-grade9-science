@@ -1,0 +1,99 @@
+{
+  "id": "q-l05-d01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "position-time-graph",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A bicycle's position-time line is flat at 25 m from 0 s to 20 s. What is the bicycle's velocity?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "25 m/s"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "25 m is the height of the line, the bicycle's position. At 25 m/s it would be 25 m further on each second, but its position stays at 25 m."
+      },
+      "misconception": "graph-height-is-velocity"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "1.25 m/s"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$25 \\div 20 = 1.25$ divides the position by the time. Velocity uses the change in position: $25 - 25 = 0$ m in the 20 s."
+      },
+      "misconception": "velocity-is-position-over-time"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "0 m/s"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The position is 25 m at 0 s and 25 m at 20 s, so the change is $25 - 25 = 0$ m and the velocity is $0 \\div 20 = 0$ m/s. The bicycle is at rest, 25 m from the origin."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Velocity = change in position / change in time $= (25 - 25) \\div (20 - 0) = 0 \\div 20 = 0$ m/s. A flat line means the body is at rest; its height only says where it is."
+  },
+  "hints": [
+    {
+      "en": "Read the position at 0 s and at 20 s."
+    }
+  ],
+  "tags": [
+    "position-time-graph",
+    "rest"
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The line is at 25 m, so the bicycle goes at 25 m/s."
+      },
+      "feedback": {
+        "en": "The 25 m is read on the position axis, so it is where the bicycle is. Its position is 25 m at 0 s and still 25 m at 20 s."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The position is the same at 0 s and at 20 s, so it does not change."
+      },
+      "feedback": {
+        "en": "Right. The change in position is $25 - 25 = 0$ m, so the velocity is $0 \\div 20 = 0$ m/s."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Velocity is the position divided by the time, 25 m over 20 s."
+      },
+      "feedback": {
+        "en": "That divides one position by one time. Velocity is the change in position divided by the change in time: $(25 - 25) \\div (20 - 0) = 0$ m/s."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

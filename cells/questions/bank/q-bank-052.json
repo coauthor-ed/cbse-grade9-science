@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-052",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "growth-and-cell-division",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Skin cells are lost every day. How does the body replace them?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Skin cells grow much larger"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Cells can grow only up to a certain size. New cells come from division."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Old skin cells join together"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Cells do not join to make new cells. A new cell comes from an existing cell that divides."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Blood cells turn into skin cells"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Skin cells are replaced by division of skin cells, not by other kinds of cell."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Skin cells divide into new cells"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Skin cells divide continuously to replace the cells that are lost."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Cell division forms new cells from existing cells. It lets the body grow, repair damaged tissue and replace old cells. Skin cells divide continuously to replace the ones that are lost."
+  },
+  "hints": [
+    {
+      "en": "Where does a new cell come from?"
+    }
+  ],
+  "tags": [
+    "cell-division",
+    "replacement"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:29.711Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

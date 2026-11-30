@@ -1,0 +1,126 @@
+{
+  "id": "q-bank-021",
+  "type": "semantic-descriptive@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "plant-and-animal-tissues",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 180,
+  "poolable": true,
+  "prompt": {
+    "en": "A cow stands in a field for some hours and then lies down to rest. A coconut palm stands in the same field for fifty years and never rests. Explain why the palm does not get tired."
+  },
+  "rubric": [
+    {
+      "id": "muscle-tires",
+      "label": {
+        "en": "Muscle holds a body up only while it uses energy, so it tires"
+      },
+      "level1": {
+        "en": "Think of holding a full bag out with a straight arm. What happens to your arm after a minute or two?"
+      },
+      "clue": {
+        "en": "Muscle stays tight only while it keeps using energy, so it gets tired. This is why the cow must rest."
+      },
+      "level2Template": {
+        "en": "Muscle stays tight only while it keeps using ___, so the cow gets tired."
+      },
+      "accepted": [
+        "energy",
+        "its energy",
+        "energy all the time"
+      ]
+    },
+    {
+      "id": "wall-no-energy",
+      "label": {
+        "en": "A cell wall stays stiff without using any energy"
+      },
+      "level1": {
+        "en": "What holds the palm up, and does it have to keep working?"
+      },
+      "clue": {
+        "en": "The stiff cell walls of the palm hold it up. Once a wall is made, it keeps its shape without using any energy."
+      },
+      "level2Template": {
+        "en": "A cell wall keeps its shape without using any ___."
+      },
+      "accepted": [
+        "energy",
+        "energy at all",
+        "any energy"
+      ]
+    },
+    {
+      "id": "walls-together",
+      "label": {
+        "en": "Thousands of walled cells side by side make the whole stem firm"
+      },
+      "level1": {
+        "en": "Many cells lie side by side in the stem. What does each one have around it?"
+      },
+      "clue": {
+        "en": "Every plant cell has a stiff wall, and the walls of many cells together make the stem firm and upright."
+      },
+      "level2Template": {
+        "en": "Every cell in the stem has a stiff ___, and together these make the stem firm."
+      },
+      "accepted": [
+        "wall",
+        "cell wall",
+        "walls"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Why the cow rests"
+      },
+      "text": {
+        "en": "Muscle stays tight only while it keeps using ___, so it gets tired and the cow must lie down."
+      },
+      "rubricId": "muscle-tires"
+    },
+    {
+      "eyebrow": {
+        "en": "Why the palm does not"
+      },
+      "text": {
+        "en": "A cell wall keeps its shape without using any ___, so the palm has nothing to get tired."
+      },
+      "rubricId": "wall-no-energy"
+    },
+    {
+      "eyebrow": {
+        "en": "How the whole stem is firm"
+      },
+      "text": {
+        "en": "Thousands of cells with a stiff ___ lie side by side, and together they make the whole stem firm."
+      },
+      "rubricId": "walls-together"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "answerMode": "text",
+  "explanation": {
+    "en": "A cow holds itself up with muscle, and muscle works only while it uses energy, so it tires. A palm is held up by the stiff walls of its cells. A wall keeps its shape without using any energy, so the palm never tires."
+  },
+  "hints": [
+    {
+      "en": "Think about what keeps a muscle tight and what keeps a cell wall stiff."
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:20.483Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

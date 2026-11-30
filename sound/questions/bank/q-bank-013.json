@@ -1,0 +1,92 @@
+{
+  "id": "q-bank-013",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "sound-propagation-and-media",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each case: can the sound reach the listener or not?"
+  },
+  "categories": [
+    {
+      "id": "reaches",
+      "label": {
+        "en": "The sound can reach the listener"
+      }
+    },
+    {
+      "id": "cannot",
+      "label": {
+        "en": "No sound reaches: nothing to carry it"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-diver-boat",
+      "text": {
+        "en": "A diver deep in the sea listens to a boat's engine above."
+      },
+      "correctCategoryId": "reaches"
+    },
+    {
+      "id": "chip-satellite",
+      "text": {
+        "en": "A satellite breaks apart in space. An astronaut 1 km away listens for the bang."
+      },
+      "correctCategoryId": "cannot"
+    },
+    {
+      "id": "chip-drill-wall",
+      "text": {
+        "en": "Your neighbour drills into the wall between your two flats."
+      },
+      "correctCategoryId": "reaches"
+    },
+    {
+      "id": "chip-station-fan",
+      "text": {
+        "en": "An astronaut inside the air-filled space station listens to a fan."
+      },
+      "correctCategoryId": "reaches"
+    },
+    {
+      "id": "chip-sun-blast",
+      "text": {
+        "en": "A huge blast on the Sun, listened for by people on the Earth."
+      },
+      "correctCategoryId": "cannot"
+    },
+    {
+      "id": "chip-milk-steel",
+      "text": {
+        "en": "A spoon taps a steel glass full of milk. A friend has her ear on the glass."
+      },
+      "correctCategoryId": "reaches"
+    }
+  ],
+  "explanation": {
+    "en": "Sound needs a medium, and solids, liquids and gases are all media. Sea water, a wall, the air inside a space station and a steel glass can all carry sound. Space outside the station, and between the Sun and the Earth, is nearly a vacuum. There is nothing to carry the sound, so none reaches the listener."
+  },
+  "hints": [
+    {
+      "en": "Is there any matter between the source and the listener?"
+    },
+    {
+      "en": "Space outside a spacecraft is nearly a vacuum."
+    }
+  ],
+  "tags": [
+    "medium",
+    "vacuum"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: replaced; old categories (solid/liquid/gas/none) and the spoons-under-water chip repeated L02 q-l02-s03; new question asks only whether a medium is there"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

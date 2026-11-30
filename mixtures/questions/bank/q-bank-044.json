@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-044",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "colloids",
+  "bloomLevel": "understand",
+  "stem": { "en": "Sunlight enters a dark room through a small hole in the roof. You can see the path of the beam. Why?" },
+  "options": [
+    { "id": "a", "text": { "en": "Dust in the air scatters light" } },
+    { "id": "b", "text": { "en": "Air itself glows in sunlight" }, "feedback": { "en": "Air does not glow. Without particles in it, the path stays invisible." } },
+    { "id": "c", "text": { "en": "The hole bends the light" }, "feedback": { "en": "The hole only makes the beam narrow. Something in the room makes its path show." } },
+    { "id": "d", "text": { "en": "The dark walls reflect it" }, "feedback": { "en": "Dark walls take in light. The light reaching your eye comes from the beam's path." } }
+  ],
+  "correctOptionId": "a",
+  "explanation": { "en": "Tiny particles of dust and smoke float in the air of the room. They scatter some of the light sideways, out of the beam and into your eyes, so you see its path. Scattering of light by particles is the Tyndall effect." },
+  "hints": [
+    { "en": "For you to see a beam from the side, something must send light sideways." }
+  ],
+  "tags": ["tyndall-effect"],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged id; new setting (dark room, source:1246-1248), options rewritten"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

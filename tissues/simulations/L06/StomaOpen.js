@@ -180,6 +180,21 @@ export class StomaOpen extends SvgScene {
     + ' svg .so-shrink { animation: so-shrink .9s ease-out both; } @keyframes so-shrink { from { transform: scaleX(1.16); } }'; }
   stageHeight(st) { return st.portrait ? 430 : 400; }
   enter(step) { this.open = 1; this.air = 'dry'; this._moved = ''; }
+  // Per-view text: each step names only what it shows, in its current state; the last step (hot, dry) carries the full label.
+  _aria() {
+    const step = this.stepIndex;
+    if (step === 0) return 'A peel of the lower skin of a leaf under a microscope: flat, jigsaw-shaped epidermis cells, with several tiny pores called stomata among them. Each stoma lies between two bean-shaped cells.';
+    if (step === 1) return 'One stoma close up: a pore between two bean-shaped guard cells. ' + (this.open ? 'The guard cells are full of water and swollen, and the pore is open.' : 'The guard cells have lost water and shrunk, and the pore is closed.');
+    if (step === 2) return 'A cut through a leaf at one open stoma: the leaf cells, an air space just inside the pore, and the outside air below. Carbon dioxide goes into the leaf through the open pore, while oxygen and water vapour come out.';
+    if (this.air === 'dry') return this.constructor.ARIA_LABEL;
+    return 'A cut through a leaf at one stoma, in cool, damp air: the pore stays open. Carbon dioxide goes in, and oxygen and water vapour come out.';
+  }
+  repaint() {
+    super.repaint();
+    const t = this._aria();
+    this.root?.setAttribute('aria-label', t);
+    this.root?.querySelector('.sv-main')?.setAttribute('aria-label', t);
+  }
   _act(a, v) {
     if (a === 'water' && this.stepIndex === 1) {
       const was = this.open; this.open = v === 'in' ? 1 : 0; this._moved = this.open > was ? 'so-swell' : this.open < was ? 'so-shrink' : '';
@@ -199,8 +214,8 @@ export class StomaOpen extends SvgScene {
       if (step === 0) {
         const st0 = [[-0.42, -0.3, 0.8], [0.22, -0.46, 0.4], [0.5, 0.12, 0.9], [-0.1, 0.36, 0.6], [-0.6, 0.38, 0.2], [0.14, -0.04, 1]];
         const L = R * 0.34, holes = st0.map(([a, b]) => [cx + a * R, cy + b * R, L * 0.42, L * 0.58]);
-        body += jigsaw(cx - R, cy - R, 2 * R, 2 * R, R * 0.3, 4, holes);
-        st0.forEach(([a, b, op], i) => { body += guardPair(cx + a * R, cy + b * R, L, op, { seed: i + 2, k: 0.7 }); });
+        body += `<g data-narr="peel">${jigsaw(cx - R, cy - R, 2 * R, 2 * R, R * 0.3, 4, holes)}</g>`;
+        st0.forEach(([a, b, op], i) => { body += `<g data-narr="stoma">${guardPair(cx + a * R, cy + b * R, L, op, { seed: i + 2, k: 0.7 })}</g>`; });
         s += eyepiece(W, H, cx, cy, R, body, { id: 'so-e0' });
         s += `<path d="M${n1(cx + R * 0.14 + L * 0.34)} ${n1(cy - R * 0.04)}L${n1(cx + R * 0.36)} ${n1(cy - R * 0.2)}" style="fill:none;stroke:${INK};stroke-width:2.4"/>` + label(cx + R * 0.38, cy - R * 0.22, 'stoma', { size: fs + 2, display: true, anchor: 'start' });
         s += label(cx - R * 0.36, cy + R * 0.12, 'epidermis cell', { size: fs });

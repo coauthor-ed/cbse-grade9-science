@@ -1,0 +1,56 @@
+{
+  "id": "q-l06-d2",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Suppose an electron in an atom were standing completely still, and the only force on it were the pull from the positive nucleus. What would happen to it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It would be pulled straight into the nucleus, because nothing keeps it away."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It would stay where it is, because a still object has no reason to move."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A still object stays still only when no force acts on it. The nucleus pulls on the electron, so the electron would start to move towards the nucleus."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It would go round the nucleus in a circle, because that is what electrons do."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "To go round in a circle, an electron must already be moving sideways. An electron that starts still has no sideways motion, so the pull would take it straight inwards."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A still electron feels only the pull of the nucleus, so it would fall straight in, and atoms would collapse at once. They do not, so electrons are not still: in Bohr's model they keep moving and keep their energy."
+  },
+  "hints": [
+    {
+      "en": "Ask what force acts on a still electron, and which way that force points."
+    }
+  ],
+  "tags": [
+    "bohr-model",
+    "still-electron",
+    "refutation"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+    "flags": []
+  }
+}

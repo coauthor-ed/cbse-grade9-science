@@ -19,21 +19,35 @@
       "text": {
         "en": "Salt is ionic and so it is a metal, and metals conduct electricity."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "only-metals-conduct",
+      "probe": {
+        "en": "A metal wire conducts even when it is solid. In the bulb test, did a dry crystal of salt light the bulb?"
+      },
+      "feedback": {
+        "en": "Salt is not a metal. Solid salt does not conduct at all, while a metal does. Salt water conducts for another reason: salt puts ions into the water, and moving ions carry charge."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Sugar molecules are larger than ions, so they block the current in the water."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nothing in the sugar water is being blocked, because it has no moving charges that could be stopped. The bulb stays dark because there is no charge to carry, not because something is in the way."
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "Water makes ions from salt but cannot make ions from sugar, because sugar is sweet."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "water-makes-ions",
+      "feedback": {
+        "en": "Water does not make the ions. They were already in the dry salt crystal, and water only sets them free to move. Sugar has no ions for water to set free, and being sweet has nothing to do with it."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -52,6 +66,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A current needs charged particles that are free to move, and only the salt puts such particles into the water."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Salt molecules are charged and sugar molecules are not."
+      },
+      "feedback": {
+        "en": "Salt has no molecules. Its crystal is made of ions, and the ions are the charged particles. Sugar molecules are neutral, which is true, but the charge in salt water is carried by ions and not by salt molecules."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Salt dissolves in water and sugar does not."
+      },
+      "feedback": {
+        "en": "Both dissolve completely, as the two beakers in this lesson showed. What differs is what each puts into the water, and not whether it dissolves."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

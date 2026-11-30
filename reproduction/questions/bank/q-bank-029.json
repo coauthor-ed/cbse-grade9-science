@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-029",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "flower-structure-and-whorls",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A pumpkin plant in Imran's garden has two kinds of yellow flowers. One kind has stamens but no pistil. The other has a pistil but no stamens. Which statement about these flowers is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both are complete, as both have sepals and petals."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sepals and petals are not enough. A complete flower has all four parts."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Only the one with a pistil is complete, as it can form fruit."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Forming fruit does not make a flower complete. This flower has no stamens."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Neither is complete, as each lacks one of the four parts."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. A complete flower has sepals, petals, stamens and a pistil. Each of these lacks one."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Only the one with stamens is complete, as it makes pollen."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Making pollen does not make a flower complete. This flower has no pistil."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A complete flower has four parts: sepals, petals, stamens and a pistil. A pumpkin flower with stamens but no pistil can give pollen but cannot form a fruit. A flower with a pistil but no stamens can form a fruit only if pollen reaches it. Neither has all four parts, so neither is complete."
+  },
+  "hints": [
+    {
+      "en": "Count the four parts in each flower."
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: key term 'unisexual' is not in the chapter or lessons; item now asks about a complete flower (source 11.2.2, L04 record table); stem in short sentences; key c"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

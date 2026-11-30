@@ -26,8 +26,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "This forgets the copy made before division."
-      }
+        "en": "Each daughter cell must do every job the parent did. Would 4 be enough?"
+      },
+      "misconception": "cells-mitosis-halves"
     },
     {
       "id": "b",
@@ -68,5 +69,32 @@
     {
       "en": "Compare the daughter cells with the parent cell."
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Sharing 8 chromosomes between two cells leaves 4 in each."
+      },
+      "feedback": {
+        "en": "That would be true if nothing were copied. Count what the cell holds just before it splits."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The 8 chromosomes are copied first, then one copy of each goes to each daughter cell."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Copying makes 16 chromosomes, and each daughter cell keeps all 16."
+      },
+      "feedback": {
+        "en": "Copying doubles each chromosome, but the two copies part, one to each daughter cell."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

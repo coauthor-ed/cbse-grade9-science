@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-063",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch2",
+  "topicId": "cell-theory-and-lifespan",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Is each statement about the life and death of cells true or false?"
+  },
+  "statements": [
+    {
+      "id": "1",
+      "text": {
+        "en": "Dead cells in the body are replaced by new cells that do the same work."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "2",
+      "text": {
+        "en": "A body cell lives as long as the whole body does."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Every cell has a definite life span. Many cells die and are replaced while the body lives on."
+      }
+    },
+    {
+      "id": "3",
+      "text": {
+        "en": "Problems can arise if cells die too early or too late."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "4",
+      "text": {
+        "en": "Programmed cell death helps to form the fingers of an embryo."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    }
+  ],
+  "explanation": {
+    "en": "Cells grow, divide, work and die when they are no longer needed. New cells replace the dead ones. So a cell does not live as long as the body. Programmed cell death removes cells between the fingers, and without it we would have webbed hands."
+  },
+  "hints": [
+    {
+      "en": "Does one cell last as long as a person does?"
+    }
+  ],
+  "tags": [
+    "cell-lifespan",
+    "programmed-cell-death"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:31.209Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

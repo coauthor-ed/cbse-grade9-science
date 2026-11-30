@@ -1,0 +1,97 @@
+{
+  "id": "q-l14-a01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "third-law-of-motion",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A rocket stands on its launch pad. The engine fires, and the rocket rises. What pushes the rocket up?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Hot gas pushes on the ground and the air, and they push the rocket up."
+      },
+      "isCorrect": false,
+      "misconception": "rocket-needs-air",
+      "feedback": {
+        "en": "The ground and the air are not needed. The push on the rocket comes from the gas it throws out."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The engine pushes gas down, and the gas pushes the rocket up."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The fuel burns away, so the rocket gets lighter and rises."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Getting lighter is not a force. Something must push the rocket up for it to rise."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A rocket also changes its velocity far out in space, where there is no ground and no air."
+      },
+      "feedback": {
+        "en": "Right. So the push cannot come from the ground or the air. It comes from the gas, as with the balloon on the thread."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Without the ground under it, the gas would have nothing to push against."
+      },
+      "feedback": {
+        "en": "The balloon on the thread was pushed by the air it threw out, not by the room air around it. The gas does not need anything to push against."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A lighter rocket needs no upward force to rise."
+      },
+      "feedback": {
+        "en": "To start rising from rest, the rocket must speed up, and that needs a net upward force."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The engine pushes gas out downwards. By the third law, the gas pushes the rocket upwards with an equal force. When this force is larger than the weight of the rocket, the net force is upwards and the rocket lifts off. No ground or air is needed."
+  },
+  "hints": [
+    {
+      "en": "Which two objects make the force pair here?"
+    }
+  ],
+  "tags": [
+    "third-law-of-motion"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

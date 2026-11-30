@@ -139,6 +139,22 @@ export class JointTypes extends SvgScene {
   static ARIA_LABEL = 'Four kinds of joint moving. Shoulder: the round head of the upper arm bone in a shallow hollow of the shoulder bone, the collarbone beside it; the arm swings sideways, up, forwards and round in a circle. Elbow and knee: hinge joints that bend and straighten in one direction only; the kneecap sits in front of the knee. Pivot: the skull sits on the top of the backbone and turns from side to side round a peg. Fixed: the bones of the skull are joined along wavy lines and do not move.';
   static CONTROLS = [];
 
+  // Per-view text: each step names only the joint it shows; the last step (all four) carries the full label.
+  _aria() {
+    const step = this.stepIndex;
+    if (step === 0) return 'Ball and socket joint at the shoulder: the round head of the upper arm bone in a shallow hollow of the shoulder bone, the collarbone beside it. The arm swings forward, back, sideways and round in a circle.';
+    if (step === 1) return 'Hinge joints: the elbow, and the knee with its kneecap in front. Each bends and straightens in one direction only.';
+    if (step === 2) return 'Pivot joint: the skull sits on the top of the backbone. Seen from above, the skull turns from side to side round a peg.';
+    if (step === 3) return 'Fixed joints: the bones of the skull are joined along wavy lines and do not move.';
+    return this.constructor.ARIA_LABEL;
+  }
+  repaint() {
+    super.repaint();
+    const t = this._aria();
+    this.root?.setAttribute('aria-label', t);
+    this.root?.querySelector('.sv-main')?.setAttribute('aria-label', t);
+  }
+
   css() { return '.svs { padding: 6px; } .sim-dom-root--portrait.svs { padding: 2px 0; }' + BODY_CSS; }
   stageHeight(st) { return st.portrait ? 440 : 430; }
   paint(st) {

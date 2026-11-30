@@ -10,7 +10,7 @@ But in most cycles the egg is released about **14 days before the next period**.
 <!-- STEP -->
 ## Try three cycle lengths
 
-Press **21 days**, **28 days** and **35 days** and watch the egg's day on the track.
+<!-- CUE:focus.all -->Press **21 days**, **28 days** and **35 days** and watch the egg's day on the track.
 
 - A 21-day cycle gives about day 7.
 - A 28-day cycle gives about day 14.

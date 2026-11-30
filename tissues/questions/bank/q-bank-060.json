@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-060",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "bones-muscles-joints",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A patient with a blood disorder gets a bone marrow transplant. What is given to the patient?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Platelets from a healthy person"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Platelets only help blood to clot. A transplant gives cells that can divide and make new cells."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A new piece of healthy bone"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A bone is not what is given. The useful part is the stem cells that sit inside the bone marrow."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Stem cells from a healthy person"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Plasma from a healthy person"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Plasma is only the liquid part of blood. It has no cells that divide to make new blood cells."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Stem cells in the bone marrow are special cells that can divide and make new cells. In a bone marrow transplant, stem cells from a healthy person are given to patients with blood disorders."
+  },
+  "hints": [
+    {
+      "en": "Which special cells in bone marrow can divide and make new cells?"
+    }
+  ],
+  "tags": [
+    "stem cells"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer D 2026-11-19: key c; source chapter lines 677-682; new blood cells made in marrow comes from lesson block blk-l08-n03"
+    ],
+    "reviewedAt": "2026-11-19T13:44:25.176Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

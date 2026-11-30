@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-059",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "uniform-circular-motion",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A merry-go-round turns anticlockwise, seen from above. A girl is at its lowest point on the page. Which way is her velocity?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Up the page, towards the centre"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The velocity is not along the radius. It touches the circle at her point."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Down the page, away from centre"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "She does not move away from the centre. The velocity is along the tangent."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "To the left, along the tangent"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is the tangent, but the wrong way. Anticlockwise at the lowest point means moving to the right."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "To the right, along the tangent"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The velocity is along the tangent. Anticlockwise at the lowest point is to the right."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "At each point, the velocity is along the tangent. At the lowest point, the tangent is a horizontal line. Going anticlockwise, the girl moves from the lowest point up the right side of the circle. So her velocity points to the right."
+  },
+  "hints": [
+    {
+      "en": "Draw the circle. At the lowest point, draw the line that touches it. Then follow the anticlockwise turn."
+    }
+  ],
+  "tags": [
+    "uniform-circular-motion",
+    "tangent",
+    "direction"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:12.859Z"
+  }
+}

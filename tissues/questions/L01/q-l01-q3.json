@@ -19,8 +19,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Carrying messages needs cells of a special kind, like nerve cells. A clump of amoeba-like cells has no such group."
-      }
+        "en": "Having more cells to pass a message along is not the same as having cells that can pass one. Think about what each amoeba-like cell in the clump is able to do."
+      },
+      "misconception": "tis-cell-count-decides"
     },
     {
       "id": "b",
@@ -29,8 +30,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Each cell moves on its own, so the pulls do not add up in one direction. Moving a whole body needs a group of cells that do only that job."
-      }
+        "en": "Each cell in the clump moves on its own, in its own direction, so a thousand small pulls do not add up to one strong pull."
+      },
+      "misconception": "tis-cell-count-decides"
     },
     {
       "id": "c",
@@ -69,5 +71,32 @@
     "aiConversionHash": "36fe42f0",
     "reviewedAt": "2026-08-30T00:00:00.000Z"
   },
-  "correctOptionId": "c"
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A bigger clump can do more, because it has more cells working."
+      },
+      "feedback": {
+        "en": "More cells do more of the same work: more food taken in, more dividing. They do not add a new kind of work."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each cell still does every job alone, so none does a new job."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Cells that touch each other share out their jobs between them."
+      },
+      "feedback": {
+        "en": "Touching is not sharing. Every cell in the clump still takes in food, moves and divides for itself, just as an amoeba does."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

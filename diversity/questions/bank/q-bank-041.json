@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-041",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "simple-animals",
+  "bloomLevel": "understand",
+  "stem": { "en": "These statements are about sponges. Is each one true or false?" },
+  "shuffle": true,
+  "statements": [
+    { "id": "1", "text": { "en": "A sponge's cells form tissues, as in Hydra." }, "isTrue": false, "modelCorrection": { "en": "A sponge has many cells, but they are not organised into tissues or organs." } },
+    { "id": "2", "text": { "en": "Water leaves a sponge through a larger opening." }, "isTrue": true },
+    { "id": "3", "text": { "en": "Moving water carries waste away from sponge cells." }, "isTrue": true },
+    { "id": "4", "text": { "en": "A sponge moves slowly over rocks to find food." }, "isTrue": false, "modelCorrection": { "en": "A sponge stays fixed in one place. The water moves, not the sponge." } },
+    { "id": "5", "text": { "en": "A sponge taken out of water would soon lack food and oxygen." }, "isTrue": true }
+  ],
+  "explanation": { "en": "Water flows in through the many pores of a sponge and leaves through a larger opening. It brings food particles and oxygen to the cells and carries waste away. The sponge itself stays fixed. Its cells do not form tissues. Out of water, nothing would bring food or oxygen to its cells." },
+  "hints": [
+    { "en": "In a sponge, what does the moving: the animal, or the water?" }
+  ],
+  "tags": ["porifera", "sponge"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

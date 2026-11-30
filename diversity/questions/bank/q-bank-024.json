@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-024",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "plant-groups-water-to-land",
+  "bloomLevel": "understand",
+  "stem": { "en": "Thallophyta comes from thallos, an undifferentiated body, and phyton, a plant. What does the name tell you about these plants?" },
+  "options": [
+    { "id": "a", "text": { "en": "They live only in ponds" }, "isCorrect": false, "feedback": { "en": "The name says nothing about the home. It describes the body: a simple body, not divided into parts." } },
+    { "id": "b", "text": { "en": "No true roots, stems or leaves" }, "isCorrect": true, "feedback": { "en": "Yes. An undifferentiated body is not divided into roots, stems and leaves. It is a thallus." } },
+    { "id": "c", "text": { "en": "They are not real plants" }, "isCorrect": false, "feedback": { "en": "The ending phyta means plant. Algae belong to Kingdom Plantae." } },
+    { "id": "d", "text": { "en": "Their body is one single cell" }, "isCorrect": false, "feedback": { "en": "A simple body can still have many cells. Spirogyra is a thread of many cells." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "Phyta means plant, so these are plants. Thallos means an undifferentiated body. The body is not divided into true roots, stems and leaves. Such a body is called a thallus." },
+  "hints": [
+    { "en": "Which piece describes the body, and which piece says what kind of organism it is?" }
+  ],
+  "tags": ["thallophyta", "word-pieces"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

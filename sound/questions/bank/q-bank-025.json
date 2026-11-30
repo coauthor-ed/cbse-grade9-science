@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-025",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "wave-characteristics-and-speed",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "In a lab in Delhi, Rohan looks at a sound wave in a tube of air. He measures the distance from the middle of one compression to the middle of the next compression. What has he measured?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Frequency ($\\nu$)"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Frequency is the number of oscillations each second at one place. It is not a distance."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Time period ($T$)"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Time period is the time for one complete oscillation, in seconds. It is not a distance."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Wavelength ($\\lambda$)"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. The distance from one compression to the next is the wavelength."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Speed of sound ($v$)"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Speed is the distance the wave travels each second, in m/s. It is not the length of one wave."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The distance from one compression to the next, or from one rarefaction to the next, is the wavelength. It is written $\\lambda$ and measured in metres. On a density graph, it is the distance from one crest to the next."
+  },
+  "hints": [
+    {
+      "en": "Which of these is a distance, measured in metres?"
+    }
+  ],
+  "tags": [
+    "wavelength",
+    "compression"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: distractor 'Amplitude' (taught in L05) replaced by Frequency; option ids now a-d; stem shortened"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

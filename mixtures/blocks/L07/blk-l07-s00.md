@@ -12,7 +12,7 @@ Pick a jar and stir it.
 <!-- STEP -->
 ## Leave muddy water alone
 
-Now try muddy water. You might expect all the mud to sink if you only wait long enough. Move the clock forward and watch what happens.
+Now try <!-- CUE:focus.jar -->muddy water. You might expect all the mud to sink if you only wait long enough. Move the clock forward and watch what happens.
 
 The heavier mud particles settle at the bottom, but the water above can stay cloudy. The finest grains are so small that they sink very slowly, and there is still mud in that cloudy water.
 

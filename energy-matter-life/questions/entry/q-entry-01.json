@@ -1,0 +1,67 @@
+{
+  "id": "q-entry-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A glacier in the Himalaya melts a little every summer, and a river carries the water to a farm. A student says, \"The glacier ice and the river water are two different things.\" Which reply is best?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "They are the same water. The ice is solid water, and the river holds the same water after it melts."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The glacier is frozen water, and the melt becomes the river's liquid water."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "They are different, because ice belongs to one sphere and river water to another, so nothing passes between them."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The spheres are not separate stores. Water moves from the cryosphere to the hydrosphere when ice melts."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "They are different, because ice turns into air before it can reach the river."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Melting turns ice into liquid water, and it flows downhill. It does not need to become air."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "They are the same only in winter, when the river freezes."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The ice and the river are made of the same water at all times of the year, whether it is frozen or liquid."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Ice is solid water. When it melts, the same water becomes liquid and runs into the river. Matter moves from one sphere to another."
+  },
+  "tags": [
+    "entry",
+    "spheres",
+    "cryosphere",
+    "hydrosphere"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

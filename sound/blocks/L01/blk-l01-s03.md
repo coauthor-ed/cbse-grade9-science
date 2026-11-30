@@ -3,7 +3,7 @@
 <!-- STEP -->
 ## Watch until it stops
 
-Watch the band until it stops. The sound fades as the movement fades, and stops when the band stops.
+Watch the <!-- CUE:focus.band -->band until it stops. The sound fades as the movement fades, and stops when the band stops.
 
 The band is still stretched, and your finger is long gone. So the answer is b: the sound lasts as long as the band goes on moving to and fro.
 
@@ -17,6 +17,6 @@ A vibration is a to-and-fro movement, repeated again and again. One to-and-fro m
 <!-- STEP -->
 ## The source
 
-The object that vibrates and makes the sound is the **source** of the sound.
+The object that vibrates and makes the sound is the <!-- CUE:focus.band -->**source** of the sound.
 
 Here the source is the rubber band.

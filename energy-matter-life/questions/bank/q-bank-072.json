@@ -1,0 +1,100 @@
+{
+  "id": "q-bank-072",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "chapterId": "iesc1-ch13",
+  "topicId": "oxygen-cycle-human-impact",
+  "stem": {
+    "en": "Living things and fires use up oxygen from the air. What mainly restores it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Respiration in animals"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Respiration uses oxygen and releases CO$_2$. It does not restore oxygen."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Photosynthesis by plants"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Plants use sunlight, water and CO$_2$ to make glucose and release oxygen."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Burning of fossil fuels"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Burning uses oxygen and releases CO$_2$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Ozone in the stratosphere"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ozone blocks UV radiation. It does not restore the oxygen that living things use."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Plants use sunlight, water and CO$_2$ to make glucose, and they release oxygen as they do so."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Animals breathe out, and the air they give out is mostly oxygen."
+      },
+      "feedback": {
+        "en": "Animals use oxygen in respiration and release CO$_2$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A fire gives out heat and light, and that makes new oxygen."
+      },
+      "feedback": {
+        "en": "A fire uses oxygen and releases CO$_2$."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Respiration and combustion use oxygen. Photosynthesis is the process that restores it, using sunlight, water and CO$_2$ to form glucose and release oxygen."
+  },
+  "hints": [
+    {
+      "en": "Which process uses sunlight, water and CO$_2$ and gives out oxygen?"
+    }
+  ],
+  "tags": [
+    "oxygen-cycle",
+    "photosynthesis"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

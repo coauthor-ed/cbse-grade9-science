@@ -17,7 +17,16 @@
       "blockRef": "blocks/L08/blk-l08-s01b.json"
     },
     {
-      "blockRef": "questions/L02/q-l02-n01.json"
+      "blockRef": "questions/L02/q-l02-n01.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "micro-milli-factor": "detours/L02-d-mm-to-um.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L08/blk-l08-s04.json"

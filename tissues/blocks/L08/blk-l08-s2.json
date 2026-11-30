@@ -10,7 +10,8 @@
   "options": [
     {
       "id": "a",
-      "text": "Yes. The muscle still contracts, and contracting is what lifts the forearm."
+      "text": "Yes. The muscle still contracts, and contracting is what lifts the forearm.",
+      "misconception": "tis-movement-is-muscles-alone"
     },
     {
       "id": "b",
@@ -38,5 +39,32 @@
     "src": "simulations/L08/ArmLift.js",
     "position": "right",
     "role": "setup"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A contracting muscle moves whatever part of the body it sits beside, whether or not it is joined to it."
+      },
+      "feedback": {
+        "en": "A muscle does not move a part just by sitting next to it. Watch what its pull acts on."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A muscle moves a bone only by pulling on it, so its pull needs an unbroken path to the bone."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Cutting the tendon also cuts the nerve, so the muscle gets no signal to contract."
+      },
+      "feedback": {
+        "en": "Read the setup again: the nerve still signals the muscle, and the muscle still contracts."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

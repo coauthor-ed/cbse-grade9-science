@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-072",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "tissue-culture-uses",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 90,
+  "shuffle": true,
+  "statements": [
+    {
+      "id": "stop-dividing",
+      "text": {
+        "en": "The swellings of crown gall form when the cells of the stem stop dividing."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The swellings form because the cells divide rapidly and without control."
+      }
+    },
+    {
+      "id": "bacterium",
+      "text": {
+        "en": "A bacterium called Agrobacterium tumefaciens causes crown gall disease."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "studied-genes",
+      "text": {
+        "en": "Scientists studied how the crown gall bacterium passes its genetic material into plant cells."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "useful-genes",
+      "text": {
+        "en": "Agrobacterium is now used as a tool to put useful genes into plants."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Crown gall disease is caused by the bacterium Agrobacterium tumefaciens. Its swellings form because the cells divide rapidly and without control. Scientists studied how the bacterium passes genetic material into plant cells, and now use it to put useful genes into plants."
+  },
+  "hints": [
+    {
+      "en": "Ask whether a swelling means cells dividing less than usual or more than usual."
+    }
+  ],
+  "tags": [
+    "tissue culture"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer E 2026-11-19: false is statement 1 (FTTT); source chapter lines 791-799 (crown gall, Agrobacterium)"
+    ],
+    "reviewedAt": "2026-11-19T13:44:26.672Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

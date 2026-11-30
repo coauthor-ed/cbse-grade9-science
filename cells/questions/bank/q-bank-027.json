@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-027",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "membrane-and-cell-wall",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A student draws an onion peel cell after half an hour in strong sugar solution. She draws the whole cell smaller. What should she change?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Draw the inner content larger"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "In a strong solution, water leaves the cell. The inner content gets smaller."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Draw the outline unchanged"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Draw the wall thinner"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The wall does not change in size. The membrane is the part that pulls in."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Draw the membrane on the wall"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The wall does not shrink, so the membrane pulls away from it."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The cell loses water by osmosis, so the inner content shrinks and the membrane pulls away from the wall. The rigid wall keeps its size, so the outer outline stays the same. A gap shows between the two."
+  },
+  "hints": [
+    {
+      "en": "Which layer is rigid, and does it change size?"
+    }
+  ],
+  "tags": [
+    "plasmolysis",
+    "cell-wall"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:26.217Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

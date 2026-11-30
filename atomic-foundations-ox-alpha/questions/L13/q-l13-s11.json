@@ -1,22 +1,144 @@
 {
   "id": "q-l13-s11",
-  "type": "numeric-value@1",
+  "type": "math-workspace@1",
   "difficulty": "medium",
   "bloomLevel": "apply",
   "stem": {
     "en": "Find the formula unit mass of magnesium hydroxide, Mg(OH)₂. Atomic masses: Mg = 24 u, O = 16 u, H = 1 u."
   },
-  "expectedValue": 58,
-  "tolerance": 0.1,
-  "unit": "u",
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "plan": {
+    "need": "bracket",
+    "ask": {
+      "en": "Which tool fits this problem?"
+    },
+    "tools": [
+      {
+        "id": "bracket",
+        "label": {
+          "en": "Number after a bracket"
+        },
+        "asks": {
+          "en": "Does a number after a bracket apply to everything inside it?"
+        }
+      },
+      {
+        "id": "total",
+        "label": {
+          "en": "Add the masses"
+        },
+        "asks": {
+          "en": "Do I need to add masses to get a total?"
+        }
+      }
+    ]
+  },
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Mass of one OH (u)"
+      },
+      "slots": [
+        {
+          "id": "p1",
+          "label": "\\text{OH}",
+          "answer": "17",
+          "check": "equivalent"
+        }
+      ],
+      "hints": [
+        {
+          "slot": "p1",
+          "strategy": {
+            "en": "Find the mass of one OH first. Then use the 2 after the bracket."
+          }
+        },
+        {
+          "slot": "p1",
+          "strategy": {
+            "en": "Add the masses of one oxygen atom and one hydrogen atom to get one OH."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "shape": "slots",
+      "label": {
+        "en": "Mass of two OH (u)"
+      },
+      "slots": [
+        {
+          "id": "p2",
+          "label": "\\text{(OH)}_2",
+          "answer": "34",
+          "check": "equivalent"
+        }
+      ],
+      "hints": [
+        {
+          "slot": "p2",
+          "strategy": {
+            "en": "Use the 2 after the bracket."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "shape": "slots",
+      "label": {
+        "en": "Formula unit mass (u)"
+      },
+      "slots": [
+        {
+          "id": "p3",
+          "label": "\\text{Mg(OH)}_2",
+          "answer": "58",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "value": "42",
+          "slot": "p3",
+          "why": {
+            "en": "42 is 24 + 16 + 2, so only the hydrogen was doubled. The 2 after the bracket applies to everything inside it, to the oxygen as well as the hydrogen, so you need two whole OH groups."
+          }
+        },
+        {
+          "value": "41",
+          "slot": "p3",
+          "why": {
+            "en": "41 is 24 + 17, which counts only one OH group. The 2 after the bracket means there are two OH groups, so the mass of the OH, 17 u, must be doubled."
+          }
+        },
+        {
+          "value": "57",
+          "slot": "p3",
+          "why": {
+            "en": "57 is 24 + 32 + 1, so only the oxygen was doubled. The 2 after the bracket applies to the hydrogen as well, so both atoms of each OH are counted twice."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "p3",
+          "strategy": {
+            "en": "Add the mass of one magnesium atom."
+          }
+        }
+      ]
+    }
+  ],
   "explanation": {
     "en": "One hydroxide, OH, is 16 u + 1 u = 17 u. The 2 after the bracket counts two whole hydroxides, so that is 17 u × 2 = 34 u. With one magnesium the total is 24 u + 34 u = 58 u. If you got 42 u, you doubled only the hydrogen, and the 2 applies to everything inside the bracket."
   },
-  "hints": [
-    {
-      "en": "Find the mass of one OH first. Then use the 2 after the bracket."
-    }
-  ],
   "tags": [
     "formula-unit-mass",
     "brackets",
@@ -25,6 +147,7 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
   }
 }

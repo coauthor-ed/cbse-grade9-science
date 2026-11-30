@@ -5,7 +5,11 @@
   "options": [
     {
       "id": "a",
-      "text": "As separate pairs: each Na⁺ is joined to one Cl⁻, and the pairs are packed together like grains of rice in a sack."
+      "text": "As separate pairs: each Na⁺ is joined to one Cl⁻, and the pairs are packed together like grains of rice in a sack.",
+      "misconception": "salt-is-molecules",
+      "feedback": {
+        "en": "Moving an electron from one atom to another makes two ions, but it does not tie those two ions to each other for good. A grain holds about 3 followed by 18 zeros of each ion, so every Na⁺ has a very large number of Cl⁻ near it. The observation will test whether each Na⁺ stays with just one partner."
+      }
     },
     {
       "id": "b",
@@ -13,7 +17,10 @@
     },
     {
       "id": "c",
-      "text": "As sodium and chlorine atoms again, because each Na⁺ gives its electron back when it touches a Cl⁻."
+      "text": "As sodium and chlorine atoms again, because each Na⁺ gives its electron back when it touches a Cl⁻.",
+      "feedback": {
+        "en": "If each Na⁺ gave its electron back, the grain would be sodium and chlorine atoms again, with no charges left to hold it together. Giving the electron back would undo the change that made the ions. The observation will show what the ions do when they come close together."
+      }
     }
   ],
   "correctOptionId": "b",
@@ -21,6 +28,35 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "An ion attracts every oppositely charged ion near it, not only one partner."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Only one electron moved, so only one Na⁺ and one Cl⁻ are joined."
+      },
+      "feedback": {
+        "en": "One electron moves for each pair of atoms, but a grain holds a huge number of both ions. Making an ion does not decide how it is arranged afterwards. That depends on how the ions attract one another."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "When two ions touch, they give the electron back, so they cannot stay as ions."
+      },
+      "feedback": {
+        "en": "If the ions gave the electron back, the charges would disappear and nothing would hold the grain together. Salt is a hard solid, so the attraction between its ions is still there."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

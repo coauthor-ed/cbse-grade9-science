@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-004",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "division-of-labour-and-tissue",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "shuffle": true,
+  "statements": [
+    {
+      "id": "amoeba-one",
+      "text": {
+        "en": "An amoeba is one cell that does all the jobs of life."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "more-copies",
+      "text": {
+        "en": "Adding more identical cells to a clump gives the body new kinds of work."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "More identical cells give more of the same work, not new kinds of work."
+      }
+    },
+    {
+      "id": "clump-all",
+      "text": {
+        "en": "In a clump of identical cells, every cell still does every job."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "tissue-def",
+      "text": {
+        "en": "A tissue is a group of similar cells that work together on one specific job."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "An amoeba is one cell that does every job. Adding more identical cells only gives more of the same work, and each cell still does every job. A tissue is a group of similar cells that work together on one specific job."
+  },
+  "hints": [
+    {
+      "en": "Check each statement against what one cell, a clump of identical cells and a tissue can do."
+    }
+  ],
+  "tags": [
+    "division of labour"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:18.413Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

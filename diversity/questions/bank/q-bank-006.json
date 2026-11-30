@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-006",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "biodiversity-and-grouping",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "A scientist finds an animal she has never seen before. Which feature does she most likely look at first?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Its shape and size" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. Scientists often look at broad, easily visible features first, such as shape and size." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "How similar its DNA is" },
+      "isCorrect": false,
+      "feedback": { "en": "Genetic similarity is studied in detail using DNA. That comes later, after the visible features." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The structure of its cells" },
+      "isCorrect": false,
+      "feedback": { "en": "Cell structure needs a microscope. It is a detailed feature, looked at after the broad ones." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "How it produces young" },
+      "isCorrect": false,
+      "feedback": { "en": "Reproduction needs long watching. A quick look first gives external features." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Scientists often look at broad, easily visible features first, and then at more detailed ones. Shape and size are external features. Cell structure, reproduction and DNA need closer study."
+  },
+  "hints": [
+    { "en": "Which feature can she see without any tool?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["criteria"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-070",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "topicId": "classification-changes",
+  "bloomLevel": "understand",
+  "assertion": {
+    "en": "A beetle species described in 2021 must be a new kind of animal on Earth."
+  },
+  "reason": {
+    "en": "The year of description tells when people first described a species."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": { "en": "The Assertion is false. A recent date is about people, not about the age of the beetle's kind." },
+    "b": { "en": "The Assertion is false, so this cannot be the answer. Ask what the year really records." },
+    "c": { "en": "The Reason is true: the year records when people described it. It is the Assertion that is false." }
+  },
+  "explanation": {
+    "en": "The Reason is true. The year of description records when people described the species. That is why the Assertion is false. The beetle may have lived on Earth for a very long time before anyone described it. Fossils, not the year of naming, tell how old a group is."
+  },
+  "hints": [
+    { "en": "Does the year 2021 record something about the beetle, or about the people who studied it?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["classification-changes", "description-date", "fossils"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

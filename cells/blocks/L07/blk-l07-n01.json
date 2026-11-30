@@ -15,7 +15,8 @@
   "options": [
     {
       "id": "a",
-      "text": "Its chloroplasts go on making food and energy in the dark."
+      "text": "Its chloroplasts go on making food and energy in the dark.",
+      "misconception": "cells-chloroplast-not-mitochondria"
     },
     {
       "id": "b",
@@ -27,7 +28,6 @@
     }
   ],
   "correctOptionId": "c",
-  "deferVerdict": true,
   "simulation": {
     "src": "simulations/L07/NightLeafSetupScene.js",
     "position": "right",

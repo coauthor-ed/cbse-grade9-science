@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-004",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "position-and-reference",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "On a straight road, left of O is positive. A kite seller stands 25 m left of O. What is his position?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "+25 m"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. He is 25 m from O on the side that is positive here."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "-25 m"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Here the left of O is the positive side. A minus sign would put him on the right."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "25 m, with no sign"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A position needs a direction too. The sign gives it."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "0 m"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "0 m is the position of O itself. He is 25 m away from O."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The positive side is the side we choose. Here it is the left of O. He stands 25 m on that side, so his position is +25 m."
+  },
+  "hints": [
+    {
+      "en": "Which side of O did the question call positive?"
+    }
+  ],
+  "tags": [
+    "position",
+    "sign"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:05.778Z"
+  }
+}

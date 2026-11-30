@@ -1,0 +1,42 @@
+{
+  "id": "q-bank-001",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "work-constant-force",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "In which case is work done on the object named?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A girl holds a book still for an hour" },
+      "feedback": { "en": "The book does not move, so its displacement is zero. No work is done on it." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "A boy pushes a handcart $4\\ \\mathrm{m}$ along a road" },
+      "feedback": { "en": "Right. A force acts on the handcart and it moves along the force. So work is done on it." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A man pushes hard on a wall that stays still" },
+      "feedback": { "en": "He is tired, but the wall does not move. With no displacement, no work is done on the wall." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "A woman stands still with a bag on her head" },
+      "feedback": { "en": "The bag does not move, so no work is done on it, however long she stands." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Work is done on an object only when a force acts on it and the object moves along the force ($W = Fs$). Only the handcart moves. In the other cases the object stays still, so no work is done on it."
+  },
+  "hints": [
+    { "en": "Work needs two things: a force, and a displacement along that force." }
+  ],
+  "tags": ["work-definition", "zero-work"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

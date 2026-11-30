@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-058",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ions-ionic-formulae",
+  "bloomLevel": "understand",
+  "stem": { "en": "These statements are about cations and anions. Is each one true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "A cation forms when an atom loses one or more electrons." }, "isTrue": true, "modelCorrection": null },
+    { "id": "2", "text": { "en": "An anion has more protons than electrons." }, "isTrue": false, "modelCorrection": { "en": "An anion has gained electrons, so it has more electrons than protons." } },
+    { "id": "3", "text": { "en": "The name of every anion ends in -ide." }, "isTrue": false, "modelCorrection": { "en": "Only simple anions, and hydroxide, end in -ide. Sulfate and nitrate do not." } },
+    { "id": "4", "text": { "en": "Metals generally form cations, and non-metals generally form anions." }, "isTrue": true, "modelCorrection": null },
+    { "id": "5", "text": { "en": "An oxygen atom forms an anion by gaining two electrons." }, "isTrue": true, "modelCorrection": null }
+  ],
+  "explanation": { "en": "An atom that loses electrons has more protons than electrons, so it is a positive cation. An atom that gains electrons has more electrons than protons, so it is a negative anion. Metals generally lose electrons and non-metals generally gain them. Oxygen has 6 valence electrons, so it gains 2 and becomes the oxide ion. Simple anions end in -ide, but most groups of atoms, like sulfate, do not." },
+  "hints": [
+    { "en": "An electron is negative. Which way does the charge go when an atom gains one?" }
+  ],
+  "tags": ["cations", "anions", "ion-names"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

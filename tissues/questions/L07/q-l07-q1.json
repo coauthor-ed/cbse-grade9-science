@@ -20,7 +20,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "No. A hard matrix with calcium and phosphorus belongs to bone, a connective tissue. Epithelium has very little material between its cells."
-      }
+      },
+      "misconception": "tis-lining-gives-strength"
     },
     {
       "id": "b",
@@ -76,5 +77,32 @@
     "importBatchId": "sprint-duolingo-kurzgesagt",
     "convertedFrom": "semantic-descriptive@1",
     "reviewedAt": "2026-08-31T00:00:00.000Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A lining's main job is to hold the organ up, so gaps would make it weak."
+      },
+      "feedback": {
+        "en": "Holding the body up is the job of bone, a connective tissue. Think about what a lining keeps out."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The cells of a lining are packed close, and that tight packing is what stops germs and water from passing."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A lining carries messages, so gaps would break the path of the signal."
+      },
+      "feedback": {
+        "en": "Messages are carried by nervous tissue. A lining covers and lines."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

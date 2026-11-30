@@ -1,0 +1,83 @@
+{
+  "id": "q-bank-064",
+  "type": "sequence-order@1",
+  "difficulty": "olympiad",
+  "topicId": "echo-and-reverberation",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Asha stands on open ground facing a tall cliff and claps once. The echo comes back after $1.6$ s. She walks $102$ m straight towards the cliff and claps again. Now the echo comes back after $1.0$ s. She is not told the speed of sound, but it is the same for both claps. Put the steps that find how far she first stood from the cliff in order, first to last."
+  },
+  "items": [
+    {
+      "id": "step-first-trip",
+      "text": {
+        "en": "On the first clap, the sound travelled $340 \\times 1.6 = 544$ m in all."
+      }
+    },
+    {
+      "id": "step-shorter-trip",
+      "text": {
+        "en": "Standing $102$ m closer makes the sound's trip $2 \\times 102 = 204$ m shorter, because it goes out and back."
+      }
+    },
+    {
+      "id": "step-check",
+      "text": {
+        "en": "Check: from $272 - 102 = 170$ m away, the trip is $340$ m, which takes $1.0$ s. It matches."
+      }
+    },
+    {
+      "id": "step-speed",
+      "text": {
+        "en": "Those $204$ m took the extra $1.6 - 1.0 = 0.6$ s, so sound travels at $204 \\div 0.6 = 340$ m/s."
+      }
+    },
+    {
+      "id": "step-halve",
+      "text": {
+        "en": "Out and back: she first stood $544 \\div 2 = 272$ m from the cliff."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-shorter-trip",
+    "step-speed",
+    "step-first-trip",
+    "step-halve",
+    "step-check"
+  ],
+  "explanation": {
+    "en": "The speed of sound is not given, so find it first. Moving $102$ m closer cuts the out-and-back trip by $204$ m. The echo time falls by $0.6$ s, so sound covers $204$ m in $0.6$ s: $340$ m/s. Then the first echo: the sound travelled $340 \\times 1.6 = 544$ m there and back, so the cliff was $272$ m away. Check with the second clap: $170$ m away, a $340$ m trip, $1.0$ s. Both echoes are well over $0.1$ s, so both are heard as separate echoes."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-064.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "The speed of sound is missing. What do the two claps tell you that one clap cannot?"
+    },
+    {
+      "en": "Each step uses a number found in the step before it. Start with the step that uses only numbers from the question."
+    }
+  ],
+  "tags": [
+    "echo",
+    "speed-of-sound",
+    "round-trip",
+    "olympiad"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 olympiad tier 2026-11-19"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

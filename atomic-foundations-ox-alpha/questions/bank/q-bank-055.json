@@ -1,0 +1,26 @@
+{
+  "id": "q-bank-055",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "chapterId": "iesc1-ch8",
+  "topicId": "shells-valency",
+  "bloomLevel": "evaluate",
+  "stem": { "en": "X and Y are two of the first eighteen elements. Three clues are true:\n1. X tends to lose electrons, and Y tends to gain them.\n2. After that, X and Y each have as many electrons as a noble gas with two shells.\n3. One atom of X combines with two atoms of Y.\nWhich pair are X and Y?" },
+  "options": [
+    { "id": "a", "text": { "en": "X is sodium (11) and Y is oxygen (8)." }, "feedback": { "en": "Clue 2 fits, but sodium has valency 1 and oxygen 2. Then two sodium atoms combine with one oxygen atom: the numbers are the wrong way round." } },
+    { "id": "b", "text": { "en": "X is magnesium (12) and Y is fluorine (9)." } },
+    { "id": "c", "text": { "en": "X is magnesium (12) and Y is oxygen (8)." }, "feedback": { "en": "Clue 2 fits, but both have valency 2. Magnesium loses 2 and one oxygen gains 2, so they combine one to one, not one to two." } },
+    { "id": "d", "text": { "en": "X is magnesium (12) and Y is chlorine (17)." }, "feedback": { "en": "Clue 3 fits, but chlorine, 2,8,7, gains 1 and ends with 18 electrons. That matches argon, which has three shells, not two." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "The noble gas with two shells is neon, 2,8, with 10 electrons. Atoms that reach 10 by losing are sodium, magnesium and aluminium. Atoms that reach 10 by gaining are nitrogen, oxygen and fluorine. In clue 3, the electrons X loses must all be gained by the two Y atoms. So X loses twice as many as one Y gains. Magnesium loses 2, and each fluorine gains 1. So X is magnesium and Y is fluorine." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-055.json" } ] },
+  "hints": [
+    { "en": "Which noble gas has two shells? How many electrons does it have?" },
+    { "en": "List the atoms that reach that number by losing, and those that reach it by gaining." },
+    { "en": "In clue 3, the electrons lost by one X are gained by two Y atoms. How must their valencies compare?" }
+  ],
+  "tags": ["valency", "configuration", "noble-gas", "olympiad"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "approved", "flags": ["P-023 olympiad tier 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

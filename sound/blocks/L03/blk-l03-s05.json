@@ -4,7 +4,94 @@
   "markdownRef": "blocks/L03/blk-l03-s05.md",
   "simulation": {
     "src": "simulations/L03/PistonTubeScene-wave.js",
-    "position": "below"
+    "position": "below",
+    "whatIf": {
+      "ask": {
+        "en": "You push and pull the piston once every 2 s. What if you change how you move it? Pick a change."
+      },
+      "pick": "learner",
+      "params": {
+        "stroke": 22,
+        "period": 2
+      },
+      "levers": [
+        {
+          "id": "far",
+          "label": {
+            "en": "Push and pull one and a half times as far"
+          },
+          "set": {
+            "stroke": 33
+          },
+          "why": {
+            "en": "The piston moves one and a half times as far, so each particle is pushed one and a half times as far and swings one and a half times as far to and fro. You still push once and pull once every 2 s, so a compression still reaches the ear every 2 s. The red particle still swings about its own place: only the energy travels to the ear."
+          },
+          "misconceptions": [
+            {
+              "output": "stays",
+              "misconception": "sound-carries-the-air-along"
+            }
+          ]
+        },
+        {
+          "id": "often",
+          "label": {
+            "en": "Push and pull more often: once every 1.5 s instead of every 2 s"
+          },
+          "set": {
+            "period": 1.5
+          },
+          "why": {
+            "en": "Now one push and one pull take 1.5 s instead of 2 s. Each push and pull sends one compression, so a compression reaches the ear every 1.5 s instead of every 2 s: more of them arrive each minute. Each push goes just as far, so the red particle swings just as far as before, about its own place."
+          },
+          "misconceptions": [
+            {
+              "output": "stays",
+              "misconception": "sound-carries-the-air-along"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "swing",
+          "label": {
+            "en": "How far the red particle swings to and fro, compared with the start"
+          },
+          "kind": "number",
+          "unit": "times the start swing"
+        },
+        {
+          "id": "gap",
+          "label": {
+            "en": "Time from one compression to the next reaching the ear"
+          },
+          "kind": "number",
+          "unit": "s"
+        },
+        {
+          "id": "stays",
+          "label": {
+            "en": "Where the red particle goes"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "own",
+              "label": {
+                "en": "stays about its own place"
+              }
+            },
+            {
+              "id": "along",
+              "label": {
+                "en": "moves along to the ear"
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   "authoring": {
     "status": "human-approved",

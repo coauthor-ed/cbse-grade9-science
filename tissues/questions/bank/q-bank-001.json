@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-001",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "division-of-labour-and-tissue",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "The outer layer of a mango leaf is made of similar cells. Together they protect the leaf. What is this layer?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "One cell that does every job"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The layer has many cells, not one. A single cell doing every job is how an amoeba lives."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A tissue"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "A mix of unlike cells"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The cells of this layer are alike in structure and share one job. A mix of unlike cells is not one tissue."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A whole unicellular organism"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A unicellular organism is a single cell. This layer is only a part of a many-celled leaf."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A tissue is a group of cells, similar in structure, that work together to perform a specific function. The cells of the outer layer are alike, and their shared job is to protect the leaf."
+  },
+  "hints": [
+    {
+      "en": "Ask two things: are the cells alike, and do they share one job?"
+    }
+  ],
+  "tags": [
+    "tissue definition"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:18.060Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

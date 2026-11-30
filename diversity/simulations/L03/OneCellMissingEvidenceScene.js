@@ -20,7 +20,7 @@ export class OneCellMissingEvidenceScene extends BioStage {
       if (step === 0) s += `<circle cx="${ox + nx * k}" cy="${oy + ny * k}" r="${20 * k}" ${stroke(INK, 3)}/>`;
       const y0 = top + artH + 30, g = P ? 38 : 40;
       s += pill(cx, y0, 'One cell') + pill(cx, y0 + g, 'True nucleus', { on: step === 0 });
-      if (step === 1) s += pill(cx, y0 + g * 2, 'Cell wall: ?', { on: true, pop: true }) + pill(cx, y0 + g * 3 - 6, 'Feeding: ?', { on: true, pop: true });
+      if (step === 1) s += `<g data-narr="cell-wall">${pill(cx, y0 + g * 2, 'Cell wall: ?', { on: true, pop: true })}</g><g data-narr="feeding">${pill(cx, y0 + g * 3 - 6, 'Feeding: ?', { on: true, pop: true })}</g>`;
     });
     return s;
   }

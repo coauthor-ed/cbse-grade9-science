@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-043",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "simple-animals",
+  "bloomLevel": "understand",
+  "stem": { "en": "Follow some sea water as it passes through a sponge. Put what happens in order." },
+  "items": [
+    { "id": "1", "text": { "en": "Sea water enters through many small pores" } },
+    { "id": "2", "text": { "en": "The water flows through channels deep inside the body" } },
+    { "id": "3", "text": { "en": "Cells take food particles and oxygen from the water" } },
+    { "id": "4", "text": { "en": "Cells pass their waste into the water" } },
+    { "id": "5", "text": { "en": "The water leaves through a larger opening" } }
+  ],
+  "correctOrder": ["1", "2", "3", "4", "5"],
+  "explanation": { "en": "Water flows in through the pores all the time. Channels carry it deep inside, close to the cells. The cells take food particles and oxygen from it and give their waste to it. Then the water leaves through a larger opening, carrying the waste away." },
+  "hints": [
+    { "en": "The water must reach the cells before they can use it." }
+  ],
+  "tags": ["porifera", "sponge", "water-flow"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

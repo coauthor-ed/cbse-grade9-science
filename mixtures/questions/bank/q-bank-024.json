@@ -1,0 +1,21 @@
+{
+  "id": "q-bank-024",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "crystallization",
+  "bloomLevel": "understand",
+  "stem": { "en": "A hot copper sulfate solution is split in two. One half cools on the bench, the other in ice-cold water. True or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "The part in ice-cold water gives larger crystals, and sooner." }, "isTrue": false },
+    { "id": "2", "text": { "en": "The part on the bench gives large, well-shaped crystals." }, "isTrue": true },
+    { "id": "3", "text": { "en": "The two parts give two different compounds." }, "isTrue": false },
+    { "id": "4", "text": { "en": "The speed of cooling changes the size and shape of the crystals." }, "isTrue": true }
+  ],
+  "explanation": { "en": "Both parts give copper sulfate, in about the same amount. Slow cooling on the bench gives the particles time to form large, well-shaped crystals. Fast cooling in ice-cold water gives many small, poorly shaped crystals." },
+  "hints": [
+    { "en": "Cooling slowly gives the particles more time. What does that do to the crystals?" }
+  ],
+  "tags": ["crystallization", "crystal-size"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten (old SD hid its question in stem, object rubric, off-source fractionating column)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

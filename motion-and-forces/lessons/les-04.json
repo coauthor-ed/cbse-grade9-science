@@ -20,7 +20,16 @@
       "blockRef": "blocks/L04/blk-l04-n01.json"
     },
     {
-      "blockRef": "blocks/L04/blk-l04-s2.json"
+      "blockRef": "blocks/L04/blk-l04-s2.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "fast-means-accelerating": "detours/L04-d-steady-bus.json",
+          "default": null
+        },
+        "rejoin": "next",
+        "unless": "retired"
+      }
     },
     {
       "blockRef": "blocks/L04/blk-l04-s3.json"
@@ -30,6 +39,9 @@
     },
     {
       "blockRef": "blocks/L04/blk-l04-n03.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-t01.json"
     },
     {
       "blockRef": "questions/L04/q-l04-s5.json"
@@ -44,7 +56,25 @@
       "blockRef": "questions/L04/q-l04-n01.json"
     },
     {
-      "blockRef": "questions/L04/q-l04-s6.json"
+      "blockRef": "questions/L04/q-l04-t02.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-s6.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "acceleration-always-along-motion": "detours/L04-d-slowing-arrow.json",
+          "default": null
+        },
+        "rejoin": "retry",
+        "unless": "retired"
+      }
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-p00.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-p01.json"
     },
     {
       "blockRef": "blocks/L04/blk-l04-game.json"

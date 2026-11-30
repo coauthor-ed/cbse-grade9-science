@@ -1,0 +1,25 @@
+{
+  "id": "q-bank-030",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch8",
+  "difficulty": "hard",
+  "topicId": "gold-foil-nucleus",
+  "bloomLevel": "analyze",
+  "stem": { "en": "Imagine the experiment repeated with a foil of another metal. The foil has the same number of layers of atoms as the gold foil. Each nucleus of this metal has far less positive charge than a gold nucleus. How would the results change?" },
+  "options": [
+    { "id": "a", "text": { "en": "Fewer particles turn sharply or bounce back, because each nucleus gives a weaker push." } },
+    { "id": "b", "text": { "en": "More particles turn sharply, because a nucleus with less charge is easier to come close to." }, "feedback": { "en": "Coming close matters only because the push is strong there. With less charge, even a close pass gives a weaker push." } },
+    { "id": "c", "text": { "en": "Nothing changes, because the atoms are still mostly empty space." }, "feedback": { "en": "Empty space decides how many particles pass close to a nucleus. The charge decides how hard those close ones are pushed." } },
+    { "id": "d", "text": { "en": "No particle passes straight through, because the foil has more atoms in the way." }, "feedback": { "en": "The foil has the same number of layers of atoms. Most of each atom is still empty, so most particles still go straight." } }
+  ],
+  "correctOptionId": "a",
+  "explanation": { "en": "The number of layers is the same, so about as many particles pass close to a nucleus as before. What turns a close particle is the push between two positive charges. A nucleus with far less positive charge pushes far more weakly. So fewer particles turn sharply, and fewer still bounce back. Most particles still go straight through, as the atoms are still mostly empty." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-030.json" } ] },
+  "hints": [
+    { "en": "Two things decide a big turn: how close the particle comes, and how hard the nucleus pushes. Which one has changed?" },
+    { "en": "With the same number of atom layers, does the chance of passing close to a nucleus change?" }
+  ],
+  "tags": ["gold-foil", "nucleus", "charge", "thought-experiment"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19; plan said 'fewer protons': written as 'less positive charge' because protons come in les-05"], "reviewedAt": "2026-11-19" }
+}

@@ -24,7 +24,7 @@
     {
       "id": "c",
       "text": {
-        "en": "Thermal energy into electrical and mechanical energy."
+        "en": "Thermal energy into electrical energy and mechanical energy."
       },
       "isCorrect": false
     },
@@ -55,5 +55,32 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-03T12:26:50.051Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A fan turns, so it must be using up chemical energy, like a body using food."
+      },
+      "feedback": {
+        "en": "A fan has no fuel or food inside it. It runs only while it is plugged in and switched on."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The motor gets warm first, so heat is what drives the blades."
+      },
+      "feedback": {
+        "en": "The warmth is a side effect. Switch the supply off and the blades slow down and stop soon after, even while the motor is still warm."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "It works only while the supply is on; the blades then move and the motor warms a little."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

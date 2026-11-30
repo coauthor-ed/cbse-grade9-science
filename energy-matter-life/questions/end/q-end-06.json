@@ -1,0 +1,69 @@
+{
+  "id": "q-end-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "In a forest, fungi and bacteria break down fallen leaves. A student says, \"The nitrogen in the leaves goes back to the soil, so the energy in the leaves goes back too, and the trees use it again.\" Which reply is best?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The nitrogen goes round again and again, but the trees get new energy from sunlight."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Matter such as nitrogen is cycled, and plants capture energy from sunlight to make food."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Both the nitrogen and the energy go round and round the same way."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nutrients return to the soil for roots to reuse. The energy that runs the forest arrives as sunlight."
+      },
+      "misconception": "energy-cycles-like-nutrients"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Neither goes back, because the fungi use up all of it."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Decomposers return nutrients such as nitrogen to the soil. They do not use up the matter."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The energy goes back to the soil, and the nitrogen leaves for good."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is the wrong way round. The nitrogen is cycled, and the energy comes from the Sun."
+      },
+      "misconception": "energy-cycles-like-nutrients"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Matter such as carbon and nitrogen is passed on and reused. Visible light from the Sun gives the energy for photosynthesis, which feeds most living things."
+  },
+  "tags": [
+    "end",
+    "cycles",
+    "energy",
+    "matter"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

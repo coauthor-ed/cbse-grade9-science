@@ -1,0 +1,60 @@
+{
+  "id": "blk-l07-s05",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L07/blk-l07-s05.md",
+  "simulation": {
+    "src": "simulations/L07/GulfStreamScene.js",
+    "position": "right",
+    "whatIf": {
+      "ask": {
+        "en": "Bergen is at 60 degrees north. What if the warm water of the North Atlantic Drift did not reach it? Pick the change."
+      },
+      "pick": "learner",
+      "levers": [
+        {
+          "id": "nodrift",
+          "label": {
+            "en": "Stop the warm water from reaching Bergen"
+          },
+          "set": {
+            "drift": 0
+          },
+          "why": {
+            "en": "Nain, at about 56.5 degrees north, gets none of this warm water, a cold current runs down its coast, and its sea is frozen for months. Without the warm water, Bergen would be much more like Nain."
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "id": "harbourOpen",
+          "label": {
+            "en": "Bergen harbour in winter"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "open",
+              "label": {
+                "en": "Open all winter"
+              },
+              "value": 1
+            },
+            {
+              "id": "frozen",
+              "label": {
+                "en": "Icy, like Nain"
+              },
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:07.482Z",
+    "reviewedBy": "review-bar"
+  }
+}

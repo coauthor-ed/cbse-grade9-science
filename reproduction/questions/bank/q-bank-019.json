@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-019",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "meiosis-and-variation",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "Chromosomes are thread-like structures located inside the cell nucleus that carry genetic information."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "A human gamete, such as a sperm or an ovum, contains $23$ pairs of chromosomes."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "In a human child, all $46$ chromosomes in body cells are inherited entirely from the mother."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "Genetic variation helps a population of organisms adapt to environmental changes over time."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Statements 1 and 4 are true; statements 2 and 3 are false. Chromosomes are thread-like structures inside the nucleus that carry genes. Human gametes are haploid and contain $23$ individual chromosomes, not $23$ pairs ($46$ chromosomes). In body cells, each pair has one chromosome from the mother and one from the father, so 23 come from each parent. Variation gives differences among individuals, and these help some of them adapt to changing surroundings."
+  },
+  "hints": [
+    {
+      "en": "Pay close attention to whether gametes have $23$ single chromosomes or $23$ pairs."
+    },
+    {
+      "en": "Recall that sexual reproduction combines genetic material from two parents."
+    }
+  ],
+  "tags": [
+    "chromosomes",
+    "haploid",
+    "diploid",
+    "variation",
+    "statement-judgment"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: explanation in plain words (no maternal/paternal)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

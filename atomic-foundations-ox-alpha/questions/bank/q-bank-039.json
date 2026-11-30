@@ -1,0 +1,25 @@
+{
+  "id": "q-bank-039",
+  "type": "assertion-reason@1",
+  "chapterId": "iesc1-ch8",
+  "difficulty": "olympiad",
+  "topicId": "protons-neutrons",
+  "bloomLevel": "evaluate",
+  "assertion": { "en": "An oxygen nucleus holds together with 8 protons and 8 neutrons. Neutrons add no charge. So a nucleus with 80 protons should also hold together with just 80 neutrons." },
+  "reason": { "en": "Every proton pushes every other proton away. With ten times as many protons, a nucleus has far more than ten times as many pairs of protons pushing apart." },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": { "en": "Check the assertion against real nuclei. Heavy nuclei have many more neutrons than protons: uranium has 92 protons and 146 neutrons." },
+    "b": { "en": "Check the assertion against real nuclei. Heavy nuclei have many more neutrons than protons: uranium has 92 protons and 146 neutrons." },
+    "c": { "en": "Count the pairs. 8 protons make 28 pairs. 80 protons make 3160 pairs, more than 100 times as many." }
+  },
+  "explanation": { "en": "Count the pairs of protons. With 8 protons, each one pairs with 7 others: $8 \\times 7 \\div 2 = 28$ pairs. With 80 protons: $80 \\times 79 \\div 2 = 3160$ pairs. That is more than 100 times as many, for 10 times the protons. So the reason is true. Neutrons hold a nucleus together by sitting between the protons and by strengthening the nuclear force. The push to overcome grows much faster than the number of protons. So a heavy nucleus needs many more neutrons than protons, as uranium with 92 protons and 146 neutrons shows. The assertion is false." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-039.json" } ] },
+  "hints": [
+    { "en": "Count the pairs of protons in a small nucleus first. In a nucleus of 4 protons, how many pairs are there?" },
+    { "en": "Do heavy nuclei in nature have equal numbers of protons and neutrons?" }
+  ],
+  "tags": ["neutrons", "nuclear-force", "repulsion", "olympiad"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19 olympiad tier"], "reviewedAt": "2026-11-19" }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-010",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch2",
+  "topicId": "microscopes-and-cell-size",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A microscope field is 3 mm wide. A student counts 20 cells in a straight line across it. Estimate the size of one cell in micrometres."
+  },
+  "expectedValue": 150,
+  "tolerance": 0,
+  "unit": "micrometres",
+  "wrongValues": [
+    {
+      "value": 0.15,
+      "feedback": {
+        "en": "The width was divided by 20 but never changed from mm to micrometres."
+      }
+    },
+    {
+      "value": 60,
+      "feedback": {
+        "en": "The field was multiplied by 20 instead of the cell count being used to divide."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "First change the field width to micrometres: 3 mm = 3 x 1000 = 3000 $\\mu\\text{m}$. Then divide by the number of cells: 3000 / 20 = 150 $\\mu\\text{m}$. This is an estimate, because cells differ a little from one another."
+  },
+  "hints": [
+    {
+      "en": "Change 3 mm to micrometres first."
+    },
+    {
+      "en": "Then divide the field width by the number of cells."
+    }
+  ],
+  "tags": [
+    "field-of-view",
+    "estimate"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:24.025Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "q-bank-081",
+  "type": "assertion-reason@1",
+  "difficulty": "olympiad",
+  "topicId": "power-and-energy-rate",
+  "bloomLevel": "evaluate",
+  "assertion": {
+    "en": "A car climbs a hill road at a steady $36\\ \\mathrm{km/h}$. Its engine needs more power than on a level road at the same speed, with the same friction and air."
+  },
+  "reason": {
+    "en": "On the hill, the car's kinetic energy grows every second."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": { "en": "The Reason is false. The speed is steady, so the kinetic energy does not change. The extra power goes into potential energy: the car rises a little every second." },
+    "b": { "en": "The Reason is false, not just unrelated. At a steady speed the kinetic energy stays the same. What grows every second on the hill is the potential energy." },
+    "d": { "en": "The Assertion is true. On the hill the engine must also do work against gravity, at the rate weight times height risen per second. That needs extra power." }
+  },
+  "explanation": {
+    "en": "On both roads the engine supplies the work lost to friction and air at the same rate. On the hill the car also rises, so it gains potential energy every second: weight times height risen per second. That extra work per second is extra power, so the Assertion is true. The speed is steady, so the kinetic energy does not change. The Reason is false."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-081.json" } ]
+  },
+  "hints": [
+    { "en": "Steady speed: what happens to kinetic energy?" },
+    { "en": "On the hill, which kind of energy grows every second?" }
+  ],
+  "tags": ["power", "potential-energy", "steady-speed"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

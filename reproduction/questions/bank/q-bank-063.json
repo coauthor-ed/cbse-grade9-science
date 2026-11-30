@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-063",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "menstrual-cycle-and-pregnancy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Sunita is pregnant and has a bad cold. A neighbour gives her some tablets. What should Sunita do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Take them, since a cold does not affect the baby."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Medicines the mother takes can affect the baby too. The health of the two is closely connected."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Take half the dose, to be safe for the baby."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A smaller dose is still taken without medical advice. She should ask a doctor first."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Eat less until the cold is gone."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A pregnant woman needs nutritious food. Eating less does not help her or the baby."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Ask a doctor before taking any medicines."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. A pregnant woman should not take medicines without medical advice."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The health of the mother and the baby are closely connected. A pregnant woman needs nutritious food and enough rest. She should avoid harmful habits, such as smoking, drinking alcohol, or taking any medicines without medical advice."
+  },
+  "hints": [
+    {
+      "en": "Whatever the mother takes can reach the baby."
+    }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: arithmetic-only numeric (9 months / 3) replaced by an X/Y sex determination mcq (source coverage gap, Threads of Curiosity in 11.5.6)",
+      "P-018 2026-11-19: X/Y item repeated L08 s11; replaced by the mother's care in pregnancy (no medicines without advice, source 11.5.7); key d"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

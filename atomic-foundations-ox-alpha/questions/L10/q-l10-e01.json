@@ -1,0 +1,144 @@
+{
+  "id": "q-l10-e01",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Put the steps in order to explain why salt water lights the bulb. Two cards do not belong: set them aside."
+  },
+  "items": [
+    {
+      "id": "pull",
+      "text": {
+        "en": "Water molecules pull the Na⁺ and Cl⁻ ions out of the crystal."
+      }
+    },
+    {
+      "id": "free",
+      "text": {
+        "en": "The ions are now separate, and they are free to move through the water."
+      }
+    },
+    {
+      "id": "drift",
+      "text": {
+        "en": "Na⁺ ions move towards the negative electrode and Cl⁻ ions towards the positive electrode."
+      }
+    },
+    {
+      "id": "glow",
+      "text": {
+        "en": "Charge flows round the circuit, so the bulb glows."
+      }
+    }
+  ],
+  "correctOrder": [
+    "pull",
+    "free",
+    "drift",
+    "glow"
+  ],
+  "decoys": [
+    {
+      "id": "electrons",
+      "text": {
+        "en": "Electrons from the wire swim through the water."
+      }
+    },
+    {
+      "id": "new-ions",
+      "text": {
+        "en": "The water turns the salt into new ions."
+      }
+    }
+  ],
+  "rateBefore": {
+    "en": "How well can you explain why salt water lights the bulb?"
+  },
+  "rateAfter": {
+    "en": "And now, how well can you explain it?"
+  },
+  "teach": {
+    "ask": {
+      "en": "I do not understand why salt water lights the bulb, but dry salt does not. Can you teach me, one step at a time?"
+    },
+    "prompt": {
+      "en": "Build the chain with the steps in order. Quill will answer three questions using only your chain."
+    },
+    "quiz": [
+      {
+        "id": "q1",
+        "question": {
+          "en": "Why does dry salt not light the bulb?"
+        },
+        "needs": [
+          "free"
+        ],
+        "right": {
+          "en": "Only when the ions are free to move can they carry charge through the liquid. In dry salt they are not free, so the bulb stays dark."
+        },
+        "wrong": {
+          "en": "The bulb stays dark because dry salt has no ions at all."
+        },
+        "missingNote": {
+          "en": "The chain has no step about the ions being free to move, so Quill cannot say what is missing in dry salt."
+        }
+      },
+      {
+        "id": "q2",
+        "question": {
+          "en": "What would happen if the water could not pull the ions out of the crystal?"
+        },
+        "needs": [
+          "pull",
+          "free"
+        ],
+        "inOrder": true,
+        "right": {
+          "en": "The ions would stay locked in the crystal, so they could not move, no charge would flow, and the bulb would stay dark."
+        },
+        "wrong": {
+          "en": "The ions would still move through the water, so the bulb would still glow."
+        },
+        "missingNote": {
+          "en": "The chain needs both the step where water pulls the ions out and the step where they are free to move."
+        },
+        "orderNote": {
+          "en": "The ions can be free to move only after the water has pulled them out of the crystal."
+        }
+      },
+      {
+        "id": "q3",
+        "question": {
+          "en": "Why do the two kinds of ion move in opposite directions?"
+        },
+        "needs": [
+          "drift"
+        ],
+        "right": {
+          "en": "In your chain, Na⁺ moves towards the negative electrode and Cl⁻ towards the positive one, so the two kinds go in opposite directions."
+        },
+        "wrong": {
+          "en": "The water pushes the two kinds of ion apart, so they go in opposite directions."
+        },
+        "missingNote": {
+          "en": "The chain has no step about where each ion goes, so Quill cannot explain the two directions."
+        }
+      }
+    ]
+  },
+  "explanation": {
+    "en": "Water pulls the ions out of the crystal, and then they are free to move. Na⁺ moves towards the negative electrode and Cl⁻ towards the positive electrode, so charge flows round the circuit and the bulb glows. The electrons in the wire do not swim through the water, and the water does not make the ions."
+  },
+  "tags": [
+    "conductivity",
+    "ions",
+    "explain-the-chain"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

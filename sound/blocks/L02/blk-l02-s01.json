@@ -5,11 +5,13 @@
   "options": [
     {
       "id": "a",
-      "text": "Yes, just as on Earth."
+      "text": "Yes, just as on Earth.",
+      "misconception": "sound-needs-no-medium"
     },
     {
       "id": "b",
-      "text": "Yes, but the sound is fainter."
+      "text": "Yes, but the sound is fainter.",
+      "misconception": "sound-needs-no-medium"
     },
     {
       "id": "c",
@@ -17,10 +19,38 @@
     },
     {
       "id": "d",
-      "text": "Yes, if they shout loudly enough."
+      "text": "Yes, if they shout loudly enough.",
+      "misconception": "sound-needs-no-medium"
     }
   ],
   "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Sound spreads out from its source by itself, so it does not need anything to travel through."
+      },
+      "feedback": {
+        "en": "Think of the desk and the spoons in the bucket. In each case, what did the sound travel through to reach your ear?"
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Every sound you have heard reached you through a medium: air, water or wood. Between the astronauts there is almost no matter at all."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "There is a little air left in space, enough to carry a weak sound across a short gap."
+      },
+      "feedback": {
+        "en": "Space has almost no air, or any other matter. How much sound could so little matter carry?"
+      }
+    }
+  ],
+  "correctReasonId": "r2",
   "deferVerdict": true,
   "simulation": {
     "src": "simulations/L02/SpacewalkScene.js",

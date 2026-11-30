@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-027",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "flower-structure-and-whorls",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st3",
+      "text": {
+        "en": "The style is the sticky tip of the pistil, where pollen grains land."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st1",
+      "text": {
+        "en": "Sepals form the outermost ring of a flower and protect it in the bud stage."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "The anther is the head of the stamen, and it makes pollen grains that contain male gametes."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "The ovary, the swollen base of the pistil, holds ovules, and each ovule has an egg cell."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "The sticky or flat tip of the pistil is the stigma, not the style. The style is the thin long tube that joins the stigma to the ovary. Sepals are the green outer ring that protects the bud. The anther, held up by the filament, makes pollen grains with male gametes. The ovary holds ovules, and each ovule has an egg cell."
+  },
+  "hints": [
+    {
+      "en": "The pistil has three parts: stigma, style and ovary. Which is at the tip?"
+    }
+  ],
+  "tags": [
+    "pistil",
+    "sepal",
+    "anther",
+    "ovary",
+    "egg-cell"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: statement order: a false statement first (bank-lint sj-first-true)",
+      "P-018 2026-11-19: st3 now stigma/style mix-up (complete-flower idea moved to 029); plain words"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

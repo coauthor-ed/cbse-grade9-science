@@ -5,11 +5,18 @@
   "options": [
     {
       "id": "a",
-      "text": "Less than before, because the fizzing destroys some of the matter."
+      "text": "Less than before, because the fizzing destroys some of the matter.",
+      "misconception": "mass-lost-when-burning",
+      "feedback": {
+        "en": "The fizzing changes the vinegar and soda into new substances, but it does not destroy matter. The gas that forms is still inside the balloon, so its mass is still on the balance."
+      }
     },
     {
       "id": "b",
-      "text": "More than before, because a new gas has been added."
+      "text": "More than before, because a new gas has been added.",
+      "feedback": {
+        "en": "A gas does form, but it is made from the vinegar and soda that were already on the balance. Nothing was added from outside, so the total mass cannot rise."
+      }
     },
     {
       "id": "c",
@@ -21,6 +28,35 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Nothing entered or left the set-up, and matter is not created or destroyed in a reaction, so the total mass stays the same."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A gas is so light that the balloon full of gas adds almost nothing to the reading."
+      },
+      "feedback": {
+        "en": "A gas does have mass, even if a small volume of it is light. The reading stays the same because the gas came from the vinegar and soda, not because the gas weighs nothing."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The vinegar and soda are used up in the reaction, so the matter in them is gone and cannot be weighed any more."
+      },
+      "feedback": {
+        "en": "The vinegar and soda are used up, but their matter is not gone. It has become new substances, including the gas in the balloon, and all of it is still on the balance."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

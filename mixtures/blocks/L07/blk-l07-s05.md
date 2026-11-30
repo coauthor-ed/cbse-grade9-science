@@ -5,7 +5,7 @@
 
 Spinning works well for a small tube, but a whole tank of muddy water will not fit in a centrifuge. Its finest grains also pass through filter paper and hardly sink.
 
-They stay apart for a second reason. The idea of electric charge goes beyond your textbook, but it explains why alum works. Each tiny grain carries the same small electric charge, so the grains push one another away and never join up. Push two of them together and watch the lens.
+They stay apart for a second reason. The idea of electric charge goes beyond your textbook, but it explains why alum works. Each tiny grain carries the same small electric charge, so the grains push one another away and never join up. Push two of them together and watch the <!-- CUE:focus.lens -->lens.
 
 <!-- STEP -->
 ## A spoon of alum
@@ -33,6 +33,6 @@ With too much, the grains pick up the opposite charge (this also goes beyond you
 <!-- STEP -->
 ## Paneer is coagulation too
 
-Add lemon juice or vinegar to hot milk, and the milk proteins form clumps. The acid is the coagulant here, and the clumps are paneer. Blood clotting at a cut is another kind of coagulation.
+Add lemon juice or vinegar to <!-- CUE:focus.beaker -->hot milk, and the milk proteins form clumps. The acid is the coagulant here, and the clumps are paneer. Blood clotting at a cut is another kind of coagulation.
 
 So you now have two ways to clear a cloudy liquid. **Spinning pushes the particles harder. Coagulation makes the particles bigger.**

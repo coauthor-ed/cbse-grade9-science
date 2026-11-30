@@ -60,8 +60,23 @@ export class DensityGraphScene extends SimScene {
     this.avgWords(ctx, c, g.avgY);
     if (this.stage >= 1) this.guides(ctx, c, s, g);
     else if (frozen) this.waiting(ctx, c, s, g);
+    this.nfAvgY = g.avgY;
+    this.nfCrest = g.crests[1] ?? null;
+    this.nfTrough = g.troughs[1] ?? null;
     this.probeOut = { t, regions: s.regions.map((r) => ({ kind: r.kind, x: Math.round(r.x) })),
       crests: g.crests.map((p) => Math.round(p.x)), troughs: g.troughs.map((p) => Math.round(p.x)) };
+  }
+
+  /** Focus parts (canvasFocus.js), design px, for the frame just drawn. */
+  narrParts() {
+    const y = this.nfAvgY ?? GRAPH.y + GRAPH.h / 2, k = this.nfCrest, tr = this.nfTrough;
+    return {
+      'particles': [X0 - 14, STRIP.y - 62, WIDTH + 28, STRIP.h + 72],
+      'graph': [X0 - 120, GRAPH.y - 46, WIDTH + 134, GRAPH.h + 86],
+      'average-line': [X0 - 128, y - 38, WIDTH + 140, 76],
+      'crest': k && this.stage >= 1 ? [k.x - 56, k.y - 76, 112, 96] : null,
+      'trough': tr && this.stage >= 1 ? [tr.x - 64, tr.y - 20, 128, 96] : null,
+    };
   }
 
   /** Axis words at 30 px (the kit's are 26 px: too small at 390). */

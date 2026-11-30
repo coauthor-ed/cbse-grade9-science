@@ -1,0 +1,68 @@
+{
+  "id": "q-bank-121",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "free-body-diagrams-and-pulleys",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Is each statement about a free-body diagram true or false?"
+  },
+  "statements": [
+    {
+      "id": "1",
+      "text": {
+        "en": "It shows one object by itself, with the forces that act on it."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "2",
+      "text": {
+        "en": "It also shows the forces that the object pushes on its surroundings."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Only forces acting on the object are drawn. Forces the object exerts on others are left out."
+      }
+    },
+    {
+      "id": "3",
+      "text": {
+        "en": "A normal force is drawn only where the object presses on a surface."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "4",
+      "text": {
+        "en": "Weight is always drawn, pointing straight down."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    }
+  ],
+  "explanation": {
+    "en": "A free-body diagram isolates one object. Every arrow starts at the object and shows a force acting on it. Weight is always there. Normal force, tension and friction appear only where the object touches a surface or a string."
+  },
+  "hints": [
+    {
+      "en": "Whose forces do the arrows show?"
+    }
+  ],
+  "tags": [
+    "free-body-diagram"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:20.679Z"
+  }
+}

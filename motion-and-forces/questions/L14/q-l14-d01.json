@@ -1,0 +1,98 @@
+{
+  "id": "q-l14-d01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "third-law-of-motion",
+  "board": "CBSE",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Meera pushes a heavy box along the floor. By the third law, the box pushes back on Meera with an equal and opposite force. Which forces decide whether the box speeds up?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "No forces: her push and the push of the box cancel, so the box cannot move"
+      },
+      "isCorrect": false,
+      "misconception": "pair-forces-cancel",
+      "feedback": {
+        "en": "Her push acts on the box, but the push of the box acts on Meera. Forces on two different objects never cancel."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Her push on the box and the friction from the floor on the box"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Both of these forces act on the box."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Her push on the box and the push of the box on her"
+      },
+      "isCorrect": false,
+      "misconception": "pair-forces-cancel",
+      "feedback": {
+        "en": "The push of the box acts on Meera, not on the box, so it does not change how the box moves."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Equal and opposite forces always cancel, wherever they act."
+      },
+      "feedback": {
+        "en": "Forces cancel only when both act on the same object. A third-law pair acts on two different objects."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Only the forces that act on the box can change how the box moves."
+      },
+      "feedback": {
+        "en": "Right. Her push forwards and friction backwards both act on the box. The push of the box acts on Meera."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The box pushes back only when it is not moving."
+      },
+      "feedback": {
+        "en": "The box pushes back on Meera just as hard whether it moves or not. The third law holds for moving objects too."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Her push on the box and the push of the box on her are a third-law pair. They act on two different objects, so they never cancel. Only the forces on the box decide its motion: her push forwards and friction backwards. When her push is bigger than the friction, the box speeds up."
+  },
+  "hints": [
+    {
+      "en": "For each force, ask: which object does it act on?"
+    }
+  ],
+  "tags": [
+    "third-law-of-motion"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

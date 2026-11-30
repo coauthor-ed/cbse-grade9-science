@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-015",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "solar-insolation",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A roof of 20 square metres receives sunlight at 1 kW per square metre for 6 hours. A solar panel turns 20 per cent of this energy into electricity. One unit of household electricity is $3.6 \\times 10^{6}$ J. How many units of electricity does the roof make?"
+  },
+  "expectedValue": 24,
+  "tolerance": 0.1,
+  "unit": "units",
+  "explanation": {
+    "en": "The energy that falls is $1000 \\times 20 \\times 21600 = 4.32 \\times 10^{8}$ J. Twenty per cent of this is $8.64 \\times 10^{7}$ J, and dividing by $3.6 \\times 10^{6}$ J per unit gives 24 units."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-015-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-015-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-015-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Find the energy that falls on the roof in joules first. Then take the part that becomes electricity, and then change joules to units."
+    }
+  ],
+  "estimatedTimeSec": 150,
+  "tags": [
+    "insolation",
+    "solar-power",
+    "energy-calculation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "wrongValues": [
+    {
+      "value": 120,
+      "tol": 0.1,
+      "feedback": {
+        "en": "120 units is all the sunlight that falls. Only 20 per cent of it becomes electricity."
+      }
+    },
+    {
+      "value": 96,
+      "tol": 0.1,
+      "feedback": {
+        "en": "96 units takes 80 per cent. The panel turns 20 per cent into electricity, not 80 per cent."
+      }
+    }
+  ]
+}

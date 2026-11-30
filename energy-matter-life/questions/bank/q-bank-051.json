@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-051",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "topicId": "ocean-currents-gulf-stream",
+  "chapterId": "iesc1-ch13",
+  "estimatedTimeSec": 60,
+  "template": {
+    "en": "Warm water from the equator travels over the surface towards the poles, while colder, denser water flows back towards the equator at {a} levels of the ocean."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "deeper"
+      ],
+      "options": [
+        {
+          "value": "shallower",
+          "label": {
+            "en": "shallower"
+          }
+        },
+        {
+          "value": "the same",
+          "label": {
+            "en": "the same"
+          }
+        },
+        {
+          "value": "deeper",
+          "label": {
+            "en": "deeper"
+          }
+        },
+        {
+          "value": "surface",
+          "label": {
+            "en": "surface"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Colder water is denser, so it sinks and flows back towards the equator through deeper levels of the ocean. Warm water stays at the surface on its way to the poles."
+  },
+  "hints": [
+    {
+      "en": "Denser water sinks."
+    }
+  ],
+  "tags": [
+    "ocean-currents",
+    "density"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "q-bank-006",
+  "type": "assertion-reason@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "position-and-reference",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "A tree on a road has a different position when we choose a different reference point."
+  },
+  "reason": {
+    "en": "A position is the distance and direction of the object from the reference point."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true. Check whether the second one explains why the position changes."
+    },
+    "c": {
+      "en": "The Reason is true. It is the definition of position."
+    },
+    "d": {
+      "en": "The Assertion is true. Measured from a new point, the same tree has a new distance and direction."
+    }
+  },
+  "explanation": {
+    "en": "Both statements are true, and the Reason explains the Assertion. A position is measured from the reference point. A new reference point gives a new distance and direction, so the tree has a new position."
+  },
+  "hints": [
+    {
+      "en": "From where is a position always measured?"
+    }
+  ],
+  "tags": [
+    "position",
+    "reference-point"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:06.038Z"
+  }
+}

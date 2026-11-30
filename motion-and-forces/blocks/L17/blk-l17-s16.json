@@ -14,7 +14,8 @@
     },
     {
       "id": "b",
-      "text": "Still exactly 588 N."
+      "text": "Still exactly 588 N.",
+      "misconception": "scale-reads-true-weight"
     },
     {
       "id": "c",
@@ -23,10 +24,43 @@
   ],
   "correctOptionId": "c",
   "authoring": {
-    "status": "human-approved",
-    "model": "claude-sonnet-5",
-    "reviewedBy": null,
-    "reviewedAt": "2026-08-20T04:37:11.584Z"
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
   },
-  "deferVerdict": true
+  "deferVerdict": true,
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "As the lift carries the person upward, the person presses less on the scale."
+      },
+      "feedback": {
+        "en": "To speed up upward, the person needs a net force upward. Only the scale's push $N$ acts upward, so $N$ must be bigger than the 588 N weight, not smaller: $N - mg = ma$ with $a$ upward, so $N = m(g + a)$ is more than $mg$."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The person's mass and the pull of the Earth have not changed, so the scale shows the same weight."
+      },
+      "feedback": {
+        "en": "The weight does stay $60 \\times 9.8 = 588$ N. But the scale does not read the weight; it reads how hard the person presses on it, which equals the push $N$ it gives back. To speed the person up upward, $N - mg = ma$ must be positive, so $N$ is more than 588 N."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "To speed the person up upward, the scale must push up harder than the Earth pulls down."
+      },
+      "feedback": {
+        "en": "Right. The net force must point upward, so $N - mg = ma$ is positive: $N = m(g + a)$ is more than 588 N, and the scale shows this push."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

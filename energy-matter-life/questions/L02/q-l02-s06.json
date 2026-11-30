@@ -1,0 +1,124 @@
+{
+  "id": "q-l02-s06",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "prompt": {
+    "en": "Explain what happens to the Sun's radiation on its way to the Earth's surface. Name the four things that can happen to it, say which two happen in the air, and say why the energy reaching the ground under a clear sky (about 1 kW per square metre) is less than the solar constant (about 1.4 kW per square metre)."
+  },
+  "rubric": [
+    {
+      "id": "four-fates",
+      "label": {
+        "en": "Four things can happen to the beam: reflected by the atmosphere and clouds, absorbed by the atmosphere and clouds, reflected by the Earth's surface, and absorbed by the Earth's surface."
+      },
+      "level1": {
+        "en": "How many different things can happen to the incoming beam, and can you list them?"
+      },
+      "clue": {
+        "en": "Two happen in the air before the beam reaches the ground, and two happen at the ground itself."
+      },
+      "level2Template": {
+        "en": "The beam can be reflected by the atmosphere and clouds, absorbed by the atmosphere and clouds, reflected by the Earth's surface, or absorbed by the Earth's ___."
+      },
+      "accepted": [
+        "surface",
+        "the Earth's surface",
+        "ground",
+        "absorbed by the ground"
+      ]
+    },
+    {
+      "id": "losses-in-air",
+      "label": {
+        "en": "The two that happen in the air are reflection by the atmosphere and clouds, and absorption by the atmosphere and clouds."
+      },
+      "level1": {
+        "en": "Of those four, which two happen before the beam ever gets near the ground?"
+      },
+      "clue": {
+        "en": "Reflection by the atmosphere and clouds, and absorption by the atmosphere and clouds, both take place on the way down and never reach the surface."
+      },
+      "level2Template": {
+        "en": "The two losses that happen in the air are reflection by the atmosphere and clouds, and ___ by the atmosphere and clouds."
+      },
+      "accepted": [
+        "absorption",
+        "absorption by them",
+        "being absorbed"
+      ]
+    },
+    {
+      "id": "smaller-at-ground",
+      "label": {
+        "en": "The ground receives less because the air reflects and absorbs part of the beam on the way down, so the surface figure of about 1 kW m-2 is the remainder after those losses."
+      },
+      "level1": {
+        "en": "The solar constant is measured before anything is lost. Why is the figure at the ground smaller?"
+      },
+      "clue": {
+        "en": "The solar constant is the beam before any absorption, scattering or reflection. Part of it is reflected back to space and part is absorbed by gases, clouds and dust, so what arrives at the surface is roughly 1 kW per square metre."
+      },
+      "level2Template": {
+        "en": "The solar constant is quoted before any loss, because it is measured at the top of the atmosphere; part of the beam is reflected and part absorbed on the way down, so the ground receives about ___ per square metre."
+      },
+      "accepted": [
+        "1 kW",
+        "1 kW m-2",
+        "1 kW per square metre",
+        "1 kilowatt",
+        "1 kilowatt per square metre"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Start at the top"
+      },
+      "text": {
+        "en": "The Sun's radiation arrives as a beam of electromagnetic waves, and on the way down to the Earth's surface four different things can happen to it."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "The four things that can happen"
+      },
+      "text": {
+        "en": "It may be reflected by the atmosphere and clouds, absorbed by the atmosphere and clouds, reflected by the Earth's surface, or absorbed by the Earth's surface."
+      },
+      "rubricId": "four-fates"
+    },
+    {
+      "eyebrow": {
+        "en": "The two in the air"
+      },
+      "text": {
+        "en": "Of these, reflection by the atmosphere and clouds and absorption by the atmosphere and clouds happen in the air, so that part of the beam never reaches the ground at all."
+      },
+      "rubricId": "losses-in-air"
+    },
+    {
+      "eyebrow": {
+        "en": "Why the ground gets less"
+      },
+      "text": {
+        "en": "The solar constant of about 1.4 kW per square metre is measured at the top of the atmosphere, before any absorption, scattering or reflection, so part of the beam is reflected and part absorbed on the way down and the ground receives about 1 kW per square metre under a clear sky."
+      },
+      "rubricId": "smaller-at-ground"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:40.729Z",
+    "reviewedBy": "review-bar"
+  },
+  "answerMode": "text"
+}

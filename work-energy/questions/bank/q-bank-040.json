@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-040",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "power-and-energy-rate",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Pump A lifts $500\\ \\mathrm{kg}$ of water up $10\\ \\mathrm{m}$ in $300\\ \\mathrm{s}$. Pump B lifts $1000\\ \\mathrm{kg}$ up $10\\ \\mathrm{m}$ in $1200\\ \\mathrm{s}$. Take $g = 10\\ \\mathrm{m/s^2}$. Which statement is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "B does more work and has more power" },
+      "feedback": { "en": "B does more work, but it takes four times as long. Its power is $100000/1200 \\approx 83\\ \\mathrm{W}$, less than A's." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "B does more work; A has more power" },
+      "feedback": { "en": "Right. B does $100000\\ \\mathrm{J}$ and A does $50000\\ \\mathrm{J}$. But A's power is about $167\\ \\mathrm{W}$ and B's about $83\\ \\mathrm{W}$." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both do the same work and power" },
+      "feedback": { "en": "B lifts twice the mass to the same height, so it does twice the work." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "A does more work and has more power" },
+      "feedback": { "en": "A lifts less water, so it does less work. It has more power because it is quicker." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Work by A $= 500 \\times 10 \\times 10 = 50000\\ \\mathrm{J}$. Power of A $= 50000/300 \\approx 167\\ \\mathrm{W}$. Work by B $= 1000 \\times 10 \\times 10 = 100000\\ \\mathrm{J}$. Power of B $= 100000/1200 \\approx 83\\ \\mathrm{W}$. B does more work, but A does work faster."
+  },
+  "hints": [
+    { "en": "Find the work for each pump with $W = mgh$." },
+    { "en": "Then divide each work by its time: $P = W/t$." }
+  ],
+  "tags": ["power", "work-vs-power"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

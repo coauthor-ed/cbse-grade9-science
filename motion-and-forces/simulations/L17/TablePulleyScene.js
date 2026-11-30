@@ -62,9 +62,7 @@ export class TablePulleyScene extends CanvasSimulation {
   static HEIGHT = H;
   static ARIA_LABEL =
     'A 4 kilogram block sits on a frictionless table, tied by a string over a pulley fixed at the table edge to a ' +
-    '2 kilogram block hanging below. Two free-body diagrams appear in turn: the table block shows weight and ' +
-    'normal force cancelling vertically with tension as its only horizontal force, and the hanging block shows ' +
-    'weight and tension driving its fall. The two equations combine to give the shared acceleration.';
+    '2 kilogram block hanging below. Step through the beats to see a free-body diagram of each block.';
 
   constructor(container, config) {
     super(container, config);

@@ -1,0 +1,91 @@
+{
+  "id": "q-bank-070",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "tissue-culture-uses",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Sort each chip: a use of tissue culture, or a step in doing it?"
+  },
+  "categories": [
+    {
+      "id": "cat-use",
+      "label": {
+        "en": "What it is used for"
+      }
+    },
+    {
+      "id": "cat-step",
+      "label": {
+        "en": "A step in doing it"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "Many plants just like one good plant"
+      },
+      "correctCategoryId": "cat-use"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "Healthy plants free of disease"
+      },
+      "correctCategoryId": "cat-use"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "Saving a rare plant with few seeds"
+      },
+      "correctCategoryId": "cat-use"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "Cut a small piece of living tissue"
+      },
+      "correctCategoryId": "cat-step"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "Put the piece on a nutrient medium"
+      },
+      "correctCategoryId": "cat-step"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "Keep the plantlets in shade in pots"
+      },
+      "correctCategoryId": "cat-step"
+    }
+  ],
+  "explanation": {
+    "en": "Tissue culture is used to get many plants just like one good plant, to get healthy plants free of disease and to save rare plants. The steps are to cut a small piece of living tissue, put it on a nutrient medium and keep the plantlets in shade in pots."
+  },
+  "hints": [
+    {
+      "en": "Ask if each chip tells why we use tissue culture or what we do while making it."
+    }
+  ],
+  "tags": [
+    "tissue culture"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer E 2026-11-19: uses and steps are from lesson blocks blk-l10-s2 and blk-l10-s6 (chapter gives the carrot steps at lines 738-760, not the list of uses); each chip fits one bin"
+    ],
+    "reviewedAt": "2026-11-19T13:44:26.424Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

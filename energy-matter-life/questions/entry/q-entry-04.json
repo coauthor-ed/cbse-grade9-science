@@ -1,0 +1,57 @@
+{
+  "id": "q-entry-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "On a clear afternoon in a desert, sunlight passes through the air and falls on dry sand. How does the air close to the sand mostly become warm?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The sand takes in sunlight and gets hot, and then it warms the air that touches it."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The air of the troposphere is heated mainly from the Earth's surface."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The sunlight warms the air straight away as it passes through, and the air then warms the sand."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Most of the sunlight passes through the air. The surface warms first, and the surface then heats the air."
+      },
+      "misconception": "sun-heats-air-directly"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The sand stays cool, and only the wind makes the air warm."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The sand gets hot in the Sun. Wind moves warm air but does not make the heat."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The Sun's energy mostly reaches the ground first. The warm surface then heats the air above it, so the troposphere is heated from the Earth's surface."
+  },
+  "tags": [
+    "entry",
+    "troposphere",
+    "heating"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

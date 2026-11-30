@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-065",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "energy-dissipation-and-synthesis",
+  "bloomLevel": "understand",
+  "assertion": {
+    "en": "A machine cannot continue to run and do useful work indefinitely without an external energy source."
+  },
+  "reason": {
+    "en": "Friction and air resistance continuously dissipate mechanical energy into heat and sound, which escapes into the surroundings."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "The Reason correctly explains the Assertion: because dissipative forces continually convert mechanical energy into non-recoverable thermal energy and sound, motion inevitably stops unless energy is continuously replenished."
+    },
+    "c": {
+      "en": "The Reason is true: friction and air resistance are present in all real mechanical systems, turning useful energy into heat and sound."
+    },
+    "d": {
+      "en": "The Assertion is true: perpetual motion machines that run indefinitely without an energy input are impossible in reality."
+    }
+  },
+  "explanation": {
+    "en": "In any real physical system, resistive forces such as friction between moving parts and drag from the air are unavoidable. These forces continuously perform work against motion, transforming mechanical kinetic energy into thermal energy and acoustic energy (sound) that disperse into the environment. As a consequence, without a continuous external supply of energy, the total mechanical energy of the machine dwindles to zero and motion ceases. Thus, perpetual motion machines of any kind are impossible. Both Assertion and Reason are true, and Reason is the correct explanation of Assertion."
+  },
+  "hints": [
+    {
+      "en": "Think about why a spinning bicycle wheel eventually stops if no one pedals."
+    },
+    {
+      "en": "Consider what happens to the mechanical energy when friction acts on moving parts."
+    }
+  ],
+  "tags": [
+    "energy-dissipation",
+    "perpetual-motion",
+    "conservation-of-energy",
+    "assertion-reason"
+  ],
+  "estimatedTimeSec": 85,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

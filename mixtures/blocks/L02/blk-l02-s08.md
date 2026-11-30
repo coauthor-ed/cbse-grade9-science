@@ -9,7 +9,7 @@ The maximum amount of a solute that dissolves in a fixed quantity of solvent at 
 
 A solution that cannot dissolve any more solute at that temperature is called a **saturated solution**.
 
-This graph of solubility against temperature is a **solubility curve**. Compare the two curves: at every temperature, compound B dissolves much more than compound A.
+<!-- CUE:focus.all -->This graph of solubility against temperature is a **solubility curve**. Compare <!-- CUE:focus.a+b -->the two curves: at every temperature, compound B dissolves much more than compound A.
 
 <!-- STEP -->
 ## Read a curve
@@ -23,12 +23,12 @@ At 40 °C it is 241 g per 100 g of water. At 60 °C it is 287 g.
 <!-- STEP -->
 ## Four real salts
 
-These are the values in your textbook's table, from 10 °C to 80 °C. Pick each one on the chart.
+These are the values in your textbook's table, from 10 °C to 80 °C. <!-- CUE:focus.all -->Pick each one on the chart.
 
-- **Potassium nitrate (KNO3):** from 21 g up to 167 g, a very large rise.
-- **Ammonium chloride (NH4Cl):** from 24 g up to 66 g.
-- **Potassium chloride (KCl):** from 35 g up to 54 g.
-- **Sodium chloride (NaCl), common salt:** from 36 g to only 37 g.
+- <!-- CUE:focus.kno3 -->**Potassium nitrate (KNO3):** from 21 g up to 167 g, a very large rise.
+- <!-- CUE:focus.nh4cl -->**Ammonium chloride (NH4Cl):** from 24 g up to 66 g.
+- <!-- CUE:focus.kcl -->**Potassium chloride (KCl):** from 35 g up to 54 g.
+- <!-- CUE:focus.nacl -->**Sodium chloride (NaCl), common salt:** from 36 g to only 37 g.
 
 You might expect heat to help every salt in the same way, but common salt hardly changes.
 

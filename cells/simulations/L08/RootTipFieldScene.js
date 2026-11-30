@@ -120,7 +120,7 @@ export class RootTipFieldScene extends SvgScene {
       body += `<g${dimmed ? ' opacity=".42"' : ''}>${tipCell(x, y, g.cw - 2, g.ch - 2, hit ? hit.k : 0, Math.round(q() * 100))}</g>`;
       if (lit) body += `<rect x="${n1(x - g.cw / 2 + 1)}" y="${n1(y - g.ch / 2 + 1)}" width="${g.cw - 4}" height="${g.ch - 4}" rx="9" ${stroke(T('gold'), 4)}/>`;
     }
-    let s = eyepiece(W, H, g.cx, g.cy, g.R, body, { id: 'rt-e', tint: 'pink' });
+    let s = eyepiece(W, H, g.cx, g.cy, g.R, `<g data-narr="cells">${body}</g>`, { id: 'rt-e', tint: 'pink' });
     const line = step === 1 ? 'Different stages of division' : this._found.size === PICK.length ? 'All five found' : this._fb || `Found ${this._found.size} of ${PICK.length}`;
     s += labelWhite(W / 2, H - (P ? 4 : 8), line, { size: P ? 16 : 19, display: true });
     return { svg: cwFrame(st, 'rt', s) };

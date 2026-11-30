@@ -1,0 +1,101 @@
+{
+  "id": "q-l09-d3",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "cell-division",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A botanist takes two kinds of cell from a mango tree: living parenchyma cells from the soft fruit pulp, and dead sclerenchyma fibres from the hard stone. She puts both in a nutrient medium like Steward's. Which of them can most likely divide?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both, because the medium has the sugars and hormones that make any plant cell divide."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The medium can help only a cell that has living contents to divide."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Only the fibres, because their thick, hard walls make them the strongest cells."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A strong wall does not divide. Dividing needs the living contents inside the wall."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only the parenchyma cells, because only they still have living contents."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The parenchyma cells are alive. The fibres are dead, with no cytoplasm or nucleus to share."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neither, because cells from a fruit have stopped dividing and can never start again."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Steward's phloem cells had stopped dividing too, and in the flask they divided again."
+      },
+      "misconception": "tis-permanent-never-divides-again"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Only a living cell can divide. The parenchyma cells of the pulp are alive, with cytoplasm and a nucleus, so in the right medium they may divide again. The sclerenchyma fibres of the stone are dead, with thick lignified walls and nothing living inside, so no medium can make them divide."
+  },
+  "hints": [
+    {
+      "en": "Which of the two cells still has cytoplasm and a nucleus?"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The medium supplies everything a cell needs to divide, so it works on any cell."
+      },
+      "feedback": {
+        "en": "The medium gives food and hormones, but it cannot give a dead cell a nucleus."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The cell with the thickest wall is the toughest, so it is the one that survives and divides."
+      },
+      "feedback": {
+        "en": "A thick wall does not divide. The living contents inside the wall do."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A cell needs its own cytoplasm and nucleus to divide, and only the living parenchyma cells have them."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "authoring": {
+    "status": "human-approved",
+    "importBatchId": "P-144-28-build-09",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5"
+  }
+}

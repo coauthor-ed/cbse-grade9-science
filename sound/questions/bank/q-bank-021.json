@@ -1,0 +1,89 @@
+{
+  "id": "q-bank-021",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "longitudinal-waves",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Classify each characteristic according to whether it describes a compression or a rarefaction in a longitudinal sound wave."
+  },
+  "categories": [
+    {
+      "id": "compression",
+      "label": {
+        "en": "Compression"
+      }
+    },
+    {
+      "id": "rarefaction",
+      "label": {
+        "en": "Rarefaction"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-crowded-particles",
+      "text": {
+        "en": "Particles of the medium are crowded closest together"
+      },
+      "correctCategoryId": "compression"
+    },
+    {
+      "id": "chip-high-pressure",
+      "text": {
+        "en": "Local pressure rises above the undisturbed ambient pressure"
+      },
+      "correctCategoryId": "compression"
+    },
+    {
+      "id": "chip-source-push",
+      "text": {
+        "en": "Created when the vibrating source moves forward into the medium"
+      },
+      "correctCategoryId": "compression"
+    },
+    {
+      "id": "chip-spread-particles",
+      "text": {
+        "en": "Particles of the medium are spread furthest apart"
+      },
+      "correctCategoryId": "rarefaction"
+    },
+    {
+      "id": "chip-low-pressure",
+      "text": {
+        "en": "Local density and pressure fall below the undisturbed ambient values"
+      },
+      "correctCategoryId": "rarefaction"
+    },
+    {
+      "id": "chip-source-pull",
+      "text": {
+        "en": "Created when the vibrating source retracts backward from the medium"
+      },
+      "correctCategoryId": "rarefaction"
+    }
+  ],
+  "explanation": {
+    "en": "A compression is formed when a vibrating source moves forward, pushing particles closer together to create a region of high density and high pressure. A rarefaction is formed when the source moves backward, allowing particles to spread apart into a region of low density and low pressure."
+  },
+  "hints": [
+    {
+      "en": "Think about what happens when you push a spring versus when you pull it back."
+    }
+  ],
+  "tags": [
+    "compression",
+    "rarefaction",
+    "density",
+    "pressure"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "q-l06-d2",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "plant-tissue-types",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A leafy twig is cut from a balsam plant and stood in a glass of water coloured with red ink. The twig has no roots. After a few hours, red lines show in the veins of its leaves. What moved the coloured water up the twig?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Water leaving the leaves pulled the coloured water up the open xylem tubes."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The living xylem tubes pumped the coloured water up, squeezing it from one cell to the next."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The tubes of xylem are dead cells with nothing inside. They cannot squeeze or pump; they only give the water an open path."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The roots pushed the coloured water up into the twig, just as they do in a whole plant."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This twig has no roots at all, and still the coloured water reached its leaves."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The soft cells of the stem soaked up the water like a sponge, with no help from the leaves."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A sponge soaks water only a short way. The water rose all the way to the leaves, along the xylem."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The twig has no roots, and its xylem tubes are dead, empty cells. Water evaporates from the leaves and leaves through the stomata, and this transpiration pull draws the coloured water up the tubes."
+  },
+  "hints": [
+    {
+      "en": "The twig has no roots and its tubes are dead. Which part is left to do the work?"
+    }
+  ],
+  "tags": [],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The twig has no roots, and dead tubes cannot pump, so the pull must come from the leaves."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The tubes must still be partly alive, because water would not move through dead cells."
+      },
+      "feedback": {
+        "en": "Water moves easily through dead, hollow tubes, like a drink through an empty straw."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Water always rises by itself in any plant stem, as far as it needs to go."
+      },
+      "feedback": {
+        "en": "Water climbs only a short way by itself in a thin tube. To reach the top of a tall plant it needs the pull from the leaves."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "authoring": {
+    "status": "human-approved",
+    "importBatchId": "P-144-04-build-06",
+    "flags": []
+  }
+}

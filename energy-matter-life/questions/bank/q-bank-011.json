@@ -1,0 +1,48 @@
+{
+  "id": "q-bank-011",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "solar-insolation",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Sunlight falls on a ground patch at 800 W per square metre. Find the energy that falls on 1 square metre in 2 hours, in MJ."
+  },
+  "expectedValue": 5.76,
+  "tolerance": 0.005,
+  "unit": "MJ",
+  "explanation": {
+    "en": "Energy is intensity times area times time. Two hours is $7200$ s, so $E = 800 \\times 1 \\times 7200 = 5760000$ J, which is $5.76$ MJ."
+  },
+  "hints": [
+    {
+      "en": "Change the 2 hours to seconds first. Then multiply intensity, area and time."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": [
+    "insolation",
+    "energy-calculation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "wrongValues": [
+    {
+      "value": 2.88,
+      "tol": 0.005,
+      "feedback": {
+        "en": "2.88 MJ is the energy for only 1 hour. The question asks for 2 hours, so multiply by 7200 s."
+      }
+    },
+    {
+      "value": 0.0016,
+      "tol": 0.00005,
+      "feedback": {
+        "en": "This leaves the time as 2 hours. Change hours to seconds first: 2 hours is 7200 s."
+      }
+    }
+  ]
+}

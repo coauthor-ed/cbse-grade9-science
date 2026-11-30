@@ -1,0 +1,24 @@
+{
+  "id": "q-bank-014",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch9",
+  "topicId": "balance-laws-dalton",
+  "bloomLevel": "analyze",
+  "stem": { "en": "Put the steps of the argument in order, from carbon's two oxides to atoms." },
+  "items": [
+    { "id": "a", "text": { "en": "So oxygen joins in whole pieces, never half a piece" } },
+    { "id": "b", "text": { "en": "In carbon monoxide, 12 g of carbon holds 16 g of oxygen" } },
+    { "id": "c", "text": { "en": "So matter is made of separate particles: atoms" } },
+    { "id": "d", "text": { "en": "In carbon dioxide, the same 12 g of carbon holds 32 g" } },
+    { "id": "e", "text": { "en": "The oxygen goes up in one jump of 16 g, with nothing in between" } }
+  ],
+  "correctOrder": ["b", "d", "e", "a", "c"],
+  "explanation": { "en": "First come the two measurements: 16 g of oxygen in carbon monoxide, then 32 g in carbon dioxide. Comparing them shows one jump of 16 g, with no oxide in between. A jump means oxygen joins in whole pieces, never half a piece. Matter that joins in whole pieces is made of separate particles, which are atoms." },
+  "hints": [
+    { "en": "Start with what was measured. End with what it tells us about matter." }
+  ],
+  "tags": ["dalton", "whole-numbers", "argument"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

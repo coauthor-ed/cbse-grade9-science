@@ -28,6 +28,6 @@ Forming crystals from a saturated solution is called **crystallization**.
 <!-- STEP -->
 ## Is the solid pure?
 
-Your textbook says the solid comes out as a pure solid. This beaker held only one compound, so that is no surprise.
+Your textbook says the solid comes out as a pure solid. This <!-- CUE:focus.beaker -->beaker held only one compound, so that is no surprise.
 
 A solution in a real laboratory often holds a second substance, an impurity. Why does that second substance not come out with the crystals? We look at that next.

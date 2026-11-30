@@ -49,7 +49,7 @@ export class ResolutionDotsScene extends SvgScene {
     s += `<rect x="${n1(px - pw / 2 + 6)}" y="${n1(py - ph / 2 + 8)}" width="${n1(pw)}" height="${n1(ph)}" rx="3" ${fill(T('strata-6'))} opacity=".22" filter="url(#cw-blur3)"/><rect x="${n1(px - pw / 2)}" y="${n1(py - ph / 2)}" width="${n1(pw)}" height="${n1(ph)}" rx="3" ${fill(mx('elev-peak', 'series-2', 94))}/><path d="M${n1(px + pw / 2 - 26)} ${n1(py + ph / 2)}L${n1(px + pw / 2)} ${n1(py + ph / 2 - 26)}V${n1(py + ph / 2)}Z" ${fill(mx('strata-5', 'elev-peak', 30))}/>`;
     for (let y = py - ph / 2 + 22; y < py + ph / 2; y += 24) s += `<path d="M${n1(px - pw / 2 + 8)} ${n1(y)}H${n1(px + pw / 2 - 8)}" ${stroke(mx('sky-day', 'elev-peak', 34), 1.2)}/>`;
     const gapPx = g * sc, dr = Math.max(1.4, Math.min(7, gapPx * 0.34)), d = (x) => `<circle cx="${n1(x)}" cy="${n1(py)}" r="${dr}" style="fill:${T('strata-6')}"/>`;
-    s += d(px - gapPx / 2) + d(px + gapPx / 2);
+    s += `<g data-narr="dots">${d(px - gapPx / 2)}${d(px + gapPx / 2)}</g>`;
     if (!hide) {
       s += `<path d="M${n1(px - gapPx / 2)} ${n1(py + 22)}H${n1(px + gapPx / 2)}" ${stroke(T('magma'), 2.6)}/><path d="M${n1(px - gapPx / 2)} ${n1(py + 16)}v12M${n1(px + gapPx / 2)} ${n1(py + 16)}v12" ${stroke(T('magma'), 2.6)}/>`;
       s += label(px, py + 50, `gap ${fmt(g)} mm`, { size: P ? 16 : 18, display: true });
@@ -57,7 +57,7 @@ export class ResolutionDotsScene extends SvgScene {
     s += label(px, py - ph / 2 + 22, 'on the paper, drawn larger', { size: P ? 15 : 17 });
     // eye view
     const u = R * 1.34;  // px per mm in the eye view: 0.1 mm = about 2.6 blur widths, so two peaks just survive there
-    const view = `<g filter="url(#rd-eye)"><circle cx="${n1(ex - (g * u * 1.0) / 2)}" cy="${n1(ey)}" r="${n1(R * 0.046)}" style="fill:${T('strata-6')}"/><circle cx="${n1(ex + (g * u * 1.0) / 2)}" cy="${n1(ey)}" r="${n1(R * 0.046)}" style="fill:${T('strata-6')}"/></g>`;
+    const view = `<g data-narr="eye-view" filter="url(#rd-eye)"><circle cx="${n1(ex - (g * u * 1.0) / 2)}" cy="${n1(ey)}" r="${n1(R * 0.046)}" style="fill:${T('strata-6')}"/><circle cx="${n1(ex + (g * u * 1.0) / 2)}" cy="${n1(ey)}" r="${n1(R * 0.046)}" style="fill:${T('strata-6')}"/></g>`;
     s += `<circle cx="${n1(ex + 3)}" cy="${n1(ey + 5)}" r="${R + 8}" ${fill(T('strata-6'))} opacity=".3"/><circle cx="${n1(ex)}" cy="${n1(ey)}" r="${R + 7}" ${fill(mx('strata-6', 'sea-deep', 70))}/><circle cx="${n1(ex)}" cy="${n1(ey)}" r="${R}" ${fill(T('elev-peak'))}/>${view}`;
     const two = g >= 0.1, say = hide ? '' : g === 0.1 ? 'just two dots' : two ? 'you see two dots' : 'you see one dot';
     s += label(ex, ey + R + 26, say, { size: P ? 16 : 18, display: true });

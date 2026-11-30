@@ -1,0 +1,1405 @@
+{
+  "terms": [
+    {
+      "id": "geosphere",
+      "term": "geosphere",
+      "match": [
+        "geospheres"
+      ],
+      "plain": {
+        "en": "the solid part of the Earth"
+      },
+      "roots": [
+        {
+          "part": "geo",
+          "means": {
+            "en": "earth"
+          }
+        },
+        {
+          "part": "sphere",
+          "means": {
+            "en": "ball"
+          }
+        }
+      ],
+      "means": {
+        "en": "Solid rocks, soil and landforms such as the Deccan plateau and the Thar desert, and the Earth's interior."
+      },
+      "face": {
+        "art": "critter",
+        "tone": 1
+      },
+      "lesson": 1,
+      "group": "sphere"
+    },
+    {
+      "id": "hydrosphere",
+      "term": "hydrosphere",
+      "match": [
+        "hydrospheres"
+      ],
+      "plain": {
+        "en": "the liquid water of the Earth"
+      },
+      "roots": [
+        {
+          "part": "hydro",
+          "means": {
+            "en": "water"
+          }
+        },
+        {
+          "part": "sphere",
+          "means": {
+            "en": "ball"
+          }
+        }
+      ],
+      "means": {
+        "en": "Liquid water: oceans, rivers such as the Ganga-Brahmaputra, lakes and groundwater."
+      },
+      "face": {
+        "art": "critter",
+        "tone": 2
+      },
+      "lesson": 1,
+      "group": "sphere"
+    },
+    {
+      "id": "cryosphere",
+      "term": "cryosphere",
+      "match": [
+        "cryospheres"
+      ],
+      "plain": {
+        "en": "the frozen water of the Earth"
+      },
+      "roots": [
+        {
+          "part": "cryo",
+          "means": {
+            "en": "cold"
+          }
+        },
+        {
+          "part": "sphere",
+          "means": {
+            "en": "ball"
+          }
+        }
+      ],
+      "means": {
+        "en": "Water in solid form: ice and snow, such as Himalayan glaciers, snow in Ladakh and the polar ice caps."
+      },
+      "face": {
+        "art": "critter",
+        "tone": 3
+      },
+      "lesson": 1,
+      "group": "sphere"
+    },
+    {
+      "id": "atmosphere",
+      "term": "atmosphere",
+      "match": [
+        "atmospheres"
+      ],
+      "plain": {
+        "en": "the air around the Earth"
+      },
+      "roots": [
+        {
+          "part": "atmo",
+          "means": {
+            "en": "vapour"
+          }
+        }
+      ],
+      "means": {
+        "en": "The air surrounding the Earth, held in place by gravity. It is mainly nitrogen and oxygen, with small amounts of argon, carbon dioxide, water vapour and other gases."
+      },
+      "face": {
+        "art": "critter",
+        "tone": 4
+      },
+      "lesson": 1,
+      "group": "sphere"
+    },
+    {
+      "id": "biosphere",
+      "term": "biosphere",
+      "match": [
+        "biospheres"
+      ],
+      "plain": {
+        "en": "all living things and their homes"
+      },
+      "roots": [
+        {
+          "part": "bio",
+          "means": {
+            "en": "life"
+          }
+        },
+        {
+          "part": "sphere",
+          "means": {
+            "en": "ball"
+          }
+        }
+      ],
+      "means": {
+        "en": "All living organisms and their habitats, including mangroves, forests, farms, ocean plankton and coral reefs."
+      },
+      "face": {
+        "art": "critter",
+        "tone": 5
+      },
+      "lesson": 1,
+      "group": "sphere"
+    },
+    {
+      "id": "insolation",
+      "term": "insolation",
+      "plain": {
+        "en": "the Sun's energy reaching the surface"
+      },
+      "roots": [
+        {
+          "part": "in",
+          "means": {
+            "en": "in, arriving into"
+          }
+        },
+        {
+          "part": "sol",
+          "means": {
+            "en": "Sun"
+          }
+        }
+      ],
+      "means": {
+        "en": "The amount of the Sun's radiation that reaches the Earth's surface. Under a clear sky the most it reaches is about 1 kilowatt per square metre."
+      },
+      "face": {
+        "art": "protist",
+        "tone": 1
+      },
+      "lesson": 2,
+      "group": "radiation"
+    },
+    {
+      "id": "ultraviolet",
+      "term": "ultraviolet",
+      "plain": {
+        "en": "the light past the violet end"
+      },
+      "roots": [
+        {
+          "part": "ultra",
+          "means": {
+            "en": "beyond, past"
+          }
+        },
+        {
+          "part": "violet",
+          "means": {
+            "en": "violet, the last colour you can see"
+          }
+        }
+      ],
+      "means": {
+        "en": "Radiation with a shorter wavelength than violet light, and with much higher energy. The ozone layer absorbs most of the short wavelength part before it reaches us."
+      },
+      "face": {
+        "art": "protist",
+        "tone": 2
+      },
+      "lesson": 2,
+      "group": "radiation"
+    },
+    {
+      "id": "infrared",
+      "term": "infrared",
+      "plain": {
+        "en": "radiation we feel as heat"
+      },
+      "roots": [
+        {
+          "part": "infra",
+          "means": {
+            "en": "below"
+          }
+        },
+        {
+          "part": "red",
+          "means": {
+            "en": "red, the colour at the end of visible light"
+          }
+        }
+      ],
+      "means": {
+        "en": "Radiation with a longer wavelength than red light. It warms the surface, and the warm surface gives out infrared that greenhouse gases can absorb."
+      },
+      "face": {
+        "art": "protist",
+        "tone": 3
+      },
+      "lesson": 2,
+      "group": "radiation"
+    },
+    {
+      "id": "albedo",
+      "term": "albedo",
+      "plain": {
+        "en": "how much light a surface reflects"
+      },
+      "roots": [
+        {
+          "part": "albedo",
+          "means": {
+            "en": "whiteness, from Latin"
+          }
+        }
+      ],
+      "means": {
+        "en": "The fraction of solar radiation a surface reflects. Snow and ice reflect most and stay cool; black soil and ocean water reflect little and absorb more."
+      },
+      "face": {
+        "art": "protist",
+        "tone": 4
+      },
+      "lesson": 3,
+      "group": "radiation"
+    },
+    {
+      "id": "troposphere",
+      "term": "troposphere",
+      "plain": {
+        "en": "the lowest layer, where the weather happens"
+      },
+      "roots": [
+        {
+          "part": "tropo",
+          "means": {
+            "en": "a turning, from Greek tropos"
+          }
+        },
+        {
+          "part": "sphere",
+          "means": {
+            "en": "ball"
+          }
+        }
+      ],
+      "means": {
+        "en": "The lowest layer of air, from the ground to about 12 km on average. It is heated from the Earth's surface, and nearly all weather happens in it."
+      },
+      "face": {
+        "art": "pond",
+        "tone": 1
+      },
+      "lesson": 5,
+      "group": "layer"
+    },
+    {
+      "id": "stratosphere",
+      "term": "stratosphere",
+      "plain": {
+        "en": "the calm layer above it"
+      },
+      "roots": [
+        {
+          "part": "strato",
+          "means": {
+            "en": "a layer, from Latin stratum"
+          }
+        },
+        {
+          "part": "sphere",
+          "means": {
+            "en": "ball"
+          }
+        }
+      ],
+      "means": {
+        "en": "The layer from about 12 km to about 50 km. It holds the ozone layer, and its temperature rises with height."
+      },
+      "face": {
+        "art": "pond",
+        "tone": 2
+      },
+      "lesson": 5,
+      "group": "layer"
+    },
+    {
+      "id": "mesosphere",
+      "term": "mesosphere",
+      "plain": {
+        "en": "the middle layer"
+      },
+      "roots": [
+        {
+          "part": "meso",
+          "means": {
+            "en": "middle"
+          }
+        },
+        {
+          "part": "sphere",
+          "means": {
+            "en": "ball"
+          }
+        }
+      ],
+      "means": {
+        "en": "The layer above the stratosphere, below the thermosphere. It plays only a minor role in the climate at the surface."
+      },
+      "face": {
+        "art": "pond",
+        "tone": 3
+      },
+      "lesson": 5,
+      "group": "layer"
+    },
+    {
+      "id": "thermosphere",
+      "term": "thermosphere",
+      "plain": {
+        "en": "the heated layer"
+      },
+      "roots": [
+        {
+          "part": "thermo",
+          "means": {
+            "en": "heat"
+          }
+        },
+        {
+          "part": "sphere",
+          "means": {
+            "en": "ball"
+          }
+        }
+      ],
+      "means": {
+        "en": "The layer above the mesosphere. The air here is very thin. It plays only a minor role in the climate at the surface."
+      },
+      "face": {
+        "art": "pond",
+        "tone": 4
+      },
+      "lesson": 5,
+      "group": "layer"
+    },
+    {
+      "id": "exosphere",
+      "term": "exosphere",
+      "plain": {
+        "en": "the outermost band"
+      },
+      "roots": [
+        {
+          "part": "exo",
+          "means": {
+            "en": "outside"
+          }
+        },
+        {
+          "part": "sphere",
+          "means": {
+            "en": "ball"
+          }
+        }
+      ],
+      "means": {
+        "en": "The outermost layer, where the thin air fades into space."
+      },
+      "face": {
+        "art": "pond",
+        "tone": 5
+      },
+      "lesson": 5,
+      "group": "layer"
+    },
+    {
+      "id": "ozone",
+      "term": "ozone",
+      "plain": {
+        "en": "a gas with a sharp smell, and a shield"
+      },
+      "roots": [
+        {
+          "part": "oz",
+          "means": {
+            "en": "smell, from Greek ozon, to stink"
+          }
+        }
+      ],
+      "means": {
+        "en": "Three oxygen atoms bonded together instead of two. Up in the stratosphere it absorbs the Sun's ultraviolet light on the way down; at street level it is part of smog, and there it is a pollutant."
+      },
+      "face": {
+        "art": "virus",
+        "tone": 1
+      },
+      "lesson": 5,
+      "group": "gas"
+    },
+    {
+      "id": "salinity",
+      "term": "salinity",
+      "match": [
+        "salinities"
+      ],
+      "plain": {
+        "en": "how salty the water is"
+      },
+      "roots": [
+        {
+          "part": "sal",
+          "means": {
+            "en": "salt"
+          }
+        }
+      ],
+      "means": {
+        "en": "How much salt is dissolved in the water. It differs from place to place. Higher salinity makes water denser."
+      },
+      "face": {
+        "art": "sponge",
+        "tone": 1
+      },
+      "lesson": 7,
+      "group": "sea"
+    },
+    {
+      "id": "gyre",
+      "term": "gyre",
+      "match": [
+        "gyres"
+      ],
+      "plain": {
+        "en": "a circle of water going round"
+      },
+      "roots": [
+        {
+          "part": "gyre",
+          "means": {
+            "en": "circle, from Greek gyros"
+          }
+        }
+      ],
+      "means": {
+        "en": "A large circular pattern of ocean currents. Gyres rotate clockwise in the Northern Hemisphere and counter clockwise in the Southern Hemisphere."
+      },
+      "face": {
+        "art": "sponge",
+        "tone": 2
+      },
+      "lesson": 7,
+      "group": "sea"
+    },
+    {
+      "id": "biogeochemical-cycle",
+      "term": "biogeochemical cycle",
+      "match": [
+        "biogeochemical cycles"
+      ],
+      "plain": {
+        "en": "matter going round through rock, air and life"
+      },
+      "roots": [
+        {
+          "part": "bio",
+          "means": {
+            "en": "living things"
+          }
+        },
+        {
+          "part": "geo",
+          "means": {
+            "en": "the Earth"
+          }
+        },
+        {
+          "part": "chemical",
+          "means": {
+            "en": "what it is made of"
+          }
+        }
+      ],
+      "means": {
+        "en": "The cyclic movement of matter between the living and non-living parts of the Earth. Water, carbon, nitrogen and oxygen all move in this way."
+      },
+      "face": {
+        "art": "hypha",
+        "tone": 1
+      },
+      "lesson": 8,
+      "group": "cycle"
+    },
+    {
+      "id": "abiotic",
+      "term": "abiotic",
+      "match": [
+        "abiotic factors"
+      ],
+      "plain": {
+        "en": "the non-living part"
+      },
+      "roots": [
+        {
+          "part": "a",
+          "means": {
+            "en": "not, without"
+          }
+        },
+        {
+          "part": "bio",
+          "means": {
+            "en": "living"
+          }
+        }
+      ],
+      "means": {
+        "en": "The non-living parts of the Earth: air, water, soil and rocks."
+      },
+      "face": {
+        "art": "hypha",
+        "tone": 2
+      },
+      "lesson": 8,
+      "group": "cycle"
+    },
+    {
+      "id": "biotic",
+      "term": "biotic",
+      "match": [
+        "biotic factors"
+      ],
+      "plain": {
+        "en": "the living part"
+      },
+      "roots": [
+        {
+          "part": "bio",
+          "means": {
+            "en": "living"
+          }
+        }
+      ],
+      "means": {
+        "en": "The living parts of the Earth: plants, animals and microbes."
+      },
+      "face": {
+        "art": "hypha",
+        "tone": 3
+      },
+      "lesson": 8,
+      "group": "cycle"
+    },
+    {
+      "id": "nitrogen-fixation",
+      "term": "nitrogen fixation",
+      "match": [
+        "nitrogen-fixing",
+        "nitrogen fixations"
+      ],
+      "plain": {
+        "en": "air nitrogen made usable"
+      },
+      "roots": [
+        {
+          "part": "nitro",
+          "means": {
+            "en": "nitrogen, from saltpetre"
+          }
+        },
+        {
+          "part": "fix",
+          "means": {
+            "en": "to fasten, to make firm"
+          }
+        }
+      ],
+      "means": {
+        "en": "Changing nitrogen gas, which plants and animals cannot use directly, into ammonia. Bacteria such as Rhizobium and Azotobacter do this."
+      },
+      "face": {
+        "art": "mushroom",
+        "tone": 1
+      },
+      "lesson": 9,
+      "group": "process"
+    },
+    {
+      "id": "nitrification",
+      "term": "nitrification",
+      "match": [
+        "nitrifications"
+      ],
+      "plain": {
+        "en": "ammonia changed to nitrite, then nitrate"
+      },
+      "roots": [
+        {
+          "part": "nitr",
+          "means": {
+            "en": "nitrogen, from saltpetre"
+          }
+        },
+        {
+          "part": "fication",
+          "means": {
+            "en": "the making of"
+          }
+        }
+      ],
+      "means": {
+        "en": "Two bacterial steps: Nitrosomonas turns ammonia into nitrite, then Nitrobacter turns nitrite into nitrate."
+      },
+      "face": {
+        "art": "mushroom",
+        "tone": 2
+      },
+      "lesson": 9,
+      "group": "process"
+    },
+    {
+      "id": "assimilation",
+      "term": "assimilation",
+      "match": [
+        "assimilations"
+      ],
+      "plain": {
+        "en": "taking something in and using it"
+      },
+      "roots": [
+        {
+          "part": "as",
+          "means": {
+            "en": "in, into"
+          }
+        },
+        {
+          "part": "simil",
+          "means": {
+            "en": "similar to"
+          }
+        }
+      ],
+      "means": {
+        "en": "Plants take nitrogen compounds from the soil and use them to build proteins and nucleic acids."
+      },
+      "face": {
+        "art": "mushroom",
+        "tone": 3
+      },
+      "lesson": 9,
+      "group": "process"
+    },
+    {
+      "id": "ammonification",
+      "term": "ammonification",
+      "match": [
+        "ammonifications"
+      ],
+      "plain": {
+        "en": "dead matter turned back into ammonia"
+      },
+      "roots": [
+        {
+          "part": "ammo",
+          "means": {
+            "en": "ammonia"
+          }
+        },
+        {
+          "part": "fication",
+          "means": {
+            "en": "the making of"
+          }
+        }
+      ],
+      "means": {
+        "en": "Decomposers such as bacteria and fungi break down dead matter and waste, and return nitrogen to the soil as ammonia."
+      },
+      "face": {
+        "art": "mushroom",
+        "tone": 4
+      },
+      "lesson": 9,
+      "group": "process"
+    },
+    {
+      "id": "denitrification",
+      "term": "denitrification",
+      "match": [
+        "denitrifications"
+      ],
+      "plain": {
+        "en": "soil nitrogen returned to the air"
+      },
+      "roots": [
+        {
+          "part": "de",
+          "means": {
+            "en": "away from, out of"
+          }
+        },
+        {
+          "part": "nitr",
+          "means": {
+            "en": "nitrogen, from saltpetre"
+          }
+        },
+        {
+          "part": "fication",
+          "means": {
+            "en": "the making of"
+          }
+        }
+      ],
+      "means": {
+        "en": "Bacteria such as Pseudomonas convert some nitrates back into nitrogen gas."
+      },
+      "face": {
+        "art": "mushroom",
+        "tone": 5
+      },
+      "lesson": 9,
+      "group": "process"
+    },
+    {
+      "id": "ammonia",
+      "term": "ammonia",
+      "match": [
+        "ammonias",
+        "ammonia's"
+      ],
+      "plain": {
+        "en": "a nitrogen compound made by fixing bacteria"
+      },
+      "roots": [
+        {
+          "part": "ammon",
+          "means": {
+            "en": "Ammon, the Egyptian god this gas was named after"
+          }
+        }
+      ],
+      "means": {
+        "en": "Nitrogen joined to hydrogen, written NH3. Nitrogen-fixing bacteria make it, and so does the Haber-Bosch process."
+      },
+      "face": {
+        "art": "moss",
+        "tone": 1
+      },
+      "lesson": 9,
+      "group": "compound"
+    },
+    {
+      "id": "nitrite",
+      "term": "nitrite",
+      "match": [
+        "nitrites"
+      ],
+      "plain": {
+        "en": "the compound between ammonia and nitrate"
+      },
+      "roots": [
+        {
+          "part": "nitr",
+          "means": {
+            "en": "nitrogen, from saltpetre"
+          }
+        },
+        {
+          "part": "ite",
+          "means": {
+            "en": "a salt of"
+          }
+        }
+      ],
+      "means": {
+        "en": "Written NO2-. Bacteria such as Nitrosomonas make it from ammonia, and Nitrobacter changes it to nitrate."
+      },
+      "face": {
+        "art": "moss",
+        "tone": 2
+      },
+      "lesson": 9,
+      "group": "compound"
+    },
+    {
+      "id": "nitrate",
+      "term": "nitrate",
+      "match": [
+        "nitrates"
+      ],
+      "plain": {
+        "en": "a nitrogen compound plants take from soil"
+      },
+      "roots": [
+        {
+          "part": "nitr",
+          "means": {
+            "en": "nitrogen, from saltpetre"
+          }
+        },
+        {
+          "part": "ate",
+          "means": {
+            "en": "a salt of"
+          }
+        }
+      ],
+      "means": {
+        "en": "Written NO3-. Plants take it from the soil. Extra nitrate can wash into rivers and lakes."
+      },
+      "face": {
+        "art": "moss",
+        "tone": 3
+      },
+      "lesson": 9,
+      "group": "compound"
+    },
+    {
+      "id": "fertiliser",
+      "term": "fertiliser",
+      "match": [
+        "fertilisers",
+        "fertilizer",
+        "fertilizers"
+      ],
+      "plain": {
+        "en": "plant food put on a field"
+      },
+      "roots": [
+        {
+          "part": "fert",
+          "means": {
+            "en": "to bear, to bring forth"
+          }
+        },
+        {
+          "part": "ilis",
+          "means": {
+            "en": "full of, -ful"
+          }
+        }
+      ],
+      "means": {
+        "en": "A substance added to soil to feed crops. Most fertilisers today come from ammonia made in factories by the Haber-Bosch process."
+      },
+      "face": {
+        "art": "moss",
+        "tone": 4
+      },
+      "lesson": 9,
+      "group": "compound"
+    },
+    {
+      "id": "rhizobium",
+      "term": "Rhizobium",
+      "plain": {
+        "en": "the nitrogen-fixer living in root nodules"
+      },
+      "roots": [
+        {
+          "part": "rhizo",
+          "means": {
+            "en": "root"
+          }
+        },
+        {
+          "part": "bium",
+          "means": {
+            "en": "life"
+          }
+        }
+      ],
+      "means": {
+        "en": "A bacterium that lives in the root nodules of legumes and converts nitrogen from the air into ammonia."
+      },
+      "face": {
+        "art": "bacterium",
+        "tone": 1
+      },
+      "lesson": 9,
+      "group": "organism"
+    },
+    {
+      "id": "azotobacter",
+      "term": "Azotobacter",
+      "plain": {
+        "en": "the free-living nitrogen-fixer in soil"
+      },
+      "roots": [
+        {
+          "part": "a",
+          "means": {
+            "en": "not, without"
+          }
+        },
+        {
+          "part": "zot",
+          "means": {
+            "en": "life"
+          }
+        },
+        {
+          "part": "bacter",
+          "means": {
+            "en": "rod-shaped bacterium"
+          }
+        }
+      ],
+      "means": {
+        "en": "A bacterium that lives in the soil and converts nitrogen from the air into ammonia, with no root to live in."
+      },
+      "face": {
+        "art": "bacterium",
+        "tone": 2
+      },
+      "lesson": 9,
+      "group": "organism"
+    },
+    {
+      "id": "nitrosomonas",
+      "term": "Nitrosomonas",
+      "plain": {
+        "en": "the bacterium that turns ammonia into nitrite"
+      },
+      "roots": [
+        {
+          "part": "nitro",
+          "means": {
+            "en": "nitrogen, from saltpetre"
+          }
+        },
+        {
+          "part": "monas",
+          "means": {
+            "en": "a single body"
+          }
+        }
+      ],
+      "means": {
+        "en": "A soil bacterium that turns ammonia into nitrite, the first step of nitrification."
+      },
+      "face": {
+        "art": "bacterium",
+        "tone": 3
+      },
+      "lesson": 9,
+      "group": "organism"
+    },
+    {
+      "id": "nitrobacter",
+      "term": "Nitrobacter",
+      "plain": {
+        "en": "the bacterium that turns nitrite into nitrate"
+      },
+      "roots": [
+        {
+          "part": "nitro",
+          "means": {
+            "en": "nitrogen, from saltpetre"
+          }
+        },
+        {
+          "part": "bacter",
+          "means": {
+            "en": "rod-shaped bacterium"
+          }
+        }
+      ],
+      "means": {
+        "en": "A soil bacterium that turns nitrite into nitrate, the second step of nitrification."
+      },
+      "face": {
+        "art": "bacterium",
+        "tone": 4
+      },
+      "lesson": 9,
+      "group": "organism"
+    },
+    {
+      "id": "pseudomonas",
+      "term": "Pseudomonas",
+      "plain": {
+        "en": "the bacterium that returns nitrogen to the air"
+      },
+      "roots": [
+        {
+          "part": "pseudo",
+          "means": {
+            "en": "false, false-shaped"
+          }
+        },
+        {
+          "part": "monas",
+          "means": {
+            "en": "a single body"
+          }
+        }
+      ],
+      "means": {
+        "en": "A bacterium that converts some nitrates back into nitrogen gas."
+      },
+      "face": {
+        "art": "bacterium",
+        "tone": 5
+      },
+      "lesson": 9,
+      "group": "organism"
+    },
+    {
+      "id": "root-nodule",
+      "term": "root nodule",
+      "match": [
+        "root nodules",
+        "nodules"
+      ],
+      "plain": {
+        "en": "a lump on a legume root that houses bacteria"
+      },
+      "roots": [
+        {
+          "part": "root",
+          "means": {
+            "en": "the part of a plant below ground"
+          }
+        },
+        {
+          "part": "nod",
+          "means": {
+            "en": "knot"
+          }
+        },
+        {
+          "part": "ule",
+          "means": {
+            "en": "a small one"
+          }
+        }
+      ],
+      "means": {
+        "en": "A small lump on the root of a legume such as pea, bean or gram. Rhizobium lives inside it."
+      },
+      "face": {
+        "art": "sprout",
+        "tone": 1
+      },
+      "lesson": 9,
+      "group": "nodule"
+    },
+    {
+      "id": "eutrophication",
+      "term": "eutrophication",
+      "match": [
+        "eutrophic"
+      ],
+      "plain": {
+        "en": "a lake overfed with nitrates, then short of oxygen"
+      },
+      "roots": [
+        {
+          "part": "eu",
+          "means": {
+            "en": "well, good"
+          }
+        },
+        {
+          "part": "trophein",
+          "means": {
+            "en": "nourished"
+          }
+        }
+      ],
+      "means": {
+        "en": "Excess nitrates in water cause algae to spread widely. Algal blooms deplete the oxygen and kill fish."
+      },
+      "face": {
+        "art": "virus",
+        "tone": 2
+      },
+      "lesson": 10,
+      "group": "sea"
+    },
+    {
+      "id": "solar-constant",
+      "term": "solar constant",
+      "match": [],
+      "plain": {
+        "en": "the Sun's energy at the top of the air"
+      },
+      "means": {
+        "en": "The average solar energy per second on each square metre facing the Sun at the top of the atmosphere: about 1.4 kilowatts per square metre."
+      },
+      "lesson": 2,
+      "group": "radiation"
+    },
+    {
+      "id": "electromagnetic-wave",
+      "term": "electromagnetic wave",
+      "match": [
+        "electromagnetic waves",
+        "EM waves",
+        "EM wave"
+      ],
+      "plain": {
+        "en": "a wave that needs no medium"
+      },
+      "means": {
+        "en": "Light and its relatives. These waves travel through a vacuum at 3 x 10^8 metres per second."
+      },
+      "lesson": 2,
+      "group": "radiation"
+    },
+    {
+      "id": "electromagnetic-spectrum",
+      "term": "electromagnetic spectrum",
+      "match": [],
+      "plain": {
+        "en": "all these waves in order"
+      },
+      "means": {
+        "en": "The entire range of electromagnetic radiation, from gamma rays to radio waves."
+      },
+      "lesson": 2,
+      "group": "radiation"
+    },
+    {
+      "id": "mechanical-wave",
+      "term": "mechanical wave",
+      "match": [
+        "mechanical waves"
+      ],
+      "plain": {
+        "en": "a wave that needs a medium"
+      },
+      "means": {
+        "en": "A wave, such as sound, that needs a medium such as air to travel."
+      },
+      "lesson": 2,
+      "group": "radiation"
+    },
+    {
+      "id": "transpiration",
+      "term": "transpiration",
+      "match": [],
+      "plain": {
+        "en": "water vapour given out by plants"
+      },
+      "means": {
+        "en": "Water leaves plants as vapour through their leaves. This helps keep plants and the air around them cool."
+      },
+      "lesson": 3,
+      "group": "cycle"
+    },
+    {
+      "id": "urban-heat-island",
+      "term": "urban heat island",
+      "match": [],
+      "plain": {
+        "en": "a city warmer than the land around it"
+      },
+      "means": {
+        "en": "Cities are warmer than the rural areas around them, especially in summer and at night, because built surfaces absorb and retain heat."
+      },
+      "lesson": 3,
+      "group": "radiation"
+    },
+    {
+      "id": "equinox",
+      "term": "equinox",
+      "match": [
+        "equinoxes"
+      ],
+      "plain": {
+        "en": "a day when day and night are nearly equal"
+      },
+      "means": {
+        "en": "One of two days each year, in March and September, when the noon Sun stands overhead at the equator."
+      },
+      "lesson": 4,
+      "group": "radiation"
+    },
+    {
+      "id": "greenhouse-gas",
+      "term": "greenhouse gas",
+      "match": [
+        "greenhouse gases"
+      ],
+      "plain": {
+        "en": "a gas that holds back heat"
+      },
+      "means": {
+        "en": "A gas such as carbon dioxide, methane or water vapour that absorbs heat going out from the surface."
+      },
+      "lesson": 5,
+      "group": "gas"
+    },
+    {
+      "id": "valley-breeze",
+      "term": "valley breeze",
+      "match": [
+        "valley breezes"
+      ],
+      "plain": {
+        "en": "air moving up the slopes by day"
+      },
+      "means": {
+        "en": "Cooler air from the valley moves up the slopes to replace warm air rising over them."
+      },
+      "lesson": 6,
+      "group": "wind"
+    },
+    {
+      "id": "mountain-breeze",
+      "term": "mountain breeze",
+      "match": [
+        "mountain breezes"
+      ],
+      "plain": {
+        "en": "air moving down the slopes at night"
+      },
+      "means": {
+        "en": "After sunset the slopes cool faster, and their cool, dense air flows down into the valley."
+      },
+      "lesson": 6,
+      "group": "wind"
+    },
+    {
+      "id": "planetary-winds",
+      "term": "planetary winds",
+      "match": [
+        "planetary wind"
+      ],
+      "plain": {
+        "en": "winds over long distances"
+      },
+      "means": {
+        "en": "Winds set moving by large belts of high and low pressure between the equator and the poles."
+      },
+      "lesson": 6,
+      "group": "wind"
+    },
+    {
+      "id": "ocean-current",
+      "term": "ocean current",
+      "match": [
+        "ocean currents"
+      ],
+      "plain": {
+        "en": "a large moving mass of sea water"
+      },
+      "means": {
+        "en": "The continuous movement of large masses of ocean water."
+      },
+      "lesson": 7,
+      "group": "sea"
+    },
+    {
+      "id": "infiltration",
+      "term": "infiltration",
+      "match": [],
+      "plain": {
+        "en": "water soaking into the ground"
+      },
+      "means": {
+        "en": "Water seeps through soil and rocks beneath the surface and feeds groundwater."
+      },
+      "lesson": 8,
+      "group": "cycle"
+    },
+    {
+      "id": "run-off",
+      "term": "run off",
+      "match": [],
+      "plain": {
+        "en": "rain flowing over the surface"
+      },
+      "means": {
+        "en": "Water that flows over the ground and finally back to the ocean."
+      },
+      "lesson": 8,
+      "group": "cycle"
+    },
+    {
+      "id": "fossil-fuel",
+      "term": "fossil fuel",
+      "match": [
+        "fossil fuels"
+      ],
+      "plain": {
+        "en": "fuel from buried remains"
+      },
+      "means": {
+        "en": "Coal, oil or gas, formed from dead plants and animals buried over millions of years."
+      },
+      "lesson": 8,
+      "group": "cycle"
+    },
+    {
+      "id": "phytoplankton",
+      "term": "phytoplankton",
+      "match": [],
+      "plain": {
+        "en": "tiny plant-like living things in the sea"
+      },
+      "means": {
+        "en": "Tiny organisms in sea water that carry out photosynthesis."
+      },
+      "lesson": 8,
+      "group": "sea"
+    },
+    {
+      "id": "algal-bloom",
+      "term": "algal bloom",
+      "match": [
+        "algal blooms"
+      ],
+      "plain": {
+        "en": "fast spread of algae on the water"
+      },
+      "means": {
+        "en": "A widespread growth of algae on a river, lake or sea, often caused by excess nitrates."
+      },
+      "lesson": 10,
+      "group": "sea"
+    },
+    {
+      "id": "haber-bosch",
+      "term": "Haber-Bosch process",
+      "match": [],
+      "plain": {
+        "en": "making ammonia from air in a factory"
+      },
+      "means": {
+        "en": "A process from the early 1900s that makes ammonia from atmospheric nitrogen. It produces most of the fertilisers used today."
+      },
+      "lesson": 9,
+      "group": "process"
+    },
+    {
+      "id": "carbon-sink",
+      "term": "carbon sink",
+      "match": [
+        "carbon sinks"
+      ],
+      "plain": {
+        "en": "a store that takes up carbon dioxide"
+      },
+      "means": {
+        "en": "Something that takes up carbon dioxide from the air, such as forests and oceans."
+      },
+      "lesson": 10,
+      "group": "cycle"
+    }
+  ]
+}

@@ -8,7 +8,7 @@
   "board": "CBSE",
   "poeRole": "explain",
   "markdown": {
-    "en": "# Equal forces, unequal accelerations\n\n<!-- STEP id=\"fruit\" -->\nFrom a = F / m: for the fruit, the force gives an acceleration we can see. For the Earth, the same force is divided by a huge mass. Its acceleration is far too small to notice.\n\n<!-- STEP id=\"gun\" -->\nA 5 kg gun fires a 0.1 kg bullet with a force of 2 N. By the third law, the bullet pushes the gun back with 2 N too.\n\nGun: a = 2 N / 5 kg = 0.4 m/s². Bullet: a = 2 N / 0.1 kg = 20 m/s².\n\n**Equal forces do not give equal accelerations when the masses differ.**\n"
+    "en": "# Equal forces, unequal accelerations\n\n<!-- STEP id=\"fruit\" -->\n<!-- CUE:focus.all -->\nFrom $a = \\frac{F}{m}$: for the fruit, the force gives an acceleration we can see. For the Earth, the same force is divided by a huge mass. Its acceleration is far too small to notice.\n\n<!-- STEP id=\"gun\" -->\nA 5 kg gun fires a 0.1 kg bullet with a force of 2 N. By the third law, the bullet pushes the gun back with 2 N too.\n\nGun: $a = \\frac{2\\ \\text{N}}{5\\ \\text{kg}} = 0.4$ m/s². Bullet: $a = \\frac{2\\ \\text{N}}{0.1\\ \\text{kg}} = 20$ m/s².\n\n**Equal forces do not give equal accelerations when the masses differ.**\n"
   },
   "simulation": {
     "src": "simulations/L15/GunBulletScene.js",
@@ -16,11 +16,96 @@
   },
   "mediaStep": 0,
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
+  },
+  "whatIf": {
+    "id": "g-l15-gun",
+    "ask": {
+      "en": "A 5 kg gun fires a 0.1 kg bullet, and each pushes the other with 2 N. So the gun gets $a = \\frac{2}{5} = 0.4$ m/s² and the bullet gets $a = \\frac{2}{0.1} = 20$ m/s². Pick one change, then predict whether each acceleration goes up, goes down or stays the same."
+    },
+    "pick": "learner",
+    "params": {
+      "F": 2,
+      "mGun": 5,
+      "mBullet": 0.1
+    },
+    "derive": {
+      "aGun": "F / mGun",
+      "aBullet": "F / mBullet"
+    },
+    "levers": [
+      {
+        "id": "gun10",
+        "label": {
+          "en": "The gun has a mass of 10 kg instead of 5 kg"
+        },
+        "set": {
+          "mGun": 10
+        },
+        "why": {
+          "en": "The gun and the bullet still push each other with 2 N. Gun: $a = \\frac{2}{10} = 0.2$ m/s². Bullet: $a = \\frac{2}{0.1} = 20$ m/s², as before. A heavier gun does not push the bullet harder."
+        },
+        "misconceptions": [
+          {
+            "output": "aBullet",
+            "misconception": "bigger-object-bigger-force"
+          }
+        ]
+      },
+      {
+        "id": "bullet005",
+        "label": {
+          "en": "The bullet has a mass of 0.05 kg instead of 0.1 kg"
+        },
+        "set": {
+          "mBullet": 0.05
+        },
+        "why": {
+          "en": "The push between them is still 2 N each way. Gun: $a = \\frac{2}{5} = 0.4$ m/s², as before. Bullet: $a = \\frac{2}{0.05} = 40$ m/s². A lighter bullet still pushes the gun back with 2 N."
+        },
+        "misconceptions": [
+          {
+            "output": "aGun",
+            "misconception": "bigger-object-bigger-force"
+          }
+        ]
+      },
+      {
+        "id": "force4",
+        "label": {
+          "en": "The gun and the bullet push each other with 4 N instead of 2 N"
+        },
+        "set": {
+          "F": 4
+        },
+        "why": {
+          "en": "Both objects now feel 4 N. Gun: $a = \\frac{4}{5} = 0.8$ m/s². Bullet: $a = \\frac{4}{0.1} = 40$ m/s². Each acceleration doubles, because each force doubles."
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "id": "aGun",
+        "label": {
+          "en": "Acceleration of the gun"
+        },
+        "unit": "m/s²",
+        "tol": 0.01
+      },
+      {
+        "id": "aBullet",
+        "label": {
+          "en": "Acceleration of the bullet"
+        },
+        "unit": "m/s²",
+        "tol": 0.01
+      }
+    ]
   }
 }

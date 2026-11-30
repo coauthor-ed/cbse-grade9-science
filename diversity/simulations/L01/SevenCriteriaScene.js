@@ -51,7 +51,7 @@ export class SevenCriteriaScene extends SvgScene {
     const W = st.W, H = st.H, P = st.portrait, gy = H - (P ? 74 : 46), s = P ? 1.86 : 1.9, x = W / 2 + 16, dim = ['inner', 'cell', 'gene'].includes(id);
     let o = `<rect width="${W}" height="${H}" rx="14" style="fill:${bc({ a: 'skyDay', b: 'elevPeak', t: 0.5 })}"/><rect y="${gy - 6}" width="${W}" height="${H - gy + 6}" rx="14" style="fill:${bc('leaf')}"/>`;
     for (const u of [0.08, 0.2, 0.82, 0.94]) o += svgGrassTuft(W * u, gy + 6, 1, { seed: Math.round(u * 40) });
-    o += `<g style="opacity:${dim ? 0.3 : 1}">${tigerBig(x, gy + 4, s / 2.4)}</g>`;
+    o += `<g data-narr="tiger" style="opacity:${dim ? 0.3 : 1}">${tigerBig(x, gy + 4, s / 2.4)}</g>`;
     const P2 = (px, py) => [x + px * s, gy + 4 + py * s];
     const ring = (px, py, r) => { const [a, b] = P2(px, py); return `<circle cx="${a}" cy="${b}" r="${r}" style="fill:none;stroke:var(--sim-gold);stroke-width:4"/>`; };
     if (id === 'food') o += ring(56, -54, 26 * s / 2.5) + fitBio('Deer', 6, gy - 96, P ? 70 : 120, P ? 90 : 110);

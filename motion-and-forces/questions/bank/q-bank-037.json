@@ -1,0 +1,93 @@
+{
+  "id": "q-bank-037",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "velocity-time-graphs",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The graph shows the velocity of a train as it leaves a station. Find its acceleration between P and Q, in $\\text{m/s}^2$."
+  },
+  "graph": {
+    "functions": [
+      {
+        "expression": "3*x - 2",
+        "label": "train",
+        "color": "primary"
+      }
+    ],
+    "points": [
+      {
+        "x": 2,
+        "y": 4,
+        "label": "P (2 s, 4 m/s)"
+      },
+      {
+        "x": 7,
+        "y": 19,
+        "label": "Q (7 s, 19 m/s)"
+      }
+    ],
+    "xDomain": [
+      0,
+      8
+    ],
+    "yDomain": [
+      0,
+      24
+    ],
+    "xStep": 1,
+    "yStep": 4,
+    "xLabel": "Time (s)",
+    "yLabel": "Velocity (m/s)",
+    "a11yCaption": "A rising straight velocity-time line. Point P is at 2 s and 4 m/s. Point Q is at 7 s and 19 m/s."
+  },
+  "expectedValue": 3,
+  "tolerance": 0.05,
+  "unit": "m/s²",
+  "wrongValues": [
+    {
+      "value": 2.7,
+      "feedback": {
+        "en": "You divided the velocity at Q by the time at Q. Use the change in velocity and the change in time."
+      }
+    },
+    {
+      "value": 2.14,
+      "feedback": {
+        "en": "You divided the change in velocity by the time at Q. Use the change in time, 7 s - 2 s."
+      }
+    },
+    {
+      "value": 15,
+      "feedback": {
+        "en": "That is the change in velocity. Divide it by the change in time."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The slope gives the acceleration. The change in velocity is 19 m/s - 4 m/s = 15 m/s. The change in time is 7 s - 2 s = 5 s. The acceleration is 15 / 5 = 3 $\\text{m/s}^2$."
+  },
+  "hints": [
+    {
+      "en": "The slope of a velocity-time graph gives the acceleration."
+    },
+    {
+      "en": "Acceleration = change in velocity / change in time, between P and Q."
+    }
+  ],
+  "tags": [
+    "velocity-time-graph",
+    "slope",
+    "acceleration"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:10.033Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

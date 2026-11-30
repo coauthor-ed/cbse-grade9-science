@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## Plants of Cold, Dry Places
 
-A fern needs water outside its body to reproduce. A pine does not, and pines are well suited to cold and dry regions. Look at where its seeds sit: out on the scales of a cone.
+A fern needs water outside its body to reproduce. A pine does not, and pines are well suited to cold and dry regions. <!-- CUE:focus.cone -->Look at where its seeds sit: out on the scales of a cone.
 
 <!-- STEP -->
 ## Called Naked

@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-023",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch8",
+  "difficulty": "easy",
+  "topicId": "gold-foil-nucleus",
+  "bloomLevel": "understand",
+  "stem": { "en": "In the gold foil experiment, most alpha particles went straight through the foil. What did Rutherford conclude from this?" },
+  "options": [
+    { "id": "a", "text": { "en": "The foil had tiny holes in it" }, "feedback": { "en": "The foil was a solid sheet of gold atoms. The gaps are inside the atoms themselves." } },
+    { "id": "b", "text": { "en": "Nuclei fill most of each atom" }, "feedback": { "en": "If nuclei filled the atoms, most particles would hit one and turn. Most did not turn at all." } },
+    { "id": "c", "text": { "en": "Most of an atom is empty space" } },
+    { "id": "d", "text": { "en": "Alpha particles have no charge" }, "feedback": { "en": "Alpha particles are positive. That is why a few of them were pushed back by the nucleus." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "A particle goes straight on only if nothing pushes it. Most particles met nothing that turned them. So most of each gold atom must be empty space, with a tiny nucleus at the centre." },
+  "hints": [
+    { "en": "If a particle is not turned at all, what did it meet on its way?" }
+  ],
+  "tags": ["gold-foil", "empty-space"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

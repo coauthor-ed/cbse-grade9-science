@@ -182,7 +182,7 @@ export class SunflowerStem extends SvgScene {
     if (step === 0) return { svg: cwFrame(st, 'sf', this._cutView(W, H, P, defs)) };
     const L = layout(W, H, P), wg = this._wedge(L);
     const lit = this.tl.any() ? this.tl.lit() : BEAT_LIT[step], dim = (id) => (lit.length && !lit.includes(id) ? 0.26 : 1);
-    let s = back + `<clipPath id="sf-wedge"><path d="${sector(L.cx, L.cy, 0, L.R + 1, -L.half, L.half)}"/></clipPath><g clip-path="url(#sf-wedge)">${wg.base}`;
+    let s = back + `<clipPath id="sf-wedge"><path d="${sector(L.cx, L.cy, 0, L.R + 1, -L.half, L.half)}"/></clipPath><g clip-path="url(#sf-wedge)" data-narr="slice">${wg.base}`;
     for (const id of ['par', 'coll', 'epi', 'cut', 'scl', 'phl', 'camb', 'xyl']) {
       s += wg[id].svg;
       if (step === 5 && !this.tl.any() && wg[id].region) s += `<path d="${wg[id].region}" style="fill:${T(TONE[id])};opacity:.3;fill-rule:evenodd"/>`;
@@ -243,7 +243,7 @@ export class SunflowerStem extends SvgScene {
     s += razor(sx + (P ? 26 : 34), gy + 4 - sh - 14, P ? 0.8 : 1);
     const tx = W * (P ? 0.68 : 0.66), ty = gy - 4;
     const tr = P ? 30 : 40, flat = (inner) => `<g transform="translate(${n1(tx)} ${n1(ty)}) scale(1 .36) translate(${n1(-tx)} ${n1(-ty)})">${inner}</g>`;
-    const ts = `<g class="sf-slice"><ellipse cx="${n1(tx)}" cy="${n1(ty + 3)}" rx="${n1(tr + 12)}" ry="${n1(tr * 0.36 + 6)}" style="fill:${T('series-6')};opacity:.3"/><ellipse cx="${n1(tx)}" cy="${n1(ty + 2.5)}" rx="${n1(tr)}" ry="${n1(tr * 0.36)}" style="fill:${mx('elev-low', INK, 50)}"/>${flat(wholeTS(tx, ty, tr, 0, 12))}</g>`;
+    const ts = `<g class="sf-slice" data-narr="slice"><ellipse cx="${n1(tx)}" cy="${n1(ty + 3)}" rx="${n1(tr + 12)}" ry="${n1(tr * 0.36 + 6)}" style="fill:${T('series-6')};opacity:.3"/><ellipse cx="${n1(tx)}" cy="${n1(ty + 2.5)}" rx="${n1(tr)}" ry="${n1(tr * 0.36)}" style="fill:${mx('elev-low', INK, 50)}"/>${flat(wholeTS(tx, ty, tr, 0, 12))}</g>`;
     s += slideUnder(tx, ty, P ? 150 : 210, ts);
     const lx = tx + (P ? 0 : 92), ly = P ? ty + 48 : ty - 64;
     s += label(lx, ly, 'T.S.', { size: P ? 20 : 24, display: true });

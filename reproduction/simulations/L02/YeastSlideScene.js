@@ -13,7 +13,7 @@ const DARKW = 'color-mix(in oklab, var(--sim-sea-deep) 34%, var(--sim-strata-6))
 const YEAST = 'color-mix(in oklab, var(--sim-strata-1) 60%, var(--sim-elev-peak))', YINK = 'var(--sim-strata-3)';
 
 function view(W, H, cx, cy, R, body, id) {
-  return `<defs><clipPath id="${id}"><circle cx="${cx}" cy="${cy}" r="${R}"/></clipPath></defs><circle cx="${cx}" cy="${cy}" r="${R + 10}" ${fill(pc('ink'))}/><g clip-path="url(#${id})">${microField(W, H, { tone: 'warm', seed: 5 })}${body}</g><circle cx="${cx}" cy="${cy}" r="${R + 1}" style="fill:none;stroke:var(--sim-strata-6);stroke-width:10;opacity:.34;filter:url(#pa-soft)"/>`;
+  return `<defs><clipPath id="${id}"><circle cx="${cx}" cy="${cy}" r="${R}"/></clipPath></defs><circle cx="${cx}" cy="${cy}" r="${R + 10}" data-narr="view" ${fill(pc('ink'))}/><g clip-path="url(#${id})">${microField(W, H, { tone: 'warm', seed: 5 })}${body}</g><circle cx="${cx}" cy="${cy}" r="${R + 1}" data-narr="view" style="fill:none;stroke:var(--sim-strata-6);stroke-width:10;opacity:.34;filter:url(#pa-soft)"/>`;
 }
 export class YeastSlideScene extends SvgScene {
   static BEAT_STEP_MAP = [one(0), one(1), one(2), one(3)];
@@ -57,7 +57,7 @@ export class YeastSlideScene extends SvgScene {
         const x = x0 + u * D, y = y0 + v * D, q = step === 2 ? BUD[i] ?? 0 : 0;
         b += q ? `<g class="sv-pop" style="--d:${q * 0.05}s">${yeastCell(x, y, r, { rot: i * 40, bud: q / 4, budAt: -0.7 + i })}</g>` : yeastCell(x, y, r, { rot: i * 40 });
       });
-      s += `<rect width="${W}" height="${H}" ${fill(pc('ink'))}/>` + view(W, H, cx, cy, R, b, 'ys-view');
+      s += `<rect width="${W}" height="${H}" ${fill(pc('ink'))}/>` + view(W, H, cx, cy, R, `<g data-narr="cells">${b}</g>`, 'ys-view');
       const lz = P ? 16 : 20;
       if (step === 1) s += labelWhite(P ? W * 0.5 : W * 0.13, P ? 26 : H * 0.5, 'Yeast', { size: lz, display: true }) + (P ? '' : labelWhite(W * 0.13, H * 0.5 + 24, 'cells', { size: lz, display: true }));
       else s += labelWhite(P ? W * 0.5 : W * 0.13, P ? 26 : H * 0.5, 'Buds', { size: lz, display: true }) + (P ? '' : labelWhite(W * 0.13, H * 0.5 + 24, 'on cells', { size: lz, display: true }));

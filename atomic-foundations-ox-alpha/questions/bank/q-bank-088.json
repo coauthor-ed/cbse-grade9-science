@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-088",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "laws-explained",
+  "bloomLevel": "apply",
+  "stem": { "en": "Sodium sulfate (1.42 g) reacts fully with barium chloride (2.08 g). This gives 2.33 g of barium sulfate. How many g of sodium chloride form?" },
+  "expectedValue": 1.17,
+  "tolerance": 0.005,
+  "unit": "g",
+  "wrongValues": [
+    { "value": 3.5, "feedback": { "en": "That is the total mass of the two reactants. Take away the barium sulfate that formed." } },
+    { "value": 0.25, "feedback": { "en": "You took barium chloride away from barium sulfate. Add both reactants first, then take away the barium sulfate." } }
+  ],
+  "explanation": { "en": "No atom is made or lost, so the products weigh the same as the reactants. Reactants: 1.42 g + 2.08 g = 3.50 g. Sodium chloride = 3.50 g - 2.33 g = 1.17 g." },
+  "hints": [
+    { "en": "Add the masses of the two reactants. The two products together must have the same mass." }
+  ],
+  "tags": ["conservation-of-mass", "calculation"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

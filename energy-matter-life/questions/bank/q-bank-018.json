@@ -1,0 +1,84 @@
+{
+  "id": "q-bank-018",
+  "type": "fill-blank@2",
+  "chapterId": "iesc1-ch13",
+  "topicId": "albedo-surface-heating",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "template": {
+    "en": "A white roof reflects more sunlight than a black roof. So the white roof stays {a}, because it has a {b} albedo."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "cooler"
+      ],
+      "options": [
+        {
+          "value": "hotter",
+          "label": {
+            "en": "hotter"
+          }
+        },
+        {
+          "value": "cooler",
+          "label": {
+            "en": "cooler"
+          }
+        },
+        {
+          "value": "the same",
+          "label": {
+            "en": "the same"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "higher"
+      ],
+      "options": [
+        {
+          "value": "lower",
+          "label": {
+            "en": "lower"
+          }
+        },
+        {
+          "value": "zero",
+          "label": {
+            "en": "zero"
+          }
+        },
+        {
+          "value": "higher",
+          "label": {
+            "en": "higher"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "A surface that reflects more light has a higher albedo. It absorbs less, so it stays cooler than a surface with a low albedo."
+  },
+  "hints": [
+    {
+      "en": "A surface that reflects more light absorbs less of it."
+    }
+  ],
+  "tags": [
+    "albedo",
+    "reflection"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

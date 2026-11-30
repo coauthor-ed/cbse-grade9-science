@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-001",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "mixture-tests",
+  "bloomLevel": "understand",
+  "stem": { "en": "You test a mixture on the bench. Which single result is enough to call it heterogeneous?" },
+  "options": [
+    { "id": "a", "text": { "en": "The liquid looks clear" }, "feedback": { "en": "Milk looks even too, and it is still heterogeneous. Looks alone do not decide." } },
+    { "id": "b", "text": { "en": "Nothing settles in ten minutes" }, "feedback": { "en": "A solution does not settle either, so this result cannot decide." } },
+    { "id": "c", "text": { "en": "Grains stay on the filter paper" } },
+    { "id": "d", "text": { "en": "It runs through the filter paper" }, "feedback": { "en": "Salt water runs through as well, so this result fits a solution too." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "A solution leaves nothing on the filter paper. If grains stay on the paper, the mixture has separate parts, so it is heterogeneous. A beam path or a layer after ten minutes would also be enough." },
+  "hints": [
+    { "en": "Which result could never happen with salt water?" }
+  ],
+  "tags": ["heterogeneous", "three-tests"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten for L01 (was a colloid-range item duplicating 043)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

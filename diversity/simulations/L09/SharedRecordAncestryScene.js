@@ -15,7 +15,7 @@ export class SharedRecordAncestryScene extends LifeTreeCloseScene {
   static ARIA_LABEL = 'Two made-up reports, one saying bagh and one saying puli, joined by the scientific name Panthera tigris. Then the tree of life with the path to the mammals lit.';
   stageHeight(st) { return (this.stepIndex ?? 0) === 1 ? super.stageHeight(st) : (st.portrait ? 420 : 380); }
   paint(st) {
-    if ((this.stepIndex ?? 0) === 1) return super.paint(st);
+    if ((this.stepIndex ?? 0) === 1) { const t = super.paint(st); return { ...t, svg: `<g data-narr="tree">${t.svg}</g>` }; }
     const { W, H, portrait: P } = st, cw = (W - 34) / 2, ch = P ? 136 : 138;
     let g = `<rect width="${W}" height="${H}" ${fill(mx(lc('sand'), lc('white'), 0.56))}/>`;
     const nameY = 14 + ch + (P ? 54 : 44);

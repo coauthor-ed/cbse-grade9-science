@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-078",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-conduction",
+  "bloomLevel": "apply",
+  "prompt": { "en": "A child with diarrhoea has lost a lot of water. The doctor gives ORS, not plain water. Explain why. In your answer, say what the body loses besides water, why the body needs it, and what the salt in ORS gives when it dissolves." },
+  "rubric": [
+    {
+      "id": "loses-ions",
+      "label": { "en": "Says the body loses ions, such as sodium and potassium ions, along with the water" },
+      "level1": { "en": "Diarrhoea takes more than water out of the body. What else goes with it?" },
+      "clue": { "en": "The body loses water and sodium and potassium ions together." },
+      "level2Template": { "en": "Along with water, the body loses sodium and potassium ___." },
+      "accepted": ["ions", "ion", "salts", "Na+ and K+ ions"]
+    },
+    {
+      "id": "body-needs-ions",
+      "label": { "en": "Says the body needs these ions, for example a nerve signal travels because the ions move in and out of the nerve cell" },
+      "level1": { "en": "What job do sodium and potassium ions do in the body?" },
+      "clue": { "en": "A signal travels along a nerve because sodium and potassium ions move in and out of the nerve cell." },
+      "level2Template": { "en": "A nerve signal travels because sodium and potassium ions ___ in and out of the nerve cell." },
+      "accepted": ["move", "pass", "flow", "travel"]
+    },
+    {
+      "id": "salt-gives-ions",
+      "label": { "en": "Says salt is ionic, so when it dissolves it sets its ions free and puts them back; plain water has none to give" },
+      "level1": { "en": "Salt is made of ions. What happens to them when salt dissolves?" },
+      "clue": { "en": "Dissolving sets free the ions that were already in the salt, so ORS puts ions back into the body." },
+      "level2Template": { "en": "When the salt in ORS dissolves, it sets its ___ free, and these replace the ones the body lost." },
+      "accepted": ["ions", "Na+ and Cl- ions", "sodium and chloride ions", "charged particles"]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "What is lost" }, "text": { "en": "Along with water, the body loses sodium and potassium ___." }, "rubricId": "loses-ions" },
+    { "eyebrow": { "en": "Why the body needs it" }, "text": { "en": "A nerve signal travels because sodium and potassium ions ___ in and out of the nerve cell." }, "rubricId": "body-needs-ions" },
+    { "eyebrow": { "en": "What ORS gives" }, "text": { "en": "When the salt in ORS dissolves, it sets its ___ free, and these replace the ones the body lost. Plain water has none to give." }, "rubricId": "salt-gives-ions" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "mode": "full-answer",
+  "explanation": { "en": "In diarrhoea the body loses water and ions together, mainly sodium and potassium ions. The body needs these ions. For example, a nerve signal travels because they move in and out of the nerve cell. Plain water gives back only the water. The salt in ORS is ionic, so when it dissolves, its ions are set free. They replace the ions that were lost." },
+  "hints": [
+    { "en": "What goes out of the body along with the water?" },
+    { "en": "What do sodium and potassium ions do in a nerve?" },
+    { "en": "Salt is ionic. What does dissolving do to its ions?" }
+  ],
+  "tags": ["ions", "ors", "dissolving"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

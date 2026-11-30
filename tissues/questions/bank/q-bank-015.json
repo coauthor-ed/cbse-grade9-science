@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-015",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "plant-and-animal-tissues",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 45,
+  "stem": {
+    "en": "A mango tree stands upright in strong wind. What keeps its stem firm?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A skeleton of bone inside it"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. Plants have no bones. Their firmness comes from their cells."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Muscles that work all day"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. A tree has no muscles. Muscle would also tire if it had to hold a tree up."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Stiff walls around its cells"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Every plant cell has a stiff cell wall, and many walls together make the stem firm."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Cells that change shape often"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. Cells that change shape easily are animal cells. Plant cells keep their shape because of their walls."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Every plant cell has a stiff cell wall outside its cell membrane. In a stem, thousands of walled cells lie side by side, and together their walls keep the stem firm and upright."
+  },
+  "hints": [
+    {
+      "en": "Think of what lies outside the cell membrane of a plant cell but not of an animal cell."
+    }
+  ],
+  "tags": [
+    "cell-wall",
+    "plant-support"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:19.748Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

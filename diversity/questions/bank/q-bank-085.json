@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-085",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "mixed-review",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A new organism has many cells, each with a nucleus. Its cells have no wall. It eats other organisms. Which kingdom is it in?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Fungi" },
+      "isCorrect": false,
+      "feedback": { "en": "Fungi do not make food either, but their cells have a chitin wall, and they absorb food." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Animalia" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. Many cells, no cell wall and food from other organisms place it in Animalia." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Protista" },
+      "isCorrect": false,
+      "feedback": { "en": "Protista holds mostly one-celled organisms. This one has many cells." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Monera" },
+      "isCorrect": false,
+      "feedback": { "en": "Monera have no true nucleus. These cells each have one." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Its cells have a nucleus, so it is not in Monera. It has many cells, so it is not a protist. It eats other organisms, so it does not make its own food like a plant. Its cells have no wall, while fungi have a chitin wall. So it belongs in Animalia."
+  },
+  "hints": [
+    { "en": "Which kingdom has cells with no wall at all?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["mixed-review", "five-kingdoms", "animalia"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

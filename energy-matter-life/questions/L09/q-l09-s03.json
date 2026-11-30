@@ -1,0 +1,76 @@
+{
+  "id": "q-l09-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "In a patch of soil, the bacteria and fungi that break down dead matter stop working. All the other living things keep working. What happens to the ammonia and nitrate in that soil over some weeks?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both fall, and dead matter piles up"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Decomposers return ammonia to the soil, and nitrate is made from ammonia."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Ammonia rises and nitrate falls"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Decomposers return ammonia, and nitrifying bacteria keep using it, so it mostly falls."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both rise, and dead matter disappears"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Dead matter stays when nothing breaks it down, and less nitrogen returns to the soil."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neither changes, and plants grow more"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Plants keep taking nitrate from the soil, and less is made, so they cannot grow more."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Decomposers carry out ammonification, which returns ammonia to the soil. If they stop, less ammonia arrives, while nitrifying bacteria keep using it. Nitrate is made from ammonia and plants keep taking it, so nitrate falls as well. Dead matter piles up."
+  },
+  "hints": [
+    {
+      "en": "What do decomposers put back into the soil?"
+    },
+    {
+      "en": "Nitrate is made from which compound?"
+    }
+  ],
+  "tags": [
+    "nitrogen-cycle",
+    "ammonification",
+    "balance",
+    "soil",
+    "decomposers"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:17.834Z",
+    "reviewedBy": "review-bar"
+  }
+}

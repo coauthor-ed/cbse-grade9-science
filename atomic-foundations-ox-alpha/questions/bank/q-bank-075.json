@@ -1,0 +1,24 @@
+{
+  "id": "q-bank-075",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-conduction",
+  "bloomLevel": "understand",
+  "stem": { "en": "A spoon of salt is stirred into water between two electrodes. Put the events in order, first to last." },
+  "items": [
+    { "id": "1", "text": { "en": "Water molecules turn their charged sides towards ions on the crystal surface" } },
+    { "id": "2", "text": { "en": "Surface ions are pulled away from the crystal" } },
+    { "id": "3", "text": { "en": "The crystal comes apart, and each ion moves freely in the water" } },
+    { "id": "4", "text": { "en": "Na\u207a moves towards the negative electrode, and Cl\u207b towards the positive one" } },
+    { "id": "5", "text": { "en": "Charge travels through the liquid, and the bulb glows" } }
+  ],
+  "correctOrder": ["1", "2", "3", "4", "5"],
+  "explanation": { "en": "Water molecules first turn towards the ions at the surface. Together they pull those ions away. The crystal comes apart from the outside in, and soon every ion moves freely. Then each ion is drawn to the electrode with the opposite charge. The moving ions carry charge through the liquid, so the bulb glows." },
+  "hints": [
+    { "en": "The crystal comes apart from the outside in. The bulb glows only once charges are moving." }
+  ],
+  "tags": ["dissolving", "conductivity", "ions"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

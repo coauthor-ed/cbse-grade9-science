@@ -1,0 +1,102 @@
+{
+  "id": "q-l03-d01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "_comment": "P-144 check inside the refute detour L03-d-red-turn (misconception sound-carries-the-air-along).",
+  "stem": {
+    "en": "A loudspeaker at one end of a long pipe plays a note for one minute. A tiny speck of dust floats in the air at the middle of the pipe. Where is the speck when the note stops?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "At the far end of the pipe, carried there by the sound."
+      },
+      "isCorrect": false,
+      "misconception": "sound-carries-the-air-along",
+      "feedback": {
+        "en": "If the sound carried the air along, a minute of sound would sweep the speck, and all the air with it, to the far end. Does a loudspeaker blow a steady wind?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Near the middle where it started, after moving to and fro."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The speck ends up near the middle, where it started."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Pushed a short way towards the far end, and it stays there."
+      },
+      "isCorrect": false,
+      "misconception": "sound-carries-the-air-along",
+      "feedback": {
+        "en": "Each squeezed region pushes the speck forward as it passes. What does the spread-out region that follows do to it?"
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Back beside the loudspeaker, pulled there each time the loudspeaker pulls back."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each pull draws the speck back, but each push sends it forward again. Does either one win?"
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The speck moves with the air around it. Each squeezed region, where the air is pushed close together, moves that air, and the speck, a tiny way forward; each spread-out region that follows lets it come back. So the speck moves to and fro about its place and ends near the middle. What travelled along the pipe was the squeezed and spread-out regions, not the air."
+  },
+  "hints": [
+    {
+      "en": "What does a squeezed region do to the air around the speck as it passes? What does the spread-out region after it do?"
+    },
+    {
+      "en": "Does a loudspeaker blow a wind out of its front?"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The dust is too heavy for sound to move it at all."
+      },
+      "feedback": {
+        "en": "A tiny speck moves with the air around it, and that air does move: forward as each squeezed region passes, back as each spread-out region passes."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each squeezed region pushes the air and the speck forward, and each spread-out region lets them come back."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The sound moves the speck forward, and when the note stops it drifts back."
+      },
+      "feedback": {
+        "en": "The speck does not wait for the note to stop. It comes back after every single push, while the note is still playing."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "tags": [
+    "medium",
+    "particles",
+    "detour"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": []
+  }
+}

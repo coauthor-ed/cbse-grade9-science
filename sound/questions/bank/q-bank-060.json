@@ -1,0 +1,227 @@
+{
+  "id": "q-bank-060",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "ultrasound-infrasound-and-sonar",
+  "bloomLevel": "apply",
+  "passageTitle": {
+    "en": "Mapping the sea floor with sonar (illustrative data)"
+  },
+  "passage": {
+    "en": "An Indian oceanographic research ship surveys an underwater continental shelf transect off Visakhapatnam in the Bay of Bengal. The vessel transmits ultrasonic pulses vertically downwards into seawater, where acoustic speed is calibrated at $v = 1500\\text{ m/s}$. Detectors record the reflected echo from the seabed across four sequential survey waypoints spaced $4\\text{ km}$ apart along the ship's track:\n\n| Survey Waypoint | Distance Along Track (km) | Round-Trip Echo Time $t$ (s) | Measured Seabed Depth $d$ (m) |\n| :---: | :---: | :---: | :---: |\n| Waypoint 1 | 0 | 1.20 | $a$ |\n| Waypoint 2 | 4 | 0.80 | 600 |\n| Waypoint 3 | 8 | $b$ | 1050 |\n| Waypoint 4 | 12 | 2.40 | 1800 |\n\nUsing the ultrasonic echo-ranging relationship $2d = v \\times t$ (where $d$ is depth, $v$ is sound speed in seawater, and $t$ is the two-way echo time), answer the questions below."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-060-i1",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Using the round-trip echo time formula $2d = v \\times t$, calculate the seabed depth $a$ at Waypoint 1 in metres."
+        },
+        "expectedValue": 900,
+        "tolerance": 5,
+        "unit": "m",
+        "explanation": {
+          "en": "At Waypoint 1, the recorded echo time is $t = 1.20\\text{ s}$. The seabed depth is $d = \\frac{v \\times t}{2} = \\frac{1500\\text{ m/s} \\times 1.20\\text{ s}}{2} = 900\\text{ m}$."
+        },
+        "hints": [
+          {
+            "en": "Halve the echo time ($1.20\\text{ s} / 2 = 0.60\\text{ s}$) and multiply by the speed of sound ($1500\\text{ m/s}$)."
+          }
+        ],
+        "wrongValues": [
+          {
+            "value": 1800,
+            "feedback": {
+              "en": "$1800\\ \\mathrm{m}$ is $v \\times t$, the path down and back. The depth is half of that."
+            }
+          },
+          {
+            "value": 1250,
+            "feedback": {
+              "en": "This divides speed by time. Multiply them, then halve."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-060-i2",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Calculate the round-trip echo reflection time $b$ recorded at Waypoint 3 in seconds, given the measured seabed depth of $1050\\text{ m}$."
+        },
+        "expectedValue": 1.4,
+        "tolerance": 0.02,
+        "unit": "s",
+        "explanation": {
+          "en": "At Waypoint 3, the depth is $d = 1050\\text{ m}$. Rearranging $2d = v \\times t$ gives $t = \\frac{2d}{v} = \\frac{2 \\times 1050\\text{ m}}{1500\\text{ m/s}} = \\frac{2100}{1500} = 1.40\\text{ s}$."
+        },
+        "hints": [
+          {
+            "en": "Use the formula $t = (2 \\times d) / v$ with $d = 1050\\text{ m}$ and $v = 1500\\text{ m/s}$."
+          }
+        ],
+        "wrongValues": [
+          {
+            "value": 0.7,
+            "feedback": {
+              "en": "This uses $t = d / v$ and forgets that the pulse goes down and back, so the time is twice this."
+            }
+          },
+          {
+            "value": 2100,
+            "feedback": {
+              "en": "$2100$ is $2d$. Divide it by the speed to get the time."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-060-i3",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "The sea floor at Waypoint 2 is less deep than at Waypoint 1. What does this show?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The sea floor rises between the two points"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Correct. A decrease in water depth from $900\\text{ m}$ to $600\\text{ m}$ means the seabed rises closer to the surface, forming a submerged ridge or plateau."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The sea floor drops into a deep valley"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "An oceanic trench would increase water depth, whereas the depth here decreased from $900\\text{ m}$ to $600\\text{ m}$."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Sound travels more slowly near Waypoint 2"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Sound speed in seawater remains constant at approximately $1500\\text{ m/s}$; the shorter echo time reflects shallower depth."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Mud on the floor absorbed part of the pulse"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "A clear echo was detected in $0.80\\text{ s}$, proving the sound was reflected rather than absorbed."
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "A smaller depth means the sea floor is closer to the surface, so the floor rises between Waypoint 1 and Waypoint 2. The speed of sound in seawater is the same all along the track."
+        },
+        "hints": [
+          {
+            "en": "If the water depth becomes smaller, does the seabed rise closer to the surface or drop deeper down?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "i4",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-060-i4",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "The ship uses ultrasonic waves. What frequency do ultrasonic waves have?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "More than $20$ kHz"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Correct. Ultrasonic waves are above $20$ kHz."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Less than $20$ Hz"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Below $20$ Hz is infrasonic."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "From $20$ Hz to $20$ kHz"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "This is the range humans can hear."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Exactly $20$ kHz"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Ultrasonic means above $20$ kHz, not one exact value."
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "Humans hear from $20$ Hz to $20$ kHz. Sound waves above $20$ kHz are ultrasonic; below $20$ Hz they are infrasonic."
+        },
+        "hints": [
+          {
+            "en": "Think about the range of sound that people can hear. Ultrasonic waves lie beyond one end of it."
+          }
+        ]
+      }
+    }
+  ],
+  "tags": [
+    "sonar",
+    "ultrasound",
+    "bathymetry",
+    "speed-of-sound",
+    "comprehension-set"
+  ],
+  "estimatedTimeSec": 300,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: i3 stem gave i1 answer (900 m) and options gave the 300 m rise; i4 key rested on diffraction (not in chapter), now the ultrasonic range; labelled illustrative"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

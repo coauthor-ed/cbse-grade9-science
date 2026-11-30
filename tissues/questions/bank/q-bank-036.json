@@ -1,0 +1,84 @@
+{
+  "id": "q-bank-036",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "meristem-to-permanent-cells",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A teak trunk gets thicker every year. Its old wood cells have thick walls and do not divide again. How does the trunk get thicker?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Old wood cells divide a little each year and then stop again."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Old wood cells have changed for support. If they kept dividing, the straight columns of wood would break up."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Old wood cells grow wider each year as they take in more water."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Cells that take in water can swell a little, but this does not add cells. The trunk gets thicker because new cells are made."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The epidermis on the outside divides and adds new layers of wood."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The epidermis only covers the plant. New wood does not come from it."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A ring of dividing cells in the stem adds new cells on both sides."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. This ring is the lateral meristem. It makes new cells inside and outside, so the trunk grows thicker."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Old wood cells have changed to give support and normally do not divide again. So the new cells must come from somewhere else. A ring of actively dividing cells, the lateral meristem, lies in the stem. It makes new cells inside and outside, in a ring, and the trunk gets thicker. The yearly rings in the wood show this growth."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-036.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "If the old wood cells cannot divide, where must new cells come from?"
+    },
+    {
+      "en": "Think of the meristem that makes a stem grow in girth."
+    }
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer C 2026-11-19: key d; source chapter lines 144-171 (lateral meristem) and 203-206; permanent wood cells do not divide from lesson L05 s3"
+    ],
+    "reviewedAt": "2026-11-19T13:44:22.289Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

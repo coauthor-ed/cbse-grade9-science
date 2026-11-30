@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-005",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch2",
+  "topicId": "cell-and-organisation",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Is each statement about organisms and their cells true or false?"
+  },
+  "statements": [
+    {
+      "id": "1",
+      "text": {
+        "en": "Bacteria are unicellular."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "2",
+      "text": {
+        "en": "Birds are made of millions of cells that work together."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "3",
+      "text": {
+        "en": "One yeast cell needs other cells to do its work."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "A unicellular organism is one cell, and that cell does all its own work."
+      }
+    },
+    {
+      "id": "4",
+      "text": {
+        "en": "A plant is multicellular."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    }
+  ],
+  "explanation": {
+    "en": "Bacteria and yeast are unicellular. Plants, fish, birds and humans are multicellular, with millions of cells that work together. A single yeast cell needs no other cell to do its work."
+  },
+  "hints": [
+    {
+      "en": "Which organisms have one cell, and which have millions?"
+    }
+  ],
+  "tags": [
+    "unicellular",
+    "multicellular"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:23.378Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

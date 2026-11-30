@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-075",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "chapterId": "iesc1-ch13",
+  "topicId": "oxygen-cycle-human-impact",
+  "template": {
+    "en": "Extra fertiliser puts too many nitrates in a lake, and algae grow fast. This process is called {a}."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "eutrophication"
+      ],
+      "options": [
+        {
+          "value": "nitrification",
+          "label": {
+            "en": "nitrification"
+          }
+        },
+        {
+          "value": "eutrophication",
+          "label": {
+            "en": "eutrophication"
+          }
+        },
+        {
+          "value": "denitrification",
+          "label": {
+            "en": "denitrification"
+          }
+        },
+        {
+          "value": "ammonification",
+          "label": {
+            "en": "ammonification"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Too many nitrates cause algal blooms that use up the oxygen and kill fish. This is eutrophication. The other three words name steps of the nitrogen cycle."
+  },
+  "hints": [
+    {
+      "en": "Which word names a problem of water bodies, not a step inside soil?"
+    }
+  ],
+  "tags": [
+    "eutrophication",
+    "fertiliser"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "q-bank-064",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "nitrogen-cycle",
+  "chapterId": "iesc1-ch13",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Air is 78 per cent nitrogen, yet farmers add fertiliser to their fields. What is the reason?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The air has too little nitrogen"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nitrogen is 78 per cent of the air, so there is plenty. The problem is its form."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Plants cannot use nitrogen gas"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Nitrogen gas is not reactive, so plants need nitrogen in a soluble compound."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Leaves absorb it, but too slowly"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Leaves do not absorb nitrogen gas at all. Bacteria must first change it into compounds."
+      },
+      "misconception": "plants-take-n2-from-air"
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Plants do not need any nitrogen"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Every living thing needs nitrogen to make proteins and nucleic acids."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Nitrogen gas, N$_2$, is not reactive, so plants cannot take it from the air. They need soluble nitrogen compounds in the soil. Fertiliser supplies these, and most of it is made from ammonia by the Haber-Bosch process."
+  },
+  "hints": [
+    {
+      "en": "The air has plenty of nitrogen. Think about the form it is in."
+    }
+  ],
+  "tags": [
+    "nitrogen-cycle",
+    "fixation",
+    "fertiliser",
+    "n2"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "estimatedTimeSec": 60,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Nitrogen gas is not reactive, so a plant can only use nitrogen that is already in a soluble compound."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "There is very little nitrogen in the air, so plants cannot find enough."
+      },
+      "feedback": {
+        "en": "Nitrogen is 78 per cent of the air. The amount is large, but the gas cannot be used."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Leaves can take in nitrogen gas, but a plant needs more than they give."
+      },
+      "feedback": {
+        "en": "Plants cannot take in nitrogen gas at all. It must first be changed into compounds like ammonia."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

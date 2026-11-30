@@ -1,0 +1,100 @@
+{
+  "id": "q-l08-s11",
+  "type": "mcq-single@2",
+  "_comment": "wave 4 draft (ai-draft; the lead rewrites every line). Second item for high-albedo-absorbs-more. Place after q-l08-s04. Chapter 13.1.1: snow and ice have high albedo and reflect much; ocean water has lower albedo and absorbs more (Table 13.1: snow 0.80-0.90, ice 0.50-0.70; the ocean value is blank in the book, so no ocean number is used). Plan wording 'Ice reflects less, so the sea absorbs less' is self-contradictory; the tagged option is rewritten.",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Arctic sea ice melts, and dark sea water is uncovered. What happens to the sunlight that falls there?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "More is absorbed, because dark sea water reflects less than ice."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The sea has a lower albedo than ice, so it reflects less sunlight and absorbs more."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Less is absorbed now, because ice, with its high albedo, took in more sunlight than water does."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A high albedo means a surface reflects more, not that it absorbs more. Ice reflects more than the sea, so the sea absorbs more."
+      },
+      "misconception": "high-albedo-absorbs-more"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The same amount is absorbed, because the same sunlight falls on ice and on water."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The same sunlight falls, but ice reflects more of it. Dark sea water absorbs more."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Water is smooth, so it reflects almost all of the sunlight, like a mirror."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ocean water has a lower albedo than ice. It reflects less and absorbs more."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Dark sea water has a low albedo and ice has a high albedo, so the sea reflects less light and takes in more."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Dark things make heat of their own, so the sea gives out heat into the sunlight."
+      },
+      "feedback": {
+        "en": "Dark surfaces do not make heat. They warm up because they absorb more of the light that falls on them."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "More sunlight falls on dark water than on white ice."
+      },
+      "feedback": {
+        "en": "The same sunlight falls on both. The dark water reflects less of it, so it absorbs more."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Snow and ice have a high albedo, so they reflect much of the sunlight. Ocean water has a lower albedo, so it absorbs more. When ice melts and dark water is uncovered, more sunlight is absorbed."
+  },
+  "hints": [
+    {
+      "en": "Which has the higher albedo, ice or dark sea water? A high albedo means the surface reflects more."
+    }
+  ],
+  "tags": [
+    "albedo",
+    "sea-ice",
+    "climate-change"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

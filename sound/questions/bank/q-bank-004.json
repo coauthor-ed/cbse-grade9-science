@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-004",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "sound-production-and-vibration",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "Sound can be produced by an object even if none of its parts move or vibrate, provided a strong enough force pushes it."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "In humans, sound is produced when air forced from the lungs sets the vocal cords in the larynx vibrating."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "When a metal thali is struck with a spoon, touching its rim gently with a finger allows you to feel physical vibrations."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "A plucked musical string continues to emit audible sound long after its to-and-fro motion has come to a complete rest."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "Sound is produced strictly by vibrating objects; pushing an object without causing vibration produces no sound. In humans, air from the lungs passes through the narrow slit between vocal cords in the larynx, setting them into vibration to produce speech. Touching a struck metal plate reveals these physical vibrations as trembling against your skin. Once the vibration of a string or any other source stops completely, sound emission ceases immediately."
+  },
+  "hints": [
+    {
+      "en": "Recall the fundamental condition that must be met for any object to produce sound."
+    },
+    {
+      "en": "Think about what your fingers feel when placed gently against a sounding plate or your throat while speaking."
+    }
+  ],
+  "tags": [
+    "vibration",
+    "sound-production",
+    "vocal-cords",
+    "statements"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

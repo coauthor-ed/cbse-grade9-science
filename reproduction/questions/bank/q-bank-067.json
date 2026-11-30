@@ -1,0 +1,55 @@
+{
+  "id": "q-bank-067",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "contraception-and-reproductive-health",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "Every sexually transmitted infection can now be cured with medicines."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "Blocking the vas deferens by surgery means the sperm and the egg cannot meet."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "A Copper-T works by changing hormones so that the ovaries release no eggs."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "An abortion by surgery is generally done only in the first trimester, when the embryo is very small."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Statement 1 is false: some STIs, such as HIV, are not curable yet. Statement 2 is true: surgery blocks the vas deferens in males or the oviducts in females, so the sperm and the egg cannot meet. Statement 3 is false: a Copper-T is a device placed in the uterus. It is the oral pills that change the release of eggs by changing hormones. Statement 4 is true: an unwanted pregnancy can be removed by surgery, generally only within the first trimester."
+  },
+  "hints": [
+    {
+      "en": "Which method in the chapter works by changing hormones?"
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: statement order: a false statement first (bank-lint sj-first-true)",
+      "P-018 2026-11-19: statements rewritten in plain words (no antibiotics, vasectomy, intrauterine, motility); maturity statement (L09 s02) replaced by the first-trimester rule; FTFT"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

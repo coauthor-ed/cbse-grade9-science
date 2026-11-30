@@ -45,8 +45,8 @@ export class DoublingScene extends SvgScene {
     } else {
       const r = P ? 92 : 130, cy = H * 0.52, h = P ? 56 : 76, gap = h * (P ? 0.72 : 0.88);
       if (step === 1) {
-        s += cellBody(W / 2, cy, r * 1.34, r, { nr: r * 0.82 });
-        [0, 1, 2].forEach((i) => { const x = W / 2 + (i - 1) * gap * 1.5; s += `<g class="sv-pop" style="--d:${i * 0.12}s">${rod(x - h * 0.2, cy, h, pairTone(i, 0), { rot: -4 })}${rod(x + h * 0.2, cy, h, pairTone(i, 1), { rot: 4 })}</g>`; });
+        s += `<g data-narr="cell">${cellBody(W / 2, cy, r * 1.34, r, { nr: r * 0.82 })}</g>`;
+        [0, 1, 2].forEach((i) => { const x = W / 2 + (i - 1) * gap * 1.5; s += `<g class="sv-pop" data-narr="pair" style="--d:${i * 0.12}s">${rod(x - h * 0.2, cy, h, pairTone(i, 0), { rot: -4 })}${rod(x + h * 0.2, cy, h, pairTone(i, 1), { rot: 4 })}</g>`; });
         s += label(W / 2, 32, '23 pairs, 46 in all', { size: P ? 20 : 24, display: true }) + label(W / 2, 56, P ? 'Three pairs drawn' : 'Three pairs drawn. Dark from one parent, light from the other', { size: P ? 14 : 16 }) + (P ? label(W / 2, H - 12, 'Dark from one parent, light from the other', { size: 14 }) : '');
       } else {
         const rr = P ? 56 : 80, y = H * 0.36, g1 = W * 0.26, g2 = W * 0.74, mix = [[0, 1, 0], [1, 0, 1]];

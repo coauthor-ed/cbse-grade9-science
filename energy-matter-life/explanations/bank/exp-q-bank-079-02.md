@@ -1,0 +1,1 @@
+**Step 2 - The carbon cycle.** The same photosynthesis takes CO$_2$ out of the air, so a forest is a natural carbon sink. With fewer trees, less CO$_2$ is removed and more stays in the air, where it strengthens greenhouse warming.

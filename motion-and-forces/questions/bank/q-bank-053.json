@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-053",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "uniform-circular-motion",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "An object goes round a circle. When is its motion called uniform circular motion?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Its speed never changes."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The path is a circle and the speed is constant. Only the direction of the velocity changes."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Its velocity never changes."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "On a circle the direction keeps changing, so the velocity cannot stay the same. Only the speed stays the same."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Its speed keeps growing."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Then the speed is changing. In uniform circular motion the speed does not change."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It moves in a straight line."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The path must be a circle. A straight path is not circular motion."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "When an object moves on a circular path with constant speed, its motion is called uniform circular motion. The speed is the same at every point. The direction of the velocity changes all the time."
+  },
+  "hints": [
+    {
+      "en": "Two things are fixed in uniform circular motion: the path and the speed. What are they?"
+    }
+  ],
+  "tags": [
+    "uniform-circular-motion",
+    "definition"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:12.070Z"
+  }
+}

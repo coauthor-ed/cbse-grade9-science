@@ -1,0 +1,101 @@
+{
+  "id": "q-l10-s08",
+  "type": "mcq-single@2",
+  "_comment": "wave 5 draft (ai-draft; the lead rewrites every line). Place after q-l10-s03. Stem asks why nitrate fertiliser although air is 78 per cent N2 (L09 text). Option c has no tag and its feedback is true.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A farmer adds nitrate fertiliser to a crop. The air above the field is 78 per cent nitrogen. Why does the crop still need the fertiliser?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Plants can use nitrogen only as soluble compounds such as nitrate"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Nitrogen gas (N2) is rather non-reactive, and plants cannot use it directly."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Plants take N2 gas straight from the air through their leaves, but they need more of it"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Plants cannot use N2 gas directly. It must first be changed into soluble compounds such as nitrate."
+      },
+      "misconception": "plants-take-n2-from-air"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The nitrogen in the air is a different element from the nitrogen in nitrate"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "It is the same element. In the air it is N2 gas, which plants cannot use. In nitrate it is a soluble compound."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Rain washes all the nitrogen gas out of the air above the field"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nitrogen gas stays in the air. What rain washes into rivers and lakes is nitrate, which dissolves in water."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Nitrogen gas (N2) is rather non-reactive. It must first be changed into soluble compounds such as nitrate, which dissolve in water and can be taken in."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Plants need only a little nitrogen, so the nitrogen of the air is too much for them."
+      },
+      "feedback": {
+        "en": "The reason is not the amount. Plants cannot use N2 gas, so they need it as soluble compounds."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Nitrogen-fixing bacteria make N2 gas from nitrate, so plants must be given nitrate."
+      },
+      "feedback": {
+        "en": "It is the other way round. Nitrogen-fixing bacteria change N2 gas into ammonia, which later becomes nitrate."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Nitrogen gas is rather non-reactive and plants cannot use it directly. Nitrogen must first be changed into soluble compounds such as nitrate. Too much fertiliser can then wash into lakes as nitrate and cause an algal bloom."
+  },
+  "hints": [
+    {
+      "en": "Ask in which form nitrogen reaches a plant."
+    }
+  ],
+  "tags": [
+    "nitrogen-cycle",
+    "nitrate",
+    "fertiliser",
+    "eutrophication"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

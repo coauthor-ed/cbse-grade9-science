@@ -11,7 +11,7 @@ Put a thin layer of cotton in a plastic box or steel dabba, cover it with tissue
 <!-- STEP -->
 ## Look every day
 
-Spores need warmth (25-35 °C) and moisture. Move the slider through the days, and keep the lid on. After three days, use a magnifying glass to look at the mould, without touching it.
+Spores need warmth (25-35 °C) and moisture. <!-- CUE:focus.all -->Move the slider through the days, and keep the lid on. After three days, use a magnifying glass to <!-- CUE:focus.mould -->look at the mould, without touching it.
 
 <!-- STEP -->
 ## Under the microscope

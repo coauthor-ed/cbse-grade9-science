@@ -1,0 +1,94 @@
+{
+  "id": "q-l03-s03",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "template": {
+    "en": "The fraction of solar radiation that a surface reflects is called its {a}. A surface with a high {b} stays cool, while one with a low {b} absorbs more and heats up faster."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "albedo"
+      ],
+      "options": [
+        {
+          "value": "albedo",
+          "label": {
+            "en": "albedo"
+          }
+        },
+        {
+          "value": "insolation",
+          "label": {
+            "en": "insolation"
+          }
+        },
+        {
+          "value": "convection",
+          "label": {
+            "en": "convection"
+          }
+        },
+        {
+          "value": "transpiration",
+          "label": {
+            "en": "transpiration"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "albedo"
+      ],
+      "options": [
+        {
+          "value": "albedo",
+          "label": {
+            "en": "albedo"
+          }
+        },
+        {
+          "value": "insolation",
+          "label": {
+            "en": "insolation"
+          }
+        },
+        {
+          "value": "humidity",
+          "label": {
+            "en": "humidity"
+          }
+        },
+        {
+          "value": "elevation",
+          "label": {
+            "en": "elevation"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Albedo is the fraction of incoming solar radiation that a surface reflects. A surface with a high albedo absorbs little and stays cool. A surface with a low albedo absorbs more and heats up faster. The word comes from Latin and means whiteness."
+  },
+  "hints": [
+    {
+      "en": "The same word fills both blanks. It comes from a Latin word for whiteness."
+    }
+  ],
+  "tags": [
+    "albedo",
+    "reflection",
+    "definition"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:45.721Z",
+    "reviewedBy": "review-bar"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "id": "q-bank-063",
+  "type": "semantic-descriptive@1",
+  "difficulty": "olympiad",
+  "bloomLevel": "analyse",
+  "chapterId": "iesc1-ch13",
+  "topicId": "water-carbon-cycles",
+  "estimatedTimeSec": 300,
+  "mode": "full-answer",
+  "prompt": {
+    "en": "Burning fossil fuels, warmer ocean water and a weaker $\\text{CO}_2$ sink are linked. Explain how they reinforce each other. Write the links in order, and say why the result is a loop. (5 marks)"
+  },
+  "rubric": [
+    {
+      "id": "burning-adds-co2",
+      "label": {
+        "en": "Burning fossil fuels and deforestation release carbon as CO2 into the air, so the CO2 in the air rises"
+      },
+      "level1": {
+        "en": "Start with what burning coal, oil and gas does to the air."
+      },
+      "clue": {
+        "en": "Burning fossil fuels releases the carbon in them back to the air as CO2 on a very short time scale."
+      },
+      "level2Template": {
+        "en": "Burning fossil fuels and deforestation ___."
+      },
+      "accepted": [
+        "release carbon as CO2 into the air",
+        "put more carbon dioxide into the atmosphere",
+        "raise the CO2 in the air"
+      ]
+    },
+    {
+      "id": "greenhouse-warming",
+      "label": {
+        "en": "The extra CO2 intensifies the greenhouse effect, so the Earth warms"
+      },
+      "level1": {
+        "en": "What does extra CO2 do to the heat that stays near the Earth?"
+      },
+      "clue": {
+        "en": "Excess CO2 intensifies the greenhouse effect, which leads to global warming."
+      },
+      "level2Template": {
+        "en": "The extra CO2 ___, so the Earth warms."
+      },
+      "accepted": [
+        "intensifies the greenhouse effect",
+        "strengthens the greenhouse effect",
+        "traps more heat through the greenhouse effect"
+      ]
+    },
+    {
+      "id": "warm-ocean-absorbs-less",
+      "label": {
+        "en": "Warmer ocean water can absorb less CO2, so the ocean becomes a weaker carbon sink"
+      },
+      "level1": {
+        "en": "Think about what happens to the ocean's ability to take in CO2 when its water warms."
+      },
+      "clue": {
+        "en": "Warmer ocean water reduces the ocean's capacity to absorb CO2 as an effective carbon sink."
+      },
+      "level2Template": {
+        "en": "Warmer ocean water ___, so the ocean is a weaker carbon sink."
+      },
+      "accepted": [
+        "can absorb less CO2",
+        "has a reduced capacity to absorb CO2",
+        "takes in less CO2 from the air"
+      ]
+    },
+    {
+      "id": "more-stays-in-air",
+      "label": {
+        "en": "With a weaker sink, more of the CO2 that is released stays in the air"
+      },
+      "level1": {
+        "en": "If the ocean takes in less, where does the rest of the CO2 stay?"
+      },
+      "clue": {
+        "en": "A weaker sink leaves more of the released CO2 in the atmosphere, so the amount in the air rises further."
+      },
+      "level2Template": {
+        "en": "With a weaker sink, more of the released CO2 ___."
+      },
+      "accepted": [
+        "stays in the air",
+        "remains in the atmosphere",
+        "is left in the atmosphere"
+      ]
+    },
+    {
+      "id": "loop-reinforces",
+      "label": {
+        "en": "More CO2 in the air means more warming, which weakens the sink again, so the changes reinforce each other in a loop"
+      },
+      "level1": {
+        "en": "Go back to the first link. Does the chain end, or does it start again?"
+      },
+      "clue": {
+        "en": "More CO2 in the air gives more warming, and more warming weakens the sink again, so each change makes the next one stronger."
+      },
+      "level2Template": {
+        "en": "More warming weakens the sink again, so the changes ___."
+      },
+      "accepted": [
+        "reinforce each other in a loop",
+        "feed back and make the warming stronger",
+        "strengthen one another in a cycle"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "First link"
+      },
+      "text": {
+        "en": "Burning fossil fuels and deforestation ___."
+      },
+      "rubricId": "burning-adds-co2"
+    },
+    {
+      "eyebrow": {
+        "en": "Second link"
+      },
+      "text": {
+        "en": "The extra CO2 ___, so the Earth warms."
+      },
+      "rubricId": "greenhouse-warming"
+    },
+    {
+      "eyebrow": {
+        "en": "Third link"
+      },
+      "text": {
+        "en": "Warmer ocean water ___, so the ocean is a weaker carbon sink."
+      },
+      "rubricId": "warm-ocean-absorbs-less"
+    },
+    {
+      "eyebrow": {
+        "en": "Fourth link"
+      },
+      "text": {
+        "en": "With a weaker sink, more of the released CO2 ___."
+      },
+      "rubricId": "more-stays-in-air"
+    },
+    {
+      "eyebrow": {
+        "en": "Why it is a loop"
+      },
+      "text": {
+        "en": "More warming weakens the sink again, so the changes ___."
+      },
+      "rubricId": "loop-reinforces"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "Burning fossil fuels puts CO2 into the air, which intensifies the greenhouse effect and warms the Earth. Warmer ocean water absorbs less CO2, so more stays in the air. That adds to the warming, so the links reinforce each other in a loop."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-063-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-063-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-063-03.json"
+      }
+    ]
+  },
+  "tags": [
+    "carbon-cycle",
+    "carbon-sink",
+    "climate-change"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "hints": [
+    {
+      "en": "Start with where the extra CO2 comes from. Then ask what warmer water does to the ocean's ability to take in CO2."
+    }
+  ]
+}

@@ -12,6 +12,38 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": "molecular",
+      "ask": {
+        "en": "You found the mass of a molecule of water and of carbon dioxide by adding the masses of their atoms. Can you find the mass of one molecule of common salt, NaCl, in the same way?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "No. A salt crystal is a pattern of ions, so it holds no separate molecule to weigh."
+          },
+          "reply": {
+            "en": "Right. In Lesson 9 you saw that each sodium ion has six chloride ions around it, and no one of them is its partner. So salt has no single molecule that you can weigh, and the next step shows what we do instead."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Yes. One Na and one Cl make a molecule of NaCl, with a mass of 23 + 35.5 = 58.5 u."
+          },
+          "tag": "salt-is-molecules",
+          "reply": {
+            "en": "The numbers 23 and 35.5 are right, but a crystal of salt is not made of NaCl molecules. In Lesson 9 you saw that every sodium ion has six chloride ions around it, and no one of them is its partner, so there is no molecule to weigh. The next step shows what we do instead."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ]
 }

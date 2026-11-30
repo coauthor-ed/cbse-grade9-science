@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-049",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "choosing-methods",
+  "bloomLevel": "apply",
+  "stem": { "en": "Kabir stirs a mixture of salt and sand into water. Which method now gives him the sand?" },
+  "options": [
+    { "id": "a", "text": { "en": "Sublimation" }, "feedback": { "en": "Neither salt nor sand sublimes." } },
+    { "id": "b", "text": { "en": "Filtration" } },
+    { "id": "c", "text": { "en": "Distillation" }, "feedback": { "en": "Distillation would leave the sand and the salt together in the flask." } },
+    { "id": "d", "text": { "en": "Chromatography" }, "feedback": { "en": "Chromatography finds dyes in tiny amounts. It cannot take out a handful of sand." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "In water, the salt dissolves and the sand does not. A filter holds back the sand grains and lets the salt water through. The salt can then be got back by evaporating the water." },
+  "hints": [
+    { "en": "Which of the two dissolves in water, and which stays as grains?" }
+  ],
+  "tags": ["filtration", "solubility"],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged; stem now says the mixture is stirred into water first, feedback and explanation added"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

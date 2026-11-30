@@ -37,7 +37,19 @@
       "blockRef": "blocks/L05/blk-l05-n04.json"
     },
     {
-      "blockRef": "questions/L05/q-l05-s5.json"
+      "blockRef": "questions/L05/q-l05-s5.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "graph-height-is-velocity": "detours/L05-d-flat-line.json",
+          "default": null
+        },
+        "rejoin": "retry",
+        "unless": "retired"
+      }
+    },
+    {
+      "blockRef": "questions/L05/q-l05-t01.json"
     },
     {
       "blockRef": "questions/L05/q-l05-s6.json"
@@ -50,6 +62,15 @@
     },
     {
       "blockRef": "questions/L05/q-l05-n01.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-p00.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-p01.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-t02.json"
     },
     {
       "blockRef": "blocks/L05/blk-l05-game.json"

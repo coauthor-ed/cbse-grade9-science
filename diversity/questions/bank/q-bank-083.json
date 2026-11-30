@@ -1,0 +1,27 @@
+{
+  "id": "q-bank-083",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "threats-and-conservation",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A bird nests only in holes in large, old trees. Put the steps in order, from the first cause to the last effect."
+  },
+  "items": [
+    { "id": "1", "text": { "en": "Old trees with holes are cut down." } },
+    { "id": "2", "text": { "en": "Fewer holes are left for nests." } },
+    { "id": "3", "text": { "en": "Fewer pairs can lay eggs and raise young." } },
+    { "id": "4", "text": { "en": "Fewer young birds join each year." } },
+    { "id": "5", "text": { "en": "In time, the number of adult birds falls." } }
+  ],
+  "correctOrder": ["1", "2", "3", "4", "5"],
+  "explanation": {
+    "en": "The chain starts with the trees. Losing old trees leaves fewer holes, so fewer pairs can nest and raise young. Fewer young birds join each year. The adults are still seen for a while, so the fall in adult numbers comes last. This is why a species can be present today while it is in danger."
+  },
+  "hints": [
+    { "en": "Which do people notice last: fewer nests, or fewer adult birds?" }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": ["threats", "habitat-loss", "cause-chain"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

@@ -26,14 +26,34 @@
         "en": "Bones give the body strength. The backbone, for example, helps you stand upright."
       },
       "level2Template": {
-        "en": "The skeleton ___ the body and the load, and keeps him upright."
+        "en": "The skeleton ___ and the load, and keeps him upright."
       },
       "accepted": [
-        "supports",
-        "holds up",
-        "bears",
-        "carries",
-        "support"
+        "supports the body",
+        "supports his body",
+        "supports the weight",
+        "supports the load",
+        "supports him",
+        "holds the body up",
+        "holds up the body",
+        "holds his body up",
+        "holds up his body",
+        "holds his weight",
+        "holds the weight",
+        "keeps him upright",
+        "keeps the body upright",
+        "keeps his body upright",
+        "keeps him standing",
+        "keeps him up",
+        "bears the weight",
+        "bears the load",
+        "bears his weight",
+        "gives support",
+        "gives the body shape",
+        "framework for the body",
+        "frame for the body",
+        "skeleton supports",
+        "bones support"
       ]
     },
     {
@@ -48,14 +68,36 @@
         "en": "The skull is a hard case around the brain, and the rib cage surrounds the heart and lungs."
       },
       "level2Template": {
-        "en": "The skull and rib cage ___ delicate organs such as the brain, heart and lungs."
+        "en": "The ___ delicate organs such as the brain, heart and lungs."
       },
       "accepted": [
-        "protect",
-        "shield",
-        "guard",
-        "protects",
-        "cover"
+        "skull and rib cage protect",
+        "skull and ribs protect",
+        "skull protects",
+        "ribs protect",
+        "rib cage protects",
+        "bones protect the organs",
+        "bones protect delicate",
+        "bones protect his organs",
+        "skeleton protects",
+        "it protects",
+        "protects delicate organs",
+        "protects organs like",
+        "protects organs such as",
+        "protects vital organs",
+        "protects internal organs",
+        "protects the heart and lungs",
+        "protects the brain, heart",
+        "skull guards",
+        "ribs guard",
+        "rib cage guards",
+        "skull shields",
+        "rib cage shields",
+        "keeps his brain safe",
+        "keeps the brain safe",
+        "brain safe inside the skull",
+        "heart safe inside the rib cage",
+        "lungs safe inside the rib cage"
       ]
     },
     {
@@ -70,12 +112,30 @@
         "en": "Muscles pull on bones through tendons. The bones must be firm for the pull to move them."
       },
       "level2Template": {
-        "en": "The bones give the muscles something firm to ___ on, through their tendons."
+        "en": "The bones give the ___, through their tendons."
       },
       "accepted": [
-        "pull",
-        "pull on",
-        "pulls"
+        "muscles something firm to pull on",
+        "muscles something to pull on",
+        "for the muscles to pull on",
+        "for his muscles to pull on",
+        "for muscles to pull on",
+        "muscles pull on the bones",
+        "muscles pull on his bones",
+        "muscles pull on bones",
+        "muscles pull the bones",
+        "muscles tug on",
+        "muscles attach to the bones",
+        "muscles attach to his bones",
+        "muscles are attached to the bones",
+        "bones act as levers",
+        "bones work as levers",
+        "acts as levers",
+        "acts as a lever",
+        "like levers",
+        "anchor for the muscles",
+        "place for the muscles to attach",
+        "something for the muscles to attach"
       ]
     }
   ],
@@ -109,8 +169,8 @@
     }
   ],
   "thresholds": {
-    "high": 0.6,
-    "low": 0.4,
+    "high": 0.84,
+    "low": 0.45,
     "blank": 0.78
   },
   "authoring": {

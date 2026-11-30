@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-058",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "vertebrate-classes",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A fish has a hurt fin, but its gills are fine. What will it find hard to do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Take in oxygen from water" },
+      "isCorrect": false,
+      "feedback": { "en": "Gills take in oxygen, and the gills are fine. A fin is not a breathing organ." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Move, steer and balance" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. Fins help a fish move, steer and balance." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both move and breathe" },
+      "isCorrect": false,
+      "feedback": { "en": "Fins and gills do two separate jobs. Only the moving job is hurt." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Nothing, as gills also steer" },
+      "isCorrect": false,
+      "feedback": { "en": "Gills do not steer. They take in oxygen dissolved in the water." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A fish does two separate jobs in water. Its fins help it move, steer and balance. Its gills take in the oxygen dissolved in the water. A hurt fin makes moving hard, but breathing goes on."
+  },
+  "hints": [
+    { "en": "Which job belongs to the fins, and which to the gills?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["fish", "fins", "gills"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

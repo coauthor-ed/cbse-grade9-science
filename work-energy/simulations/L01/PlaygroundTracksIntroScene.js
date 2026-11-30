@@ -135,6 +135,15 @@ export class PlaygroundTracksIntroScene extends SimScene {
     if (b === 1) this.tags(ctx, c, t);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn.
+  narrParts() {
+    return {
+      'blue-slide': [36, 173, 148, 259],
+      'red-slide': [332, 180, 74, 252],
+      'purple-slide': [476, 180, 176, 254],
+    };
+  }
+
   // A sun and soft clouds: weather, not a bare band.
   sky(ctx, c) {
     ctx.save();

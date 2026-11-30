@@ -1,0 +1,56 @@
+{
+  "id": "q-bank-046",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "power-and-energy-rate",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "An electric scooter with its rider has a mass of $120\\ \\mathrm{kg}$. It starts from rest. Its motor gives an average power of $1500\\ \\mathrm{W}$ for $4\\ \\mathrm{s}$. Ignore friction. What is its speed then, in km/h?"
+  },
+  "expectedValue": 36,
+  "tolerance": 0.5,
+  "unit": "km/h",
+  "explanation": {
+    "en": "Work done by the motor: $W = Pt = 1500 \\times 4 = 6000\\ \\mathrm{J}$. This becomes kinetic energy: $\\frac{1}{2} \\times 120 \\times v^2 = 6000$, so $v^2 = 100$ and $v = 10\\ \\mathrm{m/s}$. In km/h: $10 \\times 3600 / 1000 = 36\\ \\mathrm{km/h}$."
+  },
+  "hints": [
+    {
+      "en": "Find the work done with $W = Pt$. It all becomes kinetic energy."
+    },
+    {
+      "en": "Find $v$ in m/s from $\\frac{1}{2}mv^2$, then multiply by $3.6$ to get km/h."
+    }
+  ],
+  "tags": [
+    "power",
+    "kinetic-energy",
+    "unit-change"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 10,
+      "feedback": {
+        "en": "This is the speed in $\\mathrm{m/s}$. Change it to $\\mathrm{km/h}$ by multiplying by $3.6$."
+      }
+    },
+    {
+      "value": 25.46,
+      "feedback": {
+        "en": "This leaves out the half in kinetic energy, so $v^2 = 50$ instead of $100$."
+      }
+    },
+    {
+      "value": 2.78,
+      "feedback": {
+        "en": "This divides by $3.6$. To go from $\\mathrm{m/s}$ to $\\mathrm{km/h}$, multiply by $3.6$."
+      }
+    }
+  ]
+}

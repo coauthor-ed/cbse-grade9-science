@@ -92,7 +92,7 @@ export class ChromatinZoom extends SvgScene {
       for (let x = x0; x < W + 12; x += per / 9) {
         const i = Math.round((x - x0) / (per / 9)), c = RUNG[i % 4], lit = !on || inGene(x), s = Math.sin((x / per) * 6.283);
         const bar = `<path d="M${n1(x)} ${n1(q(x))}L${n1(x)} ${n1(r(x))}" ${stroke(lit ? T(c) : mx(c, 'elev-peak', 28), 5)} ${lit ? '' : 'opacity=".55"'}/>`;
-        if (Math.abs(s) > 0.14) back += bar;
+        if (Math.abs(s) > 0.14) back += on && lit ? `<g data-narr="genes">${bar}</g>` : bar;
       }
       let s1 = '', s2 = ''; for (let x = x0; x <= W + 12; x += 4) { s1 += `${s1 ? 'L' : 'M'}${n1(x)} ${n1(q(x))}`; s2 += `${s2 ? 'L' : 'M'}${n1(x)} ${n1(r(x))}`; }
       front = `<path d="${s1}" ${stroke(mx(V, 'strata-6', 60), 10)}/><path d="${s1}" ${stroke(mx(V, 'elev-peak', 60), 6)}/><path d="${s2}" ${stroke(mx('series-7', 'strata-6', 60), 10)}/><path d="${s2}" ${stroke(mx('series-7', 'elev-peak', 50), 6)}/>`;

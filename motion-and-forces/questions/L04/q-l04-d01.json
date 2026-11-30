@@ -1,0 +1,99 @@
+{
+  "id": "q-l04-d01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "board": "CBSE",
+  "topicId": "acceleration",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A cyclist rides east at 6 m/s. She brakes and stops in 3 s. Which way does her acceleration point while she brakes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "East, the same way she moves"
+      },
+      "isCorrect": false,
+      "misconception": "acceleration-always-along-motion",
+      "feedback": {
+        "en": "Take east as positive. $a = (0 - 6) \\div 3 = -2$ m/s$^2$. The minus sign says it points west: her velocity falls, so the acceleration is opposite to her motion."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "West, against her motion"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. With east positive, $a = (0 - 6) \\div 3 = -2$ m/s$^2$: 2 m/s$^2$ pointing west, opposite to her velocity."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Neither: braking has no direction"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Acceleration has a direction, like velocity. With east positive, $a = (0 - 6) \\div 3 = -2$ m/s$^2$, so it points west."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "She still moves east while she brakes, so her acceleration points east."
+      },
+      "feedback": {
+        "en": "Her motion is east, but her velocity is falling: from 6 m/s to 0 m/s. The change, $0 - 6 = -6$ m/s, points west, so the acceleration points west."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Her velocity gets smaller, so the change in velocity points west."
+      },
+      "feedback": {
+        "en": "Right. The change is $0 - 6 = -6$ m/s in 3 s, so $a = -6 \\div 3 = -2$ m/s$^2$, pointing west."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A negative acceleration is only a smaller number, not a direction."
+      },
+      "feedback": {
+        "en": "The sign is the direction. With east positive, $-2$ m/s$^2$ means 2 m/s$^2$ pointing west."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "With east positive, $a = (v - u) \\div t = (0 - 6) \\div 3 = -2$ m/s$^2$. The minus sign means the acceleration points west, opposite to her velocity."
+  },
+  "hints": [
+    {
+      "en": "Take east as positive. Is the change in velocity positive or negative?"
+    }
+  ],
+  "tags": [
+    "acceleration",
+    "direction",
+    "slowing-down"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

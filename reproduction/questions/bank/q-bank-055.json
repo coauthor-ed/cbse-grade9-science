@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-055",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "human-reproductive-systems",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "The zygote divides as it moves to the uterus. Which event marks the start of pregnancy?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "An ovary releases a mature egg"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is ovulation. It happens before any sperm meets the egg."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The dividing zygote implants in the uterus lining"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. It implants into the thick inner lining of the uterus to get nourishment. This marks the beginning of pregnancy."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "A sperm fuses with the egg in the oviduct"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This forms the zygote. Pregnancy begins later, when it implants."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The lining of the uterus becomes thick"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The lining thickens every month. Pregnancy begins when a dividing zygote implants in it."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "After fertilisation in the oviduct, the zygote divides many times by mitosis while it travels to the uterus. It then implants into the thick inner lining of the uterus, which is rich in blood vessels, to receive nourishment. This implantation marks the beginning of pregnancy."
+  },
+  "hints": [
+    {
+      "en": "Think about the order: egg released, egg fertilised, zygote divides. What comes after?"
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: key no longer the longest option; distractors are real mistakes; stem shortened",
+      "P-018 2026-11-19: option ids a-d, key moved to b, plain feedback"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

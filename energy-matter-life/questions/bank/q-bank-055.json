@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-055",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "chapterId": "iesc1-ch13",
+  "topicId": "water-carbon-cycles",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Water from clouds comes back to the ground. In what forms does it fall, and where does it finally flow?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Rain only, and it all soaks away"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Water also falls as hail and snow. Water that soaks in is only a part of what finally flows to the ocean."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Hail or snow only, into the air"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Rain is the most common form, and water on the ground does not flow back into the air as a liquid."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Rain, hail or snow, to the ocean"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Precipitation can be rain, hail or snow, and the water finally flows back to the ocean."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Rain only, back up as vapour"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Water goes up as vapour by evaporation. Water that has fallen finally flows to the ocean."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Water vapour condenses to form clouds. The water returns to the surface as precipitation, in the form of rain, hail or snow, and finally flows back to the ocean. Some of it seeps through soil and rocks on the way."
+  },
+  "hints": [
+    {
+      "en": "Precipitation is not only rain. Think about where a river ends."
+    }
+  ],
+  "tags": [
+    "water-cycle",
+    "precipitation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

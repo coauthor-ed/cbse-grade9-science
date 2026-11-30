@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-027",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "plant-groups-water-to-land",
+  "bloomLevel": "analyze",
+  "assertion": { "en": "A fern needs a film of water outside its body to reproduce." },
+  "reason": { "en": "A fern has xylem, which carries water from its roots to its leaves." },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": { "en": "Both are true, but the xylem carries water inside the plant. The male cells swim outside the body, so the xylem does not help them." },
+    "c": { "en": "The Reason is true. A fern does have xylem, which carries water up to its leaves." },
+    "d": { "en": "The Assertion is true. A fern's male cells must swim through water to reach the female cells." }
+  },
+  "explanation": { "en": "Both statements are true. A fern's xylem moves water inside the plant. But its male cells swim through a thin film of water outside the body. Xylem does nothing for them. So the Reason does not explain the Assertion." },
+  "hints": [
+    { "en": "Does the xylem carry water to the outside of the plant, where the male cells swim?" }
+  ],
+  "tags": ["fern", "xylem", "reproduction"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

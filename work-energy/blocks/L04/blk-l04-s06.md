@@ -3,7 +3,7 @@
 <!-- STEP -->
 ## The work to lift
 
-Lift an object of mass $m$ slowly from the ground to a height $h$. You push up with a force equal to its weight, $mg$. Here $g$ is the acceleration due to gravity, 10 m/s$^2$.
+<!-- CUE:focus.lift -->Lift an object of mass $m$ slowly from the ground to a <!-- CUE:focus.height -->height $h$. You push up with a force equal to its weight, $mg$. Here $g$ is the acceleration due to gravity, 10 m/s$^2$.
 
 Work = force $\times$ displacement, so
 

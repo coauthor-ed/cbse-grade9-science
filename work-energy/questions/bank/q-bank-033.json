@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-033",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "conservation-mechanical-energy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A ripe mango of mass $0.4\\ \\mathrm{kg}$ falls from rest from a tree branch at a height of $5\\ \\mathrm{m}$ above the ground. Taking $g = 10\\ \\mathrm{m/s^2}$ and neglecting air resistance, calculate the kinetic energy of the mango, in joules, just before it strikes the ground."
+  },
+  "expectedValue": 20,
+  "tolerance": 0.1,
+  "unit": "J",
+  "explanation": {
+    "en": "At the branch, the mango starts from rest ($u = 0$), so its initial kinetic energy is zero and its gravitational potential energy is $U = mgh = 0.4\\ \\mathrm{kg} \\times 10\\ \\mathrm{m/s^2} \\times 5\\ \\mathrm{m} = 20\\ \\mathrm{J}$. As it falls freely without air resistance, mechanical energy is conserved. Just before impact at ground level, potential energy is zero ($U = 0$), so all $20\\ \\mathrm{J}$ of potential energy has converted into kinetic energy ($K = 20\\ \\mathrm{J}$)."
+  },
+  "hints": [
+    {
+      "en": "Find the initial gravitational potential energy of the mango using $U = mgh$."
+    },
+    {
+      "en": "Apply the conservation of mechanical energy: initial potential energy equals final kinetic energy just before hitting the ground."
+    }
+  ],
+  "tags": [
+    "conservation-mechanical-energy",
+    "free-fall",
+    "potential-to-kinetic",
+    "gravitational-pe"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 19.6,
+      "feedback": {
+        "en": "This uses $g = 9.8$, but the question says to take $g = 10\\ \\mathrm{m/s^2}$."
+      }
+    },
+    {
+      "value": 10,
+      "feedback": {
+        "en": "This halves the energy. All $mgh = 20\\ \\mathrm{J}$ becomes kinetic energy."
+      }
+    },
+    {
+      "value": 40,
+      "feedback": {
+        "en": "This puts $v^2 = 2gh$ into $mv^2$ and leaves out the half."
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "blk-l03-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L03/blk-l03-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "It receives more light from the lamp",
+      "misconception": "dark-gets-more-sunlight"
+    },
+    {
+      "id": "b",
+      "text": "It pulls heat out of the air around it"
+    },
+    {
+      "id": "c",
+      "text": "It reflects less light, so it absorbs more"
+    },
+    {
+      "id": "d",
+      "text": "The black soil was warmer before the lamp came on"
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L03/AlbedoBenchScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:45.721Z",
+    "reviewedBy": "review-bar"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Light that bounces away warms nothing, and black soil bounces away less of it."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The lamp shines more light on the black tray because it is darker."
+      },
+      "feedback": {
+        "en": "The lamp gives all three trays the same light. The colour of a tray does not change how much light arrives."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Black soil makes heat of its own."
+      },
+      "feedback": {
+        "en": "The soil does not make heat here. It warms only by absorbing the light that falls on it."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

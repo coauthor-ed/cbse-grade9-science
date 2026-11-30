@@ -1,0 +1,99 @@
+{
+  "id": "q-l05-s06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Why does nearly all weather stay in the troposphere?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "There is no air above 12 km, so clouds have nothing to float in."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "There is air above 12 km: the stratosphere reaches up to about 50 km."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The Sun heats only the air below 12 km, and the air above stays frozen."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The stratosphere is heated too, when its ozone absorbs UV rays."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Temperature rises with height above it, so rising air stops near 12 km."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Air stops rising once it is cooler than the air around it."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Air keeps getting colder higher up, and this cold pushes all storms down."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Above 12 km the temperature rises with height, it does not keep falling."
+      },
+      "misconception": "air-colder-all-the-way-up"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Warm air rises only while it is warmer than the air around it. Above 12 km the temperature rises with height, so rising air soon stops. There is little up and down mixing in the stratosphere, and weather stays below it."
+  },
+  "hints": [
+    {
+      "en": "What happens to the temperature as you go up through the stratosphere?"
+    }
+  ],
+  "tags": [
+    "stratosphere",
+    "vertical-mixing",
+    "weather"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:02.298Z",
+    "reviewedBy": "review-bar"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Above 12 km the air around a rising parcel gets warmer, so the parcel soon is cooler than its surroundings and stops rising."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "There is hardly any air above 12 km, so nothing is left to rise."
+      },
+      "feedback": {
+        "en": "There is air above 12 km. The stratosphere reaches up to about 50 km. Rising air stops because of temperature, not because air is missing."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The cold air above pushes rising air back down."
+      },
+      "feedback": {
+        "en": "Above 12 km the air gets warmer with height, not colder. The parcel stops because it is cooler than that air."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "q-bank-038",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "plant-permanent-tissues",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Match each clue to the plant tissue it describes."
+  },
+  "categories": [
+    {
+      "id": "cat-par",
+      "label": {
+        "en": "Parenchyma"
+      }
+    },
+    {
+      "id": "cat-col",
+      "label": {
+        "en": "Collenchyma"
+      }
+    },
+    {
+      "id": "cat-scl",
+      "label": {
+        "en": "Sclerenchyma"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "Forms the woody structure of a plant"
+      },
+      "correctCategoryId": "cat-scl"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "Stores food for the plant"
+      },
+      "correctCategoryId": "cat-par"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "Walls thick at the corners only"
+      },
+      "correctCategoryId": "cat-col"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "Most of its cells are dead"
+      },
+      "correctCategoryId": "cat-scl"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "Makes food in the green parts of a leaf"
+      },
+      "correctCategoryId": "cat-par"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "Found just under the epidermis of a stem"
+      },
+      "correctCategoryId": "cat-col"
+    },
+    {
+      "id": "chip-7",
+      "text": {
+        "en": "Forms the hard cover of a walnut"
+      },
+      "correctCategoryId": "cat-scl"
+    },
+    {
+      "id": "chip-8",
+      "text": {
+        "en": "Makes up the soft inside of a potato"
+      },
+      "correctCategoryId": "cat-par"
+    },
+    {
+      "id": "chip-9",
+      "text": {
+        "en": "Pectin makes its walls flexible"
+      },
+      "correctCategoryId": "cat-col"
+    }
+  ],
+  "explanation": {
+    "en": "Parenchyma has living cells with thin walls and gaps between them. It stores food and makes food in green parts. Collenchyma has living cells with walls thick at the corners, because of pectin, so it is flexible. Sclerenchyma has thick walls hardened with lignin, and most of its cells are dead. It forms hard covers such as a walnut shell."
+  },
+  "estimatedTimeSec": 90,
+  "hints": [
+    {
+      "en": "Ask which tissue has living cells, which has dead cells, and where each wall is thick."
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer C 2026-11-19: 3 chips per bin; source chapter lines 273-297; chip-6 (just under the epidermis) from lesson L06 s1 block"
+    ],
+    "reviewedAt": "2026-11-19T13:44:22.531Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

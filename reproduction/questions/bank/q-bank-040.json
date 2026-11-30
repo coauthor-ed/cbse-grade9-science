@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-040",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "animal-reproductive-strategies",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Frogs and fish use external fertilisation in water. Why do lizards and birds, which breed on land, use internal fertilisation?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Land animals make too few sperm to send through the air."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sperm do not travel through air like pollen. They swim, and they need a liquid to do it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Sperm need a liquid to swim in, and would dry out in air."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. In water, the sperm can swim to the eggs. On land, gametes left in the open would dry up, so they meet inside the female's body."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Young ones on land need no air while they grow."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Every growing young one needs air. This is not why fertilisation is internal."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Land animals do not make eggs, only young ones."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Lizards and birds do lay eggs. The eggs are fertilised inside the female before they are laid."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A sperm swims to reach an egg, so it needs a liquid around it. Fish and frogs live and breed in water, so their gametes can meet outside the body. On land, gametes in the open air would dry up. In reptiles, birds and mammals, the gametes meet inside the female's body, where they are also better protected."
+  },
+  "hints": [
+    {
+      "en": "Think about where frog and fish eggs and sperm meet."
+    },
+    {
+      "en": "What happens to small cells left in open air?"
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: key no longer the longest option; distractors are real mistakes; stem shortened",
+      "P-018 2026-11-19: key moved to b; feedback in plain words (no flagellated, dehydrate, respiration)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-005",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "topicId": "vegetative-propagation",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A gardener wants to grow a new shrub from a stem cutting. Arrange the practical steps in the correct chronological order, from first to last."
+  },
+  "items": [
+    {
+      "id": "step-select",
+      "text": {
+        "en": "Cut a healthy shoot bearing several nodes and internodes from the parent plant in the morning."
+      }
+    },
+    {
+      "id": "step-strip",
+      "text": {
+        "en": "Remove the leaves from the lower half of the cut stem to prevent rotting in damp soil."
+      }
+    },
+    {
+      "id": "step-insert",
+      "text": {
+        "en": "Insert the lower half of the stem into moist compost soil at an angle of about 45 to 60 degrees."
+      }
+    },
+    {
+      "id": "step-water",
+      "text": {
+        "en": "Water the soil regularly until roots form and new leaves open."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-select",
+    "step-strip",
+    "step-insert",
+    "step-water"
+  ],
+  "explanation": {
+    "en": "The gardener first cuts a healthy shoot with nodes. The lower leaves are stripped off so they do not rot underground. The cut stem is then inserted into moist compost at an angle of about 45 to 60 degrees. Regular watering then helps roots form on the buried part and new leaves open above."
+  },
+  "hints": [
+    {
+      "en": "Think about what must be done to the stem before it goes into the soil."
+    },
+    {
+      "en": "Roots can only form after the stem is in moist soil."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: textbook ref removed from explanation",
+      "P-018 2026-11-19: '--' math range and 'adventitious' replaced with plain words"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

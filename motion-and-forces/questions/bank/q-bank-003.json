@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-003",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "position-and-reference",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Is each statement about position true or false?"
+  },
+  "statements": [
+    {
+      "id": "1",
+      "text": {
+        "en": "A position needs a distance and a direction from the reference point."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "2",
+      "text": {
+        "en": "On a straight line, positions to the right of O are usually taken as positive."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "3",
+      "text": {
+        "en": "The positions +30 m and -30 m are the same place."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "They are on opposite sides of O, 60 m apart. The sign shows the side."
+      }
+    },
+    {
+      "id": "4",
+      "text": {
+        "en": "If the position from the reference point does not change with time, the object is at rest."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    }
+  ],
+  "explanation": {
+    "en": "A position is a distance and a direction from the reference point. The sign gives the direction, so +30 m and -30 m are different places. An object is at rest if its position does not change with time."
+  },
+  "hints": [
+    {
+      "en": "What does the sign of a position tell us?"
+    }
+  ],
+  "tags": [
+    "position",
+    "reference-point",
+    "rest"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:05.643Z"
+  }
+}

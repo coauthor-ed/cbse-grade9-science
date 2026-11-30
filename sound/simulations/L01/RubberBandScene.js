@@ -171,6 +171,20 @@ export class RubberBandScene extends SimScene {
     if (dimBox) pill(ctx, c, 'source', BX - A - 66, BOX.y + 78, { ...LBL, bg: c.warning, ink: darken(c.warning, 0.75) });
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn.
+  narrParts() {
+    // The band is a taut vertical line at BX that swings to and fro about its mean: the window
+    // holds still over its whole range (a swinging part must not jiggle). On the "source" beat
+    // the box is dimmed and a "source" pill sits left of the band, so the window takes that too.
+    const y0 = Y0 - 12, h = (Y1 + 12) - (Y0 - 12);
+    let left = BX - A - 12, right = BX + A + 12;
+    if (this.mode === 's03-2') {
+      left = Math.min(BX - 0.8 * A, (BX - A - 66) - 62) - 12;   // band's left swing and the pill
+      right = BX + 0.8 * A + 12;
+    }
+    return { 'band': [left, y0, right - left, h] };
+  }
+
   // s03 b1: the double arrow across the band's swing with "vibration" beside it; above it, one
   // lap round the two ghost end positions (out to one side, across, back) with a marker riding
   // the band's own position: that lap is "one oscillation"

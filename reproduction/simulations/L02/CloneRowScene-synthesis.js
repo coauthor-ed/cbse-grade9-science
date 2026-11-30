@@ -57,9 +57,9 @@ export class CloneRowSynthesisScene extends SvgScene {
       const n = this._n;
       s += label(W / 2, 40, `${n} ${n === 1 ? 'cell' : 'cells'}`, { size: P ? 28 : 36, display: true });
       s += label(W / 2, 66, n >= MAX ? 'One parent, all copies' : `Press again: ${n} becomes ${n * 2}`, { size: P ? 14 : 17 });
-      s += this.grid(W, H, n, 76);
+      s += `<g data-narr="cells">${this.grid(W, H, n, 76)}</g>`;
     } else {
-      s += label(W / 2, 36, 'All alike', { size: P ? 22 : 26, display: true }) + label(W / 2, 60, 'Where do differences come from?', { size: P ? 15 : 18 }) + this.grid(W, H, 24, 72);
+      s += label(W / 2, 36, 'All alike', { size: P ? 22 : 26, display: true }) + label(W / 2, 60, 'Where do differences come from?', { size: P ? 15 : 18 }) + `<g data-narr="cells">${this.grid(W, H, 24, 72)}</g>`;
     }
     return { svg: frame(st, 'sy', s) };
   }

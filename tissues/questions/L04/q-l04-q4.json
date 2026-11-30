@@ -26,13 +26,22 @@
         "en": "Leaves and branches arise at nodes, and buds at the nodes grow into new branches."
       },
       "level2Template": {
-        "en": "When the tip of a hedge stem is cut, new branches grow from the ___ of the stem."
+        "en": "When the tip of a hedge stem is cut, ___, so the hedge becomes bushy."
       },
       "accepted": [
-        "nodes",
-        "node",
-        "buds at the nodes",
-        "buds"
+        "new branches grow from the nodes",
+        "branches grow from the nodes",
+        "branches grow from the buds at the nodes",
+        "branches grow from buds at the nodes",
+        "branches grow at the nodes",
+        "new branches grow from the buds",
+        "buds at the nodes grow",
+        "side buds grow",
+        "side buds along the stem grow",
+        "buds grow into new branches",
+        "buds grow into branches",
+        "nodes grow into new branches",
+        "hedge grows new branches from"
       ]
     },
     {
@@ -47,10 +56,25 @@
         "en": "Grass has a meristem at the nodes of its stem, near the base, that keeps making new cells."
       },
       "level2Template": {
-        "en": "Grass grows back because the ___ meristem at the nodes near its base keeps making new cells."
+        "en": "___ at the nodes near its base, which keeps making new cells."
       },
       "accepted": [
-        "intercalary"
+        "grass has an intercalary meristem",
+        "grass has intercalary meristem",
+        "grass has an intercalary",
+        "grass grows back because the intercalary meristem",
+        "grass grows back because of the intercalary meristem",
+        "grass grows back because of intercalary meristem",
+        "grass grows back due to the intercalary",
+        "grass grows back due to intercalary",
+        "grass grows from the intercalary meristem",
+        "intercalary meristem in grass",
+        "intercalary meristem of grass",
+        "in grass, the intercalary meristem",
+        "in grass the intercalary meristem",
+        "in grass, intercalary meristem",
+        "in grass, a meristem near the base",
+        "in grass a meristem near the base"
       ]
     }
   ],
@@ -75,7 +99,7 @@
     }
   ],
   "thresholds": {
-    "high": 0.6,
+    "high": 0.87,
     "low": 0.4,
     "blank": 0.78
   },

@@ -1,0 +1,52 @@
+{
+  "id": "q-bank-069",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "naming-and-hierarchy",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "Seven made-up species are named: *Kera alta*, *Kera bina*, *Kera cora*, *Lomu alta*, *Lomu dena*, *Sira bina* and *Tavi cora*.\n\nYou are told three facts:\n\n- *Kera* and *Lomu* are in one family.\n- *Sira* is not in that family.\n- *Tavi* is in the same family as *Sira*.\n\nWhich statement must be true?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "*Kera* and *Sira* must be in two different orders." },
+      "isCorrect": false,
+      "feedback": { "en": "Two families can sit inside one order. Different families do not force different orders." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "There are 4 genera, in exactly 2 families." },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. The first words give 4 genera. Kera and Lomu share one family, and Sira and Tavi share another." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "There are 3 genera, as alta, bina and cora repeat." },
+      "isCorrect": false,
+      "feedback": { "en": "The second word is the species name, not the genus. Count the first words instead." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "There are 7 genera, one for each species." },
+      "isCorrect": false,
+      "feedback": { "en": "Seven species do not need seven genera. Species with the same first word share one genus." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The genus is the first word, so the genera are Kera, Lomu, Sira and Tavi: 4 in all. A genus sits inside one family. Kera and Lomu share a family. Sira is in a second family, and Tavi joins Sira there. So there are exactly 2 families. Different families can still sit in one order, so nothing forces Kera and Sira into two orders."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-069.json" } ]
+  },
+  "hints": [
+    { "en": "Which word of a scientific name is the genus?" },
+    { "en": "Place each genus in a family, one fact at a time." },
+    { "en": "Does a different family always mean a different order?" }
+  ],
+  "estimatedTimeSec": 150,
+  "tags": ["hierarchy", "genus", "family", "olympiad"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

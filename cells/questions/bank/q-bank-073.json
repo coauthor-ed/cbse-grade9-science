@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-073",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch2",
+  "topicId": "chapter-review-osmosis",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A plant in very salty soil wilts, even though the soil is wet. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Salt dissolves the cell wall"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The wall does not dissolve in salt. The problem is the water that leaves the cells."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Salt cuts the light to leaves"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Salt in the soil does not block light. Wilting comes from loss of water in the cells."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Root cells lose water to soil"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The vacuole fills with water"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A vacuole full of water keeps the cell firm. A wilted plant has vacuoles that lost water."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Salty soil is a concentrated solution. Cells in contact with it lose water by osmosis. Then the vacuole loses water, the cells become less firm, and the plant wilts."
+  },
+  "hints": [
+    {
+      "en": "Which way does water move when the solution outside the cell is more concentrated?"
+    }
+  ],
+  "tags": [
+    "osmosis",
+    "vacuole",
+    "wilting"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:32.587Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-045",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "energy-and-plastids",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A bird flies for many hours. Its flight muscle cells need a lot of energy. Which organelle supplies it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Vacuole"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A vacuole stores water and other materials. It does not release energy."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Ribosome"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ribosomes make proteins. They do not release energy from food."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Mitochondrion"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Mitochondria release energy from food and store it as ATP."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Lysosome"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A lysosome breaks down materials. It is not the source of energy for the cell."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Mitochondria break down glucose and other molecules to release energy. The energy is stored as ATP, and the cell uses ATP for most of its activities. A muscle cell that works for hours needs much ATP."
+  },
+  "hints": [
+    {
+      "en": "Which organelle releases energy from food?"
+    }
+  ],
+  "tags": [
+    "mitochondria",
+    "energy"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:28.751Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

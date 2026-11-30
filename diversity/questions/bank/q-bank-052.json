@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-052",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "animal-phyla-and-chordates",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Amphioxus and a fish are both chordates. What do both of them have at least once in life?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A backbone" },
+      "isCorrect": false,
+      "feedback": { "en": "A fish has a backbone, but Amphioxus does not. It is a protochordate." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Hard plates inside the body" },
+      "isCorrect": false,
+      "feedback": { "en": "Hard plates inside are found in a starfish, which is not a chordate." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A hard outer skeleton" },
+      "isCorrect": false,
+      "feedback": { "en": "A hard outer skeleton belongs to arthropods, not to chordates." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "A notochord" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. Every chordate has a notochord at least once during its life." }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Chordates have a notochord, a flexible rod along the body, at least once during life. Protochordates like Amphioxus have no backbone. Vertebrates like a fish have a backbone as well. So the notochord is what both share."
+  },
+  "hints": [
+    { "en": "Amphioxus has no backbone. What else is there?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["chordata", "notochord", "protochordate"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "q-bank-056",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "chapterId": "iesc1-ch13",
+  "topicId": "water-carbon-cycles",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each process of the water cycle by what happens to the water."
+  },
+  "categories": [
+    {
+      "id": "to-vapour",
+      "label": {
+        "en": "Liquid water becomes vapour"
+      },
+      "tone": 1
+    },
+    {
+      "id": "to-drops",
+      "label": {
+        "en": "Vapour becomes liquid drops"
+      },
+      "tone": 2
+    },
+    {
+      "id": "to-ground",
+      "label": {
+        "en": "Water moves down to the ground"
+      },
+      "tone": 3
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-evaporation",
+      "text": {
+        "en": "Evaporation from a river"
+      },
+      "correctCategoryId": "to-vapour"
+    },
+    {
+      "id": "chip-transpiration",
+      "text": {
+        "en": "Transpiration from leaves"
+      },
+      "correctCategoryId": "to-vapour"
+    },
+    {
+      "id": "chip-condensation",
+      "text": {
+        "en": "Condensation into clouds"
+      },
+      "correctCategoryId": "to-drops"
+    },
+    {
+      "id": "chip-precipitation",
+      "text": {
+        "en": "Precipitation as hail"
+      },
+      "correctCategoryId": "to-ground"
+    },
+    {
+      "id": "chip-infiltration",
+      "text": {
+        "en": "Infiltration into the soil"
+      },
+      "correctCategoryId": "to-ground"
+    }
+  ],
+  "explanation": {
+    "en": "Evaporation and transpiration both send water into the air as vapour. Condensation turns the vapour into the drops of a cloud. Precipitation and infiltration both bring water down to the ground, one onto it and one into it."
+  },
+  "hints": [
+    {
+      "en": "Ask whether the water is going up, forming a cloud, or coming down."
+    }
+  ],
+  "tags": [
+    "water-cycle",
+    "terms"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

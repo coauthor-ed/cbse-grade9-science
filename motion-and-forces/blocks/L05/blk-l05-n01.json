@@ -7,7 +7,7 @@
   "topicId": "position-time-graph",
   "board": "CBSE",
   "markdown": {
-    "en": "# Plot it point by point\n\n<!-- STEP id=\"point\" -->\nAt 1 s the position is 20 m. Find 1 s on the X-axis, go straight up to the line for 20 m, and mark a point there. Do the same for every row of the table.\n\n<!-- STEP id=\"line\" -->\nJoin the points. They lie on a straight line.\n\nIf the speed is constant, a point on the line between two marks gives the position at an in-between time too.\n"
+    "en": "# Plot it point by point\n\n<!-- STEP id=\"point\" -->\n<!-- CUE:focus.all -->\nAt 1 s the position is 20 m. Find 1 s on the X-axis, go straight up to the line for 20 m, and mark a point there. Do the same for every row of the table.\n\n<!-- STEP id=\"line\" -->\nJoin the points. They lie on a straight line.\n\nIf the speed is constant, a point on the line between two marks gives the position at an in-between time too.\n"
   },
   "simulation": {
     "src": "simulations/L05/PlotPointsScene.js",

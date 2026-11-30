@@ -1,0 +1,83 @@
+{
+  "id": "q-bank-014",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "organs-and-organ-systems",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "The food pipe is blocked, but the mouth, stomach and intestines are healthy. Why can the stomach and intestines still not do their jobs?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Food cannot reach them, though their own tissues are healthy"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Their own tissues stop working as soon as the pipe is blocked"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The tissues of the stomach and intestines have not changed. They fail because food no longer reaches them."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The stomach takes over the food pipe's job, so it has no time"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each organ does one main job. The stomach cannot take over the job of the food pipe."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The mouth makes food that goes to the intestines instead"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each organ in the digestive system does one main job and needs the others. Nothing in the system takes the place of the food pipe."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-014-1.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-014-2.json"
+      }
+    ]
+  },
+  "explanation": {
+    "en": "The stomach works with the mouth, the food pipe and the intestines in the digestive system. Each organ does one main job and needs the others. With the food pipe blocked, food cannot reach the healthy stomach and intestines, so they cannot work."
+  },
+  "hints": [
+    {
+      "en": "Follow the path of food from the mouth. Which part is now cut off?"
+    }
+  ],
+  "tags": [
+    "organ system",
+    "parts depend on each other"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:19.620Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

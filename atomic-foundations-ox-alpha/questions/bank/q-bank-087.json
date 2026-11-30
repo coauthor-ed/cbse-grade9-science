@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-087",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "laws-explained",
+  "bloomLevel": "understand",
+  "stem": { "en": "Calcium carbonate reacts with an acid in a closed bottle. New substances form, but the mass stays the same. What happens to the atoms?" },
+  "options": [
+    { "id": "a", "text": { "en": "Old atoms break, new ones form" }, "feedback": { "en": "No atom is made or destroyed in a reaction. The same atoms are only joined in new ways." } },
+    { "id": "b", "text": { "en": "Some atoms turn into others" }, "feedback": { "en": "A reaction moves only outer electrons. The nuclei do not change, so a calcium atom stays calcium." } },
+    { "id": "c", "text": { "en": "Same atoms, joined in new ways" } },
+    { "id": "d", "text": { "en": "They stay in the old substances" }, "feedback": { "en": "New substances do form, so the atoms must have been joined in new ways." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "In a reaction, bonds break and the same atoms form new bonds. No atom is made or lost. Each atom keeps its own mass. So the same atoms have the same total mass, and the bottle's mass stays the same." },
+  "hints": [
+    { "en": "The bottle is closed, so nothing gets in or out. What can the atoms inside do?" }
+  ],
+  "tags": ["conservation-of-mass", "rearrangement", "atoms"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

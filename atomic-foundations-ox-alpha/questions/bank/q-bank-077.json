@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-077",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-conduction",
+  "bloomLevel": "analyze",
+  "stem": { "en": "A white solid does not conduct. It does not dissolve in water, but it dissolves in kerosene. Which family is it most likely in?" },
+  "options": [
+    { "id": "a", "text": { "en": "Covalent, like naphthalene" } },
+    { "id": "b", "text": { "en": "Ionic, like copper sulfate" }, "feedback": { "en": "Copper sulfate dissolves in water and not in kerosene. This solid does the opposite." } },
+    { "id": "c", "text": { "en": "Ionic: the solid gives no glow" }, "feedback": { "en": "Solid ionic compounds do not conduct either, so this test cannot tell the families apart. Look at where it dissolves." } }
+  ],
+  "correctOptionId": "a",
+  "explanation": { "en": "A dark bulb with the solid fits both families, so that clue does not decide. Where it dissolves does. Ionic compounds such as salt and copper sulfate dissolve in water, but not in kerosene. Most covalent compounds, such as camphor and naphthalene, do the opposite. So this solid is most likely covalent." },
+  "hints": [
+    { "en": "Which clue is true of both families? Which clue tells them apart?" }
+  ],
+  "tags": ["ionic-vs-covalent", "solubility", "inference"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

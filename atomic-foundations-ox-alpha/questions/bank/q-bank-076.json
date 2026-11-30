@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-076",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-conduction",
+  "bloomLevel": "analyze",
+  "assertion": { "en": "Molten salt conducts electricity, although it has no water in it." },
+  "reason": { "en": "In molten salt, the ions are no longer held in place, so they can move." },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": { "en": "The Reason is exactly why molten salt conducts. A current needs charges that can move, and melting lets the ions move." },
+    "c": { "en": "The Reason is true. When salt melts, the crystal breaks up and its ions are free to move." },
+    "d": { "en": "The Assertion is true. Water is only one way to free the ions. Melting at 801 \u00b0C frees them too, and the bulb glows." }
+  },
+  "explanation": { "en": "Salt is made of Na\u207a and Cl\u207b ions. In the solid, the ions are held in place, so the bulb stays dark. At 801 \u00b0C the salt melts and the crystal breaks up. Now the ions can move, so they carry charge. No water is needed. The Reason explains the Assertion." },
+  "hints": [
+    { "en": "What does a current need: water, or charges that can move?" }
+  ],
+  "tags": ["molten", "conductivity", "ions"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

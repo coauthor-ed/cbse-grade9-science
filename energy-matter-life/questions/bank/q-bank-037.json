@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-037",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "chapterId": "iesc1-ch13",
+  "topicId": "atmosphere-layers-greenhouse",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Mark each statement about greenhouse gases as true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Greenhouse gases stop sunlight from reaching the ground."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Sunlight mostly reaches the ground. Greenhouse gases absorb the infrared that the ground gives out."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Greenhouse gases absorb heat that the ground gives out, so the Earth stays warm."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "More carbon dioxide from human activities makes the greenhouse effect weaker."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "More carbon dioxide holds back more heat, so the greenhouse effect gets stronger."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Venus is hotter than Mercury because its atmosphere traps heat, although Mercury is closer to the Sun."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "The ground absorbs sunlight and gives out infrared. Greenhouse gases such as carbon dioxide, methane and water vapour absorb this heat. Without them the Earth would be too cold for life, but extra carbon dioxide strengthens the effect. Venus is an example of an uncontrolled greenhouse effect."
+  },
+  "hints": [
+    {
+      "en": "Ask which kind of rays the greenhouse gases absorb: the ones coming in, or the ones going out."
+    }
+  ],
+  "tags": [
+    "greenhouse-effect",
+    "venus"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

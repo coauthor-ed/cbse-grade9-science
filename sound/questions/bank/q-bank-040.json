@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-040",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "topicId": "pitch-loudness-and-hearing",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Put these sounds in order of frequency, from the lowest to the highest."
+  },
+  "items": [
+    {
+      "id": "step-whistle",
+      "text": {
+        "en": "A referee's whistle, which you hear as high and shrill"
+      }
+    },
+    {
+      "id": "step-infra",
+      "text": {
+        "en": "A very low sound that an elephant can detect but you cannot hear"
+      }
+    },
+    {
+      "id": "step-dog-whistle",
+      "text": {
+        "en": "A dog whistle that a dog hears but you cannot"
+      }
+    },
+    {
+      "id": "step-thunder",
+      "text": {
+        "en": "The deep rumble of thunder that you hear"
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-infra",
+    "step-thunder",
+    "step-whistle",
+    "step-dog-whistle"
+  ],
+  "explanation": {
+    "en": "A sound you cannot hear is either below $20$ Hz (infrasonic) or above $20$ kHz (ultrasonic). Elephants detect infrasound, so the elephant's sound is the lowest. Dogs hear ultrasound, so the dog whistle is the highest. Between them are the sounds you hear. Pitch goes with frequency: deep thunder has a lower frequency than a shrill whistle."
+  },
+  "hints": [
+    {
+      "en": "A sound you cannot hear is either below $20$ Hz or above $20$ kHz. Which is which here?"
+    },
+    {
+      "en": "A higher pitch goes with a higher frequency."
+    }
+  ],
+  "tags": [
+    "frequency",
+    "pitch",
+    "audible-range"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: replaced; the ear steps repeated L05 q-l05-s06; now orders sounds by frequency using pitch and the audible range"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

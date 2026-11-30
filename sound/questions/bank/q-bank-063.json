@@ -1,0 +1,60 @@
+{
+  "id": "q-bank-063",
+  "type": "assertion-reason@1",
+  "difficulty": "olympiad",
+  "topicId": "pitch-loudness-and-hearing",
+  "bloomLevel": "evaluate",
+  "assertion": {
+    "en": "In water, sound travels at $1500$ m/s. A sound in water with a wavelength of $5$ cm lies inside the human hearing range of $20$ Hz to $20$ kHz."
+  },
+  "reason": {
+    "en": "Whether a sound lies inside the human hearing range is set by its frequency, not by its wavelength."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "Find the frequency first: $1500 / 0.05 = 30\\,000$ Hz. That is above $20$ kHz, so the Assertion is false."
+    },
+    "b": {
+      "en": "The Assertion is false. In water, a $5$ cm wavelength means $1500 / 0.05 = 30\\,000$ Hz, which is ultrasonic."
+    },
+    "c": {
+      "en": "Check both again. The Assertion is false ($30\\,000$ Hz is ultrasonic). The Reason is true: the hearing range is a range of frequencies."
+    }
+  },
+  "explanation": {
+    "en": "The Reason is true: the hearing range, $20$ Hz to $20$ kHz, is a range of frequencies. So first turn the wavelength into a frequency, using the speed in this medium: $\\nu = v / \\lambda = 1500 / 0.05 = 30\\,000$ Hz $= 30$ kHz. That is above $20$ kHz, so the sound is ultrasonic and the Assertion is false. If you wrongly used the speed in air, you would get $340 / 0.05 = 6800$ Hz and think it is audible. The same wavelength means a different frequency in a different medium."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-063.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "The hearing range is given in hertz. What do you need to know about this sound to compare it with the range?"
+    },
+    {
+      "en": "Use $\\nu = v / \\lambda$ with the speed in water, and write $5$ cm in metres."
+    }
+  ],
+  "tags": [
+    "audible-range",
+    "ultrasonic",
+    "wavelength",
+    "speed-in-water",
+    "olympiad"
+  ],
+  "estimatedTimeSec": 150,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 olympiad tier 2026-11-19"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

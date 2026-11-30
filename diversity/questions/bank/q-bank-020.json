@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-020",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "monera-protista-fungi",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "A lichen on a stone wall is two organisms living together."
+  },
+  "reason": {
+    "en": "In a lichen, the fungus makes the food and the alga gives protection."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": { "en": "The Reason swaps the jobs. The alga makes the food, and the fungus gives protection." },
+    "b": { "en": "The Reason is not true. A fungus cannot make food; the alga photosynthesises." },
+    "d": { "en": "The Assertion is true. A lichen is an alga and a fungus living together." }
+  },
+  "explanation": {
+    "en": "A lichen is two organisms living together: an autotrophic alga and a heterotrophic fungus. So the Assertion is true. The alga photosynthesises and provides food, and the fungus provides protection. The Reason swaps these jobs, so it is false."
+  },
+  "hints": [
+    { "en": "Which partner can photosynthesise: the alga or the fungus?" }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": ["lichen", "fungi"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

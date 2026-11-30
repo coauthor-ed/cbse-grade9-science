@@ -1,0 +1,97 @@
+{
+  "id": "q-bank-041",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "velocity-time-graphs",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Each chip describes a velocity-time graph. Sort it by what the motion is like."
+  },
+  "categories": [
+    {
+      "id": "cat-constant",
+      "label": {
+        "en": "Constant velocity"
+      }
+    },
+    {
+      "id": "cat-speeding",
+      "label": {
+        "en": "Speeding up"
+      }
+    },
+    {
+      "id": "cat-slowing",
+      "label": {
+        "en": "Slowing down"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "A line parallel to the time axis"
+      },
+      "correctCategoryId": "cat-constant"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "A straight line that goes up"
+      },
+      "correctCategoryId": "cat-speeding"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "A straight line that goes down"
+      },
+      "correctCategoryId": "cat-slowing"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "The acceleration is zero"
+      },
+      "correctCategoryId": "cat-constant"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "The acceleration is along the velocity"
+      },
+      "correctCategoryId": "cat-speeding"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "The acceleration is opposite to the velocity"
+      },
+      "correctCategoryId": "cat-slowing"
+    }
+  ],
+  "explanation": {
+    "en": "A flat line has zero slope, so the velocity is constant. A rising line has an acceleration in the direction of the velocity, so the object speeds up. A falling line has an acceleration opposite to the velocity, so the object slows down."
+  },
+  "hints": [
+    {
+      "en": "Look at the slope first. Is it zero, up or down?"
+    }
+  ],
+  "tags": [
+    "velocity-time-graph",
+    "shape-of-graph",
+    "acceleration"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:10.532Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

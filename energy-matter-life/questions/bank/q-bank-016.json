@@ -1,0 +1,102 @@
+{
+  "id": "q-bank-016",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch13",
+  "topicId": "albedo-surface-heating",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "At noon in summer, a black tar road and a white painted roof get the same sunlight. Which one gets hotter, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The roof: white absorbs more"
+      },
+      "isCorrect": false,
+      "misconception": "high-albedo-absorbs-more",
+      "feedback": {
+        "en": "White surfaces have a high albedo, so they reflect more sunlight and absorb less."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The road: it absorbs more"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The black road has a low albedo, so it reflects less and absorbs more."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The road: it gets more sunlight"
+      },
+      "isCorrect": false,
+      "misconception": "dark-gets-more-sunlight",
+      "feedback": {
+        "en": "The same sunlight falls on both. The road heats up because it absorbs a larger share of it."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Both: the sunlight is the same"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The sunlight is the same, but each surface absorbs a different share of it."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A low albedo means a larger share of the sunlight is absorbed."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A high albedo means a larger share of the sunlight is absorbed."
+      },
+      "feedback": {
+        "en": "A high albedo means more is reflected, so less is absorbed."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Dark surfaces receive more sunlight than light surfaces."
+      },
+      "feedback": {
+        "en": "Albedo does not change how much sunlight arrives. It changes how much is reflected."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Both surfaces receive the same sunlight. The black road has a low albedo, so it reflects less and absorbs more, and it heats up faster than the white roof."
+  },
+  "hints": [
+    {
+      "en": "Ask which surface reflects less of the light that falls on it."
+    }
+  ],
+  "tags": [
+    "albedo",
+    "dark-and-light-surfaces"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

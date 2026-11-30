@@ -1,0 +1,24 @@
+{
+  "id": "q-bank-027",
+  "type": "sequence-order@1",
+  "chapterId": "iesc1-ch8",
+  "difficulty": "easy",
+  "topicId": "gold-foil-nucleus",
+  "bloomLevel": "remember",
+  "stem": { "en": "Put the stages of the gold foil experiment in order, from the start of an alpha particle's path." },
+  "items": [
+    { "id": "1", "text": { "en": "A radioactive element gives out alpha particles" } },
+    { "id": "2", "text": { "en": "The particles are aimed in a narrow beam" } },
+    { "id": "3", "text": { "en": "The beam strikes a very thin gold foil" } },
+    { "id": "4", "text": { "en": "Each particle lands on a screen and makes a tiny flash" } },
+    { "id": "5", "text": { "en": "The flashes in each direction are counted" } }
+  ],
+  "correctOrder": ["1", "2", "3", "4", "5"],
+  "explanation": { "en": "The alpha particles come from a radioactive element. They are aimed at the foil as a narrow beam. After passing the foil, each particle lands on a screen around it and makes a tiny flash. Counting the flashes in each direction shows how many particles went straight and how many turned." },
+  "hints": [
+    { "en": "Follow one particle: where does it come from, what does it hit, and where does it end up?" }
+  ],
+  "tags": ["gold-foil", "procedure"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

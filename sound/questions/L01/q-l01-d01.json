@@ -1,0 +1,103 @@
+{
+  "id": "q-l01-d01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "_comment": "P-144 check inside the refute detour L01-d-still-band (misconceptions sound-is-pushed-air, stretched-makes-sound).",
+  "stem": {
+    "en": "A sitar player plucks a string, and it rings. Her finger has already left the string. Which of these stops the sound at once?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Loosen the string a little, so it is less tightly stretched."
+      },
+      "isCorrect": false,
+      "misconception": "stretched-makes-sound",
+      "feedback": {
+        "en": "Before you plucked it, the band on the box was stretched and made no sound. A looser string is still a string that can move. Would a little less stretch stop it moving?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Wave a book to fan the air away from the sitar."
+      },
+      "isCorrect": false,
+      "misconception": "sound-is-pushed-air",
+      "feedback": {
+        "en": "Fanning moves a lot of air past the sitar. Does it change what the string itself is doing?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Press a finger firmly on the ringing string."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. A finger pressed on the string stops the sound at once."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Hold the player's hand still, so it stops pushing the string."
+      },
+      "isCorrect": false,
+      "misconception": "pluck-push-keeps-acting",
+      "feedback": {
+        "en": "Her finger left the string at once, yet the string still rings. Is her hand pushing the string at all now?"
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The string rings because it goes on moving to and fro after the pluck. A finger pressed on it holds it still, so the sound stops at once. Loosening it a little still leaves it free to move to and fro, fanning the air leaves the string as it was, and the player's hand is no longer touching it."
+  },
+  "hints": [
+    {
+      "en": "Which of these changes what the string itself is doing?"
+    },
+    {
+      "en": "Which one would keep the string from moving?"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Pressing the string takes away its stretch, and a string that is not stretched cannot make a sound."
+      },
+      "feedback": {
+        "en": "A pressed string is still stretched, just as the band under your finger was. What the finger takes away is something else."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The finger holds the string still, and a string that cannot move to and fro makes no sound."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The sound is air pushed out by the string, and the finger blocks that air."
+      },
+      "feedback": {
+        "en": "A finger covers only a tiny part of the string. And the string sends out no stream of air: it moves to and fro in one place."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "tags": [
+    "vibration",
+    "damping",
+    "detour"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": []
+  }
+}

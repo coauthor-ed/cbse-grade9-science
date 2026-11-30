@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-009",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "asexual-spores-budding-mitosis",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Yeast and hydra both reproduce by budding. What is the main difference between the two?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "In yeast, one cell grows a bud; in hydra, many cells do."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Yeast is a single cell, and its bud grows out of that one cell. Hydra is a many-celled animal, so its bud forms from repeated cell division at one place on its body."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "In yeast, two cells join first; in hydra, one parent buds."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Budding is asexual in both. Only one parent is involved, and no cells join."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "In yeast, buds form in a sac; in hydra, they form outside."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A sac full of spores belongs to a mould, not to yeast. A yeast bud grows straight out of the parent cell."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "In yeast, the bud stays joined; in hydra, it never does."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A hydra bud grows and then separates to live on its own. The real difference is one cell against many cells."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Yeast is a single cell. A small bulge grows out of the parent cell and later separates. Hydra is a many-celled animal. Repeated cell division at one place on its body makes a small outgrowth, the bud, which grows and then separates to live on its own."
+  },
+  "hints": [
+    {
+      "en": "Think about how many cells each organism is made of."
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: key no longer the longest option; distractors are real mistakes; stem shortened",
+      "P-018 2026-11-19: option ids a-d; plain feedback (no tentacles, unicellular words)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

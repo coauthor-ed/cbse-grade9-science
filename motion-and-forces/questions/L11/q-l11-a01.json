@@ -1,0 +1,99 @@
+{
+  "id": "q-l11-a01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "inertia",
+  "board": "CBSE",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Meera is standing in a train at rest, holding nothing. The train starts suddenly, and she falls backward. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "As the train starts, the seat behind her pushes her backward."
+      },
+      "isCorrect": false,
+      "misconception": "lurch-needs-a-push",
+      "feedback": {
+        "en": "The seat moves forward with the train, so it cannot push her backward. Nothing pushes her backward at all."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Her body tends to stay at rest while the train moves on."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. That is why she falls backward."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Air rushing in through the open door pushes her backward."
+      },
+      "isCorrect": false,
+      "misconception": "lurch-needs-a-push",
+      "feedback": {
+        "en": "The air inside moves along with the train. It does not push her backward."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "An object at rest tends to stay at rest until a force acts on it."
+      },
+      "feedback": {
+        "en": "Right. The floor pushes her feet forward, but nothing pushes the top of her body, so it is left behind for a moment."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Starting a train makes a backward force on everything inside it."
+      },
+      "feedback": {
+        "en": "The engine pushes the train forward. Inside, the only push along the floor is the push of the floor on her feet, and it points forward."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The speed of the train pushes against her as it starts."
+      },
+      "feedback": {
+        "en": "Speed is not a force. A force is needed to change her velocity, and the only one acting on her along the floor, at her feet, points forward."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "This is inertia. Before the train starts, Meera is at rest. The floor moves her feet forward with the train, but the rest of her body tends to stay at rest, so she falls backward."
+  },
+  "hints": [
+    {
+      "en": "Before the train starts, is her body moving?"
+    }
+  ],
+  "tags": [
+    "inertia",
+    "first-law-of-motion"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

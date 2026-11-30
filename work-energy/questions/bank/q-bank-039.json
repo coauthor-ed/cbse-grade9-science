@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-039",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "conservation-mechanical-energy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A tennis ball of mass $0.05\\ \\mathrm{kg}$ is dropped from rest from a balcony $12\\ \\mathrm{m}$ above the ground. Take $g = 10\\ \\mathrm{m/s^2}$ and ignore air resistance. At what height above the ground, in metres, is its kinetic energy equal to its potential energy?"
+  },
+  "expectedValue": 6,
+  "tolerance": 0.1,
+  "unit": "m",
+  "explanation": {
+    "en": "The total mechanical energy of the ball is conserved and equals its initial potential energy at release: $E = mgh_0$, where $h_0 = 12\\ \\mathrm{m}$. At any height $h$, $E = K + U$. When kinetic energy equals potential energy ($K = U$), total energy becomes $E = U + U = 2U = 2mgh$. Equating this to the initial energy gives $2mgh = mgh_0$, so $h = \\frac{h_0}{2} = \\frac{12\\ \\mathrm{m}}{2} = 6\\ \\mathrm{m}$."
+  },
+  "hints": [
+    {
+      "en": "Write total mechanical energy in terms of potential energy when $K = U$."
+    },
+    {
+      "en": "Notice that the condition $K = U$ occurs exactly halfway down the total vertical drop."
+    }
+  ],
+  "tags": [
+    "conservation-mechanical-energy",
+    "equipartition-height",
+    "free-fall",
+    "potential-energy"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 3,
+      "feedback": {
+        "en": "This is the potential energy at that point, $mgh = 3\\ \\mathrm{J}$. The question asks for the height."
+      }
+    }
+  ]
+}

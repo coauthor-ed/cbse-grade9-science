@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-009",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "sound-propagation-and-media",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Meena presses her ear to the glass side of a big fish tank. Her brother taps two stones together under the water inside the tank. Meena hears the tap clearly. What carried the sound to her ear?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Only the air in the room, because sound cannot travel through water."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sound does travel through liquids. The tap was made under the water, so the water carried it first."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The water in the tank, and then the glass."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only the glass, because water stops sound."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Water does not stop sound. The stones were in the water, so the sound had to cross the water to reach the glass."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Nothing carried it; a sound under water reaches the ear by itself."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sound always needs a medium to travel. Here the media were the water and the glass."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Sound needs a medium to travel, and it can travel through liquids and solids. The stones were tapped under the water, so the water carried the sound first. Meena's ear was on the glass, so the solid glass carried it the last part of the way."
+  },
+  "hints": [
+    {
+      "en": "Where was the tap made, and where was Meena's ear?"
+    },
+    {
+      "en": "Sound can travel through solids, liquids and gases."
+    }
+  ],
+  "tags": [
+    "medium",
+    "liquids",
+    "solids"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: replaced (key relied on particles vibrating about their places, first taught in L03; absurd distractors) with an L02 medium item in a new setting"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

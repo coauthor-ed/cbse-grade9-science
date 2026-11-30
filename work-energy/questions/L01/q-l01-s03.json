@@ -19,21 +19,36 @@
       "text": {
         "en": "The goalkeeper does positive work on the ball, and the ball does positive work on the goalkeeper's hands."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "work-always-positive",
+      "whatIf": {
+        "text": {
+          "en": "Suppose her force did positive work on the ball. Then her push and the ball's motion would point the same way, and she would be pushing the ball on towards the net. But her push points back while the ball moves forward."
+        }
+      },
+      "feedback": {
+        "en": "The ball's work on her hands is positive, but her work on the ball is not. Work is negative when the force points against the motion."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Both do zero work, because the contact between hand and ball lasts only a fraction of a second."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "A short contact still has a displacement: the ball moves forward and her hands move back while they touch. So each force does some work."
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "Both do zero work, because Newton's third law says the two equal forces cancel each other out."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "The two forces act on different objects, so they do not cancel. Find each force's work from the displacement of the object it pushes."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -54,5 +69,32 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-10-03T04:16:02.954Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Equal and opposite forces cancel, so neither force does any work."
+      },
+      "feedback": {
+        "en": "The two forces act on different objects, the ball and her hands, so they do not cancel. Each one does work on the object it pushes."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A force that acts on a moving object always does positive work."
+      },
+      "feedback": {
+        "en": "Work is negative when the force points against the motion. Her push points back while the ball moves forward."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Her push is against the ball's motion; the ball's push is along her hands' motion."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

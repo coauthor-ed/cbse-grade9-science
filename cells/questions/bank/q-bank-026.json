@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-026",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "membrane-and-cell-wall",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 90,
+  "shuffle": true,
+  "statements": [
+    {
+      "id": "cellulose",
+      "text": {
+        "en": "A plant cell wall is made mainly of cellulose."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "water-passes",
+      "text": {
+        "en": "Water and some dissolved minerals can pass through a cell wall."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "only-plants",
+      "text": {
+        "en": "Fungi and bacteria have no cell wall, but plant cells do."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Fungi and bacteria also have a cell wall. Animal cells have none."
+      }
+    },
+    {
+      "id": "outside",
+      "text": {
+        "en": "In a plant cell, the wall lies outside the cell membrane."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "The wall lies outside the membrane. It is permeable, so water and some minerals pass through. A plant wall is made mainly of cellulose. Plants, fungi and bacteria all have a wall."
+  },
+  "hints": [
+    {
+      "en": "Which living things have a wall? Think of more than plants."
+    }
+  ],
+  "tags": [
+    "cell-wall",
+    "cellulose"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:26.086Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

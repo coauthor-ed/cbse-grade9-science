@@ -41,12 +41,13 @@
     {
       "id": "c",
       "text": {
-        "en": "A wall made of cellulose would stop all the water from entering them."
+        "en": "A wall would decide which substances get into the cell, and animal cells need the membrane to decide that."
       },
       "isCorrect": false,
       "feedback": {
-        "en": "A cell wall is permeable, so it would not stop water."
-      }
+        "en": "A cell wall is permeable. It does not decide what enters; in plant cells too, the membrane does that."
+      },
+      "misconception": "wall-controls-entry"
     },
     {
       "id": "d",
@@ -64,5 +65,32 @@
     {
       "en": "What can a cheek cell do that an onion cell cannot?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A wall would keep water out of the cell, and animal tissues need water."
+      },
+      "feedback": {
+        "en": "A cell wall is permeable. Water passes through it."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Without a rigid wall, a cell can bend and change shape as the tissue moves."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Animal cells are too small for a wall to fit around them."
+      },
+      "feedback": {
+        "en": "Bacteria are much smaller than animal cells, and they have walls."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

@@ -1,0 +1,93 @@
+{
+  "id": "q-bank-056",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "ultrasound-infrasound-and-sonar",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each case: does it work by sending out sound and sensing the echo, or not?"
+  },
+  "categories": [
+    {
+      "id": "echo",
+      "label": {
+        "en": "Sends out sound and senses the echo"
+      }
+    },
+    {
+      "id": "no-echo",
+      "label": {
+        "en": "Does not use an echo"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-sonar",
+      "text": {
+        "en": "A ship finding how deep the sea is"
+      },
+      "correctCategoryId": "echo"
+    },
+    {
+      "id": "chip-bat",
+      "text": {
+        "en": "A bat finding a moth in the dark"
+      },
+      "correctCategoryId": "echo"
+    },
+    {
+      "id": "chip-parking",
+      "text": {
+        "en": "A car's parking sensor warning of a wall behind"
+      },
+      "correctCategoryId": "echo"
+    },
+    {
+      "id": "chip-dolphin",
+      "text": {
+        "en": "A dolphin finding fish in muddy water"
+      },
+      "correctCategoryId": "echo"
+    },
+    {
+      "id": "chip-kidney",
+      "text": {
+        "en": "Ultrasound breaking a kidney stone"
+      },
+      "correctCategoryId": "no-echo"
+    },
+    {
+      "id": "chip-drone",
+      "text": {
+        "en": "Ground sensors picking up the hum of a drone's motors"
+      },
+      "correctCategoryId": "no-echo"
+    }
+  ],
+  "explanation": {
+    "en": "Sonar, bats, dolphins and parking sensors all send out sound, usually ultrasound, and sense the echo. The time the echo takes tells them how far away something is. This is echolocation in bats and dolphins. Breaking a kidney stone uses the energy of the ultrasound itself, not its echo. Drone sensors only listen to a sound the drone already makes; they send nothing out."
+  },
+  "hints": [
+    {
+      "en": "Does the device or animal send out a sound of its own?"
+    },
+    {
+      "en": "Finding where or how far something is usually needs an echo."
+    }
+  ],
+  "tags": [
+    "echolocation",
+    "sonar",
+    "ultrasound-uses"
+  ],
+  "estimatedTimeSec": 80,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: replaced; 5 of 6 chips and the infrasonic/ultrasonic categories repeated L07 q-l07-s04; now sorts by whether an echo is used"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

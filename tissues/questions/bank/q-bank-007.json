@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-007",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "division-of-labour-and-tissue",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A school kitchen must chop, cook and serve for 200 children. Which plan is division of labour?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Some cook, some chop, some serve"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Every cook does all three jobs"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Here every cook does everything, so nobody gets good at one job. This is the plan where every cell does everything."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Twice as many cooks, same plan"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "More cooks with the same plan only give more of the same work. The jobs are still not shared out."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "One cook does the whole meal"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "One cook doing every job is like an amoeba. Nothing is shared out."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Division of labour means sharing out the jobs among different groups. When each group does one kind of job, its people get good at it and every job has someone doing it."
+  },
+  "hints": [
+    {
+      "en": "Look for the plan where different groups do different jobs."
+    }
+  ],
+  "tags": [
+    "division of labour"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:18.770Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

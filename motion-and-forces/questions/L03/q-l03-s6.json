@@ -59,9 +59,40 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Average velocity is zero whenever the object turns back at least once."
+      },
+      "feedback": {
+        "en": "Turning back is not enough. If Sarang swims three lengths of the 25 m pool he turns back twice, but he ends at the far wall, 25 m from the start. His displacement is 25 m, so his average velocity is not zero."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Average velocity uses the displacement, which is zero when the object ends where it began; the distance travelled is still not zero."
+      },
+      "feedback": {
+        "en": "Right. Zero displacement gives zero average velocity, while the distance travelled, and so the average speed, stays above zero."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Average velocity is zero when the speed does not change."
+      },
+      "feedback": {
+        "en": "A steady speed in one direction keeps adding to the displacement, so the average velocity is not zero. The average velocity depends on where the object ends, not on whether its speed changes."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

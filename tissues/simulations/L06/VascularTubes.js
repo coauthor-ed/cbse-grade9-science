@@ -146,23 +146,26 @@ function carrot(W, H, P) {
   let s = `<rect width="${W}" height="${n1(gy)}" style="fill:${mx('sea-shallow', 'elev-peak', 40)}"/><rect y="${n1(gy)}" width="${W}" height="${n1(H - gy)}" style="fill:${mx(soil, INK, 70)}"/><rect y="${n1(gy)}" width="${W}" height="${n1(H - gy)}" style="fill:${INK};opacity:.2;filter:url(#pa-grain)"/>`;
   s += `<path d="M0 ${n1(gy)}H${W}" style="fill:none;stroke:${mx(soil, 'elev-peak', 50)};stroke-width:4"/>`;
   for (let i = 0; i < 20; i++) s += `<ellipse cx="${n1(r() * W)}" cy="${n1(gy + 12 + r() * (H - gy - 16))}" rx="${n1(2 + r() * 4)}" ry="${n1(1.5 + r() * 2)}" style="fill:${mx(soil, 'elev-peak', 76)};opacity:.4"/>`;
-  // feathery leaves: stalks with pinnate leaflets
+  // feathery leaves: stalks with pinnate leaflets (one group, so focus can light them)
   const lf = mx('elev-low', 'chloro', 46), lfD = mx(lf, INK, 56);
+  let lv = '';
   for (let k = -3; k <= 3; k++) {
     const a = k * 0.32 - 1.5708, len = (P ? 110 : 130) * (1 - Math.abs(k) * 0.08), ex = cx + Math.cos(a) * len, ey = gy - 6 + Math.sin(a) * len;
-    s += `<path d="M${n1(cx)} ${n1(gy - 4)}Q${n1(cx + Math.cos(a) * len * 0.4)} ${n1(gy - len * 0.5)} ${n1(ex)} ${n1(ey)}" style="fill:none;stroke:${lfD};stroke-width:3;stroke-linecap:round"/>`;
+    lv += `<path d="M${n1(cx)} ${n1(gy - 4)}Q${n1(cx + Math.cos(a) * len * 0.4)} ${n1(gy - len * 0.5)} ${n1(ex)} ${n1(ey)}" style="fill:none;stroke:${lfD};stroke-width:3;stroke-linecap:round"/>`;
     for (let j = 2; j < 9; j++) {
       const u = j / 9, px = cx + (ex - cx) * u + Math.cos(a) * len * 0.05 * (1 - u), py = gy - 4 + (ey - gy + 4) * u - Math.sin(u * 3) * 6;
-      for (const sg of [-1, 1]) { const qa = a + sg * 0.9, l = 16 * (1 - u * 0.5); s += `<path d="M${n1(px)} ${n1(py)}q${n1(Math.cos(qa) * l * 0.6)} ${n1(Math.sin(qa) * l * 0.6 - 4)} ${n1(Math.cos(qa) * l)} ${n1(Math.sin(qa) * l)}q${n1(-Math.cos(qa) * l * 0.2)} 5 ${n1(-Math.cos(qa) * l)} ${n1(-Math.sin(qa) * l)}Z" style="fill:${lf};stroke:${lfD};stroke-width:1"/>`; }
+      for (const sg of [-1, 1]) { const qa = a + sg * 0.9, l = 16 * (1 - u * 0.5); lv += `<path d="M${n1(px)} ${n1(py)}q${n1(Math.cos(qa) * l * 0.6)} ${n1(Math.sin(qa) * l * 0.6 - 4)} ${n1(Math.cos(qa) * l)} ${n1(Math.sin(qa) * l)}q${n1(-Math.cos(qa) * l * 0.2)} 5 ${n1(-Math.cos(qa) * l)} ${n1(-Math.sin(qa) * l)}Z" style="fill:${lf};stroke:${lfD};stroke-width:1"/>`; }
     }
   }
+  s += `<g data-narr="leaves">${lv}</g>`;
   // the root: orange, tapering, with rings and fine side roots
   const rl = H - gy - 18, rw = P ? 34 : 40, or = mx('series-2', 'flame', 55), orD = mx(or, INK, 56), orL = mx(or, W_, 50);
   const rd = `M${n1(cx - rw)} ${n1(gy - 2)}C${n1(cx - rw)} ${n1(gy + rl * 0.4)} ${n1(cx - 6)} ${n1(gy + rl * 0.9)} ${n1(cx)} ${n1(gy + rl)}C${n1(cx + 6)} ${n1(gy + rl * 0.9)} ${n1(cx + rw)} ${n1(gy + rl * 0.4)} ${n1(cx + rw)} ${n1(gy - 2)}Z`;
   s += `<defs><linearGradient id="vt-car" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:${orL}"/><stop offset=".45" style="stop-color:${or}"/><stop offset="1" style="stop-color:${orD}"/></linearGradient></defs>`;
-  s += `<path d="${rd}" style="fill:url(#vt-car) ${or};stroke:${orD};stroke-width:2.4"/>`;
-  for (let i = 1; i < 9; i++) { const y = gy + rl * i / 10, hw = rw * (1 - Math.pow(i / 10, 1.6)) * 0.9; s += `<path d="M${n1(cx - hw)} ${n1(y)}q${n1(hw * 0.4)} 3 ${n1(hw * 0.8)} 1" style="fill:none;stroke:${orD};stroke-width:1.6;opacity:.6"/>`; if (i % 2) s += `<path d="M${n1(cx + (i % 4 === 1 ? hw : -hw))} ${n1(y)}l${n1(i % 4 === 1 ? 16 : -16)} 6" style="fill:none;stroke:${mx(or, 'elev-peak', 40)};stroke-width:1.4"/>`; }
-  s += `<path d="M${n1(cx - rw + 8)} ${n1(gy + 10)}C${n1(cx - rw + 8)} ${n1(gy + rl * 0.4)} ${n1(cx - 10)} ${n1(gy + rl * 0.7)} ${n1(cx - 5)} ${n1(gy + rl * 0.8)}" style="fill:none;stroke:${W_};stroke-width:3;opacity:.4"/>`;
+  let rg = `<path d="${rd}" style="fill:url(#vt-car) ${or};stroke:${orD};stroke-width:2.4"/>`;
+  for (let i = 1; i < 9; i++) { const y = gy + rl * i / 10, hw = rw * (1 - Math.pow(i / 10, 1.6)) * 0.9; rg += `<path d="M${n1(cx - hw)} ${n1(y)}q${n1(hw * 0.4)} 3 ${n1(hw * 0.8)} 1" style="fill:none;stroke:${orD};stroke-width:1.6;opacity:.6"/>`; if (i % 2) rg += `<path d="M${n1(cx + (i % 4 === 1 ? hw : -hw))} ${n1(y)}l${n1(i % 4 === 1 ? 16 : -16)} 6" style="fill:none;stroke:${mx(or, 'elev-peak', 40)};stroke-width:1.4"/>`; }
+  rg += `<path d="M${n1(cx - rw + 8)} ${n1(gy + 10)}C${n1(cx - rw + 8)} ${n1(gy + rl * 0.4)} ${n1(cx - 10)} ${n1(gy + rl * 0.7)} ${n1(cx - 5)} ${n1(gy + rl * 0.8)}" style="fill:none;stroke:${W_};stroke-width:3;opacity:.4"/>`;
+  s += `<g data-narr="root">${rg}</g>`;
   return { s, gy, cx, rl };
 }
 
@@ -189,6 +192,22 @@ export class VascularTubes extends SvgScene {
   stageHeight(st) { return st.portrait ? 360 : 350; }
   enter(step) { this.tl.set({ chips: step === 0 || step === 3 ? [] : step < 3 ? XCHIPS : PCHIPS, lit: null }); }
   destroy() { this.tl.destroy(); super.destroy(); }
+  // Per-view text for the xylem steps: step 0 never says which cells are living; steps 1 and 2 name only what they light.
+  // The phloem steps (3 to 7) keep the full label.
+  _aria() {
+    const step = this.stepIndex;
+    if (step >= 3) return this.constructor.ARIA_LABEL;
+    const base = 'Xylem drawn as a lengthwise block of long cells side by side, many kinds of cell together: narrow pointed fibres, long narrow tapering tracheids, wide vessels joined end to end with rings and spirals of thickening, and box-shaped xylem parenchyma cells.';
+    if (step === 0) return 'A plant stem, and beside it ' + base.charAt(0).toLowerCase() + base.slice(1) + ' Water and minerals move up through the vessels.';
+    if (step === 1) return base + ' The tracheids and the vessels, the tubes of xylem, are lit: tracheids long and narrow, vessels wide and joined end to end, each a thick wall round an empty space. Name chips light each kind of cell.';
+    return base + ' The xylem parenchyma cells are lit and marked living: each has cytoplasm and a nucleus. The fibres, tracheids and vessels are marked dead. Name chips light each kind of cell.';
+  }
+  repaint() {
+    super.repaint();
+    const t = this._aria();
+    this.root?.setAttribute('aria-label', t);
+    this.root?.querySelector('.sv-main')?.setAttribute('aria-label', t);
+  }
 
   paint(st) {
     const W = st.W, H = st.H, P = st.portrait, step = this.stepIndex, fs = P ? 15 : 16;
@@ -209,7 +228,7 @@ export class VascularTubes extends SvgScene {
     }
     s += `<rect width="${W}" height="${H}" style="fill:${mx('sea-shallow', W_, 16)}"/>` + depthField(W, H, { tone: 'green', seed: step < 3 ? 14 : 15 });
     const held = this.tl.any(), on = held ? this.tl.lit() : LIT[step] ?? [];
-    const g = (id) => (body) => `<g style="opacity:${on.includes(id) ? 1 : 0.32}">${body}</g>`;
+    const g = (id) => (body) => `<g data-narr="${id}" style="opacity:${on.includes(id) ? 1 : 0.32}">${body}</g>`;
     const C = (id, w, draw) => ({ id, w, draw, g: g(id) });
     const y0 = P ? 34 : 36, y1 = H - (P ? 40 : 46), mid = (a, b) => (a + b) / 2;
     const tag = (x, t, y = y1 + (P ? 22 : 26), o = {}) => label(x, y, t, { size: fs - 1, ...o });

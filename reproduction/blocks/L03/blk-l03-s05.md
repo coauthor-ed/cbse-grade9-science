@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## Each pair doubles the count
 
-Every new pair gives two choices, so the count doubles each time. Move the slider to add pairs.
+Every new pair gives two choices, so the count doubles each time. Move the <!-- CUE:focus.slider -->slider to add pairs.
 
 <!-- STEP -->
 ## Twenty-three pairs

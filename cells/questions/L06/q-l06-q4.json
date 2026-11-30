@@ -31,9 +31,12 @@
     {
       "id": "b",
       "text": {
-        "en": "In thread-like chromatin."
+        "en": "It is still inside the nucleus, spread out loosely as long, thin threads of chromatin."
       },
-      "isCorrect": true
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes, that is right."
+      }
     },
     {
       "id": "c",
@@ -42,7 +45,7 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "The DNA is present all the time. It is not made only for division."
+        "en": "Look back at the chromatin slide. Was the DNA ever missing from the nucleus?"
       }
     },
     {
@@ -64,5 +67,32 @@
     {
       "en": "Are chromatin and chromosomes different materials?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The DNA leaves the nucleus between divisions and comes back when the cell divides."
+      },
+      "feedback": {
+        "en": "The DNA stays inside the nucleus all the time. Only the way it is packed changes."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Chromatin and chromosomes are the same material, loose at one time and organised at another."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Rod-shaped chromosomes are always there, but between divisions they are too thin to see."
+      },
+      "feedback": {
+        "en": "The rods form only when a cell is about to divide. Between divisions the material is in loose threads."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

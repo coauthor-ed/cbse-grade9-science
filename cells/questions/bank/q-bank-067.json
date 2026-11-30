@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-067",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch2",
+  "topicId": "chapter-review-osmosis",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Bacteria land on mango slices packed in a lot of salt. What happens to water in the bacteria?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It moves into the cells"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Water moves towards the more concentrated solution. Here that is the salt outside, not the cell."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It moves out of the cells"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It stays the same"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The salt outside is far stronger than the inside of the cell, so water does move."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It is used up as food"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The cell does not use its water as food here. Water leaves by osmosis."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The salt solution outside has far more solute than the inside of the bacteria. Water moves out of the cells by osmosis. Cells that lose their water cannot grow, so the mango keeps for months."
+  },
+  "hints": [
+    {
+      "en": "Water moves towards the more concentrated solution."
+    }
+  ],
+  "tags": [
+    "osmosis",
+    "food-preservation"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:31.780Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

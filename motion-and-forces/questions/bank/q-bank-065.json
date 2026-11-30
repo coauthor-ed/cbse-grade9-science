@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-065",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "force-and-net-force",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Is each statement about balanced forces true or false?"
+  },
+  "statements": [
+    {
+      "id": "1",
+      "text": {
+        "en": "Balanced forces are equal in magnitude and opposite in direction."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "2",
+      "text": {
+        "en": "Two forces of 20 N acting in the same direction are balanced forces."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Balanced forces act in opposite directions. Two forces in the same direction add up to a net force of 40 N."
+      }
+    },
+    {
+      "id": "3",
+      "text": {
+        "en": "In a tug of war, the rope does not move when both teams pull with equal force."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "4",
+      "text": {
+        "en": "The motion of an object depends only on the net force on it."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    }
+  ],
+  "explanation": {
+    "en": "Balanced forces are equal and opposite, so the net force is zero. Forces in the same direction are added, so they are not balanced. The motion of an object depends only on the net force."
+  },
+  "hints": [
+    {
+      "en": "In which direction do balanced forces act?"
+    }
+  ],
+  "tags": [
+    "balanced-forces",
+    "net-force"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:13.625Z"
+  }
+}

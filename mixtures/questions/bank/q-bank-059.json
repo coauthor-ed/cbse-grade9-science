@@ -1,0 +1,21 @@
+{
+  "id": "q-bank-059",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "chromatography",
+  "bloomLevel": "evaluate",
+  "stem": { "en": "Orange food colour is run on a strip in water. The dry strip shows three spots. True or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "The colour holds at least three dyes." }, "isTrue": true },
+    { "id": "2", "text": { "en": "The colour holds exactly three dyes, no more." }, "isTrue": false },
+    { "id": "3", "text": { "en": "The water made two of the colours on the strip." }, "isTrue": false },
+    { "id": "4", "text": { "en": "Each spot holds only a tiny amount of dye." }, "isTrue": true }
+  ],
+  "explanation": { "en": "Three spots mean at least three dyes. Two dyes that travel at the same speed stay together as one spot, so there could be more. The colours came from the food colour, not the water, because water on clean paper shows no colour. The run starts from one small drop, so each spot is only a trace of dye." },
+  "hints": [
+    { "en": "Could two dyes end up in the same place on the strip?" }
+  ],
+  "tags": ["chromatography", "interpreting"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: new item for L05"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

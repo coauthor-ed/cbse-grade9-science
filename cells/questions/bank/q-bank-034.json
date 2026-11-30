@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-034",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "organelles-and-cell-types",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Which cell is about $4\\ \\mu\\text{m}$ wide and keeps its genetic material in a nucleoid?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Cell of an onion root"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "An onion root cell is eukaryotic. It has a nucleus with a membrane, and it is much wider than 4 micrometres."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Human red blood cell"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A mature red blood cell has lost its nucleus, but it is not prokaryotic. It has no nucleoid."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Human skin cell"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A skin cell is eukaryotic. It has a well-defined nucleus and is larger than 10 micrometres."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Cell of a soil bacterium"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. A bacterium is prokaryotic. Its nucleoid has no membrane, and a size of 1 to 10 micrometres is typical."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A nucleoid is found only in prokaryotic cells, and bacteria are prokaryotic. Prokaryotic cells are typically 1 to 10 micrometres across, so 4 micrometres fits. The other three cells are eukaryotic and are typically 10 to 100 micrometres across."
+  },
+  "hints": [
+    {
+      "en": "Which kind of cell has a nucleoid?"
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19T12:37:27.164Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

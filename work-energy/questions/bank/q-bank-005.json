@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-005",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "work-constant-force",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Arrange the following situations in order of the work done by the specified force, from least (most negative) to greatest (most positive)."
+  },
+  "items": [
+    {
+      "id": "item-brake",
+      "text": {
+        "en": "A braking force of $500\\ \\mathrm{N}$ opposing a trolley that moves forward by $2\\ \\mathrm{m}$."
+      }
+    },
+    {
+      "id": "item-gate",
+      "text": {
+        "en": "A worker pushing with $400\\ \\mathrm{N}$ against a locked iron gate that does not move."
+      }
+    },
+    {
+      "id": "item-crate",
+      "text": {
+        "en": "A crane lifting a $20\\ \\mathrm{kg}$ crate vertically through $2.5\\ \\mathrm{m}$ at constant speed (take $g = 10\\ \\mathrm{m/s^2}$)."
+      }
+    },
+    {
+      "id": "item-winch",
+      "text": {
+        "en": "A motorized winch pulling a cable with a forward tension of $300\\ \\mathrm{N}$ through $5\\ \\mathrm{m}$."
+      }
+    }
+  ],
+  "correctOrder": [
+    "item-brake",
+    "item-gate",
+    "item-crate",
+    "item-winch"
+  ],
+  "explanation": {
+    "en": "Evaluating the work in each case: the braking force opposes motion, giving $W = -500\\ \\mathrm{N} \\times 2\\ \\mathrm{m} = -1000\\ \\mathrm{J}$. Pushing the motionless gate produces zero displacement, giving $W = 400\\ \\mathrm{N} \\times 0\\ \\mathrm{m} = 0\\ \\mathrm{J}$. Lifting the $20\\ \\mathrm{kg}$ crate requires balancing gravity ($F = mg = 20 \\times 10 = 200\\ \\mathrm{N}$), so upward work is $200\\ \\mathrm{N} \\times 2.5\\ \\mathrm{m} = +500\\ \\mathrm{J}$. The winch exerts $300\\ \\mathrm{N}$ over $5\\ \\mathrm{m}$, doing $300\\ \\mathrm{N} \\times 5\\ \\mathrm{m} = +1500\\ \\mathrm{J}$. In increasing algebraic order: $-1000\\ \\mathrm{J} < 0\\ \\mathrm{J} < +500\\ \\mathrm{J} < +1500\\ \\mathrm{J}$."
+  },
+  "hints": [
+    {
+      "en": "Calculate the work done $W = Fs$ for each case, noting that opposing forces do negative work."
+    }
+  ],
+  "tags": [
+    "work-comparison",
+    "algebraic-sign",
+    "ordering"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-018",
+  "type": "semantic-descriptive@1",
+  "difficulty": "hard",
+  "topicId": "crystallization",
+  "bloomLevel": "analyse",
+  "prompt": { "en": "Rahul wants pure, large copper sulfate crystals. His hot saturated solution has some sand in it. He makes three mistakes. Explain what goes wrong because of each one:\n1. He lets the solution cool before he filters it.\n2. He cools it fast in ice-cold water.\n3. He rinses the crystals with hot water." },
+  "rubric": [
+    {
+      "id": "filter-late",
+      "label": { "en": "Says that if he cools before filtering, the crystals form in the beaker with the sand, so they are not pure (the sand is not removed first)" },
+      "level1": { "en": "What should the hot filter take out, before any crystals form?" },
+      "clue": { "en": "The hot filter keeps the sand on the paper. If crystals form first, they end up with the sand." },
+      "level2Template": { "en": "If he cools before filtering, the crystals form with the ___ still among them, so they are not pure." },
+      "accepted": ["sand", "the sand", "insoluble impurities", "impurities", "dirt"]
+    },
+    {
+      "id": "cool-fast",
+      "label": { "en": "Says that fast cooling in ice-cold water gives many small, poorly shaped crystals instead of large ones" },
+      "level1": { "en": "How does the speed of cooling change the crystals?" },
+      "clue": { "en": "Slow cooling gives large, well-shaped crystals. Fast cooling gives many small ones." },
+      "level2Template": { "en": "Cooling fast in ice-cold water gives many ___, poorly shaped crystals." },
+      "accepted": ["small", "tiny", "little", "smaller"]
+    },
+    {
+      "id": "rinse-hot",
+      "label": { "en": "Says that hot water dissolves more of the crystals than cold water, so some crystals are lost in the rinse" },
+      "level1": { "en": "Does hot water dissolve more or less copper sulfate than cold water?" },
+      "clue": { "en": "The rinse should wash off only the liquid on the surface, so it should dissolve as little as possible." },
+      "level2Template": { "en": "Hot water dissolves ___ of the crystals than cold water, so some are lost in the rinse." },
+      "accepted": ["more", "much more", "a lot more"]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "Mistake 1: Filtering late" }, "text": { "en": "If he cools before filtering, the crystals form with the ___ still among them, so they are not pure." }, "rubricId": "filter-late" },
+    { "eyebrow": { "en": "Mistake 2: Cooling fast" }, "text": { "en": "Cooling fast in ice-cold water gives many ___, poorly shaped crystals." }, "rubricId": "cool-fast" },
+    { "eyebrow": { "en": "Mistake 3: A hot rinse" }, "text": { "en": "Hot water dissolves ___ of the crystals than cold water, so some are lost in the rinse." }, "rubricId": "rinse-hot" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "mode": "full-answer",
+  "explanation": { "en": "The hot filter must come before cooling, so the sand stays on the paper while the copper sulfate is still dissolved. Cool it first, and the crystals form among the sand. Fast cooling in ice-cold water gives many small, poorly shaped crystals; slow cooling gives large ones. The rinse should use a little cold water, because hot water dissolves more of the crystals and some would be lost." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-018.json" } ] },
+  "hints": [
+    { "en": "Why must the filtering happen while the solution is hot?" },
+    { "en": "What did slow and fast cooling do to the crystals?" },
+    { "en": "Which water dissolves less copper sulfate?" }
+  ],
+  "tags": ["crystallization", "procedure"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten (old SD hid its question in stem, object rubric, off-source 'mother liquor')"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

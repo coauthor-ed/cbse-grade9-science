@@ -1,0 +1,69 @@
+{
+  "id": "q-entry-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A lamp is switched on inside a glass jar. A pump takes all the air out of the jar. A bell inside the jar is also ringing. What do you see and hear through the glass?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "You see the lamp light, but you do not hear the bell."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Light travels through empty space, but sound needs a medium such as air."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "You see nothing, because light needs air to travel."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sunlight crosses the empty space between the Sun and the Earth. Light does not need air."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "You see the lamp light and you also hear the bell, only softer."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sound is a mechanical wave and needs a medium. With no air in the jar, the sound does not travel through it."
+      },
+      "misconception": "sound-needs-no-medium"
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "You hear the bell but you see no light."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Both parts are the wrong way round. Light crosses empty space, and sound does not."
+      },
+      "misconception": "sound-needs-no-medium"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Light is an electromagnetic wave and travels through a vacuum. Sound is a mechanical wave and needs a medium to travel."
+  },
+  "tags": [
+    "entry",
+    "light",
+    "sound",
+    "vacuum"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

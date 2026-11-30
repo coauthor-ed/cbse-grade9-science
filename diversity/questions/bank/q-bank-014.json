@@ -1,0 +1,27 @@
+{
+  "id": "q-bank-014",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "two-to-five-kingdoms",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A scientist uses the five kingdom tree to place a new organism. Put the questions in the order the tree asks them."
+  },
+  "items": [
+    { "id": "q-cell-type", "text": { "en": "Does the cell have a nucleus with a membrane around it?" } },
+    { "id": "q-level", "text": { "en": "Is the body one cell or many cells?" } },
+    { "id": "q-wall", "text": { "en": "Do the cells have a cell wall?" } },
+    { "id": "q-food", "text": { "en": "Does it make its own food, or absorb food from others?" } }
+  ],
+  "correctOrder": ["q-cell-type", "q-level", "q-wall", "q-food"],
+  "explanation": {
+    "en": "The tree asks about cell type first, and prokaryotes go to Monera. Next comes level of organisation, and one-celled eukaryotes go to Protista. For many-celled organisms, cell structure comes next: no wall means Animalia. Last, mode of nutrition splits the walled ones into Fungi and Plantae."
+  },
+  "hints": [
+    { "en": "Start with the question that separates Monera from all other kingdoms." },
+    { "en": "Ask which feature separates the largest groups before the smaller ones." }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": ["five-kingdom", "criteria"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

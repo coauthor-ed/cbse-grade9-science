@@ -70,5 +70,32 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-08-01T05:19:11.719Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Ribosomes are too pale to show up, and a stain would make them visible."
+      },
+      "feedback": {
+        "en": "Stains add colour, but ribosomes are smaller than about 200 nm, the limit of a light microscope."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A light microscope cannot show detail finer than about 200 nm, and ribosomes are smaller than that."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The lenses were still not strong enough. Even stronger lenses would show the ribosomes."
+      },
+      "feedback": {
+        "en": "More magnification only makes the blur bigger. The limit of about 200 nm stays."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

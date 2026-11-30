@@ -1,0 +1,68 @@
+{
+  "id": "q-bank-053",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "ocean-currents-gulf-stream",
+  "chapterId": "iesc1-ch13",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "These statements describe how heat and salt move ocean water. Mark each statement true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Cold, dense water travels over the surface from the equator towards the poles."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Warm water travels over the surface towards the poles. Colder, denser water flows back towards the equator at deeper levels."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Water with higher salinity stays near the surface."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Water with higher salinity is denser, so it sinks. Water with lower salinity stays near the surface."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Warm equatorial water travels over the surface towards the poles."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Saltier water is denser than less salty water."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Warm water moves over the surface from the equator towards the poles, and colder, denser water returns at deeper levels. Higher salinity makes water denser, so it sinks, while water with lower salinity stays near the surface."
+  },
+  "hints": [
+    {
+      "en": "Denser water sinks and less dense water stays near the surface."
+    }
+  ],
+  "tags": [
+    "ocean-currents",
+    "salinity",
+    "density"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

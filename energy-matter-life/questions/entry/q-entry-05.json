@@ -1,0 +1,69 @@
+{
+  "id": "q-entry-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A potted plant is kept in a dark cupboard all night. Which statement about gases is right?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The plant takes in oxygen and gives out carbon dioxide, because its cells respire."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Plants use oxygen for respiration and release carbon dioxide, as animals do."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The plant takes in carbon dioxide and gives out oxygen, as it does by day."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "In the dark the plant cannot make food from sunlight, but its cells still respire, and respiration uses oxygen."
+      },
+      "misconception": "plants-do-not-respire"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The plant takes in and gives out no gas, because it is resting."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A living plant respires all the time, so it takes in oxygen and gives out carbon dioxide."
+      },
+      "misconception": "plants-do-not-respire"
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The plant takes in nitrogen from the air, because there is no light."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Plants cannot use nitrogen gas straight from the air, and the night does not change that."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Plants and animals both use oxygen for respiration and release carbon dioxide. Photosynthesis needs sunlight and restores the oxygen."
+  },
+  "tags": [
+    "entry",
+    "respiration",
+    "oxygen",
+    "plants"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

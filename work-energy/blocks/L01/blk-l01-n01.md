@@ -17,4 +17,4 @@ Lift one bag to 3 m. The force is the same, but the displacement is three times 
 
 $$W = F \times s$$
 
-Here $W$ is the work, $F$ is the force and $s$ is the displacement. The rule is the same for a sideways push as for a lift.
+Here $W$ is the work, $F$ is the force and $s$ is the displacement. The rule is the same for a <!-- CUE:focus.sideways-push+lift -->sideways push as for a lift.

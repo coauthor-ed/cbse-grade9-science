@@ -1,0 +1,41 @@
+{
+  "id": "q-bank-020",
+  "type": "numeric-value@1",
+  "chapterId": "iesc1-ch13",
+  "topicId": "albedo-surface-heating",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Snow with an albedo of 0.85 receives 600 W of sunlight on each $\\text{m}^2$. How much power does each $\\text{m}^2$ reflect, in W?"
+  },
+  "expectedValue": 510,
+  "tolerance": 0.5,
+  "unit": "W",
+  "wrongValues": [
+    {
+      "value": 90,
+      "feedback": {
+        "en": "That is the power absorbed, $600 \\times 0.15$. The question asks for the reflected share."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Albedo is the fraction reflected, so the reflected power is $0.85 \\times 600 = 510$ W on each $\\text{m}^2$. The other $600 - 510 = 90$ W is absorbed."
+  },
+  "hints": [
+    {
+      "en": "Multiply the albedo by the power that falls on each $\\text{m}^2$."
+    }
+  ],
+  "tags": [
+    "albedo",
+    "reflected-power"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

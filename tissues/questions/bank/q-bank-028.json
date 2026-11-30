@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-028",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "meristems-and-growth",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A teak trunk is 28 cm across at 25 years and 40 cm across at 40 years. By how many cm did it grow wider?"
+  },
+  "expectedValue": 12,
+  "tolerance": 0,
+  "unit": "cm",
+  "wrongValues": [
+    {
+      "value": 15,
+      "tol": 0,
+      "feedback": {
+        "en": "15 is the number of years, not the growth in width."
+      }
+    },
+    {
+      "value": 68,
+      "tol": 0,
+      "feedback": {
+        "en": "68 adds the two widths. Subtract the first width from the second."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The trunk grew wider by the later width minus the earlier width. 40 - 28 = 12 cm."
+  },
+  "hints": [
+    {
+      "en": "Growth is how much wider it became. Take away the first width from the second."
+    }
+  ],
+  "tags": [
+    "girth",
+    "annual-rings"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:21.330Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-022",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch8",
+  "topicId": "electron-discovery",
+  "bloomLevel": "evaluate",
+  "prompt": { "en": "Dalton said that atoms cannot be divided. Explain how the discovery of the electron showed that this idea was wrong." },
+  "rubric": [
+    {
+      "id": "lighter",
+      "label": { "en": "Says cathode rays are streams of negatively charged particles, electrons, with a much smaller mass than any atom" },
+      "level1": { "en": "What did Thomson find the cathode rays to be?" },
+      "clue": { "en": "The rays are particles with negative charge and a mass far smaller than any atom." },
+      "level2Template": { "en": "Cathode rays are streams of electrons, which have a much ___ mass than any atom." },
+      "accepted": ["smaller", "lower", "tinier"]
+    },
+    {
+      "id": "every-atom",
+      "label": { "en": "Says the same electrons came from every cathode metal and every gas, so electrons are a part of every atom" },
+      "level1": { "en": "What happened when the cathode metal or the gas was changed?" },
+      "clue": { "en": "The rays stayed the same whatever the metal or gas, so they come from inside all atoms." },
+      "level2Template": { "en": "The same electrons came from every metal and gas, so electrons are a part of ___ atom." },
+      "accepted": ["every", "each"]
+    },
+    {
+      "id": "divisible",
+      "label": { "en": "Concludes that atoms have smaller parts, so atoms are not indivisible and Dalton's postulate fails" },
+      "level1": { "en": "If a smaller part comes out of an atom, what does that say about the atom?" },
+      "clue": { "en": "Something smaller was inside the atom, so the atom can be divided." },
+      "level2Template": { "en": "So atoms have smaller parts, and they are not ___ as Dalton said." },
+      "accepted": ["indivisible", "the smallest particles"]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "A particle lighter than an atom" }, "text": { "en": "Cathode rays are streams of electrons, which have a much ___ mass than any atom." }, "rubricId": "lighter" },
+    { "eyebrow": { "en": "Found in every atom" }, "text": { "en": "The same electrons came from every metal and gas, so electrons are a part of ___ atom." }, "rubricId": "every-atom" },
+    { "eyebrow": { "en": "Dalton's idea fails" }, "text": { "en": "So atoms have smaller parts, and they are not ___ as Dalton said." }, "rubricId": "divisible" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "mode": "full-answer",
+  "explanation": { "en": "Thomson found that cathode rays are streams of negatively charged particles, electrons. They have a much smaller mass than any atom. The same electrons came from every cathode metal and every gas. So electrons are a part of every atom. Something smaller than an atom is inside it, so atoms are not indivisible." },
+  "hints": [
+    { "en": "What did Thomson find the rays to be made of?" },
+    { "en": "What happened when the metal or the gas was changed?" },
+    { "en": "What does a smaller part inside an atom say about Dalton's idea?" }
+  ],
+  "tags": ["electron", "dalton", "models"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

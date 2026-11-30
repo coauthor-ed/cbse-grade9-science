@@ -44,7 +44,16 @@
       "blockRef": "blocks/L14/blk-l14-n04.json"
     },
     {
-      "blockRef": "questions/L15/q-l15-s11.json"
+      "blockRef": "questions/L15/q-l15-s11.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "pair-forces-cancel": "detours/L14-d-who-pulls-harder.json",
+          "default": null
+        },
+        "rejoin": "retry",
+        "unless": "retired"
+      }
     },
     {
       "blockRef": "questions/L14/q-l14-n01.json"
@@ -53,14 +62,18 @@
       "blockRef": "questions/L14/q-l14-n02.json"
     },
     {
+      "blockRef": "questions/L14/q-l14-a01.json"
+    },
+    {
       "blockRef": "blocks/L15/blk-l15-game.json"
     }
   ],
   "flow": {},
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null

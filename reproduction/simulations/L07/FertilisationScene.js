@@ -106,6 +106,25 @@ export class FertilisationScene extends SimScene {
     this._jump = 0;
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. The equation (stages 0-1) is
+  // drawn under CAM_EQ, an identity camera (z 1, centred on 340,260), so world == screen there: the
+  // egg (with its corona and count), the sperm (head + tail + count) and the zygote (with its count).
+  narrParts() {
+    if (this.stage > 1) return { 'egg': null, 'sperm': null, 'zygote': null };
+    const cap = 42;                                  // corona radiata reaches ~ r + 42 from the egg centre
+    const numBot = NUM_Y + 17;                        // the count numbers (size 34) bottom
+    const box = (x0, y0, x1, y1) => {
+      const X0 = Math.max(0, Math.floor(x0) - 12), Y0 = Math.max(0, Math.floor(y0) - 12);
+      return [X0, Y0, Math.ceil(x1) + 12 - X0, Math.ceil(y1) + 12 - Y0];
+    };
+    const sp = SPERM_HOME, headL = sp.x - 18 * SK, tailR = sp.x + 17 * SK + 118;
+    return {
+      'egg': box(EGG.x - EGG.r - cap, ROW_Y - EGG.r - cap, EGG.x + EGG.r + cap, numBot),
+      'sperm': box(headL, ROW_Y - 16, tailR, numBot),
+      'zygote': box(ZYG.x - ZYG.r - 10, ROW_Y - ZYG.r - 10, ZYG.x + ZYG.r + 10, numBot),
+    };
+  }
+
   get _t() { return reducedMotion() ? 99 : this.age + this._jump; }
 
   /** A design size that reaches at least 12 px on screen: on a phone the stage is drawn at under half size. */

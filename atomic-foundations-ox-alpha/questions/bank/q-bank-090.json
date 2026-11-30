@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-090",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "laws-explained",
+  "bloomLevel": "understand",
+  "stem": { "en": "Sort each observation. Does it fit a mixture or a compound?" },
+  "categories": [
+    { "id": "mixture", "label": { "en": "Fits a mixture" } },
+    { "id": "compound", "label": { "en": "Fits a compound" } }
+  ],
+  "chips": [
+    { "id": "chip-any-ratio", "text": { "en": "Its parts can be put together in any ratio" }, "correctCategoryId": "mixture" },
+    { "id": "chip-sherbet", "text": { "en": "Sherbet can have a little sugar or a lot" }, "correctCategoryId": "mixture" },
+    { "id": "chip-salt-water", "text": { "en": "One glass of salt water is saltier than another" }, "correctCategoryId": "mixture" },
+    { "id": "chip-same-ratio", "text": { "en": "Every sample has the same ratio by mass" }, "correctCategoryId": "compound" },
+    { "id": "chip-peroxide", "text": { "en": "Hydrogen peroxide is 1:16 in every bottle" }, "correctCategoryId": "compound" },
+    { "id": "chip-atoms", "text": { "en": "Each of its molecules has the same atoms" }, "correctCategoryId": "compound" }
+  ],
+  "explanation": { "en": "A mixture can have any amount of each part. So sherbet can be more or less sweet, and salt water more or less salty. A compound has a fixed number of each kind of atom in every molecule. So every sample has the same ratio by mass, like hydrogen peroxide at 1:16." },
+  "hints": [
+    { "en": "Can the amounts change from sample to sample? Then it is a mixture." }
+  ],
+  "tags": ["constant-proportions", "mixture", "compound"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

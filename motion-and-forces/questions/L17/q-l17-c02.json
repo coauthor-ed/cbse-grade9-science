@@ -1,0 +1,98 @@
+{
+  "id": "q-l17-c02",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "board": "CBSE",
+  "type": "mcq-single@2",
+  "topicId": "TODO-science-pulley-problems-g9",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "An 8 kg block on a smooth, level table is tied by a light string over a smooth pulley at the edge of the table to a 2 kg block that hangs below. They are let go from rest. Take $g = 9.8$ N/kg. What is the acceleration of the blocks, in m/s²?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$2.45\\,\\text{m/s}^2$"
+      },
+      "isCorrect": false,
+      "misconception": "system-acceleration-uses-one-mass",
+      "feedback": {
+        "en": "This divides the hanging weight, $2 \\times 9.8 = 19.6$ N, by the table block alone: $19.6 \\div 8 = 2.45$. But the same 19.6 N also has to speed up the 2 kg block, since both move together on one string: $a = 19.6 \\div (8 + 2) = 1.96\\,\\text{m/s}^2$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$1.96\\,\\text{m/s}^2$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The blocks speed up at $1.96\\,\\text{m/s}^2$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$9.8\\,\\text{m/s}^2$"
+      },
+      "isCorrect": false,
+      "misconception": "hanging-mass-falls-freely",
+      "feedback": {
+        "en": "$9.8\\,\\text{m/s}^2$ is the acceleration of a body falling freely. The 2 kg block is tied to the 8 kg block, so its 19.6 N weight has to speed up $8 + 2 = 10$ kg: $a = 19.6 \\div 10 = 1.96\\,\\text{m/s}^2$."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The hanging block's weight pulls the table block, so that weight is divided by the table block's mass."
+      },
+      "feedback": {
+        "en": "The string pulls the table block, but the same weight also has to speed up the hanging block. Divide by both masses, $8 + 2 = 10$ kg."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The hanging block is let go, so it drops like a falling body."
+      },
+      "feedback": {
+        "en": "It is tied to the table block, so it can only go down as fast as that block moves along the table."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The hanging block's weight has to speed up both blocks, which move together on one string."
+      },
+      "feedback": {
+        "en": "Right. $a = \\dfrac{2 \\times 9.8}{8 + 2} = \\dfrac{19.6}{10} = 1.96\\,\\text{m/s}^2$."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "The only unbalanced force on the two blocks together is the hanging weight, $2 \\times 9.8 = 19.6$ N. It speeds up $8 + 2 = 10$ kg, so $a = \\dfrac{19.6}{10} = 1.96\\,\\text{m/s}^2$. Dividing by 8 kg alone gives 2.45; taking the block as falling freely gives 9.8."
+  },
+  "hints": [
+    {
+      "en": "Which masses does the hanging weight have to speed up?"
+    }
+  ],
+  "tags": [
+    "pulley-problems"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

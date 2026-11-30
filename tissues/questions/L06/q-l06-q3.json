@@ -37,6 +37,12 @@
       "isCorrect": false,
       "feedback": {
         "en": "Roots can push water up a little, but this cannot lift water to the top of a tall tree."
+      },
+      "misconception": "tis-roots-push-water-to-top",
+      "whatIf": {
+        "text": {
+          "en": "Suppose the roots alone pushed the water up. Then closing every stoma would change nothing at the top. Check what happened to the water column in the scene when the stomata were closed."
+        }
       }
     },
     {
@@ -70,5 +76,33 @@
     "importBatchId": "sprint-duolingo-kurzgesagt",
     "convertedFrom": "semantic-descriptive@1",
     "reviewedAt": "2026-08-31T00:00:00.000Z"
-  }
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Evaporation from the leaves has no part in moving water up a plant."
+      },
+      "feedback": {
+        "en": "Water leaving the leaves is what starts the movement. When the stomata were closed in the scene, the column stopped."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The roots do all the work of pushing water up, so the leaves cannot be the cause."
+      },
+      "feedback": {
+        "en": "Roots can push water up only a little way. When the stomata were closed in the scene, the whole column stopped moving."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Water leaves from the top of the column, so each loss tugs on the water behind it."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

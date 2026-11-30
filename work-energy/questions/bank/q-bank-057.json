@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-057",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "levers-and-classes",
+  "bloomLevel": "understand",
+  "assertion": {
+    "en": "A Class III lever always has a mechanical advantage of less than $1$."
+  },
+  "reason": {
+    "en": "In a Class III lever, the effort is between the fulcrum and the load. So the effort arm is always shorter than the load arm."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "The Reason correctly explains the Assertion: because mechanical advantage is $\\text{MA} = \\frac{\\text{effort arm}}{\\text{load arm}}$, having the effort closer to the fulcrum than the load means the ratio is always strictly less than $1$."
+    },
+    "c": {
+      "en": "The Reason is true: the effort is situated between the fulcrum and the load, ensuring that the effort arm is shorter than the load arm."
+    },
+    "d": {
+      "en": "The Assertion is true: Class III levers never multiply force; their mechanical advantage is always less than $1$."
+    }
+  },
+  "explanation": {
+    "en": "In a Class III lever, the effort is located between the fulcrum and the load. Consequently, the distance from the fulcrum to the effort (effort arm $d_e$) is always less than the distance from the fulcrum to the load (load arm $d_L$). Because ideal mechanical advantage is given by $\\text{MA} = \\frac{d_e}{d_L}$, this ratio is always less than $1$. Class III levers sacrifice force to gain speed and distance. Both Assertion and Reason are true, and Reason is the correct explanation of Assertion."
+  },
+  "hints": [
+    {
+      "en": "Consider the formula for the mechanical advantage of a lever: $\\text{MA} = \\frac{\\text{effort arm}}{\\text{load arm}}$."
+    },
+    {
+      "en": "Check whether the effort arm or the load arm is longer when the effort is positioned in the middle."
+    }
+  ],
+  "tags": [
+    "levers",
+    "class-3-lever",
+    "mechanical-advantage",
+    "assertion-reason"
+  ],
+  "estimatedTimeSec": 85,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

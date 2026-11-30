@@ -1,0 +1,48 @@
+{
+  "id": "q-bank-083",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "simple-machines-pulleys-inclines",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "At a village well, a set of pulleys is hidden in a wooden box. When a worker pulls $3\\ \\mathrm{m}$ of rope, the load rises $0.5\\ \\mathrm{m}$. He pulls with $150\\ \\mathrm{N}$. Ignore friction and the mass of the pulleys and rope. Take $g = 10\\ \\mathrm{m/s^2}$. What is the largest mass he can raise at a steady speed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "$90\\ \\mathrm{kg}$" },
+      "feedback": { "en": "Right. Work in equals work on the load: $150 \\times 3 = \\text{load} \\times 0.5$. The load is $900\\ \\mathrm{N}$, which is $90\\ \\mathrm{kg}$." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "$30\\ \\mathrm{kg}$" },
+      "feedback": { "en": "You took the mechanical advantage as $2$, as for one movable pulley. The rope moves $6$ times as far as the load, so here it is $6$." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "$15\\ \\mathrm{kg}$" },
+      "feedback": { "en": "That treats the box as a fixed pulley, effort equal to load. But the rope moves $6$ times as far as the load, so the load can be $6$ times the effort." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "$2.5\\ \\mathrm{kg}$" },
+      "feedback": { "en": "You divided the effort by $6$. A machine that moves the load less far than the effort gives a load larger than the effort, not smaller." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "We cannot see the pulleys, but energy is enough. With no friction, the work he puts in equals the work done on the load: effort times rope pulled = load times rise. So $150 \\times 3 = \\text{load} \\times 0.5$, and the load is $900\\ \\mathrm{N}$. That is $900 / 10 = 90\\ \\mathrm{kg}$. The mechanical advantage is $900 / 150 = 6$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-083.json" } ]
+  },
+  "hints": [
+    { "en": "You do not need to know how the pulleys are arranged. A machine does not reduce the total work." },
+    { "en": "Effort times rope pulled = load times height risen." },
+    { "en": "Change the load from newtons to kilograms with $g = 10\\ \\mathrm{m/s^2}$." }
+  ],
+  "tags": ["pulley", "mechanical-advantage", "work-in-work-out"],
+  "estimatedTimeSec": 150,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

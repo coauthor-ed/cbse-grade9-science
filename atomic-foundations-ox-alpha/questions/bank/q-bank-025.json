@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-025",
+  "type": "numeric-value@1",
+  "chapterId": "iesc1-ch8",
+  "difficulty": "easy",
+  "topicId": "gold-foil-nucleus",
+  "bloomLevel": "apply",
+  "stem": { "en": "An atom is about $10^{5}$ times wider than its nucleus. A model nucleus is 1 cm across. How wide is the model atom, in metres?" },
+  "expectedValue": 1000,
+  "tolerance": 0,
+  "unit": "m",
+  "wrongValues": [
+    { "value": 100000, "feedback": { "en": "That is the width in cm. Divide by 100 to get metres." } },
+    { "value": 100, "feedback": { "en": "Check the change from cm to m. There are 100 cm in 1 m, not 1000." } }
+  ],
+  "explanation": { "en": "The atom is $10^{5}$ times wider than the nucleus. So the model atom is $1 \\text{ cm} \\times 10^{5} = 100000$ cm. There are 100 cm in 1 m, so this is $100000 \\div 100 = 1000$ m. That is a whole kilometre for one atom, with a 1 cm nucleus at its centre." },
+  "hints": [
+    { "en": "Multiply 1 cm by one lakh first. Then change cm to m." }
+  ],
+  "tags": ["nucleus", "scale", "powers-of-ten"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

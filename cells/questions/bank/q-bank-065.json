@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-065",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch2",
+  "topicId": "cell-theory-and-lifespan",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A group of animal cells keeps dividing even after touching its neighbours. What can this group form?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A healthy tissue of new cells"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Healthy tissue stops dividing when cells touch. Cells that do not stop can form a tumour."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A group of cells from outside"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A tumour does not come from outside. It is made of the body's own cells."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "A thicker cell wall"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Animal cells have no cell wall. Dividing without a stop does not make one."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A tumour from the body's cells"
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "In many animal cells, division stops when cells touch their neighbours. If cells lose this control, they keep dividing and form a tumour. These are the body's own cells."
+  },
+  "hints": [
+    {
+      "en": "What normally makes animal cells stop dividing?"
+    }
+  ],
+  "tags": [
+    "contact-inhibition",
+    "tumour"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:31.489Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

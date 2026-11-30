@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-016",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "meiosis-and-variation",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Suppose human gametes were made by mitosis, not meiosis. Each sperm and each egg would then carry 46 chromosomes. How many chromosomes would the child's first cell have?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "46, as the cell throws away half after joining"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "When gametes join, the new cell keeps all the chromosomes from both. Nothing is thrown away."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "23, as the two gametes cannot fully join"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Two cells of 46 each cannot give fewer than 46 when they join."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "92, as each gamete brings 46"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. 46 + 46 = 92. The number would double in every generation, which is why gametes are made by meiosis."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "69, as only three copies of each are kept"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Joining two cells of 46 each gives 46 + 46 = 92, not 69."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "In sexual reproduction, two gametes join to start a new individual. If each gamete had the full 46 chromosomes, the first cell would have 46 + 46 = 92, and the number would double in every generation. Meiosis halves the number to 23 in each gamete, so the child has 46, like the parents."
+  },
+  "hints": [
+    {
+      "en": "Add the chromosomes that each gamete would bring."
+    }
+  ],
+  "tags": [
+    "meiosis",
+    "chromosome-number",
+    "sexual-reproduction",
+    "fertilisation"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: option ids a-d, key moved to c, stem split into short sentences, plain feedback"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

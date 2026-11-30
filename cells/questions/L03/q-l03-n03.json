@@ -20,6 +20,10 @@
       "isCorrect": false,
       "feedback": {
         "en": "Salt does not cross the cell membrane in this way, and the seeds were already full of water."
+      },
+      "misconception": "solute-crosses-membrane",
+      "probe": {
+        "en": "In the potato activity, did the piece in salt solution get heavier or lighter?"
       }
     },
     {
@@ -70,5 +74,32 @@
     "flags": [],
     "reviewedAt": "2026-11-02T09:14:33.000Z",
     "reviewedBy": "owner"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The salt solution has more solute than the seed cells, so water moves out of the seeds."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Salt enters the seeds and pushes the water out of them."
+      },
+      "feedback": {
+        "en": "Salt does not cross the membrane. Only the water moves."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Soaked seeds always lose water once they are taken out of plain water."
+      },
+      "feedback": {
+        "en": "In plain water the seeds would stay swollen. The strong salt solution outside is what matters."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

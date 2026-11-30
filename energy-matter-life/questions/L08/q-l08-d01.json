@@ -1,0 +1,73 @@
+{
+  "id": "q-l08-d01",
+  "type": "mcq-single@2",
+  "_comment": "wave 4 draft (ai-draft; the lead rewrites every line). Refute detour item for energy-cycles-like-nutrients (different surface: rotting leaves).",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Leaves fall in a forest and rot on the ground. Which statement is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Carbon goes round; the energy of sunlight flows through and leaves as heat."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The carbon of the leaves returns to the soil and air. The energy leaves as heat."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The energy goes round and round like carbon, so rotting leaves hand it back to new leaves."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Rotting returns matter to the soil. Energy leaves as heat, and new energy must arrive from the Sun."
+      },
+      "misconception": "energy-cycles-like-nutrients"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Neither goes round: rotting leaves destroy their carbon and their energy for ever."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Carbon is not destroyed. Decomposers return it to the soil and the air."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The carbon leaves the forest as heat, and the energy is returned to the soil."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "It is the other way round. Carbon is returned to the soil and air, and energy leaves as heat."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Matter goes round and round. Decomposers return the carbon of rotting leaves to the soil and the air, where plants can use it again. Energy flows through: it arrives from the Sun and leaves as heat."
+  },
+  "hints": [
+    {
+      "en": "Ask which of the two comes back to the leaf, and which must arrive again."
+    }
+  ],
+  "tags": [
+    "biogeochemical-cycles",
+    "energy-flow",
+    "detour"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

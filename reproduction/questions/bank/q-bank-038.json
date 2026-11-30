@@ -1,0 +1,84 @@
+{
+  "id": "q-bank-038",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "pollination-and-fertilisation",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "These are made-up results to think with. A farm in Rajasthan grows mustard in four plots of 100 plants each.\n\n- **Plot 1**: inside a fine net that keeps out all insects.\n- **Plot 2**: inside a fine net, with a beehive inside.\n- **Plot 3**: open field, visited by wild insects.\n- **Plot 4**: inside a net with a beehive, but the style of every flower is cut off.\n\nAverage seeds per pod: Plot 1, 4. Plot 2, 18. Plot 3, 14. Plot 4, 0.\n\nWhich conclusion fits these results best?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Some seeds form without insects, bees raise the count, and the style is needed."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Plot 1 still gave 4 seeds, the bees in Plot 2 raised it to 18, and with no style (Plot 4) no seed formed."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Seeds need insects, so the seeds in Plot 1 formed with no fertilisation."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Seeds form only after fertilisation. Plot 1 shows that some pollen reached the stigmas even with no insects."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The bees in Plot 2 harmed the flowers, so it gave fewer seeds than the open field."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Read the numbers again. Plot 2 gave 18 seeds per pod, more than the 14 in the open field."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Cutting off the style stopped the anthers from making pollen, so no seeds formed."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The style is part of the pistil, not the stamen. The anthers still made pollen."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Plot 1 had no insects but still gave 4 seeds per pod, so some pollen reached the stigmas without them. Plot 2, with bees, gave 18, more than the open field. Plot 4 had bees and pollen but no style. The pollen tube must grow down through the style to reach the ovules, so with no style, no fertilisation and no seeds."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-038-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-038-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-038-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Compare Plot 1 with Plot 2, then look at what is missing in Plot 4."
+    }
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: data labelled made-up; key no longer the longest option; option ids a-d; plot lines shortened; no viable/excised/bisexual words; three slides rewritten"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

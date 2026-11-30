@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-057",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "vertebrate-classes",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "A whale belongs to the fish group, because it lives in the sea."
+  },
+  "reason": {
+    "en": "A whale mother feeds her young on milk."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": { "en": "The Assertion is false. Living in the sea does not make an animal a fish." },
+    "b": { "en": "The Assertion is false. A whale is not a fish, so both cannot be true." },
+    "c": { "en": "It is the other way round. The Reason is true and the Assertion is false." }
+  },
+  "explanation": {
+    "en": "Where an animal lives does not decide its group. A whale mother has mammary glands and feeds her young on milk, and a whale breathes with lungs. So the whale is a mammal, not a fish. The Assertion is false and the Reason is true."
+  },
+  "hints": [
+    { "en": "Judge each statement on its own first. Does water decide the group?" }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": ["vertebrates", "mammals"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

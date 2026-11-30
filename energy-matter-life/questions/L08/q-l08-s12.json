@@ -1,0 +1,100 @@
+{
+  "id": "q-l08-s12",
+  "type": "mcq-single@2",
+  "_comment": "wave 4 draft (ai-draft; the lead rewrites every line). Place after q-l08-s06 / e01 (ocean carbon beat). CHAPTER CHECK: Pause and Ponder 4 gives no direction, but chapter 13.4 says 'warmer ocean water reduces the ocean's capacity to absorb CO2 as an effective carbon sink', so the tag warm-sea-takes-more-co2 is safe. Lesson L08 text does not teach that sentence: the option feedback carries it (lead: decide whether to add it to blk-l08-s06 step 3).",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Which is the best statement about the sea and the CO2 in the air?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The sea only gives out CO2 into the air. It does not take any in from the air."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The book says the air and the sea continuously exchange CO2. Ocean water absorbs CO2 from the air."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A warmer sea takes up more CO2 from the air, so a warm sea is a bigger store of carbon."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The book says warmer ocean water reduces the ocean's capacity to absorb CO2. A warm sea is a weaker store."
+      },
+      "misconception": "warm-sea-takes-more-co2"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The sea and the air keep exchanging CO2, and the sea stores carbon for a long time."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Ocean water absorbs CO2, and carbon sinks to the ocean floor in dead organisms and shells."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Carbon that sinks to the sea floor is back in the air within a few days."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Their carbon stays stored for a long period. The days-to-years loop is the fast cycle on land and in the air."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Ocean water absorbs CO2 from the air. Some marine organisms form shells, and when they die they sink, and their carbon is stored on the ocean floor for a long period."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Gases cannot dissolve in water, so the CO2 stays in the air."
+      },
+      "feedback": {
+        "en": "Ocean water absorbs atmospheric CO2 to form carbonate and bicarbonate ions."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Dead sea organisms rot at once, and their carbon returns to the air in days."
+      },
+      "feedback": {
+        "en": "When the organisms die they sink to the ocean floor, and their carbon stays stored for a long period."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The atmosphere and the ocean water continuously exchange CO2. Ocean water absorbs CO2. Phytoplankton and shell-forming organisms use it, and when they die they sink, so their carbon is stored on the ocean floor for a long period."
+  },
+  "hints": [
+    {
+      "en": "Think of the two-way arrow between the air and the sea, and of what happens to shells that sink."
+    }
+  ],
+  "tags": [
+    "carbon-cycle",
+    "ocean",
+    "carbon-sink"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

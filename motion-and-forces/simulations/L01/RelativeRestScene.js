@@ -62,15 +62,29 @@ function drawTree(ctx, c, x, y, h) {
 export class RelativeRestScene extends SimScene {
   static BEAT_STEP_MAP = [[{ idx: 0, dwellMs: null }], [{ idx: 1, dwellMs: null }]];
   // The predict setup mount sends beat and count Number.MAX_SAFE_INTEGER: map it to stage 2 (setup).
-  static BEAT_MAPS = { [Number.MAX_SAFE_INTEGER]: [[{ idx: 2, dwellMs: null }]] };
-  static ARIA_LABEL = 'A book lies on a desk in a classroom. Measured from the classroom, the book stays in the same place: at rest. In an inset, the Earth moves along its path around the Sun, carrying the desk with it: measured from the Sun, the book is in motion. Then a passenger sits in a moving bus: she stays in the same place in the bus, so she is at rest with respect to the bus, while a roadside tree falls behind her, so she is in motion with respect to the road.';
+  // Detour blk-l01-d01 has one beat (count 1): it plays the bus beat (stage 1) only.
+  static BEAT_MAPS = { 1: [[{ idx: 1, dwellMs: null }]], [Number.MAX_SAFE_INTEGER]: [[{ idx: 2, dwellMs: null }]] };
+  static SETUP_ARIA = 'A classroom with a chalkboard on the wall. A book lies on a desk in the middle of the room.';
+  static FULL_ARIA = 'A book lies on a desk in a classroom. Measured from the classroom, the book stays in the same place: at rest. In an inset, the Earth moves along its path around the Sun, carrying the desk with it: measured from the Sun, the book is in motion. Then a passenger sits in a moving bus: she stays in the same place in the bus, so she is at rest with respect to the bus, while a roadside tree falls behind her, so she is in motion with respect to the road.';
+  static BUS_ARIA = 'A passenger sits in a moving bus: she stays in the same place in the bus, so she is at rest with respect to the bus, while a roadside tree falls behind her, so she is in motion with respect to the road.';
+  static ARIA_LABEL = RelativeRestScene.SETUP_ARIA;
 
   constructor(container, config) { super(container, config); this.cur = 0; }
   enter(stage) { this.cur = stage; }
   isSetup() { return this.hostRole === 'setup' || this.cur === 2 || this.cur === Number.MAX_SAFE_INTEGER; }
   busy() { return this.age < (this.isSetup() ? 0.6 : this.cur === 1 ? GO + RIDE + 0.8 : 2.8); }
 
+  syncAria() {
+    const cv = this._canvas;
+    if (!cv) return;
+    const txt = this.isSetup() ? RelativeRestScene.SETUP_ARIA : this.cur === 1 ? RelativeRestScene.BUS_ARIA : RelativeRestScene.FULL_ARIA;
+    if (cv.getAttribute('aria-label') === txt) return;
+    cv.setAttribute('role', 'img');
+    cv.setAttribute('aria-label', txt);
+  }
+
   draw(ctx, c) {
+    this.syncAria();
     if (this.isSetup()) { this.room(ctx, c, 340, 1.35); return; }
     if (this.cur === 1) { this.busBeat(ctx, c); return; }
     this.bookBeat(ctx, c);

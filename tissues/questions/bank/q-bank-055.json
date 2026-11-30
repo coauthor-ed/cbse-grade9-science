@@ -1,0 +1,97 @@
+{
+  "id": "q-bank-055",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "bones-muscles-joints",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Sort each clue into the joint it describes."
+  },
+  "categories": [
+    {
+      "id": "cat-ball",
+      "label": {
+        "en": "Ball and socket joint"
+      }
+    },
+    {
+      "id": "cat-hinge",
+      "label": {
+        "en": "Hinge joint"
+      }
+    },
+    {
+      "id": "cat-pivot",
+      "label": {
+        "en": "Pivot joint"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "The shoulder"
+      },
+      "correctCategoryId": "cat-ball"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "A rounded bone end fits into a hollow"
+      },
+      "correctCategoryId": "cat-ball"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "The knee"
+      },
+      "correctCategoryId": "cat-hinge"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "Moves in one direction, like a door"
+      },
+      "correctCategoryId": "cat-hinge"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "Joins the skull to the backbone"
+      },
+      "correctCategoryId": "cat-pivot"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "Turns like a doorknob in its socket"
+      },
+      "correctCategoryId": "cat-pivot"
+    }
+  ],
+  "explanation": {
+    "en": "The shoulder is a ball and socket joint, where a rounded bone end fits into a hollow. The knee is a hinge joint, which moves in one direction like a door. The joint between the skull and the backbone is a pivot joint, which turns like a doorknob."
+  },
+  "hints": [
+    {
+      "en": "Think of how each joint moves, and of an everyday thing that moves the same way."
+    }
+  ],
+  "tags": [
+    "joints"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer D 2026-11-19: source chapter lines 657-680"
+    ],
+    "reviewedAt": "2026-11-19T13:44:24.570Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

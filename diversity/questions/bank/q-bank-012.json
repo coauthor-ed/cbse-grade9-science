@@ -1,0 +1,39 @@
+{
+  "id": "q-bank-012",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "two-to-five-kingdoms",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": { "en": "In the five kingdom tree, the first test is whether the organism makes its own food." },
+      "isTrue": false
+    },
+    {
+      "id": "st2",
+      "text": { "en": "Prokaryotes go to Monera at the first test, before any other test." },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": { "en": "Monera and Protista both hold one-celled organisms. The nucleus tells them apart." },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": { "en": "Fungi and Plantae both have cell walls, and mode of nutrition separates them." },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "The tree starts with cell type, not food. Prokaryotes go to Monera at once. Monera holds one-celled prokaryotes and Protista holds mostly one-celled eukaryotes, so the nucleus tells them apart. Yeast is one-celled too, but its chitin wall puts it in Fungi. Many-celled organisms are split by cell structure: those with no wall form Animalia. The last test, mode of nutrition, separates Fungi, which absorb food, from Plantae, which make it."
+  },
+  "hints": [
+    { "en": "The tree asks its questions in a fixed order. Which question comes first?" },
+    { "en": "Recall what Fungi and Plantae share and how they differ." }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": ["five-kingdom", "criteria"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

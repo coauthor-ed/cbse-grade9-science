@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-060",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "chromatography",
+  "bloomLevel": "understand",
+  "stem": { "en": "On a strip in water, a yellow dye ends near the top and a blue dye stays low. Why does the yellow go further?" },
+  "options": [
+    { "id": "a", "text": { "en": "It dissolves well, sticks less" } },
+    { "id": "b", "text": { "en": "It is lighter in colour" }, "feedback": { "en": "Colour does not decide the distance. What matters is how each dye dissolves and holds on to the paper." } },
+    { "id": "c", "text": { "en": "It was put on first" }, "feedback": { "en": "All the dyes start from one spot at the same moment." } },
+    { "id": "d", "text": { "en": "It sticks more to the paper" }, "feedback": { "en": "A dye that sticks strongly to the paper stays behind, not ahead." } }
+  ],
+  "correctOptionId": "a",
+  "explanation": { "en": "Two things act on each dye at once. The moving water dissolves it and carries it up, and the paper holds on to it. A dye that dissolves easily and sticks only weakly to the paper travels far. The blue dissolves less easily or sticks more strongly, so it stays behind." },
+  "hints": [
+    { "en": "What carries a dye up, and what holds it back?" }
+  ],
+  "tags": ["chromatography", "mechanism"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: new item for L05"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

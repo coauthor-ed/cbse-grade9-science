@@ -2,7 +2,7 @@
   "id": "blk-l07-s1",
   "type": "content-block@1",
   "markdown": {
-    "en": "# How Many Electrons Fit in a Shell?\n\n<!-- STEP id=\"capacity\" -->\n## Each Shell Has a Limit\n\nIt is a fair guess that all 11 electrons drop into K, because K has the lowest energy. They cannot, because each shell can hold only a limited number of electrons.\n\nBohr and Bury gave the limit as **2n²**, where n is the number of the shell. K (n = 1) holds 2, L (n = 2) holds 8 and M (n = 3) holds 18. This was not a guess: the rules were worked out to fit what experiments showed about the elements.\n\n<!-- STEP id=\"octet-cap\" -->\n## The Outermost Shell Stops at 8\n\nThe second rule is about whichever shell is the outermost one in an atom: it can hold at most 8 electrons. M has room for 18 by the 2n² rule, but in the first eighteen elements M is the outermost shell, so it stops at 8.\n\n<!-- STEP id=\"order\" -->\n## Inner Shells Fill First\n\nThe third rule gives the order. Electrons fill the shell nearest the nucleus first and then move outward, so L starts to fill only after K is complete, and M only after L is complete.\n\nNow place sodium's 11 electrons yourself. They go 2 in K, 8 in L and 1 in M, which we write as 2,8,1. This list of the electrons in each shell is called the **electronic configuration** of the atom.\n\n**Three rules are enough to place every electron of an atom.**"
+    "en": "# How Many Electrons Fit in a Shell?\n\n<!-- STEP id=\"capacity\" -->\n## Each Shell Has a Limit\n\nIt is a fair guess that all 11 electrons drop into K, because K has the lowest energy. They cannot, because each shell can hold only a limited number of electrons.\n\nBohr and Bury gave the limit as **2n²**, where n is the number of the shell. K (n = 1) holds 2, L (n = 2) holds 8 and M (n = 3) holds 18. This was not a guess: the rules were worked out to fit what experiments showed about the elements.\n\n<!-- STEP id=\"octet-cap\" -->\n## The Outermost Shell Stops at 8\n\nThe second rule is about whichever shell is the outermost one in an atom: it can hold at most 8 electrons. M has room for 18 by the 2n² rule, but in the first eighteen elements M is the outermost shell, so it stops at 8.\n\n<!-- STEP id=\"order\" -->\n<!-- CUE:focus.all -->\n## Inner Shells Fill First\n\nThe third rule gives the order. Electrons fill the shell nearest the nucleus first and then move outward, so L starts to fill only after K is complete, and M only after L is complete.\n\nNow place sodium's 11 electrons yourself. They go 2 in K, 8 in L and 1 in M, which we write as 2,8,1. This list of the electrons in each shell is called the **electronic configuration** of the atom.\n\n**Three rules are enough to place every electron of an atom.**"
   },
   "poeRole": "observe",
   "simulation": {
@@ -13,6 +13,48 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": "capacity",
+      "ask": {
+        "en": "The picture draws each electron as a dot on a ring. Does a real electron stay still at that spot?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "No. It keeps moving round the nucleus."
+          },
+          "reply": {
+            "en": "Right. An electron in a shell keeps moving all the time. The ring stands for the shell, which is a fixed energy, and each dot only shows that one electron is in that shell."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Yes, it stays fixed at that point."
+          },
+          "reply": {
+            "en": "A still electron would be pulled into the positive nucleus, and atoms would collapse, but they do not. So an electron keeps moving. A dot on the ring stands for one electron in that shell, not for a place it sits at."
+          },
+          "tag": "electrons-stuck-in-place"
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "It stays still until light hits it."
+          },
+          "reply": {
+            "en": "Light can lift an electron to a higher shell, as you saw in the last lesson, but the electron is not still before that. It keeps moving in its shell all the time."
+          },
+          "tag": "electrons-stuck-in-place"
+        }
+      ],
+      "then": "next"
+    }
+  ]
 }

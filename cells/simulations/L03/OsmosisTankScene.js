@@ -3,6 +3,7 @@
 //   rate(side) = BASE x water / (water + K x sugar)
 // Sugar never crosses: no code moves a sugar from one side to the other. The level of each side follows its water count. When sugar/water is the same on both sides the two
 // rates are equal, so net flow stops by itself, with water still crossing. No target level is set anywhere.
+// static outcome({ sugar }) gives the what-if grid on blk-l03-s08 its truth (higher side, sugar on each side).
 //   beat 0 6 and 6, equal: both ways, no net change  beat 1 12 on the right: net flow to the right  beat 2 12 at balance from the first frame, slider sets the sugar on the right
 // CONTINUOUS: the particles keep moving at balance, which is the claim of beat 2.
 import { SimScene } from 'simulations/base/kit/SimScene.js';
@@ -26,6 +27,12 @@ export class OsmosisTankScene extends SimScene {
   static CONTROLS_IN_SIGHT = true;
   static CONTROLS = [{ id: 'sugar', type: 'slider', label: 'Sugar on the right', min: 2, max: 16, step: 2, value: 12 }];
   static ARIA_LABEL = 'A glass tank divided by a membrane, with water dots and sugar on both sides. Water dots cross both ways all the time and sugar never crosses. With equal sugar the levels stay equal. With more sugar on the right, the right level rises until the concentrations match, and water then crosses equally both ways.';
+
+  // What-if truth (blk-l03-s08 grid): pure, from the same balance() the levels settle to. Sugar never crosses, so the left keeps S_L.
+  static outcome({ sugar = 12 } = {}) {
+    const sR = Number(sugar), nR = balance(sR), nL = WATER - nR;
+    return { higher: nR > nL ? 'right' : nR < nL ? 'left' : 'neither', sugarLeft: S_L, sugarRight: sR };
+  }
 
   isControlVisible(id) { return id === 'sugar' ? this.stage === 2 : true; }
   getControlValue(id) { return id === 'sugar' ? this._sR : undefined; }

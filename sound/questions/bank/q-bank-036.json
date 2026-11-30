@@ -1,0 +1,47 @@
+{
+  "id": "q-bank-036",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "pitch-loudness-and-hearing",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "An audio oscillator in a school physics laboratory produces a sound wave with a time period of $0.005\\ \\mathrm{s}$. Calculate the frequency of the tone produced, in hertz ($\\mathrm{Hz}$)."
+  },
+  "expectedValue": 200,
+  "tolerance": 0,
+  "unit": "Hz",
+  "explanation": {
+    "en": "Frequency is the reciprocal of the time period: $\\nu = \\frac{1}{T}$. Substituting $T = 0.005\\ \\mathrm{s}$ gives $\\nu = \\frac{1}{0.005\\ \\mathrm{s}} = 200\\ \\mathrm{Hz}$. This frequency lies well within the human audible range of $20\\ \\mathrm{Hz}$ to $20\\ 000\\ \\mathrm{Hz}$."
+  },
+  "hints": [
+    {
+      "en": "Use the relationship between frequency $\\nu$ and time period $T$: $\\nu = \\frac{1}{T}$."
+    }
+  ],
+  "tags": [
+    "frequency",
+    "time-period",
+    "audible-range"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 2000,
+      "feedback": {
+        "en": "This slips by a factor of $10$ in the decimal point when taking $1 / 0.005$."
+      }
+    },
+    {
+      "value": 0.2,
+      "feedback": {
+        "en": "This reads $0.005\\ \\mathrm{s}$ as $5\\ \\mathrm{s}$ and gives $1 / 5$. Keep the value as $0.005\\ \\mathrm{s}$."
+      }
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## Two Varieties, One Dry Spell
 
-Why can some plants survive long droughts while others cannot? Even one crop has many varieties. Here are two made-up ones: A wilts early in a dry spell, and B lasts longer. One field grows only A, and the other grows both.
+Why can some plants survive long droughts while others cannot? Even one crop has many varieties. <!-- CUE:focus.all -->Here are two made-up ones: A wilts early in a dry spell, and B lasts longer. One field grows only A, and the other grows both.
 
 Press **Dry spell** to compare the fields.
 

@@ -3,12 +3,12 @@
 <!-- STEP -->
 ## Four jobs: boil, measure, cool, collect
 
-Here is the set-up from your textbook, with a mixture of acetone and water in the flask.
+<!-- CUE:focus.all -->Here is the set-up from your textbook, with a mixture of acetone and water in the flask.
 
-- **Boil:** a burner heats the distillation flask, which stands on a wire gauze and a tripod stand.
-- **Measure:** a thermometer goes through the top of the flask.
-- **Cool:** the vapour passes down the inner tube of a water condenser, with cold water around it.
-- **Collect:** the liquid runs into a conical flask.
+- **Boil:** a burner heats the distillation <!-- CUE:focus.boil -->flask, which stands on a wire gauze and a tripod stand.
+- **Measure:** a <!-- CUE:focus.thermometer -->thermometer goes through the top of the flask.
+- **Cool:** the vapour passes down the inner tube of a water <!-- CUE:focus.condenser -->condenser, with cold water around it.
+- **Collect:** the liquid runs into a <!-- CUE:focus.receiver -->conical flask.
 
 <!-- STEP -->
 ## Water goes in at the bottom

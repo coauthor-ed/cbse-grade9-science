@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-043",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "echo-and-reverberation",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Priya claps once in an empty classroom. The far wall is $8$ m away. Sound travels at $340$ m/s. About how long after the clap does the reflection from that wall reach her, and does she hear it as a separate echo?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "About $0.024$ s, so she hears no separate echo"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$8 \\div 340 \\approx 0.024$ s is the time to reach the wall only. The sound must also come back, so the distance is $16$ m."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "About $0.047$ s, so she hears no separate echo"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. The sound goes $8$ m out and $8$ m back: $16 \\div 340 \\approx 0.047$ s. That is less than $0.1$ s, so it mixes with the clap."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "About $0.047$ s, so she hears a clear echo"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The time is right, but two sounds must reach you at least $0.1$ s apart to be heard separately. $0.047$ s is too short."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "About $0.1$ s, so she just hears an echo"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "An echo $0.1$ s late needs a wall at least $17$ m away. The wall here is only $8$ m away."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The sound goes to the wall and back: $8 + 8 = 16$ m. Time = $16 \\div 340 \\approx 0.047$ s. Two sounds must reach you at least $0.1$ s apart to be heard separately. The reflection comes back much sooner, so it mixes with the clap and there is no separate echo."
+  },
+  "hints": [
+    {
+      "en": "The sound goes out to the wall and comes back."
+    },
+    {
+      "en": "Compare your time with $0.1$ s."
+    }
+  ],
+  "tags": [
+    "echo",
+    "0.1-s-rule"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: was the L06 q-l06-s07 idea as a why-question with absurd distractors (echoes only outdoors, air absorbs in 5 m); now the learner computes the return time; option ids a-d"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -17,7 +17,16 @@
       "blockRef": "blocks/L08/blk-l08-s06.json"
     },
     {
-      "blockRef": "questions/L08/q-l08-s02.json"
+      "blockRef": "questions/L08/q-l08-s02.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "machine-makes-energy": "detours/L08-d-lever-work-out.json",
+          "default": null
+        },
+        "unless": "retired",
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L08/blk-l08-s02.json"
@@ -38,6 +47,9 @@
       "blockRef": "questions/L08/q-l08-s03.json"
     },
     {
+      "blockRef": "questions/L08/q-l08-t01.json"
+    },
+    {
       "blockRef": "blocks/L08/blk-l08-s09.json"
     },
     {
@@ -50,13 +62,22 @@
       "blockRef": "questions/L08/q-l08-s04.json"
     },
     {
+      "blockRef": "blocks/L08/blk-l08-s10b.json"
+    },
+    {
       "blockRef": "blocks/L08/blk-l08-s11.json"
+    },
+    {
+      "blockRef": "questions/L08/q-l08-s06.json"
     },
     {
       "blockRef": "blocks/L08/blk-l08-n01.json"
     },
     {
-      "blockRef": "questions/L08/q-l08-s06.json"
+      "blockRef": "blocks/L08/blk-l08-p00.json"
+    },
+    {
+      "blockRef": "questions/L08/q-l08-p01.json"
     },
     {
       "blockRef": "blocks/L08/blk-l08-a01.json"

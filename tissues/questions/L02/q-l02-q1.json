@@ -19,8 +19,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Close is not the same as joined. In body P the bits of muscle are not attached to bone, so their pull moves nothing."
-      }
+        "en": "In the mixed body, bits of muscle sat close to the bone, yet when they pulled, nothing lifted. Being close was not enough."
+      },
+      "misconception": "tis-near-is-enough"
     },
     {
       "id": "b",
@@ -36,8 +37,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "The two bodies have the same tissues, yet only one can lift. The arrangement makes the difference."
-      }
+        "en": "Both bodies have the same tissues in the same amounts, yet only one of them could lift the cup. So having the same tissues does not decide the result."
+      },
+      "misconception": "tis-arrangement-irrelevant"
     },
     {
       "id": "d",
@@ -46,8 +48,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Neither body gained any tissue, yet body Q can lift. Arrangement, not amount, makes the difference here."
-      }
+        "en": "Neither body gained any tissue, yet one of them could lift the cup. So adding tissue is not what decides it here."
+      },
+      "misconception": "tis-arrangement-irrelevant"
     }
   ],
   "explanation": {
@@ -66,5 +69,32 @@
     "aiConversionHash": "502b11e2",
     "reviewedAt": "2026-08-30T00:00:00.000Z"
   },
-  "correctOptionId": "b"
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A tissue that sits close to a job can do that job, even when it is not attached to anything."
+      },
+      "feedback": {
+        "en": "In the mixed body, bits of muscle sat right beside the bone, yet their pull moved nothing. Sitting close did not let them lift."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Body Q must have a little more muscle, because the same tissues would always give the same result."
+      },
+      "feedback": {
+        "en": "Both bodies have the same tissues in the same amounts. Nothing was added to body Q; only where each tissue sits is different."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "In body Q, muscle is joined to bone and nerves reach that muscle, so its pull moves the arm."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

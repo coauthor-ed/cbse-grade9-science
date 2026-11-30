@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-028",
+  "type": "sequence-order@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "membrane-and-cell-wall",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Put the stages of plasmolysis in order, from the cell in plain water."
+  },
+  "items": [
+    {
+      "id": "water",
+      "text": {
+        "en": "A Rhoeo leaf peel lies in plain water."
+      }
+    },
+    {
+      "id": "sugar",
+      "text": {
+        "en": "A strong sugar solution is added."
+      }
+    },
+    {
+      "id": "leaves",
+      "text": {
+        "en": "Water leaves the cells by osmosis."
+      }
+    },
+    {
+      "id": "pulls",
+      "text": {
+        "en": "The membrane pulls away from the wall."
+      }
+    }
+  ],
+  "correctOrder": [
+    "water",
+    "sugar",
+    "leaves",
+    "pulls"
+  ],
+  "explanation": {
+    "en": "The strong sugar solution has more solute than the cells, so water leaves them by osmosis. The inner content shrinks and the membrane pulls away from the rigid wall. This is plasmolysis."
+  },
+  "hints": [
+    {
+      "en": "Something must change around the cell before water can leave it."
+    }
+  ],
+  "tags": [
+    "plasmolysis",
+    "osmosis"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:26.355Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

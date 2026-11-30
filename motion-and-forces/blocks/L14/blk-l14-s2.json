@@ -18,7 +18,8 @@
     },
     {
       "id": "c",
-      "text": "It stays the same, as the pull is the same."
+      "text": "It stays the same, as the pull is the same.",
+      "misconception": "same-force-same-acceleration"
     }
   ],
   "correctOptionId": "b",
@@ -29,11 +30,42 @@
     "role": "setup"
   },
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The cup pulls with the same force as before, and the same force always gives the same acceleration."
+      },
+      "feedback": {
+        "en": "The force is the same, but it now has twice the mass to speed up. Watch whether the two carts really keep level."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "More mass means more weight, and the extra weight helps the cart gain speed."
+      },
+      "feedback": {
+        "en": "The weight of the cart acts down, into the table. The table holds it up, so it does not pull the cart along. Only the cup pulls the cart forward."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The same force now has twice as much mass to get moving."
+      },
+      "feedback": {
+        "en": "Right. Each extra kilogram also has to be sped up, by the same pull from the cup."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

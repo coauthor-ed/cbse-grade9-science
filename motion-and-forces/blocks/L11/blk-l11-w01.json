@@ -1,0 +1,120 @@
+{
+  "id": "blk-l11-w01",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "balanced-forces",
+  "board": "CBSE",
+  "markdown": {
+    "en": "# Change one force\n\nBack to the moving box from earlier in this lesson: the push forward is equal to the friction backward, so the box moves at a steady velocity. Change one force and work out what happens.\n"
+  },
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  },
+  "whatIf": {
+    "id": "g-l11-steady",
+    "ask": {
+      "en": "The box is moving. The push of 50 N forward balances the friction of 50 N backward, so the box moves at a steady velocity. Pick one change, then predict how the net force on the box changes (forward counts as +) and what happens to its motion."
+    },
+    "pick": "learner",
+    "params": {
+      "push": 50,
+      "friction": 50
+    },
+    "derive": {
+      "net": "push - friction",
+      "motion": "max(min(net, 1), -1)"
+    },
+    "levers": [
+      {
+        "id": "push60",
+        "label": {
+          "en": "Push raised to 60 N"
+        },
+        "set": {
+          "push": 60
+        },
+        "why": {
+          "en": "The push is now bigger than the friction: $60 - 50 = 10$ N forward. A net force forward makes the moving box speed up."
+        }
+      },
+      {
+        "id": "push40",
+        "label": {
+          "en": "Push lowered to 40 N"
+        },
+        "set": {
+          "push": 40
+        },
+        "why": {
+          "en": "The friction is now bigger than the push: $40 - 50 = -10$ N, a net force of 10 N backward. A net force backward makes the moving box slow down."
+        }
+      },
+      {
+        "id": "ice",
+        "label": {
+          "en": "No friction, and you stop pushing"
+        },
+        "set": {
+          "push": 0,
+          "friction": 0
+        },
+        "why": {
+          "en": "With no friction and no push, no force acts along the floor: $0 - 0 = 0$ N. Nothing changes the velocity, so the box keeps moving at the same steady velocity."
+        },
+        "misconceptions": [
+          {
+            "output": "motion",
+            "misconception": "force-needed-to-keep-moving"
+          }
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "id": "net",
+        "label": {
+          "en": "Net force on the box (forward +)"
+        },
+        "unit": "N",
+        "tol": 0.01
+      },
+      {
+        "id": "motion",
+        "label": {
+          "en": "Motion of the box"
+        },
+        "kind": "category",
+        "options": [
+          {
+            "id": "slow",
+            "label": {
+              "en": "Slows down"
+            },
+            "value": -1
+          },
+          {
+            "id": "steady",
+            "label": {
+              "en": "Keeps a steady velocity"
+            },
+            "value": 0
+          },
+          {
+            "id": "fast",
+            "label": {
+              "en": "Speeds up"
+            },
+            "value": 1
+          }
+        ]
+      }
+    ]
+  }
+}

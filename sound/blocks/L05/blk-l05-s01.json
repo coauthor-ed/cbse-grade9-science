@@ -5,7 +5,8 @@
   "options": [
     {
       "id": "a",
-      "text": "The thick band, because it moves further."
+      "text": "The thick band, because it moves further.",
+      "misconception": "louder-means-higher"
     },
     {
       "id": "b",
@@ -17,7 +18,8 @@
     },
     {
       "id": "d",
-      "text": "The louder band, because louder means higher."
+      "text": "The louder band, because louder means higher.",
+      "misconception": "louder-means-higher"
     }
   ],
   "correctOptionId": "b",
@@ -32,5 +34,32 @@
     "flags": [],
     "reviewedAt": "2026-10-21T17:55:53.398Z",
     "reviewedBy": "review-bar"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A band that swings further from its place makes a higher note."
+      },
+      "feedback": {
+        "en": "Swinging further from its place is a larger amplitude, and a larger amplitude carries more energy. Is how far the band swings the same as how many times it swings each second?"
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A thin, light band can swing to and fro more times each second than a thick one, and that sets the note."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Both bands are plucked the same way, so the note depends only on the pluck."
+      },
+      "feedback": {
+        "en": "The strings of a sitar or a guitar have different thicknesses, and they are all plucked the same way. Do they all make the same note?"
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

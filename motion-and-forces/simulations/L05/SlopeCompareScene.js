@@ -9,6 +9,11 @@
  *   b2     back to lines A and B; one shared time interval (3 s to 5 s) shades on the time axis;
  *          each line's rise over it grows as a bracket in the line's tone: A's short, B's long.
  * Corner letters (b0, b1) and object names (setup, b2) are never on screen together.
+ * Worlds (P-144, what-if grid g-l05-slopes on blk-l05-s3, shown at b2): params vA, vB (m/s),
+ *   sA, sB (start positions, m) and delayB (s B waits at sB before it moves). Lines A and B,
+ *   the shared-interval points and the rise brackets are all drawn from the params. The pure
+ *   static outcome() gives each line's slope over its moving part: vA, vB (m/s, 1 decimal).
+ *   When the two lines lie on top of each other, B is drawn dashed over A so both show.
  */
 import { SimScene } from 'simulations/base/kit/SimScene.js';
 import { drawBackdrop, font, clamp01 } from 'simulations/base/kit/SimLook.js';
@@ -16,7 +21,13 @@ import { slopeTriangle } from 'simulations/base/kit/SimPlot.js';
 import { graphFrame, drawGraphPaper, drawAxes, drawPoint, drawThrough, curveData, drawBracket, drawTag, drawSheet } from '../shared/MotionGraph.js';
 
 const VA = 10, VB = 20;                      // m/s: object A, object B (the vehicle's line is B's)
-const LINE_A = curveData((t) => VA * t, 0, 6, 12), LINE_B = curveData((t) => VB * t, 0, 6, 12);
+const LINE_B = curveData((t) => VB * t, 0, 6, 12);   // the vehicle's line in b0 and b1 (never a world)
+const BOOK = { vA: VA, vB: VB, sA: 0, sB: 0, delayB: 0 };
+const TMAX = 6;
+const posA = (P, t) => P.sA + P.vA * t;
+const posB = (P, t) => (t <= P.delayB ? P.sB : P.sB + P.vB * (t - P.delayB));
+const fmt = (v) => String(Math.round(v * 10) / 10);
+const SAY = (v) => fmt(v).replace('-', 'minus ').replace('.', ' point ');
 const PA = [2, 40], PB = [4, 80];            // Fig 4.14 points
 const T1 = 3, T2 = 5;                        // the shared time interval in b2
 const SETUP = 9;                             // the predict mount's stage
@@ -24,6 +35,36 @@ const RECT = { x: 14, y: 10, w: 380, h: 496 };
 const PANEL = { x: 448, y: 120, w: 218, h: 280 };
 
 export class SlopeCompareScene extends SimScene {
+  static CONTINUOUS = false;
+
+  /** Pure: the slope of each line over the part where it moves (m/s, 1 decimal). */
+  static outcome({ vA = VA, vB = VB, sA = 0, sB = 0, delayB = 0 } = {}) {
+    const P = { vA: Number(vA), vB: Number(vB), sA: Number(sA), sB: Number(sB), delayB: Number(delayB) };
+    const d = Math.max(0, Math.min(TMAX - 1, P.delayB));
+    const slopeA = (posA(P, TMAX) - posA(P, 0)) / TMAX;
+    const slopeB = (posB(P, TMAX) - posB(P, d)) / (TMAX - d);
+    return { vA: Math.round(slopeA * 10) / 10, vB: Math.round(slopeB * 10) / 10 };
+  }
+
+  static WORLDS = {
+    book: { label: { en: 'A and B start at O together' }, params: { vA: 10, vB: 20, sA: 0, sB: 0, delayB: 0 } },
+    aHigh: { label: { en: 'A starts at 40 m' }, params: { vA: 10, vB: 20, sA: 40, sB: 0, delayB: 0 } },
+    bLate: { label: { en: 'B starts 1 s later' }, params: { vA: 10, vB: 20, sA: 0, sB: 0, delayB: 1 } },
+    bSlow: { label: { en: 'B reaches 50 m at 5 s' }, params: { vA: 10, vB: 10, sA: 0, sB: 0, delayB: 0 } },
+  };
+
+  /** Spoken description of the two lines in one world. */
+  static ariaFor(p = BOOK, setup = false) {
+    const P = { ...BOOK, ...p }, o = SlopeCompareScene.outcome(P);
+    const a = 'Line A starts at ' + SAY(P.sA) + ' metres at 0 seconds and reaches ' + SAY(posA(P, TMAX)) + ' metres at 6 seconds.';
+    const b = P.delayB > 0
+      ? ' Line B stays at ' + SAY(P.sB) + ' metres until ' + SAY(P.delayB) + ' seconds, then rises to ' + SAY(posB(P, TMAX)) + ' metres at 6 seconds.'
+      : ' Line B starts at ' + SAY(P.sB) + ' metres at 0 seconds and reaches ' + SAY(posB(P, TMAX)) + ' metres at 6 seconds.';
+    const r = setup ? '' : ' Over the shaded interval from 3 to 5 seconds, A rises ' + SAY(posA(P, T2) - posA(P, T1)) + ' metres and B rises ' + SAY(posB(P, T2) - posB(P, T1)) + ' metres.';
+    const same = o.vA === o.vB && P.sA === P.sB && P.delayB === 0 ? ' The two lines lie on top of each other; B is drawn dashed.' : '';
+    return 'A position-time graph with two straight lines. ' + a + b + r + same;
+  }
+
   static BEAT_STEP_MAP = [[{ idx: 0, dwellMs: null }], [{ idx: 1, dwellMs: null }], [{ idx: 2, dwellMs: null }]];
   /** The predict mount (beat and count Number.MAX_SAFE_INTEGER) gets its own stage, SETUP. */
   static BEAT_MAPS = { [Number.MAX_SAFE_INTEGER]: [[{ idx: 9, dwellMs: null }]] };
@@ -32,7 +73,33 @@ export class SlopeCompareScene extends SimScene {
   constructor(container, config) {
     super(container, config);
     this.cur = 0;
+    this.setParams(BOOK);
     this.f = graphFrame(RECT, { x: { max: 6, step: 1, title: 'time (s)' }, y: { max: 120, step: 20, title: 'position (m)' } });
+  }
+
+  setParams(p) {
+    this.params = { ...BOOK, ...this.params, ...p };
+    const P = this.params;
+    this.lines = [curveData((t) => posA(P, t), 0, TMAX, 12), curveData((t) => posB(P, t), 0, TMAX, 12)];
+    this.out = SlopeCompareScene.outcome(P);
+  }
+  applyWorldParams(rest) {
+    const p = {};
+    for (const k of Object.keys(BOOK)) if (rest && rest[k] != null && Number.isFinite(Number(rest[k]))) p[k] = Number(rest[k]);
+    this.setParams(p);
+    this._k.age = 0;                                  // replay this beat in the new world
+    this.syncAria();
+    this.animateFor?.(3200);                          // the whole b2 build (busy() runs to 2.6 s)
+  }
+  worldValues() { return { ...super.worldValues(), ...this.params, ...this.out }; }
+  /** Aria follows the world on the two-line stages; the triangle beats keep ARIA_LABEL. */
+  syncAria() {
+    const cv = this._canvas;
+    if (!cv) return;
+    const k = this.key, txt = (k === -1 || k === 2) ? SlopeCompareScene.ariaFor(this.params, k === -1) : SlopeCompareScene.ARIA_LABEL;
+    if (cv.getAttribute('aria-label') === txt) return;
+    cv.setAttribute('role', 'img');
+    cv.setAttribute('aria-label', txt);
   }
 
   enter(stage) { this.cur = stage; }
@@ -42,6 +109,7 @@ export class SlopeCompareScene extends SimScene {
   busy() { return this.age < [2.0, 3.6, 2.6, 3.0][this.key + 1]; }
 
   draw(ctx, c) {
+    this.syncAria();
     drawBackdrop(ctx, c, 'dots');
     const f = this.f;
     drawGraphPaper(ctx, c, f);
@@ -53,7 +121,9 @@ export class SlopeCompareScene extends SimScene {
 
   // -- setup and b2: the two objects ------------------------------------------------------------
   twoLines(ctx, c, f, compare) {
-    const a = this.age, cols = [c.s1, c.s2], lines = [LINE_A, LINE_B], names = ['A', 'B'], v = [VA, VB];
+    const a = this.age, cols = [c.s1, c.s2], lines = this.lines, names = ['A', 'B'], P = this.params;
+    const pos = [(t) => posA(P, t), (t) => posB(P, t)];
+    const same = P.vA === P.vB && P.sA === P.sB && P.delayB === 0;   // B lies on A: draw B dashed
     const draw = compare ? 1 : clamp01(a / 1.1);
     if (compare) {                            // the shared time interval shades on the time axis
       const s = clamp01(a / 0.4), x1 = f.px(T1), x2 = f.px(T2), P = f.plot;
@@ -64,19 +134,29 @@ export class SlopeCompareScene extends SimScene {
       ctx.restore();
       if (s > 0.5) drawTag(ctx, c, 't', (x1 + x2) / 2, f.base - 30, { col: c.annot, alpha: clamp01((s - 0.5) * 2) });
     }
-    lines.forEach((d, i) => drawThrough(ctx, c, f, d, draw, { width: 6, col: cols[i] }));
+    lines.forEach((d, i) => {
+      if (i === 1 && same) {                  // plain dashed stroke over A (the kit draw-on owns its own dash)
+        const pts = d.map(f.at), n = Math.max(1, Math.round((pts.length - 1) * draw));
+        ctx.save(); ctx.setLineDash([16, 14]); ctx.lineCap = 'round'; ctx.lineWidth = 4; ctx.strokeStyle = cols[i];
+        ctx.beginPath(); pts.slice(0, n + 1).forEach(([x, y], j) => (j ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); ctx.stroke();
+        ctx.restore();
+      } else drawThrough(ctx, c, f, d, draw, { width: 6, col: cols[i] });
+    });
     if (compare) {
+      // Two rises that share any height would sit on one bracket column: step B's out.
+      const lo = (i) => Math.min(pos[i](T1), pos[i](T2)), hi = (i) => Math.max(pos[i](T1), pos[i](T2));
+      const stack = lo(0) <= hi(1) && lo(1) <= hi(0);
       [0, 1].forEach((i) => {
         const g = clamp01((a - 0.6 - 0.7 * i) / 0.6);
         if (g <= 0) return;
-        const y1 = v[i] * T1, y2 = v[i] * T2, [r0x, r0y] = f.at([T1, y1]), [r1x] = f.at([T2, y1]);
+        const y1 = pos[i](T1), y2 = pos[i](T2), [r0x, r0y] = f.at([T1, y1]), [r1x] = f.at([T2, y1]);
         ctx.save();
         ctx.globalAlpha = Math.min(1, g * 2); ctx.strokeStyle = cols[i]; ctx.lineWidth = 2.5; ctx.setLineDash([7, 6]);
         ctx.beginPath(); ctx.moveTo(r0x, r0y); ctx.lineTo(r1x, r0y); ctx.stroke();
         ctx.restore();
         drawPoint(ctx, c, f, [T1, y1], a - 0.6 - 0.7 * i, { r: 7, col: cols[i] });
         drawPoint(ctx, c, f, [T2, y2], a - 0.6 - 0.7 * i, { r: 7, col: cols[i] });
-        drawBracket(ctx, c, f, [T2, y1], [T2, y1 + (y2 - y1) * g], '', { side: 1, gap: 14, col: cols[i] });
+        drawBracket(ctx, c, f, [T2, y1], [T2, y1 + (y2 - y1) * g], '', { side: 1, gap: 14 + (stack ? 22 * i : 0), col: cols[i] });
       });
     }
     // Object names at the line ends only.
@@ -85,7 +165,8 @@ export class SlopeCompareScene extends SimScene {
       let avoid = [];
       lines.forEach((d, i) => {
         const [x, y] = f.at(d[d.length - 1]);
-        const box = drawTag(ctx, c, names[i], x + 14, y, { col: cols[i], align: 'left', alpha: tg, avoid, prefer: [[0, 0], [0, -24], [0, 24]] });
+        const dy = same ? (i === 0 ? 20 : -20) : 0;   // one shared end point: A just below, B just above
+        const box = drawTag(ctx, c, names[i], x + 14, y + dy, { col: cols[i], align: 'left', alpha: tg, avoid, prefer: [[0, 0], [0, -24], [0, 24]] });
         avoid = avoid.concat([box]);
       });
     }

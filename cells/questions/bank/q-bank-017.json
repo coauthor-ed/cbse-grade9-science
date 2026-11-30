@@ -1,0 +1,47 @@
+{
+  "id": "q-bank-017",
+  "type": "assertion-reason@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "diffusion-and-osmosis",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "A cell in an isotonic solution keeps its size."
+  },
+  "reason": {
+    "en": "In an isotonic solution, no water crosses the cell membrane."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "The Reason is not true. Check what the water does when the two sides are equal."
+    },
+    "b": {
+      "en": "The Reason is not true, so the two statements cannot both be true."
+    },
+    "d": {
+      "en": "The Assertion is true. A cell in an isotonic solution does keep its size."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is true: with equal solute on both sides, the cell keeps its size. The Reason is false: water still crosses the membrane both ways all the time. As much goes in as comes out, so the net movement is zero."
+  },
+  "hints": [
+    {
+      "en": "When the two sides are equal, does the water stop moving, or does it move equally both ways?"
+    }
+  ],
+  "tags": [
+    "isotonic",
+    "net-movement"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:24.905Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

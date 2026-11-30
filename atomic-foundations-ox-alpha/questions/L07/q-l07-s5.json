@@ -19,14 +19,20 @@
       "text": {
         "en": "The L-shell, with 15 valence electrons."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "L cannot hold 15 electrons, because L holds at most 8. After K takes 2 and L takes 8, the electrons that are left go into the next shell outward, and that shell is the outermost one."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "The M-shell, with 8 valence electrons."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "An outer shell is full only when the electrons are enough to fill it. K and L together use 2 + 8 = 10 of the 17 electrons, so only 7 are left for M, and 7 is not 8."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -46,6 +52,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "K and L fill first and take 2 + 8 = 10 electrons, and what is left over goes into the next shell."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The outermost shell always ends up with a full set of 8 electrons."
+      },
+      "feedback": {
+        "en": "An outermost shell holds at most 8, but it is not always full. It holds whatever is left after the inner shells are filled, and with 17 electrons that is only 7."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "After K, every other electron goes into the next shell, however many there are."
+      },
+      "feedback": {
+        "en": "Each shell has a limit. L holds only 8, so once L is full the remaining electrons must go into the shell after it."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

@@ -1,0 +1,47 @@
+{
+  "id": "q-bank-023",
+  "type": "assertion-reason@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "meristems-and-growth",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "A gardener cuts 1 cm from the tip of a seedling's root. The root then stops getting longer."
+  },
+  "reason": {
+    "en": "Cells all along a root keep dividing and make it longer."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "The Reason is not true. If cells all along the root divided, the root would still grow after the cut."
+    },
+    "b": {
+      "en": "The Reason is not true, so it cannot be the explanation. Check where the dividing cells are."
+    },
+    "d": {
+      "en": "The Assertion is true. A root stops getting longer once its tip is cut off."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is true: the dividing cells are in the root tip, and the cut takes them away. The Reason is false: cells along the rest of the root do not divide, so nothing is left to make the root longer."
+  },
+  "hints": [
+    {
+      "en": "If the root still grew after a cut, where would the new cells come from?"
+    }
+  ],
+  "tags": [
+    "apical-meristem",
+    "root-tip"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:20.729Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

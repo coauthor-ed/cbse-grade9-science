@@ -143,7 +143,7 @@ function benchSvg(id, { done = false, fresh = false, step = 0, want = null } = {
   } else if (id === 'flower') {
     art = shadow(100, 40) + `<rect x="66" y="18" width="68" height="122" rx="6" ${glass}/>`
       + '<path d="M70 120 h60 v14 a4 4 0 0 1 -4 4 H74 a4 4 0 0 1 -4 -4 Z" fill="color-mix(in oklab, var(--sim-series-2) 30%, transparent)"/>'
-      + `<rect x="88" y="14" width="24" height="122" rx="2" fill="color-mix(in oklab, var(--sim-label) 10%, var(--sim-bg-surface))" stroke="var(--sim-stroke)" stroke-width="2"/>`
+      + `<rect x="88" y="14" width="24" height="122" rx="2" data-narr="strip" fill="color-mix(in oklab, var(--sim-label) 10%, var(--sim-bg-surface))" stroke="var(--sim-stroke)" stroke-width="2"/>`
       + '<path d="M90 112 h20" stroke="var(--sim-label-muted)" stroke-width="2"/>'
       + (done
         ? `<g class="ll-climb${f}"><ellipse cx="100" cy="92" rx="8" ry="4" fill="var(--sim-series-4)"/><ellipse cx="100" cy="66" rx="8" ry="4" fill="var(--sim-series-5)"/><ellipse cx="100" cy="40" rx="8" ry="4" fill="var(--sim-series-2)"/></g>`
@@ -333,7 +333,7 @@ export class LeverLedgerScene extends DomSimulation {
     const picks = ROWS.filter((r) => r.tab === key).map((r) => {
       const on = this._sel[key] === r.id;
       const done = this._row[r.id].ran;
-      return `<button type="button" class="ll-rowpick${on ? ' is-on' : ''}${done ? ' is-done' : ''}" data-sflow-action="row" data-sflow-value="${r.id}" aria-pressed="${on}">`
+      return `<button type="button" class="ll-rowpick${on ? ' is-on' : ''}${done ? ' is-done' : ''}" data-narr="${r.id}" data-sflow-action="row" data-sflow-value="${r.id}" aria-pressed="${on}">`
         + `${done ? `<span class="ll-tick" aria-hidden="true">${MARK.yes}</span>` : ''}${esc(r.name)}</button>`;
     }).join('');
     return `<div class="ll-picks">${picks}</div>${this._rowHtml(ROWS.find((r) => r.id === this._sel[key]))}`;
@@ -349,7 +349,7 @@ export class LeverLedgerScene extends DomSimulation {
       return `<tr><th scope="row"><button type="button" class="ll-open" data-sflow-action="open" data-sflow-value="${r.id}">${esc(r.name)}</button></th>`
         + `<td class="ll-c ll-c--reason${s.ran ? ' is-full' : ''}">${reason}</td><td class="ll-c${s.ran ? ' is-full' : ''}">${method}</td></tr>`;
     }).join('');
-    return `<table class="ll-table${this._lit ? ' is-lit' : ''}"><thead><tr><th scope="col">Mixture</th><th scope="col" class="ll-h--reason">What is different</th>`
+    return `<table class="ll-table${this._lit ? ' is-lit' : ''}" data-narr="table"><thead><tr><th scope="col">Mixture</th><th scope="col" class="ll-h--reason">What is different</th>`
       + `<th scope="col">Method</th></tr></thead><tbody>${rows}</tbody></table>`
       + `<span class="ll-k">${n} of 7 done. Tap a mixture to open it.</span>`;
   }

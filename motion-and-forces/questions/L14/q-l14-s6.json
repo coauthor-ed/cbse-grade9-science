@@ -19,7 +19,7 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "For the same acceleration, F = ma is smaller for the smaller mass."
+        "en": "Use $F = ma$ with the same $a$ for both children, and compare their masses."
       }
     },
     {
@@ -29,8 +29,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "The swings are identical, but the children are not. The larger mass needs a larger force."
-      }
+        "en": "The swings are identical, but the children are not. Look again at what the force has to speed up on each swing."
+      },
+      "misconception": "same-force-same-acceleration"
     },
     {
       "id": "c",
@@ -39,28 +40,59 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Right. From F = ma, the same acceleration needs a larger force for a larger mass."
+        "en": "Right. The heavier child needs the larger force."
       }
     }
   ],
   "correctOptionId": "c",
   "explanation": {
-    "en": "From F = ma, for the same acceleration a, the force is proportional to the mass. The heavier child needs the larger force."
+    "en": "From $F = ma$, for the same acceleration $a$, the force is proportional to the mass. The heavier child needs the larger force."
   },
   "hints": [
     {
-      "en": "Use F = ma with the same a for both."
+      "en": "Use $F = ma$ with the same $a$ for both."
     }
   ],
   "tags": [
     "second-law-of-motion"
   ],
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The swings are identical, so the same push gives both of them the same acceleration."
+      },
+      "feedback": {
+        "en": "The force has to speed up the child too, not only the swing. The cart with the extra load in it got a smaller acceleration from the same pull."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "For a fixed acceleration, the force must grow in step with the mass: $F = m \\times a$."
+      },
+      "feedback": {
+        "en": "Right. Twice the mass at the same acceleration needs twice the force."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A child with more weight already pulls the swing down, so the swing needs less push."
+      },
+      "feedback": {
+        "en": "The weight of the child acts down and is held up by the ropes. It does not help the swing start forward. The push has to speed up the whole mass."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

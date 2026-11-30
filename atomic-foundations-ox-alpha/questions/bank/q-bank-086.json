@@ -1,0 +1,26 @@
+{
+  "id": "q-bank-086",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "chapterId": "iesc1-ch9",
+  "topicId": "covalent-bonds",
+  "bloomLevel": "analyze",
+  "stem": { "en": "Nitrogen has atomic number 7. In ammonia, NH\u2083, each hydrogen atom shares one pair with the nitrogen atom. Count the outer electrons around nitrogen. How many are in shared pairs, and how many are unshared?" },
+  "options": [
+    { "id": "a", "text": { "en": "3 in shared pairs, 2 unshared" }, "feedback": { "en": "That counts only nitrogen's own electrons. Each shared pair also holds one electron from a hydrogen atom, and nitrogen counts both." } },
+    { "id": "b", "text": { "en": "6 in shared pairs, none unshared" }, "feedback": { "en": "Nitrogen has 5 valence electrons and uses only 3 in the pairs. The other 2 are still there, unshared." } },
+    { "id": "c", "text": { "en": "6 in shared pairs, 2 unshared" } },
+    { "id": "d", "text": { "en": "8 in shared pairs, none unshared" }, "feedback": { "en": "Only three hydrogen atoms are joined, so there are 3 pairs, which hold 6 electrons. Not every outer electron must be in a bond." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "Nitrogen is 2,5, so it has 5 valence electrons and needs 3 more. Three hydrogen atoms each share one pair with it. Three pairs hold 6 electrons, and nitrogen counts all of them. Nitrogen put 3 of its own 5 into the pairs, so 2 stay unshared. In total, nitrogen has $6 + 2 = 8$ around it, an octet." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-086.json" } ] },
+  "hints": [
+    { "en": "Write nitrogen's configuration. How many valence electrons does it have, and how many more does it need?" },
+    { "en": "Each shared pair holds 2 electrons, and both count for nitrogen." },
+    { "en": "How many of nitrogen's own valence electrons are not used in the pairs?" }
+  ],
+  "tags": ["covalent-bond", "ammonia", "octet"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

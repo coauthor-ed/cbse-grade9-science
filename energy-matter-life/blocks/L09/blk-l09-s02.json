@@ -1,0 +1,37 @@
+{
+  "id": "blk-l09-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L09/blk-l09-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Moong leaves took nitrogen straight from the air",
+      "misconception": "plants-take-n2-from-air"
+    },
+    {
+      "id": "b",
+      "text": "Moong leaves shaded the soil and saved water"
+    },
+    {
+      "id": "c",
+      "text": "Bacteria on moong roots fixed air nitrogen"
+    },
+    {
+      "id": "d",
+      "text": "Moong roots drew up nitrogen from deep rock"
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L09/NitrogenCycleScene.js",
+    "position": "below",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:17.834Z",
+    "reviewedBy": "review-bar"
+  }
+}

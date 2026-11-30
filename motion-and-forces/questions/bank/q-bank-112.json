@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-112",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "forces-on-a-system",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Boxes of 5 kg and 7 kg are tied together on a smooth floor. A 36 N pull acts on one. Find the acceleration, in $\\text{m/s}^2$."
+  },
+  "expectedValue": 3,
+  "tolerance": 0.01,
+  "unit": "m/s²",
+  "wrongValues": [
+    {
+      "value": 7.2,
+      "tol": 0.05,
+      "feedback": {
+        "en": "You used only the mass of the first box. Both boxes move, so add the masses."
+      }
+    },
+    {
+      "value": 5.14,
+      "tol": 0.05,
+      "feedback": {
+        "en": "You used only the mass of the second box. Add both masses."
+      }
+    },
+    {
+      "value": 6,
+      "tol": 0.05,
+      "feedback": {
+        "en": "You divided by the average mass. Divide by the total mass, 5 + 7."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Take both boxes as one system. The mass is $5 + 7 = 12\\ \\text{kg}$. The only outside force is 36 N. So $a = \\frac{36}{12} = 3\\ \\text{m/s}^2$."
+  },
+  "hints": [
+    {
+      "en": "Add the two masses first. Then use $a = F / m$."
+    }
+  ],
+  "tags": [
+    "system-of-objects",
+    "second-law-of-motion"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:19.543Z"
+  }
+}

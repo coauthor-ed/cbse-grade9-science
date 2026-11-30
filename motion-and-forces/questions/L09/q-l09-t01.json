@@ -1,0 +1,97 @@
+{
+  "id": "q-l09-t01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "net-force-calculation",
+  "board": "CBSE",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Asha and Ravi push a cart on a level road from its two ends. Asha pushes it with 8 N to the right, and Ravi pushes it with 5 N to the left. Ignore friction. What is the net force on the cart?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "13 N to the right"
+      },
+      "isCorrect": false,
+      "misconception": "forces-add-ignoring-direction",
+      "feedback": {
+        "en": "13 N is $8 + 5$, the two sizes added as plain numbers. Ravi pushes the other way, so his push works against Asha's."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "3 N to the right"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Opposite directions: subtract, $8 - 5 = 3$ N. Asha's push is the larger one, so the net force points to the right."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "3 N to the left"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The size, $8 - 5 = 3$ N, is right, but check the direction. Which of the two pushes is larger, and which way does it act?"
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The pushes act in opposite directions, so subtract: $8 - 5 = 3$ N. The net force points the way of the larger push, Asha's, to the right."
+  },
+  "hints": [
+    {
+      "en": "Do the two pushes act the same way or opposite ways?"
+    }
+  ],
+  "tags": [
+    "net-force"
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Both children push the cart, so their two forces add up."
+      },
+      "feedback": {
+        "en": "They push from opposite ends in opposite directions. Ravi's push works against Asha's, so the two forces do not add up."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The net force points the way of the smaller push, because the larger push is used up cancelling it."
+      },
+      "feedback": {
+        "en": "Cancelling uses up only 5 N of Asha's 8 N. The 3 N left over still acts the way Asha pushes."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The pushes act in opposite directions, so the smaller one is taken from the larger one."
+      },
+      "feedback": {
+        "en": "Right. $8 - 5 = 3$ N, and the net force points the way of the larger push, to the right."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

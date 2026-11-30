@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-069",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "tissue-culture-uses",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "What must the nutrient medium give to cells in tissue culture?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Sugars and hormones"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Sugars help the cells build new cells, and hormones lead them to divide and form roots and shoots."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Water and light only"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. Water alone gives no food and no hormones, so the cells do not form a mass of cells."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Soil and sunlight"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. The medium is a nutrient jelly or liquid in a clean glass vessel, not soil."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Sugars and sunlight"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sugars are needed, but sunlight is not given by the medium. Hormones are also needed."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The cells need food to build new cells, so the medium has sugars. They also need hormones, which are growth chemicals that lead the cells to divide and later to form roots and a shoot."
+  },
+  "hints": [
+    {
+      "en": "One gives food to build new cells. The other leads the cells to divide."
+    }
+  ],
+  "tags": [
+    "tissue culture"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer E 2026-11-19: key a; source chapter lines 742-743 (medium with simple sugars and hormones); what each one does is from lesson block blk-l10-s4"
+    ],
+    "reviewedAt": "2026-11-19T13:44:26.299Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

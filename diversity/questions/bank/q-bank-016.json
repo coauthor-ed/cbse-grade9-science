@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-016",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "monera-protista-fungi",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A one-celled organism grows on sweet fruit juice. It has a true nucleus and a chitin wall, and it absorbs food. Where does it belong?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Protista, as it is one cell" },
+      "isCorrect": false,
+      "feedback": { "en": "\"One cell with a nucleus means Protista\" is the rule that fails here. Its wall and its feeding point elsewhere." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Fungi, by its wall and food" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. A chitin wall and food absorbed from around it place it in Fungi, even though it is one cell." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Monera, as it has one cell" },
+      "isCorrect": false,
+      "feedback": { "en": "Monera holds prokaryotes. This cell has a true nucleus, so it is a eukaryote." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Plantae, as it has a wall" },
+      "isCorrect": false,
+      "feedback": { "en": "Plant walls are made of cellulose, and plants make their own food. This one absorbs food." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The true nucleus rules out Monera. The chitin wall and food absorbed from around it are the features of Fungi. Fungi are mostly multicellular, but not always, so the number of cells alone does not decide the kingdom."
+  },
+  "hints": [
+    { "en": "Which kingdom has walls made of chitin?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["fungi", "five-kingdom"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

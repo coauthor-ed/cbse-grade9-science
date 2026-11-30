@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-040",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "plant-permanent-tissues",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Water vapour leaves a leaf through its stomata. What happens to the water just behind it in the xylem?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It is pulled up in its place"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The water behind is pulled up to take the place of the water that left. This is the transpiration pull."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It stays where it is"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The water in a xylem column holds together. When water leaves at the top, the whole column moves up a little."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It moves down to the roots"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Water in xylem moves up, from the roots to the leaves. It does not go down."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It moves into the phloem"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Phloem carries food, not this water. The water stays in the xylem and moves up."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "In the xylem, water forms thin, unbroken columns from the roots to the leaves. The water particles hold on to one another. When water vapour leaves through the stomata, the water behind it is pulled up to take its place. This is the transpiration pull, and it helps water move up the plant."
+  },
+  "estimatedTimeSec": 60,
+  "hints": [
+    {
+      "en": "Think about water in a thin tube when some of it leaves at the top."
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer C 2026-11-19: key a; source chapter lines 260-264; columns of water from lesson L06 s5"
+    ],
+    "reviewedAt": "2026-11-19T13:44:22.771Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

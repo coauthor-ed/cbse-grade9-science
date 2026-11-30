@@ -19,7 +19,12 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "No. The carrot phloem cells were alive. A mature xylem vessel is dead, so it cannot divide at all."
+        "en": "No. Think about what was inside the carrot phloem cell that divided in the flask. Does a mature xylem vessel have that too?"
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose this vessel did grow into a whole neem plant. Every new cell would need its own cytoplasm and nucleus. Where inside a mature xylem vessel would they come from?"
+        }
       }
     },
     {
@@ -77,5 +82,33 @@
     "importBatchId": "sprint-duolingo-kurzgesagt",
     "convertedFrom": "semantic-descriptive@1",
     "reviewedAt": "2026-08-31T00:00:00.000Z"
-  }
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Steward's medium made carrot cells divide, so it will make any plant cell divide."
+      },
+      "feedback": {
+        "en": "The carrot cells were living phloem cells. Ask what a cell needs inside it before any medium can help."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Dividing needs living contents, a cytoplasm and a nucleus, and a mature xylem vessel has lost them."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A cell can only make copies of its own kind, so the vessel will make more vessels."
+      },
+      "feedback": {
+        "en": "Making copies of any kind still needs a living cell that can divide."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

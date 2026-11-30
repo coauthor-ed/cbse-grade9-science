@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-032",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "immiscible-sublimation-alloys",
+  "bloomLevel": "remember",
+  "stem": { "en": "A separating funnel is used to separate which kind of mixture?" },
+  "options": [
+    { "id": "a", "text": { "en": "Two liquids that do not mix" } },
+    { "id": "b", "text": { "en": "Two liquids that mix completely" }, "feedback": { "en": "Liquids that mix form no layers, so there is nothing to draw off. These need distillation." } },
+    { "id": "c", "text": { "en": "A solid dissolved in a liquid" }, "feedback": { "en": "A dissolved solid makes no layer. Evaporation or distillation is used." } },
+    { "id": "d", "text": { "en": "Two dry solids" }, "feedback": { "en": "A funnel draws off liquid layers through a tap. Dry solids need a difference such as magnetism or sublimation." } }
+  ],
+  "correctOptionId": "a",
+  "explanation": { "en": "Immiscible liquids, such as mustard oil and water, form two layers. The lower layer is let out through the stopcock first, and then the upper one. Liquids that mix have no layers, so a funnel cannot separate them." },
+  "hints": [
+    { "en": "The funnel lets out one layer at a time. Which mixtures form layers?" }
+  ],
+  "tags": ["separating-funnel", "immiscible"],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged; options in chapter words, feedback and explanation added"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

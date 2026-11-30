@@ -1,0 +1,138 @@
+{
+  "id": "q-bank-058",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "ultrasound-infrasound-and-sonar",
+  "bloomLevel": "understand",
+  "prompt": {
+    "en": "Explain how ultrasonic waves are used to detect hidden internal cracks and flaws inside large metallic blocks used in construction."
+  },
+  "rubric": [
+    {
+      "id": "transmission-setup",
+      "label": {
+        "en": "Ultrasonic waves are passed through one side of the metal block towards detectors on the opposite side"
+      },
+      "level1": {
+        "en": "Where is the ultrasound beamed into the block, and where are the detectors positioned?"
+      },
+      "clue": {
+        "en": "Ultrasound is sent through one face of the metal block while detectors receive the transmitted waves on the opposite face."
+      },
+      "level2Template": {
+        "en": "Ultrasonic waves are passed through one side of the metal block and received by ___ placed on the opposite side."
+      },
+      "accepted": [
+        "detectors",
+        "acoustic detectors",
+        "sensors",
+        "ultrasonic detectors",
+        "receivers"
+      ]
+    },
+    {
+      "id": "flawless-propagation",
+      "label": {
+        "en": "In a defect-free metal block, the ultrasound passes straight through to reach all detectors uniformly"
+      },
+      "level1": {
+        "en": "What happens to the ultrasonic waves if the metal block contains no internal flaws?"
+      },
+      "clue": {
+        "en": "Without any cracks or voids, the ultrasound travels straight through the continuous metal to the detectors."
+      },
+      "level2Template": {
+        "en": "If the metal block has no defects, the ultrasound travels straight through and is detected ___."
+      },
+      "accepted": [
+        "completely",
+        "fully",
+        "without interruption",
+        "uniformly",
+        "by all detectors",
+        "normally"
+      ]
+    },
+    {
+      "id": "defect-reflection",
+      "label": {
+        "en": "If there is a crack or void, the ultrasound reflects back from the flaw, causing a drop or absence of signal at the opposite detector"
+      },
+      "level1": {
+        "en": "What happens when the ultrasonic wave encounters an internal crack or hole?"
+      },
+      "clue": {
+        "en": "Any crack acts as an internal boundary that reflects the ultrasound back, preventing it from reaching the detector opposite."
+      },
+      "level2Template": {
+        "en": "When ultrasound strikes an internal crack, it is reflected back, indicating a flaw because the opposite detector receives ___."
+      },
+      "accepted": [
+        "no signal",
+        "a weakened signal",
+        "reduced signal",
+        "no ultrasound",
+        "partial signal",
+        "less ultrasound"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setup"
+      },
+      "text": {
+        "en": "Ultrasonic waves are passed through one side of the metal block and received by ___ placed on the opposite side."
+      },
+      "rubricId": "transmission-setup"
+    },
+    {
+      "eyebrow": {
+        "en": "Defect-free condition"
+      },
+      "text": {
+        "en": "If the metal block has no defects, the ultrasound travels straight through and is detected ___."
+      },
+      "rubricId": "flawless-propagation"
+    },
+    {
+      "eyebrow": {
+        "en": "Flaw detection"
+      },
+      "text": {
+        "en": "When ultrasound strikes an internal crack, it is reflected back, indicating a flaw because the opposite detector receives ___."
+      },
+      "rubricId": "defect-reflection"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "tags": [
+    "ultrasound",
+    "flaw-detection",
+    "cbse-descriptive",
+    "industrial-testing"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "explanation": {
+    "en": "Ultrasonic waves are sent through one face of a metal block and detectors on the opposite face receive them. If the metal is solid, the waves pass straight through and every detector gets a signal. A crack or hole reflects the waves back, so the detector behind it gets a weak signal or none, and this shows the flaw."
+  },
+  "hints": [
+    {
+      "en": "Think about what the detector on the far side of the block receives when the metal has no crack."
+    },
+    {
+      "en": "Now say what a crack does to the wave, and what the detector then shows."
+    }
+  ]
+}

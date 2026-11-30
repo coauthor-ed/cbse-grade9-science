@@ -58,11 +58,13 @@ export class MoistChamberScene extends SvgScene {
     if (landed) LANDED.forEach((u) => { s += `<circle cx="${bx + bw * u}" cy="${ry - 2}" r="4.5" ${fill(MOULDK)}/>`; });
     if (day >= 2) {
       const n = day === 2 ? 2 : 9, h = day === 2 ? 14 : 34;
+      s += '<g data-narr="mould">';
       for (let i = 0; i < n; i++) {
         const u = day === 2 ? [0.36, 0.62][i] : (i + 0.5) / 9, x = cx - rx + 2 * rx * u, q = h * (0.8 + (i % 3) * 0.16);
         s += `<ellipse cx="${x}" cy="${ry - q * 0.42}" rx="${day === 2 ? 30 : 36}" ry="${q * 0.7}" style="fill:${MOULD};opacity:.62;filter:url(#pa-soft)"/>`;
         for (let k = -5; k <= 5; k++) { const e = (k * 7 + i * 13) % 5; s += `<path d="M${x + k * 2} ${ry + 2}Q${x + k * 4 + e} ${ry - q * 0.6} ${x + k * 6.4} ${ry - q + Math.abs(k) * 1.6}" ${stroke(MOULD, 1.6)}/><circle cx="${x + k * 6.4}" cy="${ry - q + Math.abs(k) * 1.6 - 2}" r="${2.2 + (i + k + 5) % 2}" ${fill(MOULDK)}/>`; }
       }
+      s += '</g>';
     }
     if (lid === 'on') s += `<g class="sv-pop"><path d="${pathRoundRect(bx - 14, top - 22, bw + 28, 26, 10)}" style="fill:url(#pa-metal) ${STEEL};stroke:${SD};stroke-width:2.4"/><rect x="${bx}" y="${top - 18}" width="${bw}" height="4" rx="2" ${fill(SL)}/><path d="${pathRoundRect(W / 2 - 26, top - 36, 52, 16, 6)}" style="fill:url(#pa-metal) ${SD};stroke:${SD};stroke-width:2"/></g>`;
     else {
@@ -120,7 +122,7 @@ export class MoistChamberScene extends SvgScene {
     const c = stalks[1], tx = W * c[0], ty = H * c[1], rs = P ? 28 : 36, dot = P ? 4.2 : 5.2, rnd = (i) => ((i * 7919) % 101) / 101;
     for (let i = 0; i < 24; i++) { const ring = Math.floor(i / 8), a = -Math.PI * (0.1 + 0.8 * ((i % 8) + (ring % 2) * 0.5) / 7.5), q = rs * (0.95 + ring * 0.42 + rnd(i + 3) * 0.16); sp += `<circle cx="${tx + Math.cos(a) * q * 1.5}" cy="${ty - rs * 0.3 + Math.sin(a) * q}" r="${dot}" style="fill:var(--sim-strata-6)"/>`; }
     for (const [u, v] of [[0.2, 0.46], [0.8, 0.44]]) for (let i = 0; i < 9; i++) sp += `<circle cx="${W * u + ((i % 3) - 1) * rs * 0.44}" cy="${H * v - rs * 0.7 + (Math.floor(i / 3) - 1) * rs * 0.44}" r="${dot * 0.72}" style="fill:var(--sim-strata-6)"/>`;
-    s += `<g${o('hyphae')}>${hy}</g><g${o('sac')}>${sacs}</g><g${o('spores')}>${sp}</g>`;
+    s += `<g data-narr="hyphae"${o('hyphae')}>${hy}</g><g data-narr="sac"${o('sac')}>${sacs}</g><g data-narr="spores"${o('spores')}>${sp}</g>`;
     const c1 = this.tl.chip();
     const T = { hyphae: 'Hyphae: the threads', sac: 'Sporangium: the sac', spores: 'Spores: millions from one colony' };
     if (c1) s += label(W / 2, 28, T[c1.id], { size: P ? 15 : 21, display: true });

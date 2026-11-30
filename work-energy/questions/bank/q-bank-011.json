@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-011",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "work-energy-theorem-and-forms",
+  "bloomLevel": "analyse",
+  "assertion": {
+    "en": "The SI unit of both work and energy is the joule ($\\mathrm{J}$)."
+  },
+  "reason": {
+    "en": "Energy is defined as the capacity to do work, so any change in energy is measured by the amount of work done."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true. Because energy is defined as the capacity to do work, work and energy represent the same physical dimension and share the same unit, so Reason directly explains Assertion."
+    },
+    "c": {
+      "en": "The Reason is true: energy is defined as the capacity of an object to do work."
+    },
+    "d": {
+      "en": "The Assertion is true: both work and energy are measured in joules in the SI system."
+    }
+  },
+  "explanation": {
+    "en": "Energy is defined as the capacity to do work. An object that possesses energy can exert a force on another object and do work on it, transferring energy in the process. Because work done is the measure of energy transferred ($W = \\Delta E$), both work and energy have identical physical dimensions and are measured in the same SI unit, the joule ($\\mathrm{J}$). Thus, both Assertion and Reason are true, and Reason is the correct explanation of Assertion."
+  },
+  "hints": [
+    {
+      "en": "Reflect on how the definition of energy as the capacity to do work relates to its unit."
+    }
+  ],
+  "tags": [
+    "joule",
+    "units",
+    "work-energy-relation",
+    "james-joule"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

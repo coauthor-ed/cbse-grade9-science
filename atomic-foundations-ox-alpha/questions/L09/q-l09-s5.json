@@ -10,7 +10,7 @@
     {
       "id": "a",
       "text": {
-        "en": "Its ions are held in fixed places, so no charge can travel through the crystal."
+        "en": "Its ions are held in fixed places in the crystal."
       },
       "isCorrect": true
     },
@@ -19,14 +19,21 @@
       "text": {
         "en": "The crystal has no charges at all until it is put in water."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "water-makes-ions",
+      "feedback": {
+        "en": "The ions formed when an electron moved from sodium to chlorine, long before any water. A dry crystal is already full of Na⁺ and Cl⁻. Water does not make them, and what matters for the bulb is whether they can move."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Salt contains no electrons, so no current can pass."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Na⁺ and Cl⁻ both still have electrons: Na⁺ has 10 and Cl⁻ has 18. The bulb stays dark for a different reason, which is about whether charge can move."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -46,6 +53,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A current is moving charge, and ions that are held in place cannot move, however many of them there are."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Ions cannot carry charge, because only electrons can carry a current."
+      },
+      "feedback": {
+        "en": "Ions are charged, so they can carry charge if they are free to move. In a solid crystal they are not free, and that is what matters here."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A hard crystal is too solid for electricity to go through."
+      },
+      "feedback": {
+        "en": "Hardness does not stop a current: a metal wire is hard and carries one. What matters is whether charges can move, not how hard the material is."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

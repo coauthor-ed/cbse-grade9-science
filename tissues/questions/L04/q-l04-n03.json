@@ -29,7 +29,13 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "No. Type B had no shoot tip either, yet it grew. It grew from the bud at its node."
+        "en": "No. Type B did not need the top end of the cane to grow. Its new shoot came from the bud at its node, where cells can still divide."
+      },
+      "misconception": "tis-meristem-only-at-tips",
+      "whatIf": {
+        "text": {
+          "en": "Suppose only the top end of a cane could start a new plant. Then a node with a bud would not be enough to sprout. Type B had only a node with a bud, and it sprouted."
+        }
       }
     },
     {
@@ -40,7 +46,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "No. Most cells of a grown stem do not divide. The difference that matters here is the node, not the water."
-      }
+      },
+      "misconception": "tis-growth-everywhere"
     },
     {
       "id": "d",
@@ -54,6 +61,33 @@
     }
   ],
   "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Any piece of stem will grow into a plant if it is given enough water."
+      },
+      "feedback": {
+        "en": "Type A pieces did not sprout, so not every piece of stem can grow. A piece needs cells that can still divide to start a new shoot."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Type B had a node with a bud, where cells can still divide."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Only a piece of stem with a growing tip can sprout, and type B had one."
+      },
+      "feedback": {
+        "en": "Type B sprouted from the bud at its node, where cells can still divide. A piece needs such cells, not the top end of the cane."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
   "explanation": {
     "en": "Type B had a node with a bud, where cells can still divide and make a new shoot. Type A was only a piece of internode, with no node and no bud, so it had no dividing cells to start new growth. This is why farmers plant sugarcane pieces that each carry at least one node."
   },

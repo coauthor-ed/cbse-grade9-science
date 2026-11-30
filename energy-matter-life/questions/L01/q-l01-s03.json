@@ -1,0 +1,99 @@
+{
+  "id": "q-l01-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Several winters pass with very little snowfall in a mountain valley. Which statement describes what follows?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Less meltwater reaches the lake, so less water is left for grass."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. A change in the snow reaches the lake, and then the living things."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Only the snow changes, and the lake and grass stay as they were."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The snow feeds the lake, so a change in the snow does not stay in the snow."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The lake gets deeper, as the snow no longer sits on the mountains above."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Less snow means less meltwater, so the lake gets less water, not more."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The air warms at once, so the lake gets more water than usual."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Less snowfall does not warm the air at once, and it gives the lake less water."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Less snow means less meltwater, so the lake gets lower and the grass gets less water. A disturbance in one sphere has reached two others."
+  },
+  "hints": [
+    {
+      "en": "Follow the water from the snow to the grass."
+    }
+  ],
+  "tags": [
+    "disturbance",
+    "cryosphere",
+    "hydrosphere",
+    "cascade"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:36.081Z",
+    "reviewedBy": "review-bar"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Snow and lake water are the same water. Snow stores it on the peak, and melting sends it down to the lake."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Snow and lake water are two different supplies, so the lake gets water only from rain."
+      },
+      "feedback": {
+        "en": "Snow is solid water. When it melts, the water runs downhill into the lake, so the snow is one of the lake's supplies."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A lake always keeps the same amount of water, so the melt makes no difference."
+      },
+      "feedback": {
+        "en": "A lake gains water from meltwater and loses water in other ways. When the melt becomes smaller, the lake gets lower."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

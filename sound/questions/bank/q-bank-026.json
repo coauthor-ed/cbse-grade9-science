@@ -1,0 +1,54 @@
+{
+  "id": "q-bank-026",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "wave-characteristics-and-speed",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A loudspeaker at a sports ground in Chandigarh plays a steady sound of frequency $680\\ \\mathrm{Hz}$. Its wavelength in the air is $0.50\\ \\mathrm{m}$. Find the speed of the sound, in m/s."
+  },
+  "expectedValue": 340,
+  "tolerance": 1,
+  "unit": "m/s",
+  "explanation": {
+    "en": "The relationship between wave speed ($v$), frequency ($\\nu$), and wavelength ($\\lambda$) is given by the wave formula $v = \\nu \\lambda$. Substituting the given values: $v = 680\\ \\mathrm{Hz} \\times 0.50\\ \\mathrm{m} = 340\\ \\mathrm{m/s}$."
+  },
+  "hints": [
+    {
+      "en": "Use the wave equation relating speed, frequency, and wavelength: $v = \\nu \\lambda$."
+    },
+    {
+      "en": "Multiply the frequency of $680\\ \\mathrm{Hz}$ by the wavelength of $0.50\\ \\mathrm{m}$."
+    }
+  ],
+  "tags": [
+    "wave-equation",
+    "speed-of-sound",
+    "frequency",
+    "wavelength",
+    "numerical"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: 'pure musical tone' (tone is defined in L05) replaced by 'steady sound'; stem shortened; key unchanged"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 1360,
+      "feedback": {
+        "en": "This divides the frequency by the wavelength. Speed is frequency multiplied by wavelength."
+      }
+    },
+    {
+      "value": 680.5,
+      "feedback": {
+        "en": "This adds the two numbers. Multiply frequency and wavelength instead."
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "q-bank-023",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "monera-protista-fungi",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "A scientist records four organisms, P, Q, R and S. All four have a true nucleus.\n\n- P: one cell, chitin wall, absorbs food from fruit juice.\n- Q: many cells, chitin walls, threads spread through dead wood, absorbs food.\n- R: one cell, cellulose wall, makes food in sunlight.\n- S: many cells, cellulose walls, makes food in sunlight.\n\nWhich two belong to the same kingdom?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "R and S: both have cellulose walls and make food" },
+      "isCorrect": false,
+      "feedback": { "en": "Plants are multicellular. R is one cell with a cellulose wall, so it is a protist, while S is a plant." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "P and R: both are one cell with a true nucleus" },
+      "isCorrect": false,
+      "feedback": { "en": "\"One cell with a nucleus means Protista\" fails for P. Its chitin wall and absorbed food place it in Fungi." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "P and Q: both have chitin walls and absorb food" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. P looks like a single cell and Q like threads, but a chitin wall and absorbed food make both Fungi." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Q and S: both are many cells with cell walls" },
+      "isCorrect": false,
+      "feedback": { "en": "Having a wall is not enough. Q's chitin wall and absorbed food make it Fungi, while S makes food and is a plant." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "All four are eukaryotes, so none is Monera. R is one cell with a cellulose wall, which fits Protista, and S is many-celled and makes food, which fits Plantae. P and Q both have chitin walls and absorb their food, so both are Fungi, even though P is one cell. They look unlike, yet they share a kingdom."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      { "blockRef": "explanations/bank/exp-q-bank-023-s01.json" },
+      { "blockRef": "explanations/bank/exp-q-bank-023-s02.json" },
+      { "blockRef": "explanations/bank/exp-q-bank-023-s03.json" }
+    ]
+  },
+  "hints": [
+    { "en": "Do not stop at the number of cells. Check the wall material and the food together." }
+  ],
+  "estimatedTimeSec": 120,
+  "tags": ["fungi", "protista", "five-kingdom", "olympiad"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

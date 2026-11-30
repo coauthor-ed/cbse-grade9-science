@@ -6,7 +6,7 @@ You met viruses in earlier classes. A virus contains genetic material, as living
 <!-- STEP -->
 ## Inactive Outside a Host
 
-Outside a host cell, a virus stays inactive. Inside one, the host cell itself makes new copies of the virus. Press **Enter a cell** to watch this happen.
+Outside a host cell, a virus stays inactive. Inside one, the host cell itself makes new copies of the virus. <!-- CUE:focus.all -->Press **Enter a cell** to watch this happen.
 
 <!-- STEP -->
 ## Outside the Five Kingdoms

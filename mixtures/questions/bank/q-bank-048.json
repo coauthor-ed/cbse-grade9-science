@@ -1,0 +1,40 @@
+{
+  "id": "q-bank-048",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "suspensions",
+  "bloomLevel": "understand",
+  "prompt": { "en": "Muddy water left in a jar takes days to clear. A tube of the same water, spun in a centrifuge, clears in a few minutes. Explain this in two points:\n1. Why the mud moves to the bottom of the tube.\n2. Why the spin is so much faster than waiting." },
+  "rubric": [
+    {
+      "id": "denser",
+      "label": { "en": "Says mud is denser than water, so in the spin it moves outwards, which is towards the bottom of the tube" },
+      "level1": { "en": "Which is denser, mud or water?" },
+      "clue": { "en": "In the spinning machine, the denser part moves outwards, and outwards is the bottom of the tube." },
+      "level2Template": { "en": "Mud is ___ than water, so it moves outwards, to the bottom of the tube." },
+      "accepted": ["denser", "more dense", "heavier"]
+    },
+    {
+      "id": "stronger-push",
+      "label": { "en": "Says the outward push in the spinning machine is much stronger than the pull of gravity, so the same sinking happens much faster" },
+      "level1": { "en": "Compare the outward push in the machine with the pull of gravity in the jar." },
+      "clue": { "en": "The mud was already sinking in the jar. The spin pushes it far harder than gravity pulls." },
+      "level2Template": { "en": "The outward push in the spinning machine is much ___ than the pull of gravity, so the sinking takes minutes." },
+      "accepted": ["stronger", "greater", "bigger", "larger"]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "Point 1: Where the mud goes" }, "text": { "en": "Mud is ___ than water, so it moves outwards, to the bottom of the tube." }, "rubricId": "denser" },
+    { "eyebrow": { "en": "Point 2: Why it is fast" }, "text": { "en": "The outward push in the spinning machine is much ___ than the pull of gravity, so the sinking takes minutes." }, "rubricId": "stronger-push" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "mode": "full-answer",
+  "explanation": { "en": "Mud is denser than water. In the spin, the denser part moves outwards through the water, and outwards is the bottom of the tube. The mud was sinking in the jar too, pulled by gravity, but very slowly. The outward push in the machine is much stronger than gravity, so the same sinking takes minutes instead of days." },
+  "hints": [
+    { "en": "Was the mud sinking in the jar as well?" },
+    { "en": "What does the spin add that the jar does not have?" }
+  ],
+  "tags": ["centrifugation", "density"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten for L07 (old 048 SD tagged daily; now test)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

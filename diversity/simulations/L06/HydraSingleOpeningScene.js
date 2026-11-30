@@ -71,10 +71,7 @@ export class HydraSingleOpeningScene extends SvgScene {
     for (const side of [-1, 1]) g += `<path d="M${X(side * 14)} ${Y(36)}C${X(side * 18)} ${Y(100)} ${X(side * 16)} ${Y(140)} ${X(side * 18)} ${Y(140)}C${X(side * 26)} ${Y(190)} ${X(side * 26)} ${Y(236)} ${X(side * 15)} ${Y(258)}" ${stroke(lit ? lc('seaDeep') : LIT, lit ? 8 : 6, 'stroke-linecap:round')}/>`;
     if (lit) for (let i = 0; i < 6; i++) for (const side of [-1, 1]) { const y = 62 + i * 34, w = 40; g += `<circle cx="${X(side * (w - 8))}" cy="${Y(y)}" r="${n1(5 * s)}" ${fill(LIT, `stroke:${DARK};stroke-width:2`)}/>`; }
     if (step === 2) {
-      g += flowArrow([X(-74), Y(346)], [X(-20), Y(338)], [X(-5), Y(286)], lc('red'), 7);
-      g += flowArrow([X(5), Y(286)], [X(20), Y(338)], [X(74), Y(346)], WASTE, 7);
-      g += seaLabel(X(-98), Y(364), 'Food in', { size: 17 }) + seaLabel(X(98), Y(364), 'Waste out', { size: 17 });
-      g += tag(P ? W - 62 : X(150), P ? Y(216) : Y(240), X(0), Y(272), 'One opening');
+      g += `<g data-narr="opening">${flowArrow([X(-74), Y(346)], [X(-20), Y(338)], [X(-5), Y(286)], lc('red'), 7)}${flowArrow([X(5), Y(286)], [X(20), Y(338)], [X(74), Y(346)], WASTE, 7)}${seaLabel(X(-98), Y(364), 'Food in', { size: 17 })}${seaLabel(X(98), Y(364), 'Waste out', { size: 17 })}${tag(P ? W - 62 : X(150), P ? Y(216) : Y(240), X(0), Y(272), 'One opening')}</g>`;
     } else if (step === 0) {
       g += tag(P ? 60 : X(-190), P ? 28 : Y(350), X(-130), Y(320), 'Tentacles');
       g += tag(P ? W - 60 : X(190), Y(236), X(0), Y(272), 'Opening', { dot: true });

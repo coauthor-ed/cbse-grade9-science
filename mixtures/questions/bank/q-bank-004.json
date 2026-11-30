@@ -1,0 +1,21 @@
+{
+  "id": "q-bank-004",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "mixture-tests",
+  "bloomLevel": "evaluate",
+  "stem": { "en": "A student uses the three bench tests: the beam, the clock and the filter paper. Is each statement true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "If a beam path is seen from the side, the mixture is heterogeneous." }, "isTrue": true },
+    { "id": "2", "text": { "en": "If nothing settles in ten minutes, the mixture must be a solution." }, "isTrue": false },
+    { "id": "3", "text": { "en": "If nothing stays on the filter paper, the mixture must be a solution." }, "isTrue": false },
+    { "id": "4", "text": { "en": "The tests cannot tell a weak salt solution from a strong one." }, "isTrue": true }
+  ],
+  "explanation": { "en": "A beam path means particles are scattering light, so the mixture is heterogeneous. Milk in water does not settle and leaves nothing on the paper, yet it shows a beam path. So the clock or the paper alone cannot prove a solution. All three tests say only whether a mixture is a solution, not how much salt is in it." },
+  "hints": [
+    { "en": "Think of milk in water. Which tests does it pass, and which does it fail?" }
+  ],
+  "tags": ["three-tests", "solution"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten for L01 (was a colloid A-R before its lesson)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

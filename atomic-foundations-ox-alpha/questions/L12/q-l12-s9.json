@@ -10,23 +10,29 @@
     {
       "id": "a",
       "text": {
-        "en": "Yes. 8:2 is the same ratio as 4:1, so both students have the same compound."
+        "en": "Yes. The ratio is the same, so both students have the same compound."
       },
       "isCorrect": true
     },
     {
       "id": "b",
       "text": {
-        "en": "No. The numbers are different, so they must have two different compounds."
+        "en": "No. They have two different compounds."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "The numbers 8 and 2 are bigger than 4 and 1, but the law is about the ratio and not about the numbers. Dividing 8:2 by 2 gives 4:1, so student Y simply used twice as much of each element."
+      }
     },
     {
       "id": "c",
       "text": {
-        "en": "We cannot say, because the law only holds for samples made in the same place."
+        "en": "We cannot say. The law only holds for samples made in the same place."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "The law holds wherever a compound comes from. Pure water gives 1:8 whether it came from the Ganga, a borewell or the sea, and a copper oxide gives its own fixed ratio from any place."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -45,6 +51,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "8:2 is the same ratio as 4:1, because dividing both numbers by 2 gives 4:1."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The two results have different numbers, so one of the students must have made a mistake."
+      },
+      "feedback": {
+        "en": "Different numbers do not mean a mistake. Student Y used twice as much of each element, so every number doubled and the ratio stayed the same."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Both samples are oxides of copper, so the ratio must be the same whatever the numbers."
+      },
+      "feedback": {
+        "en": "Two oxides of the same element can have different ratios, as carbon's two oxides do in Lesson 2. Here the ratios agree because 8:2 simplifies to 4:1, and not only because both are oxides."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

@@ -1,0 +1,32 @@
+{
+  "id": "q-bank-013",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "balance-laws-dalton",
+  "bloomLevel": "remember",
+  "stem": { "en": "Some symbols come from old Latin names. Put each English name and each Latin name under its symbol." },
+  "categories": [
+    { "id": "k", "label": { "en": "K" } },
+    { "id": "fe", "label": { "en": "Fe" } },
+    { "id": "cu", "label": { "en": "Cu" } },
+    { "id": "ag", "label": { "en": "Ag" } }
+  ],
+  "chips": [
+    { "id": "chip-potassium", "text": { "en": "potassium" }, "correctCategoryId": "k" },
+    { "id": "chip-kalium", "text": { "en": "kalium" }, "correctCategoryId": "k" },
+    { "id": "chip-iron", "text": { "en": "iron" }, "correctCategoryId": "fe" },
+    { "id": "chip-ferrum", "text": { "en": "ferrum" }, "correctCategoryId": "fe" },
+    { "id": "chip-copper", "text": { "en": "copper" }, "correctCategoryId": "cu" },
+    { "id": "chip-cuprum", "text": { "en": "cuprum" }, "correctCategoryId": "cu" },
+    { "id": "chip-silver", "text": { "en": "silver" }, "correctCategoryId": "ag" },
+    { "id": "chip-argentum", "text": { "en": "argentum" }, "correctCategoryId": "ag" }
+  ],
+  "explanation": { "en": "These four symbols do not match the English names. Each comes from an older Latin name. Potassium is kalium, so K. Iron is ferrum, so Fe. Copper is cuprum, so Cu. Silver is argentum, so Ag." },
+  "hints": [
+    { "en": "Look at the first letters of each Latin name." }
+  ],
+  "tags": ["symbols", "elements"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

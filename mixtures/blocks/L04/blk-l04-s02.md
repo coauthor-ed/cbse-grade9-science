@@ -3,11 +3,11 @@
 <!-- STEP -->
 ## Heat, then cool
 
-Heat the flask and the liquid turns to vapour. Cool the vapour and it turns back into liquid, and that liquid drips into a separate vessel.
+Heat the <!-- CUE:focus.flask -->flask and the liquid turns to vapour. Cool the vapour and it turns back into liquid, and that liquid drips into a separate <!-- CUE:focus.vessel -->vessel.
 
 This process is called **distillation**, and the liquid collected is called the **distillate**.
 
-Heat the flask and watch what reaches the vessel. When the reading starts to climb again, change the vessel.
+Heat the flask and watch what reaches the vessel. When the <!-- CUE:focus.reading -->reading starts to climb again, change the vessel.
 
 <!-- STEP -->
 ## Why A comes first

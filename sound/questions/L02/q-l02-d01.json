@@ -1,0 +1,103 @@
+{
+  "id": "q-l02-d01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "_comment": "P-144 check inside the refute detour L02-d-space-silence (misconception sound-needs-no-medium).",
+  "stem": {
+    "en": "Two astronauts float in space outside their space station, not touching the station or anything else. There is no air around them. One of them speaks, and her radio is switched off. In which case can the other astronaut hear her voice?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "If she shouts loudly enough, from 2 m away."
+      },
+      "isCorrect": false,
+      "misconception": "sound-needs-no-medium",
+      "feedback": {
+        "en": "A louder voice pushes harder on what is around it. What is there between the two helmets for her voice to push on?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "If she stands 10 cm away, helmets not touching."
+      },
+      "isCorrect": false,
+      "misconception": "sound-needs-no-medium",
+      "feedback": {
+        "en": "10 cm is a short gap, but what is in that gap? Could the voice cross it, however short it is?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "If she presses her helmet against his helmet."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. With the two helmets touching, he can hear her voice."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "From any distance, but her voice arrives a little late."
+      },
+      "isCorrect": false,
+      "misconception": "sound-needs-no-medium",
+      "feedback": {
+        "en": "On Earth, a far voice does arrive a little late, carried by the air. What would carry it here?"
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Between two helmets that do not touch there is almost no matter, so her voice cannot cross that gap, however loud she is or however close she stands. When the helmets are pressed together, there is matter all the way from her mouth to his ear: air, solid helmet, solid helmet, air. Sound travels through solids and gases, just as the scratch travelled through the desk."
+  },
+  "hints": [
+    {
+      "en": "What does sound need in order to travel?"
+    },
+    {
+      "en": "In which case is there matter all the way from her mouth to his ear?"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Pressing the helmets together makes her voice louder, loud enough to cross the empty space."
+      },
+      "feedback": {
+        "en": "Her voice is just as loud either way. What changes is what lies between the two of them."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Close together, the gap of empty space is too thin to stop the sound."
+      },
+      "feedback": {
+        "en": "Even a very thin gap with no matter in it carries no sound. The touching helmets leave no gap at all."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The touching helmets are solid, and sound travels through solids, so there is matter all the way from her mouth to his ear."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "tags": [
+    "medium",
+    "vacuum",
+    "detour"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "q-bank-041",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch8",
+  "topicId": "bohr-stability",
+  "bloomLevel": "remember",
+  "stem": { "en": "Put these pictures of the atom in the order they were proposed, earliest first." },
+  "items": [
+    { "id": "1", "text": { "en": "A tiny solid ball that cannot be divided" } },
+    { "id": "2", "text": { "en": "A sphere of positive charge with electrons set in it" } },
+    { "id": "3", "text": { "en": "A tiny nucleus with electrons revolving around it" } },
+    { "id": "4", "text": { "en": "A nucleus with electrons in fixed shells" } },
+    { "id": "5", "text": { "en": "A nucleus with electron clouds around it" } }
+  ],
+  "correctOrder": ["1", "2", "3", "4", "5"],
+  "explanation": { "en": "Dalton's solid ball came first. The electron showed that atoms have parts, so Thomson put electrons in a sphere of positive charge. The gold foil results led Rutherford to a tiny nucleus. Bohr then put the electrons in fixed shells. Today we picture electron clouds, because electrons do not follow fixed paths." },
+  "hints": [
+    { "en": "Each new picture fixed something the one before could not explain." }
+  ],
+  "tags": ["atom-models", "history"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

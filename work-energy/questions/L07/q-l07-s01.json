@@ -12,7 +12,11 @@
    "text": {
     "en": "It is less, because the push needs less force."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "misconception": "machine-saves-work",
+   "feedback": {
+    "en": "This answer lets the smaller force decide the work. Work is force $\\times$ distance. The push is smaller, but look at how far the box moves along the ramp compared with the straight lift. What does the box hold at the top in each case?"
+   }
   },
   {
    "id": "b",
@@ -26,14 +30,26 @@
    "text": {
     "en": "It is more, because the box moves a longer distance along the ramp."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "misconception": "ramp-more-work",
+   "whatIf": {
+    "text": {
+     "en": "Suppose the longer path did put more work into the box. Then the box on the platform would hold more potential energy, $mgh$, than a box lifted straight up. But its mass and the height of the platform are the same both times, so $mgh$ at the top is the same. Where would the extra energy have gone?"
+    }
+   },
+   "feedback": {
+    "en": "This answer counts the longer distance but keeps the force as large as a straight lift. On the ramp the push is smaller. Work is force $\\times$ distance: what happens to each one?"
+   }
   },
   {
    "id": "d",
    "text": {
     "en": "It is zero, because the box moves along the ramp."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "The box does rise: it ends up on the platform. Your push moves it along the ramp, in the direction of the push, so the push does work. How much energy does the box gain on the way up?"
+   }
   }
  ],
  "correctOptionId": "b",
@@ -56,5 +72,33 @@
   "status": "human-approved",
   "flags": [],
   "reviewedAt": "2026-10-03T04:16:02.996Z"
- }
+ },
+ "confidence": true,
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "A smaller push always means less work is done."
+   },
+   "feedback": {
+    "en": "Work is force $\\times$ distance. On the ramp the push is smaller, but it acts over a longer distance, and the box still gains $mgh$ at the top."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "The box travels further on the ramp, so more work goes into it."
+   },
+   "feedback": {
+    "en": "The push on the ramp is smaller by the same factor that the path is longer, $F' \\times L = mgh$. The box gains the same $mgh$ either way."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "$F' \\times L = mgh$: the box gains the same $mgh$ at the top either way."
+   }
+  }
+ ],
+ "correctReasonId": "r3"
 }

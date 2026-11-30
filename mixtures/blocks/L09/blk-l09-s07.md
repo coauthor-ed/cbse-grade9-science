@@ -22,7 +22,7 @@ Real mills add more cleaning steps to take out the colour.
 <!-- STEP -->
 ## Four more questions you can answer
 
-The same page asked other questions, and you can now answer them all. Pick one to see it.
+The same page asked other questions, and you can now answer them all. <!-- CUE:focus.all -->Pick one to see it.
 
 **Why does mud settle, but not milk?** Mud grains are larger than 1000 nm, so they sink. Milk is a colloid: its particles are too small to settle, and they stay spread through the liquid.
 

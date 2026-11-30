@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-035",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "pitch-loudness-and-hearing",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Aarav plays the note Sa on a harmonium at $256$ Hz. He then plays the Sa one octave higher. What is its frequency, in Hz?"
+  },
+  "expectedValue": 512,
+  "tolerance": 0,
+  "unit": "Hz",
+  "explanation": {
+    "en": "An octave higher corresponds to twice the frequency of the original musical note: $\\nu_{\\text{octave}} = 2 \\times \\nu = 2 \\times 256\\ \\mathrm{Hz} = 512\\ \\mathrm{Hz}$."
+  },
+  "hints": [
+    {
+      "en": "An octave jump doubles the frequency of vibration."
+    }
+  ],
+  "tags": [
+    "octave",
+    "frequency",
+    "pitch"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: stem gave the answer rule (\"exactly twice the frequency\"); now the student must know what an octave is"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 128,
+      "feedback": {
+        "en": "This halves the frequency, which gives the Sa one octave lower. A higher octave doubles it."
+      }
+    },
+    {
+      "value": 768,
+      "feedback": {
+        "en": "This multiplies by $3$. One octave up means exactly twice the frequency."
+      }
+    }
+  ]
+}

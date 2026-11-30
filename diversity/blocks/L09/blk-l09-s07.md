@@ -6,4 +6,4 @@ Fill in the levels for the tiger and the lion. Pick a group for each level, star
 <!-- STEP -->
 ## Write Both Names
 
-Now choose print or handwriting, build both scientific names and watch the preview. Press **Check**: a red slot tells you what to fix. There is no timer.
+<!-- CUE:focus.all -->Now choose print or handwriting, build both scientific names and watch the preview. Press **Check**: a red slot tells you what to fix. There is no timer.

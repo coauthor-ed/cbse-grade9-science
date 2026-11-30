@@ -1,0 +1,74 @@
+{
+  "id": "q-l06-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Two mountains stand over one valley. One is covered with grass, the other with barren rock. How do their mountain breezes compare after sunset?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "They must be exactly the same, because the Sun and the valley are the same."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Different surfaces take in and give out heat differently, so the two can differ."
+      },
+      "probe": {
+        "en": "Think of a grass slope and a bare rock slope at sunset. Do they take in heat and give it out in the same way? What would that mean for the air above each of them?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "They can differ, as rock and grass heat and cool differently."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Rock and grass take in and give out heat differently, so the air that flows down from each can differ."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only the rock mountain has a breeze at night."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Any slope cools after sunset, so both mountains have a mountain breeze."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "They are the same, as both end in one valley."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ending in one valley does not make them the same. The air starts over different surfaces."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Surfaces take in and give out heat differently, so the two breezes can differ. Both slopes cool after sunset, so a mountain breeze forms on both."
+  },
+  "hints": [
+    {
+      "en": "Think about how grass and bare rock take in and give out heat."
+    }
+  ],
+  "tags": [
+    "local-winds",
+    "albedo",
+    "mountain-breeze"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:55.057Z",
+    "reviewedBy": "review-bar"
+  }
+}

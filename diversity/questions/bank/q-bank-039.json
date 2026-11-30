@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-039",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "simple-animals",
+  "bloomLevel": "understand",
+  "stem": { "en": "A coral can look like a small plant on a rock. Which pair of features makes it an animal?" },
+  "options": [
+    { "id": "a", "text": { "en": "Many cells; makes its own food" }, "isCorrect": false, "feedback": { "en": "Making its own food is the plant pattern. Animals depend on other organisms for food." } },
+    { "id": "b", "text": { "en": "Many cells; eats other organisms" }, "isCorrect": true, "feedback": { "en": "Yes. Animals are multicellular and heterotrophic." } },
+    { "id": "c", "text": { "en": "One cell; eats other organisms" }, "isCorrect": false, "feedback": { "en": "Animals have many cells. A one-celled organism is not an animal." } },
+    { "id": "d", "text": { "en": "Many cells; a rigid cell wall" }, "isCorrect": false, "feedback": { "en": "A rigid wall is found in plants and fungi. Animal cells have no cell wall." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "Animals are multicellular and heterotrophic. Each body has many cells, and it depends on other organisms for food. A coral is a cnidarian. It catches small prey with tentacles, so it is an animal, even though it looks like a plant." },
+  "hints": [
+    { "en": "Ask two things: how many cells, and where does its food come from?" }
+  ],
+  "tags": ["animalia", "heterotrophic"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "q-bank-041",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "plant-permanent-tissues",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Mark each statement about xylem as true or false."
+  },
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "Xylem carries food from the leaves to the roots."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "Tracheids and vessels are tubes with thick walls."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "Xylem parenchyma is the only living part of xylem."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "Dead cells in xylem still help to carry water."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Xylem carries water and minerals from the roots to the other parts of the plant, not food. Phloem carries food. Tracheids and vessels are tubes with thick walls. Xylem parenchyma is the only living part of xylem, and the rest is dead. The dead, hollow cells still do an important job: they carry the water."
+  },
+  "estimatedTimeSec": 75,
+  "hints": [
+    {
+      "en": "Recall which tissue carries water and which carries food."
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer C 2026-11-19: st1 false; pattern FTTT; source chapter lines 311-320; hollow dead tubes from lesson L06 s8"
+    ],
+    "reviewedAt": "2026-11-19T13:44:22.895Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

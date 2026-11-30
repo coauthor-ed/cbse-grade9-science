@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-059",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ions-ionic-formulae",
+  "bloomLevel": "apply",
+  "stem": { "en": "Zinc ions are $\\text{Zn}^{2+}$ and nitrate ions are $\\text{NO}_3^{-}$. In zinc nitrate, how many nitrate ions go with one zinc ion?" },
+  "expectedValue": 2,
+  "tolerance": 0,
+  "unit": "nitrate ions",
+  "wrongValues": [
+    { "value": 1, "feedback": { "en": "One nitrate ion carries only one negative charge. The zinc ion has two positive charges." } },
+    { "value": 3, "feedback": { "en": "The 3 in $\\text{NO}_3^{-}$ counts oxygen atoms. It is not the charge." } }
+  ],
+  "explanation": { "en": "One zinc ion carries 2 positive charges. Each nitrate ion carries 1 negative charge. So 2 nitrate ions are needed, and +2 - 1 - 1 = 0. The formula is $\\text{Zn}(\\text{NO}_3)_2$." },
+  "hints": [
+    { "en": "How many 1- charges cancel one 2+ charge?" }
+  ],
+  "tags": ["charge-balance", "polyatomic-ions"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

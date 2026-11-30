@@ -1,0 +1,59 @@
+{
+  "id": "q-l01-s06",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "Snow on a mountain is the same substance as the water in the lake below it."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "A change in one sphere always stays inside that sphere."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "A disturbance in one sphere can lead to changes in others."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "Mangroves and coral reefs belong to the geosphere because they feel solid."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "Snow is solid water, so it is the same substance as lake water. The spheres are linked, so a change in one can reach the others. Mangroves and coral reefs are living things in their habitats, so they belong to the biosphere."
+  },
+  "hints": [
+    {
+      "en": "Ask what each thing is made of, and whether it is alive."
+    },
+    {
+      "en": "Think of how less snow changed the lake and the grass."
+    }
+  ],
+  "tags": [
+    "sphere-interaction",
+    "cryosphere",
+    "biosphere",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:36.081Z",
+    "reviewedBy": "review-bar"
+  }
+}

@@ -6,7 +6,7 @@ A **biodiversity hotspot** is a region that meets two conditions: it supports a 
 <!-- STEP -->
 ## Hotspots in India
 
-Four global hotspots reach India: the Western Ghats, Indo-Burma (including North East India), the Himalayas and Sundaland (including the Nicobar Islands). The shaded areas are approximate. Indo-Burma and Sundaland run far beyond India.
+Four global hotspots reach India: the Western Ghats, Indo-Burma (including North East India), the Himalayas and Sundaland (including the Nicobar Islands). The <!-- CUE:focus.himalayas+indo-burma+western-ghats+sundaland -->shaded areas are approximate. Indo-Burma and Sundaland run far beyond India.
 
 <!-- STEP -->
 ## Why One Country Holds So Much

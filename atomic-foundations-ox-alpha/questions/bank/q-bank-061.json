@@ -1,0 +1,24 @@
+{
+  "id": "q-bank-061",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ions-ionic-formulae",
+  "bloomLevel": "apply",
+  "stem": { "en": "Barium ions are $\\text{Ba}^{2+}$ and sulfate ions are $\\text{SO}_4^{2-}$. Put the steps for writing the formula of barium sulfate in order." },
+  "items": [
+    { "id": "1", "text": { "en": "Write Ba first and $\\text{SO}_4$ second" } },
+    { "id": "2", "text": { "en": "Write the charge numbers, 2 and 2, under the symbols" } },
+    { "id": "3", "text": { "en": "Cross the numbers over to get $\\text{Ba}_2(\\text{SO}_4)_2$" } },
+    { "id": "4", "text": { "en": "Divide both subscripts by 2" } },
+    { "id": "5", "text": { "en": "Drop the 1s and the brackets to get $\\text{BaSO}_4$" } }
+  ],
+  "correctOrder": ["1", "2", "3", "4", "5"],
+  "explanation": { "en": "The cation is written first and the anion second. The sizes of the charges go under the symbols. Crossing them gives $\\text{Ba}_2(\\text{SO}_4)_2$. A formula gives the simplest ratio, so both 2s are divided by 2. A 1 is not written, and a single sulfate ion needs no brackets. So the formula is $\\text{BaSO}_4$." },
+  "hints": [
+    { "en": "You cannot divide by a common factor until you have crossed the numbers." }
+  ],
+  "tags": ["criss-cross", "common-factor", "formulae"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

@@ -25,6 +25,9 @@
       "isCorrect": false,
       "feedback": {
         "en": "Ribosomes do not make or hold DNA. They are the sites of protein synthesis."
+      },
+      "probe": {
+        "en": "On the chromatin slide, in which part of the cell was the DNA kept?"
       }
     },
     {
@@ -40,9 +43,12 @@
     {
       "id": "c",
       "text": {
-        "en": "Protein synthesis on its surface."
+        "en": "The protein synthesis that goes on along the rough surface of this ER."
       },
-      "isCorrect": true
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes, that is right."
+      }
     },
     {
       "id": "d",
@@ -63,5 +69,32 @@
     {
       "en": "What do ribosomes do?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Ribosomes hold the DNA of the cell, and proteins are copied from it there."
+      },
+      "feedback": {
+        "en": "The DNA is kept in the nucleus, not in the ribosomes."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Ribosomes give the ER its shape, so without them it would fall apart."
+      },
+      "feedback": {
+        "en": "Smooth ER has no ribosomes at all, and it still keeps its shape."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Ribosomes are where proteins are built, and on rough ER they sit on its surface."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

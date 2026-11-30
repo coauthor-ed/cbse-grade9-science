@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-057",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "topicId": "menstrual-cycle-and-pregnancy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Meera's cycle is 28 days long. Put the main events of one cycle in order, starting from day 1."
+  },
+  "items": [
+    {
+      "id": "step-menstruation",
+      "text": {
+        "en": "The lining of the uterus is shed with some blood (days 1 to 5)."
+      }
+    },
+    {
+      "id": "step-rebuilding",
+      "text": {
+        "en": "The lining of the uterus starts to grow again (from day 6)."
+      }
+    },
+    {
+      "id": "step-ovulation",
+      "text": {
+        "en": "An ovary releases a mature egg (in her cycle, around day 14)."
+      }
+    },
+    {
+      "id": "step-thickening",
+      "text": {
+        "en": "The lining becomes thicker and rich in blood vessels (days 15 to 28)."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-menstruation",
+    "step-rebuilding",
+    "step-ovulation",
+    "step-thickening"
+  ],
+  "explanation": {
+    "en": "Day 1 is the first day of the period, when the lining is shed. The lining then grows again. In a 28-day cycle, an egg is often released around day 14. After that, the lining becomes thicker and rich in blood vessels, ready for a zygote. If no egg is fertilised, the lining is shed and a new cycle begins. Cycles last 21 to 35 days in different people, so the day of ovulation is not the same for everyone."
+  },
+  "hints": [
+    {
+      "en": "Day 1 is the first day of the period."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: Day-14 ovulation now tied to this 28-day cycle, with 21 to 35 days noted in the explanation; plain words (no endometrium, follicle); ASCII only"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

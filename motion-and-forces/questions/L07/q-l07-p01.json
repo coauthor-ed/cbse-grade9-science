@@ -1,0 +1,532 @@
+{
+  "id": "q-l07-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "kinematic-equations",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "The school bus between two stops"
+  },
+  "stem": {
+    "en": "A school bus starts from rest at stop A and speeds up evenly to its top speed. It runs at that speed for a while, and then the driver brakes evenly until the bus stops at stop B.\n\n- Top speed: {{p.vk}} km/h\n- Time to speed up: {{p.t1}} s\n- Time at the top speed: {{p.t2}} s\n- Time to brake to a stop: {{p.t3}} s"
+  },
+  "params": {
+    "vk": 72,
+    "t1": 10,
+    "t2": 30,
+    "t3": 10,
+    "u": 0,
+    "conv": 3.6,
+    "hourS": 3600,
+    "kmM": 1000
+  },
+  "simulation": {
+    "src": "simulations/L07/BusJourneyScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The speedometer of the bus reads in km/h. The times are in seconds. Nobody has measured any distance on the road."
+      },
+      "ask": {
+        "en": "How do you find the acceleration while the bus speeds up?"
+      },
+      "options": [
+        {
+          "id": "nounits",
+          "method": "nounits",
+          "kind": "trap",
+          "methodMark": true,
+          "misconception": "speed-units-not-converted",
+          "label": {
+            "en": "$a = \\dfrac{v - u}{t}$ with $v = {{p.vk}}$, the speedometer reading as it is"
+          },
+          "work": [
+            {
+              "en": "The bus starts from rest, so $u = {{p.u}}$. Take the speedometer reading as it is: $v = {{claim.v}}$"
+            },
+            {
+              "en": "$a = \\dfrac{v - u}{t} = \\dfrac{ {{claim.v}} - {{p.u}} }{ {{p.t1}} }$"
+            },
+            {
+              "en": "$a = {{claim.a}}\\,\\text{m/s}^2$"
+            }
+          ],
+          "result": {
+            "en": "It says $a = {{claim.a}}\\,\\text{m/s}^2$."
+          },
+          "contradiction": {
+            "en": "Check what that means: ${{claim.a}}\\,\\text{m/s}^2$ for ${{p.t1}}\\,\\text{s}$ gives ${{claim.v}}\\,\\text{m/s}$, and ${{claim.v}} \\times {{p.conv}} = {{claim.vKmh}}\\,\\text{km/h}$. No school bus goes that fast. The ${{p.vk}}$ was in km/h, and the time is in seconds, so change the speed first: ${{p.vk}} \\div {{p.conv}} = {{truth.v}}\\,\\text{m/s}$. Then $a = ({{truth.v}} - {{p.u}}) \\div {{p.t1}} = {{truth.a}}\\,\\text{m/s}^2$."
+          }
+        },
+        {
+          "id": "convert",
+          "method": "convert",
+          "kind": "right",
+          "label": {
+            "en": "Change $v$ into m/s first, then $a = \\dfrac{v - u}{t}$"
+          },
+          "work": [
+            {
+              "en": "At one metre per second, the bus goes ${{p.hourS}}\\,\\text{m}$ in an hour, because an hour has ${{p.hourS}}$ seconds. A kilometre is ${{p.kmM}}\\,\\text{m}$, so ${{p.hourS}}\\,\\text{m} = {{p.conv}}\\,\\text{km}$, and one m/s is ${{p.conv}}\\,\\text{km/h}$. So divide the km/h reading by ${{p.conv}}$"
+            },
+            {
+              "en": "$v = {{p.vk}} \\div {{p.conv}} = {{truth.v}}\\,\\text{m/s}$. The bus starts from rest, so $u = {{p.u}}$"
+            },
+            {
+              "en": "$a = \\dfrac{v - u}{t} = \\dfrac{ {{truth.v}} - {{p.u}} }{ {{p.t1}} }$"
+            },
+            {
+              "en": "$a = {{truth.a}}\\,\\text{m/s}^2$"
+            }
+          ],
+          "result": {
+            "en": "The bus gains ${{truth.v}}\\,\\text{m/s}$ in ${{p.t1}}\\,\\text{s}$, the same amount every second. Speeds in km/h and times in seconds never go into one equation together."
+          }
+        },
+        {
+          "id": "vsq",
+          "method": "vsq",
+          "kind": "dead",
+          "label": {
+            "en": "$v^2 = u^2 + 2as$"
+          },
+          "work": [
+            {
+              "en": "$v^2 = u^2 + 2as$ needs $s$, the distance the bus covers while it speeds up"
+            },
+            {
+              "en": "Nothing in the problem gives that distance, so this equation has two unknowns, $a$ and $s$"
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: this needs the distance $s$ of the speeding-up part, and nothing gives it. The time is given, so use $v = u + at$ instead."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "After speeding up, the bus runs at {{p.vk}} km/h for {{p.t2}} s. Then it brakes evenly and stops at stop B in {{p.t3}} s."
+      },
+      "ask": {
+        "en": "How do you find the distance from stop A to stop B?"
+      },
+      "options": [
+        {
+          "id": "endavg",
+          "method": "endavg",
+          "kind": "trap",
+          "misconception": "kinematics-for-any-motion",
+          "label": {
+            "en": "Average of the start speed and the top speed, times the whole trip time: $s = \\tfrac12 (u + v)\\,t$"
+          },
+          "work": [
+            {
+              "en": "Average of the start and top speeds: $\\tfrac12 ({{p.u}} + {{truth.v}}) = {{claim.legAvg}}\\,\\text{m/s}$"
+            },
+            {
+              "en": "The whole trip lasts $t = {{p.t1}} + {{p.t2}} + {{p.t3}} = {{truth.T}}\\,\\text{s}$"
+            },
+            {
+              "en": "$s = {{claim.legAvg}} \\times {{truth.T}} = {{claim.total}}\\,\\text{m}$"
+            },
+            {
+              "en": "With no steady run, the speed changes evenly the whole time, so here this method happens to work: ${{claim.total}}\\,\\text{m}$ is the real distance",
+              "when": "!steady"
+            }
+          ],
+          "result": {
+            "en": "It says the stops are ${{claim.total}}\\,\\text{m}$ apart."
+          },
+          "contradiction": {
+            "en": "${{claim.legAvg}}\\,\\text{m/s}$ is the average speed only while the speed changes evenly, as it does while speeding up. The bus also spends ${{p.t2}}\\,\\text{s}$ at the full ${{truth.v}}\\,\\text{m/s}$, so ${{claim.total}}\\,\\text{m}$ is too short. In the scene your bus stops before stop B, which is really ${{truth.total}}\\,\\text{m}$ away. The area under the graph gives ${{truth.s1}} + {{truth.s2}} + {{truth.s3}} = {{truth.total}}\\,\\text{m}$."
+          }
+        },
+        {
+          "id": "topspeed",
+          "method": "topspeed",
+          "kind": "trap",
+          "misconception": "kinematics-for-any-motion",
+          "label": {
+            "en": "Top speed for the whole trip: $s = v \\times t$"
+          },
+          "work": [
+            {
+              "en": "Use the top speed all the way: $v = {{truth.v}}\\,\\text{m/s}$"
+            },
+            {
+              "en": "The whole trip lasts $t = {{p.t1}} + {{p.t2}} + {{p.t3}} = {{truth.T}}\\,\\text{s}$"
+            },
+            {
+              "en": "$s = {{truth.v}} \\times {{truth.T}} = {{claim.total}}\\,\\text{m}$"
+            }
+          ],
+          "result": {
+            "en": "It says the stops are ${{claim.total}}\\,\\text{m}$ apart."
+          },
+          "contradiction": {
+            "en": "The bus is slower than ${{truth.v}}\\,\\text{m/s}$ while it speeds up and while it brakes, for ${{p.t1}} + {{p.t3}}$ seconds in all. So ${{claim.total}}\\,\\text{m}$ is too long: in the scene your bus runs past stop B, which is really ${{truth.total}}\\,\\text{m}$ away. The area under the graph gives ${{truth.s1}} + {{truth.s2}} + {{truth.s3}} = {{truth.total}}\\,\\text{m}$."
+          }
+        },
+        {
+          "id": "area",
+          "method": "area",
+          "kind": "right",
+          "label": {
+            "en": "Area under the v-t graph: add the parts of the trip"
+          },
+          "work": [
+            {
+              "en": "Speeding up, a triangle: $\\tfrac12 (u + v)\\,t = \\tfrac12 ({{p.u}} + {{truth.v}}) \\times {{p.t1}} = {{truth.s1}}\\,\\text{m}$"
+            },
+            {
+              "en": "Steady run, a rectangle: $v \\times t = {{truth.v}} \\times {{p.t2}} = {{truth.s2}}\\,\\text{m}$",
+              "when": "steady"
+            },
+            {
+              "en": "No steady run: the graph is a triangle, with no rectangle in the middle",
+              "when": "!steady"
+            },
+            {
+              "en": "Braking, a triangle: $\\tfrac12 \\times {{truth.v}} \\times {{p.t3}} = {{truth.s3}}\\,\\text{m}$"
+            },
+            {
+              "en": "Total: ${{truth.s1}} + {{truth.s2}} + {{truth.s3}} = {{truth.total}}\\,\\text{m}$",
+              "when": "steady"
+            },
+            {
+              "en": "Total: ${{truth.s1}} + {{truth.s3}} = {{truth.total}}\\,\\text{m}$",
+              "when": "!steady"
+            }
+          ],
+          "result": {
+            "en": "Each part has one steady acceleration, so its area is a triangle or a rectangle. Together they give ${{truth.total}}\\,\\text{m}$ from stop A to stop B."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "The trip has three parts: speeding up for {{p.t1}} s, the steady run for {{p.t2}} s and braking for {{p.t3}} s."
+      },
+      "ask": {
+        "en": "How do you find the average speed for the whole trip?"
+      },
+      "options": [
+        {
+          "id": "totaltime",
+          "method": "totaltime",
+          "kind": "right",
+          "label": {
+            "en": "Total distance $\\div$ total time"
+          },
+          "work": [
+            {
+              "en": "Total time: ${{p.t1}} + {{p.t2}} + {{p.t3}} = {{truth.T}}\\,\\text{s}$",
+              "when": "steady"
+            },
+            {
+              "en": "Total time: ${{p.t1}} + {{p.t3}} = {{truth.T}}\\,\\text{s}$, with no steady run",
+              "when": "!steady"
+            },
+            {
+              "en": "Average speed $= \\dfrac{\\text{total distance}}{\\text{total time}} = \\dfrac{ {{truth.total}} }{ {{truth.T}} }$"
+            },
+            {
+              "en": "$= {{truth.avg}}\\,\\text{m/s}$"
+            },
+            {
+              "en": "In km/h: ${{truth.avg}} \\times {{p.conv}} = {{truth.avgKmh}}\\,\\text{km/h}$"
+            }
+          ],
+          "result": {
+            "en": "At a steady ${{truth.avg}}\\,\\text{m/s}$ for ${{truth.T}}\\,\\text{s}$, the average bus also covers ${{truth.total}}\\,\\text{m}$ and reaches stop B with the real bus."
+          }
+        },
+        {
+          "id": "meanlegs",
+          "method": "meanlegs",
+          "kind": "trap",
+          "misconception": "average-speed-is-mean-of-speeds",
+          "label": {
+            "en": "The mean of the average speeds of the parts"
+          },
+          "work": [
+            {
+              "en": "Speeding up and braking each change the speed evenly between rest, $u = {{p.u}}$, and ${{truth.v}}\\,\\text{m/s}$, so each part averages $\\tfrac12 ({{p.u}} + {{truth.v}}) = {{claim.legAvg}}\\,\\text{m/s}$"
+            },
+            {
+              "en": "The steady run stays at ${{truth.v}}\\,\\text{m/s}$. So the parts average ${{claim.legAvg}}$, ${{truth.v}}$ and ${{claim.legAvg}}\\,\\text{m/s}$",
+              "when": "steady"
+            },
+            {
+              "en": "There is no steady run, so the parts average ${{claim.legAvg}}$ and ${{claim.legAvg}}\\,\\text{m/s}$",
+              "when": "!steady"
+            },
+            {
+              "en": "Add them and divide by the number of parts, ${{claim.nLegs}}$"
+            },
+            {
+              "en": "$\\dfrac{ {{claim.legAvg}} + {{truth.v}} + {{claim.legAvg}} }{ {{claim.nLegs}} } = {{claim.avg}}\\,\\text{m/s}$",
+              "when": "steady"
+            },
+            {
+              "en": "$\\dfrac{ {{claim.legAvg}} + {{claim.legAvg}} }{ {{claim.nLegs}} } = {{claim.avg}}\\,\\text{m/s}$",
+              "when": "!steady"
+            },
+            {
+              "en": "With no steady run, both parts average the same speed, so their mean is the real average whatever their times, and here this method happens to work: ${{claim.avg}}\\,\\text{m/s}$ is the real average speed",
+              "when": "!steady"
+            }
+          ],
+          "result": {
+            "en": "It says ${{claim.avg}}\\,\\text{m/s}$."
+          },
+          "contradiction": {
+            "en": "The parts take different times, so they do not count equally: the steady run lasts ${{p.t2}}\\,\\text{s}$, the other parts ${{p.t1}}\\,\\text{s}$ and ${{p.t3}}\\,\\text{s}$. At ${{claim.avg}}\\,\\text{m/s}$ for the whole ${{truth.T}}\\,\\text{s}$, your average bus stops short of stop B, which is ${{truth.total}}\\,\\text{m}$ away (the area under the graph gives ${{truth.s1}} + {{truth.s2}} + {{truth.s3}} = {{truth.total}}\\,\\text{m}$). Divide the total distance by the total time."
+          }
+        },
+        {
+          "id": "wrongtime",
+          "method": "wrongtime",
+          "kind": "trap",
+          "misconception": "average-speed-uses-part-of-the-time",
+          "label": {
+            "en": "Total distance $\\div$ the time of the steady run"
+          },
+          "work": [
+            {
+              "en": "Total distance, the area under the graph: ${{truth.s1}} + {{truth.s2}} + {{truth.s3}} = {{truth.total}}\\,\\text{m}$"
+            },
+            {
+              "en": "Use the time of the steady run: $t = {{p.t2}}\\,\\text{s}$"
+            },
+            {
+              "en": "Average speed $= \\dfrac{ {{truth.total}} }{ {{p.t2}} }$"
+            },
+            {
+              "en": "$= {{claim.avg}}\\,\\text{m/s}$"
+            }
+          ],
+          "result": {
+            "en": "It says ${{claim.avg}}\\,\\text{m/s}$: faster than the top speed, ${{truth.v}}\\,\\text{m/s}$."
+          },
+          "contradiction": {
+            "en": "No average can be more than the top speed. The trip lasts ${{truth.T}}\\,\\text{s}$, not ${{p.t2}}\\,\\text{s}$: the bus also needs time to speed up and to brake. In the scene your average bus passes stop B long before the real bus arrives."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "vk": 54,
+      "t1": 5,
+      "t2": 55,
+      "t3": 15
+    },
+    "stem": {
+      "en": "A new trip, with a lower top speed.\n\n- Top speed: {{p.vk}} km/h\n- Time to speed up: {{p.t1}} s\n- Time at the top speed: {{p.t2}} s\n- Time to brake to a stop: {{p.t3}} s"
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "a",
+        "unit": "m/s^2",
+        "tol": 0.05,
+        "label": {
+          "en": "(a) acceleration while the bus speeds up, in $\\text{m/s}^2$"
+        },
+        "hints": [
+          {
+            "en": "The speed is in km/h, but the time is in seconds. Change the speed into m/s first."
+          },
+          {
+            "en": "Divide by ${{p.conv}}$ to get m/s, then use $a = \\dfrac{v - u}{t}$ with $t = {{p.t1}}\\,\\text{s}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "$v = {{p.vk}} \\div {{p.conv}} = {{truth.v}}\\,\\text{m/s}$"
+          },
+          {
+            "en": "$a = \\dfrac{v - u}{t} = \\dfrac{ {{truth.v}} - {{p.u}} }{ {{p.t1}} }$"
+          },
+          {
+            "en": "$a = {{truth.a}}\\,\\text{m/s}^2$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "total",
+        "unit": "m",
+        "tol": 0.5,
+        "label": {
+          "en": "(b) distance from stop A to stop B, in m"
+        },
+        "hints": [
+          {
+            "en": "Sketch the v-t graph: a rising line, a flat line, then a falling line. The distance is the area under it."
+          },
+          {
+            "en": "Find the area of each part, two triangles and a rectangle, and add them."
+          }
+        ],
+        "work": [
+          {
+            "en": "Speeding up: $\\tfrac12 ({{p.u}} + {{truth.v}}) \\times {{p.t1}} = {{truth.s1}}\\,\\text{m}$"
+          },
+          {
+            "en": "Steady run: ${{truth.v}} \\times {{p.t2}} = {{truth.s2}}\\,\\text{m}$",
+            "when": "steady"
+          },
+          {
+            "en": "Braking: $\\tfrac12 \\times {{truth.v}} \\times {{p.t3}} = {{truth.s3}}\\,\\text{m}$"
+          },
+          {
+            "en": "Total: ${{truth.s1}} + {{truth.s2}} + {{truth.s3}} = {{truth.total}}\\,\\text{m}$",
+            "when": "steady"
+          },
+          {
+            "en": "Total: ${{truth.s1}} + {{truth.s3}} = {{truth.total}}\\,\\text{m}$",
+            "when": "!steady"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "avg",
+        "unit": "m/s",
+        "tol": 0.05,
+        "label": {
+          "en": "(c) average speed for the whole trip, in m/s"
+        },
+        "hints": [
+          {
+            "en": "Average speed is the total distance divided by the total time, not the mean of the speeds."
+          },
+          {
+            "en": "Use your answer to (b) and the whole trip time, ${{p.t1}} + {{p.t2}} + {{p.t3}}$ seconds."
+          }
+        ],
+        "work": [
+          {
+            "en": "Total time: ${{p.t1}} + {{p.t2}} + {{p.t3}} = {{truth.T}}\\,\\text{s}$"
+          },
+          {
+            "en": "Average speed $= \\dfrac{ {{truth.total}} }{ {{truth.T}} } = {{truth.avg}}\\,\\text{m/s}$"
+          },
+          {
+            "en": "Only as a check, not the answer asked: in km/h this is ${{truth.avg}} \\times {{p.conv}} = {{truth.avgKmh}}\\,\\text{km/h}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m/s^2",
+      "m",
+      "m/s"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "vk",
+        "param": "vk",
+        "values": [
+          36,
+          72,
+          90
+        ],
+        "unit": "km/h",
+        "label": {
+          "en": "Top speed"
+        }
+      },
+      {
+        "id": "t1",
+        "param": "t1",
+        "values": [
+          5,
+          10,
+          20
+        ],
+        "unit": "s",
+        "label": {
+          "en": "Time to speed up"
+        }
+      },
+      {
+        "id": "t2",
+        "param": "t2",
+        "values": [
+          0,
+          30,
+          60
+        ],
+        "unit": "s",
+        "label": {
+          "en": "Time at the top speed"
+        }
+      },
+      {
+        "id": "t3",
+        "param": "t3",
+        "values": [
+          5,
+          10,
+          20
+        ],
+        "unit": "s",
+        "label": {
+          "en": "Time to brake to a stop"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "v",
+      "T"
+    ],
+    "rows": [
+      "a",
+      "total",
+      "avg"
+    ]
+  },
+  "method": {
+    "en": "Change every speed into m/s before you use it with seconds. Split the trip into parts that each have one steady acceleration. The area under the v-t graph gives the distance: a triangle for speeding up, a rectangle for the steady run and a triangle for braking. The average speed is the total distance divided by the total time."
+  },
+  "explanation": {
+    "en": "(a) Change the top speed into m/s first, then use $a = \\dfrac{v - u}{t}$ over the time of speeding up. (b) Add the areas under the v-t graph: two triangles and a rectangle. (c) Divide the total distance by the whole trip time: speeding up, the steady run and braking together."
+  },
+  "tags": [
+    "kinematic-equations",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-135"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null,
+    "reviewedAt": "2026-11-27T17:26:49.225Z"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-012",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "balance-laws-dalton",
+  "bloomLevel": "remember",
+  "stem": { "en": "A student lists four of Dalton's postulates. Mark a statement true if Dalton really stated it, and false if not." },
+  "statements": [
+    { "id": "1", "text": { "en": "Atoms of a given element are identical in mass." }, "isTrue": true },
+    { "id": "2", "text": { "en": "An atom can be broken into smaller parts." }, "isTrue": false },
+    { "id": "3", "text": { "en": "Atoms combine in simple whole-number ratios." }, "isTrue": true },
+    { "id": "4", "text": { "en": "Atoms of all elements have the same mass." }, "isTrue": false }
+  ],
+  "explanation": { "en": "Dalton said atoms of one element are identical in mass. He said atoms combine in simple whole-number ratios to form compounds. He said atoms are indivisible, so he never said they can be broken. He said atoms of different elements have different masses." },
+  "hints": [
+    { "en": "Dalton thought atoms were the smallest pieces of matter. Did he think they had parts?" }
+  ],
+  "tags": ["dalton", "postulates"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

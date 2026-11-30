@@ -1,9 +1,9 @@
 <!-- STEP -->
 ## A Library on the Floor
 
-Imagine walking into a huge library where thousands of books lie scattered all over the floor. You want one book, *On the Origin of Species* by Charles Darwin. Where would you begin?
+Imagine walking into a huge library where thousands of <!-- CUE:focus.books -->books lie scattered all over the floor. You want one book, *On the Origin of Species* by Charles Darwin. Where would you begin?
 
-Press **Sort the books** in the picture.
+<!-- CUE:focus.all -->Press **Sort the books** in the picture.
 
 <!-- STEP -->
 ## From a Heap to Shelves

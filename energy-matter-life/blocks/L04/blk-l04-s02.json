@@ -1,0 +1,36 @@
+{
+  "id": "blk-l04-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L04/blk-l04-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "The poles are further away from the Sun"
+    },
+    {
+      "id": "b",
+      "text": "The Sun's rays spread over more ground"
+    },
+    {
+      "id": "c",
+      "text": "The air over the poles is much thicker"
+    },
+    {
+      "id": "d",
+      "text": "The ice at the poles makes its own cold"
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L04/CurvedEarthScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:50.185Z",
+    "reviewedBy": "review-bar"
+  }
+}

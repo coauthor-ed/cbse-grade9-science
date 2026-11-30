@@ -10,7 +10,8 @@
   "options": [
     {
       "id": "a",
-      "text": "200 m"
+      "text": "200 m",
+      "misconception": "displacement-is-distance"
     },
     {
       "id": "b",
@@ -31,9 +32,40 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Displacement adds up every metre she runs, out and back."
+      },
+      "feedback": {
+        "en": "Adding every metre gives the distance travelled, as on the first run: 100 m + 60 m = 160 m. Displacement looks only at where she starts and where she stops."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Displacement is the farthest she gets from O during the run."
+      },
+      "feedback": {
+        "en": "Displacement is not read at the farthest point. It joins the start of the run to the point where the run ends, as on the first run: O to B, 40 m, even though she reached A at 100 m."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Displacement joins the point where she starts to the point where she stops."
+      },
+      "feedback": {
+        "en": "Yes. Watch where she stops."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

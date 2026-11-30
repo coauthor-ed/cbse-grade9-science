@@ -26,15 +26,25 @@
         "en": "He checked each piece to see whether it grew new shoots."
       },
       "level2Template": {
-        "en": "Sohan observed whether each piece ___ after a few weeks."
+        "en": "Sohan observed ___ after a few weeks."
       },
       "accepted": [
-        "sprouted",
-        "grew shoots",
-        "sprouted and grew",
-        "grew into a plant",
-        "grew",
-        "grew new shoots"
+        "whether each piece sprouted",
+        "observed whether",
+        "checked whether",
+        "saw whether",
+        "watched whether",
+        "observed which",
+        "checked which",
+        "saw which",
+        "observed if",
+        "checked if",
+        "observed that only",
+        "saw that only",
+        "which pieces sprouted",
+        "which pieces grew",
+        "only type b sprouted",
+        "type b sprouted"
       ]
     },
     {
@@ -49,21 +59,36 @@
         "en": "The length of the pieces, the soil, the water, the light, the planting depth and the age of the cane should all be the same."
       },
       "level2Template": {
-        "en": "Both types should have the same ___, so that only the node is different."
+        "en": "Both types should have ___, so that only the node is different."
       },
       "accepted": [
-        "length",
-        "soil",
-        "water",
-        "light",
-        "depth",
-        "age of cane",
-        "length of piece",
-        "amount of water",
-        "amount of light",
-        "planting depth",
-        "type of soil",
-        "soil and water"
+        "the same length",
+        "same length",
+        "same soil",
+        "same water",
+        "same light",
+        "same depth",
+        "same amount of water",
+        "same amount of light",
+        "same planting depth",
+        "same type of soil",
+        "same kind of soil",
+        "same size",
+        "same age",
+        "same sunlight",
+        "same amount of sunlight",
+        "equal length",
+        "equal size",
+        "equal water",
+        "equal amount of water",
+        "equal light",
+        "equal sunlight",
+        "length the same",
+        "soil the same",
+        "water the same",
+        "light the same",
+        "depth the same",
+        "sunlight the same"
       ]
     }
   ],
@@ -88,7 +113,7 @@
     }
   ],
   "thresholds": {
-    "high": 0.6,
+    "high": 0.8,
     "low": 0.4,
     "blank": 0.78
   },

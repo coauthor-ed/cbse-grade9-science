@@ -1,0 +1,56 @@
+{
+  "id": "q-bank-072",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "friction",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A porter pushes a trolley forward with 90 N. The friction on it is 65 N. What is the net force on the trolley, in N?"
+  },
+  "expectedValue": 25,
+  "tolerance": 0.5,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 155,
+      "feedback": {
+        "en": "You added the push and the friction. They act in opposite directions, so subtract."
+      }
+    },
+    {
+      "value": 90,
+      "feedback": {
+        "en": "You used only the push. The friction also acts on the trolley."
+      }
+    },
+    {
+      "value": 65,
+      "feedback": {
+        "en": "You used only the friction. The net force is the difference of the two forces."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The push acts forward and the friction acts backward. They are opposite, so subtract: 90 N - 65 N = 25 N, forward, the direction of the larger force."
+  },
+  "hints": [
+    {
+      "en": "Do the push and the friction act in the same direction?"
+    }
+  ],
+  "tags": [
+    "net-force",
+    "friction",
+    "numeric"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:14.535Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

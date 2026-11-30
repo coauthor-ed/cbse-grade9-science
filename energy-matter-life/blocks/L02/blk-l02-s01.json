@@ -1,0 +1,36 @@
+{
+  "id": "blk-l02-s01",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L02/blk-l02-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Both the sound and the light stop"
+    },
+    {
+      "id": "b",
+      "text": "Both the sound and the light carry on"
+    },
+    {
+      "id": "c",
+      "text": "Only the sound stops"
+    },
+    {
+      "id": "d",
+      "text": "Only the light stops"
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L02/VacuumBeamScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:40.729Z",
+    "reviewedBy": "review-bar"
+  }
+}

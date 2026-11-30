@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-066",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-crystal",
+  "bloomLevel": "understand",
+  "stem": { "en": "Some of these are things we see salt do. Others are what its ions do. Sort each one." },
+  "categories": [
+    { "id": "see", "label": { "en": "What we see salt do" } },
+    { "id": "ions", "label": { "en": "What the ions do" } }
+  ],
+  "chips": [
+    { "id": "chip-dark", "text": { "en": "Dry salt between two electrodes leaves the bulb dark" }, "correctCategoryId": "see" },
+    { "id": "chip-tawa", "text": { "en": "Salt grains stay solid on a hot tawa" }, "correctCategoryId": "see" },
+    { "id": "chip-hard", "text": { "en": "A salt grain is hard" }, "correctCategoryId": "see" },
+    { "id": "chip-held", "text": { "en": "Each ion is held in its place by its neighbours" }, "correctCategoryId": "ions" },
+    { "id": "chip-six", "text": { "en": "Each ion attracts six neighbours at once" }, "correctCategoryId": "ions" },
+    { "id": "chip-shake", "text": { "en": "Each ion can shake a little but cannot travel" }, "correctCategoryId": "ions" }
+  ],
+  "explanation": { "en": "The bulb, the hot tawa and the hard grain are things we can see or test. The ions are far too small to see. What they do is the explanation: each ion attracts six neighbours at once. So it is held in its place and can only shake a little. That is why the grain is hard, stays solid when hot, and does not carry charge." },
+  "hints": [
+    { "en": "Could you see it with your own eyes in the kitchen or the lab?" }
+  ],
+  "tags": ["crystal", "evidence", "explanation"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

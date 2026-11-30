@@ -37,8 +37,8 @@ export class MeiosisStageScene extends SvgScene {
     const h = P ? 54 : 78;
     if (step === 0) {
       const r = H * 0.38;
-      s += cellBody(W / 2, cy, Math.min(W * 0.46, r * 1.5), r, { nr: r * 0.8 });
-      [0, 1, 2].forEach((i) => { const x = W / 2 + (i - 1) * h * 1.2; s += `<g class="sv-pop" style="--d:${i * 0.1}s">${doubled(x - h * 0.3, cy, h, pairTone(i, 0), { w: h * 0.17 })}${doubled(x + h * 0.3, cy, h, pairTone(i, 1), { w: h * 0.17 })}</g>`; });
+      s += `<g data-narr="cell">${cellBody(W / 2, cy, Math.min(W * 0.46, r * 1.5), r, { nr: r * 0.8 })}</g>`;
+      [0, 1, 2].forEach((i) => { const x = W / 2 + (i - 1) * h * 1.2; s += `<g class="sv-pop" data-narr="pair" style="--d:${i * 0.1}s">${doubled(x - h * 0.3, cy, h, pairTone(i, 0), { w: h * 0.17 })}${doubled(x + h * 0.3, cy, h, pairTone(i, 1), { w: h * 0.17 })}</g>`; });
       s += t('Copied, then side by side in pairs', 'Three pairs stand for 23');
     } else if (step === 1) {
       const xs = [W * 0.26, W * 0.74], r = Math.min(W * 0.23, H * 0.32);

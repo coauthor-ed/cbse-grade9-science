@@ -1,0 +1,31 @@
+{
+  "id": "q-l05-s05",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The air at the ground is 20 °C. Through the troposphere, the temperature falls by about 6.5 °C for every kilometre of height, and the layer is about 12 km high. By about how many degrees is the air at the top colder than the air at the ground?"
+  },
+  "expectedValue": 78,
+  "tolerance": 2,
+  "unit": "°C",
+  "explanation": {
+    "en": "The fall is 6.5 °C for each of the 12 kilometres, so 6.5 x 12 = 78 °C."
+  },
+  "hints": [
+    {
+      "en": "Multiply the fall for one kilometre by the number of kilometres."
+    }
+  ],
+  "tags": [
+    "troposphere",
+    "temperature",
+    "lapse-rate"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:02.298Z",
+    "reviewedBy": "review-bar"
+  }
+}

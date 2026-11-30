@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-036",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "topicId": "conservation-mechanical-energy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A diver of mass $50\\ \\mathrm{kg}$ steps off a $10\\ \\mathrm{m}$ high diving platform from rest into a deep pool. Taking $g = 10\\ \\mathrm{m/s^2}$ and neglecting air resistance, arrange the following positions of the dive in order of the diver's kinetic energy, from least to greatest."
+  },
+  "items": [
+    {
+      "id": "pos-release",
+      "text": {
+        "en": "At the instant of stepping off the platform ($10\\ \\mathrm{m}$ above the water surface)."
+      }
+    },
+    {
+      "id": "pos-quarter",
+      "text": {
+        "en": "After falling through $2.5\\ \\mathrm{m}$ ($7.5\\ \\mathrm{m}$ above the water surface)."
+      }
+    },
+    {
+      "id": "pos-half",
+      "text": {
+        "en": "At the midpoint of the fall ($5\\ \\mathrm{m}$ above the water surface)."
+      }
+    },
+    {
+      "id": "pos-impact",
+      "text": {
+        "en": "Just before striking the water surface ($0\\ \\mathrm{m}$ above the water surface)."
+      }
+    }
+  ],
+  "correctOrder": [
+    "pos-release",
+    "pos-quarter",
+    "pos-half",
+    "pos-impact"
+  ],
+  "explanation": {
+    "en": "By conservation of mechanical energy, the kinetic energy gained during free fall equals the potential energy lost: $K = mg(h_0 - h)$. At the release point ($h = 10\\ \\mathrm{m}$), $u = 0$, giving $K = 0\\ \\mathrm{J}$. After falling $2.5\\ \\mathrm{m}$, $K = 50\\ \\mathrm{kg} \\times 10\\ \\mathrm{m/s^2} \\times 2.5\\ \\mathrm{m} = 1250\\ \\mathrm{J}$. After falling $5\\ \\mathrm{m}$ to the midpoint, $K = 50\\ \\mathrm{kg} \\times 10\\ \\mathrm{m/s^2} \\times 5\\ \\mathrm{m} = 2500\\ \\mathrm{J}$. Just before impact with the water after falling $10\\ \\mathrm{m}$, all initial potential energy is kinetic: $K = 50\\ \\mathrm{kg} \\times 10\\ \\mathrm{m/s^2} \\times 10\\ \\mathrm{m} = 5000\\ \\mathrm{J}$. In increasing order: $0\\ \\mathrm{J} < 1250\\ \\mathrm{J} < 2500\\ \\mathrm{J} < 5000\\ \\mathrm{J}$."
+  },
+  "hints": [
+    {
+      "en": "As the diver falls, gravitational potential energy is converted continuously into kinetic energy."
+    },
+    {
+      "en": "The greater the vertical distance fallen from the platform, the greater the kinetic energy gained."
+    }
+  ],
+  "tags": [
+    "conservation-mechanical-energy",
+    "kinetic-energy-ordering",
+    "free-fall",
+    "energy-conversion"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

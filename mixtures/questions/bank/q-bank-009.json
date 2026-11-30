@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-009",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "concentration-solubility",
+  "bloomLevel": "apply",
+  "stem": { "en": "A 200 mL glucose bottle says 5 % w/v. A 200 mL vinegar bottle says 5 % v/v. What does each bottle hold?" },
+  "options": [
+    { "id": "a", "text": { "en": "10 g glucose, 10 g acetic acid" }, "feedback": { "en": "v/v means volume by volume, so the acid is measured in mL, not g." } },
+    { "id": "b", "text": { "en": "5 g glucose, 5 mL acetic acid" }, "feedback": { "en": "5 % means 5 in every 100 mL. These bottles hold 200 mL each." } },
+    { "id": "c", "text": { "en": "10 mL glucose, 10 g acetic acid" }, "feedback": { "en": "The units are swapped. w/v gives grams of solute, v/v gives millilitres." } },
+    { "id": "d", "text": { "en": "10 g glucose, 10 mL acetic acid" } }
+  ],
+  "correctOptionId": "d",
+  "explanation": { "en": "5 % w/v means 5 g of glucose in every 100 mL, so 200 mL holds 10 g. 5 % v/v means 5 mL of acetic acid in every 100 mL, so 200 mL holds 10 mL. Read the letters after the % sign before you trust the number." },
+  "hints": [
+    { "en": "What does each pair of letters say is measured in grams, and what in millilitres?" }
+  ],
+  "tags": ["concentration", "labels"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten (was 10 g in 90 g, the textbook example)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

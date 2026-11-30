@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-014",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "distance-and-displacement",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Asha and Dev go from a gate to a temple 200 m away. Dev first walks 40 m the other way. Who travels more distance?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Asha"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Asha walks straight. Dev walks the same 200 m and also the extra 40 m twice."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Both are equal"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Their displacements are equal, since both start at the gate and end at the temple. Their distances are not."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Dev"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Dev walks 40 m away, 40 m back, and then 200 m: 280 m in all."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It cannot be found"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "All the lengths are given, so it can be found."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Both have the same displacement, 200 m towards the temple. Distance counts every metre. Dev walks 40 m + 40 m + 200 m = 280 m, and Asha walks 200 m."
+  },
+  "hints": [
+    {
+      "en": "Count every metre Dev walks, including the part he walks back."
+    }
+  ],
+  "tags": [
+    "distance",
+    "displacement"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:07.120Z"
+  }
+}

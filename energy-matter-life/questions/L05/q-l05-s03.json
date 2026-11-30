@@ -1,0 +1,74 @@
+{
+  "id": "q-l05-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Which statement about the air around the Earth is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It is mostly nitrogen, and carbon dioxide, methane and water vapour are small parts of it."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Nitrogen is 78 per cent and oxygen 21 per cent; the greenhouse gases are a tiny part."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It is mostly oxygen, with about a fifth nitrogen and a very small amount of other gases too."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The two are the wrong way round: nitrogen is 78 per cent and oxygen 21 per cent."
+      },
+      "probe": {
+        "en": "Think of 100 parts of air. About how many parts are oxygen, and about how many are nitrogen? Which gas has the bigger share?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Carbon dioxide, methane and water vapour together make up most of the gas in the air today."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "These are the greenhouse gases, and they are only a tiny part of the air."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Nitrogen, oxygen, argon and carbon dioxide are all about equal shares of the air around us."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The shares are far from equal: nitrogen alone is 78 per cent."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Air is mainly nitrogen (78 per cent) and oxygen (21 per cent), with small amounts of argon, carbon dioxide, water vapour and other gases. Carbon dioxide, methane and water vapour are the greenhouse gases."
+  },
+  "hints": [
+    {
+      "en": "Think of the two gases that make up nearly all of the air."
+    }
+  ],
+  "tags": [
+    "atmosphere",
+    "composition",
+    "greenhouse-gases"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:02.298Z",
+    "reviewedBy": "review-bar"
+  }
+}

@@ -151,6 +151,15 @@ export class PotentialLiftScene extends SimScene {
     else this.drag(ctx, c, t);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn.
+  narrParts() {
+    if (this.stage !== 0) return {};
+    return {
+      'lift': [189, 178, 192, 342],
+      'height': [317, 230, 107, 244],
+    };
+  }
+
   // -- stages 0 and 1: lift slowly, W = mgh, stored as U ---------------------
 
   lift(ctx, c, t, s) {

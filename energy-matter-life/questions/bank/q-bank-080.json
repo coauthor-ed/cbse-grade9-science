@@ -1,0 +1,116 @@
+{
+  "id": "q-bank-080",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "bloomLevel": "evaluate",
+  "chapterId": "iesc1-ch13",
+  "topicId": "oxygen-cycle-human-impact",
+  "stem": {
+    "en": "A hillside forest is cleared and burnt, and the bare land is left unplanted. Compare the land with the forest it replaced. Which option gives all four changes correctly?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Oxygen released: more. CO$_2$ added to the air: more. Transpiration: less. Soil loss: more."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Burning uses oxygen, and the trees that released oxygen are gone, so less oxygen is released."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Oxygen released: less. CO$_2$ added to the air: less. Transpiration: less. Soil loss: more."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Burning returns the carbon stored in the trees to the air as CO$_2$, so more CO$_2$ is added."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Oxygen released: less. CO$_2$ added to the air: more. Transpiration: more. Soil loss: more."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Plants release water vapour by transpiration. With the plants gone, transpiration falls."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Oxygen released: less. CO$_2$ added to the air: more. Transpiration: less. Soil loss: more."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Each change follows from the loss of the trees and from the burning."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "No trees means less photosynthesis. Burning returns stored carbon as CO$_2$. Fewer plants means less transpiration, and no roots means more soil loss."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Fire needs oxygen, but burning a forest also makes oxygen, so more oxygen is released."
+      },
+      "feedback": {
+        "en": "Burning uses oxygen and releases CO$_2$. Only photosynthesis releases oxygen."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Bare, hot ground loses more water, so transpiration rises."
+      },
+      "feedback": {
+        "en": "Transpiration is water vapour released by plants. With fewer plants it falls."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The trees no longer carry out photosynthesis, so less oxygen is released. Burning returns the stored carbon to the air as CO$_2$. Transpiration falls without plants, and soil erosion rises without tree roots."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-080-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-080-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-080-03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Check the four changes one at a time and cross out an option as soon as one change is wrong."
+    }
+  ],
+  "tags": [
+    "deforestation",
+    "oxygen-cycle",
+    "carbon-cycle",
+    "transpiration"
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

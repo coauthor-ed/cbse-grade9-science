@@ -1,0 +1,99 @@
+{
+  "id": "q-l07-a01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "average-speed-and-velocity",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Riya cycles to school. She rides 3 km in 10 minutes, waits 5 minutes at a railway crossing, then rides 2 km more in 5 minutes. What is her average speed for the whole trip from home to school?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "21 km/h, the mean of her two riding speeds, 18 km/h and 24 km/h"
+      },
+      "isCorrect": false,
+      "misconception": "average-speed-is-mean-of-speeds",
+      "feedback": {
+        "en": "Her first ride is $3 \\text{ km} \\div \\tfrac{10}{60} \\text{ h} = 18$ km/h and her second is $2 \\text{ km} \\div \\tfrac{5}{60} \\text{ h} = 24$ km/h, but the two rides take different times, and the 5 minutes of waiting count too. Average speed is total distance $\\div$ total time: $5 \\text{ km} \\div \\tfrac{20}{60} \\text{ h} = 15$ km/h."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "20 km/h, because she covers 5 km in the 15 minutes she is riding"
+      },
+      "isCorrect": false,
+      "misconception": "average-speed-uses-part-of-the-time",
+      "feedback": {
+        "en": "$5 \\text{ km} \\div \\tfrac{15}{60} \\text{ h} = 20$ km/h leaves out the 5 minutes at the crossing. The trip from home to school took 20 minutes, so the average speed is $5 \\text{ km} \\div \\tfrac{20}{60} \\text{ h} = 15$ km/h."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "15 km/h"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Total distance $= 3 + 2 = 5$ km. Total time $= 10 + 5 + 5 = 20$ minutes $= \\tfrac{20}{60} = \\tfrac13$ h. Average speed $= 5 \\div \\tfrac13 = 15$ km/h."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Average speed is the total distance divided by the total time, and the waiting time is part of the trip."
+      },
+      "feedback": {
+        "en": "Right. 5 km in 20 minutes, which is $\\tfrac13$ h, gives 15 km/h."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each ride counts equally, so take the mean of the two speeds."
+      },
+      "feedback": {
+        "en": "The rides do not count equally: the first lasts 10 minutes and the second only 5. The mean of 18 and 24 km/h also leaves out the waiting time."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Only the minutes she is moving count, because she covers no distance while she waits."
+      },
+      "feedback": {
+        "en": "She covers no distance while she waits, but the clock keeps running. Average speed for the trip uses the whole 20 minutes from home to school."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Average speed $= \\dfrac{\\text{total distance}}{\\text{total time}}$. Riya covers $3 + 2 = 5$ km in $10 + 5 + 5 = 20$ minutes, which is $\\tfrac13$ h, so her average speed is $5 \\div \\tfrac13 = 15$ km/h. The mean of her riding speeds, 21 km/h, is wrong because the parts take different times and the wait is left out."
+  },
+  "hints": [
+    {
+      "en": "Add up all the distance and all the time, including the wait."
+    }
+  ],
+  "tags": [
+    "average-speed"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-137"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null,
+    "reviewedAt": "2026-11-27T17:26:49.225Z"
+  }
+}

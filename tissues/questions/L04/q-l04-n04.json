@@ -1,6 +1,6 @@
 {
   "id": "q-l04-n04",
-  "type": "semantic-descriptive@1",
+  "type": "semantic-descriptive@2",
   "subject": "science",
   "grade": 9,
   "chapterId": "iesc1-ch3",
@@ -13,6 +13,7 @@
   },
   "diagnosticFor": [],
   "poolable": true,
+  "selfMark": true,
   "rubric": [
     {
       "id": "other-meristems",
@@ -26,10 +27,40 @@
         "en": "The lateral meristem is a ring along the girth of the stem, and the intercalary meristem is at the nodes."
       },
       "level2Template": {
-        "en": "Vibha is wrong, because the lateral meristem lies along the girth of the stem, and the ___ meristem lies at the nodes."
+        "en": "Vibha is wrong, because the lateral meristem lies along the girth of the stem, and ___."
       },
       "accepted": [
-        "intercalary"
+        "the intercalary meristem lies at the nodes",
+        "intercalary meristem lies at the nodes",
+        "intercalary meristem is at the nodes",
+        "intercalary meristem at the nodes",
+        "intercalary meristem near the nodes",
+        "intercalary meristem is found at the nodes",
+        "intercalary meristem at the base",
+        "intercalary meristem near the base",
+        "intercalary meristem is near the base",
+        "intercalary meristem lies near the base",
+        "lateral meristem lies along the girth",
+        "lateral meristem along the girth",
+        "lateral meristem is along the girth",
+        "lateral meristem in the girth"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "wi-only-tips",
+          "anchors": [
+            "dividing cells are found only at the root tip and the shoot tip",
+            "only the tips of a plant make new cells",
+            "a plant can make new cells only at its tips"
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "A young neem trunk as thick as your wrist grows much thicker over the years. Which cells make it thicker, and are they at a tip?"
+            }
+          },
+          "tag": "tis-meristem-only-at-tips"
+        }
       ]
     },
     {
@@ -53,7 +84,12 @@
         "grass grow back after mowing",
         "grass grow back after grazing",
         "a cut hedge become bushy",
-        "a tree trunk grow wider"
+        "a tree trunk grow wider",
+        "a tree trunk get thicker",
+        "a tree trunk grow thicker",
+        "grass grow back after it is mowed",
+        "grass grows back after it is mowed",
+        "grass grow back after it is cut"
       ]
     }
   ],
@@ -78,7 +114,7 @@
     }
   ],
   "thresholds": {
-    "high": 0.6,
+    "high": 0.94,
     "low": 0.4,
     "blank": 0.78
   },

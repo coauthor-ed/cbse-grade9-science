@@ -1,0 +1,30 @@
+{
+  "id": "q-bank-057",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ions-ionic-formulae",
+  "bloomLevel": "remember",
+  "stem": { "en": "Sort each ion by the charge it carries." },
+  "categories": [
+    { "id": "plus1", "label": { "en": "$1+$" } },
+    { "id": "minus1", "label": { "en": "$1-$" } },
+    { "id": "minus2", "label": { "en": "$2-$" } }
+  ],
+  "chips": [
+    { "id": "chip-ammonium", "text": { "en": "ammonium" }, "correctCategoryId": "plus1" },
+    { "id": "chip-hydroxide", "text": { "en": "hydroxide" }, "correctCategoryId": "minus1" },
+    { "id": "chip-nitrate", "text": { "en": "nitrate" }, "correctCategoryId": "minus1" },
+    { "id": "chip-oxide", "text": { "en": "oxide" }, "correctCategoryId": "minus2" },
+    { "id": "chip-sulfate", "text": { "en": "sulfate" }, "correctCategoryId": "minus2" },
+    { "id": "chip-sulfide", "text": { "en": "sulfide" }, "correctCategoryId": "minus2" },
+    { "id": "chip-carbonate", "text": { "en": "carbonate" }, "correctCategoryId": "minus2" }
+  ],
+  "explanation": { "en": "Ammonium, $\\text{NH}_4^{+}$, is a group of atoms with a positive charge. Hydroxide, $\\text{OH}^{-}$, and nitrate, $\\text{NO}_3^{-}$, each carry one negative charge. Oxide, $\\text{O}^{2-}$, and sulfide, $\\text{S}^{2-}$, carry two. So do the groups sulfate, $\\text{SO}_4^{2-}$, and carbonate, $\\text{CO}_3^{2-}$. Hydroxide has an oxygen in it, but its charge is 1-, not 2- like oxide." },
+  "hints": [
+    { "en": "Write the formula of each ion first. The charge is the small number and sign at the top right." }
+  ],
+  "tags": ["ion-names", "polyatomic-ions", "charges"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

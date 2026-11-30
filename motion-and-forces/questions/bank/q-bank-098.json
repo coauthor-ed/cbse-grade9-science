@@ -1,0 +1,103 @@
+{
+  "id": "q-bank-098",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "third-law",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Match each action with the reaction that goes with it."
+  },
+  "categories": [
+    {
+      "id": "cat-ground",
+      "label": {
+        "en": "The ground pushes the foot forwards"
+      }
+    },
+    {
+      "id": "cat-water",
+      "label": {
+        "en": "The water pushes the paddle forwards"
+      }
+    },
+    {
+      "id": "cat-gas",
+      "label": {
+        "en": "The gas pushes the rocket upwards"
+      }
+    },
+    {
+      "id": "cat-air",
+      "label": {
+        "en": "The air pushes the balloon the other way"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "The paddle pushes the water backwards"
+      },
+      "correctCategoryId": "cat-water"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "The foot pushes the ground backwards"
+      },
+      "correctCategoryId": "cat-ground"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "The balloon pushes the air out"
+      },
+      "correctCategoryId": "cat-air"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "The engine pushes the gas downwards"
+      },
+      "correctCategoryId": "cat-gas"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "A sprinter's foot pushes the track backwards"
+      },
+      "correctCategoryId": "cat-ground"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "The stretched balloon squeezes the air out"
+      },
+      "correctCategoryId": "cat-air"
+    }
+  ],
+  "explanation": {
+    "en": "Each action and its reaction act on two different objects. They are equal in size and opposite in direction. The reaction is the push of the second object back on the first."
+  },
+  "hints": [
+    {
+      "en": "Find the pair that has the same two objects, with the push going the other way."
+    }
+  ],
+  "tags": [
+    "third-law-of-motion",
+    "action-reaction"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:17.792Z"
+  }
+}

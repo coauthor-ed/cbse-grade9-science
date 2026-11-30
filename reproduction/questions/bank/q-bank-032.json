@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-032",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "pollination-and-fertilisation",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "After a walk through tall grass near Pune, Sunil finds small seeds stuck to his socks. Each seed has tiny hooks. The same seeds stick to the coats of goats. What kind of seed dispersal do these seeds suit best?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "By wind, as the hooks help them float"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Seeds carried by wind are light and often have fine hairs or wings. Hooks are for holding on."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "By water, as the hooks help them swim"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Hooks do not help a seed float or swim. They catch on things that brush past."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "By falling straight down under the parent"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "These seeds travel on socks and goats, so they move far from the parent plant."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "By animals, as the hooks catch on fur"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The hooks catch on fur and clothes, so animals and people carry the seeds to new places."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Seed dispersal takes place by wind, water and animals. Seeds with hooks catch on the fur of animals, or on clothes. Later they fall off far from the parent plant. There, if water, air and temperature are favourable, they can grow into new plants."
+  },
+  "hints": [
+    {
+      "en": "What do the hooks hold on to?"
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: replaced Hydrilla/Vallisneria pollen-by-water (repeat of L05 a03 chips) with seed dispersal by animals (coverage gap, source 11.2.5); key d"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -23,8 +23,8 @@ export class WhorlChartSceneName extends SvgScene {
       a += label(W / 2 + 92, by - 150 * s + 12, 'A tiny trip', { size: 16, anchor: 'start' }).replace('x="', 'x="').replace(/x="[\d.]+"/, `x="${port ? W - 92 : W / 2 + 104}"`);
     } else {
       const s = port ? 0.54 : 0.8, by = H - (port ? 96 : 96), l = port ? 88 : 150, r = W - l;
-      a += flowerSection(l, by, s, { part: hide(['stamen']) });
-      a += flowerSection(r, by, s, { part: hide(['pistil', 'ovary', 'ovule']) });
+      a += `<g data-narr="flower-a">${flowerSection(l, by, s, { part: hide(['stamen']) })}</g>`;
+      a += `<g data-narr="flower-c">${flowerSection(r, by, s, { part: hide(['pistil', 'ovary', 'ovule']) })}</g>`;
       const ax = r - 84 * s, ay = by - 104 * s, tx = l, ty = by - 214 * s, my = Math.min(ay, ty) - (port ? 40 : 34);
       a += `<path d="M${ax} ${ay}C${ax - 30} ${my} ${tx + 80} ${my} ${tx + 8} ${ty - 12}" style="fill:none;stroke:${ART_INK};stroke-width:4;stroke-dasharray:3 11;stroke-linecap:round"/>`;
       a += pollenGrain(ax, ay - 8, 0.8, {});

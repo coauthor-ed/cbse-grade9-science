@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-064",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "contraception-and-reproductive-health",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Scientists at the Central Drug Research Institute, Lucknow, made a new oral pill. What is special about it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It also stops infections spread by sex"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No pill stops STIs. Condoms help prevent their spread."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It changes hormones and is taken daily"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That describes common oral pills. This pill has no hormones and is taken weekly."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It has no hormones and is taken weekly"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. It has no hormones and is taken once a week, so it avoids side effects such as nausea."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It is placed inside the uterus by a doctor"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is a Copper-T, not a pill."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Scientists in Lucknow made the world's first oral pill of this kind with no hormones. It is taken once a week. It avoids side effects such as weight gain, nausea or headaches, and it is given free under the National Family Planning Programme."
+  },
+  "hints": [
+    {
+      "en": "Common pills work by changing hormones. How is this one different?"
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: was a repeat of lesson question q-l08-s06 (condom dual protection); now asks what is special about the CDRI pill (source 965)",
+      "P-018 2026-11-19: option ids a-d, key moved to c, plain explanation (no non-steroidal)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

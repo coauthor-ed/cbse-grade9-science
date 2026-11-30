@@ -1,0 +1,31 @@
+{
+  "id": "q-bank-049",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch8",
+  "topicId": "shells-valency",
+  "bloomLevel": "apply",
+  "stem": { "en": "Each element is shown with its electronic configuration. Sort them by valency." },
+  "categories": [
+    { "id": "v1", "label": { "en": "Valency 1" } },
+    { "id": "v2", "label": { "en": "Valency 2" } },
+    { "id": "v3", "label": { "en": "Valency 3" } },
+    { "id": "v4", "label": { "en": "Valency 4" } }
+  ],
+  "chips": [
+    { "id": "chip-li", "text": { "en": "Lithium, 2,1" }, "correctCategoryId": "v1" },
+    { "id": "chip-f", "text": { "en": "Fluorine, 2,7" }, "correctCategoryId": "v1" },
+    { "id": "chip-be", "text": { "en": "Beryllium, 2,2" }, "correctCategoryId": "v2" },
+    { "id": "chip-s", "text": { "en": "Sulfur, 2,8,6" }, "correctCategoryId": "v2" },
+    { "id": "chip-b", "text": { "en": "Boron, 2,3" }, "correctCategoryId": "v3" },
+    { "id": "chip-p", "text": { "en": "Phosphorus, 2,8,5" }, "correctCategoryId": "v3" },
+    { "id": "chip-si", "text": { "en": "Silicon, 2,8,4" }, "correctCategoryId": "v4" }
+  ],
+  "explanation": { "en": "Read the last number: the valence electrons. With fewer than 4, the atom tends to lose them all, so lithium has valency 1, beryllium 2 and boron 3. With more than 4, it tends to gain enough to reach 8, so fluorine has valency 1, sulfur 2 and phosphorus 3. Silicon has exactly 4, which it shares, so its valency is 4." },
+  "hints": [
+    { "en": "Find the valence electrons. Is the number below 4, above 4, or exactly 4?" }
+  ],
+  "tags": ["valency", "valence-electrons"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

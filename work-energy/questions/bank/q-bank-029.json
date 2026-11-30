@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-029",
+  "type": "numeric-value@1",
+  "difficulty": "hard",
+  "topicId": "potential-energy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "An elastic catapult is pulled back with an average force of $100\\ \\mathrm{N}$ through a stretch distance of $0.20\\ \\mathrm{m}$. When released, all the stored elastic potential energy is transferred to launch a small stone of mass $0.05\\ \\mathrm{kg}$ vertically into the air. Taking $g = 10\\ \\mathrm{m/s}^2$ and ignoring air resistance, calculate the maximum height, in metres, reached by the stone above the launch point."
+  },
+  "expectedValue": 40,
+  "tolerance": 0.5,
+  "unit": "m",
+  "explanation": {
+    "en": "The work done in stretching the catapult is stored as elastic potential energy: $U_{\\text{elastic}} = F_{\\text{avg}} \\times d = 100\\ \\mathrm{N} \\times 0.20\\ \\mathrm{m} = 20\\ \\mathrm{J}$. At the highest point of flight, the stone momentarily comes to rest, so all of this energy has converted into gravitational potential energy: $U_{\\text{grav}} = mgh = 20\\ \\mathrm{J}$. Substituting $m = 0.05\\ \\mathrm{kg}$ and $g = 10\\ \\mathrm{m/s}^2$ gives $0.05 \\times 10 \\times h = 20$, which simplifies to $0.5h = 20$, yielding $h = 40\\ \\mathrm{m}$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-029.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Find the elastic potential energy stored in the catapult from the work done stretching it: $U_{\\text{elastic}} = F_{\\text{avg}} \\times d$."
+    },
+    {
+      "en": "At the highest point, all the launch energy is stored as gravitational potential energy: $U_{\\text{grav}} = mgh$."
+    },
+    {
+      "en": "Equate the two energy values ($mgh = U_{\\text{elastic}}$) and solve for the height $h$."
+    }
+  ],
+  "tags": [
+    "potential-energy",
+    "elastic-potential-energy",
+    "gravitational-potential-energy",
+    "energy-transfer",
+    "slingshot"
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 20,
+      "feedback": {
+        "en": "This halves the stored energy. The work done in stretching is $F_{avg} \\times d = 20\\ \\mathrm{J}$ in full."
+      }
+    },
+    {
+      "value": 400,
+      "feedback": {
+        "en": "This leaves out $g$. Use $mgh = 20$ with $m = 0.05$ and $g = 10$."
+      }
+    },
+    {
+      "value": 40.8,
+      "feedback": {
+        "en": "This uses $g = 9.8$, but the question says to take $g = 10\\ \\mathrm{m/s}^2$."
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-016",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "speed-and-velocity",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A train covers 360 km in 4 h. Find its average speed, in km/h."
+  },
+  "expectedValue": 90,
+  "tolerance": 0.1,
+  "unit": "km/h",
+  "wrongValues": [
+    {
+      "value": 1440,
+      "feedback": {
+        "en": "Multiplied the distance by the time instead of dividing."
+      }
+    },
+    {
+      "value": 0.011,
+      "feedback": {
+        "en": "Divided the time by the distance."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Average speed = total distance / time interval = 360 km / 4 h = 90 km/h."
+  },
+  "hints": [
+    {
+      "en": "Divide the total distance by the time taken."
+    }
+  ],
+  "tags": [
+    "average-speed",
+    "numeric"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:07.370Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

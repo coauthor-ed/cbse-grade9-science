@@ -12,7 +12,11 @@
       "text": {
         "en": "An echo, because the sound has been reflected."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "every-reflection-is-echo",
+      "feedback": {
+        "en": "The sound has been reflected, yes. But is every reflection heard as a separate sound? Look at how long after the original sound this one arrives."
+      }
     },
     {
       "id": "b",
@@ -26,14 +30,20 @@
       "text": {
         "en": "An echo, because 0.04 s is long enough to hear two sounds."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Compare 0.04 s with the shortest gap at which your ear hears two separate sounds. Which is bigger?"
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "Neither, because reflected sound cannot be heard."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Reflected sound reaches your ear like any other sound. What happens to it when it arrives very soon after the original?"
+      }
     }
   ],
   "correctOptionId": "b",
@@ -53,5 +63,32 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-04T02:19:57.643Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A reflection off a wall is reverberation, and only a reflection off a cliff is an echo."
+      },
+      "feedback": {
+        "en": "A wall can give an echo too, if it is far enough away. What matters is how long after the sound the reflection arrives."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "0.04 s is less than 0.1 s, so the reflection arrives too soon to stand apart and only makes the sound last longer."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A reflection that comes back this quickly is too faint to hear, so it adds nothing to the sound."
+      },
+      "feedback": {
+        "en": "It is not too faint: it joins the original sound and makes it last longer."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

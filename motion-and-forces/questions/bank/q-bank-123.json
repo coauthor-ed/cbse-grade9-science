@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-123",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "free-body-diagrams-and-pulleys",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Two unequal blocks hang from a string over a smooth, light pulley. Why is the tension equal on both sides?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The blocks weigh the same"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The blocks are unequal. Their weights differ, yet the tension is still the same."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The heavier block pulls harder"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The heavier block does not change the string's tension on the other side."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The pulley only redirects"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. A smooth, light pulley turns the pull. It adds or removes nothing."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The string is very long"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The length of the string does not decide the tension. The pulley does not change it."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A smooth, light pulley changes the direction of the pull. Nothing eats any of the pull along the way. So the tension is the same from one end of the string to the other."
+  },
+  "hints": [
+    {
+      "en": "What does a smooth, light pulley do to the pull in a string?"
+    }
+  ],
+  "tags": [
+    "pulley",
+    "tension"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:20.928Z"
+  }
+}

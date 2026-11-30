@@ -1,0 +1,100 @@
+{
+  "id": "q-l04-d01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "_comment": "P-144 check inside the refute detour L04-d-time-units (misconception time-is-speed-over-distance).",
+  "stem": {
+    "en": "A sound travels 4500 m through water. In water, sound travels at 1500 m/s. How long does it take, in seconds?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "About 0.33 s"
+      },
+      "isCorrect": false,
+      "misconception": "time-is-speed-over-distance",
+      "feedback": {
+        "en": "That is $1500 \\div 4500$, speed divided by distance. Its unit is per second, not seconds. Should 4500 m take only a third of a second?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "3 s"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. $4500 \\div 1500 = 3$ s."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "3000 s"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is $4500 - 1500$. A distance in m and a speed in m/s are different kinds of thing, so one cannot be taken from the other."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It depends on the frequency of the sound."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "In water every sound travels at 1500 m/s, whatever its frequency. Distance and speed are enough to find the time."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Speed = distance ÷ time, so time = distance ÷ speed. $4500 \\div 1500 = 3$ s. The units agree: m ÷ m/s = s."
+  },
+  "hints": [
+    {
+      "en": "Which way round gives an answer in seconds: m ÷ m/s, or m/s ÷ m?"
+    },
+    {
+      "en": "A longer distance at the same speed must take more time, not less."
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Time = distance ÷ speed, and m ÷ m/s leaves seconds."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Time = speed ÷ distance: $1500 \\div 4500 \\approx 0.33$ s."
+      },
+      "feedback": {
+        "en": "Speed ÷ distance leaves per second, not seconds. And a longer distance would then take less time."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Sound is very fast in water, so 4500 m must take well under a second."
+      },
+      "feedback": {
+        "en": "1500 m/s means 1500 m in each second. How many seconds does 4500 m need?"
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "tags": [
+    "speed",
+    "detour"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": []
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "id": "q-bank-038",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "velocity-time-graphs",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "The graph shows the velocity of a cart on a straight track. Find its displacement from 0 s to 15 s, in m."
+  },
+  "graph": {
+    "functions": [
+      {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            15,
+            4
+          ]
+        ],
+        "label": "cart",
+        "color": "primary",
+        "fill": true
+      }
+    ],
+    "points": [
+      {
+        "x": 5,
+        "y": 10,
+        "label": "(5 s, 10 m/s)"
+      },
+      {
+        "x": 11,
+        "y": 10,
+        "label": "(11 s, 10 m/s)"
+      },
+      {
+        "x": 15,
+        "y": 4,
+        "label": "(15 s, 4 m/s)"
+      }
+    ],
+    "xDomain": [
+      0,
+      16
+    ],
+    "yDomain": [
+      0,
+      12
+    ],
+    "xStep": 1,
+    "yStep": 2,
+    "xLabel": "Time (s)",
+    "yLabel": "Velocity (m/s)",
+    "a11yCaption": "Velocity against time. The line rises from 0 m/s at 0 s to 10 m/s at 5 s, stays at 10 m/s until 11 s, then falls to 4 m/s at 15 s. The area under it is shaded."
+  },
+  "expectedValue": 113,
+  "tolerance": 0.5,
+  "unit": "m",
+  "wrongValues": [
+    {
+      "value": 85,
+      "feedback": {
+        "en": "You stopped the area at 11 s. The motion goes on to 15 s."
+      }
+    },
+    {
+      "value": 105,
+      "feedback": {
+        "en": "You treated the last part as a triangle down to 0 m/s. The line ends at 4 m/s, so there is a rectangle under the triangle."
+      }
+    },
+    {
+      "value": 150,
+      "feedback": {
+        "en": "You did not halve the two triangles. Each triangle is half of a rectangle."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The area under the line is the displacement. Split it into three parts. From 0 s to 5 s: triangle, 1/2 x 5 s x 10 m/s = 25 m. From 5 s to 11 s: rectangle, 6 s x 10 m/s = 60 m. From 11 s to 15 s: rectangle 4 s x 4 m/s = 16 m, plus triangle 1/2 x 4 s x 6 m/s = 12 m. The total is 25 + 60 + 16 + 12 = 113 m."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-038.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "The area under a velocity-time graph is the displacement. Split the shaded shape into triangles and rectangles."
+    },
+    {
+      "en": "The last part, from 11 s to 15 s, has a rectangle and a triangle on top of it."
+    }
+  ],
+  "tags": [
+    "velocity-time-graph",
+    "area",
+    "displacement"
+  ],
+  "estimatedTimeSec": 150,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:10.155Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

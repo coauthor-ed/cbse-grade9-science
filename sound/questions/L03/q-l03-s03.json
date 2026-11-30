@@ -19,21 +19,35 @@
       "text": {
         "en": "Each push makes a region of lower density and each pull a region of higher density, and both travel along the tube."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "A push gives the same particles less room, so they are packed closer: higher density. A pull gives them more room: lower density."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Each push carries the air next to the piston all the way to the far end of the tube."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "sound-carries-the-air-along",
+      "probe": {
+        "en": "Think of the red turn on the slinky. When a region of close turns passed it, did the red turn go along to your friend's end?"
+      },
+      "feedback": {
+        "en": "The air next to the piston is pushed forward a little and then pulled back. It pushes on the air ahead of it, and that air pushes on the next. Only the region of high density travels to the far end, not the air itself."
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "Each push moves all the air in the tube along at once, as one solid block."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "sound-carries-the-air-along",
+      "feedback": {
+        "en": "Air is not a solid block. The particles next to the piston are squeezed closer first, and that squeeze is passed along from particle to particle, so it takes time to reach the far end."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -60,5 +74,32 @@
     "flags": [],
     "reviewedAt": "2026-10-21T17:55:43.190Z",
     "reviewedBy": "review-bar"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A push moves the air next to the piston to the far end, and a pull brings it back."
+      },
+      "feedback": {
+        "en": "The air next to the piston only moves a little way and back. What travels to the far end is the region of high or low density."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A push gives the same particles less room, so they are packed closer; a pull gives them more room. Each region is passed along from particle to particle."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A push makes the air hotter, and the hot air rises along the tube."
+      },
+      "feedback": {
+        "en": "The change made by the piston is in how closely the particles are packed, not in how hot they are. It is that change that moves along the tube."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

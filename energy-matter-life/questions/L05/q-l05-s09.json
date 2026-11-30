@@ -1,0 +1,131 @@
+{
+  "id": "q-l05-s09",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "prompt": {
+    "en": "Explain how the Earth's atmosphere helps to keep a temperature that life can survive. Say what happens to the energy that reaches the ground, and what would happen without the atmosphere."
+  },
+  "rubric": [
+    {
+      "id": "surface-re-radiates",
+      "label": {
+        "en": "The surface absorbs sunlight and then re-radiates the energy as heat in the infrared"
+      },
+      "level1": {
+        "en": "What does the ground do with the sunlight it takes in?"
+      },
+      "clue": {
+        "en": "The ground takes in sunlight and gives the energy out again as infrared heat."
+      },
+      "level2Template": {
+        "en": "The Earth's surface absorbs sunlight and re-radiates it as ___."
+      },
+      "accepted": [
+        "infrared",
+        "heat",
+        "infrared heat",
+        "infrared radiation",
+        "heat in the infrared region"
+      ]
+    },
+    {
+      "id": "greenhouse-gases-absorb",
+      "label": {
+        "en": "Greenhouse gases in the air absorb part of that outgoing infrared heat"
+      },
+      "level1": {
+        "en": "Which gases are doing the holding, and what exactly are they holding?"
+      },
+      "clue": {
+        "en": "Carbon dioxide, methane and water vapour absorb part of the infrared heat coming off the ground, so it does not all escape into space."
+      },
+      "level2Template": {
+        "en": "Greenhouse gases such as ___ absorb the re-radiated heat and prevent it from escaping into space."
+      },
+      "accepted": [
+        "carbon dioxide",
+        "CO2",
+        "methane",
+        "water vapour",
+        "carbon dioxide and methane and water vapour",
+        "CO2, CH4 and water vapour"
+      ]
+    },
+    {
+      "id": "without-atmosphere-too-cold",
+      "label": {
+        "en": "Less heat escapes to space, and without the atmosphere the Earth would be too cold for life"
+      },
+      "level1": {
+        "en": "So what is the effect on the Earth's temperature of having this layer of air at all?"
+      },
+      "clue": {
+        "en": "Some heat is kept instead of escaping, so the surface stays warm enough for life. Without the atmosphere the Earth would be too cold."
+      },
+      "level2Template": {
+        "en": "Because part of the heat is held back, the Earth stays warm; without the atmosphere it would be ___ for life to survive."
+      },
+      "accepted": [
+        "too cold",
+        "much too cold",
+        "far too cold",
+        "too cold for life",
+        "uninhabitable"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "To begin"
+      },
+      "text": {
+        "en": "The atmosphere protects the surface in two ways at once: it takes part of the incoming sunlight out of the way, and it keeps some of the heat that the surface sends back."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "First point"
+      },
+      "text": {
+        "en": "The Earth's surface absorbs sunlight and re-radiates it as ___."
+      },
+      "rubricId": "surface-re-radiates"
+    },
+    {
+      "eyebrow": {
+        "en": "Second point"
+      },
+      "text": {
+        "en": "Greenhouse gases such as ___ absorb this re-radiated heat and prevent it from escaping into space."
+      },
+      "rubricId": "greenhouse-gases-absorb"
+    },
+    {
+      "eyebrow": {
+        "en": "Third point"
+      },
+      "text": {
+        "en": "So the heat is held in the lower atmosphere instead of all of it leaving, and without the atmosphere the Earth would be far ___."
+      },
+      "rubricId": "without-atmosphere-too-cold"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "One mark each: the surface gives out absorbed sunlight as infrared; greenhouse gases absorb part of that heat; so the Earth stays warm enough, and without the atmosphere it would be too cold for life."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:02.298Z",
+    "reviewedBy": "review-bar"
+  },
+  "answerMode": "text"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "q-bank-059",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "ultrasound-infrasound-and-sonar",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A navy boat off Chennai checks for a hidden submarine. Its sonar gets two echoes from one pulse. The echo from the top of the submarine comes back after $0.80$ s. The echo from the sea floor comes back after $1.50$ s. Take the speed of sound in the sea as $1500$ m/s. How far below the top of the submarine is the sea floor?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$525\\text{ m}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Submarine depth is $1500 \\times 0.40 = 600\\text{ m}$ and ocean floor depth is $1500 \\times 0.75 = 1125\\text{ m}$, leaving a vertical clearance of $1125 - 600 = 525\\text{ m}$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$1050\\text{ m}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is the round-trip distance between the submarine and the sea bed ($1500\\text{ m/s} \\times 0.70\\text{ s} = 1050\\text{ m}$). You must halve this value to obtain the one-way clearance distance."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$600\\text{ m}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is the depth of the submarine below the water surface ($1500 \\times 0.40 = 600\\text{ m}$), not the separation between the submarine and the seabed."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$1125\\text{ m}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is the total depth of the ocean floor below the water surface ($1500 \\times 0.75 = 1125\\text{ m}$), not the clearance between the submarine and the seabed."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The submarine top is at $(1500 \\times 0.80) / 2 = 600$ m. The sea floor is at $(1500 \\times 1.50) / 2 = 1125$ m. So the floor is $1125 - 600 = 525$ m below the top of the submarine."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-059.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Calculate the depth of the submarine and the depth of the ocean floor separately by halving each echo time."
+    },
+    {
+      "en": "Subtract the depth of the submarine from the depth of the ocean floor to find the vertical clearance."
+    }
+  ],
+  "tags": [
+    "sonar",
+    "ultrasound",
+    "echo-ranging",
+    "dual-echo",
+    "speed-of-sound"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: stem was ambiguous (clearance between submarine and floor, but the echo is from the top deck); now asks the distance from the top of the submarine",
+      "P-018 fix 2026-11-19: stem reworded to a new setting (lint: 73% wording shared with L07 q-l07-s02); explanation slide shortened and refreshed; key unchanged"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

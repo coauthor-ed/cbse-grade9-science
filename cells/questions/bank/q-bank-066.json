@@ -1,0 +1,143 @@
+{
+  "id": "q-bank-066",
+  "type": "semantic-descriptive@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "cell-theory-and-lifespan",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 180,
+  "poolable": true,
+  "prompt": {
+    "en": "A neem tree has millions of cells. An amoeba has only one. Explain in short why the same cell theory describes both."
+  },
+  "rubric": [
+    {
+      "id": "made-of-cells",
+      "label": {
+        "en": "Both are made of cells: one or more cells"
+      },
+      "level1": {
+        "en": "What are a tree and an amoeba both made up of?"
+      },
+      "clue": {
+        "en": "The theory says all living organisms are made up of one or more cells. The tree has many and the amoeba has one."
+      },
+      "level2Template": {
+        "en": "All living organisms are made up of one or more ___."
+      },
+      "accepted": [
+        "cells",
+        "cell",
+        "one or more cells"
+      ]
+    },
+    {
+      "id": "basic-unit",
+      "label": {
+        "en": "In both, the cell is the basic unit of structure and function"
+      },
+      "level1": {
+        "en": "In the tree and in the amoeba, what is the basic unit that does the work of life?"
+      },
+      "clue": {
+        "en": "The cell is the basic unit of structure and function in living beings. This is true for a tree and for an amoeba."
+      },
+      "level2Template": {
+        "en": "The cell is the basic ___ of structure and function in living beings."
+      },
+      "accepted": [
+        "unit",
+        "basic unit",
+        "unit of life"
+      ]
+    },
+    {
+      "id": "from-existing",
+      "label": {
+        "en": "In both, new cells arise from pre-existing cells"
+      },
+      "level1": {
+        "en": "Where does each new cell of the tree, or of the amoeba, come from?"
+      },
+      "clue": {
+        "en": "All cells arise from pre-existing cells, by cell division. This is true for both."
+      },
+      "level2Template": {
+        "en": "All cells arise from ___ cells."
+      },
+      "accepted": [
+        "pre-existing",
+        "existing",
+        "earlier",
+        "older",
+        "other",
+        "pre existing",
+        "cell division",
+        "division"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "The cell theory does not depend on how many cells an organism has."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "First point"
+      },
+      "text": {
+        "en": "All living organisms are made up of one or more ___."
+      },
+      "rubricId": "made-of-cells"
+    },
+    {
+      "eyebrow": {
+        "en": "Second point"
+      },
+      "text": {
+        "en": "The cell is the basic ___ of structure and function in both."
+      },
+      "rubricId": "basic-unit"
+    },
+    {
+      "eyebrow": {
+        "en": "Third point"
+      },
+      "text": {
+        "en": "In both, all cells arise from ___ cells."
+      },
+      "rubricId": "from-existing"
+    }
+  ],
+  "explanation": {
+    "en": "The cell theory says all living organisms are made up of one or more cells. The cell is the basic unit of structure and function, and all cells arise from pre-existing cells. This holds for a tree with millions of cells and for an amoeba with one."
+  },
+  "hints": [
+    {
+      "en": "Does the cell theory depend on how many cells an organism has?"
+    },
+    {
+      "en": "Think of what a tree and an amoeba are both made of, and where new cells come from."
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "answerMode": "text",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:31.648Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

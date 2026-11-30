@@ -1,0 +1,90 @@
+{
+  "id": "q-l09-e01",
+  "type": "sequence-order@1",
+  "_comment": "wave 4 draft (ai-draft; the lead rewrites every line). Nitrogen path, no teach chain (one per module, in L08). Rate fields kept because the doc allows them (never scored); delete if not wanted. Place after q-l09-s02. Scene steps: 0 bacteria in roots, 1 fixation, 2 nitrification, 3 assimilation, 4 ammonification, 5 denitrification.",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Follow one nitrogen atom from the air into a plant and back to the soil. Put the steps in order, and leave out the two cards that do not belong."
+  },
+  "items": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Rhizobium in the root nodules of a legume changes N2 from the air into ammonia (NH3)."
+      }
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "Nitrifying bacteria change the ammonia into nitrite, and then into nitrate (NO3-)."
+      }
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "The plant takes the nitrate from the soil through its roots."
+      }
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "When the plant dies, decomposers return its nitrogen to the soil as ammonia."
+      }
+    }
+  ],
+  "correctOrder": [
+    "c1",
+    "c2",
+    "c3",
+    "c4"
+  ],
+  "decoys": [
+    {
+      "id": "d1",
+      "text": {
+        "en": "The plant takes N2 from the air through its leaves."
+      }
+    },
+    {
+      "id": "d2",
+      "text": {
+        "en": "Plants change nitrate straight into N2 gas, which goes back to the air."
+      }
+    }
+  ],
+  "cardBeat": {
+    "c1": 1,
+    "c2": 2,
+    "c3": 3,
+    "c4": 4,
+    "d1": 3,
+    "d2": 5
+  },
+  "rateBefore": {
+    "en": "Before you build the chain: how well could you explain how nitrogen gets from the air into a plant?"
+  },
+  "rateAfter": {
+    "en": "Now that you built the chain: how well could you explain it to a friend?"
+  },
+  "simulation": {
+    "src": "simulations/L09/NitrogenCycleScene.js",
+    "role": "setup",
+    "position": "below"
+  },
+  "explanation": {
+    "en": "Plants cannot use N2 directly. Rhizobium fixes it into ammonia, nitrifying bacteria change the ammonia into nitrate, and the plant takes up the nitrate through its roots. When the plant dies, decomposers return nitrogen to the soil as ammonia. Plants do not turn nitrate into N2: denitrifying bacteria such as Pseudomonas do that."
+  },
+  "tags": [
+    "nitrogen-cycle",
+    "fixation",
+    "nitrification",
+    "assimilation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

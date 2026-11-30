@@ -1,0 +1,55 @@
+{
+  "id": "blk-l10-s04",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L10/blk-l10-s04.md",
+  "simulation": {
+    "src": "simulations/L10/OxygenCycleScene.js",
+    "position": "below"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": 0,
+      "ask": {
+        "en": "Do plants only make oxygen?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "Yes, only"
+          },
+          "reply": {
+            "en": "Plants also respire. They use oxygen and release CO2, by day and by night."
+          },
+          "tag": "plants-do-not-respire"
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "No, they also use it"
+          },
+          "reply": {
+            "en": "Yes. All their living cells respire, by day and by night."
+          }
+        },
+        {
+          "id": "z",
+          "text": {
+            "en": "They use it only at night"
+          },
+          "reply": {
+            "en": "Their cells respire by day too. Only photosynthesis needs light."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:23.060Z",
+    "reviewedBy": "review-bar"
+  }
+}

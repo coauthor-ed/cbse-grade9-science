@@ -1,0 +1,68 @@
+{
+  "id": "q-bank-056",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "growth-and-cell-division",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Is each statement about mitosis and meiosis true or false?"
+  },
+  "statements": [
+    {
+      "id": "1",
+      "text": {
+        "en": "Mitosis makes two daughter cells that are identical to the parent."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "2",
+      "text": {
+        "en": "Meiosis occurs only in the cells of reproductive organs."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "3",
+      "text": {
+        "en": "In meiosis, the parent cell divides twice and forms four cells."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "4",
+      "text": {
+        "en": "Sperm and eggs are made by mitosis."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Sperm and eggs are gametes, and gametes are made by meiosis."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Mitosis gives two identical cells for growth and repair. Meiosis happens only in reproductive organs. The parent cell divides twice and forms four cells, each with half the number of chromosomes. Gametes such as sperm and eggs are made by meiosis."
+  },
+  "hints": [
+    {
+      "en": "Which kind of division makes gametes?"
+    }
+  ],
+  "tags": [
+    "mitosis",
+    "meiosis"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:30.254Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

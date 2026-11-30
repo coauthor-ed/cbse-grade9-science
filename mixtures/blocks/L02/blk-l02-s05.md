@@ -5,9 +5,9 @@
 
 Your textbook shows three packets, and each one uses a different kind of percentage.
 
-Milk powder is not a solution. It is a heterogeneous mixture, but % m/m works for it too, and the table on the pouch gives each part "per 100 g". So 26 g of fat per 100 g of powder means 26 % m/m.
+Milk powder is not a solution. It is a heterogeneous mixture, but % m/m works for it too, and <!-- CUE:focus.table -->the table on the pouch gives each part "per 100 g". So 26 g of fat per 100 g of powder means 26 % m/m.
 
-Tap each line of the table and watch how much of the 100 g it fills.
+<!-- CUE:focus.all -->Tap each line of the table and watch how much of the 100 g it fills.
 
 <!-- STEP -->
 ## Two labels that both say 5 %
@@ -23,7 +23,7 @@ The number is the same, but it does not mean the same thing. Choose what each 5 
 <!-- STEP -->
 ## A bigger bottle, the same percentage
 
-Many people expect a bigger bottle to have a bigger percentage. First guess what the label on a 1000 mL glucose bottle will say. Then change the size.
+Many people expect a bigger bottle to have a bigger percentage. First guess what <!-- CUE:focus.label -->the label on a 1000 mL glucose bottle will say. <!-- CUE:focus.all -->Then change the size.
 
 The label stays at 5 %, because every 100 mL still holds 5 g. But the 1000 mL bottle holds 50 g of glucose in all, and the 500 mL bottle holds 25 g.
 

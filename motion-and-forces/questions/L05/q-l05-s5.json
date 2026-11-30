@@ -9,47 +9,49 @@
   "difficulty": "medium",
   "bloomLevel": "analyze",
   "stem": {
-    "en": "The position-time graph of a vehicle is a flat line at 40 m, parallel to the time axis. What does it tell you about the vehicle?"
+    "en": "Two buses, P and Q, are on a straight road. From 0 s to 10 s, the position-time graph of P is a flat line at 90 m and that of Q is a flat line at 30 m, both parallel to the time axis. Which statement is right?"
   },
   "options": [
     {
       "id": "a",
       "text": {
-        "en": "It moves at a constant velocity of 40 m/s."
+        "en": "P moves faster, because its line is higher."
       },
       "isCorrect": false,
       "feedback": {
-        "en": "A flat line means the position does not change. A vehicle moving at 40 m/s would have a steep line."
-      }
+        "en": "The height of each line is read on the position axis, so it tells you where each bus is, not how fast it goes. Read the position of P at 0 s and at 10 s."
+      },
+      "misconception": "graph-height-is-velocity"
     },
     {
       "id": "b",
       "text": {
-        "en": "It is at rest, 40 m from the origin."
+        "en": "Both are at rest, at different places."
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Right. The position stays 40 m at every instant, so the vehicle does not move."
+        "en": "Right. P stays at 90 m and Q stays at 30 m at every instant, so neither bus moves. The higher line only means P is further from the origin."
       }
     },
     {
       "id": "c",
       "text": {
-        "en": "It gains 40 m every second."
+        "en": "P moves at 90 m/s and Q at 30 m/s."
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Then the position would rise by 40 m each second, and the line would slope up."
-      }
+        "en": "90 m and 30 m are read on the position axis, so they are positions, not velocities. To find how much a position changes each second, compare the positions of one bus at two different times."
+      },
+      "misconception": "graph-height-is-velocity"
     }
   ],
   "correctOptionId": "b",
   "explanation": {
-    "en": "A flat line on a position-time graph means the position does not change with time. The vehicle is at rest at 40 m from the origin."
+    "en": "P: position 90 m at 0 s and 90 m at 10 s, so the change is $90 - 90 = 0$ m and the velocity is $0 \\div 10 = 0$ m/s. Q: $30 - 30 = 0$ m, so also $0$ m/s. Both buses are at rest; the higher line only means P is further from the origin."
   },
   "hints": [
     {
-      "en": "Does the position change as time goes on?"
+      "en": "Does the position of either bus change between 0 s and 10 s?"
     }
   ],
   "tags": [
@@ -59,9 +61,40 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "P's line is higher, so P goes faster."
+      },
+      "feedback": {
+        "en": "The height is read on the position axis. It tells you where each bus is, not how fast it goes."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each bus's position reads the same at 0 s and at 10 s."
+      },
+      "feedback": {
+        "en": "Yes, each line reads the same position at every time. Work out how much the position of each bus changes between 0 s and 10 s."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Any line drawn on a position-time graph shows a body that moves."
+      },
+      "feedback": {
+        "en": "A position-time line shows where the body is at each time. Whether it moves depends on whether that position changes, not on a line being drawn."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

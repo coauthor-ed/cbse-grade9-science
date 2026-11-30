@@ -5,7 +5,10 @@
   "options": [
     {
       "id": "a",
-      "text": "Zero, because an atom of sodium is always neutral."
+      "text": "Zero, because an atom of sodium is always neutral.",
+      "feedback": {
+        "en": "A sodium atom is neutral only while its protons and electrons are equal in number. This answer does not ask whether they are still equal after an electron leaves."
+      }
     },
     {
       "id": "b",
@@ -13,7 +16,11 @@
     },
     {
       "id": "c",
-      "text": "−1, because it lost something, so it must be left with a minus."
+      "text": "−1, because it lost something, so it must be left with a minus.",
+      "misconception": "losing-electron-makes-negative",
+      "feedback": {
+        "en": "Losing something usually leaves you with less, which feels like a minus. But this reasoning does not ask what kind of charge the lost particle carried. The observation will count the charges that are left."
+      }
     }
   ],
   "correctOptionId": "b",
@@ -21,6 +28,35 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Charge depends on the number of protons and the number of electrons, and the electron that left changes only one of those two numbers."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The electrons carry the charge of an atom, so when one leaves the atom has less charge than before."
+      },
+      "feedback": {
+        "en": "The charge of an atom comes from both its protons and its electrons, which carry opposite charges. This reasoning counts only the electrons. The observation looks at what is left when one electron is gone."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "An atom is neutral because its protons and electrons are always balanced, so it stays neutral."
+      },
+      "feedback": {
+        "en": "They are balanced only while the two numbers are equal. After an electron has left, the numbers are no longer equal, and the observation checks what that does to the charge."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

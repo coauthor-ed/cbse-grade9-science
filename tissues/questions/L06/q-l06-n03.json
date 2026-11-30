@@ -20,7 +20,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "Without stomata, little carbon dioxide can enter the leaf, so the plant would make less food, not more."
-      }
+      },
+      "misconception": "tis-sealed-leaf-is-best"
     },
     {
       "id": "b",
@@ -37,7 +38,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "The cuticle is waxy and reduces what passes through it. Gases and water vapour do not pass freely."
-      }
+      },
+      "misconception": "tis-cuticle-lets-gases-through"
     },
     {
       "id": "d",
@@ -47,7 +49,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "Water in the xylem is pulled up by transpiration. With little transpiration, water would rise more slowly."
-      }
+      },
+      "misconception": "tis-less-loss-more-uptake"
     }
   ],
   "correctOptionId": "b",
@@ -66,5 +69,32 @@
     "reviewedAt": "2026-11-02T14:28:04.000Z",
     "importBatchId": "scene-polish-tissues-text-C",
     "flags": []
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The waxy cuticle lets gases pass, so the plant would carry on as before."
+      },
+      "feedback": {
+        "en": "The cuticle is waxy and cuts down what passes through it. Gases go in and out through the stomata."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Less water lost at the leaves means more water is left to rise from the roots."
+      },
+      "feedback": {
+        "en": "Water is pulled up as water leaves the leaves. With less leaving, the pull is weaker, so water rises more slowly."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Carbon dioxide comes in and water vapour goes out through the stomata, so without them both would almost stop."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

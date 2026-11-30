@@ -1,0 +1,101 @@
+{
+  "id": "q-bank-040",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "winds-local-planetary",
+  "chapterId": "iesc1-ch13",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In the afternoon the Sun heats the slopes more than the valley floor. Which way does the valley breeze blow?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Down the slopes into the valley"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the mountain breeze, which blows after sunset. In the afternoon the air over the slopes is warm and rises."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Only at night, after sunset"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "After sunset the flow turns round and becomes the mountain breeze. The valley breeze blows while the slopes are warm."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Up the slopes, from the valley"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Cooler valley air moves up to replace the warm air that rises over the slopes."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Along the valley floor only"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The air that rises is over the slopes, so the cooler air moves up the slopes to fill the gap."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "In the daytime the slopes facing the Sun warm faster than the valley floor. The warm air over the slopes rises and leaves a low pressure region. Cooler air from the valley moves up the slopes to replace it, and this flow is the valley breeze."
+  },
+  "hints": [
+    {
+      "en": "Ask which air rises in the afternoon. Then ask where the air that fills the gap comes from."
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Warm air rises over the sunlit slopes, so cooler air from the valley moves up to replace it."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Cool, dense air over the slopes flows down because it is heavier than the air in the valley."
+      },
+      "feedback": {
+        "en": "Air does flow down like this, but only after sunset, when the slopes cool. In the afternoon the slopes are warm."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The Sun pushes the air up along the slopes."
+      },
+      "feedback": {
+        "en": "The Sun does not push the air. It warms the slopes, the warm air rises, and cooler air moves in to fill the gap."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "tags": [
+    "valley-breeze",
+    "local-winds",
+    "uneven-heating"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

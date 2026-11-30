@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-035",
+  "type": "statement-judgment@1",
+  "chapterId": "iesc1-ch8",
+  "difficulty": "easy",
+  "topicId": "protons-neutrons",
+  "bloomLevel": "understand",
+  "stem": { "en": "These statements are about how the neutron was found. Is each one true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "A neutron is not bent at all between charged plates." }, "isTrue": true },
+    { "id": "2", "text": { "en": "In Chadwick's work, an invisible ray knocked protons out of wax." }, "isTrue": true },
+    { "id": "3", "text": { "en": "The neutron was found first because it is heavier than the proton." }, "isTrue": false },
+    { "id": "4", "text": { "en": "A ray with no mass could not make protons fly out that fast." }, "isTrue": true },
+    { "id": "5", "text": { "en": "A neutron has about the same mass as a proton." }, "isTrue": true }
+  ],
+  "explanation": { "en": "A neutron has no charge, so charged plates do not bend it. It can only be noticed by what it hits. In Chadwick's work an invisible ray hit wax, and protons flew out of the wax at high speed. Light has no mass, so it could not hit that hard. The ray had to be particles about as heavy as a proton: neutrons. The neutron was found in 1932, long after the proton, not before it." },
+  "hints": [
+    { "en": "Without a charge, how can a particle be noticed at all?" }
+  ],
+  "tags": ["neutron", "chadwick", "discovery"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

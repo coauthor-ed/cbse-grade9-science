@@ -12,28 +12,43 @@
       "text": {
         "en": "It travelled to your friend's end and came back again."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "sound-carries-the-air-along",
+      "feedback": {
+        "en": "Your friend holds the far end still. While a region of close turns passes the red turn, does the red turn ride along with it, or is it only pushed?"
+      }
     },
     {
       "id": "b",
       "text": {
         "en": "It is still between the same two turns it started between."
       },
-      "isCorrect": true
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The red turn came to rest between the same two turns it started between."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "It has moved a short way towards your friend and stays there."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "sound-carries-the-air-along",
+      "feedback": {
+        "en": "Each push moves the red turn forward. What does each pull do to it? Where is it when the pushing and pulling stop?"
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "It has travelled to your friend's end of the slinky."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "sound-carries-the-air-along",
+      "feedback": {
+        "en": "Your friend's hand felt each push arrive. Did that need the red turn itself to get to the far end?"
+      }
     }
   ],
   "correctOptionId": "b",
@@ -59,5 +74,32 @@
     "flags": [],
     "reviewedAt": "2026-10-21T17:55:43.190Z",
     "reviewedBy": "review-bar"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Each region pushes the red turn forward and then lets it come back, so the turn only moves to and fro."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The red turn is held still by the turns on each side, so it does not move at all."
+      },
+      "feedback": {
+        "en": "The red turn does move: it is pushed forward and pulled back as each region passes. It just ends up where it started."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Your friend holding the far end stops the turns, so the red turn bounces back to its place."
+      },
+      "feedback": {
+        "en": "The red turn stays near its place even far from your friend's hand. Each turn only moves to and fro; it never travels to the far end to bounce."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

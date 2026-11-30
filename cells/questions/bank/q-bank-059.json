@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-059",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "growth-and-cell-division",
+  "difficulty": "olympiad",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "A cell in a testis has 6 chromosomes. It divides by mitosis 3 times in a row, and every cell divides each time. Then 5 of the cells divide by meiosis. The other cells do not divide again. Find the total number of chromosomes in all the cells now."
+  },
+  "expectedValue": 78,
+  "tolerance": 0,
+  "unit": "chromosomes",
+  "wrongValues": [
+    {
+      "value": 60,
+      "feedback": {
+        "en": "This counts only the gametes. The 3 cells that did not divide by meiosis still have 6 chromosomes each."
+      }
+    },
+    {
+      "value": 48,
+      "feedback": {
+        "en": "This takes 2 gametes from each meiosis. Meiosis forms 4 cells, not 2."
+      }
+    },
+    {
+      "value": 138,
+      "feedback": {
+        "en": "This gives each gamete 6 chromosomes. Meiosis halves the number, so each gamete has 3."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Three rounds of mitosis give 8 cells, each with 6 chromosomes. Five cells divide by meiosis and make 20 gametes with 3 chromosomes each, which is 60. The other 3 cells have 18. The total is 60 + 18 = 78."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-059-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-059-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-059-s03.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-059-s04.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Count the cells after the mitosis first. Each round doubles the number of cells."
+    },
+    {
+      "en": "Meiosis makes four cells from one, and each has half the chromosomes. Do not forget the cells that did not divide."
+    }
+  ],
+  "tags": [
+    "mitosis",
+    "meiosis",
+    "chromosome-count",
+    "two-stage"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:30.662Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

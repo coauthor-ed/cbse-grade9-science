@@ -1,0 +1,100 @@
+{
+  "id": "q-bank-001",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "earth-spheres-linked",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Which sphere holds the Himalayan glaciers and the snow in Ladakh?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Hydrosphere"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The hydrosphere is liquid water, such as rivers, lakes and groundwater. Snow and ice are frozen, so they have a sphere of their own."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Cryosphere"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The cryosphere is water in solid form, such as ice and snow."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Geosphere"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A glacier lies on rock, but the glacier itself is frozen water, not rock."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Atmosphere"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Snow falls through the air, but snow lying on a mountain is not part of the air."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Glaciers and snow are water in solid form. The sphere of frozen water is the cryosphere."
+  },
+  "hints": [
+    {
+      "en": "Ask which state of water ice and snow are in."
+    }
+  ],
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Snow and ice are water in solid form, and the sphere of frozen water is the cryosphere."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "All water is in the hydrosphere, so snow must be there too."
+      },
+      "feedback": {
+        "en": "The hydrosphere is liquid water. Frozen water is placed in its own sphere, the cryosphere."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Glaciers sit on mountains, and mountains are solid, so the ice is part of the solid ground."
+      },
+      "feedback": {
+        "en": "A glacier lies on rock, but the ice is frozen water, not rock."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "estimatedTimeSec": 60,
+  "tags": [
+    "spheres",
+    "cryosphere"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

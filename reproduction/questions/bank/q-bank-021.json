@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-021",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "meiosis-and-variation",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A river gets hot one summer, and its water holds less oxygen. How does variation help the fish in it to survive as a group?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Each fish changes its own chromosomes to cope."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A fish cannot change its chromosomes to suit the water. The differences are there from birth."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "All the fish become exactly like the strongest one."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Fish do not turn into copies of each other. Sexual reproduction keeps them different."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The fish make copies of themselves by budding."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Fish reproduce sexually. Copies would also remove the differences that help."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Some fish already cope with less oxygen and survive."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The fish already differ a little. Those that cope with less oxygen live on and reproduce."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Sexual reproduction makes individuals differ from each other. When the river changes, some fish happen to cope better with less oxygen. They survive and have young, so the group lives on. This is how variation helps a species adapt to changing surroundings."
+  },
+  "hints": [
+    {
+      "en": "The differences among the fish are there before the river gets hot."
+    }
+  ],
+  "tags": [
+    "variation",
+    "adaptation"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: option ids a-d, key moved to d, plain feedback"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

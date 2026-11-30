@@ -45,10 +45,10 @@ export class MeiosisCountScene extends SvgScene {
       s += title('First division: half the number');
       if (P) {
         s += cell(W / 2, 112, 70, P4, 4, 4);
-        [[W * 0.27, 306, A], [W * 0.73, 306, B]].forEach(([x, y, l], i) => { s += arrow(W / 2 + (i ? 34 : -34), 180, x + (i ? -16 : 16), y - 88) + cell(x, y, 78, l, 6 + i, 2, true); });
+        [[W * 0.27, 306, A], [W * 0.73, 306, B]].forEach(([x, y, l], i) => { s += arrow(W / 2 + (i ? 34 : -34), 180, x + (i ? -16 : 16), y - 88) + `<g data-narr="daughter">${cell(x, y, 78, l, 6 + i, 2, true)}</g>`; });
       } else {
         s += cell(W * 0.22, H * 0.55, 102, P4, 4, 4);
-        [[W * 0.72, H * 0.32, A], [W * 0.72, H * 0.76, B]].forEach(([x, y, l], i) => { s += arrow(W * 0.39, H * 0.55 + (i ? 14 : -14), x - 88, y + (i ? -18 : 18)) + cell(x, y, 74, l, 6 + i, 2, true); });
+        [[W * 0.72, H * 0.32, A], [W * 0.72, H * 0.76, B]].forEach(([x, y, l], i) => { s += arrow(W * 0.39, H * 0.55 + (i ? 14 : -14), x - 88, y + (i ? -18 : 18)) + `<g data-narr="daughter">${cell(x, y, 74, l, 6 + i, 2, true)}</g>`; });
       }
       return { svg: cwFrame(st, 'me', s) };
     }

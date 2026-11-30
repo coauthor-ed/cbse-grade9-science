@@ -1,0 +1,97 @@
+{
+  "id": "q-l02-t01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "_comment": "P-144 thinking layer. New item: energy-made-on-impact trap in a new setting.",
+  "stem": {
+    "en": "A carpenter swings a hammer down onto a nail, and the nail goes into the wood. Where does the energy that pushes the nail in come from?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "New energy made at the moment the hammer strikes the nail."
+      },
+      "isCorrect": false,
+      "misconception": "energy-made-on-impact",
+      "feedback": {
+        "en": "A hit passes energy on; it does not make any. A gentle tap barely moves the nail because the hammer brings little energy to it. The energy arrives with the moving hammer head."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Energy that was stored in the nail before it was hit."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A nail lying still on the wood has no energy of motion. It moves only after the hammer pushes it."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The work the carpenter does in swinging the hammer."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Energy that the wood gives to the nail as it goes in."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The wood pushes back against the nail and slows it down. It takes energy from the nail; it does not give any."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The carpenter's force moves the hammer head, so it does work on the hammer, and the head gains energy. When the head hits the nail, it pushes the nail into the wood and passes that energy on. No new energy is made in the hit."
+  },
+  "hints": [
+    {
+      "en": "What gave the hammer head its motion before it reached the nail?"
+    },
+    {
+      "en": "Work done on an object gives it energy, and it can pass that energy on."
+    }
+  ],
+  "tags": [
+    "energy",
+    "work"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": []
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The carpenter's force moves the hammer head, so it does work, and the head carries that energy to the nail."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A hit is sudden and strong, so it creates the energy the nail needs."
+      },
+      "feedback": {
+        "en": "A harder swing drives the nail further because it gives the hammer more energy first. The hit only passes on what the swing gave."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The nail is the thing that moves, so the energy must come from the nail."
+      },
+      "feedback": {
+        "en": "Before the hit the nail is still, with no energy of motion. Its motion starts only when the hammer pushes it."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

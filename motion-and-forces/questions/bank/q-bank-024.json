@@ -1,0 +1,96 @@
+{
+  "id": "q-bank-024",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "acceleration",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Each object moves along a straight line. Sort each into the right group."
+  },
+  "categories": [
+    {
+      "id": "speeding-up",
+      "label": {
+        "en": "Speeding up"
+      }
+    },
+    {
+      "id": "slowing-down",
+      "label": {
+        "en": "Slowing down"
+      }
+    },
+    {
+      "id": "constant-velocity",
+      "label": {
+        "en": "Constant velocity"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-bus-start",
+      "text": {
+        "en": "A bus pulls away from a stop"
+      },
+      "correctCategoryId": "speeding-up"
+    },
+    {
+      "id": "chip-dropped-ball",
+      "text": {
+        "en": "A ball falling after it is dropped"
+      },
+      "correctCategoryId": "speeding-up"
+    },
+    {
+      "id": "chip-cycle-brake",
+      "text": {
+        "en": "A cycle after the brakes are pressed"
+      },
+      "correctCategoryId": "slowing-down"
+    },
+    {
+      "id": "chip-bus-stop",
+      "text": {
+        "en": "A bus coming to a stop"
+      },
+      "correctCategoryId": "slowing-down"
+    },
+    {
+      "id": "chip-train-steady",
+      "text": {
+        "en": "A train at a steady 60 km/h"
+      },
+      "correctCategoryId": "constant-velocity"
+    },
+    {
+      "id": "chip-car-steady",
+      "text": {
+        "en": "A car at a steady 72 km/h"
+      },
+      "correctCategoryId": "constant-velocity"
+    }
+  ],
+  "explanation": {
+    "en": "When the speed rises, the object speeds up, and its acceleration is along its velocity. When the speed falls, it slows down, and its acceleration is opposite to its velocity. When the velocity does not change, the acceleration is zero, however fast the object moves."
+  },
+  "hints": [
+    {
+      "en": "Is the speed rising, falling, or not changing?"
+    }
+  ],
+  "tags": [
+    "acceleration",
+    "direction"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:08.374Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

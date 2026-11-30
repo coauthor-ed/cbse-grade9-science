@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-026",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "distillation",
+  "bloomLevel": "understand",
+  "stem": { "en": "The Deg-Bhapka method of Kannauj and the laboratory set-up do the same jobs. Sort each part by its job." },
+  "categories": [
+    { "id": "boil", "label": { "en": "Boils the mixture" } },
+    { "id": "carry", "label": { "en": "Carries the vapour away" } },
+    { "id": "cool", "label": { "en": "Cools and collects" } }
+  ],
+  "chips": [
+    { "id": "chip-deg", "text": { "en": "Deg, the copper vessel over the fire" }, "correctCategoryId": "boil" },
+    { "id": "chip-chonga", "text": { "en": "Chonga, the bamboo pipe" }, "correctCategoryId": "carry" },
+    { "id": "chip-bhapka", "text": { "en": "Bhapka, in a trough of cold water" }, "correctCategoryId": "cool" },
+    { "id": "chip-flask", "text": { "en": "Distillation flask on the burner" }, "correctCategoryId": "boil" },
+    { "id": "chip-arm", "text": { "en": "Side arm of the flask" }, "correctCategoryId": "carry" },
+    { "id": "chip-condenser", "text": { "en": "Water condenser and conical flask" }, "correctCategoryId": "cool" }
+  ],
+  "explanation": { "en": "The deg is the distillation flask: it holds the water and flowers over the fire. The chonga is the side arm: it carries the vapour away. The bhapka, standing in cold water, is the condenser and the collecting flask together." },
+  "hints": [
+    { "en": "Follow the vapour: where is it made, where does it travel, and where does it turn back into liquid?" }
+  ],
+  "tags": ["distillation", "deg-bhapka", "apparatus"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten for L04 (old item used off-source stationary/mobile phase)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

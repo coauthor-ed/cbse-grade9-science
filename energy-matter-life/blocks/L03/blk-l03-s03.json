@@ -1,0 +1,143 @@
+{
+  "id": "blk-l03-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03/blk-l03-s03.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L03/AlbedoBenchScene.js",
+    "position": "right",
+    "world": "snowfield",
+    "worlds": [
+      "snowfield",
+      "blackSoilField",
+      "ocean"
+    ],
+    "whatIf": {
+      "ask": {
+        "en": "The lamp stays the same. What if the snow tray changes? Pick a change."
+      },
+      "pick": "learner",
+      "levers": [
+        {
+          "id": "melt",
+          "label": {
+            "en": "The snow melts and black soil shows"
+          },
+          "set": {
+            "albedo": 0.1
+          },
+          "why": {
+            "en": "Black soil reflects only about 0.10 of the light, so it absorbs about 0.90. The same lamp warms it far more."
+          },
+          "misconceptions": [
+            {
+              "output": "absorbed",
+              "misconception": "high-albedo-absorbs-more"
+            }
+          ]
+        },
+        {
+          "id": "ice",
+          "label": {
+            "en": "The snow turns to ice"
+          },
+          "set": {
+            "albedo": 0.6
+          },
+          "why": {
+            "en": "Ice reflects about 0.60, less than snow. So it absorbs about 0.40, more than the snow did."
+          },
+          "misconceptions": [
+            {
+              "output": "absorbed",
+              "misconception": "high-albedo-absorbs-more"
+            }
+          ]
+        },
+        {
+          "id": "sea",
+          "label": {
+            "en": "The snow tray becomes sea water"
+          },
+          "set": {
+            "albedo": 0.08
+          },
+          "why": {
+            "en": "Sea water reflects only about 0.08 (a typical value), so it absorbs about 0.92 of the light."
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "id": "reflected",
+          "label": {
+            "en": "Share of the light reflected"
+          },
+          "kind": "number",
+          "tol": 0.03
+        },
+        {
+          "id": "absorbed",
+          "label": {
+            "en": "Share of the light absorbed"
+          },
+          "kind": "number",
+          "tol": 0.03
+        }
+      ]
+    },
+    "breakIt": [
+      {
+        "id": "bi-snowfield",
+        "world": "snowfield",
+        "goal": {
+          "en": "Make the tray that absorbs most of the light."
+        },
+        "when": {
+          "absorbed": {
+            "min": 0.8
+          }
+        },
+        "done": {
+          "en": "Yes. A low albedo reflects little, so most of the light is absorbed."
+        }
+      },
+      {
+        "id": "bi-blacksoil",
+        "world": "blackSoilField",
+        "goal": {
+          "en": "Make the tray send most of the light back."
+        },
+        "when": {
+          "reflected": {
+            "min": 0.5
+          }
+        },
+        "done": {
+          "en": "Yes. A high albedo sends most of the light back."
+        }
+      },
+      {
+        "id": "bi-ocean",
+        "world": "ocean",
+        "goal": {
+          "en": "Make a surface that absorbs less than half of the light."
+        },
+        "when": {
+          "absorbed": {
+            "max": 0.45
+          }
+        },
+        "done": {
+          "en": "Yes. Ice reflects more than half of the light, so it absorbs less than half."
+        }
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:45.721Z",
+    "reviewedBy": "review-bar"
+  }
+}

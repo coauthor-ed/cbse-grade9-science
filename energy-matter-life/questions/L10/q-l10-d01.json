@@ -1,0 +1,74 @@
+{
+  "id": "q-l10-d01",
+  "type": "mcq-single@2",
+  "_comment": "wave 5 draft (ai-draft; the lead rewrites every line). Refute detour item for more-algae-more-oxygen (new surface: a garden pond).",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Fertiliser from a lawn runs into a small garden pond, and the pond turns green. After some weeks, which statement is true?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The oxygen in the deeper water has fallen"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Dead algae sink, and decomposers use up the oxygen as they break them down."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The pond has more oxygen than before, because it is greener"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The green layer makes only a little oxygen for a short time. Later the decomposers use up the oxygen."
+      },
+      "misconception": "more-algae-more-oxygen"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The oxygen has not changed, because the algae and the decomposers cancel out"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "They do not cancel out. Decomposers use up the oxygen that the dead algae leave behind."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The plants on the pond floor make more oxygen, because they get more sunlight"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The green layer shades the plants below, so they make less oxygen."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Fertiliser feeds the algae, which spread in a bloom. When the algae die and sink, decomposers use up the oxygen dissolved in the water, so the oxygen falls."
+  },
+  "hints": [
+    {
+      "en": "Ask what happens to the algae after they die."
+    }
+  ],
+  "tags": [
+    "eutrophication",
+    "oxygen",
+    "algal-bloom",
+    "detour"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "q-l11-d01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "first-law-of-motion",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A space probe is far out in space, where we can take it that no force at all acts on it. It moves at 10 km/s with its engines switched off. What happens to its motion?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It slowly loses speed and stops, because its engines are off."
+      },
+      "isCorrect": false,
+      "misconception": "force-needed-to-keep-moving",
+      "feedback": {
+        "en": "Nothing out there slows the probe: no friction and no air. With no net force, its velocity cannot change, so it keeps moving at 10 km/s in a straight line."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It keeps moving at 10 km/s in a straight line."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. It keeps moving at 10 km/s in a straight line."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It keeps speeding up, because nothing holds it back."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Speeding up is a change in velocity, and that needs a net force. With no force on it, the probe keeps its 10 km/s."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A moving object uses up its motion as time goes by."
+      },
+      "feedback": {
+        "en": "Motion is not used up. On Earth, friction and air slow things down. Out in space neither acts, so the probe never slows down."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "No net force acts, so neither its speed nor its direction can change."
+      },
+      "feedback": {
+        "en": "Right. That is the first law: the probe keeps its 10 km/s and its direction."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Without its engines pushing, the probe has nothing to keep it going."
+      },
+      "feedback": {
+        "en": "Nothing is needed to keep it going. The engines were needed only to change its velocity, to speed it up to 10 km/s."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "No net force acts on the probe, so its velocity cannot change. It keeps moving at 10 km/s in a straight line."
+  },
+  "hints": [
+    {
+      "en": "With no net force, can the velocity of the probe change?"
+    }
+  ],
+  "tags": [
+    "first-law-of-motion"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

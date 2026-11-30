@@ -1,0 +1,102 @@
+{
+  "id": "q-l10-s09",
+  "type": "mcq-single@2",
+  "_comment": "wave 5 draft (ai-draft; the lead rewrites every line). Book end question 10. Place after q-l10-s01. Tag co2-pushes-out-oxygen on b.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Plants need carbon dioxide for photosynthesis. Why is an excess of CO2 in the air still a problem?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It strengthens greenhouse warming and makes sea water more acidic"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Extra CO2 holds more heat near the Earth, and the sea takes in more of it and becomes more acidic."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It pushes the oxygen out of the air, so animals and people cannot breathe"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Extra CO2 does not push oxygen out. The problems are warming and more acidic sea water."
+      },
+      "misconception": "co2-pushes-out-oxygen"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It blocks the sunlight from reaching the leaves, so plants cannot make food"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "CO2 does not block sunlight. It holds heat near the Earth, which strengthens greenhouse warming."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It stops photosynthesis in the leaves, so plants make no food at all"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Plants use CO2 in photosynthesis. The problems are greenhouse warming and more acidic sea water."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Extra CO2 strengthens greenhouse warming. The sea also takes in the extra CO2, and that makes it more acidic."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "CO2 and oxygen share the air, so more CO2 means less oxygen to breathe."
+      },
+      "feedback": {
+        "en": "Extra CO2 does not push oxygen out of the air. The problems are stronger greenhouse warming and more acidic sea water."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Plants need CO2, so more CO2 is good, and the problem is some other gas."
+      },
+      "feedback": {
+        "en": "Plants do need CO2, but too much of it strengthens greenhouse warming and makes the sea more acidic."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Excess CO2 intensifies greenhouse warming. The sea also takes in more of it, and that makes sea water more acidic, which could threaten plankton and coral reefs."
+  },
+  "hints": [
+    {
+      "en": "Think about what extra CO2 does to the heat near the Earth, and to the sea."
+    }
+  ],
+  "tags": [
+    "carbon-cycle",
+    "greenhouse-effect",
+    "co2",
+    "ocean",
+    "acidity"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -20,16 +20,17 @@
       "isCorrect": false,
       "feedback": {
         "en": "The packing does not change the mass of the glass."
-      }
+      },
+      "misconception": "cushion-makes-it-lighter"
     },
     {
       "id": "b",
       "text": {
-        "en": "In a jolt, they stop over a longer time, so the force on them is smaller."
+        "en": "A jolt puts less force on the glass."
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Right. The soft packing makes the stop take longer, so the acceleration and the force are smaller."
+        "en": "Right. The jolt puts a smaller force on the glass."
       }
     },
     {
@@ -56,11 +57,41 @@
     "force-and-stopping-time"
   ],
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
       "polish-2026-11-09"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The soft packing holds up part of the weight of the glass, so less force presses on it."
+      },
+      "feedback": {
+        "en": "The glass has the same mass and the same weight in any packing. What the packing changes is how long a stop takes. A longer stop means a smaller acceleration, so a smaller force acts on the glass."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The soft packing stops the glass at once, so it cannot move and hit anything."
+      },
+      "feedback": {
+        "en": "A soft packing does the opposite: it gives way, so the glass stops more slowly. A sudden stop needs a large force, and that is what breaks glass."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The soft packing gives way, so in a jolt the glass takes longer to stop and a smaller force stops it."
+      },
+      "feedback": {
+        "en": "Right. The same change in velocity spread over a longer time means a smaller acceleration, and $F = ma$ then gives a smaller force."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

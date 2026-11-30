@@ -1,0 +1,17 @@
+{
+  "id": "q-bank-012",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "concentration-solubility",
+  "bloomLevel": "analyse",
+  "assertion": { "en": "When opened, a warm bottle of soda water fizzes more than a cold one." },
+  "reason": { "en": "The solubility of a solid in water generally goes up as the water gets warmer." },
+  "correctOptionId": "b",
+  "explanation": { "en": "Both statements are true. But the fizz is a gas, carbon dioxide, coming out of the water. A gas generally dissolves less in warm water, so warm soda holds less of it and more escapes. The reason is about solids, so it does not explain the assertion." },
+  "hints": [
+    { "en": "What comes out of soda water when it fizzes: a solid or a gas?" }
+  ],
+  "tags": ["solubility", "gas-solubility", "temperature"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten (was an SD with object rubric); covers gas solubility gap"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

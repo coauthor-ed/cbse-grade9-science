@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-003",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "two-grains-elements",
+  "bloomLevel": "understand",
+  "stem": { "en": "Two electrodes, a battery and a bulb are used to test liquids. Is each statement true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "The electrodes are two rods that dip into the liquid." }, "isTrue": true },
+    { "id": "2", "text": { "en": "Pure water on its own makes the bulb glow." }, "isTrue": false },
+    { "id": "3", "text": { "en": "Any solid that dissolves in water makes the bulb glow." }, "isTrue": false },
+    { "id": "4", "text": { "en": "The bulb glows only if charge flows through the liquid." }, "isTrue": true }
+  ],
+  "explanation": { "en": "The electrodes dip into the liquid, so the charge must pass through it. The bulb glows only when charge flows all the way round. Pure water leaves the bulb dark. Sugar dissolves fully, yet sugar water also leaves the bulb dark. So dissolving alone is not enough." },
+  "hints": [
+    { "en": "Think of the glass of pure water and the glass of sugar water." }
+  ],
+  "tags": ["bulb-test", "electrodes"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

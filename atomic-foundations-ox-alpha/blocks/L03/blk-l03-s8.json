@@ -2,7 +2,7 @@
   "id": "blk-l03-s8",
   "type": "content-block@1",
   "markdown": {
-    "en": "<!-- STEP id=\"puzzle\" -->\n# Where Is the Positive Charge?\n\n## A Puzzle About Charge\n\nAn atom has no overall charge, yet the electrons inside it are negative. So an equal amount of positive charge must also be inside the atom. Thomson had to decide where to put it.\n\n<!-- STEP id=\"pudding\" -->\n## Thomson's Model\n\nThink of a **watermelon**. The red pulp fills the whole fruit, and the black seeds are scattered through it. Thomson pictured the atom in the same way: a sphere of positive charge, like the pulp, with electrons spread through it, like the seeds. In England it was compared to a pudding with plums in it, so it is called the **plum pudding model**.\n\n<!-- STEP id=\"balance\" -->\n## The Charges Balance\n\nIn this model, the positive charge of the sphere equals the total negative charge of the electrons. The two cancel, so the atom as a whole is neutral. Try adding electrons and see how much positive charge the atom then needs.\n\n<!-- STEP id=\"takeaway\" -->\n## The First Picture of an Atom's Inside\n\n**Thomson's model was the first real attempt to show how the charges in an atom stay balanced.**\n\nIt was a model built from one fact: electrons exist. In the next lesson, an experiment will test it directly."
+    "en": "<!-- STEP id=\"puzzle\" -->\n# Where Is the Positive Charge?\n\n## A Puzzle About Charge\n\nAn atom has no overall charge, yet the electrons inside it are negative. So an equal amount of positive charge must also be inside the atom. Thomson had to decide where to put it.\n\n<!-- STEP id=\"pudding\" -->\n<!-- CUE:focus.all -->\n## Thomson's Model\n\nThink of a **watermelon**. The red pulp fills the whole fruit, and the black seeds are scattered through it. Thomson pictured the atom in the same way: a sphere of positive charge, like the pulp, with electrons spread through it, like the seeds. In England it was compared to a pudding with plums in it, so it is called the **plum pudding model**.\n\n<!-- STEP id=\"balance\" -->\n## The Charges Balance\n\nIn this model, the positive charge of the sphere equals the total negative charge of the electrons. The two cancel, so the atom as a whole is neutral. Try adding electrons and see how much positive charge the atom then needs.\n\n<!-- STEP id=\"takeaway\" -->\n## The First Picture of an Atom's Inside\n\n**Thomson's model was the first real attempt to show how the charges in an atom stay balanced.**\n\nIt was a model built from one fact: electrons exist. In the next lesson, an experiment will test it directly."
   },
   "simulation": {
     "src": "simulations/L03/PuddingModelScene.js",
@@ -12,6 +12,84 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": "puzzle",
+      "ask": {
+        "en": "The atom is neutral, and its electrons are negative. What else must the atom hold, and where would Thomson put it?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "There is none. The electrons alone make the atom neutral."
+          },
+          "reply": {
+            "en": "Electrons are all negative, so electrons alone would make the atom negative. For the atom to be neutral, an equal amount of positive charge must also be inside it."
+          },
+          "tag": "atom-has-only-negative-charge"
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "In a tiny lump at the centre, with the electrons around it."
+          },
+          "reply": {
+            "en": "Thomson had no evidence for such a centre, so he did not choose this. The next part shows what he chose."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Spread through the whole atom, with the electrons placed in it."
+          },
+          "reply": {
+            "en": "Yes, that is what Thomson chose. A sphere of positive charge with the electrons placed in it keeps the atom neutral. The next part shows his picture."
+          }
+        }
+      ],
+      "then": "next"
+    },
+    {
+      "id": "a2",
+      "after": "balance",
+      "ask": {
+        "en": "In this model, suppose one electron is removed and nothing else changes. What is the atom like now?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Still neutral, because the positive sphere has not changed."
+          },
+          "reply": {
+            "en": "The sphere's positive charge is unchanged, but the negative charge is now one electron short. The two no longer cancel, so the atom is no longer neutral."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Positively charged, because there is now one unit of positive charge with nothing to cancel it."
+          },
+          "reply": {
+            "en": "Yes. The positive charge is the same as before, but one negative charge has gone, so the atom has one unit of positive charge left over."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Negatively charged, because electrons are the charged part of the atom."
+          },
+          "reply": {
+            "en": "Removing a negative charge does not make an atom more negative. Taking one away leaves the positive sphere with one unit that nothing cancels, so the atom becomes positive."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ]
 }

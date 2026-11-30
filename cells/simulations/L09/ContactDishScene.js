@@ -112,7 +112,7 @@ export class ContactDishScene extends SvgScene {
     s += `<circle cx="${n1(cx + 8)}" cy="${n1(cy + 12)}" r="${R + 14}" style="fill:${T('strata-6')};opacity:.45;filter:url(#pa-soft)"/>`;
     s += `<circle cx="${n1(cx)}" cy="${n1(cy)}" r="${R + 12}" style="fill:${mx('sea-shallow', 'elev-peak', 30)};opacity:.45;stroke:${mx('sea-shallow', 'elev-peak', 60)};stroke-width:3"/>`;
     s += `<circle cx="${n1(cx)}" cy="${n1(cy)}" r="${R + 1}" style="fill:${mx('series-6', 'elev-peak', 14)}"/><circle cx="${n1(cx)}" cy="${n1(cy)}" r="${R + 1}" style="fill:${T('strata-6')};opacity:.08;filter:url(#cw-mott)"/>`;
-    s += `<clipPath id="cd-c"><circle cx="${n1(cx)}" cy="${n1(cy)}" r="${R}"/></clipPath><g clip-path="url(#cd-c)" data-anim="cells">${this._cells(g, this.clock ?? 0)}</g>`;
+    s += `<clipPath id="cd-c"><circle cx="${n1(cx)}" cy="${n1(cy)}" r="${R}"/></clipPath><g clip-path="url(#cd-c)" data-anim="cells" data-narr="cells">${this._cells(g, this.clock ?? 0)}</g>`;
     s += `<circle cx="${n1(cx)}" cy="${n1(cy)}" r="${R + 6}" style="fill:none;stroke:${mx('sea-shallow', 'strata-6', 40)};stroke-width:2;opacity:.5"/>`;
     s += `<path d="M${n1(cx - R * 0.74)} ${n1(cy - R * 0.7)}A${R + 6} ${R + 6} 0 0 1 ${n1(cx + R * 0.12)} ${n1(cy - R - 5)}" ${stroke(T('elev-peak'), 5, 'opacity:.75')}/>`;
     s += `<path d="M${n1(cx + R * 0.82)} ${n1(cy + R * 0.5)}A${R + 6} ${R + 6} 0 0 1 ${n1(cx + R * 0.5)} ${n1(cy + R * 0.84)}" ${stroke(T('elev-peak'), 3, 'opacity:.45')}/>`;

@@ -1,0 +1,21 @@
+{
+  "id": "q-bank-028",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "distillation",
+  "bloomLevel": "apply",
+  "stem": { "en": "Four liquids all mix with one another. Boiling points: P 40 \u00b0C, Q 70 \u00b0C, R 85 \u00b0C, S 100 \u00b0C. Is each statement true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "Simple distillation separates Q and R well." }, "isTrue": false },
+    { "id": "2", "text": { "en": "Simple distillation separates P and Q well." }, "isTrue": true },
+    { "id": "3", "text": { "en": "From a mixture of R and S, what comes over is still a mixture of both." }, "isTrue": true },
+    { "id": "4", "text": { "en": "From a mixture of P and S, S comes over first." }, "isTrue": false }
+  ],
+  "explanation": { "en": "Simple distillation works when the boiling points are at least about 25 \u00b0C apart. P and Q are 30 \u00b0C apart, so they separate well. Q and R, and R and S, are only 15 \u00b0C apart, so the vapour holds a lot of both. From P and S, P comes over first, because it has the lower boiling point." },
+  "hints": [
+    { "en": "Find the gap between each pair. Is it about 25 \u00b0C or more?" }
+  ],
+  "tags": ["distillation", "boiling-point"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten for L04 (old trivial 2-chip match with off-source terms)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

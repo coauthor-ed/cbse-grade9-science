@@ -5,7 +5,8 @@
   "options": [
     {
       "id": "a",
-      "text": "The force of your pluck acting on the band."
+      "text": "The force of your pluck acting on the band.",
+      "misconception": "pluck-push-keeps-acting"
     },
     {
       "id": "b",
@@ -13,14 +14,43 @@
     },
     {
       "id": "c",
-      "text": "A puff of air from the pluck flying outward."
+      "text": "A puff of air from the pluck flying outward.",
+      "misconception": "sound-is-pushed-air"
     },
     {
       "id": "d",
-      "text": "The band staying stretched."
+      "text": "The band staying stretched.",
+      "misconception": "stretched-makes-sound"
     }
   ],
   "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Your finger gave the band a push, and that push goes on acting on the band after the finger has gone."
+      },
+      "feedback": {
+        "en": "Your finger left the band at once. Can a push still act on the band when nothing is touching it?"
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The band was stretched before the pluck and stays stretched after it, so the stretch keeps the sound going."
+      },
+      "feedback": {
+        "en": "The band was stretched before you plucked it, too. Did you hear a sound then?"
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The sound starts with the pluck and slowly dies away, so it must come from something the pluck started that also slowly dies away."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
   "deferVerdict": true,
   "simulation": {
     "src": "simulations/L01/RubberBandScene.js",

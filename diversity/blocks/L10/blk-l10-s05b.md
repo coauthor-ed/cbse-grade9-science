@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## One Drop of Pond Water
 
-You might think that a change in classification means scientists were wrong. Look at one drop of pond water to see why that is too simple.
+You might think that a change in classification means scientists were wrong. <!-- CUE:focus.drop -->Look at one drop of pond water to see why that is too simple.
 
 To the naked eye the drop is almost clear. A system built on what the eye can see, like Aristotle’s, sorted plants and animals, and it worked for its time.
 

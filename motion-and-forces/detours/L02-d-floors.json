@@ -1,0 +1,21 @@
+{
+  "id": "L02-d-floors",
+  "type": "detour@1",
+  "kind": "remedy",
+  "blocks": [
+    {
+      "blockRef": "blocks/L02/blk-l02-d01.json"
+    },
+    {
+      "blockRef": "questions/L02/q-l02-d01.json"
+    }
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

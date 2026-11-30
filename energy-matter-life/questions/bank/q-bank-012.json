@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-012",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "solar-insolation",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "At the top of the air the Sun gives 1.4 kW per square metre. On clear ground 1 kW per square metre arrives. What percentage is lost? Whole number."
+  },
+  "expectedValue": 29,
+  "tolerance": 0,
+  "unit": "%",
+  "explanation": {
+    "en": "The energy that is lost is $1.4 - 1 = 0.4$ kW per square metre. As a share of the top-of-air value, $0.4 \\div 1.4 \\times 100 = 28.57$, which is $29$ per cent to the nearest whole number."
+  },
+  "hints": [
+    {
+      "en": "First find how much is lost. Then compare it with the amount at the top of the air, not with the amount at the ground."
+    }
+  ],
+  "estimatedTimeSec": 90,
+  "tags": [
+    "insolation",
+    "solar-constant",
+    "percentage"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "wrongValues": [
+    {
+      "value": 40,
+      "tol": 0,
+      "feedback": {
+        "en": "40 per cent compares the loss of 0.4 with the ground value 1. Compare it with the top-of-air value 1.4."
+      }
+    },
+    {
+      "value": 71,
+      "tol": 0,
+      "feedback": {
+        "en": "71 per cent is the share that arrives, 1 / 1.4. The question asks for the share that is lost."
+      }
+    }
+  ]
+}

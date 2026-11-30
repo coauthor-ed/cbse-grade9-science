@@ -19,21 +19,33 @@
       "text": {
         "en": "Sodium, with 11 neutrons"
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "probe": {
+        "en": "Which number in the riddle counts the protons and neutrons together, and which counts only the protons? Does anything say that these two kinds must be equal in number?"
+      },
+      "feedback": {
+        "en": "There is no rule that a nucleus has as many neutrons as protons. Carbon and oxygen do, but heavier atoms such as sodium have more neutrons than protons. The mass number is protons plus neutrons, so the neutrons are 23 - 11 = 12."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Sodium, with 23 neutrons"
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "23 is the mass number, which counts the protons and the neutrons together, not the neutrons alone. The 11 protons are part of the 23, so they must be taken away: 23 - 11 = 12."
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "Magnesium, with 11 neutrons"
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "The 11 protons name the element, and 11 protons is sodium. Magnesium has 12 protons, so an atom with 11 protons cannot be magnesium."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -53,6 +65,35 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The 11 protons name the element as sodium, and the mass number counts protons and neutrons together, so the neutrons are 23 - 11."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The mass number 23 names the element, and then the neutrons are found by counting back from 23."
+      },
+      "feedback": {
+        "en": "The number of protons names the element, not the mass number. Atoms of one element can have different mass numbers. Here Z = 11 gives sodium, and then the neutrons are A - Z."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The mass number counts the electrons too, so the neutrons are 23 minus the 11 electrons."
+      },
+      "feedback": {
+        "en": "The mass number does not count electrons. It counts the protons and neutrons in the nucleus. You get the right number here only because this atom has as many electrons as protons."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

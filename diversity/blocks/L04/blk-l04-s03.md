@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## Look Inside the Stem
 
-Ferns belong to Pteridophyta. They have true roots, stems and leaves. How could you test whether water and food travel through special tissues? Cut across a fern stem and look at it under a microscope, as drawn here.
+Ferns belong to Pteridophyta. They have true roots, stems and leaves. How could you test whether water and food travel through special tissues? Cut across a <!-- CUE:focus.stem -->fern stem and look at it under a microscope, as drawn here.
 
 <!-- STEP -->
 ## Xylem and Phloem

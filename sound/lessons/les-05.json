@@ -41,10 +41,22 @@
       "blockRef": "blocks/L05/blk-l05-s04.json"
     },
     {
-      "blockRef": "questions/L05/q-l05-s01.json"
+      "blockRef": "questions/L05/q-l05-s01.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "louder-means-higher": "detours/L05-d-two-dials.json",
+          "default": null
+        },
+        "unless": "retired",
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "questions/L05/q-l05-s02.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-w01.json"
     },
     {
       "blockRef": "blocks/L05/blk-l05-s06.json"

@@ -1,0 +1,78 @@
+{
+  "id": "q-l01-s01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Snow lies on the peaks above a mountain lake. How does that snow become part of the lake?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The lake slowly pulls the snow down through the solid rock."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Rock does not pull snow through it. Water moves downhill because of gravity."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The snow melts and the water runs downhill into the lake."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Melting turns solid water into liquid water, and it flows down."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Rain washes the snow into the lake, and it stays frozen."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Snow does not need rain to reach the lake, and frozen snow does not fill a lake."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Snow and lake water stay apart and never become one."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "They are the same substance: snow is water in its solid form."
+      },
+      "probe": {
+        "en": "Leave a cup of snow in a warm room for an hour. What is in the cup then, and where did it come from?"
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Snow is the solid form of water. In the warm season it melts, and the water runs downhill into the lake. That is how water passes from the cryosphere to the hydrosphere."
+  },
+  "hints": [
+    {
+      "en": "Ask what snow is made of."
+    },
+    {
+      "en": "What happens to snow when the weather gets warm?"
+    }
+  ],
+  "tags": [
+    "cryosphere",
+    "hydrosphere",
+    "activity-13-1",
+    "reservoir"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:36.081Z",
+    "reviewedBy": "review-bar"
+  }
+}

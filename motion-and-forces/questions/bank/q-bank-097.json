@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-097",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "third-law",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A boy pushes a wall with 50 N. What force does the wall exert on him?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "50 N, in the opposite direction"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The wall pushes back with an equal and opposite force."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Zero, as the wall does not move"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The wall exerts a force even if it does not move. It is equal to his push."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "More than 50 N, as it is heavy"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The two forces are always equal in size. The wall's mass does not change that."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "50 N, in the same direction"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The force from the wall acts in the opposite direction to his push."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "By the third law, when he pushes the wall, the wall pushes him with an equal and opposite force. So the wall pushes him back with 50 N."
+  },
+  "hints": [
+    {
+      "en": "What does the third law say about the second object?"
+    }
+  ],
+  "tags": [
+    "third-law-of-motion"
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:17.657Z"
+  }
+}

@@ -64,7 +64,7 @@ function blade(x, gy, o) {
     const u1 = Math.min(1, o.grow / L), sub = [];
     for (let i = 0; i <= 6; i++) { const u = (i / 6) * u1, [px, py] = q(u); sub.push([px - wAt(u) / 2 + 1, py]); }
     for (let i = 6; i >= 0; i--) { const u = (i / 6) * u1, [px, py] = q(u); sub.push([px + wAt(u) / 2 - 1, py]); }
-    s += `<path d="M${sub.map((p) => `${n1(p[0])} ${n1(p[1])}`).join('L')}Z" style="fill:${GL};opacity:.75"/>`;
+    s += `<path data-narr="new-growth" d="M${sub.map((p) => `${n1(p[0])} ${n1(p[1])}`).join('L')}Z" style="fill:${GL};opacity:.75"/>`;
   }
   { const u1 = Math.min(0.16, 26 / L), sh = []; for (let i = 0; i <= 4; i++) { const u = (i / 4) * u1, [px, py] = q(u); sh.push([px - wAt(u) / 2, py]); } for (let i = 4; i >= 0; i--) { const u = (i / 4) * u1, [px, py] = q(u); sh.push([px + wAt(u) / 2, py]); } s += `<path d="M${sh.map((p) => `${n1(p[0])} ${n1(p[1])}`).join('L')}Z" style="fill:${GD};opacity:.45"/>`; }
   // midrib and a lit edge
@@ -73,7 +73,7 @@ function blade(x, gy, o) {
   s += `<path d="M${left.slice(1, N).map((p) => `${n1(p[0] + 1.4)} ${n1(p[1])}`).join('L')}" style="fill:none;stroke:${W_};stroke-width:1.2;opacity:.5"/>`;
   if (o.cut) s += `<path d="M${n1(tipL[0])} ${n1(tipL[1])}L${n1(tipR[0])} ${n1(tipR[1])}" style="stroke:${mx('strata-2', 'gold', 50)};stroke-width:3;stroke-linecap:round"/>`;
   if (o.marks) for (const m of o.marks) { const [px, py] = q(1 - m / L); s += `<circle cx="${n1(px)}" cy="${n1(py)}" r="3.6" style="fill:${INK};stroke:${W_};stroke-width:1.2"/>`; }
-  if (o.meri) { const [px, py] = q(Math.min(0.12, 18 / L)); s += `<rect x="${n1(px - w / 2 - 3)}" y="${n1(py - 8)}" width="${n1(w + 6)}" height="16" rx="5" style="fill:${MERI};opacity:${o.meri};stroke:${mx('series-5', INK, 40)};stroke-width:1.4"/>`; }
+  if (o.meri) { const [px, py] = q(Math.min(0.12, 18 / L)); s += `<rect data-narr="meristem" x="${n1(px - w / 2 - 3)}" y="${n1(py - 8)}" width="${n1(w + 6)}" height="16" rx="5" style="fill:${MERI};opacity:${o.meri};stroke:${mx('series-5', INK, 40)};stroke-width:1.4"/>`; }
   return { svg: s, top: q(1), base: q(0) };
 }
 
@@ -227,7 +227,7 @@ export class RegrowNodes extends SvgScene {
     back += `<g style="filter:brightness(.82)">${far}</g>`;
     for (const [dx, f] of blades) back += blade(cx + dx * (P ? 0.36 : 0.45), gy, { len: cut * f + g, cut: true, lean: dx / 52, w: P ? 14 : 18, grow: step === 1 ? g : 0, meri: step === 1 ? 0.4 : 0 }).svg;
     const hero = blade(cx + 4, gy, { len: cut + g, cut: true, lean: 0.1, w: P ? 20 : 24, grow: step === 1 ? g : 0, marks: [16, 46, 76], meri: step === 1 ? 0.75 : 0 });
-    front += hero.svg;
+    front += `<g data-narr="blade">${hero.svg}</g>`;
     // soil mound at the base
     s += back + front + `<ellipse cx="${n1(cx)}" cy="${n1(gy + 6)}" rx="${n1(P ? 90 : 120)}" ry="12" style="fill:url(#pa-soil) ${T('strata-3')}"/>${textureRect(cx - 110, gy - 4, 220, 20, 'grain', 0.25, 10)}`;
     for (let i = 0; i < 10; i++) s += `<ellipse cx="${n1(cx - 100 + q() * 200)}" cy="${n1(gy + 2 + q() * 8)}" rx="${n1(3 + q() * 4)}" ry="2.4" style="fill:${mx('strata-3', 'strata-1', 50)}"/>`;

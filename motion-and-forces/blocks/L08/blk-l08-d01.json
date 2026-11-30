@@ -1,0 +1,25 @@
+{
+  "id": "blk-l08-d01",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "uniform-circular-motion",
+  "board": "CBSE",
+  "markdown": {
+    "en": "# Is a steady speed always unaccelerated?\n\n<!-- STEP id=\"tangent\" -->\nLet us test the idea that a body moving at a steady speed is not accelerating. A ball goes round a circle at a constant speed. At eight points, the arrow shows its velocity there.\n\nAll the arrows have the same length: the speed does not change. Now look at which way each arrow points.\n\n<!-- STEP id=\"accelerated\" -->\nPut two of the arrows tail to tail. They are the same length, but they point in different directions. So they are two different velocities.\n\n**Velocity has a size and a direction. If either one changes, the velocity changes, and a change in velocity is an acceleration. A body going round at a steady speed is accelerating.**\n"
+  },
+  "simulation": {
+    "src": "simulations/L08/TangentVelocityScene.js",
+    "position": "right"
+  },
+  "mediaStep": 0,
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

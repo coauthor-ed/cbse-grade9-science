@@ -1,0 +1,21 @@
+{
+  "id": "q-bank-047",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "colloids",
+  "bloomLevel": "understand",
+  "stem": { "en": "A few drops of mustard oil are shaken with water and a little soap. The liquid stays cloudy. Is each statement true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "This mixture is an emulsion." }, "isTrue": true },
+    { "id": "2", "text": { "en": "The drops of oil are the dispersion medium." }, "isTrue": false },
+    { "id": "3", "text": { "en": "Without the soap, the oil would soon form a separate layer." }, "isTrue": true },
+    { "id": "4", "text": { "en": "The oil drops are too large to pass through filter paper." }, "isTrue": false }
+  ],
+  "explanation": { "en": "A colloid of two liquids is an emulsion, and the soap is the emulsifying agent that keeps it stable. Without it, the oil drops join and rise as a layer. The oil drops are the dispersed phase; the water they are spread through is the dispersion medium. The drops are of colloid size, so they pass through filter paper." },
+  "hints": [
+    { "en": "Which part is spread through which?" }
+  ],
+  "tags": ["emulsions", "dispersed-phase"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten for L08 emulsions"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

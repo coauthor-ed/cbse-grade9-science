@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-013",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "asexual-spores-budding-mitosis",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st2",
+      "text": {
+        "en": "Offspring produced by asexual mitosis inherit a mixture of chromosomes from two different parents."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st1",
+      "text": {
+        "en": "Mitosis produces two daughter cells, each containing the exact same number of chromosomes as the parent cell."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "A single mould colony can generate millions of lightweight, microscopic spores that float easily through air currents."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "Budding in yeast and spore formation in Rhizopus are both asexual reproductive processes driven by mitosis."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Mitosis duplicates a parent cell's chromosomes, giving two daughter cells with the exact same chromosome count. Asexual reproduction involves only one parent, so offspring do not receive a blend of chromosomes from two parents; they are genetically identical clones. Bread mould produces millions of airborne spores from each colony, and both budding and spore formation are asexual processes powered by mitosis."
+  },
+  "hints": [
+    {
+      "en": "Mitosis makes copies. Think about how many parents are involved."
+    },
+    {
+      "en": "Check each statement for words like 'mixture' and 'exact same'."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: statement order: a false statement first (bank-lint sj-first-true)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## Three Plants, Three Ways With Water
 
-Spirogyra, moss and fern each deal with water differently. Read the three plants on the board.
+Spirogyra, moss and fern each deal with water differently. <!-- CUE:focus.all -->Read the three plants on the board.
 
 <!-- STEP -->
 ## Build Every Chain

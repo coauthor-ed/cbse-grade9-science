@@ -1,0 +1,112 @@
+{
+  "id": "q-bank-002",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "earth-spheres-linked",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Place each example in the sphere where it belongs."
+  },
+  "categories": [
+    {
+      "id": "geo",
+      "label": {
+        "en": "Geosphere"
+      }
+    },
+    {
+      "id": "hydro",
+      "label": {
+        "en": "Hydrosphere"
+      }
+    },
+    {
+      "id": "cryo",
+      "label": {
+        "en": "Cryosphere"
+      }
+    },
+    {
+      "id": "atmo",
+      "label": {
+        "en": "Atmosphere"
+      }
+    },
+    {
+      "id": "bio",
+      "label": {
+        "en": "Biosphere"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-thar",
+      "text": {
+        "en": "The Thar desert"
+      },
+      "correctCategoryId": "geo"
+    },
+    {
+      "id": "chip-lake",
+      "text": {
+        "en": "A lake in a valley"
+      },
+      "correctCategoryId": "hydro"
+    },
+    {
+      "id": "chip-ladakh",
+      "text": {
+        "en": "Snow in Ladakh"
+      },
+      "correctCategoryId": "cryo"
+    },
+    {
+      "id": "chip-air",
+      "text": {
+        "en": "The air we breathe"
+      },
+      "correctCategoryId": "atmo"
+    },
+    {
+      "id": "chip-reef",
+      "text": {
+        "en": "A coral reef"
+      },
+      "correctCategoryId": "bio"
+    },
+    {
+      "id": "chip-soil",
+      "text": {
+        "en": "Red soil"
+      },
+      "correctCategoryId": "geo"
+    },
+    {
+      "id": "chip-grass",
+      "text": {
+        "en": "Grass in a valley"
+      },
+      "correctCategoryId": "bio"
+    }
+  ],
+  "explanation": {
+    "en": "The geosphere is solid rock, soil and landforms. The hydrosphere is liquid water, and the cryosphere is frozen water. The atmosphere is the air, and the biosphere is living things and their habitats."
+  },
+  "hints": [
+    {
+      "en": "Ask first whether the example is solid ground, liquid water, frozen water, air, or living."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": [
+    "spheres",
+    "classification"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

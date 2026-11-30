@@ -1,0 +1,91 @@
+{
+  "id": "q-bank-068",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "friction",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Sort each case by what it does to the force of friction between the two surfaces."
+  },
+  "categories": [
+    {
+      "id": "inc",
+      "label": {
+        "en": "Friction becomes larger"
+      }
+    },
+    {
+      "id": "dec",
+      "label": {
+        "en": "Friction becomes smaller"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Grooves on the soles of school shoes"
+      },
+      "correctCategoryId": "inc"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "Water on a polished floor"
+      },
+      "correctCategoryId": "dec"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "Treads on the tyres of a bus"
+      },
+      "correctCategoryId": "inc"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "Ice on a path"
+      },
+      "correctCategoryId": "dec"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "New grooves cut into smooth shoe soles"
+      },
+      "correctCategoryId": "inc"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "Water covering a road"
+      },
+      "correctCategoryId": "dec"
+    }
+  ],
+  "explanation": {
+    "en": "Grooves on soles and treads on tyres increase friction, so shoes and tyres grip the ground. Water and ice make the ground slippery, so friction is smaller and it is hard to walk or drive."
+  },
+  "hints": [
+    {
+      "en": "Which cases help a shoe or tyre grip? Which make the ground slippery?"
+    }
+  ],
+  "tags": [
+    "friction",
+    "surfaces"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:14.022Z"
+  }
+}

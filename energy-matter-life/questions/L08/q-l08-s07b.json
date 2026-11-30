@@ -1,0 +1,35 @@
+{
+  "id": "q-l08-s07b",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "CO2 in the air rose from 315 ppm in 1960 to 420 ppm. By about what percentage did it rise? Give a whole number."
+  },
+  "expectedValue": 33,
+  "tolerance": 3,
+  "unit": "%",
+  "explanation": {
+    "en": "The rise is 420 - 315 = 105 ppm. Then 105 / 315 x 100 is about 33 per cent, which is a third. The book rounds the rise to about 35 per cent."
+  },
+  "hints": [
+    {
+      "en": "First find the rise in ppm."
+    },
+    {
+      "en": "Divide the rise by the starting value, then multiply by 100."
+    }
+  ],
+  "tags": [
+    "keeling-curve",
+    "carbon-cycle",
+    "graph-reading",
+    "percentage"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:12.746Z",
+    "reviewedBy": "review-bar"
+  }
+}

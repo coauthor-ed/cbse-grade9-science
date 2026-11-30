@@ -19,14 +19,20 @@
       "text": {
         "en": "Al(SO₄)₃"
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Al(SO₄)₃ has 1 aluminium ion and 3 sulfate ions, which carry +3 and −6. These do not add up to zero, so the formula is not balanced. The 2 from sulfate has to become the subscript of aluminium."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Al₃(SO₄)₂"
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Al₃(SO₄)₂ keeps each number on its own ion instead of crossing it. It has 3 aluminium ions and 2 sulfate ions, which carry +9 and −4. These do not add up to zero."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -46,6 +52,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The positive and negative charges in the formula must add up to zero, and the subscripts are the numbers that make this happen."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The numbers stay on their own ions, so aluminium keeps its 3 and sulfate keeps its 2."
+      },
+      "feedback": {
+        "en": "That gives Al₃(SO₄)₂, with +9 and −4. Each ion's charge number becomes the subscript of the other ion, so the 3 goes to sulfate and the 2 goes to aluminium."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The ion with the larger charge goes first, and the larger number goes with it."
+      },
+      "feedback": {
+        "en": "The cation is written first because of the naming order, not because its charge is larger: in Na₂S the cation has the smaller charge and is still first. The order of writing does not set the subscripts. The need for the charges to add up to zero does."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

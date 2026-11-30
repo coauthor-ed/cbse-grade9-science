@@ -55,7 +55,7 @@ export class CorkViewScene extends SvgScene {
       s += label(lx, 28, 'a convex lens makes it look larger', { size: P ? 14 : 16 });
     } else {
       const R = Math.min(W, H) * 0.4, cx = W / 2, cy = H / 2 - 12;
-      s += eyepiece(W, H, cx, cy, R, boxes(cx, cy, R, 7, step === 2), { id: 'ck-e' });
+      s += eyepiece(W, H, cx, cy, R, `<g data-narr="boxes">${boxes(cx, cy, R, 7, step === 2)}</g>`, { id: 'ck-e' });
       if (step === 1) s += label(cx, H - 10, 'small box-like compartments', { size });
       if (step === 2) { const q = cx + R * 0.86; s += `<path d="M${n1(cx + 24)} ${n1(cy)}L${n1(q)} ${n1(cy - R * 0.72)}" ${stroke(T('elev-peak'), 2.6)}/>` + label(cx, H - 10, 'walls only: the box is empty', { size }); }
     }

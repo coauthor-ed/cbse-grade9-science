@@ -1,0 +1,53 @@
+{
+  "id": "q-bank-075",
+  "type": "assertion-reason@1",
+  "difficulty": "olympiad",
+  "topicId": "menstrual-cycle-and-pregnancy",
+  "bloomLevel": "evaluate",
+  "assertion": {
+    "en": "Most of the immature eggs in a girl's ovaries at birth are never released."
+  },
+  "reason": {
+    "en": "From puberty until about age 50, usually only one mature egg is released each month."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "The Reason does explain it. Count the eggs one a month allows from puberty to about 50, and compare with the millions present at birth."
+    },
+    "c": {
+      "en": "The Reason is true. From puberty, usually one mature egg is released each month, and the cycle continues till about age 50."
+    },
+    "d": {
+      "en": "The Assertion is true. At birth there are millions of immature eggs, far more than can be released one a month."
+    }
+  },
+  "explanation": {
+    "en": "Both are true, and the Reason explains the Assertion. Cycles run from puberty, at about 10 to 14 years, to about age 50. That is at most about 40 years. At one egg a month, 40 x 12 = 480, so only a few hundred eggs are released in a lifetime. Even with shorter cycles it stays in the hundreds. A girl's ovaries hold millions of immature eggs at birth, so most of them are never released."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-075.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "About how many years pass from puberty to about age 50?"
+    },
+    {
+      "en": "Estimate the eggs released at one a month. Compare with the number of immature eggs present at birth."
+    }
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 olympiad tier 2026-11-19: new item; order-of-size estimate (about 480 released vs millions at birth), key a"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

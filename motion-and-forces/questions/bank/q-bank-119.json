@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-119",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "free-body-diagrams-and-pulleys",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A 6 kg and a 4 kg bucket hang on a string over a smooth, light pulley. Find the acceleration, in $\\text{m/s}^2$. Use g = 9.8 N/kg."
+  },
+  "expectedValue": 1.96,
+  "tolerance": 0.05,
+  "unit": "m/s²",
+  "wrongValues": [
+    {
+      "value": 19.6,
+      "tol": 0.1,
+      "feedback": {
+        "en": "You forgot to divide by the total mass. Divide the difference in weights by 10 kg."
+      }
+    },
+    {
+      "value": 3.27,
+      "tol": 0.05,
+      "feedback": {
+        "en": "You divided by the heavier mass only. Both buckets move, so divide by the total mass."
+      }
+    },
+    {
+      "value": 9.8,
+      "tol": 0.1,
+      "feedback": {
+        "en": "You divided the net force by the mass difference. Divide by the sum of the masses."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The heavier bucket goes down. $a = \\frac{(m_1 - m_2)g}{m_1 + m_2} = \\frac{(6 - 4) \\times 9.8}{6 + 4} = \\frac{19.6}{10} = 1.96\\ \\text{m/s}^2$."
+  },
+  "hints": [
+    {
+      "en": "Write one equation for each bucket. Then add them so the tension cancels."
+    },
+    {
+      "en": "$a = \\frac{(m_1 - m_2)g}{m_1 + m_2}$."
+    }
+  ],
+  "tags": [
+    "pulley",
+    "free-body-diagram",
+    "numeric"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:20.426Z"
+  }
+}

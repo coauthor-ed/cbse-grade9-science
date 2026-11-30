@@ -1,60 +1,98 @@
 {
- "id": "q-l03-s01",
- "type": "mcq-single@2",
- "difficulty": "easy",
- "bloomLevel": "apply",
- "stem": {
-  "en": "A 1 kg ball and a 3 kg ball roll across the floor at the same speed. How does the kinetic energy of the 3 kg ball compare with that of the 1 kg ball?"
- },
- "options": [
-  {
-   "id": "a",
-   "text": {
-    "en": "It is the same, because the speeds are equal."
-   },
-   "isCorrect": false
+  "id": "q-l03-s01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A 1 kg ball and a 3 kg ball roll across the floor at the same speed. How does the kinetic energy of the 3 kg ball compare with that of the 1 kg ball?"
   },
-  {
-   "id": "b",
-   "text": {
-    "en": "It is three times as large."
-   },
-   "isCorrect": true
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It is the same, because the speeds are equal."
+      },
+      "isCorrect": false,
+      "misconception": "ke-speed-only",
+      "feedback": {
+        "en": "Equal speeds do not mean equal kinetic energy. In $K=\\tfrac12 mv^2$ the mass counts too: at the same speed, three times the mass gives three times the energy."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It is three times as large."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is nine times as large."
+      },
+      "isCorrect": false,
+      "misconception": "ke-mass-squared",
+      "probe": {
+        "en": "Look at $K=\\tfrac12 mv^2$ again. Which letter carries the small 2, $m$ or $v$?"
+      },
+      "feedback": {
+        "en": "Only the speed is squared in $K=\\tfrac12 mv^2$; the mass appears just once. So at the same speed, a ball with three times the mass has three times the energy, not nine times."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It is one third as large."
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Put the same speed $v$ into $K=\\tfrac12 mv^2$ for each ball. The 1 kg ball has $K=\\tfrac12\\times1\\times v^2$ and the 3 kg ball has $K=\\tfrac12\\times3\\times v^2$. The second is three times the first, so the 3 kg ball has three times the kinetic energy, not nine times."
   },
-  {
-   "id": "c",
-   "text": {
-    "en": "It is nine times as large."
-   },
-   "isCorrect": false
+  "hints": [
+    {
+      "en": "Which quantities in $K=\\tfrac12 mv^2$ are the same for both balls?"
+    },
+    {
+      "en": "Is the mass squared in the formula?"
+    }
+  ],
+  "tags": [
+    "kinetic-energy",
+    "mass"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T17:23:45.166Z"
   },
-  {
-   "id": "d",
-   "text": {
-    "en": "It is one third as large."
-   },
-   "isCorrect": false
-  }
- ],
- "correctOptionId": "b",
- "explanation": {
-  "en": "K = 1/2 mv^2. The speeds are equal, so the kinetic energy is in proportion to the mass. The 3 kg ball has three times the mass, so it has three times the kinetic energy. Only the speed is squared, not the mass, so the answer is not nine times."
- },
- "hints": [
-  {
-   "en": "Which quantities in K = 1/2 mv^2 are the same for both balls?"
-  },
-  {
-   "en": "Is the mass squared in the formula?"
-  }
- ],
- "tags": [
-  "kinetic-energy",
-  "mass"
- ],
- "authoring": {
-  "status": "human-approved",
-  "flags": [],
-  "reviewedAt": "2026-10-03T04:16:02.966Z"
- }
+  "reasons": [
+    {
+      "id": "r2",
+      "text": {
+        "en": "Equal speeds always give equal energies."
+      },
+      "feedback": {
+        "en": "Equal speeds do not mean equal energies, because $K$ also depends on the mass, and here the masses are 1 kg and 3 kg."
+      }
+    },
+    {
+      "id": "r1",
+      "text": {
+        "en": "Only $v$ is squared. The mass $m$ appears once, so at equal speeds $K$ grows in step with $m$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Both $m$ and $v$ are squared."
+      },
+      "feedback": {
+        "en": "In $K=\\tfrac12 mv^2$ only the speed is squared, so tripling the mass only triples the energy."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

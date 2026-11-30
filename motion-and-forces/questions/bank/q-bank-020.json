@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-020",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "speed-and-velocity",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A cyclist covers 5 m, 10 m, 15 m and 20 m in four successive seconds. What kind of motion is this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Uniform, with constant speed"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Uniform motion needs equal distances in equal times. These distances are not equal."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Non-uniform, speed decreasing"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The distances grow each second, so the speed is increasing."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Non-uniform, speed increasing"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The distances in equal times keep growing, so the speed is increasing."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The cyclist is at rest"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The cyclist covers some distance in every second, so it is not at rest."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The time intervals are equal, but the distances are unequal, so the motion is non-uniform. The distances increase, so the speed increases."
+  },
+  "hints": [
+    {
+      "en": "Compare the distances covered in each equal second."
+    }
+  ],
+  "tags": [
+    "uniform-motion",
+    "non-uniform-motion"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:07.880Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

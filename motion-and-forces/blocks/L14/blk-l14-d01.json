@@ -1,0 +1,25 @@
+{
+  "id": "blk-l14-d01",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "third-law-of-motion",
+  "board": "CBSE",
+  "markdown": {
+    "en": "# Do the two pulls cancel?\n\n<!-- STEP id=\"equal\" -->\nLet us test it with the two spring balances. Your hand pulls balance B, and B pulls balance A, which is hooked to the wall. Watch the readings as the pull goes to 2 N, 6 N, then 4 N. They are always the same: B pulls A, and A pulls B back with an equal and opposite force.\n\nIn the same way, the horse pulls the cart, and the cart pulls the horse back just as hard. So why do these two pulls not cancel?\n\n<!-- STEP id=\"law\" -->\nLook at where each force acts. The pull of B acts on balance A. The pull of A acts on balance B. Two forces cancel only when they both act on the same object. The two forces of a third-law pair always act on two different objects, so they never cancel.\n\nFor the horse and the cart: the pull of the horse acts on the cart, and the pull of the cart acts on the horse. To find out whether the cart speeds up, add only the forces on the cart: the pull of the horse forwards and the friction from the road backwards. When the pull of the horse is bigger than the friction, the cart speeds up.\n"
+  },
+  "simulation": {
+    "src": "simulations/L14/BalancePairScene.js",
+    "position": "right"
+  },
+  "mediaStep": 0,
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

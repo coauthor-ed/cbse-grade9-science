@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-098",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "isotopes-atomic-mass",
+  "bloomLevel": "apply",
+  "stem": { "en": "Find the formula unit mass of calcium chloride, $\\text{CaCl}_2$, in u. Atomic masses: Ca = 40 u, Cl = 35.5 u." },
+  "expectedValue": 111,
+  "tolerance": 0,
+  "unit": "u",
+  "wrongValues": [
+    { "value": 75.5, "feedback": { "en": "The small 2 means two chloride ions in each formula unit. Count chlorine twice." } },
+    { "value": 151, "feedback": { "en": "The 2 belongs to chlorine only. There is one calcium in each formula unit." } }
+  ],
+  "explanation": { "en": "One formula unit has 1 calcium and 2 chlorine. Formula unit mass = $40 + (35.5 \\times 2) = 40 + 71 = 111$ u." },
+  "hints": [
+    { "en": "How many chlorine are there for each calcium? Add all their masses." }
+  ],
+  "tags": ["formula-unit-mass", "calculation"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

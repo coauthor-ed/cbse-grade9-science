@@ -124,6 +124,15 @@ export class WorkDefinitionScene extends SimScene {
     else this.lift(ctx, c, t, s);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn.
+  narrParts() {
+    if (this.st() !== 2) return {};
+    return {
+      'hands': [316, 304, 294, 128],
+      'bag': [301, 220, 324, 92],
+    };
+  }
+
   // stage 0: 1 N over 1 m along the floor
   push(ctx, c, t) {
     drawFloor(ctx, c, G0, {});

@@ -110,6 +110,17 @@ export class SaltPanScene extends SimScene {
     this._chain(ctx, c);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. The pan with its earth
+  // walls (22,250,636,198 -> x 22..658, y 246..448), the sun (572,76 r 44 -> 528..616, 32..120)
+  // and the three stage pills at y 490 (x 83..621, 474..506). +12 -> the rects below.
+  narrParts() {
+    return {
+      'pan': [10, 234, 660, 226],
+      'sun': [516, 20, 112, 112],
+      'stages': [71, 462, 562, 56],
+    };
+  }
+
   _world(ctx, c, t) {
     const sky = ctx.createLinearGradient(0, 0, 0, HORIZON);
     sky.addColorStop(0, c.skyDay);

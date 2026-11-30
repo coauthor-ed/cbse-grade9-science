@@ -10,7 +10,8 @@
   "options": [
     {
       "id": "a",
-      "text": "The mixed body, because every part of it has a little of every tissue close by."
+      "text": "The mixed body, because every part of it has a little of every tissue close by.",
+      "misconception": "tis-near-is-enough"
     },
     {
       "id": "b",
@@ -18,7 +19,8 @@
     },
     {
       "id": "c",
-      "text": "Both bodies equally, because they have exactly the same tissues in the same amounts."
+      "text": "Both bodies equally, because they have exactly the same tissues in the same amounts.",
+      "misconception": "tis-arrangement-irrelevant"
     }
   ],
   "correctOptionId": "b",
@@ -34,5 +36,6 @@
     "src": "media/L02/tissues-L02S02.jpg",
     "alt": "Two human outlines made of coloured cells: in one the colours are speckled at random, in the other each colour sits in its own band.",
     "position": "above"
-  }
+  },
+  "confidence": true
 }

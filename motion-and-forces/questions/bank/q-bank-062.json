@@ -1,0 +1,55 @@
+{
+  "id": "q-bank-062",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "force-and-net-force",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Two boys push a handcart the same way. One pushes with 60 N, the other with 45 N. What is the net force, in N?"
+  },
+  "expectedValue": 105,
+  "tolerance": 0.5,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 15,
+      "feedback": {
+        "en": "You subtracted. Forces in the same direction are added."
+      }
+    },
+    {
+      "value": 60,
+      "feedback": {
+        "en": "You counted only the larger push. Both pushes act on the cart."
+      }
+    },
+    {
+      "value": 52.5,
+      "feedback": {
+        "en": "You found the average of the two pushes. The net force is the sum."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The two pushes act in the same direction, so the net force is their sum. 60 N + 45 N = 105 N, in the direction of the pushes."
+  },
+  "hints": [
+    {
+      "en": "Do the two forces act in the same direction or in opposite directions?"
+    }
+  ],
+  "tags": [
+    "net-force",
+    "numeric"
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:13.231Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

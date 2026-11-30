@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-041",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "nucleus-and-protein-path",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "statements": [
+    {
+      "id": "st2",
+      "text": {
+        "en": "Ribosomes are found only on the surface of the rough ER."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st1",
+      "text": {
+        "en": "Ribosomes are the sites of protein synthesis."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "The two subunits of a ribosome come together in the cytoplasm."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "A bacterial cell has no ribosomes, because it has no nucleus."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "Some ribosomes lie free in the cytoplasm, and others are attached to the ER. Ribosomes are the sites of protein synthesis. The subunits are made in the nucleolus, and one large and one small subunit assemble to form a ribosome in the cytoplasm. Bacterial cells do have ribosomes, and they have no nucleus."
+  },
+  "hints": [
+    {
+      "en": "Recall all the places in a cell where ribosomes are found."
+    },
+    {
+      "en": "Ask what a bacterial cell does need for making proteins."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19T12:37:28.162Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

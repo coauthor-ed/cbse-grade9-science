@@ -62,7 +62,7 @@ function atomList(counts, seed) {
  * A window of atoms in a 10 x 6 lattice. `mode`: 'lattice' (a solid), 'melt' (jumbled, a liquid),
  * 'split' (copper left, zinc right: two blocks pressed together cold).
  */
-function atomsSvg(list, { mode = 'lattice', seed = 1, cls = '', label = '' } = {}) {
+function atomsSvg(list, { mode = 'lattice', seed = 1, cls = '', label = '', narr = '' } = {}) {
   const r = rng(seed + 99);
   const cell = 22;
   const w = COLS * cell + 8;
@@ -80,7 +80,7 @@ function atomsSvg(list, { mode = 'lattice', seed = 1, cls = '', label = '' } = {
     dots += `<circle class="af-atom" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="9" fill="var(${EL[k].tone})" style="--d:${(i % 7) * 40}ms"/>`;
   });
   const seam = mode === 'split' ? `<path d="M${4 + 5 * cell} 2 V${h - 2}" stroke="var(--sim-label)" stroke-width="2" stroke-dasharray="4 4"/>` : '';
-  return `<svg class="af-win ${cls} af-win--${mode}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(label)}">`
+  return `<svg class="af-win ${cls} af-win--${mode}"${narr ? ` data-narr="${narr}"` : ''} viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(label)}">`
     + `<rect x="1" y="1" width="${w - 2}" height="${h - 2}" rx="10" class="af-win__bg"/>${dots}${seam}</svg>`;
 }
 
@@ -321,7 +321,7 @@ export class AlloyFurnaceScene extends DomSimulation {
   }
 
   _sameHtml() {
-    const brass = atomsSvg(atomList(ALLOYS[0].atoms, 77), { seed: 9, label: 'Brass: zinc atoms spread evenly among copper atoms' });
+    const brass = atomsSvg(atomList(ALLOYS[0].atoms, 77), { seed: 9, label: 'Brass: zinc atoms spread evenly among copper atoms', narr: 'alloy' });
     const waterSvg = waterSvgOf(atomList({ W: 50, S: 10 }, 23), 0);
     const tags = ['Evenly mixed', 'No layers', 'No pieces to filter'].map((t) => `<span class="af-tag">${esc(t)}</span>`).join('');
     return `<div class="af-pair"><div class="af-winbox">${waterSvg}<span class="af-wincap">Salt in water</span><span class="af-k">a liquid solution</span></div>`

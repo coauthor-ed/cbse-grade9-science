@@ -49,6 +49,7 @@ const FREE_Z = 11;
 
 const configFor = (z) => [Math.min(z, 2), Math.min(Math.max(z - 2, 0), 8), Math.min(Math.max(z - 10, 0), 8)];
 const outerOf = (z) => (z <= 2 ? 0 : z <= 10 ? 1 : 2);
+const SHELL_NAMES = ['K', 'L', 'M'];
 const isFull = (z) => z === 2 || z === 10 || z === 18;
 const opensShell = (z) => z === 3 || z === 11;
 const tileBox = (i, t = TAB) => ({ x: t.x + TILE[i].col * (t.w + t.gx), y: t.y + TILE[i].row * (t.h + t.gy), w: t.w, h: t.h });
@@ -64,6 +65,13 @@ export class AtomBuilderScene extends SimScene {
     + 'the eighteen elements in three rows. The scene walks from hydrogen, one electron on K, to helium with K '
     + 'full; lithium starts L and the walk fills it to neon at 2, 8; sodium starts M alone at 2, 8, 1 and the '
     + 'row fills to argon at 2, 8, 8. On the last beat a slider, or a tap on any tile, builds any of the eighteen.';
+
+  // What-if truth (blk-l07-s2 grid): pure, from configFor. outerShell = outermost shell holding electrons.
+  static outcome({ z = FREE_Z } = {}) {
+    const n = Math.round(Math.max(1, Math.min(18, Number(z))));
+    const cfg = configFor(n), o = outerOf(n);
+    return { outerShell: SHELL_NAMES[o], valence: cfg[o] };
+  }
 
   constructor(container, config) {
     super(container, config);

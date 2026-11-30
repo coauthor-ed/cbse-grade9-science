@@ -19,8 +19,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Here every cell does both jobs, so the work is not divided. This is the plan where every cell does everything."
-      }
+        "en": "Here every cell does both jobs, whichever reaches it first, so the work is not divided."
+      },
+      "misconception": "tis-every-cell-every-job"
     },
     {
       "id": "b",
@@ -46,8 +47,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "One tissue doing both jobs is not division of labour. Plants have two different conducting tissues."
-      }
+        "en": "Here one tissue does both jobs at once, so the work is not divided."
+      },
+      "misconception": "tis-every-cell-every-job"
     }
   ],
   "explanation": {
@@ -69,5 +71,32 @@
     "aiConversionHash": "0c4e1c40",
     "reviewedAt": "2026-08-25T21:56:30.811Z"
   },
-  "correctOptionId": "b"
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "One tube carrying everything is simpler, so it works best."
+      },
+      "feedback": {
+        "en": "A tissue that does both jobs cannot do either one as well as a tissue that does only one, just as a villager in plan A could not do every job well."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each tissue does one job, so the work is divided."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Every cell of the tree is close to water and food anyway."
+      },
+      "feedback": {
+        "en": "Water and minerals enter at the roots, and food is made in the leaves. They must be carried a long way to reach every part of a tall tree."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-041",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "winds-local-planetary",
+  "chapterId": "iesc1-ch13",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Wind blows along the ground from the belt at 30 degrees towards the equatorial belt. Which pair of pressures fits?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "30 degrees high, equator low"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Wind moves from high pressure to low pressure."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "30 degrees low, equator high"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The warm air rises at the equator, which makes low pressure there. Air sinks at 30 degrees, which makes high pressure."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both belts have equal pressure"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Wind needs a pressure difference. With equal pressure the air would not move from one belt to the other."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Both belts have low pressure"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Air sinks around 30 degrees, so that belt has high pressure."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Wind is air moving from a region of high pressure to a region of low pressure. Strong heating makes warm air rise at the equator, forming a low pressure belt. The air cools, becomes denser and sinks around 30 degrees, forming a high pressure belt. So the ground wind moves from the 30 degree belt to the equator."
+  },
+  "hints": [
+    {
+      "en": "Which of the two places has air rising, and which has air sinking?"
+    }
+  ],
+  "tags": [
+    "pressure-belts",
+    "planetary-winds"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "q-bank-132",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "movable-pulleys",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each feature by the kind of pulley it belongs to."
+  },
+  "categories": [
+    {
+      "id": "fixed",
+      "label": {
+        "en": "Fixed pulley"
+      }
+    },
+    {
+      "id": "movable",
+      "label": {
+        "en": "Movable pulley"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Bolted to the ceiling"
+      },
+      "correctCategoryId": "fixed"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "Hangs from the load and rises with it"
+      },
+      "correctCategoryId": "movable"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "Two string segments hold the load"
+      },
+      "correctCategoryId": "movable"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "Only redirects the string's pull"
+      },
+      "correctCategoryId": "fixed"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "Pulling in 2 m of string lifts the load by 1 m"
+      },
+      "correctCategoryId": "movable"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "Stays in place while the load moves"
+      },
+      "correctCategoryId": "fixed"
+    }
+  ],
+  "explanation": {
+    "en": "A fixed pulley is bolted in place and only redirects the pull. A movable pulley hangs from the load and moves with it. Two segments share the load, so the pull is halved and the string pulled is doubled."
+  },
+  "hints": [
+    {
+      "en": "Which pulley moves up with the load?"
+    }
+  ],
+  "tags": [
+    "movable-pulley",
+    "fixed-pulley"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:22.073Z"
+  }
+}

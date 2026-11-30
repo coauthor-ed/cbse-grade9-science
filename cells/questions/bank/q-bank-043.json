@@ -1,0 +1,84 @@
+{
+  "id": "q-bank-043",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "nucleus-and-protein-path",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "In a gland cell, vesicles can no longer carry protein from the rough ER to the Golgi apparatus. All other parts work. What happens to a new protein?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The Golgi apparatus makes the protein itself and sends it out."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The Golgi apparatus does not make proteins. It modifies, sorts and packages them."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "No protein is made, because ribosomes need the Golgi apparatus."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The ribosomes on the rough ER still make the protein. They work before the Golgi apparatus does."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is packed in the ER and goes out through the plasma membrane."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The Golgi apparatus packages proteins into the vesicles that join the membrane. The ER does not do this."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It is made on the rough ER but is not modified or sent out."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The protein stays at the first stop, because the vesicle that should take it to the Golgi apparatus cannot move."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A protein for secretion is made by a ribosome on the rough ER. A vesicle then carries it to the Golgi apparatus, where it is modified, sorted and packaged into a new vesicle. That vesicle joins the plasma membrane and releases the protein. If the first vesicle cannot move, the protein is made but stays on the first part of the route."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-043-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-043-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-043-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Write the route in order. Then mark the step that is blocked."
+    }
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19T12:37:28.482Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

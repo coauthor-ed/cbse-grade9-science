@@ -1,0 +1,449 @@
+{
+  "id": "q-l06-p01",
+  "type": "decision-problem@1",
+  "chapterId": "iesc1-ch7",
+  "hero": {
+    "en": "car"
+  },
+  "title": {
+    "en": "Two cars, one job"
+  },
+  "stem": {
+    "en": "Two cars, A and B, start from rest on a level road and speed up to the same top speed.\n\n- Mass of each car: {{p.m}} kg\n- Top speed of each car: {{p.vk}} km/h\n- Time car A takes to reach the top speed: {{p.tA}} s\n- Time car B takes to reach the top speed: {{p.tB}} s\n\nIgnore friction and air drag.\n\n> **Symbols:** $v$ top speed, $t_A$ and $t_B$ times taken by car A and car B, $W$ work done by car A's engine, $W_B$ work done by car B's engine, $P_A$ and $P_B$ average powers of the two engines."
+  },
+  "params": {
+    "m": 1200,
+    "vk": 54,
+    "tA": 10,
+    "tB": 6
+  },
+  "simulation": {
+    "src": "simulations/L06/CarPowerProblemScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The top speed is given as {{p.vk}} km/h. The formulas for energy and power use metres, seconds and joules."
+      },
+      "ask": {
+        "en": "How do you find the top speed in m/s?"
+      },
+      "options": [
+        {
+          "id": "kmh",
+          "method": "kmh",
+          "kind": "trap",
+          "misconception": "kmh-used-as-ms",
+          "label": {
+            "en": "Use the speed as it is given, in km/h"
+          },
+          "work": [
+            {
+              "en": "The speed in the problem is {{p.vk}} km/h."
+            },
+            {
+              "en": "Take the same number as the speed: $v = {{claim.v}}$"
+            },
+            {
+              "en": "Then the car would cover {{claim.v}} m in each second: $v = {{claim.v}}\\,\\text{m/s}$"
+            }
+          ],
+          "result": {
+            "en": "It says the top speed is {{claim.v}} m/s."
+          },
+          "contradiction": {
+            "en": "A speed in km/h is not the same number in m/s. {{p.vk}} km/h means {{p.vk}} km, that is {{truth.mPerHour}} m, in one hour, and one hour is {{truth.hour}} s. So in one second the car covers $\\dfrac{ {{truth.mPerHour}} }{ {{truth.hour}} } = {{truth.v}}$ m, not {{claim.v}} m. In the scene, the outlined car covers only {{truth.v}} m in the same one second."
+          }
+        },
+        {
+          "id": "conv",
+          "method": "conv",
+          "kind": "right",
+          "label": {
+            "en": "Change km/h to m/s: metres in one hour over seconds in one hour"
+          },
+          "work": [
+            {
+              "en": "{{p.vk}} km in one hour is ${{p.vk}} \\times {{truth.kmM}} = {{truth.mPerHour}}\\,\\text{m}$ in one hour."
+            },
+            {
+              "en": "One hour is {{truth.hour}} s."
+            },
+            {
+              "en": "$v = \\dfrac{ {{truth.mPerHour}}\\,\\text{m} }{ {{truth.hour}}\\,\\text{s} }$ $= {{truth.v}}\\,\\text{m/s}$. This is the same as dividing the km/h number by {{truth.f36}}: $\\dfrac{ {{p.vk}} }{ {{truth.f36}} } = {{truth.v}}$."
+            }
+          ],
+          "result": {
+            "en": "The top speed is {{truth.v}} m/s: each car covers {{truth.v}} m in one second at this speed."
+          }
+        },
+        {
+          "id": "vdt",
+          "method": "vdt",
+          "kind": "dead",
+          "label": {
+            "en": "Speed from distance and time: $v = \\dfrac{d}{t}$"
+          },
+          "work": [
+            {
+              "en": "$v = \\dfrac{d}{t}$ needs the distance a car covers in a time."
+            },
+            {
+              "en": "The problem gives the times to reach the top speed, but no distance."
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: no distance is given, so $v = \\dfrac{d}{t}$ cannot start. The top speed is already in the problem, in km/h."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Car A starts from rest and reaches the top speed. The road is level and friction and air drag are ignored."
+      },
+      "ask": {
+        "en": "How do you find the work done by car A's engine, in J?"
+      },
+      "options": [
+        {
+          "id": "half",
+          "method": "half",
+          "kind": "right",
+          "label": {
+            "en": "Work = kinetic energy gained: $W = \\tfrac{1}{2}mv^2$"
+          },
+          "work": [
+            {
+              "en": "With no friction or air drag, all the engine's work goes into kinetic energy. The car starts from rest, with no kinetic energy, so the work is all the kinetic energy it ends with: $W = \\tfrac{1}{2}mv^2$"
+            },
+            {
+              "en": "$v^2 = {{truth.v}}^2 = {{truth.v2}}$"
+            },
+            {
+              "en": "$W = \\tfrac{1}{2} \\times {{p.m}} \\times {{truth.v2}}$ $= {{truth.W}}\\,\\text{J}$, that is {{truth.Wk}} kJ"
+            }
+          ],
+          "result": {
+            "en": "Car A's engine does {{truth.W}} J of work, and car A ends with {{truth.W}} J of kinetic energy."
+          }
+        },
+        {
+          "id": "nohalf",
+          "method": "nohalf",
+          "kind": "trap",
+          "misconception": "ke-no-half",
+          "label": {
+            "en": "Work = kinetic energy gained: $W = mv^2$"
+          },
+          "work": [
+            {
+              "en": "Take the kinetic energy gained as mass times speed squared: $W = mv^2$"
+            },
+            {
+              "en": "$v^2 = {{truth.v}}^2 = {{claim.v2}}$"
+            },
+            {
+              "en": "$W = {{p.m}} \\times {{claim.v2}}$ $= {{claim.W}}\\,\\text{J}$, that is {{claim.Wk}} kJ"
+            }
+          ],
+          "result": {
+            "en": "It says car A's engine does {{claim.W}} J of work."
+          },
+          "contradiction": {
+            "en": "Kinetic energy is $\\tfrac{1}{2}mv^2$, not $mv^2$. At {{truth.v}} m/s car A has $\\tfrac{1}{2} \\times {{p.m}} \\times {{truth.v2}}$ $= {{truth.W}}$ J, so that is all the work its engine did. With {{claim.W}} J, car A would be going at {{claim.vA}} m/s, faster than its top speed: in the scene your car A ends at {{claim.vA}} m/s and the outlined car at {{truth.v}} m/s."
+          }
+        },
+        {
+          "id": "fd",
+          "method": "fd",
+          "kind": "dead",
+          "label": {
+            "en": "Work = force $\\times$ distance: $W = F \\times d$"
+          },
+          "work": [
+            {
+              "en": "$W = F \\times d$ needs the force of the engine and the distance the car moves while it acts."
+            },
+            {
+              "en": "The problem gives neither."
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: no force and no distance are given, so $W = F \\times d$ cannot start. The problem gives the mass, and the speed at the start and at the end."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "Car A reaches the top speed in {{p.tA}} s. Car B has the same mass and reaches the same top speed in {{p.tB}} s."
+      },
+      "ask": {
+        "en": "How do you find the average power of car B's engine, in W?"
+      },
+      "options": [
+        {
+          "id": "sametime",
+          "method": "sametime",
+          "kind": "trap",
+          "misconception": "power-same-as-work",
+          "label": {
+            "en": "Equal work, so equal power: $P_B = P_A = \\dfrac{W}{t_A}$"
+          },
+          "work": [
+            {
+              "en": "Both engines give their car the same kinetic energy, so both do the same work: $W = {{truth.W}}\\,\\text{J}$"
+            },
+            {
+              "en": "Take car B's power as equal to car A's."
+            },
+            {
+              "en": "$P_B = \\dfrac{W}{t_A}$ $= \\dfrac{ {{truth.W}} }{ {{p.tA}} }$ $= {{claim.PB}}\\,\\text{W}$"
+            }
+          ],
+          "result": {
+            "en": "It says car B's engine has a power of {{claim.PB}} W."
+          },
+          "contradiction": {
+            "en": "Power is the work done divided by the time taken, and car B takes only {{p.tB}} s, not {{p.tA}} s. At {{claim.PB}} W, car B's engine would need $\\dfrac{ {{truth.W}} }{ {{claim.PB}} } = {{claim.tBrun}}$ s to do its {{truth.W}} J of work, as long as car A. In the scene your car B reaches the top speed at {{claim.tBrun}} s, but the outlined car B gets there at {{p.tB}} s."
+          }
+        },
+        {
+          "id": "morework",
+          "method": "morework",
+          "kind": "trap",
+          "misconception": "faster-does-more-work",
+          "label": {
+            "en": "Car B is quicker, so scale its work up first: $W_B = W \\times \\dfrac{t_A}{t_B}$, then $P_B = \\dfrac{W_B}{t_B}$"
+          },
+          "work": [
+            {
+              "en": "Car B gets to the top speed in {{p.tB}} s instead of {{p.tA}} s, so take its work as larger, in the ratio of the times."
+            },
+            {
+              "en": "$W_B = W \\times \\dfrac{t_A}{t_B}$ $= {{truth.W}} \\times \\dfrac{ {{p.tA}} }{ {{p.tB}} }$ $= {{claim.WB}}\\,\\text{J}$"
+            },
+            {
+              "en": "$P_B = \\dfrac{W_B}{t_B}$ $= \\dfrac{ {{claim.WB}} }{ {{p.tB}} }$ $= {{claim.PB}}\\,\\text{W}$"
+            }
+          ],
+          "result": {
+            "en": "It says car B's engine has a power of {{claim.PB}} W."
+          },
+          "contradiction": {
+            "en": "Car B ends with the same mass and the same speed as car A, so it gains the same kinetic energy, {{truth.W}} J: its engine does the same work. Doing the job in less time does not make it more work. With {{claim.WB}} J, car B would be going at {{claim.vB}} m/s at the end, faster than the top speed of {{truth.v}} m/s: the scene shows your car B going too fast and the outlined car B at {{truth.v}} m/s."
+          }
+        },
+        {
+          "id": "wtb",
+          "method": "wtb",
+          "kind": "right",
+          "label": {
+            "en": "Car B's work divided by car B's time: $P_B = \\dfrac{W_B}{t_B}$"
+          },
+          "work": [
+            {
+              "en": "Car B has the same mass and reaches the same speed, so it gains the same kinetic energy: its engine does $W_B = {{truth.WB}}\\,\\text{J}$"
+            },
+            {
+              "en": "$P_B = \\dfrac{W_B}{t_B}$ $= \\dfrac{ {{truth.WB}} }{ {{p.tB}} }$ $= {{truth.PB}}\\,\\text{W}$"
+            },
+            {
+              "en": "For comparison, car A: $P_A = \\dfrac{W}{t_A}$ $= \\dfrac{ {{truth.W}} }{ {{p.tA}} }$ $= {{truth.PA}}\\,\\text{W}$"
+            }
+          ],
+          "result": {
+            "en": "Car B's engine has a power of {{truth.PB}} W, and car A's {{truth.PA}} W: the same work, done in less time."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "m": 800,
+      "vk": 90,
+      "tA": 12,
+      "tB": 8
+    },
+    "stem": {
+      "en": "New cars: lighter, with a higher top speed.\n\n- Mass of each car: {{p.m}} kg\n- Top speed of each car: {{p.vk}} km/h\n- Time car A takes to reach the top speed: {{p.tA}} s\n- Time car B takes to reach the top speed: {{p.tB}} s\n\nIgnore friction and air drag."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "v",
+        "unit": "m/s",
+        "units": [
+          "m/s"
+        ],
+        "tol": 0.05,
+        "label": {
+          "en": "(a) top speed, in m/s"
+        },
+        "hints": [
+          {
+            "en": "How many metres does the car cover in one hour, and how many seconds are in one hour?"
+          },
+          {
+            "en": "Divide the metres in one hour by the seconds in one hour."
+          }
+        ],
+        "work": [
+          {
+            "en": "{{p.vk}} km in one hour is ${{p.vk}} \\times {{truth.kmM}} = {{truth.mPerHour}}\\,\\text{m}$"
+          },
+          {
+            "en": "One hour is {{truth.hour}} s."
+          },
+          {
+            "en": "$v = \\dfrac{ {{truth.mPerHour}} }{ {{truth.hour}} } = {{truth.v}}\\,\\text{m/s}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "W",
+        "unit": "J",
+        "units": [
+          "J",
+          "kJ"
+        ],
+        "tol": 1,
+        "label": {
+          "en": "(b) work done by car A's engine, in J"
+        },
+        "hints": [
+          {
+            "en": "Car A starts from rest. Where does all the work of its engine go?"
+          },
+          {
+            "en": "Find the kinetic energy at the top speed, $\\tfrac{1}{2}mv^2$, with $v$ in m/s."
+          }
+        ],
+        "work": [
+          {
+            "en": "All the work goes into kinetic energy, and the car starts from rest: $W = \\tfrac{1}{2}mv^2$"
+          },
+          {
+            "en": "$v^2 = {{truth.v}}^2 = {{truth.v2}}$"
+          },
+          {
+            "en": "$W = \\tfrac{1}{2} \\times {{p.m}} \\times {{truth.v2}}$ $= {{truth.W}}\\,\\text{J}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "PB",
+        "unit": "W",
+        "units": [
+          "W"
+        ],
+        "tol": 1,
+        "label": {
+          "en": "(c) average power of car B's engine, in W"
+        },
+        "hints": [
+          {
+            "en": "Car B has the same mass and the same top speed as car A. How much work does its engine do?"
+          },
+          {
+            "en": "Divide that work by car B's own time."
+          }
+        ],
+        "work": [
+          {
+            "en": "Car B gains the same kinetic energy as car A, so its engine does $W_B = {{truth.WB}}\\,\\text{J}$"
+          },
+          {
+            "en": "It does this work in $t_B = {{p.tB}}\\,\\text{s}$."
+          },
+          {
+            "en": "$P_B = \\dfrac{W_B}{t_B}$ $= \\dfrac{ {{truth.WB}} }{ {{p.tB}} }$ $= {{truth.PB}}\\,\\text{W}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m/s",
+      "J",
+      "kJ",
+      "W"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "m",
+        "param": "m",
+        "values": [
+          800,
+          1200,
+          1600
+        ],
+        "unit": "kg",
+        "label": {
+          "en": "Mass of each car"
+        }
+      },
+      {
+        "id": "vk",
+        "param": "vk",
+        "values": [
+          36,
+          54,
+          72
+        ],
+        "unit": "km/h",
+        "label": {
+          "en": "Top speed"
+        }
+      },
+      {
+        "id": "tB",
+        "param": "tB",
+        "values": [
+          5,
+          6,
+          8
+        ],
+        "unit": "s",
+        "label": {
+          "en": "Time car B takes"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "W",
+      "PB"
+    ],
+    "rows": [
+      "W",
+      "PB"
+    ]
+  },
+  "method": {
+    "en": "First change the speed to m/s: the metres covered in one hour over the seconds in one hour. With no friction, the engine's work is the kinetic energy the car gains from rest, $W = \\tfrac{1}{2}mv^2$. Two cars with the same mass and the same top speed gain the same kinetic energy, so their engines do the same work. Power is that work divided by each car's own time, $P = \\dfrac{W}{t}$: the quicker car has the greater power, not more work."
+  },
+  "explanation": {
+    "en": "(a) Change km/h to m/s: metres in one hour over seconds in one hour. (b) The car starts from rest and nothing takes energy away, so $W = \\tfrac{1}{2}mv^2$, with the half. (c) Car B does the same work as car A, because it ends with the same kinetic energy; divide it by car B's own time, $P_B = \\dfrac{W}{t_B}$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": []
+  }
+}

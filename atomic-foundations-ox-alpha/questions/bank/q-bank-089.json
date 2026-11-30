@@ -1,0 +1,24 @@
+{
+  "id": "q-bank-089",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "laws-explained",
+  "bloomLevel": "understand",
+  "stem": { "en": "Put the steps in order, from one water molecule to every sample of pure water." },
+  "items": [
+    { "id": "a", "text": { "en": "2:16 is the same as 1:8, so one molecule is 1:8 by mass" } },
+    { "id": "b", "text": { "en": "Every water molecule has 2 hydrogen atoms and 1 oxygen atom" } },
+    { "id": "c", "text": { "en": "So pure water from any source is 1:8 by mass" } },
+    { "id": "d", "text": { "en": "Hydrogen is 1 and oxygen is 16, so the molecule holds 2 of hydrogen to 16 of oxygen" } },
+    { "id": "e", "text": { "en": "Each extra molecule adds the same 1:8 share, so the totals stay 1:8" } }
+  ],
+  "correctOrder": ["b", "d", "a", "e", "c"],
+  "explanation": { "en": "Start with the atoms in one molecule: 2 hydrogen and 1 oxygen. With masses 1 and 16, that is 2 of hydrogen to 16 of oxygen. 2:16 is 1:8. Every new molecule adds the same share, so the totals stay 1:8. So water from a river, a borewell or the sea is always 1:8." },
+  "hints": [
+    { "en": "Start with what is inside one molecule. End with all water everywhere." }
+  ],
+  "tags": ["constant-proportions", "water", "argument"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

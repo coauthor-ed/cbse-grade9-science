@@ -16,7 +16,7 @@ export class FernTwoLanesScene extends BioStage {
     let s = `<rect width="${W}" height="${H}" ${fill(lc('skyDay'))}/><rect y="${gy}" width="${W}" height="${H - gy}" ${fill(lc('soil'))}/>`;
     s += svgBio('FernPlant', fx, gy + 4, k, { roots: true });
     s += `<circle cx="${fx}" cy="${gy - 28}" r="14" ${stroke(INK, 3)}/>` + `<path d="M${fx + 14} ${gy - 30}L${cx - r} ${cy + 26}" ${stroke(INK, 2.5)}/>`;
-    s += stemSection(cx, cy, r);
+    s += `<g data-narr="stem">${stemSection(cx, cy, r)}</g>`;
     return s + pill(cx, cy - r - 2, 'Stem, cut across', { size: 14 }) + pill(cx, cy + r + 2, 'Enlarged drawing', { size: 14 });
   }
   _lanes(st) {

@@ -1,0 +1,98 @@
+{
+  "id": "q-l07-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "Which of these is an effect of the North Atlantic Drift?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It cools the whole coast of north-west Europe"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The Drift is a warm current, so it warms this coast."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It warms the Gulf of Mexico in winter"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The water flows away from the Gulf. The Drift's warmth reaches Europe."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It stops all of the Atlantic freezing"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nain, on the far side of the Atlantic, still freezes for months."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It keeps north-west European ports open"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Many of these ports stay free of ice in winter."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The Drift brings warm water to north-west Europe, so many ports there stay free of ice in winter, even at high latitudes. This helps trade and commerce."
+  },
+  "hints": [
+    {
+      "en": "Is the Drift warm or cold, and which coast does it reach?"
+    }
+  ],
+  "tags": [
+    "north-atlantic-drift",
+    "climate",
+    "ocean-currents"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:07.482Z",
+    "reviewedBy": "review-bar"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The Drift carries warm water from near the equator to the coast of Norway, and it gives up its heat there. So the sea does not freeze."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "These ports are free of ice because they lie far to the south."
+      },
+      "feedback": {
+        "en": "They do not lie far south. Bergen is at about 60 degrees north, and Nain, at about 56.5 degrees north, is further south and still freezes."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Ice cannot form in any sea that has a current in it."
+      },
+      "feedback": {
+        "en": "The cold Labrador Current runs down the coast of Nain, and its sea is frozen for months. What matters is that the Drift carries warm water."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

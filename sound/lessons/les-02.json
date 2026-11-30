@@ -35,7 +35,16 @@
       "blockRef": "questions/L02/q-l02-s04.json"
     },
     {
-      "blockRef": "questions/L02/q-l02-n01.json"
+      "blockRef": "questions/L02/q-l02-n01.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "sound-needs-no-medium": "detours/L02-d-space-silence.json",
+          "default": null
+        },
+        "unless": "retired",
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "questions/L02/q-l02-s07.json"

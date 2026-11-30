@@ -1,0 +1,99 @@
+{
+  "id": "q-l08-d1",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "tissue-function",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Ravi tears the tendon that joins his calf muscle to his heel bone. The calf muscle itself is not hurt, and the nerve to it still works. Standing on tiptoe needs the heel to be pulled up. What most likely happens when Ravi tries?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "His heel rises as usual, because the calf muscle still contracts, and contracting is enough."
+      },
+      "isCorrect": false,
+      "misconception": "tis-movement-is-muscles-alone",
+      "feedback": {
+        "en": "The muscle still contracts, but nothing now joins it to the heel bone. Its pull goes nowhere, like the biceps with its tendon cut."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "His heel rises, but slowly, because the torn tendon has made the muscle weaker."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The muscle is as strong as before. What is missing is the link between the muscle and the bone."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "His heel stays down, because the muscle's pull no longer reaches the heel bone."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The tendon was the path for the pull. With it torn, the calf muscle bunches up and the heel bone is not pulled."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "His heel stays down, because a torn tendon stops the nerve signal reaching the muscle."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The nerve still works, so the muscle still contracts. The heel stays down for another reason."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A muscle moves a bone only by pulling on it through a tendon. Ravi's calf muscle still contracts, but with the tendon torn its pull cannot reach the heel bone, so his heel stays down."
+  },
+  "hints": [
+    {
+      "en": "What joins the calf muscle to the heel bone?"
+    }
+  ],
+  "tags": [],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A strong muscle can lift a bone that lies close to it, even with no tendon joining them."
+      },
+      "feedback": {
+        "en": "Lying close is not enough. A muscle can pull only on what it is joined to."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A muscle moves a bone only by pulling on it through a tendon, so with the tendon torn the pull has no path."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Tendons carry the nerve signals, so a torn tendon leaves the muscle unable to contract."
+      },
+      "feedback": {
+        "en": "Nerves carry the signals, not tendons. Ravi's nerve still works, so his muscle still contracts."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "authoring": {
+    "status": "human-approved",
+    "importBatchId": "P-144-21-build-08",
+    "flags": []
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "q-bank-068",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch2",
+  "topicId": "chapter-review-osmosis",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A student studies a leaf, a cheek and a bacterium. Put each cell part with the cells that have it."
+  },
+  "categories": [
+    {
+      "id": "cat-plant",
+      "label": {
+        "en": "Plant cells, not animal cells"
+      }
+    },
+    {
+      "id": "cat-both",
+      "label": {
+        "en": "Both plant and animal cells"
+      }
+    },
+    {
+      "id": "cat-bacteria",
+      "label": {
+        "en": "Bacterial cells only"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Chloroplast"
+      },
+      "correctCategoryId": "cat-plant"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "Endoplasmic reticulum"
+      },
+      "correctCategoryId": "cat-both"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "Nucleoid with no membrane around it"
+      },
+      "correctCategoryId": "cat-bacteria"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "Large central vacuole"
+      },
+      "correctCategoryId": "cat-plant"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "Nucleolus inside the nucleus"
+      },
+      "correctCategoryId": "cat-both"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "Leucoplast"
+      },
+      "correctCategoryId": "cat-plant"
+    }
+  ],
+  "explanation": {
+    "en": "Plastids such as chloroplasts and leucoplasts are in plant cells. A mature plant cell also has one large central vacuole. The endoplasmic reticulum and the nucleolus in the nucleus are in both plant and animal cells. A nucleoid, genetic material with no membrane around it, is found in bacterial cells."
+  },
+  "hints": [
+    {
+      "en": "Plant and animal cells have a well-defined nucleus. Which structure belongs to a cell without one?"
+    }
+  ],
+  "tags": [
+    "plant-cell",
+    "animal-cell",
+    "bacterial-cell"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:31.918Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

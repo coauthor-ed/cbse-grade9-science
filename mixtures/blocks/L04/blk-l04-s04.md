@@ -3,15 +3,15 @@
 <!-- STEP -->
 ## Five liquids on one thermometer
 
-Here are the five liquids from your textbook, marked at their boiling points.
+<!-- CUE:focus.all -->Here are the five liquids from your textbook, marked at their boiling points.
 
-- Acetone 56 °C
-- Chloroform 61 °C
-- Alcohol 78 °C
-- Benzene 80 °C
-- Water 100 °C
+- <!-- CUE:focus.acetone -->Acetone 56 °C
+- <!-- CUE:focus.chloroform -->Chloroform 61 °C
+- <!-- CUE:focus.alcohol -->Alcohol 78 °C
+- <!-- CUE:focus.benzene -->Benzene 80 °C
+- <!-- CUE:focus.water -->Water 100 °C
 
-Tap any two to see how far apart they are. A difference between the parts is what every separation uses, and here that difference is the boiling point.
+<!-- CUE:focus.all -->Tap any two to see how far apart they are. A difference between the parts is what every separation uses, and here that difference is the boiling point.
 
 <!-- STEP -->
 ## About 25 °C apart

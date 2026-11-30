@@ -1,0 +1,102 @@
+{
+ "id": "q-l05-t02",
+ "type": "mcq-single@2",
+ "difficulty": "medium",
+ "bloomLevel": "apply",
+ "_comment": "P-144 05A thinking layer. New item after q-l05-n02: force-same-as-energy and mechanical-energy-always-conserved traps.",
+ "stem": {
+  "en": "A trolley rolls along a level floor with 60 J of kinetic energy. It crosses a rough patch 2 m long, where friction pushes back on it with a force of 10 N. How much kinetic energy does it have just after the patch?"
+ },
+ "options": [
+  {
+   "id": "a",
+   "text": {
+    "en": "30 J, because the 2 m patch halves it."
+   },
+   "isCorrect": false,
+   "feedback": {
+    "en": "Friction does not cut the energy by a fraction. It takes away the work it does: force times distance."
+   }
+  },
+  {
+   "id": "b",
+   "text": {
+    "en": "50 J, because friction takes away its 10 N."
+   },
+   "isCorrect": false,
+   "misconception": "force-same-as-energy",
+   "probe": {
+    "en": "10 N is a force, and the kinetic energy is in joules. Over what distance does friction push on the trolley?"
+   },
+   "feedback": {
+    "en": "A force in newtons cannot be taken from an energy in joules. The energy taken is the work friction does: $10 \\times 2 = 20$ J."
+   }
+  },
+  {
+   "id": "c",
+   "text": {
+    "en": "60 J, because mechanical energy is conserved."
+   },
+   "isCorrect": false,
+   "misconception": "mechanical-energy-always-conserved",
+   "feedback": {
+    "en": "Mechanical energy stays the same only when no friction acts. Here friction pushes against the motion, so it does negative work and takes energy away as heat."
+   }
+  },
+  {
+   "id": "d",
+   "text": {
+    "en": "40 J, because friction does $-20$ J of work."
+   },
+   "isCorrect": true
+  }
+ ],
+ "correctOptionId": "d",
+ "explanation": {
+  "en": "Friction pushes back while the trolley moves forward, so its work is negative: $W = -10 \\times 2 = -20$ J. The floor is level, so U does not change, and the kinetic energy falls by 20 J: $60 - 20 = 40$ J. The 20 J becomes heat in the trolley's wheels and the floor."
+ },
+ "hints": [
+  {
+   "en": "Work done by friction = force x distance, and it is negative here."
+  },
+  {
+   "en": "Take that amount of work away from the 60 J."
+  }
+ ],
+ "tags": [
+  "conservation",
+  "friction",
+  "work"
+ ],
+ "authoring": {
+  "status": "human-approved",
+  "flags": []
+ },
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "The friction force in newtons is taken straight off the energy in joules."
+   },
+   "feedback": {
+    "en": "Newtons and joules are different kinds of quantity. A force changes the energy only through the work it does over a distance."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "With no change in height, K + U cannot change at all."
+   },
+   "feedback": {
+    "en": "K + U stays the same only when no friction acts. Friction does negative work, so the kinetic energy falls."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "Friction does work $10 \\times 2 = 20$ J against the motion, and that comes off the kinetic energy."
+   }
+  }
+ ],
+ "correctReasonId": "r3"
+}

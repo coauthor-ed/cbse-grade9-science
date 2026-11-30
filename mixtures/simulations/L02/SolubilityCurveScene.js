@@ -43,6 +43,8 @@ const CURVES = [
   { key: 'NH4Cl', label: 'NH4Cl', pts: SALT_PTS.NH4Cl, tone: 5, kind: 'salt' },
 ];
 const BY_KEY = Object.fromEntries(CURVES.map((c) => [c.key, c]));
+// Focus ids: one per trace, short and lower-case (narration tags each curve as its own part).
+const NARR = { A: 'a', B: 'b', KNO3: 'kno3', NaCl: 'nacl', KCl: 'kcl', NH4Cl: 'nh4cl' };
 
 const X_MAX = 80, Y_MAX = 400;
 const X_TICKS = [0, 10, 20, 30, 40, 50, 60, 70, 80];
@@ -302,7 +304,7 @@ export class SolubilityCurveScene extends SvgScene {
     const f = this.frame(st);
     const p = f.plot;
     const grid = this.gridSvg(f);
-    const curves = CURVES.map((c) => this.traceSvg(f, c, c.key === this.curve)).join('');
+    const curves = CURVES.map((c) => `<g data-narr="${NARR[c.key]}">${this.traceSvg(f, c, c.key === this.curve)}</g>`).join('');
     const marks = [...this.marks, ...(this.markLive ? [this._liveMark()] : [])].map((m) => this.markSvg(f, m)).join('');
     const gap = this.mountOf(this.stepIndex) === 'hook' ? this.gapSvg(f) : '';
     const probe = this.probeSvg(f);

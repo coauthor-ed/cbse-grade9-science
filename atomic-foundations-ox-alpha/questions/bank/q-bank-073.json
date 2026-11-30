@@ -1,0 +1,29 @@
+{
+  "id": "q-bank-073",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-conduction",
+  "bloomLevel": "understand",
+  "stem": { "en": "Each property usually belongs to one family of compounds. Sort the properties." },
+  "categories": [
+    { "id": "ionic", "label": { "en": "Ionic compounds" } },
+    { "id": "covalent", "label": { "en": "Covalent compounds" } }
+  ],
+  "chips": [
+    { "id": "chip-ions", "text": { "en": "Made of positive and negative ions" }, "correctCategoryId": "ionic" },
+    { "id": "chip-high-mp", "text": { "en": "High melting point" }, "correctCategoryId": "ionic" },
+    { "id": "chip-sol-conducts", "text": { "en": "Its solution in water conducts" }, "correctCategoryId": "ionic" },
+    { "id": "chip-melt-conducts", "text": { "en": "Conducts when molten" }, "correctCategoryId": "ionic" },
+    { "id": "chip-molecules", "text": { "en": "Made of neutral molecules" }, "correctCategoryId": "covalent" },
+    { "id": "chip-low-mp", "text": { "en": "Low melting point" }, "correctCategoryId": "covalent" },
+    { "id": "chip-kerosene", "text": { "en": "Often dissolves in kerosene and petrol" }, "correctCategoryId": "covalent" }
+  ],
+  "explanation": { "en": "Ionic compounds are made of ions. Strong attractions hold the ions, so the melting point is high. Dissolving or melting sets the ions free, so the liquid conducts. Covalent compounds are made of neutral molecules, which carry no charge. They usually melt at low temperatures. Many, such as camphor and naphthalene, dissolve in kerosene and petrol." },
+  "hints": [
+    { "en": "Ask first: does this property need ions?" }
+  ],
+  "tags": ["ionic-compounds", "covalent-compounds", "properties"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

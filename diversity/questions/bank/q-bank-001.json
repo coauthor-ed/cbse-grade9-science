@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-001",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "biodiversity-and-grouping",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A wheat field has ten thousand wheat plants. A nearby grassland has fewer plants, but of many species. Which has more biodiversity?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The field: it has more plants" },
+      "isCorrect": false,
+      "feedback": { "en": "Many plants of one species are still one kind. Biodiversity is about the variety of kinds." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The grassland: more species" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. Biodiversity is the variety of living organisms, so many species count for more than many of one kind." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both: each is full of plants" },
+      "isCorrect": false,
+      "feedback": { "en": "Being full of plants is not the test. The field holds one species, while the grassland holds many." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Neither: it counts only animals" },
+      "isCorrect": false,
+      "feedback": { "en": "Biodiversity covers all living organisms, so plants, fungi and bacteria count too." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Biodiversity is the variety of living organisms. Ten thousand wheat plants are many plants, but they are one species. The grassland has fewer plants of many species, so it has more biodiversity."
+  },
+  "hints": [
+    { "en": "Ask how many kinds there are, not how many plants." }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["biodiversity"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

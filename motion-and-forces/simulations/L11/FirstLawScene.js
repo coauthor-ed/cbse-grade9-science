@@ -34,7 +34,7 @@ export class FirstLawScene extends GalileoScene {
   static BEAT_STEP_MAP = [[{ idx: 0, dwellMs: null }], [{ idx: 1, dwellMs: null }], [{ idx: 2, dwellMs: null }]];
   /** The predict mount (beat and count Number.MAX_SAFE_INTEGER) gets its own stage, SETUP. */
   static BEAT_MAPS = { [Number.MAX_SAFE_INTEGER]: [[{ idx: SETUP, dwellMs: null }]] };
-  static ARIA_LABEL = 'Newton\'s first law. A wooden block on a perfectly smooth floor with no net force on it. A block at rest stays at rest: its velocity is zero. A block that is moving keeps the same velocity: the dots it leaves at equal times are equally spaced, its velocity arrow keeps the same length and direction, and its acceleration is zero. Newton called this tendency to resist a change in the state of rest or of uniform motion inertia; he gave three laws of motion in 1687, and the unit of force, the newton (N), is named after him.';
+  static ARIA_LABEL = 'Newton\'s first law. A wooden block slides across a perfectly smooth level floor, with no friction and no net force on it. It leaves a dot at equal times, and an arrow shows its velocity.';
 
   isSetup() { return this.constructor.MODE !== 'graphs' && (this.hostRole === 'setup' || this.cur === SETUP || this.cur === Number.MAX_SAFE_INTEGER); }
   busy() {

@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-048",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch8",
+  "topicId": "shells-valency",
+  "bloomLevel": "apply",
+  "stem": { "en": "K, L and M are each full by the $2n^2$ rule, and M is not outermost. How many electrons do they hold in total?" },
+  "expectedValue": 28,
+  "tolerance": 0,
+  "unit": "electrons",
+  "wrongValues": [
+    { "value": 18, "feedback": { "en": "18 is the M-shell alone, or a total with only 8 in M. Here M is not outermost, so it holds 18. Add K and L too." } },
+    { "value": 56, "feedback": { "en": "56 comes from multiplying 2 by n first and then squaring. Square n first, then multiply by 2." } }
+  ],
+  "explanation": { "en": "K: $2 \\times 1^2 = 2$. L: $2 \\times 2^2 = 8$. M: $2 \\times 3^2 = 18$. In total, $2 + 8 + 18 = 28$ electrons." },
+  "hints": [
+    { "en": "Work out $2n^2$ for n = 1, 2 and 3, then add the three answers." }
+  ],
+  "tags": ["bohr-bury", "shell-capacity"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

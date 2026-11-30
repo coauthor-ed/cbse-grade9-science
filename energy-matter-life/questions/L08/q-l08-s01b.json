@@ -1,0 +1,99 @@
+{
+  "id": "q-l08-s01b",
+  "type": "mcq-single@2",
+  "_comment": "wave 4 draft (ai-draft; the lead rewrites every line). Fork host for energy-cycles-like-nutrients; place after q-l08-s01. Lesson text (blk-l08-s01 b2) says matter goes round while energy arrives from the Sun and leaves as heat.",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Which statement about a forest is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The Sun's energy goes round and round the forest like carbon does, so the forest needs no new sunlight."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Energy does not go round. Living things lose it as heat, so new energy must arrive from the Sun."
+      },
+      "misconception": "energy-cycles-like-nutrients"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The forest makes new carbon each year to replace the carbon its animals breathe out."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No new carbon is made. The same carbon goes round: plants take it from the air, and respiration and decomposition return it."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Carbon goes round and round; the Sun's energy arrives and leaves as heat."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Matter goes round and round, while energy flows through."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neither carbon nor the Sun's energy is used again, so the forest needs a fresh supply of both."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Carbon is used again and again. Only the energy needs new sunlight."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Matter such as carbon is passed on and returned to the soil and air by decomposers. Energy leaves as heat, so the Sun must keep adding more."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Decomposers also recycle energy, so the forest keeps all of its energy."
+      },
+      "feedback": {
+        "en": "Decomposers return matter to the soil. Energy leaves as heat and does not come back, so new sunlight must keep arriving."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Matter is used up by living things, so it must also come from the Sun each day."
+      },
+      "feedback": {
+        "en": "Matter is not used up. It goes round and round. It is energy that must keep arriving from the Sun."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Matter goes round and round: carbon is taken in by plants and returned to the soil and air. Energy flows through the forest: it arrives from the Sun and leaves as heat."
+  },
+  "hints": [
+    {
+      "en": "Ask which of the two comes back, and which must arrive again each day."
+    }
+  ],
+  "tags": [
+    "biogeochemical-cycles",
+    "energy-flow"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

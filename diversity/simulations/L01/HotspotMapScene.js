@@ -12,10 +12,10 @@ import { words } from '../shared/SeaBits.js';
 const one = (idx) => [{ idx, dwellMs: null }];
 // Rough outlines, lon/lat: only ever seen through the India clip.
 const AREAS = [
-  { name: 'Himalayas', col: 'var(--sim-series-2)', ring: [[72, 37], [80, 37], [97.5, 30], [97, 26.6], [88, 26.4], [80, 28.4], [74, 32]], at: [79, 34.4] },
-  { name: 'Indo-Burma', col: 'var(--sim-series-3)', ring: [[88.6, 26.2], [97.8, 26.3], [97.8, 21], [90, 21], [88.6, 24]], at: [93, 24] },
-  { name: 'Western Ghats', col: 'var(--sim-series-5)', ring: [[72.6, 21.5], [75, 21.5], [78, 8], [76, 7.8], [72.8, 15]], at: [75, 14] },
-  { name: 'Sundaland', col: 'var(--sim-series-6)', ring: [[92.6, 10], [94.4, 10], [94.4, 6.4], [92.6, 6.4]], at: [93.4, 8] },
+  { name: 'Himalayas', narr: 'himalayas', col: 'var(--sim-series-2)', ring: [[72, 37], [80, 37], [97.5, 30], [97, 26.6], [88, 26.4], [80, 28.4], [74, 32]], at: [79, 34.4] },
+  { name: 'Indo-Burma', narr: 'indo-burma', col: 'var(--sim-series-3)', ring: [[88.6, 26.2], [97.8, 26.3], [97.8, 21], [90, 21], [88.6, 24]], at: [93, 24] },
+  { name: 'Western Ghats', narr: 'western-ghats', col: 'var(--sim-series-5)', ring: [[72.6, 21.5], [75, 21.5], [78, 8], [76, 7.8], [72.8, 15]], at: [75, 14] },
+  { name: 'Sundaland', narr: 'sundaland', col: 'var(--sim-series-6)', ring: [[92.6, 10], [94.4, 10], [94.4, 6.4], [92.6, 6.4]], at: [93.4, 8] },
 ];
 const LANDS = [
   { name: 'Mountains', at: [78, 33], dx: 0 }, { name: 'Desert', at: [71, 27], dx: 0 }, { name: 'Rainforests', at: [93.5, 26], dx: -40 },
@@ -68,12 +68,12 @@ export class HotspotMapScene extends SvgScene {
         let ring = [...a.ring, a.ring[0]];
         // d3 reads a ring wound the wrong way as the rest of the globe.
         if (d3.geoArea({ type: 'Polygon', coordinates: [ring] }) > 2 * Math.PI) ring = ring.slice().reverse();
-        s += `<path d="${path({ type: 'Polygon', coordinates: [ring] })}" style="fill:${a.col};opacity:.8"/>`;
+        s += `<path data-narr="${a.narr}" d="${path({ type: 'Polygon', coordinates: [ring] })}" style="fill:${a.col};opacity:.8"/>`;
       }
       s += '</g>';
       // The Nicobar Islands are tiny, so a ring marks them.
       const nic = proj(AREAS[3].at);
-      s += `<circle cx="${nic[0].toFixed(1)}" cy="${nic[1].toFixed(1)}" r="16" style="fill:none;stroke:${AREAS[3].col};stroke-width:3.5"/>`;
+      s += `<circle data-narr="sundaland" cx="${nic[0].toFixed(1)}" cy="${nic[1].toFixed(1)}" r="16" style="fill:none;stroke:${AREAS[3].col};stroke-width:3.5"/>`;
     }
     s += `<path d="${d}" style="fill:none;stroke:${bc('ink')};stroke-width:1.6;stroke-linejoin:round"/>`;
     if (step === 1) {

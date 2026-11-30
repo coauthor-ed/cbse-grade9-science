@@ -51,8 +51,20 @@ export class GraphReadScene extends SimScene {
       this.line(ctx, c, [[NU_S, c.s2ink], [' = 5000 \u00f7 50 = ', c.label], ['100 Hz', c.s2ink]], 430, ramp(a, 0.2, 0.5));
       this.line(ctx, c, [['T', c.s6ink], [' = 1 \u00f7 100 = ', c.label], ['0.01 s', c.s6ink]], 498, ramp(a, 1.1, 0.5));
     }
+    this.nfCrests = g.crests;   // Focus: the crest pixel places this frame (the lambda bracket joins them)
     this.probeOut = { crestsM: g.crests.map((k) => +((k.x - GX) / PXM).toFixed(1)),
       lamM: p && q ? +((q.x - p.x) / PXM).toFixed(1) : null };
+  }
+
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. The graph is the whole plot;
+  // the wavelength window (the crest-to-crest lambda bracket) sits inside it, as the piloted
+  // DensityGraphScene nests a crest inside its graph.
+  narrParts() {
+    const p = this.nfCrests?.[0], q = this.nfCrests?.[1];
+    return {
+      'graph': [GX - 20, GY - 46, GW + 40, GH + 86],
+      'wavelength': (p && q) ? [p.x - 24, p.y - 76, (q.x - p.x) + 48, 70] : null,
+    };
   }
 
   /** Distance ticks at 0, 25, 50, 75 m under the axis, and the axis words, as Fig 10.22 prints them. */

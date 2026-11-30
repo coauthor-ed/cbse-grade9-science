@@ -1,0 +1,100 @@
+{
+  "id": "q-l02-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "India receives abundant sunlight throughout the year. What is the main reason?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It is much closer to the Sun than other countries are"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The distance to the Sun is almost the same for every country."
+      },
+      "misconception": "seasons-from-distance"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It lies in the tropical and sub-tropical regions"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Its location on the globe is the reason."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Its air takes nothing from the sunlight on the way down"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The air over India also absorbs and reflects part of the sunlight."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It has very little snow, so more sunlight falls on it"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Snow changes how much is reflected. It does not change how much arrives."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "India's geographical location in the tropical and sub-tropical regions gives it abundant sunlight throughout the year."
+  },
+  "hints": [
+    {
+      "en": "Think about where India lies on the globe."
+    }
+  ],
+  "tags": [
+    "insolation",
+    "india",
+    "monsoon"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:40.729Z",
+    "reviewedBy": "review-bar"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Its place on the globe, in the tropical and sub-tropical regions, gives it strong sunlight all year."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The Sun is nearer to India than to other countries."
+      },
+      "feedback": {
+        "en": "The distance to the Sun is almost the same for every country. Where a place lies on the globe is what counts."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The air over India lets all the sunlight through."
+      },
+      "feedback": {
+        "en": "Gases, clouds and dust over every country take part of the sunlight on the way down."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

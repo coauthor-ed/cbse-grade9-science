@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-013",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "distance-and-displacement",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Is each statement about distance and displacement true or false?"
+  },
+  "statements": [
+    {
+      "id": "1",
+      "text": {
+        "en": "Distance travelled has a number and a unit but no direction."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "2",
+      "text": {
+        "en": "The magnitude of displacement can be more than the distance travelled."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "It is never more. It is equal to the distance if the object never turns back, and less if it does."
+      }
+    },
+    {
+      "id": "3",
+      "text": {
+        "en": "If an object never turns back, the distance and the magnitude of displacement are equal."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "4",
+      "text": {
+        "en": "Distance and displacement are both measured in metres."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    }
+  ],
+  "explanation": {
+    "en": "Displacement joins the start to the end, so its magnitude is never more than the distance travelled. The two are equal only when the object does not turn back."
+  },
+  "hints": [
+    {
+      "en": "Which is longer: the path or the straight link from start to end?"
+    }
+  ],
+  "tags": [
+    "distance",
+    "displacement",
+    "magnitude"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:06.975Z"
+  }
+}

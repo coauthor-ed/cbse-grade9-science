@@ -154,6 +154,30 @@ export class BagLiftScene extends SimScene {
     else this.high(ctx, c, t);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn.
+  narrParts() {
+    const s = this.st();
+    if (s === 4) {
+      // Fig 7.3: the two crates, each with its force, its s and its W = F x s pill
+      return {
+        'sideways-push': [10, 229, 318, 245],
+        'lift': [435, 30, 229, 444],
+      };
+    }
+    if (s !== 0) return {};
+    // stage 0: the whole lift (student and bag, the F arrow and its pill) and the s arrow.
+    // The bag travels GROUND -> GROUND - P, so the window holds still over its whole range
+    // (a rect read back from the last frame would differ with how long the beat was watched).
+    // solveFigure over the lift gives the figure x 159..321 (the back at 159, the F pill at
+    // 321); 147 is 159 less 12. The s arrow at S_X = 355.5 is the displacement part, so the
+    // lift window ends at 353, just short of it.
+    const top = GROUND - P - SH - 60;
+    return {
+      'lift': [147, top, 353 - 147, GROUND + 12 - top],
+      'displacement': [353, 320, 644 - 353, 154],
+    };
+  }
+
   // the 0-3 m scale and its dashed levels, as in Fig 7.2
   grid(ctx, c) {
     ctx.save();

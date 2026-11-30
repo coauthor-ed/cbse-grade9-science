@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-086",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "energy-dissipation-and-synthesis",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A car moves at $54\\ \\mathrm{km/h}$ on a level road. The driver sees danger and takes $0.8\\ \\mathrm{s}$ to react. During that time the car keeps its speed. Then the brakes stop it with a steady force. In all, it travels $34.5\\ \\mathrm{m}$ from the moment the driver sees danger. Next day the same car moves at $72\\ \\mathrm{km/h}$. The reaction time and brake force are the same. How far, in metres, does it travel in all before it stops?"
+  },
+  "expectedValue": 56,
+  "tolerance": 0.5,
+  "unit": "m",
+  "explanation": {
+    "en": "$54\\ \\mathrm{km/h} = 15\\ \\mathrm{m/s}$. Reaction distance: $15 \\times 0.8 = 12\\ \\mathrm{m}$, so braking distance $= 34.5 - 12 = 22.5\\ \\mathrm{m}$. The brakes take away all the kinetic energy: force times braking distance $= \\frac{1}{2}mv^2$. Same force, so braking distance goes as $v^2$. $72\\ \\mathrm{km/h} = 20\\ \\mathrm{m/s}$. New braking distance: $22.5 \\times (20/15)^2 = 22.5 \\times \\frac{16}{9} = 40\\ \\mathrm{m}$. New reaction distance: $20 \\times 0.8 = 16\\ \\mathrm{m}$. Total: $16 + 40 = 56\\ \\mathrm{m}$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-086.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Change both speeds to m/s. Split the $34.5\\ \\mathrm{m}$ into a reaction part and a braking part."
+    },
+    {
+      "en": "During braking, brake force times distance equals the kinetic energy taken away."
+    },
+    {
+      "en": "With the same force, braking distance grows as the square of the speed. The reaction distance grows only in step with the speed."
+    }
+  ],
+  "tags": [
+    "kinetic-energy",
+    "braking",
+    "reaction-time"
+  ],
+  "estimatedTimeSec": 210,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 40,
+      "feedback": {
+        "en": "This is the braking distance only. Add the reaction distance of $16\\ \\mathrm{m}$."
+      }
+    },
+    {
+      "value": 46,
+      "feedback": {
+        "en": "This scales the distance in proportion to speed. The braking distance grows as $v^2$."
+      }
+    },
+    {
+      "value": 61.33,
+      "feedback": {
+        "en": "This scales the whole distance by $v^2$. The reaction distance only grows with $v$."
+      }
+    }
+  ]
+}

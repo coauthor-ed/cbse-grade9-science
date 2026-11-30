@@ -19,7 +19,16 @@
       "text": {
         "en": "The work and the power both double."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "faster-does-more-work",
+      "whatIf": {
+        "text": {
+          "en": "Suppose raising the flag twice as fast did double the work. Then the flag would gain twice the potential energy, $mgh$, at the top of the pole. But its mass and the pole's height are the same both times, so $mgh$ at the top is the same. Where would the extra energy have gone?"
+        }
+      },
+      "feedback": {
+        "en": "The work is the flag's weight $\\times$ the height of the pole. Raising it faster changes neither of them."
+      }
     },
     {
       "id": "c",
@@ -33,7 +42,11 @@
       "text": {
         "en": "Neither the work nor the power changes."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "power-same-as-work",
+      "feedback": {
+        "en": "The work is the same both times, but the time is halved. Power is work divided by time, so it cannot stay the same."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -56,5 +69,32 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-10-03T04:16:02.994Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The work is weight $\\times$ height, which does not change, and $P = W/t$ with half the time."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Faster raising means more work, and so more power."
+      },
+      "feedback": {
+        "en": "The work depends on the flag's weight and the pole's height only. Faster raising halves the time, and that alone doubles the power."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The same work always means the same power."
+      },
+      "feedback": {
+        "en": "Power is work divided by time. The same work done in half the time gives twice the power."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

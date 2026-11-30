@@ -14,6 +14,8 @@ import { ARM, armGeom, armSvg, tweenTo, cancelTween, drawOnly, INK, TEND_D, MUS_
 const one = (idx) => [{ idx, dwellMs: null }];
 const UP = 1.68;
 const MAP = [one(0), one(1), one(2), one(3)];
+// Setup (predict) view: describe the setup only, never whether the forearm lifts.
+const SETUP_ARIA = 'Side view of an arm with a school bag on the floor: the upper arm bone, the two forearm bones, the elbow joint, the biceps muscle at the front and the triceps behind. The tendon that joins the biceps to a forearm bone just below the elbow is marked as cut. The biceps has not contracted yet.';
 
 export class ArmLift extends SvgScene {
   static BEAT_MAPS = { 4: MAP, [Number.MAX_SAFE_INTEGER]: [one(4)] };
@@ -45,6 +47,22 @@ export class ArmLift extends SvgScene {
     this.sq = 0;
   }
   destroy() { cancelTween(this); super.destroy(); }
+  // Per-view text: the setup and the current state only, so no beat names a result before the learner has made it.
+  _aria() {
+    if (this._setup()) return SETUP_ARIA;
+    const step = this.stepIndex;
+    if (step === 3) return this.constructor.ARIA_LABEL;
+    const base = 'Side view of an arm with a school bag: the upper arm bone, the two forearm bones, the elbow joint, the biceps muscle at the front with its tendon joined to a forearm bone just below the elbow, and the triceps behind.';
+    if (step === 0) return base;
+    if (step === 2 && this.cut) return base + (this.sq > 0.5 ? ' The tendon is cut. The biceps has contracted and bunched up, but the forearm and the bag stay down.' : ' The tendon is cut. The biceps is relaxed.');
+    return base + (this.u > 0.5 ? ' The biceps has contracted: it is shorter and thicker, it pulls on its tendon, and the forearm has risen at the elbow and lifted the bag.' : ' The biceps is relaxed and the bag is on the floor.');
+  }
+  repaint() {
+    super.repaint();
+    const t = this._aria();
+    this.root?.setAttribute('aria-label', t);
+    this.root?.querySelector('.sv-main')?.setAttribute('aria-label', t);
+  }
   _act(a, v) {
     if (this._setup() || this._lkGo) return;
     const step = this.stepIndex;

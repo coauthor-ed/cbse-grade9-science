@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-028",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "plant-groups-water-to-land",
+  "bloomLevel": "understand",
+  "stem": { "en": "A fern grows in damp soil. Put the steps of water's path in order, from the soil to a leaf." },
+  "items": [
+    { "id": "1", "text": { "en": "Water lies in the damp soil around the roots" } },
+    { "id": "2", "text": { "en": "The true roots take in the water" } },
+    { "id": "3", "text": { "en": "Xylem carries the water up through the stem" } },
+    { "id": "4", "text": { "en": "The water reaches the cells of a leaf" } },
+    { "id": "5", "text": { "en": "The leaf uses the water to make food" } }
+  ],
+  "correctOrder": ["1", "2", "3", "4", "5"],
+  "explanation": { "en": "The water starts in the soil. The fern's true roots take it in. Xylem carries it up the stem to the leaves. In the leaf, the water is used in photosynthesis to make food. Phloem then carries that food to the other parts." },
+  "hints": [
+    { "en": "Which tissue carries water upwards, xylem or phloem?" }
+  ],
+  "tags": ["fern", "xylem", "transport"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

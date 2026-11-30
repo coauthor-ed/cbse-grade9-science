@@ -1,0 +1,88 @@
+{
+  "id": "blk-l08-w01",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "uniform-circular-motion",
+  "board": "CBSE",
+  "markdown": {
+    "en": "# Change one thing\n\nBack to the child on the merry-go-round: the seat is 4 m from the centre, and one round takes 8 s. Change one thing and work out again the distance for one round and the average speed.\n"
+  },
+  "simulation": {
+    "src": "simulations/L08/MerryGoRoundWhatIfScene.js",
+    "position": "right",
+    "whatIf": {
+      "id": "g-l08-round",
+      "ask": {
+        "en": "In one round the child goes once round the circle: $d = 2 \\times 3.14 \\times 4 = 25.12$ m. Average speed $= 25.12 \\div 8 = 3.14$ m/s. Pick one change. Before you see it, say whether the distance for one round and the average speed go up, go down or stay the same."
+      },
+      "pick": "learner",
+      "params": {
+        "R": 4,
+        "T": 8
+      },
+      "levers": [
+        {
+          "id": "far",
+          "label": {
+            "en": "The seat is 8 m from the centre"
+          },
+          "world": "far",
+          "why": {
+            "en": "The circle is now twice as wide, so one round is twice as long: $d = 2 \\times 3.14 \\times 8 = 50.24$ m. The round still takes 8 s, so the average speed is $50.24 \\div 8 = 6.28$ m/s, twice as fast."
+          }
+        },
+        {
+          "id": "quick",
+          "label": {
+            "en": "One round takes 4 s"
+          },
+          "world": "quick",
+          "why": {
+            "en": "The seat is still 4 m out, so one round is still $d = 2 \\times 3.14 \\times 4 = 25.12$ m. It now takes half the time, so the average speed is $25.12 \\div 4 = 6.28$ m/s, twice as fast."
+          }
+        },
+        {
+          "id": "both",
+          "label": {
+            "en": "The seat is 2 m out and one round takes 4 s"
+          },
+          "world": "both",
+          "why": {
+            "en": "A smaller circle: $d = 2 \\times 3.14 \\times 2 = 12.56$ m, half the distance. Half the time too, so the average speed is $12.56 \\div 4 = 3.14$ m/s, the same as at the start. Half the distance in half the time gives the same speed."
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "id": "d",
+          "label": {
+            "en": "Distance for one round"
+          },
+          "kind": "number",
+          "tol": 0.01,
+          "unit": "m"
+        },
+        {
+          "id": "v",
+          "label": {
+            "en": "Average speed"
+          },
+          "kind": "number",
+          "tol": 0.01,
+          "unit": "m/s"
+        }
+      ]
+    }
+  },
+  "mediaStep": 0,
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

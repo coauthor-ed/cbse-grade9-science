@@ -55,7 +55,7 @@ export class CriterionSelectorScene extends SvgScene {
     let svg = this._forest(st);
     const R = RULES[this._rule];
     if (!R) {
-      for (const [k, [x, y, w, h]] of Object.entries(HOME)) svg += fitBio(ART[k], x * st.W, y * st.H, w * st.W, h * st.H);
+      for (const [k, [x, y, w, h]] of Object.entries(HOME)) svg += `<g data-narr="${k}">${fitBio(ART[k], x * st.W, y * st.H, w * st.W, h * st.H)}</g>`;
       return { svg };
     }
     const n = R.groups.length;

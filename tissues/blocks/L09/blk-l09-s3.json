@@ -10,7 +10,8 @@
   "options": [
     {
       "id": "a",
-      "text": "It stays as it is for a few days and then dies, because it has stopped dividing for good."
+      "text": "It stays as it is for a few days and then dies, because it has stopped dividing for good.",
+      "misconception": "tis-permanent-never-divides-again"
     },
     {
       "id": "b",
@@ -18,7 +19,8 @@
     },
     {
       "id": "c",
-      "text": "It can divide and form a mass of cells, but the mass can never form roots or a shoot."
+      "text": "It can divide and form a mass of cells, but the mass can never form roots or a shoot.",
+      "misconception": "tis-mass-makes-only-own-kind"
     }
   ],
   "correctOptionId": "b",
@@ -34,5 +36,32 @@
     "flags": [],
     "reviewedAt": "2026-08-27T06:51:17.516Z"
   },
-  "deferVerdict": true
+  "deferVerdict": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A cell that has taken up a job has stopped dividing for good, wherever it is kept."
+      },
+      "feedback": {
+        "en": "Inside the carrot these cells do not divide. Watch whether a flask with sugars and hormones changes that."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The cell is still alive, so with food and hormones it might start dividing and building new parts."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Cells from one kind of tissue can only ever make more cells of that same kind."
+      },
+      "feedback": {
+        "en": "Watch what the mass of cells forms in the flask, and in the tube after it."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

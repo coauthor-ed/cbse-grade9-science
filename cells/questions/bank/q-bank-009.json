@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-009",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch2",
+  "topicId": "microscopes-and-cell-size",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A microscope has a 15X eyepiece and a 20X objective lens. Find its total magnification in X."
+  },
+  "expectedValue": 300,
+  "tolerance": 0,
+  "unit": "X",
+  "wrongValues": [
+    {
+      "value": 35,
+      "feedback": {
+        "en": "The two lens powers were added instead of multiplied."
+      }
+    },
+    {
+      "value": 5,
+      "feedback": {
+        "en": "The two lens powers were subtracted instead of multiplied."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Total magnification = magnification of the eyepiece x magnification of the objective lens. So the total is 15 x 20 = 300X."
+  },
+  "hints": [
+    {
+      "en": "Multiply the two lens powers. Do not add them."
+    }
+  ],
+  "tags": [
+    "total-magnification"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:23.899Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -38,7 +38,16 @@
       "blockRef": "blocks/L14/blk-l14-s10.json"
     },
     {
-      "blockRef": "questions/L14/q-l14-s6.json"
+      "blockRef": "questions/L14/q-l14-s6.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "same-force-same-acceleration": "detours/L12-d-same-pull.json",
+          "default": null
+        },
+        "rejoin": "retry",
+        "unless": "retired"
+      }
     },
     {
       "blockRef": "questions/L12/q-l12-n01.json"
@@ -58,9 +67,10 @@
   ],
   "flow": {},
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null

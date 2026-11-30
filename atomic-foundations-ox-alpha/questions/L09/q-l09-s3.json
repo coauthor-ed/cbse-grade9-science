@@ -19,14 +19,23 @@
       "text": {
         "en": "Salt is a mixture of sodium and chlorine, not a compound."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Salt is a compound, not a mixture, because its ions are always in the ratio 1:1. This option also does not answer the question, which is about why NaCl is not a molecule."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "A molecule must have at least three atoms, and NaCl has only two."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "probe": {
+        "en": "Pick one Na⁺ in the crystal and count the Cl⁻ next to it. Is any one of them closer than the others, so that it could be its partner?"
+      },
+      "feedback": {
+        "en": "The number of atoms is not the problem. The problem is that nothing in the crystal forms a separate pair: each Na⁺ has six Cl⁻ at the same distance, and each Cl⁻ has six Na⁺. So there is no single unit that could be called a molecule."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -46,6 +55,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Each ion has six equally near ions of the opposite charge, so none of them can be named as its partner."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The formula NaCl has only two symbols, so it can only describe one Na⁺ joined to one Cl⁻."
+      },
+      "feedback": {
+        "en": "A formula gives the ratio of the ions, not a unit that stands alone. NaCl says there is one Na⁺ for every Cl⁻, and you cannot pull a pair out of the crystal as a separate object."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Salt is a solid, and no solid can be made of molecules."
+      },
+      "feedback": {
+        "en": "Many solids are made of molecules, such as sugar and ice. This reason does not look at how the ions in salt are arranged."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

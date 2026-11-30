@@ -30,9 +30,24 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "wrongValues": [
+    {
+      "value": 22.5,
+      "feedback": {
+        "en": "This divides one position by one time, 90 m / 4 s. The line does not start at the origin, so use the change between the two points."
+      }
+    },
+    {
+      "value": 60,
+      "feedback": {
+        "en": "60 m is the change in position. Velocity is that change divided by the change in time."
+      }
+    }
+  ]
 }

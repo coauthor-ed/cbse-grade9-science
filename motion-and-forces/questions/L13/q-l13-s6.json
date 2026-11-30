@@ -20,7 +20,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "The brakes slow the bus down. Nothing pushes the passenger forward."
-      }
+      },
+      "misconception": "lurch-needs-a-push"
     },
     {
       "id": "b",
@@ -30,7 +31,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "The air moves along with the bus. It does not push her forward."
-      }
+      },
+      "misconception": "lurch-needs-a-push"
     },
     {
       "id": "c",
@@ -39,7 +41,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Right. Her body tends to keep moving with its old velocity, while the bus under her feet slows down."
+        "en": "Right. That is why she lurches forward."
       }
     }
   ],
@@ -57,11 +59,42 @@
     "first-law-of-motion"
   ],
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Something must push her forward, or she would not move forward."
+      },
+      "feedback": {
+        "en": "Look for what could push her: the floor, the seats and the air all slow down with the bus. None of them pushes her forward. The bus slows down under her, and she does not slow down as fast."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "She is much lighter than the bus, so the stop throws her forward."
+      },
+      "feedback": {
+        "en": "Being light does not push her forward. No force acts on her in the forward direction. Her body just keeps the velocity it had for a moment, while the bus slows down."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Her body tends to keep its state of motion, and only the bus is slowed by the brakes."
+      },
+      "feedback": {
+        "en": "Right. This tendency is inertia. Her feet are slowed along with the floor, but the top of her body keeps moving forward for a moment."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

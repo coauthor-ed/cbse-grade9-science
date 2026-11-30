@@ -1,0 +1,25 @@
+{
+  "id": "blk-l10-d01",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "friction-force",
+  "board": "CBSE",
+  "markdown": {
+    "en": "# Does the pull have to beat friction?\n\n<!-- STEP id=\"reading\" -->\nSuppose the pull had to be bigger than the friction to keep the block moving. Watch the block on wood. The pull rises slowly, and the friction grows with it, so the block stays still. Then the block starts to move, and the reading stops rising. The pull arrow and the friction arrow are the same length, and the block moves at a steady velocity. The net force on it is zero, and still it keeps moving.\n\n<!-- STEP id=\"compare\" -->\nOn each of the three surfaces, the steady reading is the friction on that surface: largest on wood, smallest on marble. If the pull were bigger than the friction, a net force would act forward, and the block would speed up instead of moving steadily.\n\n**At a steady velocity the pull only balances the friction. A pull bigger than the friction does not keep the speed steady: it makes the object speed up.**\n"
+  },
+  "simulation": {
+    "src": "simulations/L10/SpringPullScene.js",
+    "position": "right"
+  },
+  "mediaStep": 0,
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

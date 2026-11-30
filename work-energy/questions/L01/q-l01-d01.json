@@ -1,0 +1,101 @@
+{
+  "id": "q-l01-d01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "_comment": "P-144 check inside the refute detour L01-d-holding-still (misconception work-without-motion).",
+  "stem": {
+    "en": "A guard holds a 15 kg box of files still in his arms for 3 minutes while he waits for a lift. How much work does his upward force do on the box in that time?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Some, because his arms hold up the box's weight."
+      },
+      "isCorrect": false,
+      "misconception": "work-without-motion",
+      "feedback": {
+        "en": "His arms hold up the weight, but the box does not move. With a displacement of 0, $W = F \\times 0 = 0$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Zero, because the box does not move."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The box has no displacement, so his force does no work on it, however long he holds it."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "More and more, the longer he holds it still."
+      },
+      "isCorrect": false,
+      "misconception": "work-without-motion",
+      "feedback": {
+        "en": "Time does not appear in $W = F \\times s$. The box does not move, so the work stays 0 however long he waits."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Negative, because his force stops the box falling."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Work is negative only when the object moves against the force. Here the box does not move at all."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The box stays still, so its displacement is 0. $W = F \\times s = F \\times 0 = 0$, however hard or however long he holds it. His tired arms use energy inside his body, but that is not work on the box."
+  },
+  "hints": [
+    {
+      "en": "How far does the box move while he holds it?"
+    },
+    {
+      "en": "What is $F \\times 0$?"
+    }
+  ],
+  "tags": [
+    "work",
+    "detour"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": []
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "His muscles get tired, so his force must be doing work on the box."
+      },
+      "feedback": {
+        "en": "Tired muscles use energy inside his body. Work on the box needs the box to move along his force, and it does not move."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The longer a force acts, the more work it does."
+      },
+      "feedback": {
+        "en": "Time is not part of $W = F \\times s$. With no displacement, the work is 0 for any time."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The box has no displacement, so $W = F \\times 0 = 0$."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-020",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "longitudinal-waves",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "In a longitudinal wave, the particles of the medium vibrate back and forth along the same direction as the wave travels."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "A rarefaction is a region in a sound wave where air particles are spread apart, resulting in lower density and lower pressure."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "When a loudspeaker plays, the air next to it is carried all the way across the room to the listener's ear."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "In a transverse wave, particles of the medium vibrate parallel to the direction of wave propagation."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "Statements 1 and 2 are true, while statements 3 and 4 are false. In a longitudinal wave, particles oscillate parallel to wave travel, forming alternating high-density compressions and low-density rarefactions. Individual air molecules do not travel across the room; they only oscillate back and forth around fixed positions, passing energy forward. In a transverse wave, particles vibrate perpendicular (at right angles) to the direction of wave travel, not parallel."
+  },
+  "hints": [
+    {
+      "en": "Consider whether sound waves carry the medium itself across distances or only the disturbance."
+    },
+    {
+      "en": "Recall the difference in particle vibration direction between longitudinal and transverse waves."
+    }
+  ],
+  "tags": [
+    "longitudinal-vs-transverse",
+    "wave-propagation",
+    "particle-motion"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: statement st3 shortened (register, 26 words); truth value unchanged"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

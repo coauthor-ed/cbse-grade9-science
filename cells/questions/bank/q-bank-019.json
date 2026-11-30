@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-019",
+  "type": "sequence-order@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "diffusion-and-osmosis",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Put these events in order, from the start, when an animal cell is placed in plain water."
+  },
+  "items": [
+    {
+      "id": "put",
+      "text": {
+        "en": "An animal cell is put into plain water."
+      }
+    },
+    {
+      "id": "compare",
+      "text": {
+        "en": "The solute outside is less than the solute inside."
+      }
+    },
+    {
+      "id": "more-in",
+      "text": {
+        "en": "More water enters the cell than leaves it."
+      }
+    },
+    {
+      "id": "swell",
+      "text": {
+        "en": "The cell swells."
+      }
+    }
+  ],
+  "correctOrder": [
+    "put",
+    "compare",
+    "more-in",
+    "swell"
+  ],
+  "explanation": {
+    "en": "Plain water has almost no solute, so it is hypotonic to the cell. Water crosses both ways, but more goes in. This net movement into the cell makes it swell."
+  },
+  "hints": [
+    {
+      "en": "Start with the cell and the water. Then compare the solute on the two sides."
+    }
+  ],
+  "tags": [
+    "hypotonic",
+    "osmosis"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:25.157Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

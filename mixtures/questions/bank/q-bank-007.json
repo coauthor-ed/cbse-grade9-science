@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-007",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "concentration-solubility",
+  "bloomLevel": "apply",
+  "stem": { "en": "A nurse dissolves 12 g of glucose in water and fills the flask up to 300 mL. Find the mass by volume percentage (% m/v)." },
+  "expectedValue": 4,
+  "tolerance": 0.05,
+  "unit": "% m/v",
+  "wrongValues": [
+    { "value": 0.04, "feedback": { "en": "You forgot to multiply by 100. The fraction 12 / 300 must become a percentage." } },
+    { "value": 25, "feedback": { "en": "You divided the volume by the mass. Put the mass of glucose on top and the volume of solution below." } }
+  ],
+  "explanation": { "en": "Mass by volume percentage = (mass of solute / volume of solution) x 100 = (12 g / 300 mL) x 100 = 4 % m/v. The volume is the whole solution, 300 mL, because the flask was filled up to that mark." },
+  "hints": [
+    { "en": "Divide the grams of glucose by the millilitres of solution, then multiply by 100." }
+  ],
+  "tags": ["concentration", "mass-by-volume"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten as % m/v (was 20 g in 80 g, same as a lesson question)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

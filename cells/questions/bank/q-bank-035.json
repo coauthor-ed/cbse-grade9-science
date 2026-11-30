@@ -1,0 +1,84 @@
+{
+  "id": "q-bank-035",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "organelles-and-cell-types",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "In a cell, the enzymes inside the lysosomes stop working. The ribosomes, rough ER and Golgi apparatus work as usual. What happens over time?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Worn-out parts and waste pile up, but proteins still leave as usual."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The lysosomes clear waste and worn-out parts. The protein route does not use them."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Proteins pile up in the rough ER, because they cannot be sent out."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This would happen if the Golgi apparatus failed. Here the Golgi apparatus works, so proteins can leave."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The nucleus stops making ribosomal subunits, so no protein is made."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ribosomal subunits are made in the nucleolus. Lysosomes have no part in making them."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Fats pile up in the smooth ER, because lysosomes were their store."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Lysosomes are not a store of fats. They break fats down, and the products are reused."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Lysosomes break down waste and worn-out parts of the cell. With their enzymes not working, the waste is not cleared and it piles up. Making proteins and sending them out uses ribosomes, rough ER, the Golgi apparatus and vesicles, so that route goes on as usual."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-035-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-035-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-035-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "First name the job of a lysosome. Then ask which parts are not needed for that job."
+    }
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19T12:37:27.311Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

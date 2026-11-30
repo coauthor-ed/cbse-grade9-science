@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## The pairs line up
 
-The cell copies each chromosome, as it does before mitosis. Then the chromosomes come together in their pairs, side by side. Three pairs stand for all 23 here.
+The cell copies each chromosome, as it does before mitosis. Then the chromosomes come together in their pairs, side by side. <!-- CUE:focus.pair -->Three pairs stand for all 23 here.
 
 <!-- STEP -->
 ## The pairs separate

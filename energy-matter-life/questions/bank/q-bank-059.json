@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-059",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "chapterId": "iesc1-ch13",
+  "topicId": "water-carbon-cycles",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Picture all the carbon on the Earth as 1000 equal units. How many of these units are in the oceans? Give the answer in units."
+  },
+  "expectedValue": 710,
+  "tolerance": 0.5,
+  "unit": "units",
+  "explanation": {
+    "en": "About 71 per cent of global carbon is in the oceans. $\\frac{71}{100} \\times 1000 = 710$ units."
+  },
+  "hints": [
+    {
+      "en": "The oceans hold most of the Earth's carbon. Find their share first, then take that share of 1000."
+    }
+  ],
+  "tags": [
+    "carbon-cycle",
+    "reservoirs"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "wrongValues": [
+    {
+      "value": 71,
+      "tol": 0.5,
+      "feedback": {
+        "en": "71 is the percentage. Take 71 per cent of 1000 units."
+      }
+    },
+    {
+      "value": 290,
+      "tol": 0.5,
+      "feedback": {
+        "en": "290 units is the share that is not in the oceans. The question asks for the oceans."
+      }
+    }
+  ]
+}

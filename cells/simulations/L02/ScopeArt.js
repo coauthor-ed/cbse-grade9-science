@@ -14,7 +14,7 @@ const defs = `<linearGradient id="sc-en" x1="0" y1="0" x2="1" y2="0"><stop offse
 const EN = `fill:url(#sc-en) ${T('strata-6')};stroke:${mx('strata-6', 'sea-deep', 86)};stroke-width:2`;
 const CR = `fill:url(#sc-cr) ${T('strata-5')};stroke:${T('strata-5')};stroke-width:1.6`;
 export function microscope(x, y, s = 1, o = {}) {
-  const A = (p) => { const v = o.a?.(p); return v === undefined ? 1 : v; }, G = (p, c) => `<g opacity="${A(p)}">${c}</g>`;
+  const A = (p) => { const v = o.a?.(p); return v === undefined ? 1 : v; }, G = (p, c) => `<g opacity="${A(p)}" data-narr="${p}">${c}</g>`;
   const ob = o.obj ?? 0;
   const base = `<path d="M-128 -2C-132 -22 -96 -34 -40 -38C20 -42 96 -44 134 -30C150 -24 150 -6 130 -2C60 6 -60 6 -116 6C-126 6 -128 2 -128 -2Z" style="${EN}"/><path d="M-110 -18C-60 -30 40 -34 120 -24" ${stroke(mx('strata-5', W_, 60), 3)} opacity=".6"/>`;
   const handle = `<path d="M70 -40C118 -90 146 -170 124 -240C112 -284 66 -310 16 -318L6 -278C50 -270 82 -244 90 -214C104 -160 72 -100 34 -60Z" style="${EN}"/><path d="M116 -120C130 -160 128 -206 116 -238" ${stroke(mx('strata-5', W_, 66), 4)} opacity=".6"/>`;
@@ -29,5 +29,5 @@ export function microscope(x, y, s = 1, o = {}) {
   const coarse = `<ellipse cx="40" cy="-262" rx="28" ry="34" style="fill:url(#sc-cr) ${T('strata-5')};stroke:${T('strata-5')};stroke-width:2"/><ellipse cx="38" cy="-262" rx="14" ry="19" style="fill:${mx('strata-6', 'sea-deep', 80)}"/><path d="M12 -262H64M16 -278H62M16 -246H62" ${stroke(T('strata-5'), 1.4)} opacity=".6"/>`;
   const fine = `<ellipse cx="42" cy="-198" rx="15" ry="19" style="fill:url(#sc-cr) ${T('strata-5')};stroke:${T('strata-5')};stroke-width:2"/><ellipse cx="41" cy="-198" rx="7" ry="9" style="fill:${mx('strata-6', 'sea-deep', 80)}"/>`;
   const ray = o.ray ? `<path d="M-200 -40L-38 -100L-33 -398" ${stroke(T('gold'), 9)} opacity=".36"/><path d="M-200 -40L-38 -100L-33 -398" ${stroke(T('gold'), 3.4)} stroke-dasharray="11 8"/><path d="M-41 -414l8 -16 8 16Z" style="fill:${T('gold')}"/>` : '';
-  return `<defs>${defs}</defs><g transform="translate(${n1(x)} ${n1(y)}) scale(${s})"><ellipse cx="6" cy="8" rx="150" ry="11" style="fill:${T('strata-6')};opacity:.3;filter:url(#pa-soft)"/>${G('base', base)}${G('handle', handle)}${G('mirror', mirror)}${G('stage', stage)}${G('objective', objective)}${G('tube', tube)}${G('eyepiece', eye)}${G('coarse', coarse)}${G('fine', fine)}${ray}</g>`;
+  return `<defs>${defs}</defs><g transform="translate(${n1(x)} ${n1(y)}) scale(${s})"><ellipse cx="6" cy="8" rx="150" ry="11" style="fill:${T('strata-6')};opacity:.3;filter:url(#pa-soft)"/>${G('base', base)}${G('handle', handle)}${G('mirror', mirror)}${G('stage', stage)}${G('objective', objective)}${G('tube', tube)}${G('eyepiece', eye)}${G('coarse', coarse)}${G('fine', fine)}${ray ? `<g data-narr="light-ray">${ray}</g>` : ''}</g>`;
 }

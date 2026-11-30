@@ -1,0 +1,141 @@
+{
+  "id": "q-bank-043",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "velocity-time-graphs",
+  "difficulty": "olympiad",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "Scooter P moves at a steady 12 m/s from 0 s. Car Q starts from the same point at 4 s. Q speeds up steadily from rest to 24 m/s in 6 s, then keeps 24 m/s. The graph shows both. At what time, counted from 0 s, does Q catch P?"
+  },
+  "graph": {
+    "functions": [
+      {
+        "points": [
+          [
+            0,
+            12
+          ],
+          [
+            16,
+            12
+          ]
+        ],
+        "label": "P",
+        "color": "muted"
+      },
+      {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            10,
+            24
+          ],
+          [
+            16,
+            24
+          ]
+        ],
+        "label": "Q",
+        "color": "primary"
+      }
+    ],
+    "xDomain": [
+      0,
+      16
+    ],
+    "yDomain": [
+      0,
+      28
+    ],
+    "xStep": 2,
+    "yStep": 4,
+    "xLabel": "Time (s)",
+    "yLabel": "Velocity (m/s)",
+    "a11yCaption": "Velocity against time for two vehicles. P stays at 12 m/s. Q is at 0 m/s until 4 s, rises steadily to 24 m/s at 10 s, then stays at 24 m/s."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$7\\ \\text{s}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "At 7 s the two velocities are equal. Equal velocity does not mean the same place. At 7 s Q is at 18 m and P is at 84 m."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$8\\ \\text{s}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This takes Q at 24 m/s from the moment it starts. Q needs 6 s to reach 24 m/s, and it covers less distance meanwhile."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$10\\ \\text{s}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "At 10 s Q has only just reached 24 m/s. It is at 72 m, and P is at 120 m."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$14\\ \\text{s}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. At 14 s both have covered 168 m."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Q catches P when the areas under their lines are equal. At 10 s, Q has covered 1/2 x 6 x 24 = 72 m and P has covered 12 x 10 = 120 m, so Q is still behind. After 10 s, Q gains 12 m every second. The gap of 48 m closes in 4 s, so Q catches P at 14 s."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-043.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Catching up means equal displacements. Compare the areas under the two lines."
+    },
+    {
+      "en": "Find how far each has gone at 10 s. Then see how fast the gap changes after 10 s."
+    }
+  ],
+  "tags": [
+    "velocity-time-graph",
+    "area",
+    "catching-up",
+    "olympiad"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:10.795Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

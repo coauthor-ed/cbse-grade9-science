@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-005",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "division-of-labour-and-tissue",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "In a big clump of identical cells, the cells deep inside do badly. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Light cannot reach them"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The clump is made of cells like an amoeba, which need food and oxygen, not light. The problem is how far the inner cells are from the surface."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "There are too few cells to help"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The clump has many cells. More cells of the same kind only give more of the same work."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "They have no job to do"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each cell in the clump has to do every job. That is part of the trouble."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Food and oxygen arrive slowly"
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Cells deep inside the clump are far from the surface. Food and oxygen reach them slowly, and their waste is slow to get out. So they cannot do their jobs well."
+  },
+  "hints": [
+    {
+      "en": "Think about the distance from an inner cell to the outside of the clump."
+    }
+  ],
+  "tags": [
+    "division of labour"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:18.532Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

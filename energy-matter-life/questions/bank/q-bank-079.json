@@ -1,0 +1,155 @@
+{
+  "id": "q-bank-079",
+  "type": "semantic-descriptive@1",
+  "mode": "full-answer",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "chapterId": "iesc1-ch13",
+  "topicId": "oxygen-cycle-human-impact",
+  "prompt": {
+    "en": "People clear a large hill forest to make farmland.\n\nExplain how this affects the oxygen cycle and the carbon cycle. Then state one other consequence of clearing the forest."
+  },
+  "rubric": [
+    {
+      "id": "oxygen-cycle",
+      "label": {
+        "en": "Fewer trees mean less photosynthesis, so less oxygen is released into the air"
+      },
+      "level1": {
+        "en": "Which process of the trees puts oxygen into the air? What happens to it when the trees are gone?"
+      },
+      "clue": {
+        "en": "Plants restore oxygen through photosynthesis. With fewer trees, this restoring becomes smaller."
+      },
+      "level2Template": {
+        "en": "With fewer trees there is ___, so less oxygen is released into the air."
+      },
+      "accepted": [
+        "less photosynthesis",
+        "decreased photosynthesis",
+        "reduced photosynthesis",
+        "photosynthesis decreases"
+      ]
+    },
+    {
+      "id": "carbon-cycle",
+      "label": {
+        "en": "Less CO$_2$ is taken in, so the forest is a weaker carbon sink and more CO$_2$ stays in the air, adding to greenhouse warming"
+      },
+      "level1": {
+        "en": "Where does the carbon dioxide go that trees used to take in?"
+      },
+      "clue": {
+        "en": "Forests are natural carbon sinks. Clearing them means less CO$_2$ is removed from the air, and extra CO$_2$ strengthens greenhouse warming."
+      },
+      "level2Template": {
+        "en": "Fewer trees take in less carbon dioxide, so the forest becomes a weaker ___ and more carbon dioxide stays in the air."
+      },
+      "accepted": [
+        "carbon sink",
+        "natural carbon sink",
+        "sink for carbon dioxide"
+      ]
+    },
+    {
+      "id": "other-consequence",
+      "label": {
+        "en": "Another consequence: less transpiration and less local rainfall, more soil erosion without tree roots, or loss of habitat and biodiversity"
+      },
+      "level1": {
+        "en": "Think about the water, the soil and the animals that lived in the forest."
+      },
+      "clue": {
+        "en": "Trees release water vapour, hold the soil with their roots and give homes to many species."
+      },
+      "level2Template": {
+        "en": "Another consequence of clearing the forest is ___."
+      },
+      "accepted": [
+        "less local rainfall because transpiration falls",
+        "more soil erosion because tree roots no longer hold the soil",
+        "loss of habitat and a decline in biodiversity",
+        "a decline in local rainfall",
+        "increased soil erosion"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "A forest takes part in the oxygen cycle and the carbon cycle at the same time, so clearing it changes both."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Oxygen cycle"
+      },
+      "text": {
+        "en": "With fewer trees there is ___, so less oxygen is released into the air."
+      },
+      "rubricId": "oxygen-cycle"
+    },
+    {
+      "eyebrow": {
+        "en": "Carbon cycle"
+      },
+      "text": {
+        "en": "Fewer trees take in less carbon dioxide, so the forest becomes a weaker ___ and more carbon dioxide stays in the air."
+      },
+      "rubricId": "carbon-cycle"
+    },
+    {
+      "eyebrow": {
+        "en": "One more consequence"
+      },
+      "text": {
+        "en": "Another consequence of clearing the forest is ___."
+      },
+      "rubricId": "other-consequence"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "answerMode": "text",
+  "explanation": {
+    "en": "Clearing a forest reduces photosynthesis, so less oxygen is released and less CO$_2$ is removed from the air. The weaker carbon sink adds to greenhouse warming. Reduced transpiration, soil erosion and loss of habitat are other consequences."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-079-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-079-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-079-03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Think about what trees take in and give out, and what else a forest does for the soil and the air."
+    }
+  ],
+  "tags": [
+    "deforestation",
+    "oxygen-cycle",
+    "carbon-cycle"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

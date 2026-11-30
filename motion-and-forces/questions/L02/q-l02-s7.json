@@ -29,9 +29,24 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "wrongValues": [
+    {
+      "value": 18,
+      "feedback": {
+        "en": "18 m adds up every metre of stairs she walks, up and down. Displacement asks something else: where does she end, compared with where she started?"
+      }
+    },
+    {
+      "value": 12,
+      "feedback": {
+        "en": "12 m is how far she climbs on the way up. She does not stay on the fourth floor."
+      }
+    }
+  ]
 }

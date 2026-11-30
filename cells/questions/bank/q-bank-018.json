@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-018",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "diffusion-and-osmosis",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 90,
+  "shuffle": true,
+  "statements": [
+    {
+      "id": "osmosis-def",
+      "text": {
+        "en": "Osmosis is the diffusion of water across a selectively permeable membrane."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "solute-moves",
+      "text": {
+        "en": "In osmosis, the solute crosses the membrane until both sides are equal."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The membrane holds back the solute. Only the water moves across."
+      }
+    },
+    {
+      "id": "no-membrane",
+      "text": {
+        "en": "Diffusion of particles can happen even when there is no membrane."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "toward-more-solute",
+      "text": {
+        "en": "The net movement of water is toward the side with more solute."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "In osmosis the membrane lets water through but holds back the solute. So only water moves, and the net movement is toward the more concentrated side. Diffusion in general needs no membrane."
+  },
+  "hints": [
+    {
+      "en": "Which substance can cross the membrane, the water or the solute?"
+    }
+  ],
+  "tags": [
+    "osmosis",
+    "diffusion"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:25.031Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

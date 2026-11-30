@@ -1,0 +1,54 @@
+{
+  "id": "q-bank-060",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "menstrual-cycle-and-pregnancy",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "Pregnancy in humans lasts about nine months, in two stages."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "In the third trimester, the baby grows fast and gets ready for life outside the womb."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "Throughout pregnancy, the uterus protects and nourishes the baby."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "During childbirth, the muscles of the uterus contract strongly and help push the baby out."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Statement 1 is false: pregnancy lasts about nine months and has three stages, called trimesters. Statement 2 is true: in the third trimester the baby grows rapidly and gets ready for life outside. Statement 3 is true: the uterus protects and nourishes the baby the whole time. Statement 4 is true: strong contractions of the muscles of the uterus help push the baby out through the birth canal. If a normal birth is not safe, doctors may use medical or surgical help."
+  },
+  "hints": [
+    {
+      "en": "How many trimesters are there in a pregnancy?"
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: embryo/foetus naming and first-trimester movement statements repeated L08 s04; replaced by trimester count, third trimester, uterus role; plain words; FTTT"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

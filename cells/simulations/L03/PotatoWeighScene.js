@@ -44,14 +44,15 @@ export class PotatoWeighScene extends SvgScene {
     const size = P ? 15 : 19;
     if (step === 1) {
       const A = PIECE(this._u, 'A'), B = PIECE(this._u, 'B');
-      s += beaker(ax, gy, bw, bh, { tint: 'water', inner: (x, f) => piece(x, f - (ph * A.k) / 2, pw * A.k * 1.04, ph * A.k, { seed: 4 }) });
-      s += beaker(bx, gy, bw, bh, { tint: 'salt', inner: (x, f) => piece(x, f - (ph * B.k) / 2, pw * B.k * 1.04, ph * B.k, { seed: 8, shrink: B.sh }) });
+      s += `<g data-narr="beaker-a">${beaker(ax, gy, bw, bh, { tint: 'water', inner: (x, f) => piece(x, f - (ph * A.k) / 2, pw * A.k * 1.04, ph * A.k, { seed: 4 }) })}</g>`;
+      s += `<g data-narr="beaker-b">${beaker(bx, gy, bw, bh, { tint: 'salt', inner: (x, f) => piece(x, f - (ph * B.k) / 2, pw * B.k * 1.04, ph * B.k, { seed: 8, shrink: B.sh }) })}</g>`;
       s += label(ax, gy - bh - 14, 'A: plain water', { size, display: true }) + label(bx, gy - bh - 14, 'B: salt solution', { size, display: true });
     } else {
       const u = step === 2 ? 1 : 0, A = PIECE(u, 'A'), B = PIECE(u, 'B'), bal = P ? 136 : 180;
-      s += balance(ax, gy + 10, bal, `${A.g} g`) + balance(bx, gy + 10, bal, `${B.g} g`);
+      let pair = balance(ax, gy + 10, bal, `${A.g} g`) + balance(bx, gy + 10, bal, `${B.g} g`);
       const top = gy + 10 - 33;
-      s += piece(ax, top - (ph * 1.4 * A.k) / 2, pw * 1.4 * A.k, ph * 1.4 * A.k, { seed: 4 }) + piece(bx, top - (ph * 1.4 * B.k) / 2, pw * 1.4 * B.k, ph * 1.4 * B.k, { seed: 8, shrink: B.sh });
+      pair += piece(ax, top - (ph * 1.4 * A.k) / 2, pw * 1.4 * A.k, ph * 1.4 * A.k, { seed: 4 }) + piece(bx, top - (ph * 1.4 * B.k) / 2, pw * 1.4 * B.k, ph * 1.4 * B.k, { seed: 8, shrink: B.sh });
+      s += `<g data-narr="pieces">${pair}</g>`;
       s += label(ax, gy - bh * 0.72 - 22, step === 2 ? 'A: plain water' : 'A', { size, display: true }) + label(bx, gy - bh * 0.72 - 22, step === 2 ? 'B: salt solution' : 'B', { size, display: true });
       if (step === 2) s += label(ax, gy - bh * 0.72 + 4, `gained ${A.g - 50} g`, { size: size + 1, display: true }) + label(bx, gy - bh * 0.72 + 4, `lost ${50 - B.g} g`, { size: size + 1, display: true });
     }

@@ -1,0 +1,123 @@
+{
+  "id": "q-bank-042",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "velocity-time-graphs",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "The graph shows the velocity of a bus. In which interval is its acceleration the largest?"
+  },
+  "graph": {
+    "functions": [
+      {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            10,
+            18
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            18,
+            9
+          ]
+        ],
+        "label": "bus",
+        "color": "primary"
+      }
+    ],
+    "xDomain": [
+      0,
+      18
+    ],
+    "yDomain": [
+      0,
+      20
+    ],
+    "xStep": 2,
+    "yStep": 2,
+    "xLabel": "Time (s)",
+    "yLabel": "Velocity (m/s)",
+    "a11yCaption": "Velocity against time. The line rises from 0 to 8 m/s in 4 s, stays at 8 m/s until 8 s, rises to 18 m/s at 10 s, stays at 18 m/s until 14 s, then falls to 9 m/s at 18 s."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "0 s to 4 s"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The velocity rises by 8 m/s in 4 s, that is 2 m/s each second. Another part rises faster."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "10 s to 14 s"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The line is highest here, but it is flat. A flat line means zero acceleration."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "8 s to 10 s"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The velocity rises by 10 m/s in 2 s. That is the steepest part."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "14 s to 18 s"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The velocity falls by only 9 m/s in 4 s. The slope is smaller than in the steepest part."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The acceleration is the slope of the line. From 8 s to 10 s the velocity rises by 10 m/s in 2 s, which is 5 m/s each second. The other sloping parts change the velocity more slowly."
+  },
+  "hints": [
+    {
+      "en": "The slope gives the acceleration. Which part of the line is steepest?"
+    }
+  ],
+  "tags": [
+    "velocity-time-graph",
+    "slope",
+    "acceleration"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:10.667Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id": "q-l01-s02",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each item into the sphere it belongs to."
+  },
+  "categories": [
+    {
+      "id": "geo",
+      "label": {
+        "en": "Geosphere - the solid ground"
+      }
+    },
+    {
+      "id": "hydro",
+      "label": {
+        "en": "Hydrosphere - liquid water"
+      }
+    },
+    {
+      "id": "cryo",
+      "label": {
+        "en": "Cryosphere - frozen water"
+      }
+    },
+    {
+      "id": "atmo",
+      "label": {
+        "en": "Atmosphere - the air"
+      }
+    },
+    {
+      "id": "bio",
+      "label": {
+        "en": "Biosphere - living things and their habitats"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-deccan",
+      "text": {
+        "en": "The Deccan plateau"
+      },
+      "correctCategoryId": "geo"
+    },
+    {
+      "id": "chip-ganga",
+      "text": {
+        "en": "The Ganga-Brahmaputra river system"
+      },
+      "correctCategoryId": "hydro"
+    },
+    {
+      "id": "chip-groundwater",
+      "text": {
+        "en": "Groundwater under the fields"
+      },
+      "correctCategoryId": "hydro"
+    },
+    {
+      "id": "chip-glaciers",
+      "text": {
+        "en": "Himalayan glaciers"
+      },
+      "correctCategoryId": "cryo"
+    },
+    {
+      "id": "chip-polar",
+      "text": {
+        "en": "Polar ice caps"
+      },
+      "correctCategoryId": "cryo"
+    },
+    {
+      "id": "chip-air",
+      "text": {
+        "en": "The air in the mountains and forests"
+      },
+      "correctCategoryId": "atmo"
+    },
+    {
+      "id": "chip-mangroves",
+      "text": {
+        "en": "Mangroves"
+      },
+      "correctCategoryId": "bio"
+    },
+    {
+      "id": "chip-plankton",
+      "text": {
+        "en": "Ocean plankton"
+      },
+      "correctCategoryId": "bio"
+    }
+  ],
+  "explanation": {
+    "en": "Ask what each thing is made of. Groundwater lies inside rock, but it is liquid water, so it belongs to the hydrosphere. Mangroves and plankton are living things, so they belong to the biosphere."
+  },
+  "hints": [
+    {
+      "en": "Ask what each thing is made of: solid ground, liquid water, frozen water, air, or something alive."
+    },
+    {
+      "en": "Water inside rock is still water."
+    }
+  ],
+  "tags": [
+    "spheres",
+    "activity-13-1",
+    "classification",
+    "groundwater"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:36.081Z",
+    "reviewedBy": "review-bar"
+  }
+}

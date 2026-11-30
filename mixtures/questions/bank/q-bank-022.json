@@ -1,0 +1,17 @@
+{
+  "id": "q-bank-022",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "crystallization",
+  "bloomLevel": "analyse",
+  "assertion": { "en": "Cooling a hot saturated solution of common salt from 80 \u00b0C to 10 \u00b0C gives a large mass of salt crystals." },
+  "reason": { "en": "The solubility of common salt hardly changes with temperature." },
+  "correctOptionId": "d",
+  "explanation": { "en": "The reason is true: common salt goes from 37 g per 100 g of water at 80 \u00b0C to 36 g at 10 \u00b0C. So cooling brings out only about 1 g for every 100 g of water. The assertion is false. That is why salt is made by evaporating the water instead." },
+  "hints": [
+    { "en": "How much less salt can 100 g of water hold at 10 \u00b0C than at 80 \u00b0C?" }
+  ],
+  "tags": ["crystallization", "solubility"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten (old reason 'miscible liquids have different boiling points' was over-general)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

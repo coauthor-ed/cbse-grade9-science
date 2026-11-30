@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-018",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "kinetic-energy",
+  "bloomLevel": "analyse",
+  "assertion": {
+    "en": "Two identical scooters move at $15\\ \\mathrm{m/s}$, one going east and one going west. They have the same kinetic energy."
+  },
+  "reason": {
+    "en": "Kinetic energy depends on the direction in which a body moves."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": { "en": "The Reason is false. Kinetic energy has no direction, so it cannot explain anything here." },
+    "b": { "en": "The Reason is false, not just a poor explanation. Kinetic energy has no direction." },
+    "d": { "en": "The Assertion is true. Same mass and same speed give the same $\\frac{1}{2}mv^2$, whichever way they go." }
+  },
+  "explanation": {
+    "en": "Kinetic energy is $K = \\frac{1}{2}mv^2$. It depends on mass and speed only, and it has no direction. The two scooters have the same mass and speed, so the Assertion is true. The Reason is false."
+  },
+  "hints": [
+    { "en": "Look at $K = \\frac{1}{2}mv^2$. Does direction appear anywhere in it?" }
+  ],
+  "tags": ["kinetic-energy", "no-direction"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

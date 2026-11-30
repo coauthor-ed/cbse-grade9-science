@@ -1,0 +1,84 @@
+{
+  "id": "q-bank-025",
+  "type": "fill-blank@2",
+  "chapterId": "iesc1-ch13",
+  "topicId": "latitude-earth-shape",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "template": {
+    "en": "Near the poles, the same beam of sunlight spreads over a {a} area than at the equator. So each square metre gets {b} energy."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "larger"
+      ],
+      "options": [
+        {
+          "value": "smaller",
+          "label": {
+            "en": "smaller"
+          }
+        },
+        {
+          "value": "larger",
+          "label": {
+            "en": "larger"
+          }
+        },
+        {
+          "value": "darker",
+          "label": {
+            "en": "darker"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "less"
+      ],
+      "options": [
+        {
+          "value": "more",
+          "label": {
+            "en": "more"
+          }
+        },
+        {
+          "value": "the same",
+          "label": {
+            "en": "the same"
+          }
+        },
+        {
+          "value": "less",
+          "label": {
+            "en": "less"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The same amount of energy is spread over a larger area near the poles, so each square metre receives less. This is why the poles are colder than the equator."
+  },
+  "hints": [
+    {
+      "en": "If one beam covers more ground, each part of the ground gets a smaller share."
+    }
+  ],
+  "tags": [
+    "latitude",
+    "spreading-of-rays"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

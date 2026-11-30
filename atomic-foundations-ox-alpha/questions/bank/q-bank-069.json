@@ -1,0 +1,21 @@
+{
+  "id": "q-bank-069",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-crystal",
+  "bloomLevel": "analyze",
+  "assertion": { "en": "Dry salt crystals between two electrodes leave the bulb dark." },
+  "reason": { "en": "Salt is made of ions with opposite charges." },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": { "en": "Both are true, but the reason does not explain the dark bulb. Charged ions alone would suggest the crystal should conduct." }
+  },
+  "explanation": { "en": "Both statements are true. But the reason does not explain the assertion. Having charged ions does not stop a current. A current needs charges that can travel. In the solid, each ion is held in its place by its neighbours, so no charge can travel. That is the real reason the bulb stays dark." },
+  "hints": [
+    { "en": "A bulb needs moving charge. Does the reason say anything about the ions moving?" }
+  ],
+  "tags": ["conductivity", "crystal", "ions"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

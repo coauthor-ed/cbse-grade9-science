@@ -26,7 +26,13 @@
    "text": {
     "en": "It keeps decreasing, as the ball moves further along."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "probe": {
+    "en": "Nothing slows the ball. As it rolls on, which of its two energies, K or U, gets any smaller?"
+   },
+   "feedback": {
+    "en": "Moving along does not use up energy by itself. Energy is taken only when a force such as friction acts against the motion, and nothing slows this ball."
+   }
   },
   {
    "id": "d",
@@ -38,7 +44,7 @@
  ],
  "correctOptionId": "b",
  "explanation": {
-  "en": "Mechanical energy = K + U. On a level floor the height does not change, so U stays the same. At a steady speed, K stays the same. So the total stays the same. Moving does not add energy by itself, and the ball's kinetic energy means its mechanical energy is not zero."
+  "en": "Mechanical energy $= K + U$. On a level floor the height does not change, so U stays the same. At a steady speed, K stays the same. So the total stays the same. Moving does not add energy by itself, and the ball's kinetic energy means its mechanical energy is not zero."
  },
  "hints": [
   {
@@ -55,5 +61,32 @@
   "status": "human-approved",
   "flags": [],
   "reviewedAt": "2026-10-03T04:16:02.984Z"
- }
+ },
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "A moving ball keeps gaining energy for as long as it moves."
+   },
+   "feedback": {
+    "en": "Moving does not add energy by itself. Energy goes in only when something does work on the ball, and nothing pushes it here."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "A ball uses up some of its energy just by moving along."
+   },
+   "feedback": {
+    "en": "Energy is taken only when a force such as friction acts against the motion. Here nothing slows the ball."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "Its height stays the same and its speed stays the same, so K + U stays the same."
+   }
+  }
+ ],
+ "correctReasonId": "r3"
 }

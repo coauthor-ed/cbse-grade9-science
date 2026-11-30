@@ -1,0 +1,98 @@
+{
+  "id": "q-l10-d01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "friction-force",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "You push the box from the start of the lesson across the floor at a steady velocity. The friction from the floor on the box is 30 N. How large is your push?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "More than 30 N"
+      },
+      "isCorrect": false,
+      "misconception": "force-needed-to-keep-moving",
+      "feedback": {
+        "en": "A push of more than 30 N leaves a net force forward, and the box would speed up. Its velocity is steady."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Less than 30 N"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A push of less than 30 N leaves a net force backward, and the box would slow down. Its velocity is steady."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "30 N"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Your push is 30 N."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "To keep the box moving, the push must stay ahead of the friction."
+      },
+      "feedback": {
+        "en": "A push bigger than the friction gives a net force forward, and the box would speed up. To move at a steady velocity, the box needs no net force."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Friction is always the larger force on a sliding object, since it slows the object down."
+      },
+      "feedback": {
+        "en": "If the friction were larger than the push, a net force would act backward, and the box would slow down. Its velocity is steady, so neither force is larger."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The velocity does not change, so the net force is zero and the two forces cancel."
+      },
+      "feedback": {
+        "en": "Right. $30 - 30 = 0$ N: with zero net force, the velocity stays the same."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "The box moves at a steady velocity, so the net force on it is zero. Your push balances the friction: $30 - 30 = 0$ N, so the push is 30 N."
+  },
+  "hints": [
+    {
+      "en": "At a steady velocity, what is the net force on the box?"
+    }
+  ],
+  "tags": [
+    "friction",
+    "balanced-forces"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

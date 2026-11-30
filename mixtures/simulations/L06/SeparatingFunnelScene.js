@@ -166,6 +166,16 @@ export class SeparatingFunnelScene extends SimScene {
     else this._side(ctx, c);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. The funnel (PEAR 158,60,224,280,
+  // mouth at y 330) and the stopcock (body 246..294, 292..316; handle to 224..316, 258..350). +12 ->
+  // below; the two touch at the funnel's stem (the stopcock is fitted to it).
+  narrParts() {
+    if (this.stage === S_SAME && !this._setup) {
+      return { 'funnel': [146, 48, 248, 304], 'stopcock': [212, 246, 116, 116] };
+    }
+    return {};
+  }
+
   _iron(c) { return mix(c.stroke, c.label, 0.2); }
 
   _stand(ctx, c) {

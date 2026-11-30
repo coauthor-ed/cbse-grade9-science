@@ -10,7 +10,8 @@
   "options": [
     {
       "id": "a",
-      "text": "The balance you pull reads more."
+      "text": "The balance you pull reads more.",
+      "misconception": "puller-exerts-bigger-force"
     },
     {
       "id": "b",
@@ -29,11 +30,42 @@
     "role": "setup"
   },
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Your hand makes the pull, so the pull is strongest at the end you hold."
+      },
+      "feedback": {
+        "en": "Your hand pulls only on B. Balance A is pulled by B, at the joined hooks. Watch both pointers as the pull changes."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The two balances pull on each other through the same joined hooks."
+      },
+      "feedback": {
+        "en": "Right. Watch both pointers as the pull changes."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The wall holds A still, so A has to pull harder to stay in place."
+      },
+      "feedback": {
+        "en": "A stays still because the wall holds its ring. Watch whether the wall makes A read more."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

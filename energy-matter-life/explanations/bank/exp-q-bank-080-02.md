@@ -1,0 +1,1 @@
+**Step 2 - CO$_2$ added to the air.** The wood holds carbon that the trees took from the air. Combustion uses oxygen and releases this carbon as CO$_2$. The forest is also no longer a carbon sink, so less CO$_2$ is taken back in. Both changes push the same way: more CO$_2$ is added to the air.

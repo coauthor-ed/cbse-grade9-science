@@ -1,0 +1,99 @@
+{
+  "id": "q-l13-a01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "second-law-of-motion",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Ravi pushes a 10 kg box that is at rest on a level floor. He pushes with a steady 30 N, and friction on the sliding box is 10 N. How far does the box move in 3 s?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "13.5 m"
+      },
+      "isCorrect": false,
+      "misconception": "applied-force-is-net-force",
+      "feedback": {
+        "en": "This takes the 30 N push as the whole force: $a = 30 \\div 10 = 3\\,\\text{m/s}^2$ and $s = \\tfrac12 \\times 3 \\times 3^2 = 13.5$ m. But friction pushes back with 10 N, so the net force is $30 - 10 = 20$ N and $a = 20 \\div 10 = 2\\,\\text{m/s}^2$. Then $s = \\tfrac12 \\times 2 \\times 9 = 9$ m."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "18 m"
+      },
+      "isCorrect": false,
+      "misconception": "distance-uses-final-speed",
+      "feedback": {
+        "en": "The acceleration is right: $a = (30 - 10) \\div 10 = 2\\,\\text{m/s}^2$, so the speed at 3 s is $v = 0 + 2 \\times 3 = 6$ m/s. But $6 \\times 3 = 18$ m uses the end speed for the whole 3 s. The box starts from rest, so its average speed is $\\tfrac12 (0 + 6) = 3$ m/s, and $s = 3 \\times 3 = 9$ m."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "9 m"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The box moves 9 m in 3 s."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The push is the force on the box, so the acceleration is the push divided by the mass."
+      },
+      "feedback": {
+        "en": "Friction also acts on the box, backward. Only the net force, $30 - 10 = 20$ N, speeds it up."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Only the net force speeds the box up, and from rest its average speed is half its speed at the end."
+      },
+      "feedback": {
+        "en": "Right. $a = 20 \\div 10 = 2\\,\\text{m/s}^2$, the end speed is 6 m/s, the average is 3 m/s, and $3 \\times 3 = 9$ m."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The distance is the speed at the end multiplied by the time."
+      },
+      "feedback": {
+        "en": "That would be true only if the box moved at 6 m/s the whole time. It starts at 0 m/s and speeds up evenly, so its average speed is 3 m/s."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Net force $= 30 - 10 = 20$ N, so $a = \\dfrac{20}{10} = 2\\,\\text{m/s}^2$. From rest, $s = ut + \\tfrac12 at^2 = 0 + \\tfrac12 \\times 2 \\times 9 = 9$ m. Leaving out friction gives 13.5 m; using the end speed for the whole time gives 18 m."
+  },
+  "hints": [
+    {
+      "en": "Find the net force first, then the acceleration, then use the distance equation from rest."
+    }
+  ],
+  "tags": [
+    "second-law-of-motion",
+    "exam-problem"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

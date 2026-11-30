@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-003",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "sound-production-and-vibration",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "When a loudly ringing brass school bell is grasped firmly with both hands, the ringing sound stops immediately."
+  },
+  "reason": {
+    "en": "Grasping the bell stops the to-and-fro vibration of its metal body, and sound cannot be produced without vibration."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true, but Reason directly explains Assertion because sound requires ongoing vibration of the source; stopping the vibration instantly silences the bell."
+    },
+    "c": {
+      "en": "The Reason is true: physical vibration is an absolute requirement for sound production."
+    },
+    "d": {
+      "en": "The Assertion is true: firmly holding a ringing bell immediately quenches the sound."
+    }
+  },
+  "explanation": {
+    "en": "A ringing bell produces sound because its metal walls are in rapid to-and-fro motion. Firmly grasping the bell with both hands stops this physical motion. Because sound is produced only while a source vibrates, halting the vibration immediately terminates the sound. Therefore, both Assertion and Reason are true, and Reason correctly explains Assertion."
+  },
+  "hints": [
+    {
+      "en": "Ask yourself what happens to the physical motion of the bell's metal walls when you hold them tightly."
+    },
+    {
+      "en": "Consider whether sound can continue if the source is held completely motionless."
+    }
+  ],
+  "tags": [
+    "vibration",
+    "damping",
+    "sound-production",
+    "assertion-reason"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "q-entry-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "What is common salt (sodium chloride) made of?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Separate molecules, each one made of one sodium atom joined to one chlorine atom."
+      },
+      "isCorrect": false,
+      "misconception": "salt-is-molecules",
+      "feedback": {
+        "en": "Salt does not contain separate molecules. In a salt crystal each sodium ion has six chloride ions at the same distance around it, so none of them can be called its partner. The formula NaCl only gives the 1:1 ratio of the ions."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A solid crystal of positive and negative ions held in a repeating pattern."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Sodium metal and chlorine mixed together in equal amounts."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Salt is a compound, not a mixture. A mixture can have any amount of each part, but salt always has sodium and chlorine in the ratio 1:1, and its properties are not those of sodium or chlorine."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neutral sodium atoms and neutral chlorine atoms packed together in a block."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The particles in salt are not neutral atoms. A sodium atom has passed one electron to a chlorine atom, so the crystal holds Na⁺ ions and Cl⁻ ions, and their opposite charges attract each other."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Salt is a crystal of Na⁺ and Cl⁻ ions in a repeating pattern. Each Na⁺ has six Cl⁻ at the same distance and each Cl⁻ has six Na⁺, so no ion has one partner and there are no separate molecules. NaCl is only the simplest ratio of the ions, 1:1. Salt is not a mixture of sodium and chlorine, because those elements are very different from salt. It is not a block of neutral atoms either, because an electron moved from each sodium atom to a chlorine atom."
+  },
+  "hints": [
+    {
+      "en": "Salt is a hard solid with a very high melting point. Ask what kind of particles could hold each other so strongly."
+    }
+  ],
+  "tags": [
+    "ionic-compounds",
+    "crystals",
+    "entry"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

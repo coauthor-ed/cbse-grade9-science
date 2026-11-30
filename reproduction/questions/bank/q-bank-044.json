@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-044",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "animal-reproductive-strategies",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "In external fertilisation, the gametes are released into water, and they join there."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "Animals with internal fertilisation usually lay thousands of eggs at a time."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "The caterpillar of a butterfly is a feeding stage. It stores up food before its body changes into an adult."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "In mammals, the fertilised egg is laid outside in a shell with a large store of yolk."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "Statement 1 is true: in external fertilisation, eggs and sperm meet outside the body, in water. Statement 2 is false: with internal fertilisation the young are better protected, so these animals lay few eggs, such as 2 to 20 in lizards and 1 to 15 in birds. Statement 3 is true: the caterpillar is the larva, a feeding stage, and it eats and grows before it changes into an adult. Statement 4 is false: in mammals, the zygote grows inside the female's body."
+  },
+  "hints": [
+    {
+      "en": "Think about how many eggs animals with internal fertilisation lay, and where a young mammal grows."
+    }
+  ],
+  "tags": [
+    "reproductive-strategies",
+    "fertilisation-mode",
+    "larval-stage"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: statements and explanation in plain words (no voraciously, pupation, mammalian)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

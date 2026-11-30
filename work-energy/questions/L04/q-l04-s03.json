@@ -4,13 +4,13 @@
  "difficulty": "hard",
  "bloomLevel": "evaluate",
  "stem": {
-  "en": "A student of mass 50 kg goes to the top of a building 72.5 m tall, once by lift and once by the stairs. Take g = 10 m/s^2. Which statement about the gain in potential energy is correct?"
+  "en": "A student of mass 60 kg goes up to the roof of a hostel 20 m tall, once by lift and once by the stairs. Take $g = 10\\ \\mathrm{m/s^2}$. Which statement about the gain in potential energy is correct?"
  },
  "options": [
   {
    "id": "a",
    "text": {
-    "en": "It is 36 250 J both times, because U = mgh depends only on the height reached."
+    "en": "It is 12 000 J both times, because $U = mgh$ depends only on the height reached."
    },
    "isCorrect": true
   },
@@ -19,33 +19,43 @@
    "text": {
     "en": "It is larger by the stairs, because the path up the stairs is much longer."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "misconception": "pe-depends-on-path",
+   "feedback": {
+    "en": "This answer lets the path decide the gain. Write $U = mgh$. Is there anything in it for the length of the path?"
+   }
   },
   {
    "id": "c",
    "text": {
     "en": "It is larger by lift, because the lift motor does all the work."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "In the lift a motor does the work; on the stairs the student's muscles do. Does $U = mgh$ ask who does the work?"
+   }
   },
   {
    "id": "d",
    "text": {
-    "en": "It is 36 250 J by lift, and zero by the stairs, because the student only walks up."
+    "en": "It is 12 000 J by lift, and zero by the stairs, because the student only walks up."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "Walking up the stairs still raises the student. Does the student end at the same height both times?"
+   }
   }
  ],
  "correctOptionId": "a",
  "explanation": {
-  "en": "U = mgh = 50 x 10 x 72.5 = 36 250 J both times. The formula has no term for the path, only for the height reached. On the stairs the student's muscles do more work than this, but the extra goes into heat in the body, not into potential energy."
+  "en": "$U = mgh$ $= 60 \\times 10 \\times 20$ $= 12\\,000$ J both times. The formula has no term for the path, only for the height reached. On the stairs the student's muscles do more work than this, but the extra goes into heat in the body, not into potential energy."
  },
  "hints": [
   {
-   "en": "Write U = mgh. Does anything in it depend on the path?"
+   "en": "Write $U = mgh$. Does anything in it depend on the path?"
   },
   {
-   "en": "50 x 10 x 72.5 = ?"
+   "en": "$60 \\times 10 \\times 20 = ?$"
   }
  ],
  "explanationSlide": {
@@ -66,5 +76,32 @@
   "status": "human-approved",
   "flags": [],
   "reviewedAt": "2026-10-03T04:16:02.979Z"
- }
+ },
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "The stairs are a longer path, so more energy is stored on the way up."
+   },
+   "feedback": {
+    "en": "The path is longer, but $U = mgh$ has no term for the path. Both ways end 20 m up, so the gain is the same."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "Only a machine such as a lift can give potential energy."
+   },
+   "feedback": {
+    "en": "Whatever does the lifting, raising 60 kg by 20 m gives $mgh$. Muscles can do that work as well as a motor."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "$U = mgh$ has only the mass, $g$ and the height reached in it."
+   }
+  }
+ ],
+ "correctReasonId": "r3"
 }

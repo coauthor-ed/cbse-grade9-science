@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-022",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "monera-protista-fungi",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "In a drop of hay infusion, a cell pushes out part of its body and flows into it. Which protist is it like?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Paramecium" },
+      "isCorrect": false,
+      "feedback": { "en": "Paramecium moves by beating many tiny hairs called cilia." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Euglena" },
+      "isCorrect": false,
+      "feedback": { "en": "Euglena moves by beating a whip-like tail called a flagellum." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Amoeba" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. Amoeba pushes out parts of its body and flows into them." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "A bacterium" },
+      "isCorrect": false,
+      "feedback": { "en": "A bacterium is not a protist. It is a prokaryote in Monera." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Each common protist moves in its own way. Amoeba pushes out parts of its body and flows into them. Paramecium beats many cilia, and Euglena beats a flagellum."
+  },
+  "hints": [
+    { "en": "Which protist has no hairs and no tail to beat?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["protista", "movement"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

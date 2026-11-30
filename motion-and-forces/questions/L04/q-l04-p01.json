@@ -1,0 +1,432 @@
+{
+  "id": "q-l04-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "acceleration",
+  "board": "CBSE",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "The braking bus"
+  },
+  "stem": {
+    "en": "A bus is braking on a straight road, and it slows evenly. Its speedometer is read twice, and then the bus keeps braking the same way for a few seconds more.\n\n- First speedometer reading: {{p.u}} km/h\n- Time until the second reading: {{p.t}} s\n- Second speedometer reading: {{p.v}} km/h\n- Extra braking time after that: {{p.t3}} s"
+  },
+  "params": {
+    "u": 72,
+    "v": 36,
+    "t": 5,
+    "t3": 3,
+    "thousand": 1000,
+    "hour": 3600
+  },
+  "simulation": {
+    "src": "simulations/L04/BusBrakeProblemScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The speedometer shows km/h. It reads {{p.u}} km/h at the start and {{p.v}} km/h after {{p.t}} s."
+      },
+      "ask": {
+        "en": "How do you find the two speeds in m/s?"
+      },
+      "options": [
+        {
+          "id": "noconvert",
+          "method": "noconvert",
+          "kind": "trap",
+          "misconception": "speed-units-not-converted",
+          "label": {
+            "en": "Keep the two readings as they are and use them as m/s"
+          },
+          "work": [
+            {
+              "en": "The speedometer reads ${{p.u}}$ and ${{p.v}}$"
+            },
+            {
+              "en": "Use these numbers as they are, in m/s"
+            },
+            {
+              "en": "So $u = {{claim.u1}}\\,\\text{m/s}$ and $v = {{claim.v1}}\\,\\text{m/s}$"
+            }
+          ],
+          "result": {
+            "en": "It says the speeds are ${{claim.u1}}\\,\\text{m/s}$ and ${{claim.v1}}\\,\\text{m/s}$."
+          },
+          "contradiction": {
+            "en": "In the scene your speed bars stand far above the real ones. A speed of ${{claim.u1}}\\,\\text{m/s}$ is ${{claim.u1}} \\times \\dfrac{ {{p.hour}} }{ {{p.thousand}} } = {{claim.uShown}}\\,\\text{km/h}$, much faster than the ${{p.u}}\\,\\text{km/h}$ on the speedometer. A kilometre is ${{p.thousand}}\\,\\text{m}$ and an hour is ${{p.hour}}\\,\\text{s}$, so ${{p.u}}\\,\\text{km/h} = {{truth.u1}}\\,\\text{m/s}$ and ${{p.v}}\\,\\text{km/h} = {{truth.v1}}\\,\\text{m/s}$."
+          }
+        },
+        {
+          "id": "convert",
+          "method": "convert",
+          "kind": "right",
+          "label": {
+            "en": "Change each reading to m/s: $\\times \\dfrac{ {{p.thousand}} }{ {{p.hour}} }$"
+          },
+          "work": [
+            {
+              "en": "A kilometre is ${{p.thousand}}\\,\\text{m}$ and an hour is ${{p.hour}}\\,\\text{s}$"
+            },
+            {
+              "en": "At the start: $u = {{p.u}} \\times \\dfrac{ {{p.thousand}} }{ {{p.hour}} } = {{truth.u1}}\\,\\text{m/s}$"
+            },
+            {
+              "en": "After {{p.t}} s: $v = {{p.v}} \\times \\dfrac{ {{p.thousand}} }{ {{p.hour}} } = {{truth.v1}}\\,\\text{m/s}$"
+            }
+          ],
+          "result": {
+            "en": "The speeds are ${{truth.u1}}\\,\\text{m/s}$ at the start and ${{truth.v1}}\\,\\text{m/s}$ after {{p.t}} s. Now they can be used with times in seconds."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Part (a) gave both speeds in m/s. The second reading comes {{p.t}} s after the first."
+      },
+      "ask": {
+        "en": "How do you find the acceleration of the bus, in $\\text{m/s}^2$?"
+      },
+      "options": [
+        {
+          "id": "bigminus",
+          "method": "bigminus",
+          "kind": "trap",
+          "misconception": "acceleration-always-along-motion",
+          "label": {
+            "en": "$a = \\dfrac{\\text{bigger} - \\text{smaller}}{t}$"
+          },
+          "work": [
+            {
+              "en": "Larger speed ${{truth.u1}}\\,\\text{m/s}$, smaller speed ${{truth.v1}}\\,\\text{m/s}$"
+            },
+            {
+              "en": "Change: ${{truth.u1}} - {{truth.v1}} = {{claim.dv}}\\,\\text{m/s}$"
+            },
+            {
+              "en": "$a = \\dfrac{ {{claim.dv}} }{ {{p.t}} } = {{claim.a}}\\,\\text{m/s}^2$"
+            }
+          ],
+          "result": {
+            "en": "It says the acceleration is ${{claim.a}}\\,\\text{m/s}^2$."
+          },
+          "contradiction": {
+            "en": "A positive acceleration points the way the bus moves and makes it go faster: in the scene your bus speeds up and its bars grow each second. But the real bus slows from ${{truth.u1}}\\,\\text{m/s}$ to ${{truth.v1}}\\,\\text{m/s}$. Acceleration is the final velocity minus the initial velocity, divided by the time: $\\dfrac{ {{truth.v1}} - {{truth.u1}} }{ {{p.t}} } = {{truth.a}}\\,\\text{m/s}^2$."
+          }
+        },
+        {
+          "id": "distonly",
+          "method": "distonly",
+          "kind": "dead",
+          "label": {
+            "en": "$a = \\dfrac{\\text{distance}}{t^2}$"
+          },
+          "work": [
+            {
+              "en": "This needs the distance the bus covers while braking, and the problem does not give it"
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: the problem gives no distance. It gives two speeds and the time between them."
+          }
+        },
+        {
+          "id": "vminusu",
+          "method": "vminusu",
+          "kind": "right",
+          "label": {
+            "en": "$a = \\dfrac{v - u}{t}$"
+          },
+          "work": [
+            {
+              "en": "Initial velocity $u = {{truth.u1}}\\,\\text{m/s}$, final velocity $v = {{truth.v1}}\\,\\text{m/s}$, time $t = {{p.t}}\\,\\text{s}$"
+            },
+            {
+              "en": "Change in velocity: $v - u = {{truth.v1}} - {{truth.u1}} = {{truth.dv}}\\,\\text{m/s}$"
+            },
+            {
+              "en": "$a = \\dfrac{v - u}{t} = \\dfrac{ {{truth.dv}} }{ {{p.t}} } = {{truth.a}}\\,\\text{m/s}^2$"
+            }
+          ],
+          "result": {
+            "en": "The acceleration is ${{truth.a}}\\,\\text{m/s}^2$. The minus sign means it points backward, against the motion, so the bus slows down."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "After the second reading, the bus keeps braking the same way for {{p.t3}} s more."
+      },
+      "ask": {
+        "en": "How do you find the speed of the bus at the end of those {{p.t3}} s, in m/s?"
+      },
+      "options": [
+        {
+          "id": "uat",
+          "method": "uat",
+          "kind": "right",
+          "label": {
+            "en": "Add $a$ with its sign for each second"
+          },
+          "work": [
+            {
+              "en": "Start from the second reading: $u = {{truth.v1}}\\,\\text{m/s}$, and $a = {{truth.a}}\\,\\text{m/s}^2$ from part (b)"
+            },
+            {
+              "when": "!stopped",
+              "en": "Acceleration is the change in speed each second, so in {{p.t3}} s the speed changes by ${{p.t3}} \\times ({{truth.a}}) = {{truth.dv3}}\\,\\text{m/s}$"
+            },
+            {
+              "when": "stopped",
+              "en": "Acceleration is the change in speed each second. If the speed kept falling for all {{p.t3}} s, it would change by ${{p.t3}} \\times ({{truth.a}}) = {{truth.dv3}}\\,\\text{m/s}$"
+            },
+            {
+              "when": "!stopped",
+              "en": "$v = {{truth.v1}} + ({{truth.dv3}}) = {{truth.v3}}\\,\\text{m/s}$"
+            },
+            {
+              "when": "stopped",
+              "en": "${{truth.v1}} + ({{truth.dv3}}) = {{truth.vRaw}}\\,\\text{m/s}$, less than zero, and a speed cannot be less than zero"
+            },
+            {
+              "when": "stopped",
+              "en": "The bus stops after $\\dfrac{ {{truth.v1}} }{ {{truth.aSize}} } = {{truth.tStop}}\\,\\text{s}$, before the {{p.t3}} s are over. Then the brakes hold it still, so its speed is ${{truth.v3}}\\,\\text{m/s}$"
+            },
+            {
+              "when": "!stopped",
+              "en": "Check: the speed falls by ${{truth.aSize}}\\,\\text{m/s}$ in each of the {{p.t3}} s"
+            }
+          ],
+          "result": {
+            "en": "The minus sign of $a$ makes the speed fall by ${{truth.aSize}}\\,\\text{m/s}$ every second while the brakes act. The speed at the end is ${{truth.v3}}\\,\\text{m/s}$."
+          }
+        },
+        {
+          "id": "addsize",
+          "method": "addsize",
+          "kind": "trap",
+          "misconception": "acceleration-always-along-motion",
+          "label": {
+            "en": "Add the size of $a$ for each of the {{p.t3}} s"
+          },
+          "work": [
+            {
+              "en": "Speed at the second reading: ${{truth.v1}}\\,\\text{m/s}$"
+            },
+            {
+              "en": "The acceleration has size ${{truth.aSize}}\\,\\text{m/s}^2$, so add ${{truth.aSize}}\\,\\text{m/s}$ for each second"
+            },
+            {
+              "en": "${{truth.v1}} + {{truth.aSize}} \\times {{p.t3}} = {{claim.v3}}\\,\\text{m/s}$"
+            }
+          ],
+          "result": {
+            "en": "It says the speed at the end is ${{claim.v3}}\\,\\text{m/s}$."
+          },
+          "contradiction": {
+            "en": "In the scene your bus speeds up with the brakes still on: ${{claim.v3}}\\,\\text{m/s}$ is more than the ${{truth.v1}}\\,\\text{m/s}$ it had. The acceleration is ${{truth.a}}\\,\\text{m/s}^2$, pointing backward, so the speed falls by ${{truth.aSize}}\\,\\text{m/s}$ every second. Add $a$ for each second and keep its minus sign."
+          }
+        },
+        {
+          "id": "distlater",
+          "method": "distlater",
+          "kind": "dead",
+          "label": {
+            "en": "Distance in those {{p.t3}} s $\\div$ {{p.t3}} s"
+          },
+          "work": [
+            {
+              "en": "This needs the distance the bus covers in those {{p.t3}} s, and the problem does not give it"
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: that distance is not given. You know the speed at the second reading and the acceleration, so work from those."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": false,
+    "params": {
+      "u": 90,
+      "v": 54,
+      "t": 4,
+      "t3": 2
+    },
+    "stem": {
+      "en": "A new bus, braking from a higher speed.\n\n- First speedometer reading: {{p.u}} km/h\n- Time until the second reading: {{p.t}} s\n- Second speedometer reading: {{p.v}} km/h\n- Extra braking time after that: {{p.t3}} s"
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "u1",
+        "unit": "m/s",
+        "units": [
+          "m/s"
+        ],
+        "tol": 0.05,
+        "label": {
+          "en": "(a) speed of the bus at the start, in m/s"
+        },
+        "hints": [
+          {
+            "en": "The speedometer shows km/h. Change it to m/s before you use it with seconds."
+          },
+          {
+            "en": "A kilometre is ${{p.thousand}}\\,\\text{m}$ and an hour is ${{p.hour}}\\,\\text{s}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "A kilometre is ${{p.thousand}}\\,\\text{m}$ and an hour is ${{p.hour}}\\,\\text{s}$"
+          },
+          {
+            "en": "$u = {{p.u}} \\times \\dfrac{ {{p.thousand}} }{ {{p.hour}} } = {{truth.u1}}\\,\\text{m/s}$"
+          },
+          {
+            "en": "In the same way, $v = {{p.v}} \\times \\dfrac{ {{p.thousand}} }{ {{p.hour}} } = {{truth.v1}}\\,\\text{m/s}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "a",
+        "unit": "m/s^2",
+        "units": [
+          "m/s^2"
+        ],
+        "tol": 0.05,
+        "label": {
+          "en": "(b) acceleration of the bus, in $\\text{m/s}^2$"
+        },
+        "hints": [
+          {
+            "en": "Acceleration is the change in velocity divided by the time."
+          },
+          {
+            "en": "Take the final velocity minus the initial velocity. The bus slows down, so think about the sign."
+          }
+        ],
+        "work": [
+          {
+            "en": "$u = {{truth.u1}}\\,\\text{m/s}$, $v = {{truth.v1}}\\,\\text{m/s}$, $t = {{p.t}}\\,\\text{s}$"
+          },
+          {
+            "en": "$v - u = {{truth.v1}} - {{truth.u1}} = {{truth.dv}}\\,\\text{m/s}$"
+          },
+          {
+            "en": "$a = \\dfrac{ {{truth.dv}} }{ {{p.t}} } = {{truth.a}}\\,\\text{m/s}^2$, the minus sign: it points against the motion"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "v3",
+        "unit": "m/s",
+        "units": [
+          "m/s"
+        ],
+        "tol": 0.05,
+        "label": {
+          "en": "(c) speed of the bus at the end of the extra {{p.t3}} s, in m/s"
+        },
+        "hints": [
+          {
+            "en": "Start from the speed at the second reading and use the acceleration from (b)."
+          },
+          {
+            "en": "Acceleration is the change in speed each second. Multiply $a$ by {{p.t3}} s, keep its sign, and add that change to the speed at the second reading."
+          }
+        ],
+        "work": [
+          {
+            "en": "Start from the second reading: $u = {{truth.v1}}\\,\\text{m/s}$, $a = {{truth.a}}\\,\\text{m/s}^2$"
+          },
+          {
+            "en": "Change in speed in {{p.t3}} s: ${{p.t3}} \\times ({{truth.a}}) = {{truth.dv3}}\\,\\text{m/s}$"
+          },
+          {
+            "en": "$v = {{truth.v1}} + ({{truth.dv3}}) = {{truth.v3}}\\,\\text{m/s}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m/s",
+      "m/s^2"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "u",
+        "param": "u",
+        "values": [
+          54,
+          72,
+          90
+        ],
+        "unit": "km/h",
+        "label": {
+          "en": "Speed at the start"
+        }
+      },
+      {
+        "id": "t3",
+        "param": "t3",
+        "values": [
+          1,
+          3,
+          5,
+          8
+        ],
+        "unit": "s",
+        "label": {
+          "en": "Braking time after the second reading"
+        }
+      }
+    ],
+    "rowsPass1": [
+      "u1",
+      "v1"
+    ],
+    "rows": [
+      "a",
+      "v3"
+    ]
+  },
+  "method": {
+    "en": "Change km/h to m/s before you work with seconds: multiply by $\\dfrac{ {{p.thousand}} }{ {{p.hour}} }$. Acceleration is $\\dfrac{v - u}{t}$, final velocity minus initial velocity, so a bus that slows down has a negative acceleration, pointing against its motion. Acceleration is also the change in speed each second, so add $a$ times the time, with its minus sign, to get the later speed, until the bus stops."
+  },
+  "explanation": {
+    "en": "(a) Multiply each reading by $\\dfrac{ {{p.thousand}} }{ {{p.hour}} }$ to get m/s. (b) Take the final velocity minus the initial velocity and divide by the time; the answer is negative because the bus slows down. (c) From the second reading, add $a$ times the time, keeping its minus sign, because acceleration is the change in speed each second."
+  },
+  "tags": [
+    "acceleration",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

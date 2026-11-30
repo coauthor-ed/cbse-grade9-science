@@ -7,7 +7,7 @@ Every method so far has fitted on a bench. Now think of the dirty water that lea
 
 Sewage must be treated before it is released into the environment. A sewage plant uses three methods that you know, one after another: **sedimentation**, **coagulation** and **filtration**.
 
-Run the first stage and watch the colour of the water.
+Run the first stage and watch the colour of the <!-- CUE:focus.tank-1 -->water.
 
 <!-- STEP -->
 ## What each stage does
@@ -37,7 +37,7 @@ Every bucket used in this way is a bucket of fresh water that nobody had to take
 
 Separation also happens in your body, because your kidneys remove waste from your blood.
 
-It starts at home too. **Dry waste**, such as plastic, paper, glass and metal, can be recycled. **Wet waste**, such as food scraps and vegetable peels, can be composted. Sort the items here.
+It starts at home too. <!-- CUE:focus.dry-bin -->**Dry waste**, such as plastic, paper, glass and metal, can be recycled. <!-- CUE:focus.wet-bin -->**Wet waste**, such as food scraps and vegetable peels, can be composted. Sort the <!-- CUE:focus.item -->items here.
 
 Researchers are finding ways to recover lithium from old phone and laptop batteries. We also have to remove plastic waste from oceans and rivers.
 

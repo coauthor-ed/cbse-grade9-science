@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-091",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "laws-explained",
+  "bloomLevel": "remember",
+  "stem": { "en": "Is each statement about water and hydrogen peroxide true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "Both are made of hydrogen and oxygen only." }, "isTrue": true },
+    { "id": "2", "text": { "en": "Both have hydrogen and oxygen in the same ratio by mass." }, "isTrue": false },
+    { "id": "3", "text": { "en": "A hydrogen peroxide molecule has one more oxygen atom than a water molecule." }, "isTrue": true },
+    { "id": "4", "text": { "en": "In hydrogen peroxide, hydrogen and oxygen are 1:16 by mass." }, "isTrue": true },
+    { "id": "5", "text": { "en": "Hydrogen peroxide is water with extra oxygen mixed into it." }, "isTrue": false }
+  ],
+  "explanation": { "en": "Water is $\\text{H}_2\\text{O}$ and hydrogen peroxide is $\\text{H}_2\\text{O}_2$. Both have only hydrogen and oxygen. Water is 1:8 by mass, but hydrogen peroxide is 2:32, which is 1:16. The extra oxygen atom is part of each molecule. So hydrogen peroxide is a different compound, not a mixture of water and oxygen." },
+  "hints": [
+    { "en": "Write the atoms in one molecule of each. Then work out the masses: hydrogen 1, oxygen 16." }
+  ],
+  "tags": ["constant-proportions", "hydrogen-peroxide", "compound"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

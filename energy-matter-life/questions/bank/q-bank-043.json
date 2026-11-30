@@ -1,0 +1,96 @@
+{
+  "id": "q-bank-043",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "topicId": "winds-local-planetary",
+  "chapterId": "iesc1-ch13",
+  "estimatedTimeSec": 60,
+  "template": {
+    "en": "Because the Earth rotates on its axis, winds in the Northern Hemisphere are deflected to the {a}, and winds in the Southern Hemisphere are deflected to the {b}."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "right"
+      ],
+      "options": [
+        {
+          "value": "left",
+          "label": {
+            "en": "left"
+          }
+        },
+        {
+          "value": "right",
+          "label": {
+            "en": "right"
+          }
+        },
+        {
+          "value": "east",
+          "label": {
+            "en": "east"
+          }
+        },
+        {
+          "value": "west",
+          "label": {
+            "en": "west"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "left"
+      ],
+      "options": [
+        {
+          "value": "east",
+          "label": {
+            "en": "east"
+          }
+        },
+        {
+          "value": "right",
+          "label": {
+            "en": "right"
+          }
+        },
+        {
+          "value": "west",
+          "label": {
+            "en": "west"
+          }
+        },
+        {
+          "value": "left",
+          "label": {
+            "en": "left"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The rotation of the Earth deflects winds from their straight paths. The deflection is to the right in the Northern Hemisphere and to the left in the Southern Hemisphere."
+  },
+  "hints": [
+    {
+      "en": "The two hemispheres deflect winds in opposite ways."
+    }
+  ],
+  "tags": [
+    "deflection",
+    "earth-rotation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

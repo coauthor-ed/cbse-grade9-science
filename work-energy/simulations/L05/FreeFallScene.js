@@ -37,7 +37,7 @@ export class FreeFallScene extends SimScene {
   static BEAT_STEP_MAP = MAP2;
   static BEAT_MAPS = { 1: MAP1, 2: MAP2, 0: MAP1, [Number.MAX_SAFE_INTEGER]: MAP1 };   // predict setup shows stage 0 (ball at A), not the answer
   static NOTE_STAGE = -1;
-  static ARIA_LABEL = 'A student on a roof holds a ball at point A, a height h above the ground. Energy bars show U full and K zero, with a dashed line for the total mgh. When the ball has fallen to B, halfway down, the U and K bars are equal halves. At C, the ground, K is full and U is zero; the total line never moves.';
+  static ARIA_LABEL = 'A student on a roof holds a ball at point A, a height h above the ground. Energy bars show U full and K zero, with a dashed line for the total mgh. Points B, halfway down, and C, the ground, are marked.';
   static CONTROLS = [{ type: 'button', id: 'again', label: 'Drop again' }];
 
   enter() {

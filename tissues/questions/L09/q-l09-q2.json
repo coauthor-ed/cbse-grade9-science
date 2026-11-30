@@ -1,6 +1,6 @@
 {
   "id": "q-l09-q2",
-  "type": "semantic-descriptive@1",
+  "type": "semantic-descriptive@2",
   "subject": "science",
   "grade": 9,
   "chapterId": "iesc1-ch3",
@@ -26,7 +26,7 @@
         "en": "Inside the plant body, cells of a permanent tissue such as phloem have stopped dividing."
       },
       "level2Template": {
-        "en": "Arjun is right that inside the carrot, phloem cells ___."
+        "en": "Arjun is right: in the root they ___."
       },
       "accepted": [
         "do not divide",
@@ -34,7 +34,19 @@
         "stop dividing",
         "cannot divide",
         "do not divide in the plant body",
-        "no longer divide"
+        "no longer divide",
+        "are permanent and do not divide",
+        "no longer make new cells",
+        "stopped dividing",
+        "don't divide",
+        "can't divide",
+        "do not divide any more",
+        "do not multiply",
+        "its cells do not multiply",
+        "is a permanent tissue and its cells do not multiply",
+        "no longer multiply",
+        "have stopped multiplying",
+        "stopped multiplying"
       ]
     },
     {
@@ -49,16 +61,33 @@
         "en": "In the nutrient medium, the phloem cells regained the ability to divide and formed a mass of cells."
       },
       "level2Template": {
-        "en": "He is wrong because, in a nutrient medium, the phloem cells ___."
+        "en": "Out of the plant, given food and hormones, they ___."
       },
       "accepted": [
-        "divided again",
         "regained the ability to divide",
-        "dedifferentiated",
-        "started dividing",
-        "divided and formed a mass of cells",
+        "started dividing again",
+        "began dividing again",
+        "started to divide again",
+        "began to divide again",
+        "started dividing once more",
         "can divide again",
-        "grew into a whole plant"
+        "could divide again",
+        "regain the ability to divide",
+        "regained their ability to divide",
+        "divided again to form a mass",
+        "divided and formed a mass of cells",
+        "formed a mass of new cells",
+        "made a mass of cells",
+        "made a lump of cells",
+        "dedifferentiated and divided",
+        "dedifferentiated and began dividing",
+        "began to divide",
+        "started to divide",
+        "began multiplying",
+        "started multiplying",
+        "began multiplying into a lump",
+        "multiplied into a lump of cells",
+        "started multiplying again"
       ]
     }
   ],
@@ -83,15 +112,47 @@
     }
   ],
   "thresholds": {
-    "high": 0.6,
-    "low": 0.4,
+    "high": 0.75,
+    "low": 0.45,
     "blank": 0.78
   },
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "aiConversionHash": "1950f558",
     "reviewedAt": "2026-08-31T00:00:00.000Z",
     "importBatchId": "sprint-duolingo-kurzgesagt"
   },
-  "answerMode": "text"
+  "answerMode": "text",
+  "formatChecks": [
+    {
+      "id": "no-never-divides-in-flask",
+      "pattern": "\\b(?:never|cannot|can't|could not|couldn't|did not|didn't|does not|do not)\\s+(?:\\w+\\s+){0,2}divid\\w*(?:\\s+\\w+){0,2},?\\s+(?:not\\s+)?even\\s+in\\b(?![^.]*\\bbut\\b)|\\b(?:in|inside)\\s+(?:steward's\\s+|the\\s+|a\\s+)?(?:flask|nutrient medium|medium)\\b(?:(?!\\bbut\\b)[^.]){0,40}?\\b(?:could not|couldn't|did not|didn't|cannot|can't|never|do not|does not)\\s+(?:\\w+\\s+)?divid|\\b(?:experiment|steward\\w*)\\b[^.]{0,60}\\b(?:cannot|can't|never|could not|couldn't)\\s+(?:\\w+\\s+)?divid|\\b(?:did not|didn't|could not|couldn't|never|cannot|can't|does not|doesn't|do not|don't)\\s+regain",
+      "flags": "i",
+      "mustNot": true,
+      "point": "in-flask",
+      "label": {
+        "en": "Does not say the phloem cells cannot divide even in the flask"
+      }
+    },
+    {
+      "id": "no-keeps-dividing-in-plant",
+      "pattern": "(?<!\\bnot\\s)(?<!n't\\s)(?<!\\bnever\\s)\\b(?:keep|keeps|kept|continue|continues|continued|go on|goes on)\\s+(?:on\\s+)?divid",
+      "flags": "i",
+      "mustNot": true,
+      "point": "in-plant",
+      "label": {
+        "en": "Does not say phloem cells keep dividing inside the plant"
+      }
+    },
+    {
+      "id": "no-arjun-all-right",
+      "pattern": "^(?![\\s\\S]*\\b(?:wrong|but|however|yet|partly|partially|incorrect|mistaken|not completely|not fully|though|although|too strong|not true|not quite)\\b)(?![\\s\\S]*\\b(?:flask|medium)\\b(?:(?!\\b(?:not|never|cannot|no)\\b|n't)[^.]){0,60}?\\b(?:regain\\w*|began|begin|begins|started|start|starts|divided|multiplied|multiplying)\\b)[\\s\\S]*\\barjun is (?:completely |fully |totally |absolutely )?(?:right|correct)\\b",
+      "flags": "i",
+      "mustNot": true,
+      "point": "in-plant",
+      "label": {
+        "en": "Does not say Arjun is right about everything"
+      }
+    }
+  ]
 }

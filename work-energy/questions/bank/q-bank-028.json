@@ -1,0 +1,42 @@
+{
+  "id": "q-bank-028",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "potential-energy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Rohan pulls two magnets apart, north pole away from south pole. He lets go. They rush together and gain kinetic energy. Where did this energy come from?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Gravitational potential energy" },
+      "feedback": { "en": "The magnets did not fall. They moved sideways, towards each other, on the table." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Heat from Rohan's hands" },
+      "feedback": { "en": "Warm hands do not make magnets move. The energy was stored when he pulled them apart." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Energy stored by their positions" },
+      "feedback": { "en": "Right. Pulling unlike poles apart takes work. That work is stored as potential energy of the pair." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Kinetic energy they already had" },
+      "feedback": { "en": "They were held still before he let go, so they had no kinetic energy then." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Unlike poles attract. Pulling them apart needs a force, so Rohan does work on the pair. This work is stored as potential energy due to the magnets' positions. When he lets go, it changes into kinetic energy."
+  },
+  "hints": [
+    { "en": "Did Rohan have to do work to pull the magnets apart? Where did that work go?" }
+  ],
+  "tags": ["potential-energy", "magnets", "arrangement"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

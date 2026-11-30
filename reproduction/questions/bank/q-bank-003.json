@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-003",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "vegetative-propagation",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Meena plants ten pieces of ginger, all from one ginger plant in her mother's garden in Kochi. How will the new plants compare with that plant?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Each will be a mix of two parent plants."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A mix of two parents comes from sexual reproduction. Here only one plant gave all the pieces."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Each will differ a little, like plants from seed."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Plants from seed can differ. Pieces of one plant carry what that one plant carries."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "They will be weaker, as no seed was used."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Growing without a seed does not make a plant weak. Each piece grows its own shoots and roots."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "They will be genetically identical to it."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Only one parent is involved, so the new plants are genetically identical to it."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Ginger has a fleshy underground stem that sprouts new plants without seeds. This is vegetative propagation. It involves only one parent, so it gives genetically identical plants."
+  },
+  "hints": [
+    {
+      "en": "Think about how many parents are involved when a plant is copied from one piece."
+    },
+    {
+      "en": "Compare what the new plants get from the parent with what seeds would give."
+    }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: thin percent-of-N numeric replaced by an mcq on the chapter idea (one parent, identical plants); key d"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

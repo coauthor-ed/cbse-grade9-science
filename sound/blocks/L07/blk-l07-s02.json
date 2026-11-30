@@ -5,7 +5,8 @@
   "options": [
     {
       "id": "a",
-      "text": "3000 m"
+      "text": "3000 m",
+      "misconception": "echo-time-is-one-way"
     },
     {
       "id": "b",
@@ -21,6 +22,33 @@
     }
   ],
   "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Sound covers 1500 m in each second, and the echo took 2.0 s, so the sound went $1500 \\times 2.0 = 3000$ m down to the object."
+      },
+      "feedback": {
+        "en": "The echo has to come back up to the ship as well. How much of the 2.0 s was spent on the way down?"
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The 2.0 s covers two trips: the sound going down to the object and the echo coming back up. Only the way down gives the depth."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Ultrasound vibrates very fast, so the depth depends on its frequency as well as on the time."
+      },
+      "feedback": {
+        "en": "The working for a distance is speed $\\times$ time, and the speed in seawater is given. Does the frequency appear anywhere in that working?"
+      }
+    }
+  ],
+  "correctReasonId": "r2",
   "deferVerdict": true,
   "simulation": {
     "src": "simulations/L07/SonarScene.js",

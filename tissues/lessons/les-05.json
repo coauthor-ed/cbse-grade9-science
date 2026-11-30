@@ -32,10 +32,19 @@
       "blockRef": "questions/L05/q-l05-q3.json"
     },
     {
-      "blockRef": "blocks/L05/blk-l05-s2.json"
+      "blockRef": "questions/L05/q-l05-q1.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "tis-dividing-cells-specialise": "detours/L05-d-divide-or-specialise.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
-      "blockRef": "questions/L05/q-l05-q1.json"
+      "blockRef": "blocks/L05/blk-l05-s2.json"
     },
     {
       "blockRef": "blocks/L05/blk-l05-s7.json"
@@ -50,7 +59,16 @@
       "blockRef": "blocks/L05/blk-l05-s3.json"
     },
     {
-      "blockRef": "questions/L05/q-l05-q5.json"
+      "blockRef": "questions/L05/q-l05-q5.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "tis-permanent-cells-keep-dividing": "detours/L05-d-permanent-rest.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "questions/L05/q-l05-q6.json"

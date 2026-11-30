@@ -31,7 +31,16 @@
       "blockRef": "blocks/L07/blk-l07-n01.json"
     },
     {
-      "blockRef": "questions/L07/q-l07-n01.json"
+      "blockRef": "questions/L07/q-l07-n01.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "tis-lining-gives-strength": "detours/L07-d-thin-lining.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "questions/L07/q-l07-n02.json"
@@ -67,7 +76,16 @@
       "blockRef": "blocks/L07/blk-l07-s12.json"
     },
     {
-      "blockRef": "questions/L07/blk-l07-s11.json"
+      "blockRef": "questions/L07/blk-l07-s11.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "tis-involuntary-muscle-all-same": "detours/L07-d-muscle-kinds.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "questions/L07/q-l07-q5.json"

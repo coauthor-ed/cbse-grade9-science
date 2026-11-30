@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-057",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "ultrasound-infrasound-and-sonar",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "In a workshop in Jaipur, small, dirty machine parts are put in a bath of cleaning liquid. Ultrasound is sent through the liquid. The parts come out clean, even in places a brush cannot reach. How does the ultrasound clean them?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Echoes from the parts carry the dirt back to the machine."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "An echo is reflected sound. It carries energy, not dirt. The cleaning happens where the liquid touches the parts."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The ultrasound pushes the liquid along in one steady stream that washes the parts."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sound does not make the liquid flow one way. The particles of the liquid vibrate about their places."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The liquid vibrates very fast, and this shakes the dirt and grease off the parts."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Ultrasound makes the liquid vibrate very fast, everywhere it reaches, so dirt is shaken off even in tiny gaps."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Nobody can hear the ultrasound, so the parts can stay in the bath all night."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "It is true that we cannot hear ultrasound, but that does not explain how the dirt comes off."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Ultrasound is a sound wave above $20$ kHz. As it passes through the cleaning liquid, the liquid vibrates very fast. The liquid reaches every gap in the parts, so its vibration shakes the dirt and grease off everywhere. This is why ultrasound is used to clean delicate machine parts."
+  },
+  "hints": [
+    {
+      "en": "A sound wave makes the particles of its medium vibrate. What is the medium here?"
+    }
+  ],
+  "tags": [
+    "ultrasound-uses",
+    "cleaning"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: absurd distractors (static, magnetism, boiling, chemical reaction) and off-source words (watchmakers, crevices, dislodge, contaminants) replaced; key moved to c"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

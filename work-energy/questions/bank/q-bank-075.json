@@ -1,0 +1,33 @@
+{
+  "id": "q-bank-075",
+  "type": "assertion-reason@1",
+  "difficulty": "olympiad",
+  "topicId": "kinetic-energy",
+  "bloomLevel": "evaluate",
+  "assertion": {
+    "en": "Ignore friction and air. To speed up a scooter from $36\\ \\mathrm{km/h}$ to $72\\ \\mathrm{km/h}$, its engine must do twice the work it did to bring it from rest to $36\\ \\mathrm{km/h}$."
+  },
+  "reason": {
+    "en": "Kinetic energy grows as the square of the speed, and $72\\ \\mathrm{km/h}$ is twice $36\\ \\mathrm{km/h}$."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": { "en": "The Assertion is false. At $72\\ \\mathrm{km/h}$ the kinetic energy is $4$ times that at $36\\ \\mathrm{km/h}$. The second stage adds $4 - 1 = 3$ units, so it needs three times the work, not twice." },
+    "b": { "en": "The Assertion is false, so this cannot be the answer. From rest to $36\\ \\mathrm{km/h}$ gives $1$ unit of kinetic energy; reaching $72\\ \\mathrm{km/h}$ needs $4$ units in all, so the second stage needs $3$ units." },
+    "c": { "en": "The Reason is true: $K = \\frac{1}{2}mv^2$, so doubling the speed gives four times the kinetic energy. It is the Assertion that is false." }
+  },
+  "explanation": {
+    "en": "The engine's work equals the gain in kinetic energy. Call the kinetic energy at $36\\ \\mathrm{km/h}$ one unit. At $72\\ \\mathrm{km/h}$, twice the speed, it is $2^2 = 4$ units. From rest to $36\\ \\mathrm{km/h}$ the engine adds $1$ unit. From $36$ to $72\\ \\mathrm{km/h}$ it adds $4 - 1 = 3$ units: three times the work, not twice. The Assertion is false. The Reason is true."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-075.json" } ]
+  },
+  "hints": [
+    { "en": "The work done equals the change in kinetic energy, not the kinetic energy at the end." },
+    { "en": "Call the kinetic energy at $36\\ \\mathrm{km/h}$ one unit. How many units at $72\\ \\mathrm{km/h}$?" }
+  ],
+  "tags": ["kinetic-energy", "speed-squared", "work-energy-theorem"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

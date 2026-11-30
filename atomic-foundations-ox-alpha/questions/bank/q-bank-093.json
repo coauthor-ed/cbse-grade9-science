@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-093",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch9",
+  "topicId": "laws-explained",
+  "bloomLevel": "analyze",
+  "assertion": { "en": "A log of wood burnt in the open leaves ash that weighs much less than the log." },
+  "reason": { "en": "When wood burns, most of its atoms are destroyed." },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": { "en": "Atoms are never destroyed in a reaction. Look for where the missing mass went." },
+    "b": { "en": "Atoms are never destroyed in a reaction, so the reason is false." },
+    "d": { "en": "The ash really is much lighter than the log. The assertion is true." }
+  },
+  "explanation": { "en": "The ash is much lighter, so the assertion is true. But no atom is destroyed. When wood burns, its atoms join oxygen to form gases, such as carbon dioxide. In the open, these gases drift away and carry their mass with them. So the reason is false." },
+  "hints": [
+    { "en": "The fire is in the open. What could the atoms of the wood turn into and where could they go?" }
+  ],
+  "tags": ["conservation-of-mass", "open-systems", "burning"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

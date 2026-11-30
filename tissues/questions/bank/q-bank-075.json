@@ -1,0 +1,79 @@
+{
+  "id": "q-bank-075",
+  "type": "sequence-order@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "tissue-culture-uses",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Put the steps of tissue culture in order, from a small piece to a field."
+  },
+  "items": [
+    {
+      "id": "e",
+      "text": {
+        "en": "Hardened plants are planted out in the field"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The piece is placed on a nutrient medium"
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A change in hormones forms shoots and roots"
+      }
+    },
+    {
+      "id": "a",
+      "text": {
+        "en": "A small piece of living tissue is cut from a healthy plant"
+      }
+    },
+    {
+      "id": "f",
+      "text": {
+        "en": "Plantlets are kept in pots, in shade"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The cells form a mass of unspecialised cells"
+      }
+    }
+  ],
+  "correctOrder": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "f",
+    "e"
+  ],
+  "explanation": {
+    "en": "A small piece is cut from a healthy plant and placed on a nutrient medium. Its cells form a mass of unspecialised cells. A change in hormones makes the cells form shoots and roots. The plantlets are kept in pots, in shade, until they get used to life outside the glass. Then they are planted out in the field."
+  },
+  "hints": [
+    {
+      "en": "Plantlets are hardened in pots before they go to the field."
+    }
+  ],
+  "tags": [
+    "tissue culture"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer E 2026-11-19: order a b c d f e; source is lesson block blk-l10-s6 (chapter gives the carrot version at lines 738-760)"
+    ],
+    "reviewedAt": "2026-11-19T13:44:27.042Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "q-entry-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A bulb in a circuit glows when the two electrodes are put into salt water, but it stays dark with sugar water. What explains the difference?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Anything that dissolves in water makes the water carry current."
+      },
+      "isCorrect": false,
+      "misconception": "conducts-because-dissolves",
+      "feedback": {
+        "en": "Sugar dissolves in water just as well as salt does, and the bulb still stays dark. So dissolving cannot be what makes water carry current. What matters is what the dissolved substance puts into the water."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Electrons from the wire move through the salt water and carry the current. They cannot get through sugar water."
+      },
+      "isCorrect": false,
+      "misconception": "electrons-carry-current-in-salt-water",
+      "feedback": {
+        "en": "Electrons carry charge in the metal wires, but they do not travel through the water. In salt water the charge is carried by ions, which are charged particles that can move."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Salt is a metal, and only metals can carry an electric current."
+      },
+      "isCorrect": false,
+      "misconception": "only-metals-conduct",
+      "feedback": {
+        "en": "Salt is not a metal. A salt crystal crumbles when it is hit, while a metal bends. A substance does not have to be a metal to carry current. It needs charged particles that are free to move."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Salt breaks up in water into charged particles called ions, which can move. Sugar does not."
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A current is moving charge, so the liquid must hold charged particles that can move. Salt breaks up in water into Na⁺ and Cl⁻ ions, which move in opposite directions and carry the charge. Sugar dissolves too, but it puts only neutral molecules into the water, so nothing carries charge. The electrons stay in the wires and electrodes, and salt is not a metal."
+  },
+  "hints": [
+    {
+      "en": "A current is moving charge. Ask what could carry the charge through the water, and whether sugar puts anything charged into it."
+    }
+  ],
+  "tags": [
+    "conductivity",
+    "solutions",
+    "entry"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

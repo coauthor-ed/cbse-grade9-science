@@ -5,7 +5,7 @@
 
 At the end of the last lesson, compound B came out of its solution when the water cooled. Now you can do that with your own hand.
 
-This beaker holds 100 g of water at 60 °C with **287 g of compound B** dissolved in it. The solution is saturated, but it is still completely clear.
+This <!-- CUE:focus.beaker -->beaker holds 100 g of water at 60 °C with **287 g of compound B** dissolved in it. The solution is saturated, but it is still completely clear.
 
 Bring the temperature down to **40 °C** and watch the floor of the beaker.
 

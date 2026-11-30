@@ -1,0 +1,99 @@
+{
+  "id": "q-l08-s01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Which option best describes the role of biogeochemical cycles in an ecosystem?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "They give food directly to every living thing"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Food comes from plants and other living things. The cycles move the nutrients."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "They make new elements for living things to use"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No new elements are made. The same matter goes round and round."
+      },
+      "probe": {
+        "en": "Think of the carbon in a leaf that rots and is taken up by a new plant. Does a new element appear, or does the same carbon come back?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "They recycle nutrients between living and non-living parts"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Nutrients such as carbon and nitrogen keep moving, so they stay available to life."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "They take pollutants and toxins out of the body of every organism"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "These cycles move nutrients through the Earth. They do not clean toxins out of a body."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Biogeochemical cycles move essential nutrients, such as carbon, nitrogen and oxygen, between the living and non-living parts of the Earth. This keeps them available to support life."
+  },
+  "hints": [
+    {
+      "en": "Think about what happens to the same carbon and nitrogen over time."
+    }
+  ],
+  "tags": [
+    "biogeochemical-cycles",
+    "nutrients"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-02T00:39:49.435Z"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Carbon, nitrogen and oxygen move between the air, water, soil and living things, so the same matter is used again and again."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each cycle makes new matter, and living things then use it."
+      },
+      "feedback": {
+        "en": "No new matter is made. The same matter goes round and round."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The cycles give food straight to every living thing."
+      },
+      "feedback": {
+        "en": "Food comes from plants and other living things. The cycles keep nutrients available to them."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

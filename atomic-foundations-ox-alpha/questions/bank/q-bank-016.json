@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-016",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch8",
+  "topicId": "electron-discovery",
+  "bloomLevel": "apply",
+  "stem": { "en": "Cathode rays pass between two plates. The upper plate is negative and the lower plate is positive. Which way do the rays bend?" },
+  "options": [
+    { "id": "a", "text": { "en": "Up: the rays are positive" }, "feedback": { "en": "Positive rays would bend towards the negative upper plate. But cathode rays carry negative charge." } },
+    { "id": "b", "text": { "en": "Down: the rays are negative" } },
+    { "id": "c", "text": { "en": "Up: the rays are negative" }, "feedback": { "en": "Negative charge is pulled towards positive charge. Here the positive plate is the lower one." } },
+    { "id": "d", "text": { "en": "Straight on: they are light" }, "feedback": { "en": "Light passes between charged plates without bending. Cathode rays do bend, so they are not light." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "Cathode rays carry negative charge. Opposite charges attract. So the rays bend towards the positive plate, which is the lower one here. They bend down." },
+  "hints": [
+    { "en": "First decide the charge of cathode rays. Then find the plate with the opposite charge." }
+  ],
+  "tags": ["cathode-rays", "charge"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

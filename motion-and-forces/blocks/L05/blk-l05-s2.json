@@ -18,7 +18,8 @@
     },
     {
       "id": "c",
-      "text": "Both the same, because they start together."
+      "text": "Both the same, because they start together.",
+      "misconception": "same-start-same-velocity"
     }
   ],
   "correctOptionId": "b",
@@ -31,9 +32,40 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "They set off together from the same place, so they must move at the same velocity."
+      },
+      "feedback": {
+        "en": "Starting together says nothing about how fast each one goes. Read both lines at 4 s: A is at 40 m and B at 80 m. In the same 4 s, B's position changes by $80 - 0 = 80$ m and A's by only $40 - 0 = 40$ m."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "B's line is steeper, so B is going uphill and must be slower."
+      },
+      "feedback": {
+        "en": "The graph is not a picture of the road; both move along the same flat road. The line shows the position at each time. At 4 s, B is at 80 m and A at 40 m, so B has covered more in the same time."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "In the same time, B's position changes more than A's."
+      },
+      "feedback": {
+        "en": "Right. In 4 s, B goes from 0 m to 80 m and A from 0 m to 40 m. B covers more in the same time, so B has the higher velocity."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

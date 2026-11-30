@@ -193,6 +193,31 @@ export class CrystallizationRigScene extends SimScene {
     else this._lost(ctx, c, t);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn.
+  // S_FILTER: the funnel with its paper and the clean beaker under it (funnel 248,120,184,180,
+  // paper 264..416 x 132..214, beaker 250,288,180,154). S_DRY: the crystals - on the paper
+  // (gems x 279..401, y 153..212) until the learner picks Dry, then on the watch glass
+  // (watchGlass 340, w 340 -> x 170..510, y 385..419). S_LEFT: the crystals on their watch
+  // glass at x 42..382 with the "crystals" pill at y 288, and the beaker at 442,208,176,234
+  // with its "still a solution" pill at y 166. S_LOST: the two dishes (64/380,316,236,126)
+  // with their name pills at y 276.
+  narrParts() {
+    const s = this.stage;
+    if (s === S_FILTER) return { 'filter': [236, 108, 208, 346] };
+    if (s === S_DRY) {
+      return this._finish === 'dry'
+        ? { 'crystals': [158, 373, 364, 58] }
+        : { 'crystals': [252, 120, 176, 106] };
+    }
+    if (s === S_LEFT) {
+      return { 'crystals': [30, 260, 364, 171], 'solution': [415, 138, 230, 316] };
+    }
+    if (s === S_LOST) {
+      return { 'salt-water': [52, 249, 260, 205], 'acetone-water': [368, 249, 260, 205] };
+    }
+    return {};
+  }
+
   _beaker(ctx, c, x, y, w, h, level, fill, o = {}) {
     const g = glassBox('beaker', x, y, w, h, { wall: 5, r: 11 });
     if (o.shadow !== false) drawShadow(ctx, c, x + w / 2, y + h + 2, w * 0.52, 7);

@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-070",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "work-constant-force",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A worker moves a trolley along a straight floor. The trolley always moves forward. For the first $4\\ \\mathrm{m}$ she pushes forward with a steady $30\\ \\mathrm{N}$. Over the next $2\\ \\mathrm{m}$ her push falls steadily from $30\\ \\mathrm{N}$ to $0$. Over the last $2\\ \\mathrm{m}$ she pulls back on it with a steady $10\\ \\mathrm{N}$. Use the force-displacement graph. Find the total work done by her force, in joules."
+  },
+  "expectedValue": 130,
+  "tolerance": 0.5,
+  "unit": "J",
+  "explanation": {
+    "en": "Work is the area between the force line and the displacement axis. First $4\\ \\mathrm{m}$: a rectangle, $30 \\times 4 = 120\\ \\mathrm{J}$. Next $2\\ \\mathrm{m}$: a triangle, $\\frac{1}{2} \\times 2 \\times 30 = 30\\ \\mathrm{J}$. Last $2\\ \\mathrm{m}$: the force is backward while the trolley moves forward, so this area counts as negative, $-10 \\times 2 = -20\\ \\mathrm{J}$. Total: $120 + 30 - 20 = 130\\ \\mathrm{J}$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-070.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Draw force up and displacement across. Work is the area under the line."
+    },
+    {
+      "en": "The middle part is a triangle, not a rectangle."
+    },
+    {
+      "en": "In the last part the force acts opposite to the displacement. That area is negative work."
+    }
+  ],
+  "tags": [
+    "force-displacement-graph",
+    "area-under-graph",
+    "negative-work"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 170,
+      "feedback": {
+        "en": "This adds the backward pull as positive work. The force is opposite to the motion, so that work is negative."
+      }
+    },
+    {
+      "value": 150,
+      "feedback": {
+        "en": "This ignores the backward pull. That part does $-20\\ \\mathrm{J}$ of work."
+      }
+    },
+    {
+      "value": 160,
+      "feedback": {
+        "en": "This leaves out the half in the triangle area. The triangle gives $\\frac{1}{2} \\times 2 \\times 30 = 30\\ \\mathrm{J}$."
+      }
+    }
+  ]
+}

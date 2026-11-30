@@ -19,14 +19,24 @@
       "text": {
         "en": "Salt is a metal, and metals conduct electricity while sugar does not."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "only-metals-conduct",
+      "probe": {
+        "en": "A metal bends when you hammer it, but a salt crystal crumbles. Does salt behave like a metal?"
+      },
+      "feedback": {
+        "en": "Salt is not a metal. A metal bends when you hammer it, but a salt crystal crumbles. The test shows only that the liquid carries charge, and it does not say what the salt is."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Sugar gets in the way in the water and blocks the current."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sugar is not blocking anything. Pure water did not light the bulb either, so there was no current for the sugar to block. Sugar water stays dark for the same reason as pure water."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -46,6 +56,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The bulb glows only when charge flows all the way round the circuit, and in this circuit that includes the liquid."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Pure water already carried charge, and the salt only made more of it."
+      },
+      "feedback": {
+        "en": "Pure water left the bulb dark, so it was not carrying charge. The glow appeared only when salt was in the water, so the salt water holds something that pure water does not."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The battery fills the salt water with charge, and the charge stays there."
+      },
+      "feedback": {
+        "en": "A bulb glows only while charge keeps flowing all the way round the circuit, through the liquid and back to the battery. Charge that stayed in the water would not make the bulb glow."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

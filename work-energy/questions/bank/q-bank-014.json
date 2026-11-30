@@ -1,0 +1,56 @@
+{
+  "id": "q-bank-014",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "work-energy-theorem-and-forms",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A toy cart of mass $0.5\\ \\mathrm{kg}$ is rolling along a smooth horizontal floor with an initial kinetic energy of $4\\ \\mathrm{J}$. A child applies a forward horizontal force of $5\\ \\mathrm{N}$ in the direction of motion while the cart moves through $1.2\\ \\mathrm{m}$. Using the work-energy theorem, calculate the final kinetic energy of the cart, in joules."
+  },
+  "expectedValue": 10,
+  "tolerance": 0.1,
+  "unit": "J",
+  "explanation": {
+    "en": "The forward force does positive work on the cart: $W = F \\times s = 5\\ \\mathrm{N} \\times 1.2\\ \\mathrm{m} = 6\\ \\mathrm{J}$. According to the work-energy theorem, the change in kinetic energy equals the net work done: $\\Delta K = W \\implies K_f - K_i = 6\\ \\mathrm{J}$. Given $K_i = 4\\ \\mathrm{J}$, the final kinetic energy is $K_f = 4\\ \\mathrm{J} + 6\\ \\mathrm{J} = 10\\ \\mathrm{J}$."
+  },
+  "hints": [
+    {
+      "en": "Calculate the work done by the forward force using $W = Fs$."
+    },
+    {
+      "en": "Add this work done to the initial kinetic energy according to the work-energy theorem."
+    }
+  ],
+  "tags": [
+    "work-energy-theorem",
+    "kinetic-energy",
+    "work-done"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 6,
+      "feedback": {
+        "en": "This is the work done by the push only. Add the starting kinetic energy of $4\\ \\mathrm{J}$."
+      }
+    },
+    {
+      "value": 7,
+      "feedback": {
+        "en": "This adds only half of the work to the starting energy. The full work of $6\\ \\mathrm{J}$ is added."
+      }
+    },
+    {
+      "value": -2,
+      "feedback": {
+        "en": "This subtracts the work from the starting energy. A forward push adds energy."
+      }
+    }
+  ]
+}

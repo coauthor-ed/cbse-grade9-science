@@ -13,6 +13,11 @@
 // and the bar cannot make a 44 px target. So the frame is wider than it is tall by more (680 x 440), the bar
 // stands down, and the controls are drawn in a row along the bottom. On the atom, pressing aims and letting go
 // fires, as it does on every width. The focused canvas keeps the keyboard.
+// WORLDS: thomson / rutherford, presets of the bench's model and foil (no new art). A world always lands on
+// the bench (b3, the only stage that draws the model) and fires a fresh volley there, so a predict-grid column,
+// the lever or a break-it Try it shows that model's result. worldValues() adds the counts of the last FINISHED
+// volley (through, aside, back; null while one runs or off the bench) and, on the atom, thrown (a shot has come
+// back). A volley that finishes dispatches a bubbling 'change' on the container so hosts re-check their goals.
 import { SimScene } from 'simulations/base/kit/SimScene.js';
 import { alpha, chipRow, darken, drawVignette, font, inkOn, lighten, luma, mix, mulberry32, pill, rr } from 'simulations/base/kit/SimLook.js';
 import { lookOf } from 'simulations/base/kit/lookProfile.js';
@@ -93,6 +98,10 @@ export class GoldFoilScene extends SimScene {
       { value: 'thin', label: 'thin' }, { value: 'thick', label: 'thick' }] },
     { type: 'button', id: 'fire', label: 'Fire' },
   ];
+  static WORLDS = {
+    thomson: { label: { en: 'Thomson atom' }, params: { model: 'thomson', foil: 'thin' } },
+    rutherford: { label: { en: 'Rutherford atom' }, params: { model: 'nuclear', foil: 'thin' } },
+  };
   static ARIA_LABEL = 'The gold foil experiment. A lead box fires alpha particles at a thin gold foil, and a ring of screen around the foil flashes where each one lands. Most land straight behind the foil, some land far to the side, and a few land back near the source. Then the view moves inside one atom and you aim a particle at it: with the positive charge spread out every shot bends only a little, and with the charge in one tiny place a shot aimed almost at the centre is thrown back. Last you choose Thomson\'s or Rutherford\'s model, and a thin or a thick foil, and fire.';
 
   constructor(container, config) {
@@ -105,6 +114,8 @@ export class GoldFoilScene extends SimScene {
     this._resetRun();
     this._shots = [];
     this._live = null;
+    this._gfwHold = null;                // the bench's model + foil while a world is held (kept across re-entry)
+    this._gfwOn = false;                 // a volley was running at the last frame
   }
 
   async setup() {
@@ -139,6 +150,7 @@ export class GoldFoilScene extends SimScene {
     this._resetRun();
     this._model = 'nuclear';
     this._foilKind = 'thin';
+    if (stage === S_FREE && this._gfwHold) { this._model = this._gfwHold.model; this._foilKind = this._gfwHold.foil; }
     this._shots = [];
     this._live = null;
     this._pressed = false;
@@ -182,6 +194,7 @@ export class GoldFoilScene extends SimScene {
     if (id === 'aim') { this._aim = Number(v); return; }
     if (id === 'model') this._model = String(v);
     if (id === 'foil') this._foilKind = String(v);
+    if (this._gfwHold && (id === 'model' || id === 'foil')) this._gfwHold = { model: this._model, foil: this._foilKind };
     if (id === 'fire') {
       if (this.stage === S_WHY) { this._fireAtom(false); return; }
     }
@@ -191,6 +204,42 @@ export class GoldFoilScene extends SimScene {
       if (reducedMotion()) this._prefill(this._left);
     }
     this.requestUiUpdate?.();
+  }
+
+  // ---- worlds -------------------------------------------------------------------------------
+  // Own setWorld: the host's control sends are guarded (hidden off the bench, and always on a phone), so a
+  // world sets the bench directly, moves there if it is elsewhere, and fires one volley.
+  setWorld(id, opts = {}) {
+    const w = GoldFoilScene.WORLDS[id];
+    if (!w) return false;
+    this._gfwHold = { model: w.params.model, foil: w.params.foil };
+    if (this.stage !== S_FREE) this.onBeatChange(S_FREE, this.beatCount);
+    this._model = w.params.model;
+    this._foilKind = w.params.foil;
+    this._resetRun();
+    this._left = VOLLEY[S_FREE];
+    if (reducedMotion()) this._prefill(this._left);
+    this.worldChanged(id, w.params, opts.source ?? null);
+    this.animateFor?.();
+    this.requestUiUpdate?.();
+    return true;
+  }
+
+  /** Break-it goals: the controls, plus the last finished volley's counts on the bench, or the atom's find. */
+  worldValues() {
+    const v = { ...super.worldValues(), through: null, aside: null, back: null, thrown: null };
+    if (this.stage === S_WHY) return { ...v, thrown: this._found };
+    const { pass, wide, back } = this._n;
+    if (this.busy() || pass + wide + back === 0) return v;
+    return { ...v, through: pass, aside: wide, back };
+  }
+
+  _gfwSettle() {
+    const on = this.stage !== S_WHY && (this._left > 0 || this._ps.length > 0);
+    if (this._gfwOn && !on) {
+      try { this.container?.dispatchEvent(new Event('change', { bubbles: true })); } catch { /* fake DOM */ }
+    }
+    this._gfwOn = on;
   }
 
   // On the atom: press to set the aim on the hero itself, release to fire.
@@ -359,6 +408,7 @@ export class GoldFoilScene extends SimScene {
   }
 
   update(d) {
+    this._gfwSettle();
     if (this.stage === S_WHY) {
       if (this._live) {
         this._adv(this._live, d);
@@ -372,6 +422,7 @@ export class GoldFoilScene extends SimScene {
     while (this._fireT >= FIRE_DT && this._left > 0) { this._fireT -= FIRE_DT; this._left--; this._spawn(); }
     for (const p of this._ps) this._step(p, d);
     this._ps = this._ps.filter((p) => !p.done);
+    this._gfwSettle();
   }
 
   // ---- drawing ------------------------------------------------------------------------------

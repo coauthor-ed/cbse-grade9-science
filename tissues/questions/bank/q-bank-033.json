@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-033",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "meristem-to-permanent-cells",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Every cell in a young mango stem keeps dividing and never changes. Which would this stem lack?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Long tubes to carry water"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Water tubes are made by cells that stop dividing and change. None would form here."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Cells with thin walls"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Cells that keep dividing keep thin walls, so this stem would have plenty of them."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Cells with dense cytoplasm"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Dense cytoplasm is a feature of dividing cells, so these cells would have it."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A large nucleus in each cell"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A large nucleus is a feature of dividing cells, so this stem would have it."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Cells that keep dividing stay small, thin-walled and alike, with dense cytoplasm and a large nucleus. Tubes that carry water, and cells that give support, come from cells that stop dividing and change. In this stem no cell would change, so these would be missing."
+  },
+  "hints": [
+    {
+      "en": "Which cells give a plant its tubes and its support?"
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer C 2026-11-19: key a; source chapter lines 203-209; tube idea from lesson L05 s2"
+    ],
+    "reviewedAt": "2026-11-19T13:44:21.930Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "q-bank-014",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "solar-insolation",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Two solar panels of equal area face the Sun squarely on a clear day. One is on a satellite above the air, and the other is on the ground. Which gets more sunlight energy, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both get the same, because both face the Sun squarely."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The angle and the area are equal, but the air is not: the ground panel has air above it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The satellite panel, because the air takes some energy before it reaches the ground."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Gases, clouds and dust absorb and scatter part of the sunlight, so less reaches the ground."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The ground panel, because the air adds energy to the sunlight."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The air does not add energy to the Sun's radiation. It takes some away."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neither, because sunlight needs air to carry it."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sunlight is an electromagnetic wave and needs no medium. It reaches the satellite across empty space."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The satellite panel gets the full solar constant, about 1.4 kW per square metre. The ground panel gets about 1 kW per square metre under a clear sky, because gases, clouds and dust absorb and scatter some energy first."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-014-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-014-s02.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Both panels have the same area and the same angle. Ask what is different about the path of the sunlight to each panel."
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The sunlight meets air, clouds and dust on its way to the ground panel, and these absorb and scatter some of it."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Equal area and the same angle mean equal energy, whatever lies in the path."
+      },
+      "feedback": {
+        "en": "Area and angle are two things that matter, but the path matters as well. The air takes part of the energy."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The ground is warm, so it gives the panel extra energy from below."
+      },
+      "feedback": {
+        "en": "The question is about sunlight energy that reaches each panel. The air takes some of it away on the way down."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "estimatedTimeSec": 90,
+  "tags": [
+    "insolation",
+    "solar-constant",
+    "atmosphere"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "q-bank-044",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "power-and-energy-rate",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A pump on a farm is rated at $1\\ \\mathrm{hp}$. Take $1\\ \\mathrm{hp} = 746\\ \\mathrm{W}$ and $g = 10\\ \\mathrm{m/s^2}$. It runs for $50\\ \\mathrm{s}$ and lifts water up $10\\ \\mathrm{m}$. What mass of water, in kilograms, does it lift?"
+  },
+  "expectedValue": 373,
+  "tolerance": 1,
+  "unit": "kg",
+  "explanation": {
+    "en": "Power is $746\\ \\mathrm{W}$. Work in $50\\ \\mathrm{s}$ is $W = Pt = 746 \\times 50 = 37300\\ \\mathrm{J}$. This work lifts the water: $mgh = 37300$, so $m = 37300 / (10 \\times 10) = 373\\ \\mathrm{kg}$."
+  },
+  "hints": [
+    {
+      "en": "Change $1\\ \\mathrm{hp}$ to watts. Then find the work done in $50\\ \\mathrm{s}$ with $W = Pt$."
+    },
+    {
+      "en": "That work equals $mgh$. Solve for $m$."
+    }
+  ],
+  "tags": [
+    "power",
+    "horsepower",
+    "potential-energy"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 3730,
+      "feedback": {
+        "en": "This uses only one factor of $10$ for $gh$. Divide by $g \\times h = 10 \\times 10$."
+      }
+    },
+    {
+      "value": 380.6,
+      "feedback": {
+        "en": "This uses $g = 9.8$, but the question says to take $g = 10\\ \\mathrm{m/s^2}$."
+      }
+    },
+    {
+      "value": 7.46,
+      "feedback": {
+        "en": "This does not multiply the power by the time. Work is $Pt$."
+      }
+    }
+  ]
+}

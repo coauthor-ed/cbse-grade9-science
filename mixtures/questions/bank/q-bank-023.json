@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-023",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "topicId": "distillation",
+  "bloomLevel": "remember",
+  "stem": { "en": "Put the stages of simple distillation in order." },
+  "items": [
+    { "id": "1", "text": { "en": "The mixture is heated in the flask" } },
+    { "id": "2", "text": { "en": "The liquid with the lower boiling point turns to vapour" } },
+    { "id": "3", "text": { "en": "The vapour is cooled in the condenser" } },
+    { "id": "4", "text": { "en": "The distillate drips into the receiver" } }
+  ],
+  "correctOrder": ["1", "2", "3", "4"],
+  "explanation": { "en": "Heat the flask, and the liquid with the lower boiling point turns to vapour first. The vapour passes into the condenser, where it cools back into liquid. That liquid, the distillate, drips into the receiver." },
+  "hints": [
+    { "en": "Distillation is heat, then cool, then collect." }
+  ],
+  "tags": ["distillation", "procedure"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged; step wording tightened, explanation added"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

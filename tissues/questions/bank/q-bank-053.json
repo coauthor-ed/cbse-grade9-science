@@ -1,0 +1,85 @@
+{
+  "id": "q-bank-053",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "animal-tissues",
+  "difficulty": "olympiad",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 150,
+  "stem": {
+    "en": "Three tissue samples are seen under a microscope.\n\nP: one layer of thin, flat cells packed with almost no space between them.\nQ: branched fibres with faint bands and one nucleus each.\nR: cells in a soft, flexible matrix that springs back after it is folded.\n\nThe samples come from the lining of a blood vessel, the wall of the heart and the flap of an ear. Which row matches them correctly?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "P: ear flap; Q: heart wall; R: vessel lining"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Cells packed in one thin layer with no space between them make a lining, not the soft matrix of an ear. The ear flap is sample R."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "P: vessel lining; Q: heart wall; R: ear flap"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "P: vessel lining; Q: ear flap; R: heart wall"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Bands show a muscle, so Q is from the heart wall. A soft matrix that springs back is cartilage, which gives the ear its shape."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "P: heart wall; Q: vessel lining; R: ear flap"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Branched fibres with faint bands are cardiac muscle, so Q is from the heart wall. The thin flat sheet is the lining, sample P."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Sample P is a thin, flat, closely packed layer. That is epithelial tissue, which lines the blood vessels. Sample Q has branched fibres with faint bands and one nucleus each. That is cardiac muscle, found only in the heart. Sample R has a soft, flexible matrix that returns to its shape after folding. That is cartilage, which gives the ear its shape."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-053.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "For each sample, name the tissue first. Then ask where that tissue is found."
+    },
+    {
+      "en": "Bands and branched fibres point to a muscle. Which muscle is found only in the heart?"
+    }
+  ],
+  "tags": [
+    "animal tissues",
+    "olympiad"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer D 2026-11-19: olympiad, key b; source chapter lines 427-429 (thin flat cells, blood vessels), 523-526 (cartilage soft flexible, ear), 560-564 (cardiac only in heart, branched, faint striations, single nucleus). Web search off, calibrated from source. Tissue-naming then place-matching in one chain; the matrix clue separates cartilage from blood (also soft matrix, but fluid)"
+    ],
+    "reviewedAt": "2026-11-19T13:44:24.334Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

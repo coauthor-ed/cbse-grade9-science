@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-071",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch2",
+  "topicId": "chapter-review-osmosis",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Put these in order of size, from the smallest to the largest."
+  },
+  "items": [
+    {
+      "id": "nucleus",
+      "text": {
+        "en": "A nucleus"
+      }
+    },
+    {
+      "id": "plant",
+      "text": {
+        "en": "A typical plant cell"
+      }
+    },
+    {
+      "id": "ribosome",
+      "text": {
+        "en": "A ribosome"
+      }
+    },
+    {
+      "id": "mito",
+      "text": {
+        "en": "A mitochondrion"
+      }
+    }
+  ],
+  "correctOrder": [
+    "ribosome",
+    "mito",
+    "nucleus",
+    "plant"
+  ],
+  "explanation": {
+    "en": "A ribosome is about 10 nm across. A mitochondrion is about 1 micrometre. A nucleus is about 10 micrometres, and a typical plant cell is 10 to 100 micrometres. The parts of a cell are smaller than the cell itself."
+  },
+  "hints": [
+    {
+      "en": "A part inside a cell is smaller than the cell. Ribosomes are among the smallest parts."
+    }
+  ],
+  "tags": [
+    "cell-size",
+    "organelles"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:32.324Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

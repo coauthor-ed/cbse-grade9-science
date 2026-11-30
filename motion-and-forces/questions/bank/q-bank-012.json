@@ -1,0 +1,48 @@
+{
+  "id": "q-bank-012",
+  "type": "assertion-reason@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "distance-and-displacement",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "A runner who runs 400 m around a straight lane and back to the start has zero displacement."
+  },
+  "reason": {
+    "en": "Displacement is always equal to the distance travelled."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "The Reason is not true. Think about a run that ends where it started."
+    },
+    "b": {
+      "en": "The Reason is not true, so the two statements cannot both be true."
+    },
+    "d": {
+      "en": "The Assertion is true. The runner ends at the start, so the displacement is zero."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is true: she ends where she started, so her displacement is 0 m. The Reason is false: the magnitude of displacement is equal to the distance only when the object never turns back."
+  },
+  "hints": [
+    {
+      "en": "Compare the start point and the end point. What is the displacement?"
+    }
+  ],
+  "tags": [
+    "displacement",
+    "distance"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:06.842Z"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "q-l07-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Two masses of ocean water have the same temperature, but one has higher salinity. What does the saltier water tend to do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Sink and move at deeper levels"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Higher salinity makes water denser, so it sinks."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Rise and stay near the surface"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Water with lower salinity stays near the surface. This water is denser."
+      },
+      "probe": {
+        "en": "Salt is dissolved in the water. Does salt make the water denser or less dense? Which goes down, denser water or less dense water?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Float above the other water"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Salt makes water denser, so it cannot float above less salty water."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Stop moving altogether"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Water with higher salinity keeps moving, at deeper levels."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Water with higher salinity is denser, so it sinks and moves at deeper levels. Water with lower salinity is less dense and tends to stay near the surface."
+  },
+  "hints": [
+    {
+      "en": "Does dissolved salt make water denser or less dense?"
+    }
+  ],
+  "tags": [
+    "salinity",
+    "density"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:07.482Z",
+    "reviewedBy": "review-bar"
+  }
+}

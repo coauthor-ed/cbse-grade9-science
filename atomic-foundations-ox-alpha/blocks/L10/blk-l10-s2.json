@@ -5,7 +5,11 @@
   "options": [
     {
       "id": "a",
-      "text": "No, because salt conducts only when it is dissolved in water."
+      "text": "No, because salt conducts only when it is dissolved in water.",
+      "misconception": "conducts-because-dissolves",
+      "feedback": {
+        "en": "In the last slide you saw water pull the ions out of the crystal, and every time salt conducted so far it had water in it. So it is natural to think water is the cause. The observation will test whether water is the only thing that can set the ions free."
+      }
     },
     {
       "id": "b",
@@ -13,7 +17,10 @@
     },
     {
       "id": "c",
-      "text": "No, because the heat turns the ions back into neutral atoms."
+      "text": "No, because the heat turns the ions back into neutral atoms.",
+      "feedback": {
+        "en": "Heating to 801 °C melts the crystal, but nothing you have seen says the electron moves back. In the last lesson, heat made the ions shake harder until the crystal came apart. The observation will show whether the ions are still there afterwards."
+      }
     }
   ],
   "correctOptionId": "b",
@@ -21,6 +28,35 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "At 801 °C the ions shake hard enough to break out of their fixed places in the crystal."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Molten salt is a liquid, and any liquid can carry a current."
+      },
+      "feedback": {
+        "en": "Being a liquid is not enough. A current needs charged particles that can move, and a liquid that has no charged particles has nothing to carry."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Melting gives the salt new electrons, and these carry the current."
+      },
+      "feedback": {
+        "en": "Heat does not make new electrons. The charges in salt are the ions that were already in the crystal, and melting only lets them move."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

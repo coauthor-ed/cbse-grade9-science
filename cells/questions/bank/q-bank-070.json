@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-070",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch2",
+  "topicId": "chapter-review-osmosis",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Is each statement from across the chapter true or false?"
+  },
+  "statements": [
+    {
+      "id": "1",
+      "text": {
+        "en": "The plant cell wall is mainly made of cellulose."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "2",
+      "text": {
+        "en": "The nucleus of a eukaryotic cell holds chromosomes made of DNA and proteins."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "3",
+      "text": {
+        "en": "Osmosis is the movement of water through a selectively permeable membrane."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "4",
+      "text": {
+        "en": "A virus is a single cell with a thin membrane."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "A virus is not a cell. Viruses are acellular infectious agents with some genetic material and a protein coat."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Cellulose forms the plant cell wall. Chromosomes in the nucleus are made of DNA and proteins. Osmosis is the movement of water through a selectively permeable membrane. Viruses are acellular, so they are not cells at all."
+  },
+  "hints": [
+    {
+      "en": "Which statement names something that is not a cell?"
+    }
+  ],
+  "tags": [
+    "chapter-review"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:32.193Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

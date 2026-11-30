@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-034",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "pollination-and-fertilisation",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Put these steps in a flowering plant in order. Start when pollen arrives and end with fruit and seed."
+  },
+  "items": [
+    {
+      "id": "step-pollen-lands",
+      "text": {
+        "en": "A pollen grain of the same type of plant lands on the stigma."
+      }
+    },
+    {
+      "id": "step-tube-growth",
+      "text": {
+        "en": "The pollen grain grows a pollen tube down through the style."
+      }
+    },
+    {
+      "id": "step-gamete-travel",
+      "text": {
+        "en": "The male gamete moves down the tube into the ovary and reaches an ovule."
+      }
+    },
+    {
+      "id": "step-fertilisation",
+      "text": {
+        "en": "The male gamete fuses with the egg cell in the ovule, and a zygote forms."
+      }
+    },
+    {
+      "id": "step-fruit-seed",
+      "text": {
+        "en": "The zygote grows into an embryo, the ovule becomes a seed, and the ovary becomes a fruit."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-pollen-lands",
+    "step-tube-growth",
+    "step-gamete-travel",
+    "step-fertilisation",
+    "step-fruit-seed"
+  ],
+  "explanation": {
+    "en": "First, pollination brings pollen to the stigma. The pollen grain then grows a tube down through the style. The male gamete moves down the tube to an ovule. There it fuses with the egg cell: this is fertilisation, and the fertilised egg is the zygote. The zygote grows into an embryo, the ovule becomes a seed, and the ovary around it becomes a fruit."
+  },
+  "hints": [
+    {
+      "en": "Nothing can happen inside the flower until pollen reaches the stigma."
+    },
+    {
+      "en": "Fertilisation must happen before the zygote and embryo can develop."
+    }
+  ],
+  "tags": [
+    "pollination",
+    "fertilisation",
+    "pollen-tube",
+    "zygote",
+    "seed-formation",
+    "sequence"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: plain words (no germ cells, diploid, compatible, receptive); order unchanged"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

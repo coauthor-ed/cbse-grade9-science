@@ -1,0 +1,84 @@
+{
+  "id": "q-bank-031",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "potential-energy",
+  "bloomLevel": "apply",
+  "passageTitle": {
+    "en": "A ball dropped into sand (illustrative data)"
+  },
+  "passage": {
+    "en": "A class drops a steel ball of mass $0.2\\ \\mathrm{kg}$ into a tray of sand. They drop it from rest from different heights $h$. Each time they measure the depth $d$ of the dip it makes. The numbers below are illustrative. Take $g = 10\\ \\mathrm{m/s^2}$. $U$ is the ball's potential energy before it is let go.\n\n| Trial | Height $h$ (m) | $U$ (J) | Depth $d$ (cm) |\n| :---: | :---: | :---: | :---: |\n| 1 | 0.5 | 1.0 | 2.0 |\n| 2 | 1.0 | 2.0 | 4.0 |\n| 3 | 1.5 | 3.0 | 6.0 |\n| 4 | 2.0 | ? | 8.0 |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-031-i1",
+        "type": "numeric-value@1",
+        "stem": { "en": "Find $U$ for Trial 4, in joules." },
+        "expectedValue": 4,
+        "tolerance": 0.1,
+        "unit": "J",
+        "explanation": { "en": "$U = mgh = 0.2 \\times 10 \\times 2.0 = 4.0\\ \\mathrm{J}$." },
+        "hints": [ { "en": "Use $U = mgh$ with $h = 2.0\\ \\mathrm{m}$." } ],
+        "wrongValues": [ {"value": 20, "feedback": {"en": "This leaves out the mass. Use $U = mgh$ with $m = 0.2\\ \\mathrm{kg}$."}}, {"value": 0.4, "feedback": {"en": "This leaves out $g$. Use $U = mgh$."}} ]
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-031-i2",
+        "type": "mcq-single@2",
+        "stem": { "en": "Now a $0.4\\ \\mathrm{kg}$ ball is dropped from $1.0\\ \\mathrm{m}$ into the same sand. About how deep a dip will it make?" },
+        "options": [
+          { "id": "a", "text": { "en": "$16.0\\ \\mathrm{cm}$" }, "feedback": { "en": "The mass is doubled, but the height is halved. $U = 0.4 \\times 10 \\times 1.0 = 4.0\\ \\mathrm{J}$, the same as Trial 4." } },
+          { "id": "b", "text": { "en": "$4.0\\ \\mathrm{cm}$" }, "feedback": { "en": "That matches Trial 2's height only. The ball is twice as heavy, so $U$ is $4.0\\ \\mathrm{J}$, not $2.0\\ \\mathrm{J}$." } },
+          { "id": "c", "text": { "en": "$8.0\\ \\mathrm{cm}$" }, "feedback": { "en": "Right. $U = 0.4 \\times 10 \\times 1.0 = 4.0\\ \\mathrm{J}$, the same as Trial 4. So the dip is about the same, $8.0\\ \\mathrm{cm}$." } },
+          { "id": "d", "text": { "en": "$2.0\\ \\mathrm{cm}$" }, "feedback": { "en": "A heavier ball does not make a smaller dip. Its $U$ is $4.0\\ \\mathrm{J}$, as in Trial 4." } }
+        ],
+        "correctOptionId": "c",
+        "explanation": { "en": "$U = mgh = 0.4 \\times 10 \\times 1.0 = 4.0\\ \\mathrm{J}$. This is the same as Trial 4. In the table the depth follows $U$, so the dip will be about $8.0\\ \\mathrm{cm}$." },
+        "hints": [ { "en": "Find $U$ for this ball. Which trial has the same $U$?" } ]
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-031-i3",
+        "type": "numeric-value@1",
+        "stem": { "en": "In Trial 2, take the energy the sand takes from the ball as $2.0\\ \\mathrm{J}$. The dip is $4.0\\ \\mathrm{cm}$ deep. Find the average force of the sand on the ball, in newtons." },
+        "expectedValue": 50,
+        "tolerance": 0.5,
+        "unit": "N",
+        "explanation": { "en": "The sand does $2.0\\ \\mathrm{J}$ of work over $4.0\\ \\mathrm{cm} = 0.04\\ \\mathrm{m}$. Force $= 2.0 / 0.04 = 50\\ \\mathrm{N}$." },
+        "hints": [ { "en": "Work = force x distance. Change $4.0\\ \\mathrm{cm}$ to metres first." } ],
+        "wrongValues": [ {"value": 0.5, "feedback": {"en": "This uses $4.0\\ \\mathrm{cm}$ without changing to metres. Use $0.04\\ \\mathrm{m}$."}}, {"value": 0.08, "feedback": {"en": "This multiplies energy by distance. Force is work divided by distance."}} ]
+      }
+    },
+    {
+      "id": "i4",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-031-i4",
+        "type": "mcq-single@2",
+        "stem": { "en": "What pattern do the four trials show?" },
+        "options": [
+          { "id": "a", "text": { "en": "Depth grows four times when $h$ doubles" }, "feedback": { "en": "Compare Trials 1 and 2. The height doubles and the depth only doubles, from $2.0$ to $4.0\\ \\mathrm{cm}$." } },
+          { "id": "b", "text": { "en": "Depth is in proportion to $U$" }, "feedback": { "en": "Right. Each time $U$ goes up by $1.0\\ \\mathrm{J}$, the depth goes up by $2.0\\ \\mathrm{cm}$. Depth $\\div U$ is always $2$." } },
+          { "id": "c", "text": { "en": "Depth does not depend on $h$" }, "feedback": { "en": "The depth changes in every trial as $h$ changes, so it does depend on $h$." } },
+          { "id": "d", "text": { "en": "Depth depends on the mass only" }, "feedback": { "en": "The mass is the same in all four trials, yet the depth changes. So the height matters too." } }
+        ],
+        "correctOptionId": "b",
+        "explanation": { "en": "Depth divided by $U$ is $2.0/1.0 = 4.0/2.0 = 6.0/3.0 = 2$ in Trials 1 to 3. So the depth is in proportion to the energy the ball has before it falls." },
+        "hints": [ { "en": "Divide the depth by $U$ for each trial." } ]
+      }
+    }
+  ],
+  "tags": ["potential-energy", "sand-dip", "case-study"],
+  "estimatedTimeSec": 300,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

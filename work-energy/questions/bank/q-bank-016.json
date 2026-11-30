@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-016",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "kinetic-energy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A van moves along a level road. The driver makes its speed three times as large. By what factor does its kinetic energy increase?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It increases by a factor of $3$."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Kinetic energy depends on the square of speed ($K = \\frac{1}{2}mv^2$), so three times the speed does not give just three times the energy."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It increases by a factor of $9$."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Because kinetic energy is proportional to the square of speed ($K \\propto v^2$), multiplying the speed by $3$ multiplies the kinetic energy by $3^2 = 9$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It increases by a factor of $6$."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The speed is squared ($3^2 = 9$), not multiplied by $2$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It increases by a factor of $27$."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That would be the speed cubed. In $K = \\frac{1}{2}mv^2$ the speed is squared, so the factor is $3^2 = 9$."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Kinetic energy is given by $K = \\frac{1}{2}mv^2$. Because kinetic energy is proportional to the square of speed, making the speed three times as large makes the kinetic energy $3^2 = 9$ times as large."
+  },
+  "hints": [
+    {
+      "en": "Recall the formula for kinetic energy: $K = \\frac{1}{2}mv^2$."
+    },
+    {
+      "en": "Check how squaring a tripled speed ($3v$) affects the value of $v^2$."
+    }
+  ],
+  "tags": [
+    "kinetic-energy",
+    "speed-dependence",
+    "proportionality"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

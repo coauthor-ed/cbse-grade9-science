@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-048",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "topicId": "ocean-currents-gulf-stream",
+  "chapterId": "iesc1-ch13",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Which of these drags the surface water of the ocean along by friction?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Differences in salinity"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Salinity changes how dense the water is, so it affects sinking. It does not drag the surface along."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The rotation of the Earth"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The rotation bends water that is already moving. It does not start the surface water moving."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The continents in the way"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Continents block and redirect currents. They do not start them."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Strong planetary winds"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Strong winds drag the surface water by friction and set the surface currents moving."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Strong planetary winds drag the surface water of the oceans because of friction, and this sets surface currents in motion. Salinity, the rotation of the Earth and the continents then change how the water moves."
+  },
+  "hints": [
+    {
+      "en": "Which of these is a push that acts on the surface of the water?"
+    }
+  ],
+  "tags": [
+    "surface-currents",
+    "planetary-winds"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

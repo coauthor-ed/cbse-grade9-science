@@ -1,0 +1,24 @@
+{
+  "id": "q-bank-079",
+  "type": "statement-judgment@1",
+  "difficulty": "olympiad",
+  "topicId": "suspensions",
+  "bloomLevel": "evaluate",
+  "stem": { "en": "A village tank holds pond water with very fine clay. Grains of this size pass through filter paper, and a week of standing does not clear it. The water is too much to spin. Is each statement true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "Adding alum, waiting, then pouring off the top water can give clear water." }, "isTrue": true },
+    { "id": "2", "text": { "en": "If a small dose of alum clears it, a much larger dose will clear it faster." }, "isTrue": false },
+    { "id": "3", "text": { "en": "After alum works, the clumps can be held back by filter paper." }, "isTrue": true },
+    { "id": "4", "text": { "en": "The alum turns the clay into a dissolved substance." }, "isTrue": false },
+    { "id": "5", "text": { "en": "The clumps sink because each clump is much bigger than one grain of clay." }, "isTrue": true }
+  ],
+  "explanation": { "en": "Alum makes the fine grains stick into clumps, which is coagulation. A clump is much bigger than one grain, so it settles. Then the clear water can be poured off, or filtered, because the clumps no longer pass through paper. The clay does not dissolve; it lies at the bottom. Too much alum spoils it: the grains start to push one another away and the water stays cloudy, which is why a water plant tests the dose first." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-079.json" } ] },
+  "hints": [
+    { "en": "What does alum do to the grains: dissolve them, or join them?" },
+    { "en": "Why does a water plant test the dose first?" }
+  ],
+  "tags": ["coagulation", "alum", "olympiad"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "human-approved", "flags": ["P-018 olympiad tier 2026-11-19"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

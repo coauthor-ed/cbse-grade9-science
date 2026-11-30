@@ -1,0 +1,56 @@
+{
+  "id": "q-bank-015",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "two-to-five-kingdoms",
+  "bloomLevel": "understand",
+  "mode": "full-answer",
+  "prompt": {
+    "en": "After the monsoon, Raju sees mushrooms on a decaying log. His friend says they are small plants, because they stay in one place. Explain in two or three sentences why a mushroom is not a plant. (2 marks)"
+  },
+  "rubric": [
+    {
+      "id": "nutrition",
+      "label": { "en": "A mushroom makes no food; it absorbs nutrients, while a plant makes food by photosynthesis" },
+      "level1": { "en": "Think about how a plant gets its food, and how a mushroom gets its food." },
+      "clue": { "en": "A mushroom has no green parts. It breaks food down outside its body and takes in the nutrients." },
+      "level2Template": { "en": "A plant makes its own food by photosynthesis, but a mushroom ___ nutrients from dead and decaying matter." },
+      "accepted": ["absorbs", "takes in", "absorbs its", "obtains"]
+    },
+    {
+      "id": "cell-wall",
+      "label": { "en": "The mushroom's cell walls are made of chitin, while plant cell walls are made of cellulose" },
+      "level1": { "en": "Both have a cell wall. What is each wall made of?" },
+      "clue": { "en": "Cell structure gives another test: the material of the cell wall differs." },
+      "level2Template": { "en": "The cell walls of a mushroom are made of ___, while plant cell walls are made of cellulose." },
+      "accepted": ["chitin", "chitin and not cellulose"]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": { "en": "Nutrition" },
+      "text": { "en": "A plant makes its own food by photosynthesis, but a mushroom ___ nutrients from dead and decaying matter." },
+      "rubricId": "nutrition"
+    },
+    {
+      "eyebrow": { "en": "Cell wall" },
+      "text": { "en": "The cell walls of a mushroom are made of ___, while plant cell walls are made of cellulose." },
+      "rubricId": "cell-wall"
+    },
+    {
+      "eyebrow": { "en": "Conclusion" },
+      "text": { "en": "So a mushroom belongs to Kingdom Fungi, not to Plantae. Staying in one place does not decide its kingdom." },
+      "rubricId": null
+    }
+  ],
+  "explanation": {
+    "en": "A mushroom makes no food. It absorbs nutrients from dead and decaying matter, while a plant makes food by photosynthesis. Its cell walls are made of chitin, not cellulose. So it belongs to Fungi, and staying in one place does not make it a plant."
+  },
+  "hints": [
+    { "en": "Compare how a plant gets food with how a mushroom gets food." },
+    { "en": "Look at what the cell walls are made of." }
+  ],
+  "estimatedTimeSec": 120,
+  "tags": ["fungi", "five-kingdom"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

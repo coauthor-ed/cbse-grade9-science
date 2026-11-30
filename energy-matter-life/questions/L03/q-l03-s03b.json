@@ -1,0 +1,72 @@
+{
+  "id": "q-l03-s03b",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Sunlight reaching the Earth is partly reflected and partly absorbed, by the atmosphere and clouds and by the surface. Which part does the albedo of a surface measure?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The share reflected by the surface"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Albedo is the fraction of the arriving light that a surface sends back."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The share absorbed by the surface"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This share is what warms the surface. It is 1 minus the albedo, so it is not the albedo."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The share absorbed by the air and clouds"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This light never reaches the surface, so it cannot describe the surface."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The share reflected by the air and clouds"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This light turns back before it reaches the surface, so it cannot describe the surface."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Albedo belongs to a surface, and it is the fraction of arriving light that the surface reflects. The fraction the surface absorbs is what is left over, and that part warms it."
+  },
+  "hints": [
+    {
+      "en": "Albedo describes a surface. Does it count the light going in, or the light coming back?"
+    }
+  ],
+  "tags": [
+    "albedo",
+    "reflection",
+    "absorption",
+    "energy-budget"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:45.721Z",
+    "reviewedBy": "review-bar"
+  }
+}

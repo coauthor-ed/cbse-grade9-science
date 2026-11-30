@@ -1,0 +1,139 @@
+{
+  "id": "q-bank-074",
+  "type": "semantic-descriptive@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "tissue-culture-uses",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 180,
+  "poolable": true,
+  "prompt": {
+    "en": "A lab grows 300 plantlets of a rare herb from small pieces of one herb plant. The plantlets are all alike. Explain why they are alike. Then say why plants grown from the seeds of that herb may differ."
+  },
+  "rubric": [
+    {
+      "id": "one-plant",
+      "label": {
+        "en": "All the plantlets come from the cells of one plant"
+      },
+      "level1": {
+        "en": "Where did the small pieces come from?"
+      },
+      "clue": {
+        "en": "Every piece was cut from the same plant, so every plantlet grew from the cells of that one plant."
+      },
+      "level2Template": {
+        "en": "All the plantlets grew from the cells of ___ plant."
+      },
+      "accepted": [
+        "one",
+        "one plant",
+        "the same",
+        "the same plant",
+        "a single",
+        "single plant",
+        "one parent"
+      ]
+    },
+    {
+      "id": "copies",
+      "label": {
+        "en": "So the plantlets are copies of that plant"
+      },
+      "level1": {
+        "en": "If all the cells come from one plant, what are the new plants like?"
+      },
+      "clue": {
+        "en": "The plantlets are usually just like the plant their cells came from, and like one another."
+      },
+      "level2Template": {
+        "en": "The plantlets are usually just like the parent plant, so they are ___ of it."
+      },
+      "accepted": [
+        "copies",
+        "copy",
+        "alike",
+        "like the parent",
+        "just like it",
+        "the same as the parent",
+        "identical"
+      ]
+    },
+    {
+      "id": "seeds-mix",
+      "label": {
+        "en": "A seed forms when pollen joins an egg cell, so it can carry a mix of characters"
+      },
+      "level1": {
+        "en": "What joins together to form a seed? What can that do to the characters?"
+      },
+      "clue": {
+        "en": "A seed forms when pollen joins an egg cell, so it can carry a mix of characters. The plants from seeds may not be exactly like the parent."
+      },
+      "level2Template": {
+        "en": "A seed forms when pollen joins an egg cell, so it can carry a ___ of characters."
+      },
+      "accepted": [
+        "mix",
+        "mixture",
+        "mixed",
+        "a mix",
+        "mix of characters",
+        "different characters"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Why the plantlets are alike"
+      },
+      "text": {
+        "en": "All the plantlets grew from the cells of ___ plant."
+      },
+      "rubricId": "one-plant"
+    },
+    {
+      "eyebrow": {
+        "en": "What this makes them"
+      },
+      "text": {
+        "en": "So the plantlets are usually just like the parent plant, and they are ___ of it."
+      },
+      "rubricId": "copies"
+    },
+    {
+      "eyebrow": {
+        "en": "Why seeds can differ"
+      },
+      "text": {
+        "en": "A seed forms when pollen joins an egg cell, so it can carry a ___ of characters."
+      },
+      "rubricId": "seeds-mix"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "answerMode": "text",
+  "explanation": {
+    "en": "All the plantlets grow from the cells of one plant, so they are usually just like it and like one another. A seed forms when pollen joins an egg cell, so it can carry a mix of characters. Plants from seeds may not be exactly like the parent."
+  },
+  "hints": [
+    {
+      "en": "Think of where the pieces were cut from, and what joins together to make a seed."
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer E 2026-11-19: three rubric points; source is lesson block blk-l10-s2 (copies of one plant, seed mixes characters); chapter lines 738-760 give the cells-of-one-plant idea"
+    ],
+    "reviewedAt": "2026-11-19T13:44:26.917Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -27,7 +27,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "Oxygen and water cross the membrane all the time, so it is not sealed."
-      }
+      },
+      "misconception": "membrane-sealed"
     },
     {
       "id": "c",
@@ -36,7 +37,7 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Salt and sugar did not cross in the potato activity, so it is not an open net."
+        "en": "In the membrane picture, some particles stayed on one side, so it is not an open net."
       }
     },
     {
@@ -52,14 +53,14 @@
   ],
   "correctOptionId": "a",
   "explanation": {
-    "en": "**Why \"lets some pass and blocks others\" is right**\n\nThis is what selectively permeable means. A sealed bag would stop oxygen and water from reaching the cell. An open net would let everything in and out, so the cell could not keep its contents.\n\n**Why the others are not**\n\n- **Sealed bag** - oxygen, carbon dioxide and water all cross.\n- **Open net** - in the potato activity, salt and sugar did not cross.\n- **Switching** - nothing in the evidence suggests this."
+    "en": "**Why \"lets some pass and blocks others\" is right**\n\nThis is what selectively permeable means. A sealed bag would stop oxygen and water from reaching the cell. An open net would let everything in and out, so the cell could not keep its contents.\n\n**Why the others are not**\n\n- **Sealed bag** - oxygen, carbon dioxide and water all cross.\n- **Open net** - in the membrane picture, some particles stay on one side.\n- **Switching** - nothing in the evidence suggests this."
   },
   "hints": [
     {
       "en": "What did oxygen do at the alveoli?"
     },
     {
-      "en": "What did salt do in the potato activity?"
+      "en": "In the membrane picture, did every particle cross?"
     }
   ],
   "tags": [
@@ -70,5 +71,32 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-08-01T05:02:08.600Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The membrane has holes big enough for anything dissolved in water to pass."
+      },
+      "feedback": {
+        "en": "Then every particle in the membrane picture would cross. Some stay on one side."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Water and oxygen cross the membrane, but in the membrane picture some particles stay on one side."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A cell is closed once it has formed, and nothing from outside gets in."
+      },
+      "feedback": {
+        "en": "Water went into and out of the potato cells, so the membrane is not closed."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

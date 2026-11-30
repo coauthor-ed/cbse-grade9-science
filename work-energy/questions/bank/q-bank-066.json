@@ -1,0 +1,38 @@
+{
+  "id": "q-bank-066",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "energy-dissipation-and-synthesis",
+  "bloomLevel": "evaluate",
+  "statements": [
+    {
+      "id": "st1",
+      "text": { "en": "Oiling the moving parts of a machine can make its work output more than its energy input." },
+      "isTrue": false
+    },
+    {
+      "id": "st2",
+      "text": { "en": "When an electric motor warms up, the heat comes from the electrical energy supplied to it." },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": { "en": "Friction lowers a machine's useful work, but the total energy of the machine and its surroundings stays the same." },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": { "en": "When a swinging pendulum stops, its mechanical energy has been destroyed." },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "Oil reduces friction, so less energy is lost. But no machine can give out more work than the energy put in, so the oiling statement is false. A warm motor gets its heat from the electrical energy supplied, so that statement is true. Energy lost to friction goes into the surroundings as heat and sound, so the total stays the same: true. A pendulum's energy is not destroyed when it stops. It has turned into heat in the air and at the pivot, so that statement is false."
+  },
+  "hints": [
+    { "en": "Energy is never created or destroyed. Check each statement against that." }
+  ],
+  "tags": ["conservation-of-energy", "friction", "real-machines"],
+  "estimatedTimeSec": 85,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

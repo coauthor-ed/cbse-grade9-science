@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-077",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "chapterId": "iesc1-ch13",
+  "topicId": "oxygen-cycle-human-impact",
+  "assertion": {
+    "en": "As the sea warms, it takes up less CO$_2$ from the air."
+  },
+  "reason": {
+    "en": "Warm water can hold more dissolved CO$_2$ than cold water."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "The Reason is not true, so it cannot explain the Assertion."
+    },
+    "b": {
+      "en": "The Reason is not true. Warm water has less capacity to take up CO$_2$."
+    },
+    "d": {
+      "en": "The Assertion is true. Warmer ocean water reduces the ocean's capacity to take up CO$_2$."
+    }
+  },
+  "explanation": {
+    "en": "Warmer ocean water has less capacity to absorb CO$_2$, so the ocean becomes a weaker carbon sink. The Assertion is true, but the Reason says the opposite of this, so it is false."
+  },
+  "hints": [
+    {
+      "en": "Think of a warm drink and a cold drink. Which keeps its gas better?"
+    }
+  ],
+  "tags": [
+    "carbon-sink",
+    "ocean",
+    "climate"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

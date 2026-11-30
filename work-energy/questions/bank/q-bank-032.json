@@ -1,0 +1,42 @@
+{
+  "id": "q-bank-032",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "conservation-mechanical-energy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A pendulum bob swings down from its highest point $X$ to its lowest point $Z$. Ignore air resistance. What happens to its energy on the way?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both $U$ and $K$ increase" },
+      "feedback": { "en": "The bob goes down, so its potential energy $U$ falls. Only $K$ increases." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "$U$ falls, $K$ rises, total falls" },
+      "feedback": { "en": "With no air resistance, nothing takes energy away. The total stays the same." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "$K$ stays zero until $Z$" },
+      "feedback": { "en": "The bob speeds up all the way down, so $K$ grows from the start." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "$U$ falls, $K$ rises, total same" },
+      "feedback": { "en": "Right. The potential energy lost becomes kinetic energy. Mechanical energy stays the same." }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "As the bob goes down, it loses height, so $U$ falls. It speeds up, so $K$ rises by the same amount. With no air resistance, the total mechanical energy $K + U$ stays the same."
+  },
+  "hints": [
+    { "en": "Which way does the height change? Which way does the speed change?" }
+  ],
+  "tags": ["conservation-of-energy", "pendulum"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "q-bank-012",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch2",
+  "topicId": "microscopes-and-cell-size",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each object by the tool that shows it best."
+  },
+  "categories": [
+    {
+      "id": "cat-eye",
+      "label": {
+        "en": "Unaided eye"
+      }
+    },
+    {
+      "id": "cat-light",
+      "label": {
+        "en": "Light microscope"
+      }
+    },
+    {
+      "id": "cat-electron",
+      "label": {
+        "en": "Electron microscope"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "A chicken egg"
+      },
+      "correctCategoryId": "cat-eye"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "A virus"
+      },
+      "correctCategoryId": "cat-electron"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "The nucleus of a cell"
+      },
+      "correctCategoryId": "cat-light"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "A fish egg"
+      },
+      "correctCategoryId": "cat-eye"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "A ribosome"
+      },
+      "correctCategoryId": "cat-electron"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "Most bacteria"
+      },
+      "correctCategoryId": "cat-light"
+    }
+  ],
+  "explanation": {
+    "en": "A chicken egg and a fish egg are large enough for the unaided eye. A light microscope shows most bacteria and the nucleus. Viruses and ribosomes are smaller still, so they need an electron microscope."
+  },
+  "hints": [
+    {
+      "en": "The eye reaches down to about 0.1 mm. A light microscope stops at about 200 nm."
+    }
+  ],
+  "tags": [
+    "scale",
+    "microscopes"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:24.278Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

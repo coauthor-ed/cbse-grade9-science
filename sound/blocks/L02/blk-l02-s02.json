@@ -4,7 +4,102 @@
   "markdownRef": "blocks/L02/blk-l02-s02.md",
   "simulation": {
     "src": "simulations/L02/BellJarScene.js",
-    "position": "below"
+    "position": "below",
+    "whatIf": {
+      "ask": {
+        "en": "The bell rings inside the jar, which is full of air. Each change below pumps out almost all the air and changes one more thing. Pick a change."
+      },
+      "pick": "learner",
+      "params": {
+        "air": 1,
+        "rod": 0,
+        "hard": 0
+      },
+      "levers": [
+        {
+          "id": "rod",
+          "label": {
+            "en": "Hang the bell from a metal rod fixed to the lid, then pump out almost all the air"
+          },
+          "set": {
+            "air": 0.05,
+            "rod": 1
+          },
+          "why": {
+            "en": "With almost no air left, the air cannot carry the vibration of the bell to the glass. But now the bell hangs from a solid metal rod. The vibration travels up the rod to the lid, and from the lid into the air outside, so you still hear the bell, but faintly. Sound can travel through solids too. The hammer still strikes."
+          }
+        },
+        {
+          "id": "hard",
+          "label": {
+            "en": "Pump out almost all the air, and make the hammer strike much harder"
+          },
+          "set": {
+            "air": 0.05,
+            "hard": 1
+          },
+          "why": {
+            "en": "A harder strike makes the bell vibrate more strongly. But with almost no air in the jar, there is almost nothing to carry that vibration to the glass. So you hear almost nothing, however hard the hammer strikes. A louder source cannot send sound across a vacuum."
+          },
+          "misconceptions": [
+            {
+              "output": "heard",
+              "misconception": "sound-needs-no-medium"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "heard",
+          "label": {
+            "en": "The sound you hear from outside the jar"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "full",
+              "label": {
+                "en": "as loud as before"
+              }
+            },
+            {
+              "id": "fainter",
+              "label": {
+                "en": "fainter"
+              }
+            },
+            {
+              "id": "none",
+              "label": {
+                "en": "almost nothing"
+              }
+            }
+          ]
+        },
+        {
+          "id": "strikes",
+          "label": {
+            "en": "The hammer"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "yes",
+              "label": {
+                "en": "still strikes"
+              }
+            },
+            {
+              "id": "no",
+              "label": {
+                "en": "stops"
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   "poeRole": "explain",
   "poeRecapStep": 2,

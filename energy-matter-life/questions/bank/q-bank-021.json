@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-021",
+  "type": "statement-judgment@1",
+  "chapterId": "iesc1-ch13",
+  "topicId": "albedo-surface-heating",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Mark each statement about the urban heat island effect as true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Concrete and asphalt reflect almost all the sunlight, so cities stay cooler than villages."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Concrete and asphalt absorb sunlight and keep the heat, which makes a city warmer."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Buildings and roads give out the heat they absorbed, and this warms the city."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Rural areas stay cooler because of shade and the water vapour that plants give out."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "A city is warmer than its surroundings only in winter."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The difference is seen especially in summer and at night."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Buildings of steel, concrete and brick and roads of asphalt absorb sunlight and give the heat out again. Rural areas have more plants, which give shade and release water vapour. The effect is strongest in summer and at night."
+  },
+  "hints": [
+    {
+      "en": "Think about what happens to the heat that concrete absorbs during the day."
+    }
+  ],
+  "tags": [
+    "urban-heat-island",
+    "re-radiation"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

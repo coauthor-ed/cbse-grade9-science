@@ -26,7 +26,16 @@
       "blockRef": "blocks/L06/blk-l06-s3.json"
     },
     {
-      "blockRef": "questions/L06/q-l06-q2.json"
+      "blockRef": "questions/L06/q-l06-q2.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "tis-sealed-leaf-is-best": "detours/L06-d-sealed-leaf.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L06/blk-l06-s4.json"
@@ -74,7 +83,16 @@
       "blockRef": "questions/L06/q-l06-q6.json"
     },
     {
-      "blockRef": "questions/L06/q-l06-n08.json"
+      "blockRef": "questions/L06/q-l06-n08.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "tis-water-tubes-must-be-living": "detours/L06-d-living-tubes.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L06/blk-l06-n09.json"

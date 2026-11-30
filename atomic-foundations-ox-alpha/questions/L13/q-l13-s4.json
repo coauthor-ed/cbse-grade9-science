@@ -1,22 +1,172 @@
 {
   "id": "q-l13-s4",
-  "type": "numeric-value@1",
+  "type": "math-workspace@1",
   "difficulty": "medium",
   "bloomLevel": "apply",
   "stem": {
-    "en": "Bromine has two isotopes in nature: bromine-79 (49.7%) and bromine-81 (50.3%). Find the average atomic mass of bromine in u."
+    "en": "Bromine has two isotopes in nature: bromine-79 (50.7%) and bromine-81 (49.3%). Find the average atomic mass of bromine in u, to two decimal places."
   },
-  "expectedValue": 80,
-  "tolerance": 0.1,
-  "unit": "u",
-  "explanation": {
-    "en": "Multiply each mass by its percentage and add: (79 × 49.7/100) + (81 × 50.3/100) = 39.263 + 40.743 = 80.0 u, to one decimal place. The two isotopes are almost equally common, so the average is close to the middle. No bromine atom has a mass of 80 u."
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "plan": {
+    "need": "weighted",
+    "ask": {
+      "en": "Which tool fits this problem?"
+    },
+    "tools": [
+      {
+        "id": "simple",
+        "label": {
+          "en": "Simple average"
+        },
+        "asks": {
+          "en": "Are all the values equally common?"
+        }
+      },
+      {
+        "id": "weighted",
+        "label": {
+          "en": "Weighted average"
+        },
+        "asks": {
+          "en": "Does each value count according to how common it is?"
+        }
+      },
+      {
+        "id": "total",
+        "label": {
+          "en": "Add the masses"
+        },
+        "asks": {
+          "en": "Do I only need the total of some masses?"
+        }
+      }
+    ]
   },
-  "hints": [
+  "parts": [
     {
-      "en": "Multiply each mass by its percentage divided by 100, then add the two answers."
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Bromine-79 part of the average (u)"
+      },
+      "slots": [
+        {
+          "id": "p1",
+          "label": "\\text{Br-79}",
+          "answer": "40.053",
+          "check": "equivalent"
+        }
+      ],
+      "hints": [
+        {
+          "slot": "p1",
+          "strategy": {
+            "en": "Multiply each mass by its percentage divided by 100, then add the two answers."
+          }
+        },
+        {
+          "slot": "p1",
+          "strategy": {
+            "en": "Multiply the mass of bromine-79 by its percentage, then divide by 100."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "value": "4005.3",
+          "slot": "p1",
+          "why": {
+            "en": "4005.3 is 79 × 50.7 without dividing by 100. A percentage is a share out of 100, so divide by 100."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "shape": "slots",
+      "label": {
+        "en": "Bromine-81 part of the average (u)"
+      },
+      "slots": [
+        {
+          "id": "p2",
+          "label": "\\text{Br-81}",
+          "answer": "39.933",
+          "check": "equivalent"
+        }
+      ],
+      "hints": [
+        {
+          "slot": "p2",
+          "strategy": {
+            "en": "Do the same for bromine-81."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "value": "3993.3",
+          "slot": "p2",
+          "why": {
+            "en": "3993.3 is 81 × 49.3 without dividing by 100. A percentage is a share out of 100, so divide by 100."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "shape": "slots",
+      "label": {
+        "en": "Average atomic mass (u)"
+      },
+      "slots": [
+        {
+          "id": "p3",
+          "label": "\\text{average}",
+          "answer": "79.986",
+          "check": "equivalent",
+          "dp": 2
+        }
+      ],
+      "mistakes": [
+        {
+          "value": "7998.6",
+          "slot": "p3",
+          "why": {
+            "en": "7998.6 is what you get when the percentages are not divided by 100: 79 × 50.7 = 4005.3 and 81 × 49.3 = 3993.3. A percentage means a share out of 100, so divide each product by 100 before you add."
+          }
+        },
+        {
+          "value": "160",
+          "slot": "p3",
+          "why": {
+            "en": "160 is 79 + 81, which adds the two masses and uses no percentages. Each isotope counts according to how common it is, so multiply each mass by its percentage first."
+          }
+        },
+        {
+          "value": "80",
+          "slot": "p3",
+          "why": {
+            "en": "80 is the simple average of 79 and 81. The two isotopes are not exactly equally common, so each mass must count by its share. Bromine-79 is slightly more common, so the average is a little below 80."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "p3",
+          "strategy": {
+            "en": "Add the two shares to get the average atomic mass."
+          }
+        }
+      ]
     }
   ],
+  "explanation": {
+    "en": "Multiply each mass by its percentage and add: (79 × 50.7/100) + (81 × 49.3/100) = 40.053 + 39.933 = 79.986, which is 79.99 u to two decimal places. The simple average of 79 and 81 would be 80, and the real average is a little less because bromine-79 is slightly more common. No bromine atom has a mass of 79.99 u."
+  },
   "tags": [
     "weighted-average",
     "isotopes",
@@ -25,6 +175,7 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
   }
 }

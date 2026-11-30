@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-022",
+  "type": "assertion-reason@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "diffusion-and-osmosis",
+  "difficulty": "olympiad",
+  "bloomLevel": "evaluate",
+  "estimatedTimeSec": 120,
+  "assertion": {
+    "en": "Four cells A, B, C and D touch in a row. A selectively permeable membrane separates each pair. Their solute is 2, 7, 4 and 9 per cent. Cell B gains water from cell A and loses water to cell C."
+  },
+  "reason": {
+    "en": "Across each membrane, water moves toward the side with more solute."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "The Assertion is not true. Work out the direction across each membrane, one pair at a time."
+    },
+    "b": {
+      "en": "The Assertion is not true, so the two statements cannot both be true."
+    },
+    "c": {
+      "en": "The Reason is true. Water does move toward the side with more solute."
+    }
+  },
+  "explanation": {
+    "en": "Check each pair alone. Water moves from A to B, because B has more solute. Water moves from C to B, because B has 7 per cent and C has 4 per cent. So cell B gains water from both of its neighbours. The Assertion is false and the Reason is true."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-022.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Take the pairs A and B, B and C, and C and D one at a time. Do not follow one flow of water through the chain."
+    },
+    {
+      "en": "In each pair, the water goes toward the cell with more solute."
+    }
+  ],
+  "tags": [
+    "osmosis",
+    "net-movement",
+    "reasoning"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:25.549Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

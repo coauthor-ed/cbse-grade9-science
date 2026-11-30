@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-035",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "conservation-mechanical-energy",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "The mechanical energy of an object is defined as the sum of its kinetic energy and potential energy."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "When an apple falls freely from a tree under gravity alone, its total mechanical energy increases continuously as its speed increases."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "At the peak of its vertical flight, a stone thrown vertically upwards has maximum potential energy and zero kinetic energy."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "In real-world pendulums, oscillations gradually die down because mechanical energy is converted into thermal energy and sound due to air resistance and pivot friction."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Mechanical energy is defined as $E = K + U$. During free fall under gravity with no other forces acting, total mechanical energy is conserved: potential energy decreases while kinetic energy increases by the exact same amount, so the second statement is false. At the top of a vertical trajectory, the stone comes to rest momentarily ($v = 0$), meaning $K = 0$ while height $h$ and potential energy $mgh$ reach their maximum. In real oscillations, friction and air resistance dissipate mechanical energy into heat and sound, eventually bringing the pendulum to rest."
+  },
+  "hints": [
+    {
+      "en": "Recall the definition of mechanical energy and the condition under which it stays constant."
+    },
+    {
+      "en": "Consider what happens to speed and height at the topmost point of vertical motion."
+    }
+  ],
+  "tags": [
+    "conservation-mechanical-energy",
+    "definitions",
+    "free-fall",
+    "energy-dissipation"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

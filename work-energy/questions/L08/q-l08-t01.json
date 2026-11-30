@@ -1,0 +1,98 @@
+{
+  "id": "q-l08-t01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "_comment": "P-144 thinking layer. New item after q-l08-s03: lever-arm-whole-length and ma-ratio-inverted traps.",
+  "stem": {
+    "en": "A crowbar is 1.2 m long. Its fulcrum is 0.3 m from the end that sits under the rock, and you push down on the other end. Ignore the bar's own weight. What is the mechanical advantage of the crowbar?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "4"
+      },
+      "isCorrect": false,
+      "misconception": "lever-arm-whole-length",
+      "feedback": {
+        "en": "This uses the whole bar, 1.2 m, as the effort arm. An arm is measured from the fulcrum: the effort arm is $1.2 - 0.3 = 0.9$ m, so $MA = 0.9 \\div 0.3 = 3$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "about 0.33"
+      },
+      "isCorrect": false,
+      "misconception": "ma-ratio-inverted",
+      "feedback": {
+        "en": "This divides the load arm by the effort arm. $MA = \\dfrac{\\text{effort arm}}{\\text{load arm}}$ $= \\dfrac{0.9}{0.3}$ $= 3$. A crowbar helps you, so its MA is more than 1."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "3"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "0.25"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This divides the load arm by the whole bar. The effort arm is $1.2 - 0.3 = 0.9$ m, and $MA = \\dfrac{\\text{effort arm}}{\\text{load arm}}$ $= \\dfrac{0.9}{0.3}$ $= 3$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The load arm is the distance from the fulcrum to the rock, 0.3 m. The effort arm is the distance from the fulcrum to your hand: $1.2 - 0.3 = 0.9$ m. $MA = \\dfrac{\\text{effort arm}}{\\text{load arm}}$ $= \\dfrac{0.9}{0.3}$ $= 3$. Your push only needs to be a third of the rock's weight."
+  },
+  "hints": [
+    {
+      "en": "Each arm is measured from the fulcrum. How far is your hand from the fulcrum?"
+    },
+    {
+      "en": "$MA = \\dfrac{\\text{effort arm}}{\\text{load arm}}$."
+    }
+  ],
+  "tags": [
+    "lever",
+    "mechanical-advantage"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": []
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The effort arm is the whole bar, 1.2 m."
+      },
+      "feedback": {
+        "en": "An arm runs from the fulcrum to the force. Your hand is $1.2 - 0.3 = 0.9$ m from the fulcrum."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The effort arm is $1.2 - 0.3 = 0.9$ m, and $0.9 \\div 0.3 = 3$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "MA is the shorter arm divided by the longer arm."
+      },
+      "feedback": {
+        "en": "$MA = \\dfrac{\\text{effort arm}}{\\text{load arm}}$. With the longer arm on your side, MA is more than 1."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
+}

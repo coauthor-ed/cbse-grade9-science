@@ -21,6 +21,7 @@ export class PairsCountScene extends SvgScene {
   async setup() {
     await super.setup();
     this.ctl = ctlBar(this, [{ kind: 'range', id: 'pairs', label: 'Pairs', min: 1, max: 23, step: 1, value: 3, read: (v) => String(v), say: (v) => `${v} pairs` }], (id, v) => { this._n = v; this.repaint(); });
+    this.ctl.el.querySelector('input')?.setAttribute('data-narr', 'slider');
     this.enter(this.stepIndex); this.repaint();
   }
   css() { return '.svs { padding: 6px; } .sim-dom-root--portrait.svs { padding: 2px 0; }'; }

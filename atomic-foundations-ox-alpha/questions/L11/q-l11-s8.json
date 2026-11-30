@@ -12,14 +12,20 @@
       "text": {
         "en": "1 pair, because one shared pair is enough to make a bond."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "One shared pair is enough to make a bond, but here it is not enough to fill the shell. With 1 pair, each nitrogen atom counts its own 5 electrons plus 1 from the pair, which is 6, and an octet needs 8."
+      }
     },
     {
       "id": "b",
       "text": {
         "en": "2 pairs, because every gas molecule has a double bond, as oxygen does."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "The number of pairs depends on how many electrons each atom needs, not on the substance being a gas. Oxygen needs 2 more and so has a double bond, but hydrogen and chlorine gases have single bonds. With 2 pairs, each nitrogen atom would count 5 + 2 = 7, which is still 1 short of 8."
+      }
     },
     {
       "id": "c",
@@ -33,12 +39,15 @@
       "text": {
         "en": "5 pairs, because each atom shares all its valence electrons."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "If each atom shared all 5 of its valence electrons, each atom would count its own 5 plus 5 from the other, which is 10. That is more than an octet, so atoms share only as many electrons as they need to reach 8."
+      }
     }
   ],
   "correctOptionId": "c",
   "explanation": {
-    "en": "Each nitrogen atom has 5 valence electrons and needs 3 more for an octet, so each shares 3. That makes 3 shared pairs, a triple bond, drawn N≡N. Each atom then counts 8: its 2 unshared electrons plus the 6 in the bond. With 1 pair, each atom would have only 6. Oxygen has a double bond because it needs 2, and hydrogen and chlorine gases have single bonds, so not every gas is the same. Sharing all 5 would give each atom 10, more than an octet."
+    "en": "Each nitrogen atom has 5 valence electrons and needs 3 more for an octet, so each shares 3. That makes 3 shared pairs, a triple bond, drawn N≡N. Each atom then counts 8: its 2 electrons that are not shared plus the 6 in the bond. With 1 pair, each atom would have only 6. Oxygen has a double bond because it needs 2, and hydrogen and chlorine gases have single bonds, so not every gas is the same. Sharing all 5 would give each atom 10, more than an octet."
   },
   "hints": [
     {
@@ -53,6 +62,8 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true
 }

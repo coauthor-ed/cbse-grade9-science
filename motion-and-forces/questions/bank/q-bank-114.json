@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-114",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "forces-on-a-system",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Two boxes tied by a string are pulled by 40 N. The tension is 15 N. Which force gives the acceleration of the whole system?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "15 N"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The tension is an internal force. It does not change the motion of the system."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "40 N"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Only the outside force counts. The tension stays inside the system."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "55 N"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Do not add the tension. It is an internal force."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "25 N"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Do not subtract the tension. It is an internal force, so it is left out."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The tension is an internal force of the system, so it is left out. Only the external force of 40 N decides the acceleration of the whole system."
+  },
+  "hints": [
+    {
+      "en": "Is the string inside the system or outside it?"
+    }
+  ],
+  "tags": [
+    "system-of-objects",
+    "internal-forces"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:19.794Z"
+  }
+}

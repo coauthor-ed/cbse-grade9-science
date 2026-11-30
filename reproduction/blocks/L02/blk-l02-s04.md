@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## Threads in the nucleus
 
-Inside the nucleus of a cell are **chromosomes**, thread-like structures that carry genetic information. This cell is drawn with only four of them, so that you can count.
+Inside the nucleus of a cell are <!-- CUE:focus.chromosome -->**chromosomes**, thread-like structures that carry genetic information. <!-- CUE:focus.cell -->This cell is drawn with only four of them, so that you can count.
 
 <!-- STEP -->
 ## Each one is copied

@@ -3,9 +3,9 @@
 <!-- STEP -->
 ## The answer is 9.1 %
 
-Press the button and watch the bar. The salt slice stays 10 g long, but the whole bar grows from 100 g to 110 g.
+Press the button and watch the <!-- CUE:focus.bar -->bar. The salt slice stays 10 g long, but the whole bar grows from 100 g to 110 g.
 
-"Still 10 %" is the answer most people give, because the salt did not change. But the percentage compares the salt with the **whole solution**, and the whole solution got bigger. 10 g out of 110 g is 9.1 %.
+"Still 10 %" is the answer most people give, because the salt did not change. But the <!-- CUE:focus.reading -->percentage compares the salt with the **whole solution**, and the whole solution got bigger. 10 g out of 110 g is 9.1 %.
 
 **The bottom of the fraction is always the solution, not the solvent.**
 

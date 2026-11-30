@@ -1,0 +1,25 @@
+{
+  "id": "blk-l11-d01",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "first-law-of-motion",
+  "board": "CBSE",
+  "markdown": {
+    "en": "# Suppose a push were needed\n\n<!-- STEP id=\"smooth\" -->\nLet us test the idea that a moving object needs a push to keep moving. A ball rolls down a short ramp onto a long, level floor with no friction. On the floor, nothing pushes it. If a push were needed, the ball would slow down and stop.\n\nWatch the dots it leaves at equal times on the floor. They stay equally spaced, and its v arrow stays the same length: the ball keeps the same speed with no push at all. The picture holds the ball still near the end of the floor so that you can look at the dots. It did not slow down there: the last gap between the dots is as wide as the first. The floor goes on past the picture, and so would the ball.\n\n<!-- STEP id=\"floors\" -->\nNow the same ball, at the same speed, rolls onto four floors. On a rough floor it stops soonest. On tiles it goes farther, and on ice farther still. On the first three floors the dots crowd closer together before the ball stops at its stop line. On the floor with no friction the dots never crowd together and there is no stop line: the ball does not slow down at all. Near the end it turns into the coin stack from the earlier thought experiment, which would do the same. The picture holds it still there so that you can look at the dots; with no friction it would go on at the same speed.\n\n**What stops a moving ball is friction, a force that acts against its motion. Take the friction away, and no push is needed to keep it moving.**\n"
+  },
+  "simulation": {
+    "src": "simulations/L11/GalileoScene.js",
+    "position": "right"
+  },
+  "mediaStep": 0,
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

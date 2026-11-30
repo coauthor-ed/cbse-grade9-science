@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-089",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "using-the-second-law",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "The same ball, at the same speed, is stopped in twice the time. What happens to the force needed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It becomes double"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A longer time gives a smaller acceleration. So the force gets smaller, not larger."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It becomes half"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Twice the time gives half the acceleration, so the force is half."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It stays the same"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The change in velocity is the same, but it now takes longer. So the acceleration changes."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It becomes one-fourth"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Twice the time halves the acceleration. It does not make it one-fourth."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The change in velocity is the same. The acceleration is the change in velocity divided by the time. Twice the time gives half the acceleration. By $F = ma$, the force is also half."
+  },
+  "hints": [
+    {
+      "en": "First ask what happens to the acceleration when the time is doubled."
+    }
+  ],
+  "tags": [
+    "second-law-of-motion",
+    "force-and-stopping-time"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:16.672Z"
+  }
+}

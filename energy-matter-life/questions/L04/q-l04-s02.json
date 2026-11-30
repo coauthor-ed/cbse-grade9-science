@@ -1,0 +1,32 @@
+{
+  "id": "q-l04-s02",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "On an equinox, one square metre of ground at the equator receives 3.6 × 10⁶ J of sunlight in one hour at noon. At latitude 60°, the same beam spreads over 2 m² of ground. How much energy does each square metre there receive in that hour?"
+  },
+  "expectedValue": 1800000,
+  "tolerance": 20000,
+  "unit": "J",
+  "explanation": {
+    "en": "The energy in the beam stays the same, but it is shared over 2 m² of ground. So each square metre receives 3.6 × 10⁶ ÷ 2 = 1.8 × 10⁶ J (1800000 J), half of what the equator receives. Air losses are ignored here."
+  },
+  "hints": [
+    {
+      "en": "Keep the energy in the beam the same and share it over the larger area."
+    }
+  ],
+  "tags": [
+    "insolation",
+    "latitude",
+    "footprint",
+    "calculation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:50.185Z",
+    "reviewedBy": "review-bar"
+  }
+}

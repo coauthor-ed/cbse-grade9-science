@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-045",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "animal-reproductive-strategies",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "In a village in Assam, a frog lays thousands of eggs in a pond and leaves them. Nearby, a pair of pigeons lays 2 eggs and feeds the chicks. Which is most likely?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A larger share of the frog's eggs grow up, as there are more of them."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "More frog young may survive in number, but most of its eggs are lost. The share that grows up is small."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A larger share of the pigeon eggs grow up, as they are protected and fed."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Bird eggs are fertilised inside the body and the young are cared for, so most of them have a good chance."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The same share grows up in both, as all eggs face the same dangers."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Frog eggs in water can be washed away or eaten. The pigeon eggs are guarded in a nest."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "None of the frog's eggs grow up, as no one feeds the tadpoles."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Some do grow up. A tadpole is a larva that finds its own food in the pond."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "With external fertilisation, a frog lays a very large number of eggs, but many are destroyed by water currents or eaten by other animals, so survival is low. Birds have internal fertilisation, lay few eggs and care for the young, so survival is moderate to high."
+  },
+  "hints": [
+    {
+      "en": "Think about what happens to eggs left in a pond, and to eggs kept in a nest."
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19 (lead spot check): percent-of-N numeric (robin eggs, 34/40) replaced; the chapter computes no percentages. Now an mcq on the same idea (many eggs and low survival vs few eggs with care), source Table 11.4; key b"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

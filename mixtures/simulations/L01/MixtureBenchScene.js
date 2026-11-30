@@ -163,6 +163,30 @@ export class MixtureBenchScene extends SimScene {
     if (answer && this.stage === S_WHY) this._zoom(ctx, c);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn.
+  // b1 (S_SEE, the answer): the three beakers with their paper labels (glass y 152..392,
+  // label at y 416, 31 high). b2 (S_WHY): the close-up - the beam (its leading edge from
+  // this._zoomT, the field enter() already resets), the particles it meets, and the eye.
+  narrParts() {
+    if (this._mount === 'answer' && this.stage === S_WHY) {
+      const u = clamp01(this._zoomT / ZOOM_S);
+      const front = ZOOM.x + ZOOM.r - (ZOOM.r * 2 + 20) * clamp01(u / 0.45);
+      return {
+        'beam': [front - 12, ZOOM.beam - 23, (ZOOM.x + ZOOM.r + 12) - (front - 12), 46],
+        'particles': [209, 128, 263, 84],
+        'eye': [278, 350, 124, 132],
+      };
+    }
+    return {
+      'beaker-a': [31, 140, 174, 304],
+      'beaker-b': [241, 140, 174, 304],
+      'beaker-c': [451, 140, 174, 304],
+      'beam': null,
+      'particles': null,
+      'eye': null,
+    };
+  }
+
   _beaker(ctx, c, b, lit) {
     const look = benchLiquid(c, b.key);
     drawBeaker(ctx, c, b.box, {});

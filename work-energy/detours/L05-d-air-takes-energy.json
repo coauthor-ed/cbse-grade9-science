@@ -1,0 +1,15 @@
+{
+  "id": "L05-d-air-takes-energy",
+  "type": "detour@1",
+  "kind": "refute",
+  "_comment": "P-144 05A. Fork on q-l05-s02 misconception mechanical-energy-always-conserved. Suppose K + U is conserved in real air, follow it (ball and paper land together at 10 m/s), test it (the paper drifts down, count its energy), then where the energy went and when the rule is exact, then a check question.",
+  "blocks": [
+    { "blockRef": "blocks/L05/blk-l05-d1a.json" },
+    { "blockRef": "blocks/L05/blk-l05-d1b.json" },
+    { "blockRef": "blocks/L05/blk-l05-d1c.json" },
+    { "blockRef": "questions/L05/q-l05-d01.json" }
+  ],
+  "authoring": {
+    "status": "human-approved"
+  }
+}

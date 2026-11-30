@@ -1,0 +1,55 @@
+{
+  "id": "blk-l10-s05",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L10/blk-l10-s05.md",
+  "simulation": {
+    "src": "simulations/L10/EutrophicationScene.js",
+    "position": "below"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": 0,
+      "ask": {
+        "en": "Will more algae mean more oxygen in the lake?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "Yes, more green life means more oxygen"
+          },
+          "reply": {
+            "en": "Only for a short time, near the top. Watch what happens below."
+          },
+          "tag": "more-algae-more-oxygen"
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "No, the oxygen will fall"
+          },
+          "reply": {
+            "en": "Yes. Watch why it falls."
+          }
+        },
+        {
+          "id": "z",
+          "text": {
+            "en": "No, it will stay the same"
+          },
+          "reply": {
+            "en": "Watch the lake. The oxygen does change."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:23.060Z",
+    "reviewedBy": "review-bar"
+  }
+}

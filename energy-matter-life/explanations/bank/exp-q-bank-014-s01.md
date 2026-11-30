@@ -1,0 +1,1 @@
+**Step 1: what is the same for both panels.** The two panels have the same area, and both face the Sun squarely. So the angle of the sunlight and the size of the panel cannot make one panel get more than the other. Only the path of the sunlight is different.

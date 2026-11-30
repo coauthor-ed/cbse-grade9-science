@@ -1,0 +1,104 @@
+{
+  "id": "q-l09-s06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "Four changes are seen in one field. Which one brings new nitrogen from the air into the soil?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Ammonia appears as dead roots rot"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This returns nitrogen that was already in the living world. It is ammonification."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Root nodules on moong make ammonia"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Rhizobium in the nodules fixes nitrogen gas from the air."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Bacteria change ammonia into nitrite"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This changes nitrogen already in the soil. It is part of nitrification."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Bacteria change nitrate into nitrogen gas"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This sends nitrogen out of the soil into the air. It is denitrification."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Only nitrogen fixation brings new nitrogen in from the air. Rhizobium in root nodules converts N2 into ammonia. Nitrification and ammonification only change nitrogen that is already in the soil or in living matter, and denitrification sends it back to the air."
+  },
+  "hints": [
+    {
+      "en": "Which step starts with nitrogen gas?"
+    },
+    {
+      "en": "Which of the four adds nitrogen, and does not only change or remove it?"
+    }
+  ],
+  "tags": [
+    "nitrogen-cycle",
+    "fixation",
+    "nitrification",
+    "ammonification",
+    "denitrification",
+    "leaching"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:17.834Z",
+    "reviewedBy": "review-bar"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Only fixation uses nitrogen gas from the air. Rhizobium in the root nodules changes N2 into ammonia."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Rotting roots bring nitrogen into the field, so that nitrogen is new from the air."
+      },
+      "feedback": {
+        "en": "Rotting returns nitrogen that was already in the plants. It was not new from the air."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Any change that makes nitrate counts, because nitrate is the form that plants use."
+      },
+      "feedback": {
+        "en": "Nitrate made from ammonia uses nitrogen that is already in the soil. New nitrogen from the air comes only by fixation."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

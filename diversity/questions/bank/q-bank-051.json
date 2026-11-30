@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-051",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "animal-phyla-and-chordates",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Look at four animals: a crab, a sea urchin, Amphioxus and a tiger. Which statement about them is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The sea urchin and the tiger are chordates, as both have a skeleton inside." },
+      "isCorrect": false,
+      "feedback": { "en": "A sea urchin has hard plates inside, but plates are not a notochord. It stays with the non-chordates." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Two of them are chordates, and only the tiger has a backbone." },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. Amphioxus and the tiger have a notochord at least once in life. Only the tiger has a backbone." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Amphioxus and the tiger both have a backbone, as both are chordates." },
+      "isCorrect": false,
+      "feedback": { "en": "Being a chordate needs a notochord, not a backbone. Amphioxus has no backbone." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Only the tiger is a chordate, since a chordate needs a backbone." },
+      "isCorrect": false,
+      "feedback": { "en": "Amphioxus has a notochord and no backbone, and it is still a chordate." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Ask three questions on their own. Notochord at least once in life: Amphioxus and the tiger, so these two are chordates. Backbone: only the tiger, so only the tiger is a vertebrate. Hard parts inside: the sea urchin and the tiger, but this does not decide anything about a notochord. The crab's hard skeleton is outside."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-051.json" } ]
+  },
+  "hints": [
+    { "en": "First ask which of them has a notochord at least once in life." },
+    { "en": "Then ask, on its own, which of them has a backbone." }
+  ],
+  "estimatedTimeSec": 90,
+  "tags": ["chordata", "notochord", "backbone", "echinodermata"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

@@ -13,6 +13,47 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": "isotopes",
+      "ask": {
+        "en": "In the picture the nucleus looks like a large part of the whole atom. Is a real nucleus that large compared with its atom?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "No. A real nucleus is much smaller than the picture shows."
+          },
+          "reply": {
+            "en": "Right. In Lesson 4 you saw that the nucleus is about one lakh times smaller across than the atom. The picture draws it large so that you can count the protons and neutrons."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "Yes. The nucleus takes up most of the size of an atom."
+          },
+          "tag": "nucleus-is-large",
+          "reply": {
+            "en": "The picture is drawn this way only so that the particles can be counted. Lesson 4 showed that the nucleus is about one lakh times smaller across than the atom, so most of the atom is empty space around it."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Nobody can say, because nobody can see an atom."
+          },
+          "reply": {
+            "en": "Nobody sees an atom, but its parts can still be measured. In Lesson 4 Rutherford worked out the sizes, and the nucleus came out about one lakh times smaller across than the atom."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ]
 }

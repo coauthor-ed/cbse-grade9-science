@@ -1,0 +1,25 @@
+{
+  "id": "q-bank-054",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "chapterId": "iesc1-ch8",
+  "topicId": "shells-valency",
+  "bloomLevel": "analyze",
+  "stem": { "en": "An atom has 2 electrons in its M-shell, and M is its outermost shell. What is its atomic number, what is its valency, and what does it tend to do?" },
+  "options": [
+    { "id": "a", "text": { "en": "Atomic number 12, valency 2: it tends to lose its 2 valence electrons." } },
+    { "id": "b", "text": { "en": "Atomic number 12, valency 6: it tends to gain 6 electrons to reach 8." }, "feedback": { "en": "With fewer than 4 valence electrons, an atom tends to lose them. Gaining 6 is much harder than losing 2." } },
+    { "id": "c", "text": { "en": "Atomic number 4, valency 2: it tends to lose its 2 valence electrons." }, "feedback": { "en": "M starts only after L is full. So K holds 2 and L holds 8 before the 2 in M." } },
+    { "id": "d", "text": { "en": "Atomic number 12, valency 0: its L-shell already holds an octet." }, "feedback": { "en": "Only the outermost shell counts. Here that is M, with 2 electrons, not L." } }
+  ],
+  "correctOptionId": "a",
+  "explanation": { "en": "M starts to fill only after K and L are full. So the atom has 2 in K, 8 in L and 2 in M: 2,8,2. That is 12 electrons, so the atomic number is 12. It has 2 valence electrons, fewer than 4, so it tends to lose them. Then the full L-shell is on the outside. It loses 2, so its valency is 2." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-054.json" } ] },
+  "hints": [
+    { "en": "Before any electron reaches M, how many must already sit in K and in L?" },
+    { "en": "Which shell's electrons are the valence electrons here?" }
+  ],
+  "tags": ["configuration", "valency", "reverse-reasoning"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

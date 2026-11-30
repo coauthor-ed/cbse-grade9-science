@@ -1,0 +1,48 @@
+{
+  "id": "q-bank-124",
+  "type": "assertion-reason@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "free-body-diagrams-and-pulleys",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "When a lift speeds up upward, a person's weight $mg$ becomes larger."
+  },
+  "reason": {
+    "en": "A scale reads the normal force, and the normal force becomes larger than $mg$."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "The Assertion is false. The weight $mg$ stays the same. Only the normal force changes."
+    },
+    "b": {
+      "en": "The Assertion is false. The weight $mg$ stays the same, so the two statements are not both true."
+    },
+    "c": {
+      "en": "The Reason is true. The scale reads the normal force, and it is larger than $mg$ here."
+    }
+  },
+  "explanation": {
+    "en": "The weight $mg$ does not change when the lift moves. The scale reads the normal force $N = m(g + a)$. That is larger than $mg$, so the person feels heavier. The Assertion is false and the Reason is true."
+  },
+  "hints": [
+    {
+      "en": "Which quantity does the scale read: $mg$ or the normal force?"
+    }
+  ],
+  "tags": [
+    "apparent-weight",
+    "normal-force"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:21.055Z"
+  }
+}

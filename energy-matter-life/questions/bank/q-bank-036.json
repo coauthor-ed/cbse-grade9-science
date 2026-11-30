@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-036",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "chapterId": "iesc1-ch13",
+  "topicId": "atmosphere-layers-greenhouse",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "The air at the ground is 32 °C. It gets 6.5 °C colder for every km of height. Find the air temperature 8 km up, in °C."
+  },
+  "expectedValue": -20,
+  "tolerance": 0.5,
+  "unit": "°C",
+  "explanation": {
+    "en": "The fall over 8 km is 6.5 x 8 = 52 °C. The air there is 32 - 52 = -20 °C."
+  },
+  "hints": [
+    {
+      "en": "First find how many degrees the air falls over 8 km. Then take that from 32."
+    }
+  ],
+  "tags": [
+    "troposphere",
+    "temperature-with-height"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "wrongValues": [
+    {
+      "value": 25.5,
+      "tol": 0.5,
+      "feedback": {
+        "en": "25.5 takes the fall for only 1 km. The air falls 6.5 degrees for every km, so multiply by 8."
+      }
+    },
+    {
+      "value": 84,
+      "tol": 0.5,
+      "feedback": {
+        "en": "84 adds the fall to 32. The air gets colder with height, so subtract the fall."
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-061",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "menstrual-cycle-and-pregnancy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Why is breastfeeding important for a newborn baby?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It means the baby need not be vaccinated."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Newborns must still be vaccinated on time. Milk does not take the place of this."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It gives full nutrition and protects from disease."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. A mother's milk gives complete nutrition and protects the baby from many diseases."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is needed only until the baby can sit up."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Breastfeeding is not stopped at a fixed sign like this. What matters is what the milk gives."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It should be mixed with water from the first week."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A mother's milk is complete food for a newborn. It does not need to be mixed with water."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "After birth, a baby needs special care. Breastfeeding is essential because a mother's milk gives complete nutrition and protects the baby from many diseases. Newborns must also be kept warm, vaccinated on time and handled gently."
+  },
+  "hints": [
+    {
+      "en": "Think of two things a mother's milk gives the baby."
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: key no longer the longest option; distractors are real mistakes; stem shortened",
+      "P-018 2026-11-19: option ids a-d, key moved to b, plain feedback (no antibodies, immunity, diarrhoeal)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

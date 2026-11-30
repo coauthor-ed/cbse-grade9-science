@@ -20,6 +20,6 @@ A sponge is multicellular, but its cells are not organised into tissues or organ
 <!-- STEP -->
 ## Could It Live on Land?
 
-Your book asks if a sponge could survive on land. Press **Stop the water** and watch what stops reaching the cells.
+Your book asks if a sponge could survive on land. <!-- CUE:focus.all -->Press **Stop the water** and watch what stops reaching the cells.
 
 Without moving water, nothing brings food or oxygen and nothing takes the waste away. So a sponge could not survive on land.

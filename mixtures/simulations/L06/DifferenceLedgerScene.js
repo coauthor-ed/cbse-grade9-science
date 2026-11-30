@@ -78,6 +78,15 @@ export class DifferenceLedgerScene extends SimScene {
     else this._mudScene(ctx, c);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. S_BRASS: the brass block
+  // (170,278,340,150). S_MUD: the tube (112,112,160,332) with its "still cloudy" pill at y 70.
+  // +12 -> below. The tool pills on S_BRASS are callouts, left to the veil.
+  narrParts() {
+    if (this.stage === S_BRASS) return { 'brass': [158, 266, 364, 174] };
+    if (this.stage === S_MUD) return { 'tube': [100, 47, 184, 409] };
+    return {};
+  }
+
   _table(ctx, c) {
     const it = ITEMS.find((i) => i.id === this._pick);
     drawCard(ctx, c, 40, 22, 600, 148, 1, { accent: it ? c.good : c.accent });

@@ -56,6 +56,7 @@ export class PistonTubeScene extends SimScene {
       densityShade: true, tags: st === 1 ? { C: 'C', R: '' } : true });
     ctx.restore();
     this.strokeCue(ctx, c, F, tl);
+    this.nfPos = pos;
     this.waveProbe = { t: tl, regions: s.regions.map((g) => ({ kind: g.kind, x: +g.x.toFixed(1), tagged: !!g.tagged })), minGap: s.minGap };
   }
 
@@ -63,7 +64,24 @@ export class PistonTubeScene extends SimScene {
     this.student(ctx, c, handAt(POS0), () => drawPistonTube(ctx, c, { ...TUBE, pos: POS0 }));
     drawParticleStrip(ctx, c, { ...STRIP, field: null, tube: false, spacing: 15, r: 4.4 });
     pill(ctx, c, 'average density', TUBE.x + TUBE.len / 2 + 20, STRIP.y - 40, { bg: c.raised, size: 28, display: true });
+    this.nfPos = POS0;
     this.waveProbe = { t: 0, regions: [] };
+  }
+
+  /** Focus parts (canvasFocus.js), design px, for the frame just drawn. A region follows its dots. */
+  narrParts() {
+    const top = STRIP.y - 62, h = STRIP.h + 72;
+    const reg = (kind) => {
+      const g = (this.waveProbe?.regions || []).find((r) => r.kind === kind && r.x > STRIP.x + 20 && r.x < STRIP.x + STRIP.w - 20);
+      return g ? [g.x - 58, top, 116, h] : null;
+    };
+    const face = TUBE.x + (this.nfPos ?? POS0);
+    return {
+      'tube': [TUBE.x - 10, STRIP.y - 90, TUBE.len + 20, STRIP.h + 100],
+      'piston': [6, 104, face + 24, FLOOR - 96],   // the piston with you on its handle: the whole figure, never half
+      'compression': reg('C'),
+      'rarefaction': reg('R'),
+    };
   }
 
   /** You, standing at the left end with both hands on the piston handle: the stroke has a doer. */

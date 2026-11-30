@@ -1,0 +1,69 @@
+{
+  "id": "q-end-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Two astronauts stand a few metres apart on the Moon, where there is no air. Their radios are switched off. One shines a torch at the other and shouts. What does the other astronaut notice?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The partner sees the torch light but hears no shout."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Light crosses empty space, but sound needs a medium, and the Moon has no air."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The partner hears the shout but sees no light."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The two are the wrong way round. Light travels in empty space, and sound does not."
+      },
+      "misconception": "sound-needs-no-medium"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The partner sees the light and hears the shout, only faintly."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "With no air there is nothing for the sound wave to travel through, so no sound comes."
+      },
+      "misconception": "sound-needs-no-medium"
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Nothing at all, because the Moon has no air."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Light does not need air, so the partner sees the torch."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Electromagnetic waves, such as light, travel through a vacuum. Sound is a mechanical wave and needs a medium."
+  },
+  "tags": [
+    "end",
+    "light",
+    "sound",
+    "vacuum"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

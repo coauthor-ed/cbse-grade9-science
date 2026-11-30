@@ -1,0 +1,24 @@
+{
+  "id": "q-bank-068",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-crystal",
+  "bloomLevel": "understand",
+  "stem": { "en": "Imagine zooming into salt. Put these in order, from the largest to the smallest." },
+  "items": [
+    { "id": "1", "text": { "en": "A spoonful of salt" } },
+    { "id": "2", "text": { "en": "One grain of salt, about half a millimetre wide" } },
+    { "id": "3", "text": { "en": "A tiny cube of the crystal pattern with 8 ions" } },
+    { "id": "4", "text": { "en": "One chloride ion" } },
+    { "id": "5", "text": { "en": "The nucleus of that chloride ion" } }
+  ],
+  "correctOrder": ["1", "2", "3", "4", "5"],
+  "explanation": { "en": "A spoonful holds many grains. One grain is a single crystal with a huge number of ions in a repeating pattern. A small cube of that pattern with 8 ions is bigger than any one of its ions. Inside the chloride ion, as in any atom, the nucleus is tiny. Most of the ion is empty space around it." },
+  "hints": [
+    { "en": "Each step is a part of the step before it." }
+  ],
+  "tags": ["crystal", "scale", "zoom"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

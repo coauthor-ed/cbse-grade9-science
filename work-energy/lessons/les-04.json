@@ -35,19 +35,28 @@
       "blockRef": "questions/L04/q-l04-s02.json"
     },
     {
-      "blockRef": "blocks/L04/blk-l04-n02.json"
-    },
-    {
       "blockRef": "questions/L04/q-l04-n03.json"
     },
     {
-      "blockRef": "questions/L04/q-l04-s06.json"
+      "blockRef": "questions/L04/q-l04-s06.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "work-always-stored": "detours/L04-d-dragged-box.json",
+          "default": null
+        },
+        "unless": "retired",
+        "rejoin": "retry"
+      }
     },
     {
-      "blockRef": "blocks/L04/blk-l04-s08.json"
+      "blockRef": "blocks/L04/blk-l04-n02.json"
     },
     {
       "blockRef": "questions/L04/q-l04-n04.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s08.json"
     },
     {
       "blockRef": "blocks/L04/blk-l04-s09.json"
@@ -56,10 +65,16 @@
       "blockRef": "questions/L04/q-l04-s03.json"
     },
     {
+      "blockRef": "questions/L04/q-l04-t01.json"
+    },
+    {
       "blockRef": "blocks/L04/blk-l04-s10.json"
     },
     {
       "blockRef": "questions/L04/q-l04-s05.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s10w.json"
     },
     {
       "blockRef": "blocks/L04/blk-l04-s12.json"

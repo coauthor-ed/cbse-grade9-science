@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-091",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "using-the-second-law",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A loaded auto-rickshaw of mass 600 kg moves at 12 m/s. The driver brakes, and it stops in 4 s. Find the braking force, in newtons."
+  },
+  "expectedValue": 1800,
+  "tolerance": 1,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 7200,
+      "tol": 1,
+      "feedback": {
+        "en": "You multiplied the mass by the speed. Divide the change in speed by the time to get the acceleration first."
+      }
+    },
+    {
+      "value": 3,
+      "tol": 0.05,
+      "feedback": {
+        "en": "This is the acceleration. Multiply it by the mass to get the force."
+      }
+    },
+    {
+      "value": 150,
+      "tol": 1,
+      "feedback": {
+        "en": "You divided the mass by the time. Use the change in speed and the time to find the acceleration."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The speed falls from 12 m/s to 0 in 4 s, so the size of the acceleration is $12 / 4 = 3\\ \\text{m/s}^2$. Then $F = ma = 600 \\times 3 = 1800\\ \\text{N}$. The force acts against the motion."
+  },
+  "hints": [
+    {
+      "en": "Find the size of the acceleration from the change in speed and the time."
+    },
+    {
+      "en": "Then use F = ma."
+    }
+  ],
+  "tags": [
+    "second-law-of-motion",
+    "force-and-stopping-time",
+    "numeric"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:16.911Z"
+  }
+}

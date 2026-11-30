@@ -1,0 +1,38 @@
+{
+  "id": "q-bank-078",
+  "type": "assertion-reason@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "first-law-and-inertia",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "A loaded truck is harder to start moving than an empty truck."
+  },
+  "reason": {
+    "en": "For the same force, a larger mass gets a smaller acceleration."
+  },
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Both statements are true. The engine gives the same force in both cases. The loaded truck has a larger mass, so its acceleration is smaller. It changes its velocity more slowly, so it is harder to start."
+  },
+  "hints": [
+    {
+      "en": "Use a = F / m for the same force and two masses."
+    }
+  ],
+  "tags": [
+    "inertia",
+    "mass",
+    "second-law-of-motion"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:15.306Z"
+  }
+}

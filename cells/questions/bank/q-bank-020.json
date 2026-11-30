@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-020",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "diffusion-and-osmosis",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A radish piece weighs 20 g. After an hour in a liquid it weighs 23 g. What does this tell you about the liquid?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "More solute than its cells"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A liquid with more solute pulls water out, and the piece would weigh less."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Less solute than its cells"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The same solute as its cells"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "With equal solute there is no net movement, so the weight would not change."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Its solute entered the cells"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The membrane holds back the solute. The extra weight is water."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The piece gained 3 g, so water moved into the cells. Water moves in when the liquid outside has less solute than the cells. The extra weight is water, because the membrane holds back the solute."
+  },
+  "hints": [
+    {
+      "en": "A gain in weight means water went in. When does water go into cells?"
+    }
+  ],
+  "tags": [
+    "osmosis",
+    "hypotonic"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:25.286Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

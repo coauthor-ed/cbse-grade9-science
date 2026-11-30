@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-045",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "winds-local-planetary",
+  "chapterId": "iesc1-ch13",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Put the steps of one wind circulation loop between the equator and 30 degrees in order, starting with the air at the equator."
+  },
+  "items": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Strong heating makes the air at the equator warm and it rises."
+      }
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "The rising air moves towards the poles at a great height."
+      }
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "The air cools, becomes denser and sinks around 30 degrees."
+      }
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "Air flows back along the ground towards the equator."
+      }
+    }
+  ],
+  "correctOrder": [
+    "c1",
+    "c2",
+    "c3",
+    "c4"
+  ],
+  "explanation": {
+    "en": "Warm air rises at the equator and moves poleward at height. It cools, becomes denser and sinks around 30 degrees. Then it flows back along the ground towards the equator, which completes one circulation cycle."
+  },
+  "hints": [
+    {
+      "en": "Follow one parcel of air: up, across, down, and back along the ground."
+    }
+  ],
+  "tags": [
+    "circulation-loop",
+    "pressure-belts"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "blk-l10-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L10/blk-l10-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Yes, the sea is far too big to change"
+    },
+    {
+      "id": "b",
+      "text": "No, warmer water takes up less CO2"
+    },
+    {
+      "id": "c",
+      "text": "Yes, warmer water takes up more CO2"
+    },
+    {
+      "id": "d",
+      "text": "No, salt water cannot hold any CO2"
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L10/OceanSinkScene.js",
+    "position": "below",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:23.060Z",
+    "reviewedBy": "review-bar"
+  }
+}

@@ -12,9 +12,9 @@ A colloid made of two liquids is called an **emulsion**. The soap is an **emulsi
 <!-- STEP -->
 ## Two names for two parts
 
-Every colloid has two parts. The solute-like part, here the tiny drops of oil, is the **dispersed phase**. The part it is spread through, here the water, is the **dispersion medium**.
+Every colloid has two parts. The solute-like part, here the tiny <!-- CUE:focus.lens -->drops of oil, is the **dispersed phase**. The part it is spread through, here the water, is the **dispersion medium**.
 
-Choose the drops, then the liquid around them, to see which is which.
+<!-- CUE:focus.all -->Choose the drops, then the liquid around them, to see which is which.
 
 <!-- STEP -->
 ## Oil in water, or water in oil

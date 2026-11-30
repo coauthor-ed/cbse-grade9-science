@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-008",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch2",
+  "topicId": "microscopes-and-cell-size",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Two dots are 0.05 mm apart. You look from 25 cm with no lens. What do you see?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Two dots with a clear gap"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The gap is smaller than 0.1 mm, the limit of the eye, so it cannot be seen."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Two dots touching"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The eye cannot tell that there are two dots at all. It sees one."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "One single dot"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Nothing at all"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The dots are visible. Only the gap between them is too small to see."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "From about 25 cm, two points about 0.1 mm apart can be seen as separate. Points closer than this look like a single point. The gap of 0.05 mm is below the limit of resolution of the eye."
+  },
+  "hints": [
+    {
+      "en": "Compare 0.05 mm with the limit of resolution of the eye."
+    }
+  ],
+  "tags": [
+    "limit-of-resolution"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:23.770Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

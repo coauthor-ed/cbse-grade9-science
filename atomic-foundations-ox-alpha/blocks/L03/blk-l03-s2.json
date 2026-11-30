@@ -9,11 +9,17 @@
     },
     {
       "id": "b",
-      "text": "Towards the negative plate, because the rays carry positive charge."
+      "text": "Towards the negative plate, because the rays carry positive charge.",
+      "feedback": {
+        "en": "The rays leave the negative cathode, so they are pushed away from negative charge. That means they carry negative charge, and a negative charge bends towards the positive plate."
+      }
     },
     {
       "id": "c",
-      "text": "They will not bend at all, because the rays are a kind of light."
+      "text": "They will not bend at all, because the rays are a kind of light.",
+      "feedback": {
+        "en": "Light has no charge, so charged plates cannot bend it. These rays do bend, which is the first sign that they are not light."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -21,6 +27,35 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The rays carry negative charge, and a negative charge is pulled towards a positive plate, because opposite charges attract."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The rays move from the cathode to the anode, so they are pulled towards the positive side of the tube."
+      },
+      "feedback": {
+        "en": "The rays do travel towards the anode, but that is the direction they move, not the reason for the bend. The sideways bend between the plates comes from the charge on the rays and the charge on the plates."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Charged plates pull on anything that passes between them, so the rays must bend towards one of them."
+      },
+      "feedback": {
+        "en": "Charged plates act only on things that carry charge, and which way they bend depends on the sign of that charge. Light, with no charge, passes straight through."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

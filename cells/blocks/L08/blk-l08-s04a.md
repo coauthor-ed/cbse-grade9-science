@@ -3,7 +3,7 @@
 <!-- STEP -->
 ## The path of the light
 
-In a school light microscope, the **mirror** sends light up through the slide on the **stage**. The light then passes through the **objective lens** and the **body tube**, and it reaches your eye at the **eyepiece**.
+In a school light microscope, the **mirror** sends light up through the slide on the **stage**. The <!-- CUE:focus.light-ray -->light then passes through the **objective lens** and the **body tube**, and it reaches your eye at the **eyepiece**.
 
 <!-- STEP -->
 ## Two lenses
@@ -15,4 +15,4 @@ The objective lens sits close to the slide, and the eyepiece sits close to your 
 
 The **coarse adjustment knob** makes large movements and the **fine adjustment knob** makes small ones, so that you can bring the slide into focus. Some books print "course", but the word is coarse, which means rough.
 
-You carry the microscope by the **handle**, and the **base** keeps it steady.
+You carry the microscope by the <!-- CUE:focus.handle -->**handle**, and the <!-- CUE:focus.base -->**base** keeps it steady.

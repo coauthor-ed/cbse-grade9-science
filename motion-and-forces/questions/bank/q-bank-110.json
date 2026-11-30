@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-110",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "gravity-and-equal-forces",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A wheat sack has a mass of 25 kg. Find the gravitational force on it, in N. Take $g = 9.8\\ \\text{m/s}^2$."
+  },
+  "expectedValue": 245,
+  "tolerance": 0.5,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 25,
+      "tol": 0.5,
+      "feedback": {
+        "en": "That is the mass in kg. The force is mass times g."
+      }
+    },
+    {
+      "value": 2.55,
+      "tol": 0.05,
+      "feedback": {
+        "en": "You divided the mass by g. Multiply instead: $F = mg$."
+      }
+    },
+    {
+      "value": 250,
+      "tol": 0.5,
+      "feedback": {
+        "en": "You used g = 10. The question gives $g = 9.8\\ \\text{m/s}^2$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The gravitational force is $F = mg = 25 \\times 9.8 = 245\\ \\text{N}$."
+  },
+  "hints": [
+    {
+      "en": "Use $F = mg$."
+    }
+  ],
+  "tags": [
+    "gravitational-force",
+    "weight"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:19.295Z"
+  }
+}

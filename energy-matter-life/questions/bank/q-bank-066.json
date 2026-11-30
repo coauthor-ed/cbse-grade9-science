@@ -1,0 +1,97 @@
+{
+  "id": "q-bank-066",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "topicId": "nitrogen-cycle",
+  "chapterId": "iesc1-ch13",
+  "bloomLevel": "remember",
+  "template": {
+    "en": "When plants and animals die, decomposers break down the dead matter and return {a} to the soil. This step is called {b}."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "ammonia"
+      ],
+      "options": [
+        {
+          "value": "nitrate",
+          "label": {
+            "en": "nitrate"
+          }
+        },
+        {
+          "value": "ammonia",
+          "label": {
+            "en": "ammonia"
+          }
+        },
+        {
+          "value": "nitrogen gas",
+          "label": {
+            "en": "nitrogen gas"
+          }
+        },
+        {
+          "value": "nitrite",
+          "label": {
+            "en": "nitrite"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "expected": [
+        "ammonification"
+      ],
+      "options": [
+        {
+          "value": "nitrification",
+          "label": {
+            "en": "nitrification"
+          }
+        },
+        {
+          "value": "denitrification",
+          "label": {
+            "en": "denitrification"
+          }
+        },
+        {
+          "value": "nitrogen fixation",
+          "label": {
+            "en": "nitrogen fixation"
+          }
+        },
+        {
+          "value": "ammonification",
+          "label": {
+            "en": "ammonification"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Decomposers such as bacteria and fungi break down dead matter and return nitrogen compounds like ammonia to the soil. This is ammonification. Nitrate comes later, from nitrifying bacteria, and nitrogen gas is made from nitrate by denitrifying bacteria."
+  },
+  "hints": [
+    {
+      "en": "The first blank is the compound named in the word ammonification."
+    }
+  ],
+  "tags": [
+    "nitrogen-cycle",
+    "ammonification",
+    "decomposers"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "estimatedTimeSec": 60
+}

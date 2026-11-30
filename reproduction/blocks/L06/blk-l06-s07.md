@@ -18,6 +18,6 @@ In some species, young ones can find their own food as soon as they are born. In
 <!-- STEP -->
 ## Two challenges for all animals
 
-All animals face two basic challenges: the male and female gametes must meet, and the young ones must survive long enough to grow and reproduce. Why might most complex animals and flowering plants use sexual reproduction? Variation helps some individuals in changing conditions, while simple organisms can copy quickly when conditions are good.
+All animals face two basic challenges: the male and female <!-- CUE:focus.gametes -->gametes must meet, and the <!-- CUE:focus.survive -->young ones must survive long enough to grow and reproduce. Why might most complex animals and flowering plants use sexual reproduction? Variation helps some individuals in changing conditions, while simple organisms can copy quickly when conditions are good.
 
 **Next we look at the same two challenges in human beings.**

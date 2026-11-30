@@ -1,0 +1,1 @@
+**Step 3 - One more consequence.** Pick one effect and give its reason in the same sentence. Fewer trees mean less transpiration, which can lead to a decline in local rainfall. Without tree roots to hold the soil together, soil erosion can increase. Habitats may be destroyed, so biodiversity declines. Writing any one of these with its reason earns the third mark.

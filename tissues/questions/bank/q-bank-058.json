@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-058",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "bones-muscles-joints",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Your rib cage is made of bone, yet it moves outward when you breathe in. What lets it move?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Flexible cartilage"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A fixed joint"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A fixed joint does not let bones move. The bones of the skull are joined this way."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Hard, rigid bone"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Rigid bone keeps its shape and cannot bend. It gives strength, not movement."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A tendon at each rib"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A tendon joins a muscle to a bone. The ribs are joined to the spine and breastbone by another tissue."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The ribs are attached to the spine at the back and to the breastbone in front. They are joined by flexible cartilage. This flexibility lets the rib cage expand and contract when we breathe."
+  },
+  "hints": [
+    {
+      "en": "Which soft, flexible tissue joins the ribs to the spine and breastbone?"
+    }
+  ],
+  "tags": [
+    "rib cage"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer D 2026-11-19: key a; source chapter lines 709-715"
+    ],
+    "reviewedAt": "2026-11-19T13:44:24.927Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

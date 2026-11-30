@@ -1,0 +1,42 @@
+{
+  "id": "q-bank-026",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "flower-structure-and-whorls",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "A papaya tree whose flowers all have stamens but no pistil never bears papayas."
+  },
+  "reason": {
+    "en": "Flowers that have stamens but no pistil cannot make pollen."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "Check the Reason. Stamens are exactly the parts that make pollen, so these flowers do make it."
+    },
+    "b": {
+      "en": "The Reason is false. The anthers of the stamens make pollen grains."
+    },
+    "d": {
+      "en": "The Assertion is true. A fruit forms from the ovary of a pistil, and these flowers have none."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is true. A fruit forms from the ovary, which is part of the pistil. Flowers with no pistil have no ovary, so the tree cannot bear papayas. The Reason is false. The stamen is the male part, and its anther makes pollen grains. These flowers can give pollen to papaya flowers on another tree that have a pistil."
+  },
+  "hints": [
+    {
+      "en": "Judge the two statements one at a time. Which part makes pollen?"
+    }
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: new angle away from L04 s05: Reason now false (stamen-only flowers do make pollen), key c; no unisexual/anatomical/botanical words"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

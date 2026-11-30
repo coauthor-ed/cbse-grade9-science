@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-059",
+  "type": "sequence-order@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "bones-muscles-joints",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Put these steps in order, from the first to the last, as a child lifts her arm."
+  },
+  "items": [
+    {
+      "id": "d",
+      "text": {
+        "en": "The tendon passes the pull to the bone"
+      }
+    },
+    {
+      "id": "a",
+      "text": {
+        "en": "Nervous tissue sends a signal to the muscle"
+      }
+    },
+    {
+      "id": "e",
+      "text": {
+        "en": "The bone moves at the joint"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The muscle pulls on its tendon"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The muscle contracts and becomes shorter"
+      }
+    }
+  ],
+  "correctOrder": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+  ],
+  "explanation": {
+    "en": "Nervous tissue gives the instruction. The muscle contracts and becomes shorter, so it pulls on its tendon. The tendon passes the pull to the bone. The bone then moves at the joint."
+  },
+  "hints": [
+    {
+      "en": "Start with the tissue that gives instructions. End with the movement."
+    }
+  ],
+  "tags": [
+    "movement"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer D 2026-11-19: order a b c d e; source chapter lines 574-579 (muscles receive instructions), 601-606 (muscle pull, tendon, bone, joint)"
+    ],
+    "reviewedAt": "2026-11-19T13:44:25.055Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -10,23 +10,57 @@
   "options": [
     {
       "id": "a",
-      "text": "Faster — more weight means more force."
+      "text": "Faster than before.",
+      "misconception": "heavier-falls-faster"
     },
     {
       "id": "b",
-      "text": "Slower — more mass means more inertia to overcome."
+      "text": "Slower than before."
     },
     {
       "id": "c",
-      "text": "At the same rate — the mass cancels out."
+      "text": "At the same rate."
     }
   ],
   "correctOptionId": "c",
   "authoring": {
-    "status": "human-approved",
-    "model": "claude-sonnet-5",
-    "reviewedBy": null,
-    "reviewedAt": "2026-08-20T04:37:11.584Z"
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
   },
-  "deferVerdict": true
+  "deferVerdict": true,
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The pull of the hanging part and the mass it has to move both grow by the same factor."
+      },
+      "feedback": {
+        "en": "Right. Twice the rope's mass gives twice the hanging weight, and that pull has twice the mass to move, so $a = \\text{pull} \\div \\text{mass}$ does not change."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A heavier rope has a heavier hanging part, and a bigger pull makes it go faster."
+      },
+      "feedback": {
+        "en": "The pull does grow, but so does the mass it has to move: twice the hanging weight pulls twice the mass. The two changes cancel."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A heavier rope has more inertia, so it is harder to get moving."
+      },
+      "feedback": {
+        "en": "It does have more inertia, but its hanging part is heavier by the same factor, so it is pulled harder too. The two changes cancel."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

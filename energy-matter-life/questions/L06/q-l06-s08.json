@@ -1,0 +1,145 @@
+{
+  "id": "q-l06-s08",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "prompt": {
+    "en": "Explain how valley and mountain breezes are formed in mountainous regions."
+  },
+  "rubric": [
+    {
+      "id": "surfaces-not-equally-warmed",
+      "label": {
+        "en": "The slopes and the valley floor are not heated or cooled at the same rate, and that difference is what sets the wind in motion"
+      },
+      "level1": {
+        "en": "Do the mountain slopes and the valley floor heat up at the same speed?"
+      },
+      "clue": {
+        "en": "The slopes and the valley floor heat up and cool down at different rates, and this sets the air moving."
+      },
+      "level2Template": {
+        "en": "In mountainous country the slopes and the valley floor do not heat up and cool down at the ___ rate."
+      },
+      "accepted": [
+        "same",
+        "equal",
+        "identical"
+      ]
+    },
+    {
+      "id": "daytime-rises-low-pressure",
+      "label": {
+        "en": "While the sun is up, the sunlit slope is the warmer surface, so the air over it rises and leaves a low pressure region over the slope"
+      },
+      "level1": {
+        "en": "With the Sun on it, which part of the valley is warmer: the slope or the floor? What does warm air do?"
+      },
+      "clue": {
+        "en": "The slope facing the Sun is warmer than the floor, the air over the slope goes up, and that leaves a low pressure region where the air rose."
+      },
+      "level2Template": {
+        "en": "During the day the sunlit slope is the warmer surface, so the air over it rises, creating a region of ___ pressure over the slope."
+      },
+      "accepted": [
+        "low",
+        "lower",
+        "low pressure",
+        "reduced",
+        "low-pressure"
+      ]
+    },
+    {
+      "id": "valley-breeze-flow",
+      "label": {
+        "en": "Cooler air from the valley floor moves up the slope to fill the gap, and that flow is the valley breeze"
+      },
+      "level1": {
+        "en": "If the air over the slope has gone up, where does the cooler air from the valley floor go?"
+      },
+      "clue": {
+        "en": "Cooler air from the valley floor moves up the slopes to replace the rising warm air, and this flow is the valley breeze."
+      },
+      "level2Template": {
+        "en": "Cooler air from the valley floor moves up the slopes to replace it, and this flow is called the ___."
+      },
+      "accepted": [
+        "valley breeze",
+        "valley breezes",
+        "a valley breeze"
+      ]
+    },
+    {
+      "id": "mountain-breeze-flow",
+      "label": {
+        "en": "After sunset the slope is the cooler surface, so its cool dense air flows down into the valley, and that flow is the mountain breeze"
+      },
+      "level1": {
+        "en": "After sunset, which part is cooler, and which way does cool, dense air move?"
+      },
+      "clue": {
+        "en": "After sunset the slopes lose heat faster than the valley floor, so the air over the slopes becomes cool and dense and flows down into the valley. This is the mountain breeze."
+      },
+      "level2Template": {
+        "en": "After sunset the slope is the cooler surface, so its cool dense air flows ___ into the valley - the mountain breeze."
+      },
+      "accepted": [
+        "down",
+        "downhill",
+        "down the slope",
+        "down the slopes",
+        "downwards"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "The rule behind both breezes"
+      },
+      "text": {
+        "en": "The two local winds come from one rule: air over the warmer part of a valley rises, and air over the cooler part becomes dense and flows downhill. The slopes and the valley floor do not heat up and cool down at the same rate."
+      },
+      "rubricId": "surfaces-not-equally-warmed"
+    },
+    {
+      "eyebrow": {
+        "en": "During the day"
+      },
+      "text": {
+        "en": "During the day the sunlit slope is the warmer surface, so the air over it rises and leaves a low pressure region over the slope."
+      },
+      "rubricId": "daytime-rises-low-pressure"
+    },
+    {
+      "eyebrow": {
+        "en": "The valley breeze"
+      },
+      "text": {
+        "en": "Cooler air from the valley floor moves up the slope to replace the air that rose. This daytime flow is the valley breeze."
+      },
+      "rubricId": "valley-breeze-flow"
+    },
+    {
+      "eyebrow": {
+        "en": "After sunset, the reversal"
+      },
+      "text": {
+        "en": "After sunset the slope loses heat faster than the valley floor, so the air over it turns cool and dense and flows down into the valley. This is the mountain breeze."
+      },
+      "rubricId": "mountain-breeze-flow"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:55.057Z",
+    "reviewedBy": "review-bar"
+  },
+  "answerMode": "text"
+}

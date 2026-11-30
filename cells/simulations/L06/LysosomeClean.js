@@ -58,7 +58,7 @@ export class LysosomeClean extends SvgScene {
     const q = rnd(5); for (let i = 0; i < 24; i++) g += ribosome(q() * W, q() * H, 4);
     g += `<g opacity=".7">${mitochondrion(P ? 70 : 90, P ? 52 : 84, P ? 0.9 : 1.2, { rot: 24, seed: 2 })}${mitochondrion(P ? W - 62 : 120, P ? H - 56 : H - 76, P ? 0.9 : 1.2, { rot: -28, seed: 6 })}${golgi(P ? 66 : W - 90, P ? H - 58 : H - 76, P ? 0.72 : 1, {})}</g>`;
     if (step === 0) {
-      g += worn(C.x, C.y, C.s) + scrap(C.x + C.r * 1.02, C.y - C.r * 0.6, 12) + scrap(C.x - C.r * 0.9, C.y + C.r * 0.64, 14) + scrap(C.x + C.r * 0.84, C.y + C.r * 0.7, 10);
+      g += `<g data-narr="worn-mito">${worn(C.x, C.y, C.s)}</g>` + scrap(C.x + C.r * 1.02, C.y - C.r * 0.6, 12) + scrap(C.x - C.r * 0.9, C.y + C.r * 0.64, 14) + scrap(C.x + C.r * 0.84, C.y + C.r * 0.7, 10);
       g += label(C.x, P ? C.y - 62 : C.y - 84, 'Worn-out mitochondrion', { size }) + label(C.x + (P ? 34 : 196), P ? C.y + 116 : C.y + 110, 'Waste', { size }) + leader(C.x + (P ? 40 : 170), P ? C.y + 100 : C.y + 94, C.x + C.r * 0.88, C.y + C.r * 0.78);
     }
     g += '<g data-anim="w"></g>';

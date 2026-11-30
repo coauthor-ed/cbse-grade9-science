@@ -1,0 +1,21 @@
+{
+  "id": "q-bank-042",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "immiscible-sublimation-alloys",
+  "bloomLevel": "understand",
+  "stem": { "en": "A workshop has pieces of brass, bronze and stainless steel. Is each statement true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "A magnet can pull the iron out of a piece of stainless steel." }, "isTrue": false },
+    { "id": "2", "text": { "en": "Brass is about 80 % copper and 20 % zinc." }, "isTrue": true },
+    { "id": "3", "text": { "en": "An alloy is a homogeneous mixture." }, "isTrue": true },
+    { "id": "4", "text": { "en": "A separating funnel can separate bronze, because copper and tin differ in density." }, "isTrue": false }
+  ],
+  "explanation": { "en": "An alloy is a homogeneous mixture of metals, or of a metal and a non-metal: brass is about 80 % copper and 20 % zinc. The metals are mixed evenly all through, so there are no separate parts for a tool to work on. The iron in stainless steel is spread through it, so no iron comes away alone. A funnel needs two layers, and bronze is the same from top to bottom." },
+  "hints": [
+    { "en": "Each method needs parts that are apart from one another. Does an alloy have such parts?" }
+  ],
+  "tags": ["alloys"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten for L06 alloys gap (old item said centrifugation separates liquids, not in source)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

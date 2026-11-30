@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-001",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "two-grains-elements",
+  "bloomLevel": "apply",
+  "stem": { "en": "Two jars hold white powders: finely ground salt and powdered sugar. Which test tells them apart without tasting?" },
+  "options": [
+    { "id": "a", "text": { "en": "Look at each under a lamp" }, "feedback": { "en": "Both powders are small, white grains. Your eyes cannot tell them apart." } },
+    { "id": "b", "text": { "en": "See if each one dissolves" }, "feedback": { "en": "Both powders dissolve in water, so this test gives the same result." } },
+    { "id": "c", "text": { "en": "Bulb test on each in water" } },
+    { "id": "d", "text": { "en": "Weigh a spoon of each" }, "feedback": { "en": "A spoon of each weighs about the same. The mass does not say which is which." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "Dissolve each powder in pure water and dip the electrodes in. Salt water lights the bulb. Sugar water leaves the bulb dark. Looking, dissolving and weighing give the same result for both." },
+  "hints": [
+    { "en": "Which test showed a difference between salt and sugar that your eyes could not see?" }
+  ],
+  "tags": ["bulb-test", "evidence"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

@@ -1,6 +1,6 @@
 // TwinOrganellesScene - blk-l07-n03. Beat 0: a mitochondrion and a chloroplast side by side; two membranes, DNA, ribosomes
 // named. Beat 1: a bacterium above them, the shared DNA and ribosomes lit, the rest dimmed. Beat 2: what differs: cristae
-// and discs, one job each.
+// and discs, one job each. A 2-step block (detour blk-l07-d1) plays beats 0 and 2.
 import { SvgScene } from 'simulations/base/kit/SimSvg.js';
 import { PLANT_COLOR_MAP, label } from '../shared/PlantArt.js';
 import { cwFrame, depthField, bacterium } from '../shared/CellWorld.js';
@@ -10,6 +10,7 @@ const one = (idx) => [{ idx, dwellMs: null }];
 
 export class TwinOrganellesScene extends SvgScene {
   static BEAT_STEP_MAP = [one(0), one(1), one(2)];
+  static BEAT_MAPS = { 2: [one(0), one(2)] }; // 2-step detour blk-l07-d1: side by side, then one job each (no bacterium)
   static WIDTH = 640;
   static HEIGHT = 420;
   static PORTRAIT_WIDTH = 350;

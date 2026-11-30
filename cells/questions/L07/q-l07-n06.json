@@ -26,7 +26,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Yes. Less water in the vacuole means less pressure inside the cell."
+        "en": "Yes, that is right."
       }
     },
     {
@@ -37,6 +37,11 @@
       "isCorrect": false,
       "feedback": {
         "en": "The wall stays in place. Water and pressure are what changed."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose the walls had melted away. Could watering the plant again make its leaves stand up, as it did on the vacuole slide?"
+        }
       }
     },
     {
@@ -68,5 +73,32 @@
     {
       "en": "Which organelle stores most of the water in a plant cell?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The vacuole stores most of the cell's water, and that water keeps the cell firm."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The wall holds the leaf up, so a drooping leaf must have lost its walls."
+      },
+      "feedback": {
+        "en": "The wall stayed the same in the wilting plant. The pressure inside fell."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Cells divide into smaller ones to save room when water is short."
+      },
+      "feedback": {
+        "en": "Drooping happens to the cells already there. No new cells form."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

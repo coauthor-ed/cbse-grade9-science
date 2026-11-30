@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-038",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "pitch-loudness-and-hearing",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "The pitch of a sound is determined by its frequency of vibration: faster vibrations produce a higher-pitched sound."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "Ultrasound consists of sound waves with frequencies below $20\\ \\mathrm{Hz}$ that are too low for human ears to detect."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "Striking a drum skin with greater force increases the amplitude of vibration, producing a louder sound."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "In the ear, the cochlea turns vibrations into electrical signals for the brain."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "The cochlea turns vibrations into electrical signals that go to the brain, so statement on the cochlea is true. Ultrasound is above $20$ kHz, not below $20$ Hz, so that statement is false. Striking a drum harder gives a larger amplitude and a louder sound. Pitch depends on frequency: faster vibrations give a higher pitch."
+  },
+  "hints": [
+    {
+      "en": "Check the difference between ultrasound (above $20\\ 000\\ \\mathrm{Hz}$) and infrasound (below $20\\ \\mathrm{Hz}$)."
+    },
+    {
+      "en": "Recall which part of the ear collects sound waves from the outside air."
+    }
+  ],
+  "tags": [
+    "pitch",
+    "loudness",
+    "audible-range",
+    "ear-anatomy"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: cochlea statement used outer/inner ear (not in chapter); now a true statement from the chapter; explanation rewritten"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

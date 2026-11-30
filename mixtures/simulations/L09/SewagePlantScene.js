@@ -166,6 +166,22 @@ export class SewagePlantScene extends SimScene {
     else this._plant(ctx, c, t);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. Stage S_SETTLE: the first
+  // tank (T1 24,214,196,410) with its "Sedimentation" pill at y 448. Stage S_SORT: the dry bin
+  // (x 136), the wet bin (x 544) and the current item (340,208) with its label at y 340. +12 ->
+  // below.
+  narrParts() {
+    if (this.stage === S_SETTLE) return { 'tank-1': [12, 202, 232, 269] };
+    if (this.stage === S_SORT) {
+      return {
+        'dry-bin': [22, 276, 228, 223],
+        'wet-bin': [430, 276, 228, 223],
+        'item': [262, 136, 156, 228],
+      };
+    }
+    return {};
+  }
+
   _world(ctx, c) {
     const sky = ctx.createLinearGradient(0, 0, 0, GROUND);
     sky.addColorStop(0, c.skyDay);

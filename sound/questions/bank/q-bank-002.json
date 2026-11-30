@@ -1,0 +1,52 @@
+{
+  "id": "q-bank-002",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "sound-production-and-vibration",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A temple bell is struck once. Its rim makes $500$ oscillations each second, and the bell rings. After $3$ s, the priest holds the rim firmly and the ringing stops at once. How many oscillations did the rim make while the bell was ringing?"
+  },
+  "expectedValue": 1500,
+  "tolerance": 0,
+  "unit": "oscillations",
+  "explanation": {
+    "en": "The bell rings only while its rim vibrates. Holding the rim stops the vibration, and the sound stops with it. So the rim vibrated for $3$ s. In that time it made $500 \\times 3 = 1500$ oscillations."
+  },
+  "hints": [
+    {
+      "en": "For how long was the rim vibrating?"
+    },
+    {
+      "en": "Multiply the oscillations in one second by the number of seconds."
+    }
+  ],
+  "tags": [
+    "vibration",
+    "oscillation",
+    "sound-production"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: was a pure proportion close to L01 q-l01-s03; now ties the count to 'sound lasts as long as the vibration'"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 167,
+      "feedback": {
+        "en": "This divides $500$ by $3$. Multiply the oscillations per second by the seconds."
+      }
+    },
+    {
+      "value": 503,
+      "feedback": {
+        "en": "This adds $500$ and $3$. The count grows with time, so multiply."
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "q-bank-034",
+  "type": "match-categorize@1",
+  "chapterId": "iesc1-ch8",
+  "difficulty": "easy",
+  "topicId": "protons-neutrons",
+  "bloomLevel": "remember",
+  "stem": { "en": "Sort each fact to the particle it describes." },
+  "categories": [
+    { "id": "proton", "label": { "en": "Proton" } },
+    { "id": "neutron", "label": { "en": "Neutron" } },
+    { "id": "electron", "label": { "en": "Electron" } }
+  ],
+  "chips": [
+    { "id": "chip-plus", "text": { "en": "Charge of +1" }, "correctCategoryId": "proton" },
+    { "id": "chip-zero", "text": { "en": "No charge at all" }, "correctCategoryId": "neutron" },
+    { "id": "chip-minus", "text": { "en": "Charge of -1" }, "correctCategoryId": "electron" },
+    { "id": "chip-z", "text": { "en": "Its count is the atomic number" }, "correctCategoryId": "proton" },
+    { "id": "chip-1932", "text": { "en": "Found by Chadwick in 1932" }, "correctCategoryId": "neutron" },
+    { "id": "chip-tiny", "text": { "en": "So light its mass can be ignored" }, "correctCategoryId": "electron" },
+    { "id": "chip-around", "text": { "en": "Moves around the nucleus" }, "correctCategoryId": "electron" }
+  ],
+  "explanation": { "en": "The proton has a charge of +1, and the number of protons is the atomic number. The neutron has no charge, and Chadwick found it in 1932. Both sit in the nucleus. The electron has a charge of -1, moves around the nucleus and is so light that its mass can be ignored." },
+  "hints": [
+    { "en": "Start with the charges. Then ask which particle is outside the nucleus." }
+  ],
+  "tags": ["proton", "neutron", "electron"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

@@ -8,6 +8,7 @@
 import { SvgScene } from 'simulations/base/kit/SimSvg.js';
 import { cwFrame, animalCell, plantCell, bacterium, depthField, n1, T, mx } from '../shared/CellWorld.js';
 import { label } from '../shared/PlantArt.js';
+import { tagEl } from 'simulations/base/kit/SimNarration.js';
 
 const one = (i) => [{ idx: i, dwellMs: null }];
 const COLS = ['Bacterial', 'Plant', 'Animal'];
@@ -52,7 +53,7 @@ export class CellCompare extends SvgScene {
 
   async setup() {
     await super.setup();
-    const t = document.createElement('div'); t.className = 'cc-t'; t.setAttribute('role', 'grid'); this.tbl = t;
+    const t = document.createElement('div'); t.className = 'cc-t'; t.setAttribute('role', 'grid'); this.tbl = t; tagEl(t, 'table');
     const cell = (cls, html) => { const d = document.createElement('div'); d.className = cls; d.textContent = html; t.appendChild(d); };
     cell('cc-h', '');
     COLS.forEach((c) => cell('cc-h', c));
@@ -131,7 +132,7 @@ export class CellCompare extends SvgScene {
       const fn = (col) => (n) => { if (!L) return 1; if (!L.cols[col]) return 0.22; if (!L.names) return 1; return L.names.includes(n) ? 1 : 0.22; };
       const bf = fn(0);
       g += bacterium(...at(0), P ? 0.5 : 0.56, { rot: P ? 90 : 0, part: (n) => bf(n === 'nucleus' ? 'nucleoid' : n) });
-      g += plantCell(...at(1), 92 * u, 112 * u, { part: fn(1) });
+      g += `<g data-narr="plant-cell">${plantCell(...at(1), 92 * u, 112 * u, { part: fn(1) })}</g>`;
       g += animalCell(...at(2), 50 * u, { part: fn(2) });
       if (step === 1) {
         const [bx, by] = at(0), k = P ? 0.5 : 0.56;

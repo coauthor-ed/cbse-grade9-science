@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-018",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "plant-and-animal-tissues",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 90,
+  "shuffle": true,
+  "statements": [
+    {
+      "id": "tree-all-life",
+      "text": {
+        "en": "A neem tree grows taller and thicker year after year, all its life."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "dog-all-life",
+      "text": {
+        "en": "A dog keeps getting bigger every year of its life, like a tree."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Most animals grow until they are adult and then stop getting bigger."
+      }
+    },
+    {
+      "id": "few-groups",
+      "text": {
+        "en": "A tree keeps growing because a few groups of its cells keep dividing."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "different-tissues",
+      "text": {
+        "en": "Plants and animals grow in different ways because their growth tissues differ."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "A plant grows all its life, because a few groups of its cells keep dividing. Most animals grow until they are adult and then stop getting bigger. Their growth tissues differ in structure and function."
+  },
+  "hints": [
+    {
+      "en": "Think of a tree you saw ten years ago and a rabbit you saw ten years ago."
+    }
+  ],
+  "tags": [
+    "growth",
+    "plants-and-animals"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:20.113Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

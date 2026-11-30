@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## Repair the Key
 
-This draft key has two weak rules: "lives in water" leads to Fish, and "can it fly?" is the only test for birds. Look at the board to see how the dolphin and the ostrich break it.
+This draft key has two weak rules: "lives in water" leads to Fish, and "can it fly?" is the only test for birds. <!-- CUE:focus.all -->Look at the board to see how the dolphin and the ostrich break it.
 
 <!-- STEP -->
 ## Build Better Tests

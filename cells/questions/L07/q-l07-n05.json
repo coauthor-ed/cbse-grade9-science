@@ -16,7 +16,7 @@
     "reviewedBy": "owner"
   },
   "stem": {
-    "en": "Renu says that all parts of a plant, even roots, contain plastids. Rohit says roots have no plastids, because roots are underground and do not make food. Who is correct?"
+    "en": "Renu says that all parts of a plant, even the parts under the ground, contain plastids. Rohit says the parts under the ground have no plastids, because they get no light and do not make food. Who is correct?"
   },
   "options": [
     {
@@ -27,16 +27,17 @@
       "isCorrect": false,
       "feedback": {
         "en": "Chromoplasts and leucoplasts are plastids too, and they are not green."
-      }
+      },
+      "misconception": "cells-plastids-all-green"
     },
     {
       "id": "b",
       "text": {
-        "en": "Renu, because roots have colourless plastids that store food."
+        "en": "Renu, because underground parts have colourless plastids."
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Yes. Leucoplasts need no light, because they store food and do not make it."
+        "en": "Yes, that is right."
       }
     },
     {
@@ -46,8 +47,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Potato and taro store starch in plastids, under the ground."
-      }
+        "en": "Potato and taro grow under the ground, and their cells store starch in plastids."
+      },
+      "misconception": "cells-plastids-all-green"
     },
     {
       "id": "d",
@@ -62,11 +64,38 @@
   ],
   "correctOptionId": "b",
   "explanation": {
-    "en": "Rohit is thinking only of chloroplasts. Leucoplasts are plastids as well, and they store food, so roots can have them without any light."
+    "en": "Rohit is thinking only of chloroplasts. Leucoplasts are plastids as well, and they store food, so parts under the ground, such as a potato, can have them without any light."
   },
   "hints": [
     {
       "en": "Is every plastid used for making food?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Plastids make food, so they are found only where light reaches."
+      },
+      "feedback": {
+        "en": "Leucoplasts store food and do not make it, so they need no light."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Every plastid is green, and roots are not green."
+      },
+      "feedback": {
+        "en": "Chromoplasts and leucoplasts are plastids, and they are not green."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Leucoplasts store food and need no light, so they can sit in parts under the ground."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

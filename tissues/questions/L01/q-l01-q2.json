@@ -27,6 +27,12 @@
       "isCorrect": false,
       "feedback": {
         "en": "These cells switch between four jobs, so they cannot do any one job as well as a tissue that does only that job. This is the plan where every cell does everything."
+      },
+      "misconception": "tis-every-cell-every-job",
+      "whatIf": {
+        "text": {
+          "en": "Suppose the outer cells also digested food, carried messages and made movement. While they do those jobs, the surface is guarded only part of the time, and germs get in."
+        }
       }
     },
     {
@@ -37,7 +43,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "A tissue is a group of similar cells working together. Cells of different kinds that each work alone do not form a tissue."
-      }
+      },
+      "misconception": "tis-tissue-any-cell-mix"
     },
     {
       "id": "d",
@@ -47,7 +54,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "In a body with tissues the cells are not all alike. Protection is the job of one tissue, not of every cell."
-      }
+      },
+      "misconception": "tis-every-cell-every-job"
     }
   ],
   "explanation": {
@@ -69,5 +77,32 @@
     "aiConversionHash": "3e3a526e",
     "reviewedAt": "2026-08-30T00:00:00.000Z"
   },
-  "correctOptionId": "a"
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Surface cells meet the germs first, so they turn into guards."
+      },
+      "feedback": {
+        "en": "Cells do not change just because a job needs doing. The cells that guard the surface are built for that one job."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Any cell of the body can guard the surface as well as any other."
+      },
+      "feedback": {
+        "en": "In a body with tissues the cells are not all alike. A cell built to make movement or carry messages does not guard the surface well."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Cells that do one job again and again do it well."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

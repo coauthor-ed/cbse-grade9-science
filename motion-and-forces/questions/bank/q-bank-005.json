@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-005",
+  "type": "sequence-order@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "position-and-reference",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Put the steps in order to describe where a runner is on a straight track."
+  },
+  "items": [
+    {
+      "id": "s3",
+      "text": {
+        "en": "Decide which side of O is positive."
+      }
+    },
+    {
+      "id": "s1",
+      "text": {
+        "en": "Choose a fixed point as the reference point."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Write her distance from O with the sign of her side."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Mark that point as O, at 0 m, on a straight line."
+      }
+    }
+  ],
+  "correctOrder": [
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+  ],
+  "explanation": {
+    "en": "First we choose a fixed reference point and mark it as O on a line. Then we decide which side is positive. Last, we write the runner's distance from O with the sign of her side."
+  },
+  "hints": [
+    {
+      "en": "What must we have before we can measure any distance?"
+    }
+  ],
+  "tags": [
+    "position",
+    "reference-point"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:05.900Z"
+  }
+}

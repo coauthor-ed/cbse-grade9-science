@@ -8,6 +8,6 @@ Scientists from the Birbal Sahni Institute of Palaeosciences, Lucknow, studied t
 <!-- STEP -->
 ## What it may have done
 
-These deposits may have protected early organic molecules from harmful radiation and extreme conditions. They may also have helped to form the first protective membrane, the barrier that defines a cell.
+These <!-- CUE:focus.crust -->deposits may have protected early organic molecules from harmful radiation and extreme conditions. They may also have helped to form the first protective membrane, the barrier that defines a cell.
 
 **The word "may" matters here: this is an idea with evidence, not a settled fact.**

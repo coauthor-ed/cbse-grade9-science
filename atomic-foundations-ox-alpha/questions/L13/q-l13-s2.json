@@ -19,19 +19,28 @@
       "text": {
         "en": "They have the same mass number, so they react in the same way."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "The three isotopes have different mass numbers: 1, 2 and 3, because they have 0, 1 and 2 neutrons. What they share is the number of electrons, and it is the electrons that take part in a reaction."
+      }
     },
     {
       "id": "c",
       "text": {
-        "en": "Neutrons decide the chemical properties, and all neutrons are alike."
+        "en": "Neutrons decide how an atom reacts, so atoms with different numbers of neutrons would react differently."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "probe": {
+        "en": "The three atoms have 0, 1 and 2 neutrons, and the question says they have the same chemical properties. If neutrons decided how an atom reacts, would that be possible?"
+      },
+      "feedback": {
+        "en": "Neutrons change the mass of an atom and not its chemistry. These three atoms have different numbers of neutrons and the same chemical properties, so the neutrons cannot be what decides them."
+      }
     }
   ],
   "correctOptionId": "a",
   "explanation": {
-    "en": "Each isotope has 1 proton and so 1 electron, in the K shell, and chemical properties depend mainly on the valence electrons. Option b is wrong because their mass numbers are different: 1, 2 and 3. Option c is wrong because neutrons change the mass and not the chemistry."
+    "en": "Each neutral atom of these isotopes has 1 proton and so 1 electron, in the K shell, and chemical properties depend mainly on the valence electrons. Option b is wrong because their mass numbers are different: 1, 2 and 3. Option c is wrong because neutrons change the mass and not the chemistry."
   },
   "hints": [
     {
@@ -46,6 +55,8 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true
 }

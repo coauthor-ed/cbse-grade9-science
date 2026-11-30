@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-026",
+  "type": "statement-judgment@1",
+  "chapterId": "iesc1-ch8",
+  "difficulty": "easy",
+  "topicId": "gold-foil-nucleus",
+  "bloomLevel": "remember",
+  "stem": { "en": "These statements are about Rutherford's model of the atom. Is each one true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "The electrons sit inside the nucleus." }, "isTrue": false },
+    { "id": "2", "text": { "en": "The nucleus holds all of the atom's positive charge." }, "isTrue": true },
+    { "id": "3", "text": { "en": "The nucleus holds only a small part of the atom's mass." }, "isTrue": false },
+    { "id": "4", "text": { "en": "The nucleus is about one lakh times smaller across than the atom." }, "isTrue": true }
+  ],
+  "explanation": { "en": "In Rutherford's model, a tiny, dense nucleus sits at the centre. It holds all the positive charge and most of the mass. It is about one lakh times smaller across than the atom. The electrons are not inside it: they revolve around it, like planets around the Sun." },
+  "hints": [
+    { "en": "Where are the electrons in the planetary model, and what does the nucleus hold?" }
+  ],
+  "tags": ["rutherford-model", "nucleus"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

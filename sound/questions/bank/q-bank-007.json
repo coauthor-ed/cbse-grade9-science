@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-007",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "sound-production-and-vibration",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A toy maker in Jaipur stretches two equal strings in the same way. One is fixed over a hollow wooden box. The other is fixed on a solid wooden block. He plucks both in the same way. The string on the box sounds louder. Why?"
+  },
+  "options": [
+    {
+      "id": "b",
+      "text": {
+        "en": "The string on the box vibrates faster, and a faster string is always louder."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The strings are equal and stretched the same way, so they vibrate at the same rate. The box is what makes the difference."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The solid block stops its string from vibrating, so that string makes no sound at all."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The string on the block still vibrates and still makes a sound. It is only softer."
+      }
+    },
+    {
+      "id": "a",
+      "text": {
+        "en": "The box and the air inside it vibrate too, and this makes the sound louder."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The air inside the box stores the sound and lets it out after the string stops."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sound is not stored. It lasts only while something vibrates. The box vibrates along with the string."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Both strings vibrate in the same way. On the hollow box, the box and the air inside it also vibrate. These extra vibrating parts make the sound louder. This is why many instruments, like the ektara and the veena, have a hollow body."
+  },
+  "hints": [
+    {
+      "en": "Which things vibrate when the string on the box is plucked?"
+    },
+    {
+      "en": "Think of a rubber band plucked on a box, and then plucked off the box."
+    }
+  ],
+  "tags": [
+    "vibration",
+    "sound-production",
+    "instruments"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: replaced a near-duplicate of 003 (grasped rim stops the sound) with the L01 box idea (box and air inside vibrate, sound louder)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

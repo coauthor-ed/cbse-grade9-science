@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-006",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "sound-production-and-vibration",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Put these steps of speaking in order, from first to last."
+  },
+  "items": [
+    {
+      "id": "item-expel-air",
+      "text": {
+        "en": "Air from the lungs is pushed up towards the voice box."
+      }
+    },
+    {
+      "id": "item-reach-larynx",
+      "text": {
+        "en": "The air reaches the larynx, where the vocal cords have closed up."
+      }
+    },
+    {
+      "id": "item-vibrate-cords",
+      "text": {
+        "en": "The air makes the vocal cords vibrate."
+      }
+    },
+    {
+      "id": "item-shape-speech",
+      "text": {
+        "en": "The tongue, lips, mouth and nose shape the sound into words."
+      }
+    }
+  ],
+  "correctOrder": [
+    "item-expel-air",
+    "item-reach-larynx",
+    "item-vibrate-cords",
+    "item-shape-speech"
+  ],
+  "explanation": {
+    "en": "First, air from the lungs is pushed up. It reaches the larynx, the voice box. When we speak, the vocal cords close up, so the air makes them vibrate. The vibrating cords make the sound. Last, the tongue, lips, mouth and nose shape that sound into words."
+  },
+  "hints": [
+    {
+      "en": "Start with the lungs and follow the air upwards."
+    },
+    {
+      "en": "There must be a sound before it can be shaped into words."
+    }
+  ],
+  "tags": [
+    "vocal-cords",
+    "voice-production",
+    "larynx"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: 'sound waves' (L03) and 'windpipe (trachea)' (not in source) removed; last step now the L01 idea that tongue and lips shape speech"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -32,7 +32,16 @@
       "blockRef": "blocks/L03/blk-l03-s08.json"
     },
     {
-      "blockRef": "questions/L03/q-l03-q2.json"
+      "blockRef": "questions/L03/q-l03-q2.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "solute-crosses-membrane": "detours/L03-d-salt-in.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L03/blk-l03-n02.json"

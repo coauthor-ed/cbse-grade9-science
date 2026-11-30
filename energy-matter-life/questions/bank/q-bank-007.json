@@ -1,0 +1,136 @@
+{
+  "id": "q-bank-007",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "earth-spheres-linked",
+  "bloomLevel": "understand",
+  "mode": "full-answer",
+  "prompt": {
+    "en": "The water of the Arabian Sea becomes warmer. Explain how this can affect three other spheres of the Earth. (3 marks)"
+  },
+  "rubric": [
+    {
+      "id": "atmosphere-monsoon",
+      "label": {
+        "en": "Warmer sea water causes more evaporation, which changes the southwest monsoon in the atmosphere"
+      },
+      "level1": {
+        "en": "What happens to more water at the sea surface when the sea is warmer, and where does that water go?"
+      },
+      "clue": {
+        "en": "More water evaporates into the air. This changes the southwest monsoon and the rainfall it brings."
+      },
+      "level2Template": {
+        "en": "Warmer sea water causes more evaporation, and this causes changes in ___ in the atmosphere."
+      },
+      "accepted": [
+        "the southwest monsoon",
+        "the southwest monsoon and its rainfall",
+        "the rainfall brought by the southwest monsoon"
+      ]
+    },
+    {
+      "id": "cryosphere-melt",
+      "label": {
+        "en": "A rise in air temperature can speed up the melting of glaciers and polar ice in the cryosphere"
+      },
+      "level1": {
+        "en": "Which frozen parts of the Earth feel a warmer atmosphere?"
+      },
+      "clue": {
+        "en": "Warmer air speeds up the melting of the ice that lies on mountains and near the poles."
+      },
+      "level2Template": {
+        "en": "A rise in atmospheric temperature can speed up the melting of ___ in the cryosphere."
+      },
+      "accepted": [
+        "glaciers and polar ice",
+        "the glaciers and the polar ice",
+        "glaciers and polar ice caps"
+      ]
+    },
+    {
+      "id": "biosphere-habitat",
+      "label": {
+        "en": "Rising sea levels flood low-lying regions and cause habitat loss in the biosphere"
+      },
+      "level1": {
+        "en": "Where does the melted ice go, and what happens to the coast and to the living things there?"
+      },
+      "clue": {
+        "en": "Melted ice raises the sea level, low coasts flood, and living things lose their homes."
+      },
+      "level2Template": {
+        "en": "Rising seas flood low-lying regions, and living things in the biosphere then suffer ___."
+      },
+      "accepted": [
+        "habitat loss",
+        "a loss of their habitats",
+        "the loss of their habitat"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "A change in one sphere can reach the others. Take the warming of the water in the Arabian Sea."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "First effect"
+      },
+      "text": {
+        "en": "More water evaporates from the warm sea, and this causes changes in ___ in the atmosphere."
+      },
+      "rubricId": "atmosphere-monsoon"
+    },
+    {
+      "eyebrow": {
+        "en": "Second effect"
+      },
+      "text": {
+        "en": "A rise in atmospheric temperature can speed up the melting of ___ in the cryosphere."
+      },
+      "rubricId": "cryosphere-melt"
+    },
+    {
+      "eyebrow": {
+        "en": "Third effect"
+      },
+      "text": {
+        "en": "Rising seas flood low-lying regions, and living things in the biosphere then suffer ___."
+      },
+      "rubricId": "biosphere-habitat"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "estimatedTimeSec": 180,
+  "tags": [
+    "spheres",
+    "disturbance",
+    "arabian-sea"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "explanation": {
+    "en": "A change in one sphere can reach the others. Warmer sea water evaporates more and changes the southwest monsoon in the atmosphere. Warmer air melts glaciers and polar ice in the cryosphere, and the rising sea floods low coasts, so living things in the biosphere lose their habitats."
+  },
+  "hints": [
+    {
+      "en": "Follow the change from the sea to the air, then to the ice, then to the sea level and the living things."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-042",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "topicId": "animal-reproductive-strategies",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Put these stages in the life of a frog in order, from the release of gametes to the adult."
+  },
+  "items": [
+    {
+      "id": "stage-spawning",
+      "text": {
+        "en": "Frogs release eggs and sperm into a pond, and the eggs are fertilised in the water."
+      }
+    },
+    {
+      "id": "stage-hatching",
+      "text": {
+        "en": "Each egg has only a little yolk, so a larva, the tadpole, hatches from it."
+      }
+    },
+    {
+      "id": "stage-feeding",
+      "text": {
+        "en": "The tadpole feeds in the pond and grows."
+      }
+    },
+    {
+      "id": "stage-metamorphosis",
+      "text": {
+        "en": "With enough food stored, the tadpole changes into an adult frog."
+      }
+    }
+  ],
+  "correctOrder": [
+    "stage-spawning",
+    "stage-hatching",
+    "stage-feeding",
+    "stage-metamorphosis"
+  ],
+  "explanation": {
+    "en": "Frogs use external fertilisation in water. A frog lays thousands of eggs, so each egg gets only enough yolk to make a larva. The tadpole hatches and feeds. This is a feeding stage. Once it has enough food, its body changes and it becomes an adult frog."
+  },
+  "hints": [
+    {
+      "en": "Start with the release of gametes. Which event follows fertilisation?"
+    },
+    {
+      "en": "A larva hatches from an egg with only a little yolk."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: plain words (no detritus, metamorphosis, resorbing, embryonic in learner text)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

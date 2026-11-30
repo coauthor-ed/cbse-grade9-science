@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-030",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "distillation",
+  "bloomLevel": "analyse",
+  "stem": { "en": "In a distillation, the reading stays near 65 \u00b0C, then climbs and stays near 100 \u00b0C. What was collected first?" },
+  "options": [
+    { "id": "a", "text": { "en": "The liquid that boils at 100 \u00b0C" }, "feedback": { "en": "A higher boiling point means more heating first, so that liquid comes over later." } },
+    { "id": "b", "text": { "en": "The liquid that boils at 65 \u00b0C" } },
+    { "id": "c", "text": { "en": "Equal amounts of both liquids" }, "feedback": { "en": "The two flat stretches show the liquids coming over one at a time." } },
+    { "id": "d", "text": { "en": "Nothing, until 100 \u00b0C is reached" }, "feedback": { "en": "Liquid drips over during the first flat stretch too." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "While one liquid boils away, the heat turns it into vapour, so the reading stays flat. The first flat stretch, near 65 \u00b0C, is the liquid with the lower boiling point coming over. The climb to 100 \u00b0C means that liquid has gone and the second one is next, so the receiver should be changed." },
+  "hints": [
+    { "en": "What does a flat stretch on the thermometer tell you?" }
+  ],
+  "tags": ["distillation", "thermometer"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten for L04 (old item built on 'mobile phase must be water', off-source)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

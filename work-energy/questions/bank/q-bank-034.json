@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-034",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "conservation-mechanical-energy",
+  "bloomLevel": "analyse",
+  "assertion": {
+    "en": "A park has two smooth slides of the same height. One is straight and one is curved. A child starting from rest on either one reaches the bottom at the same speed."
+  },
+  "reason": {
+    "en": "A child takes a longer time to go down the longer slide."
+  },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": { "en": "The Reason is true, but time does not decide the speed at the bottom. The speed comes from the height lost." },
+    "c": { "en": "The Reason is true. A longer path does take more time." },
+    "d": { "en": "The Assertion is true. On a smooth slide, $mgh$ becomes $\\frac{1}{2}mv^2$, and only the height $h$ matters." }
+  },
+  "explanation": {
+    "en": "On a smooth slide, the potential energy lost, $mgh$, becomes kinetic energy. Both slides have the same height, so the speed at the bottom is the same. The Assertion is true. The Reason is also true, but the time taken does not explain the speed. The height lost does."
+  },
+  "hints": [
+    { "en": "What decides the speed at the bottom: the height, or the time taken?" }
+  ],
+  "tags": ["conservation-of-energy", "slides"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

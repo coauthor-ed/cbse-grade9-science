@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-043",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "immiscible-sublimation-alloys",
+  "bloomLevel": "apply",
+  "stem": { "en": "Funnel A holds kerosene and water. Funnel B holds chloroform and water. Which liquid comes out first from each stopcock?" },
+  "options": [
+    { "id": "a", "text": { "en": "Kerosene from A, water from B" }, "feedback": { "en": "This is the wrong way round in both funnels. Kerosene floats on water, and chloroform sinks." } },
+    { "id": "b", "text": { "en": "Water from both A and B" }, "feedback": { "en": "Water is at the bottom only in A. Chloroform sinks below water in B." } },
+    { "id": "c", "text": { "en": "Water from A, chloroform from B" } },
+    { "id": "d", "text": { "en": "Kerosene from both A and B" }, "feedback": { "en": "A funnel is never tipped. The lowest layer leaves first." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "The stopcock is at the bottom, so the lower layer comes out first. Kerosene floats on water, so water is at the bottom of A. Chloroform sinks below water, so chloroform is at the bottom of B." },
+  "hints": [
+    { "en": "Which liquid sits on the stopcock in each funnel?" }
+  ],
+  "tags": ["separating-funnel", "density"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten for L06 (old 043 duplicated 001)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-009",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "balance-laws-dalton",
+  "bloomLevel": "understand",
+  "stem": { "en": "Why did Lavoisier weigh everything in a change, instead of judging it by colour, taste or feel?" },
+  "options": [
+    { "id": "a", "text": { "en": "Anyone can check a mass reading" } },
+    { "id": "b", "text": { "en": "A balance lets you see atoms" }, "feedback": { "en": "A balance never showed anyone an atom. It only gives a mass." } },
+    { "id": "c", "text": { "en": "Colour never changes in a change" }, "feedback": { "en": "Colour often changes. The trouble is that what we see can mislead us." } },
+    { "id": "d", "text": { "en": "Weighing is faster than looking" }, "feedback": { "en": "Speed was not the point. Looking is quick, but it can mislead." } }
+  ],
+  "correctOptionId": "a",
+  "explanation": { "en": "Your eyes can mislead you. Wood seems to vanish when it burns, yet the ash and gases together have all its mass. A balance gives a number that anyone, anywhere, can check. That is why weighing turned an old idea into something that could be tested." },
+  "hints": [
+    { "en": "Think of burning wood. What do your eyes say, and what does the balance say?" }
+  ],
+  "tags": ["lavoisier", "measurement"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

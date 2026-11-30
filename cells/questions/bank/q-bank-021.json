@@ -1,0 +1,84 @@
+{
+  "id": "q-bank-021",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "diffusion-and-osmosis",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Cell P holds 5 per cent solute and sits in a 2 per cent solution. Cell Q holds 8 per cent solute and sits in a 6 per cent solution. Which statement is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "P gains water and Q loses water, because 6 per cent is more than 2 per cent."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This compares the two solutions with each other. Compare each solution with its own cell."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "P gains water and Q stays the same, because 6 per cent is close to 8 per cent."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Close is not equal. Only an equal concentration gives no net movement."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "P stays the same and Q loses water, because Q holds more solute than P."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This compares the two cells with each other. Each cell matters only against its own solution."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Both cells gain water, because each solution has less solute than its own cell."
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Compare each cell with the solution around it. For P, 2 per cent outside is less than 5 per cent inside. For Q, 6 per cent outside is less than 8 per cent inside. Both solutions are hypotonic to their own cells, so water enters both cells."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-021.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Do not compare P with Q. Compare each cell with the solution around it."
+    },
+    {
+      "en": "Water moves toward the side with more solute."
+    }
+  ],
+  "tags": [
+    "hypotonic",
+    "osmosis",
+    "reasoning"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:25.419Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

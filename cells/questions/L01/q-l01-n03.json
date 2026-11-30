@@ -30,6 +30,9 @@
       "isCorrect": false,
       "feedback": {
         "en": "A tissue is a group of similar cells. A lung holds several different tissues."
+      },
+      "probe": {
+        "en": "When the lesson zoomed out from a sheet of similar cells to a lung, how many kinds of tissue did it say the lung holds?"
       }
     },
     {
@@ -70,5 +73,32 @@
     "flags": [],
     "reviewedAt": "2026-11-02T09:14:33.000Z",
     "reviewedBy": "owner"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "All the cells in a lung look and work alike, so the whole lung counts as one tissue."
+      },
+      "feedback": {
+        "en": "A tissue is one group of similar cells. A lung holds several different tissues."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Breathing happens in the lung alone, so the lung by itself is a whole organ system."
+      },
+      "feedback": {
+        "en": "The respiratory system also needs the nasal pores, nasal cavity and trachea."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Several different tissues work together in a lung, and each tissue is a group of similar cells."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

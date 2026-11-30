@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-037",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "suspensions",
+  "bloomLevel": "apply",
+  "stem": { "en": "Which of these jobs uses centrifugation?" },
+  "options": [
+    { "id": "a", "text": { "en": "Taking plasma from blood" } },
+    { "id": "b", "text": { "en": "Boiling sugar syrup" }, "feedback": { "en": "Boiling uses heat to drive off water. Centrifugation spins a sample." } },
+    { "id": "c", "text": { "en": "Drying wet clothes in the sun" }, "feedback": { "en": "That is evaporation: water leaves the surface as vapour." } },
+    { "id": "d", "text": { "en": "Filtering tea leaves from tea" }, "feedback": { "en": "A filter holds back the leaves by size. Nothing is spun." } }
+  ],
+  "correctOptionId": "a",
+  "explanation": { "en": "A centrifuge spins the blood very fast. The denser blood cells move outwards, to the bottom of the tube, and the pale plasma is left on top. Blood banks separate donated blood in this way." },
+  "hints": [
+    { "en": "Which job needs a fast spin, not heat or a filter?" }
+  ],
+  "tags": ["centrifugation"],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged; feedback and explanation added"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

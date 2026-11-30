@@ -1,0 +1,229 @@
+{
+  "id": "q-bank-039",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "pollination-and-fertilisation",
+  "passageTitle": {
+    "en": "Bees in apple orchards (made-up data)"
+  },
+  "passage": {
+    "en": "In the hills of Himachal Pradesh, fewer wild insects now visit apple flowers. Farmers in one village compare two orchards. At Orchard A, only wild insects visit the flowers. At Orchard B, the farmers also keep boxes of honeybees among the trees. They record fruit set (fruits formed for every 100 flowers) and fruit drop (the share of young fruits that fall early). The numbers are made up, to think with.\n\n| Orchard | Insects | Fruit set (%) | Fruit drop (%) |\n|:---:|---|:---:|:---:|\n| A | Wild insects only | 30 | 30 |\n| B | Wild insects and honeybee boxes | 45 | 10 |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-039-i1",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "Which idea were the farmers testing?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Wind pollinates apple flowers best"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Neither orchard tests wind. Both compare insects."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Bee boxes give honey, not apples"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Honey is extra. The table measures fruit set and fruit drop."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "More bee visits give more apples"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Yes. Orchard B adds honeybees, and the farmers compare the fruit."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Apple flowers pollinate themselves"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Then bees would make no difference. The test checks whether they do."
+            }
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": {
+          "en": "The one change between the two orchards is the honeybee boxes. So the farmers were testing whether more bee visits, and so more pollination, give more apples."
+        },
+        "hints": [
+          {
+            "en": "Compare the two orchards. What is different between them?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-039-i2",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "By how many percentage points is fruit set higher at Orchard B than at Orchard A?"
+        },
+        "expectedValue": 15,
+        "tolerance": 0,
+        "unit": "percentage points",
+        "explanation": {
+          "en": "Fruit set is 45 per cent at Orchard B and 30 per cent at Orchard A. 45 - 30 = 15 percentage points."
+        },
+        "hints": [
+          {
+            "en": "Read the fruit set column for both orchards."
+          },
+          {
+            "en": "Subtract one value from the other."
+          }
+        ],
+        "wrongValues": [
+          {
+            "value": 1.5,
+            "feedback": {
+              "en": "You divided 45 by 30. Subtract the two values to find the difference in percentage points."
+            }
+          },
+          {
+            "value": 75,
+            "feedback": {
+              "en": "You added the two values. Subtract Orchard A from Orchard B."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-039-i3",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "By how many percentage points is fruit drop lower at Orchard B than at Orchard A?"
+        },
+        "expectedValue": 20,
+        "tolerance": 0,
+        "unit": "percentage points",
+        "explanation": {
+          "en": "Fruit drop is 30 per cent at Orchard A and 10 per cent at Orchard B. 30 - 10 = 20 percentage points."
+        },
+        "hints": [
+          {
+            "en": "Now read the fruit drop column."
+          },
+          {
+            "en": "Lower means Orchard A's number minus Orchard B's number."
+          }
+        ],
+        "wrongValues": [
+          {
+            "value": 3,
+            "feedback": {
+              "en": "You divided 30 by 10. Subtract the two values to find the difference in percentage points."
+            }
+          },
+          {
+            "value": 40,
+            "feedback": {
+              "en": "You added the two values. Subtract Orchard B from Orchard A."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "i4",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-039-i4",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "What do the results suggest for orchards that are losing wild insects?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Bees let fruits form without fertilisation"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "A fruit forms from the ovary after fertilisation. Bees help by carrying pollen."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Bee boxes raise fruit set and cut fruit drop"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Yes. Fruit set rose from 30 to 45 per cent, and fruit drop fell from 30 to 10 per cent."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Bee boxes are useful only for honey"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Fruit set and fruit drop both improved at Orchard B."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Bee boxes raise fruit set but also fruit drop"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Check the table. Fruit drop fell from 30 to 10 per cent at Orchard B."
+            }
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": {
+          "en": "With bee boxes, fruit set rose from 30 to 45 per cent and fruit drop fell from 30 to 10 per cent. More pollination gives more young fruits, and more of them stay on the trees, so keeping bees can protect the apple harvest."
+        },
+        "hints": [
+          {
+            "en": "Look at both columns, not just one."
+          },
+          {
+            "en": "Check what happens to fruit set and to fruit drop at Orchard B."
+          }
+        ]
+      }
+    }
+  ],
+  "estimatedTimeSec": 300,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: passage: textbook refs removed, labelled illustrative; i1 misquoted sunflower data (not in passage) replaced by hypothesis mcq; i2 percent-of-N replaced by table reading; i3 unit percentage points; i4 absurd distractors replaced",
+      "P-018 2026-11-19: new numbers (30/30 vs 45/10) away from L05 a01 (26/35 vs 40/8); option ids a-d; keys i1 c, i4 b"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

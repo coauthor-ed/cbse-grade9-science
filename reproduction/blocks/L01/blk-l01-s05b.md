@@ -6,7 +6,7 @@ Select a flexible, thin twig of a shrub or tree, such as a lemon. Bend it down a
 <!-- STEP -->
 ## Wait for roots
 
-Water it regularly. After 10-15 days, roots develop from the buried part. Move the slider to count the days.
+Water it regularly. After 10-15 days, <!-- CUE:focus.roots -->roots develop from the buried part. <!-- CUE:focus.all -->Move the slider to count the days.
 
 <!-- STEP -->
 ## Cut it free

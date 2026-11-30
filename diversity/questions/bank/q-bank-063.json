@@ -1,0 +1,31 @@
+{
+  "id": "q-bank-063",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "naming-and-hierarchy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Each card compares two groups. Is the first group the larger one or the smaller one?"
+  },
+  "categories": [
+    { "id": "larger", "label": { "en": "First group is larger" } },
+    { "id": "smaller", "label": { "en": "First group is smaller" } }
+  ],
+  "chips": [
+    { "id": "chip-family-genus", "text": { "en": "Family, compared with genus" }, "correctCategoryId": "larger" },
+    { "id": "chip-species-genus", "text": { "en": "Species, compared with genus" }, "correctCategoryId": "smaller" },
+    { "id": "chip-kingdom-phylum", "text": { "en": "Kingdom, compared with phylum" }, "correctCategoryId": "larger" },
+    { "id": "chip-order-class", "text": { "en": "Order, compared with class" }, "correctCategoryId": "smaller" },
+    { "id": "chip-mammalia-felidae", "text": { "en": "Mammalia, compared with Felidae" }, "correctCategoryId": "larger" },
+    { "id": "chip-panthera-carnivora", "text": { "en": "Panthera, compared with Carnivora" }, "correctCategoryId": "smaller" }
+  ],
+  "explanation": {
+    "en": "The levels from largest to smallest are kingdom, phylum, class, order, family, genus and species. A family is larger than a genus, and a kingdom is larger than a phylum. A species is smaller than a genus, and an order is smaller than a class. Mammalia is a class and Felidae is a family, so Mammalia is larger. Panthera is a genus and Carnivora is an order, so Panthera is smaller."
+  },
+  "hints": [
+    { "en": "For a group name, first find its level in the tiger's address." }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": ["hierarchy", "levels"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

@@ -12,7 +12,13 @@
    "text": {
     "en": "About 1.3 m, because the weaker pull makes it rise less."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "probe": {
+    "en": "The ball leaves the hand with the same kinetic energy on the Moon. If it rose less, where would the rest of that energy go?"
+   },
+   "feedback": {
+    "en": "This answer lets the weaker pull lower the ball. The ball starts with the same energy. With a weaker pull, does that energy lift it higher or lower?"
+   }
   },
   {
    "id": "b",
@@ -26,14 +32,20 @@
    "text": {
     "en": "8 m, because the speed and the mass are the same."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "The same speed and mass do give the same energy. But at the top that energy equals $mgh$, and $g$ is not the same on the Moon."
+   }
   },
   {
    "id": "d",
    "text": {
     "en": "288 m, because six times is applied twice."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "The energy is the same, so $g \\times h$ stays the same. How many times does the one change in $g$ act on $h$?"
+   }
   }
  ],
  "correctOptionId": "b",
@@ -58,5 +70,32 @@
   "status": "human-approved",
   "flags": [],
   "reviewedAt": "2026-10-03T04:16:02.981Z"
- }
+ },
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "At the top the same energy equals $mgh$, so with $g$ six times smaller, $h$ is six times larger."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "A weaker pull gives the ball less energy to rise with."
+   },
+   "feedback": {
+    "en": "The ball's energy comes from the throw: same speed, same mass, same kinetic energy. The pull decides only how high that energy takes it."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "The height reached depends only on the speed of the throw."
+   },
+   "feedback": {
+    "en": "The speed sets the energy. How high that energy lifts the ball depends on $g$ too, because the energy at the top is $mgh$."
+   }
+  }
+ ],
+ "correctReasonId": "r1"
 }

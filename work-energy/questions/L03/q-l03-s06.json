@@ -1,60 +1,100 @@
 {
- "id": "q-l03-s06",
- "type": "mcq-single@2",
- "difficulty": "medium",
- "bloomLevel": "apply",
- "stem": {
-  "en": "A car moves at 20 m/s. The driver speeds up to 40 m/s, and later brakes until the car stops. What happens to the car's kinetic energy?"
- },
- "options": [
-  {
-   "id": "a",
-   "text": {
-    "en": "It becomes four times as large, then falls to zero."
-   },
-   "isCorrect": true
+  "id": "q-l03-s06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A car moves at 20 m/s. The driver speeds up to 40 m/s, and later brakes until the car stops. What happens to the car's kinetic energy?"
   },
-  {
-   "id": "b",
-   "text": {
-    "en": "It becomes twice as large, then falls to zero."
-   },
-   "isCorrect": false
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It becomes four times as large, then falls to zero."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It becomes twice as large, then falls to zero."
+      },
+      "isCorrect": false,
+      "misconception": "ke-linear-in-speed",
+      "feedback": {
+        "en": "This answer lets $K$ grow in step with $v$. But $K$ depends on $v^2$, not on $v$, so doubling the speed does not simply double the energy. Work out $v^2$ at 20 m/s and at 40 m/s and compare the two."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It becomes four times as large, then turns negative."
+      },
+      "isCorrect": false,
+      "misconception": "ke-can-be-negative",
+      "feedback": {
+        "en": "The first part is right: at twice the speed $K$ is four times as large. But $K=\\tfrac12 mv^2$ is never negative. The brakes take energy away only until the car stops, and then $K = 0$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It becomes twice as large, then stays the same."
+      },
+      "isCorrect": false,
+      "misconception": "ke-linear-in-speed",
+      "feedback": {
+        "en": "Two parts of this answer need a second look. First, $K$ depends on $v^2$, not on $v$, so doubling the speed does not simply double the energy: compare $20^2$ with $40^2$. Second, the brakes act until the car stops, so think about what $v$ is at the end."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Going from 20 m/s to 40 m/s, $v^2$ goes from $20^2=400$ to $40^2=1600$, which is four times as much, so $K$ becomes four times as large. While the brakes act, the car slows down and $K$ falls. When the car stops, $v=0$, so $K=0$. It cannot go below zero, because $m$ and $v^2$ are never negative."
   },
-  {
-   "id": "c",
-   "text": {
-    "en": "It becomes four times as large, then turns negative."
-   },
-   "isCorrect": false
+  "hints": [
+    {
+      "en": "What happens to $v^2$ when $v$ doubles?"
+    },
+    {
+      "en": "Can kinetic energy be less than zero?"
+    }
+  ],
+  "tags": [
+    "kinetic-energy",
+    "speed"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T17:23:45.166Z"
   },
-  {
-   "id": "d",
-   "text": {
-    "en": "It becomes twice as large, then stays the same."
-   },
-   "isCorrect": false
-  }
- ],
- "correctOptionId": "a",
- "explanation": {
-  "en": "Doubling the speed makes the kinetic energy four times as large, because the speed is squared in K = 1/2 mv^2. Braking does negative work, so the kinetic energy falls. It reaches zero when the car stops. Kinetic energy can never be negative, because mass and v^2 are never negative."
- },
- "hints": [
-  {
-   "en": "What happens to v^2 when v doubles?"
-  },
-  {
-   "en": "Can kinetic energy be less than zero?"
-  }
- ],
- "tags": [
-  "kinetic-energy",
-  "speed"
- ],
- "authoring": {
-  "status": "human-approved",
-  "flags": [],
-  "reviewedAt": "2026-10-03T04:16:02.972Z"
- }
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "$(2v)^2 = 4v^2$, and braking does negative work until $K = 0$."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "$K$ goes up in step with $v$."
+      },
+      "feedback": {
+        "en": "$K$ depends on $v^2$, not on $v$. When $v$ doubles, $K$ becomes four times as large."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Negative work makes $K$ negative."
+      },
+      "feedback": {
+        "en": "$K=\\tfrac12 mv^2$ is never negative. Negative work takes energy away until $K$ reaches zero, and then the car is at rest."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

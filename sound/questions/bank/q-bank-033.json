@@ -1,0 +1,203 @@
+{
+  "id": "q-bank-033",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "wave-characteristics-and-speed",
+  "bloomLevel": "apply",
+  "passageTitle": {
+    "en": "Four sounds in the same room (illustrative data)"
+  },
+  "passage": {
+    "en": "A class measures four sounds in the air of one room, where sound travels at $340$ m/s. Some values are missing.\n\n| Source | Frequency $\\nu$ (Hz) | Wavelength $\\lambda$ (m) |\n| :--- | :---: | :---: |\n| Tuning fork | $500$ | $0.68$ |\n| Flute note | $a$ | $0.85$ |\n| Humming | $250$ | $b$ |\n| Whistle | $1000$ | $0.34$ |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-033-i1",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Find the time period of the humming sound, in seconds."
+        },
+        "expectedValue": 0.004,
+        "tolerance": 0.0005,
+        "unit": "s",
+        "explanation": {
+          "en": "$T = 1 / \\nu = 1 / 250 = 0.004$ s."
+        },
+        "wrongValues": [
+          {
+            "value": 250,
+            "feedback": {
+              "en": "$250$ is the frequency. The time period is $1$ divided by the frequency."
+            }
+          },
+          {
+            "value": 1.36,
+            "feedback": {
+              "en": "$1.36$ is the wavelength, found with $v / \\nu$. The question asks for the time period."
+            }
+          }
+        ],
+        "hints": [
+          {
+            "en": "Time period is the time for one vibration. How is it linked to the number of vibrations in one second?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-033-i2",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Find the frequency $a$ of the flute note, in Hz."
+        },
+        "expectedValue": 400,
+        "tolerance": 1,
+        "unit": "Hz",
+        "explanation": {
+          "en": "$\\nu = v / \\lambda = 340 / 0.85 = 400$ Hz."
+        },
+        "hints": [
+          {
+            "en": "Divide the speed of sound ($340$ m/s) by the wavelength of the flute note ($0.85$ m)."
+          }
+        ],
+        "wrongValues": [
+          {
+            "value": 289,
+            "feedback": {
+              "en": "This multiplies $340$ by $0.85$. Divide the speed by the wavelength."
+            }
+          },
+          {
+            "value": 0.0025,
+            "feedback": {
+              "en": "This divides the wavelength by the speed, upside down."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-033-i3",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Find the wavelength $b$ of the humming sound, in metres."
+        },
+        "expectedValue": 1.36,
+        "tolerance": 0.01,
+        "unit": "m",
+        "explanation": {
+          "en": "$\\lambda = v / \\nu = 340 / 250 = 1.36$ m."
+        },
+        "hints": [
+          {
+            "en": "Divide the speed of sound ($340$ m/s) by the frequency of the humming ($250$ Hz)."
+          }
+        ],
+        "wrongValues": [
+          {
+            "value": 85000,
+            "feedback": {
+              "en": "This multiplies $340$ by $250$. Wavelength is speed divided by frequency."
+            }
+          },
+          {
+            "value": 0.735,
+            "feedback": {
+              "en": "This divides frequency by speed, upside down."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "i4",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-033-i4",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "Compare the tuning fork ($500$ Hz) with the whistle ($1000$ Hz). What happens to the wavelength when the frequency doubles?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It halves, as the speed stays the same"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Correct. $v = \\nu\\lambda$ and $v$ is fixed in the room, so doubling $\\nu$ halves $\\lambda$."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It doubles, as the source vibrates faster"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "A higher frequency gives a shorter wavelength when the speed is fixed."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It stays the same, as the air is the same"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The speed stays the same, so the wavelength must change."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It halves, as the sound travels slower"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The speed of sound in the room does not change with frequency."
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "In the same air, sound travels at $340$ m/s for every frequency. Since $v = \\nu\\lambda$, doubling $\\nu$ from $500$ Hz to $1000$ Hz halves $\\lambda$, from $0.68$ m to $0.34$ m."
+        },
+        "hints": [
+          {
+            "en": "The air in the room is the same for both sounds. Which quantity in $v = \\nu\\lambda$ stays fixed?"
+          }
+        ]
+      }
+    }
+  ],
+  "tags": [
+    "data-table",
+    "wave-parameters",
+    "wave-equation",
+    "speed-of-sound",
+    "cbse-case-study",
+    "activity-10-5"
+  ],
+  "estimatedTimeSec": 285,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: give-aways: table stated the speed a was asking for, and i4 options stated answer c; i1 now asks a time period, letters renamed a/b, i4 options without numbers; labelled illustrative; hints renamed",
+      "P-018 fix 2026-11-19: i4 now compares fork and whistle (both given), so it no longer gives away i3 (b = 2 x 0.68); 'higher' (pitch, L05) removed from an option"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

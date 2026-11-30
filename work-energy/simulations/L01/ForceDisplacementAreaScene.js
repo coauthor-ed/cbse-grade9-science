@@ -77,6 +77,15 @@ export class ForceDisplacementAreaScene extends SimScene {
     else this.changing(ctx, c, t);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn.
+  narrParts() {
+    if (this.st() !== 0) return {};
+    return {
+      'flat-line': [104, 220, 284, 23],
+      'area': [104, 243, 280, 199],
+    };
+  }
+
   // a light card under the graph so the plot reads as a page, not floating lines
   board(ctx, c) {
     ctx.save();

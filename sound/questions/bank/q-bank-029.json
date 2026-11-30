@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-029",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "wave-characteristics-and-speed",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "The SI unit of frequency is the hertz ($\\mathrm{Hz}$), which corresponds to one complete oscillation per second."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "The time period ($T$) of a wave is the time taken by two consecutive compressions to pass a fixed point in space."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "The speed of sound in air decreases as the air temperature rises."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "Sound travels faster in a solid medium like steel than in a gaseous medium like air at the same temperature."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Frequency is measured in hertz ($\\mathrm{Hz}$), where $1\\ \\mathrm{Hz} = 1\\ \\text{cycle per second}$. The time period is the duration of one complete cycle, which equals the time interval between two consecutive compressions passing any fixed point. In air, the speed of sound actually increases with temperature (from $331\\ \\mathrm{m/s}$ at $0^\\circ\\mathrm{C}$ to $344\\ \\mathrm{m/s}$ at $22^\\circ\\mathrm{C}$) because warmer gas molecules possess higher thermal speeds and transfer kinetic energy more quickly during collisions. Finally, because particles in solids are bound by strong elastic forces, sound travels fastest in solids (about $5000\\ \\mathrm{m/s}$ in steel) and slowest in gases (about $340\\ \\mathrm{m/s}$ in air)."
+  },
+  "hints": [
+    {
+      "en": "Check how temperature affects molecular motion and collision rates in gases."
+    },
+    {
+      "en": "Compare the speed of sound in steel, water and air."
+    }
+  ],
+  "tags": [
+    "frequency",
+    "time-period",
+    "temperature-dependence",
+    "speed-of-sound",
+    "states-of-matter"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: textbook ref removed from hint"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

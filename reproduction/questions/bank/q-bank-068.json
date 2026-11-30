@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-068",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "contraception-and-reproductive-health",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Some sexually transmitted infections cannot be cured yet. Which one can lead to AIDS?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Gonorrhoea"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Gonorrhoea is an STI, but it does not lead to AIDS."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "HIV"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. HIV can, in time, lead to AIDS."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Syphilis"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Syphilis is an STI, but it does not lead to AIDS."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Genital warts"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Genital warts are an STI, but they do not lead to AIDS."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "STIs include gonorrhoea, herpes, syphilis, genital warts and HIV. HIV can, in time, lead to AIDS. Some STIs are not curable yet, and using condoms can prevent their spread."
+  },
+  "hints": [
+    {
+      "en": "Look for the infection named together with AIDS."
+    }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: arithmetic-only numeric (1 pill x 4 weeks) replaced by an STI mcq (source 11.5.10)",
+      "P-018 2026-11-19: option ids a-d, key moved to b"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

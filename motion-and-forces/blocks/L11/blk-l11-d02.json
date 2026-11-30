@@ -1,0 +1,25 @@
+{
+  "id": "blk-l11-d02",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "inertia",
+  "board": "CBSE",
+  "markdown": {
+    "en": "# Suppose something pushed you\n\n<!-- STEP id=\"brake\" -->\nLet us look for the push. You stand in a moving bus, holding nothing. The driver brakes. The brakes act on the wheels, and the floor slows down with the bus. The seats and the air inside slow down with the bus too. None of them pushes you forward.\n\nOnly your feet are slowed, by the floor under them. The rest of your body was moving with the bus, and nothing slows it at once. It goes on at its old velocity for a moment, so you lurch forward.\n\n<!-- STEP id=\"start\" -->\nNow the bus is at rest, and it starts suddenly. Again, nothing pushes you backward. The floor moves your feet forward, but the rest of your body tends to stay at rest, so you lurch backward. When your hand takes the handle, its forward pull makes you move along with the bus.\n\n**No force pushes you in a lurch. Your body tends to keep the motion it had, while the bus changes its motion under you.**\n"
+  },
+  "simulation": {
+    "src": "simulations/L11/BusLurchScene.js",
+    "position": "right"
+  },
+  "mediaStep": 0,
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

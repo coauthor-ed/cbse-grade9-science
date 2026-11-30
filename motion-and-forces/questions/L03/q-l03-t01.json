@@ -1,0 +1,103 @@
+{
+  "id": "q-l03-t01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "average-speed-and-velocity",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A postman cycles 3 km at 18 km/h, which takes 10 min. Then he walks his cycle 2 km up a hill at 6 km/h, which takes 20 min. What is his average speed for the whole trip?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "12 km/h"
+      },
+      "isCorrect": false,
+      "misconception": "average-speed-is-mean-of-speeds",
+      "feedback": {
+        "en": "12 km/h is the mean of the two speeds, $(18 + 6) \\div 2 = 12$. But he spends twice as long at 6 km/h as at 18 km/h, so the slow part counts for more. Average speed is the total distance over the total time."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose his average speed were 12 km/h. The whole trip takes $10 + 20 = 30$ min, which is 0.5 h, so he would cover $12 \\times 0.5 = 6$ km. But he covers only $3 + 2 = 5$ km."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "15 km/h"
+      },
+      "isCorrect": false,
+      "misconception": "average-speed-uses-part-of-the-time",
+      "feedback": {
+        "en": "15 km/h divides the 5 km by the 20 min of the second part only: 20 min $= \\tfrac13$ h, and $5 \\div \\tfrac13 = 15$ km/h. The trip takes $10 + 20 = 30$ min in all, so divide by the whole time."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "10 km/h"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Total distance $= 3 + 2 = 5$ km. Total time $= 10 + 20 = 30$ min $= 0.5$ h. Average speed $= 5 \\div 0.5 = 10$ km/h."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Add the two speeds and halve the sum, because there are two parts."
+      },
+      "feedback": {
+        "en": "That is the mean of the speeds, $(18 + 6) \\div 2 = 12$ km/h. It treats both parts as equally long in time, but he spends 10 min on one and 20 min on the other."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Use the longer part of the trip, the 20 min, since most of the trip happens then."
+      },
+      "feedback": {
+        "en": "Average speed for the whole trip divides by the whole time. Using only the 20 min, which is $\\tfrac13$ h, leaves out the first 10 min and gives $5 \\div \\tfrac13 = 15$ km/h, which is too fast."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Divide the total distance by the total time taken."
+      },
+      "feedback": {
+        "en": "Right. $3 + 2 = 5$ km in $10 + 20 = 30$ min $= 0.5$ h, so $5 \\div 0.5 = 10$ km/h."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Average speed = total distance / total time. Here that is $(3 + 2)$ km over $(10 + 20)$ min $= 0.5$ h, so $5 \\div 0.5 = 10$ km/h. The mean of 18 and 6, 12 km/h, is too high because the postman spends longer at the slow speed."
+  },
+  "hints": [
+    {
+      "en": "Add up the distances and add up the times first."
+    }
+  ],
+  "tags": [
+    "average-speed"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

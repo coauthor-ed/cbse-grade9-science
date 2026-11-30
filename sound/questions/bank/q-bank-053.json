@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-053",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "ultrasound-infrasound-and-sonar",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "In a materials testing laboratory in Pune, an engineer transmits an ultrasonic wave of frequency $40\\text{ kHz}$ ($40{,}000\\text{ Hz}$) through a steel girder. The speed of sound in steel is $5000\\text{ m/s}$. Calculate the wavelength of this ultrasound in the steel girder in metres, correct to 3 decimal places."
+  },
+  "expectedValue": 0.125,
+  "tolerance": 0.005,
+  "unit": "m",
+  "explanation": {
+    "en": "The wave relationship connects speed $v$, frequency $\\nu$, and wavelength $\\lambda$:\n\n$$v = \\lambda \\nu \\implies \\lambda = \\frac{v}{\\nu}$$\n\nGiven $v = 5000\\text{ m/s}$ and $\\nu = 40\\text{ kHz} = 40{,}000\\text{ Hz}$:\n\n$$\\lambda = \\frac{5000\\text{ m/s}}{40{,}000\\text{ Hz}} = \\frac{5}{40} = 0.125\\text{ m}$$\n\nThe wavelength of this ultrasound in the steel girder is $0.125\\text{ m}$."
+  },
+  "hints": [
+    {
+      "en": "Convert the frequency from kilohertz to hertz: $40\\text{ kHz} = 40{,}000\\text{ Hz}$."
+    },
+    {
+      "en": "Use the wave relation $\\lambda = v / \\nu$ with $v = 5000\\text{ m/s}$ and $\\nu = 40{,}000\\text{ Hz}$."
+    }
+  ],
+  "tags": [
+    "ultrasound",
+    "wavelength",
+    "frequency",
+    "wave-equation"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 125,
+      "feedback": {
+        "en": "This does not change $40\\ \\mathrm{kHz}$ to $40000\\ \\mathrm{Hz}$ before dividing, so the wavelength comes out $1000$ times too large."
+      }
+    },
+    {
+      "value": 8,
+      "feedback": {
+        "en": "This is frequency divided by speed, upside down. Wavelength is speed divided by frequency."
+      }
+    }
+  ]
+}

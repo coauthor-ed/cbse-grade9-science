@@ -1,59 +1,94 @@
 {
- "id": "q-l03-s04",
- "type": "mcq-single@2",
- "difficulty": "easy",
- "bloomLevel": "understand",
- "stem": {
-  "en": "A car moves at a steady 60 km/h along a level road. It passes a tree, and a kilometre later it passes a petrol pump. What happens to its kinetic energy between the tree and the pump?"
- },
- "options": [
-  {
-   "id": "a",
-   "text": {
-    "en": "It stays the same."
-   },
-   "isCorrect": true
+  "id": "q-l03-s04",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A car moves at a steady 60 km/h along a level road. It passes a tree, and a kilometre later it passes a petrol pump. What happens to its kinetic energy between the tree and the pump?"
   },
-  {
-   "id": "b",
-   "text": {
-    "en": "It falls to zero by the pump."
-   },
-   "isCorrect": false
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It stays the same."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It falls to zero by the pump."
+      },
+      "isCorrect": false,
+      "misconception": "ke-used-up-by-moving",
+      "feedback": {
+        "en": "If its kinetic energy fell to zero, the car would be standing still at the pump, but it is still moving at 60 km/h. Going a long way does not use up kinetic energy by itself. The engine pushes the car forward, and air and road drag hold it back with an equal force. The two forces balance, so the net work on the car is zero."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It falls a little every metre."
+      },
+      "isCorrect": false,
+      "misconception": "ke-used-up-by-moving",
+      "feedback": {
+        "en": "This answer treats kinetic energy like petrol in the tank, which the car uses up a little every metre. Look at the two quantities that $K=\\tfrac12 mv^2$ depends on, and ask whether either of them changes on this steady drive. The engine's push and the air and road drag are equal. So no net work is done on the car between the tree and the pump."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It rises as the car goes further."
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "At the tree and at the pump the car has the same $m$ and the same $v$, so $K=\\tfrac12 mv^2$ gives the same value at both places. The distance between them, 1 km, does not appear anywhere in the formula."
   },
-  {
-   "id": "c",
-   "text": {
-    "en": "It falls a little every metre."
-   },
-   "isCorrect": false
+  "hints": [
+    {
+      "en": "Which two quantities decide kinetic energy?"
+    },
+    {
+      "en": "Do either of them change between the tree and the pump?"
+    }
+  ],
+  "tags": [
+    "kinetic-energy"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T17:23:45.166Z"
   },
-  {
-   "id": "d",
-   "text": {
-    "en": "It rises as the car goes further."
-   },
-   "isCorrect": false
-  }
- ],
- "correctOptionId": "a",
- "explanation": {
-  "en": "Kinetic energy depends only on mass and speed: K = 1/2 mv^2. The car's mass and speed do not change, so its kinetic energy is the same at the tree and at the pump. Where the car is does not appear in the formula."
- },
- "hints": [
-  {
-   "en": "Which two quantities decide kinetic energy?"
-  },
-  {
-   "en": "Do either of them change between the tree and the pump?"
-  }
- ],
- "tags": [
-  "kinetic-energy"
- ],
- "authoring": {
-  "status": "human-approved",
-  "flags": [],
-  "reviewedAt": "2026-10-03T04:16:02.969Z"
- }
+  "reasons": [
+    {
+      "id": "r2",
+      "text": {
+        "en": "No force acts on the car."
+      },
+      "feedback": {
+        "en": "Two forces act on the car: the engine's push and the air and road drag. They are equal, so they balance and the net work is zero."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "It has not gone far enough to lose much energy."
+      },
+      "feedback": {
+        "en": "The distance does not matter. At a steady speed the energy does not change, however far the car goes."
+      }
+    },
+    {
+      "id": "r1",
+      "text": {
+        "en": "Its mass and its speed do not change, and $K$ depends only on those two."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

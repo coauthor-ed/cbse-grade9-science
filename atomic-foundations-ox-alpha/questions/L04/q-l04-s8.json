@@ -4,7 +4,7 @@
   "difficulty": "medium",
   "bloomLevel": "analyze",
   "stem": {
-    "en": "The experiment is repeated with a gold foil ten times thicker, but the particles are still able to get through it. What change do you expect in the results?"
+    "en": "A gold foil ten times thicker is used, and the particles can still get through it. What change do you expect in the results?"
   },
   "options": [
     {
@@ -19,14 +19,29 @@
       "text": {
         "en": "The results do not change, because the atoms of gold are the same in both foils."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "The gold atoms are the same, but a thicker foil has more layers of them. A particle then passes close to more nuclei, so the results do change."
+      },
+      "probe": {
+        "en": "Count the layers of atoms in the thin foil and in the thick foil. How many nuclei could a particle pass close to in each?"
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "No particle gets through, because a thick foil has no empty space left in it."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "particles-of-matter-touch-no-gaps",
+      "feedback": {
+        "en": "Every gold atom is as empty inside in a thick foil as in a thin one, because adding layers only adds more atoms. So many particles still get through."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose stacking more layers removed the empty space. Then each atom in the thick foil would be less empty than an atom in the thin foil, though they are the same gold atoms. Does putting atoms in a stack change what is inside each one?"
+        }
+      }
     }
   ],
   "correctOptionId": "a",
@@ -46,6 +61,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Each particle passes more atoms, so it has more chances to come close to a nucleus."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The nuclei in a thicker foil are bigger, so they are easier to hit."
+      },
+      "feedback": {
+        "en": "The gold atoms and their nuclei are the same size in both foils. Only the number of layers changes."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A thicker foil has more positive charge in each atom, so every push is stronger."
+      },
+      "feedback": {
+        "en": "Each gold atom is the same in both foils, so each push is the same. What changes is how many atoms a particle passes, so it has more chances to come close to a nucleus."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

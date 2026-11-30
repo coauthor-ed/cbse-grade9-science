@@ -1,0 +1,427 @@
+{
+  "id": "q-l03-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "average-speed-and-velocity",
+  "board": "CBSE",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Abdul's drive to school and back"
+  },
+  "stem": {
+    "en": "Abdul drives to his school on a straight road at a steady speed. He comes back home on the same road at a different steady speed.\n\n- Distance to school: {{p.d}} km\n- Speed going to school: {{p.v1}} km/h\n- Speed coming back: {{p.v2}} km/h"
+  },
+  "params": {
+    "d": 12,
+    "v1": 20,
+    "v2": 30,
+    "two": 2,
+    "minH": 60
+  },
+  "simulation": {
+    "src": "simulations/L03/SchoolRunProblemScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "Going to school, the car runs at {{p.v1}} km/h. Coming back, it runs at {{p.v2}} km/h. Each way is {{p.d}} km."
+      },
+      "ask": {
+        "en": "How do you find the total time of the trip, in hours?"
+      },
+      "options": [
+        {
+          "id": "meanspeed",
+          "method": "meanspeed",
+          "kind": "trap",
+          "misconception": "average-speed-is-mean-of-speeds",
+          "label": {
+            "en": "Take the mean of the two speeds and use it for each way"
+          },
+          "work": [
+            {
+              "en": "Mean of the two speeds: $\\dfrac{ {{p.v1}} + {{p.v2}} }{ {{p.two}} } = {{claim.mean}}\\,\\text{km/h}$"
+            },
+            {
+              "en": "The whole trip is ${{p.d}} + {{p.d}} = {{truth.dist}}\\,\\text{km}$"
+            },
+            {
+              "en": "$t = \\dfrac{\\text{distance}}{\\text{speed}} = \\dfrac{ {{truth.dist}} }{ {{claim.mean}} } = {{claim.T}}\\,\\text{h}$"
+            }
+          ],
+          "result": {
+            "en": "It says the trip takes ${{claim.T}}\\,\\text{h}$."
+          },
+          "contradiction": {
+            "en": "Your car gets home too early. The two ways are the same length, so the car spends more time on the slower way, and the mean of the two speeds does not count that. Time each way on its own: ${{p.d}} \\div {{p.v1}} = {{truth.t1}}\\,\\text{h}$ going and ${{p.d}} \\div {{p.v2}} = {{truth.t2}}\\,\\text{h}$ coming back, so the trip really takes ${{truth.T}}\\,\\text{h}$."
+          }
+        },
+        {
+          "id": "legs",
+          "method": "legs",
+          "kind": "right",
+          "label": {
+            "en": "Find the time of each way with $t = \\dfrac{d}{v}$, then add"
+          },
+          "work": [
+            {
+              "en": "Going: $t_1 = \\dfrac{ {{p.d}} }{ {{p.v1}} } = {{truth.t1}}\\,\\text{h}$"
+            },
+            {
+              "en": "Coming back: $t_2 = \\dfrac{ {{p.d}} }{ {{p.v2}} } = {{truth.t2}}\\,\\text{h}$"
+            },
+            {
+              "en": "Total: $T = {{truth.t1}} + {{truth.t2}} = {{truth.T}}\\,\\text{h}$"
+            },
+            {
+              "en": "In minutes: ${{truth.T}} \\times {{p.minH}} = {{truth.tMin}}\\,\\text{min}$"
+            }
+          ],
+          "result": {
+            "en": "Each way has one steady speed, so $t = d \\div v$ works for each way on its own. The trip takes ${{truth.T}}\\,\\text{h}$."
+          }
+        },
+        {
+          "id": "avgspeed",
+          "method": "avgspeed",
+          "kind": "dead",
+          "label": {
+            "en": "$t = \\dfrac{\\text{total distance}}{\\text{average speed}}$"
+          },
+          "work": [
+            {
+              "en": "This needs the average speed for the whole trip, and nothing in the problem gives it"
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: the average speed is not known yet. The speed of each way is given, so find the time of each way first."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Part (a) gave the total time. The car drives {{p.d}} km to the school and {{p.d}} km back on the same road."
+      },
+      "ask": {
+        "en": "How do you find the average speed for the whole trip, in km/h?"
+      },
+      "options": [
+        {
+          "id": "meanavg",
+          "method": "meanavg",
+          "kind": "trap",
+          "misconception": "average-speed-is-mean-of-speeds",
+          "label": {
+            "en": "The mean of the two speeds"
+          },
+          "work": [
+            {
+              "en": "The car runs at ${{p.v1}}\\,\\text{km/h}$ one way and ${{p.v2}}\\,\\text{km/h}$ the other way"
+            },
+            {
+              "en": "Add them and divide by ${{p.two}}$, the number of ways"
+            },
+            {
+              "en": "$\\dfrac{ {{p.v1}} + {{p.v2}} }{ {{p.two}} } = {{claim.avg}}\\,\\text{km/h}$"
+            }
+          ],
+          "result": {
+            "en": "It says the average speed is ${{claim.avg}}\\,\\text{km/h}$."
+          },
+          "contradiction": {
+            "en": "In the scene your average car runs ${{claim.avg}}\\,\\text{km/h}$ for the whole ${{truth.T}}\\,\\text{h}$ and goes past home: ${{claim.avg}} \\times {{truth.T}}$ is more than the ${{truth.dist}}\\,\\text{km}$ Abdul drove. The two ways take different times, so the two speeds do not count equally. Average speed is the total distance divided by the total time: ${{truth.dist}} \\div {{truth.T}} = {{truth.avg}}\\,\\text{km/h}$."
+          }
+        },
+        {
+          "id": "dispavg",
+          "method": "dispavg",
+          "kind": "trap",
+          "misconception": "speed-velocity-same",
+          "label": {
+            "en": "Displacement $\\div$ total time"
+          },
+          "work": [
+            {
+              "en": "Abdul ends at home, where he started, so his displacement is ${{truth.disp}}\\,\\text{km}$"
+            },
+            {
+              "en": "The total time is ${{truth.T}}\\,\\text{h}$"
+            },
+            {
+              "en": "$\\dfrac{ {{truth.disp}} }{ {{truth.T}} } = {{claim.avg}}\\,\\text{km/h}$"
+            }
+          ],
+          "result": {
+            "en": "It says the average speed is ${{claim.avg}}\\,\\text{km/h}$."
+          },
+          "contradiction": {
+            "en": "An average speed of ${{claim.avg}}\\,\\text{km/h}$ means the car never moved, but in the scene the car drove to the school and back. Speed counts every kilometre driven, whichever way: ${{p.d}} + {{p.d}} = {{truth.dist}}\\,\\text{km}$. So the average speed is ${{truth.dist}} \\div {{truth.T}} = {{truth.avg}}\\,\\text{km/h}$."
+          }
+        },
+        {
+          "id": "disttime",
+          "method": "disttime",
+          "kind": "right",
+          "label": {
+            "en": "Total distance $\\div$ total time"
+          },
+          "work": [
+            {
+              "en": "Total distance, going and coming back: ${{p.d}} + {{p.d}} = {{truth.dist}}\\,\\text{km}$"
+            },
+            {
+              "en": "Total time from part (a): $T = {{truth.T}}\\,\\text{h}$"
+            },
+            {
+              "en": "Average speed $= \\dfrac{\\text{total distance}}{\\text{total time}} = \\dfrac{ {{truth.dist}} }{ {{truth.T}} } = {{truth.avg}}\\,\\text{km/h}$"
+            }
+          ],
+          "result": {
+            "en": "At a steady ${{truth.avg}}\\,\\text{km/h}$ for ${{truth.T}}\\,\\text{h}$, the average car also drives ${{truth.dist}}\\,\\text{km}$ and gets home with Abdul."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "Abdul started at home, drove to the school {{p.d}} km away and came back home."
+      },
+      "ask": {
+        "en": "How do you find the average velocity for the whole trip, in km/h?"
+      },
+      "options": [
+        {
+          "id": "disptime",
+          "method": "disptime",
+          "kind": "right",
+          "label": {
+            "en": "Displacement $\\div$ total time"
+          },
+          "work": [
+            {
+              "en": "Displacement is the straight-line change in position from start to end. Abdul starts at home and ends at home"
+            },
+            {
+              "en": "So the displacement is ${{truth.disp}}\\,\\text{km}$"
+            },
+            {
+              "en": "Average velocity $= \\dfrac{\\text{displacement}}{\\text{total time}} = \\dfrac{ {{truth.disp}} }{ {{truth.T}} } = {{truth.vel}}\\,\\text{km/h}$"
+            }
+          ],
+          "result": {
+            "en": "Velocity has a direction. The way out and the way back cancel, so the average velocity is ${{truth.vel}}\\,\\text{km/h}$, while the average speed is ${{truth.avg}}\\,\\text{km/h}$."
+          }
+        },
+        {
+          "id": "speedvel",
+          "method": "speedvel",
+          "kind": "trap",
+          "misconception": "speed-velocity-same",
+          "label": {
+            "en": "The same as the average speed"
+          },
+          "work": [
+            {
+              "en": "Take velocity as the same thing as speed"
+            },
+            {
+              "en": "The average speed from part (b) is ${{truth.avg}}\\,\\text{km/h}$"
+            },
+            {
+              "en": "So the average velocity is ${{claim.vel}}\\,\\text{km/h}$"
+            }
+          ],
+          "result": {
+            "en": "It says the average velocity is ${{claim.vel}}\\,\\text{km/h}$."
+          },
+          "contradiction": {
+            "en": "A velocity of ${{claim.vel}}\\,\\text{km/h}$ in one direction for ${{truth.T}}\\,\\text{h}$ carries your car ${{truth.dist}}\\,\\text{km}$ away from home, as in the scene, but Abdul ends at home. Velocity uses the displacement, not the distance: $\\dfrac{ {{truth.disp}} }{ {{truth.T}} } = {{truth.vel}}\\,\\text{km/h}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": false,
+    "params": {
+      "d": 30,
+      "v1": 40,
+      "v2": 60
+    },
+    "stem": {
+      "en": "A new trip: Abdul drives to another school for a match, and back.\n\n- Distance to school: {{p.d}} km\n- Speed going to school: {{p.v1}} km/h\n- Speed coming back: {{p.v2}} km/h"
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "T",
+        "unit": "h",
+        "units": [
+          "h",
+          "min"
+        ],
+        "tol": 0.02,
+        "label": {
+          "en": "(a) total time of the trip, in h"
+        },
+        "hints": [
+          {
+            "en": "Each way has its own steady speed. Find the time of each way on its own."
+          },
+          {
+            "en": "Use $t = \\dfrac{d}{v}$ for going and for coming back, then add the two times."
+          }
+        ],
+        "work": [
+          {
+            "en": "Going: ${{p.d}} \\div {{p.v1}} = {{truth.t1}}\\,\\text{h}$"
+          },
+          {
+            "en": "Coming back: ${{p.d}} \\div {{p.v2}} = {{truth.t2}}\\,\\text{h}$"
+          },
+          {
+            "en": "Total: ${{truth.t1}} + {{truth.t2}} = {{truth.T}}\\,\\text{h}$, which is ${{truth.T}} \\times {{p.minH}} = {{truth.tMin}}\\,\\text{min}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "avg",
+        "unit": "km/h",
+        "units": [
+          "km/h"
+        ],
+        "tol": 0.05,
+        "label": {
+          "en": "(b) average speed for the whole trip, in km/h"
+        },
+        "hints": [
+          {
+            "en": "Average speed is the total distance divided by the total time, not the mean of the two speeds."
+          },
+          {
+            "en": "The total distance is ${{p.d}}\\,\\text{km}$ going plus ${{p.d}}\\,\\text{km}$ coming back. Use your answer to (a) for the time."
+          }
+        ],
+        "work": [
+          {
+            "en": "Total distance, going and coming back: ${{p.d}} + {{p.d}} = {{truth.dist}}\\,\\text{km}$"
+          },
+          {
+            "en": "Total time from (a): ${{truth.T}}\\,\\text{h}$"
+          },
+          {
+            "en": "Average speed $= \\dfrac{\\text{total distance}}{\\text{total time}} = \\dfrac{ {{truth.dist}} }{ {{truth.T}} } = {{truth.avg}}\\,\\text{km/h}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "vel",
+        "unit": "km/h",
+        "units": [
+          "km/h"
+        ],
+        "tol": 0.05,
+        "label": {
+          "en": "(c) average velocity for the whole trip, in km/h"
+        },
+        "hints": [
+          {
+            "en": "Velocity uses the displacement: where Abdul ends compared with where he started."
+          },
+          {
+            "en": "He ends at home, where he started. What is his displacement?"
+          }
+        ],
+        "work": [
+          {
+            "en": "He starts at home and ends at home, so his displacement is ${{truth.disp}}\\,\\text{km}$"
+          },
+          {
+            "en": "Total time from (a): ${{truth.T}}\\,\\text{h}$"
+          },
+          {
+            "en": "Average velocity $= \\dfrac{\\text{displacement}}{\\text{total time}} = \\dfrac{ {{truth.disp}} }{ {{truth.T}} } = {{truth.vel}}\\,\\text{km/h}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "h",
+      "min",
+      "km/h"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "v2",
+        "param": "v2",
+        "values": [
+          15,
+          30,
+          60
+        ],
+        "unit": "km/h",
+        "label": {
+          "en": "Speed coming back"
+        }
+      },
+      {
+        "id": "d",
+        "param": "d",
+        "values": [
+          6,
+          12,
+          30
+        ],
+        "unit": "km",
+        "label": {
+          "en": "Distance to school"
+        }
+      }
+    ],
+    "rowsPass1": [
+      "t1",
+      "t2"
+    ],
+    "rows": [
+      "T",
+      "avg",
+      "vel"
+    ]
+  },
+  "method": {
+    "en": "When each part of a trip has its own steady speed, find the time of each part with $t = d \\div v$ and add. Average speed is the total distance divided by the total time, never the mean of the speeds. Average velocity is the displacement divided by the total time, so a trip that ends where it started has an average velocity of zero."
+  },
+  "explanation": {
+    "en": "(a) Time each way on its own with $t = d \\div v$, then add the two times. (b) Divide the total distance, both ways, by the total time. (c) The displacement is zero because the trip ends at home, so the average velocity is zero."
+  },
+  "tags": [
+    "average-speed-and-velocity",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

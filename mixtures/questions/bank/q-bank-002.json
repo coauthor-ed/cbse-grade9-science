@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-002",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "colloids",
+  "bloomLevel": "remember",
+  "stem": { "en": "The particles of a mixture are about 500 nm across. Which kind of mixture is it?" },
+  "options": [
+    { "id": "a", "text": { "en": "A solution" }, "feedback": { "en": "Solution particles are less than 1 nm across." } },
+    { "id": "b", "text": { "en": "A colloid" } },
+    { "id": "c", "text": { "en": "A suspension" }, "feedback": { "en": "Suspension particles are more than 1000 nm across." } },
+    { "id": "d", "text": { "en": "It cannot be a mixture" }, "feedback": { "en": "All three kinds of mixture have particles. Only their size differs." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "The three kinds of mixture differ mainly in particle size. Less than 1 nm is a solution, 1 to 1000 nm is a colloid, and more than 1000 nm is a suspension. 500 nm lies between 1 and 1000 nm, so this is a colloid." },
+  "hints": [
+    { "en": "Where does 500 nm fall: below 1, between 1 and 1000, or above 1000?" }
+  ],
+  "tags": ["colloids", "particle-size"],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged id; now a size value instead of the bare range, off-source 'characterizes' removed"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

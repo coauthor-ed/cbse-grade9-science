@@ -1,0 +1,100 @@
+{
+  "id": "q-bank-033",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "chapterId": "iesc1-ch13",
+  "topicId": "atmosphere-layers-greenhouse",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Which layer holds nearly all weather, and what heats it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Stratosphere, heated by ozone"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ozone does heat the stratosphere, but weather stays in the layer below it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Troposphere, heated directly by sunlight"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The layer is right. Sunlight reaches the ground first, and the warm ground then heats the air above it."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Stratosphere, warmed by ground"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The ground does warm the air, but the air it warms is the troposphere. Weather does not form in the stratosphere."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Troposphere, warmed by ground"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The ground takes in sunlight and warms the air above it."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Nearly all weather happens in the troposphere, the layer from the ground to about 12 km. This layer is heated from the Earth's surface, and the warm air rises and drives winds and storms."
+  },
+  "hints": [
+    {
+      "en": "Ask what takes in the sunlight first, the air or the ground."
+    }
+  ],
+  "tags": [
+    "troposphere",
+    "weather"
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The ground absorbs sunlight and warms the air that touches it. Warm air then rises and makes weather."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The air takes in sunlight on its way down, so the air is heated before the ground."
+      },
+      "feedback": {
+        "en": "Sunlight reaches the ground first. The ground warms, and then it warms the air."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Ozone takes in the sunlight, so the layer with ozone gets the weather."
+      },
+      "feedback": {
+        "en": "Ozone is in the stratosphere. It takes in ultraviolet rays, and weather does not form there."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

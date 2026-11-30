@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-061",
+  "type": "semantic-descriptive@1",
+  "difficulty": "hard",
+  "topicId": "levers-and-classes",
+  "bloomLevel": "analyse",
+  "mode": "full-answer",
+  "prompt": {
+    "en": "Compare the three classes of levers. For each class, say what is in the middle: the fulcrum, the load or the effort. Say whether its mechanical advantage can be more than $1$, less than $1$, or either. Give one use of each class."
+  },
+  "rubric": [
+    {
+      "id": "class-1-analysis",
+      "label": { "en": "Class I: fulcrum in the middle; MA can be more than 1, equal to 1 or less than 1, depending on where the fulcrum is" },
+      "level1": { "en": "In a Class I lever, what is in the middle? What happens to MA as the fulcrum moves?" },
+      "clue": { "en": "Fulcrum near the load gives a long effort arm. Fulcrum near the effort gives a short one." },
+      "level2Template": { "en": "In a Class I lever the fulcrum is in the middle, so the MA can be ___." },
+      "accepted": ["more than 1, equal to 1 or less than 1", "greater than, equal to, or less than 1", "any value", "more or less than 1", "either"]
+    },
+    {
+      "id": "class-2-analysis",
+      "label": { "en": "Class II: load in the middle; effort arm always longer, so MA always more than 1 (e.g. lemon squeezer, bottle opener)" },
+      "level1": { "en": "In a Class II lever, what is in the middle? Which arm is longer?" },
+      "clue": { "en": "The effort is at the far end, so the effort arm is the longer one." },
+      "level2Template": { "en": "In a Class II lever the load is in the middle, so the MA is always ___." },
+      "accepted": ["more than 1", "greater than 1", "> 1", "more than one"]
+    },
+    {
+      "id": "class-3-analysis",
+      "label": { "en": "Class III: effort in the middle; MA always less than 1, but the load end moves farther and faster (e.g. tweezers, broom)" },
+      "level1": { "en": "In a Class III lever, what is in the middle? What do you gain if MA is less than 1?" },
+      "clue": { "en": "The load end moves through a bigger distance than your hand." },
+      "level2Template": { "en": "In a Class III lever the MA is less than 1, but the load end moves a larger ___." },
+      "accepted": ["distance", "distance and faster", "distance and speed", "speed and distance", "speed"]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": { "en": "Class I" },
+      "text": { "en": "The fulcrum is between the load and the effort. By moving the fulcrum, the MA can be ___." },
+      "rubricId": "class-1-analysis"
+    },
+    {
+      "eyebrow": { "en": "Class II" },
+      "text": { "en": "The load is in the middle. The effort arm is always the longer arm, so the MA is always ___." },
+      "rubricId": "class-2-analysis"
+    },
+    {
+      "eyebrow": { "en": "Class III" },
+      "text": { "en": "The effort is in the middle, so the MA is less than 1. In return, the load end moves a larger ___." },
+      "rubricId": "class-3-analysis"
+    }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "explanation": {
+    "en": "For a lever, $\\text{MA} = \\text{effort arm} / \\text{load arm}$. Class I has the fulcrum in the middle. The MA can be more than, equal to or less than 1, as in a crowbar, a beam balance or scissors. Class II has the load in the middle. The effort arm is always longer, so the MA is always more than 1, as in a lemon squeezer. Class III has the effort in the middle. The MA is always less than 1, but the load end moves farther and faster, as in tweezers or a broom."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-061.json" } ]
+  },
+  "hints": [
+    { "en": "Class I: fulcrum in the middle. Class II: load in the middle. Class III: effort in the middle." },
+    { "en": "Use $\\text{MA} = \\text{effort arm} / \\text{load arm}$ to see which arm is longer." }
+  ],
+  "tags": ["lever", "classes-of-levers", "mechanical-advantage"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

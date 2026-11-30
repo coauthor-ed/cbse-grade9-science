@@ -10,7 +10,8 @@
   "options": [
     {
       "id": "a",
-      "text": "1 m/s and 1 m/s"
+      "text": "1 m/s and 1 m/s",
+      "misconception": "speed-velocity-same"
     },
     {
       "id": "b",
@@ -31,9 +32,41 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Speed and velocity are the same thing, only velocity has a direction, so their averages have the same size."
+      },
+      "feedback": {
+        "en": "Their sizes match only when the distance travelled equals the size of the displacement. Sarang swims $25 + 25 = 50$ m, but he ends at the wall he started from, so his displacement is 0 m. Average speed $= 50 \\div 50 = 1$ m/s; average velocity $= 0 \\div 50 = 0$ m/s."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The pool is 25 m long, so only 25 m counts for both averages, over the whole 50 s."
+      },
+      "feedback": {
+        "en": "Average speed uses all the path he swims, both lengths: $25 + 25 = 50$ m in 50 s, which is 1 m/s, not $25 \\div 50 = 0.5$ m/s. Average velocity uses the displacement, and that is 0 m, because he ends where he started."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Average speed uses the whole path he swims; average velocity uses only how far he ends up from where he started."
+      },
+      "feedback": {
+        "en": "Right. The path is $25 + 25 = 50$ m, so average speed $= 50 \\div 50 = 1$ m/s. He ends at the start wall, so the displacement is 0 m and average velocity $= 0 \\div 50 = 0$ m/s."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

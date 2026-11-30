@@ -15,10 +15,10 @@
   },
   "blocks": [
     {
-      "blockRef": "blocks/L13/blk-l13-s1.json"
+      "blockRef": "blocks/L13/blk-l13-s2.json"
     },
     {
-      "blockRef": "blocks/L13/blk-l13-s2.json"
+      "blockRef": "blocks/L13/blk-l13-s1.json"
     },
     {
       "blockRef": "blocks/L13/blk-l13-s3.json"
@@ -33,7 +33,16 @@
       "blockRef": "blocks/L11/blk-l11-n02.json"
     },
     {
-      "blockRef": "questions/L13/q-l13-s5.json"
+      "blockRef": "questions/L13/q-l13-s5.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "force-needed-to-keep-moving": "detours/L11-d-no-push-needed.json",
+          "default": null
+        },
+        "rejoin": "retry",
+        "unless": "retired"
+      }
     },
     {
       "blockRef": "questions/L11/q-l11-n01.json"
@@ -48,7 +57,19 @@
       "blockRef": "blocks/L11/blk-l11-n03.json"
     },
     {
-      "blockRef": "questions/L13/q-l13-s6.json"
+      "blockRef": "questions/L13/q-l13-s6.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "lurch-needs-a-push": "detours/L11-d-lurch.json",
+          "default": null
+        },
+        "rejoin": "retry",
+        "unless": "retired"
+      }
+    },
+    {
+      "blockRef": "questions/L11/q-l11-a01.json"
     },
     {
       "blockRef": "questions/L11/q-l11-n02.json"
@@ -57,14 +78,18 @@
       "blockRef": "questions/L11/q-l11-n03.json"
     },
     {
+      "blockRef": "blocks/L11/blk-l11-w01.json"
+    },
+    {
       "blockRef": "blocks/L13/blk-l13-game.json"
     }
   ],
   "flow": {},
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null

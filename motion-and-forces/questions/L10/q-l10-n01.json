@@ -20,7 +20,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "If friction were smaller than F, a net force would act forward, and the table would speed up."
-      }
+      },
+      "misconception": "force-needed-to-keep-moving"
     },
     {
       "id": "b",
@@ -29,7 +30,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Right. The velocity is constant, so the net force is zero. Friction balances F."
+        "en": "Right. The friction is equal to F."
       }
     },
     {
@@ -57,11 +58,42 @@
     "balanced-forces"
   ],
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A constant velocity means no change in velocity, and that happens only when the forces along the floor add to zero."
+      },
+      "feedback": {
+        "en": "Right. F acts forward and the friction acts backward. With a net force of zero, they cancel: $F - F = 0$."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The push must stay a little ahead of the friction, or the table would stop moving."
+      },
+      "feedback": {
+        "en": "A push bigger than the friction leaves a net force forward, and that makes the table speed up. To keep a constant velocity, the push only has to balance the friction."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Friction must win, because friction is what stops a table when you stop pushing."
+      },
+      "feedback": {
+        "en": "Friction stops the table only when nothing balances it. While F balances it, the table neither slows down nor speeds up."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

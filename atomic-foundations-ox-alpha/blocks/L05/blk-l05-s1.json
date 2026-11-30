@@ -2,7 +2,7 @@
   "id": "blk-l05-s1",
   "type": "content-block@1",
   "markdown": {
-    "en": "# Inside the Nucleus\n\n<!-- STEP id=\"proton\" -->\n## The Proton\n\nThe nucleus holds all the positive charge of an atom, and Rutherford showed that this charge comes from particles he named **protons** (symbol p⁺). A proton has a charge of +1, equal and opposite to the charge of -1 on an electron, and it is much heavier than an electron.\n\n<!-- STEP id=\"balance\" -->\n## Protons and Electrons Balance\n\nA whole atom has no overall charge, so the plus and the minus must add to zero. This means an atom always has the same number of electrons as protons. A helium atom has 2 of each, and a sodium atom, like the one in our grain of salt, has 11 of each.\n\n<!-- STEP id=\"hydrogen\" -->\n## The Simplest Atom\n\nHydrogen is the simplest atom of all, with one proton and one electron. Almost all of its mass is that one proton.\n\nSo if helium has 2 protons, you can ask how heavy a helium atom should be. The answer showed that something was missing from this picture."
+    "en": "# Inside the Nucleus\n\n<!-- STEP id=\"proton\" -->\n## The Proton\n\nThe nucleus holds all the positive charge of an atom, and Rutherford showed that this charge comes from particles he named **protons** (symbol p⁺). A proton has a charge of +1, equal and opposite to the charge of -1 on an electron, and it is much heavier than an electron.\n\n<!-- STEP id=\"balance\" -->\n## Protons and Electrons Balance\n\nA whole atom has no overall charge, so the plus and the minus must add to zero. This means an atom always has the same number of electrons as protons. A helium atom has 2 of each, and a sodium atom, like the one in our grain of salt, has 11 of each.\n\n<!-- STEP id=\"hydrogen\" -->\n<!-- CUE:focus.all -->\n## The Simplest Atom\n\nHydrogen is the simplest atom of all, with one proton and one electron. Almost all of its mass is that one proton.\n\nSo if helium has 2 protons, how heavy should a helium atom be?"
   },
   "simulation": {
     "src": "simulations/L05/ProtonCardScene.js",
@@ -12,6 +12,47 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": "proton",
+      "ask": {
+        "en": "A sodium atom has 11 electrons and no overall charge. What must its nucleus hold?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Nothing charged. The electrons alone make the atom neutral."
+          },
+          "reply": {
+            "en": "Electrons are all negative, so they alone would make the atom negative, not neutral. For the charges to add to zero, something positive must cancel them, and that is held in the nucleus."
+          },
+          "tag": "atom-has-only-negative-charge"
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "22 protons."
+          },
+          "reply": {
+            "en": "Each proton has a charge of +1, so 22 protons would give +22 against only -11 from the electrons. The atom would be left with a charge of +11, not zero."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "11 protons."
+          },
+          "reply": {
+            "en": "Yes. Each electron is -1 and each proton is +1, so 11 electrons are cancelled by 11 protons and the atom has no overall charge. The next part says this directly."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ]
 }

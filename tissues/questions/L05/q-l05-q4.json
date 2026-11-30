@@ -20,6 +20,9 @@
       "isCorrect": false,
       "feedback": {
         "en": "A cell can grow larger and still be a cell that divides. Size alone does not show a change in structure and function."
+      },
+      "probe": {
+        "en": "Can a cell that is still dividing also grow larger?"
       }
     },
     {
@@ -30,7 +33,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "Moving away from the tip is where differentiation often happens, but the move itself does not show that the cell has changed."
-      }
+      },
+      "misconception": "tis-position-makes-type"
     },
     {
       "id": "c",
@@ -66,5 +70,32 @@
     "aiConversionHash": "0eede26d",
     "reviewedAt": "2026-08-30T00:00:00.000Z"
   },
-  "correctOptionId": "d"
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A bigger cell is a more developed cell, so growing larger shows that it has differentiated."
+      },
+      "feedback": {
+        "en": "A cell can grow larger and still go on dividing. Size alone does not show a new structure or a new job."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Once a cell has moved away from the tip, it has become a different kind of cell."
+      },
+      "feedback": {
+        "en": "The move tells you where the cell is, not what it has become. You would still need to see a change in the cell itself."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A new shape and wall, and no more dividing, show the cell now does one job."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

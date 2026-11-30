@@ -1,11 +1,15 @@
 {
   "id": "blk-l12-s5",
   "type": "poe-predict@1",
-  "prompt": "## Hydrogen Peroxide\n\nA medical store sells hydrogen peroxide in small bottles for cleaning wounds. It is a clear, colourless liquid that looks just like water, and it is made of the same two elements. But its mass ratio of hydrogen to oxygen is **1:16**, not 1:8.\n\n**Predict:** Is hydrogen peroxide just water with some extra oxygen mixed into it?",
+  "prompt": "## Hydrogen Peroxide\n\nA medical store sells hydrogen peroxide in small bottles for cleaning wounds. It is a clear, colourless liquid that looks just like water, and it is made of the same two elements. But its mass ratio of hydrogen to oxygen is **1:16** in every bottle, not 1:8.\n\n**Predict:** Is hydrogen peroxide just water with some extra oxygen mixed into it?",
   "options": [
     {
       "id": "a",
-      "text": "Yes. It is water with extra oxygen dissolved in it, as sherbet is water with extra sugar."
+      "text": "Yes. It is water with extra oxygen dissolved in it, as sherbet is water with extra sugar.",
+      "misconception": "mixture-is-compound",
+      "feedback": {
+        "en": "A mixture, like sherbet, can be made with more or less sugar, so its ratio can be anything. This liquid is 1:16 in every bottle. Ask yourself whether a mixture would always come out the same."
+      }
     },
     {
       "id": "b",
@@ -13,7 +17,10 @@
     },
     {
       "id": "c",
-      "text": "No. Hydrogen and oxygen can only join in 1:8, so it must contain a third element."
+      "text": "No. Hydrogen and oxygen can only join in 1:8, so it must contain a third element.",
+      "feedback": {
+        "en": "The question says the liquid is made of the same two elements, so no third element is involved. The 1:8 rule is about water. It does not say whether hydrogen and oxygen can make a second compound."
+      }
     }
   ],
   "correctOptionId": "b",
@@ -21,6 +28,35 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A mixture can be made in any ratio, but this liquid is exactly 1:16 in every bottle."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "It looks exactly like water, so it must have the same molecules as water."
+      },
+      "feedback": {
+        "en": "Looks do not tell substances apart. Two liquids can look alike and have different atoms, and the ratio by mass is a clue to the atoms, not the colour."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Hydrogen and oxygen can only join in one ratio, so the extra oxygen must be a separate substance."
+      },
+      "feedback": {
+        "en": "The 1:8 rule is about water, one compound. It does not say that hydrogen and oxygen can make only one compound."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

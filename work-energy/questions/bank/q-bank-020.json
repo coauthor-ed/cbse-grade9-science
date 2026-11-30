@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-020",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "kinetic-energy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A toy car of mass $0.8\\ \\mathrm{kg}$ has a kinetic energy of $3.6\\ \\mathrm{J}$. Calculate its speed, in metres per second."
+  },
+  "expectedValue": 3,
+  "tolerance": 0.1,
+  "unit": "m/s",
+  "explanation": {
+    "en": "From $K = \\frac{1}{2}mv^2$, rearrange to find $v^2 = \\frac{2K}{m}$. Substituting $K = 3.6\\ \\mathrm{J}$ and $m = 0.8\\ \\mathrm{kg}$ gives $v^2 = \\frac{2 \\times 3.6\\ \\mathrm{J}}{0.8\\ \\mathrm{kg}} = \\frac{7.2}{0.8} = 9\\ \\mathrm{m^2/s^2}$. Taking the square root gives $v = 3\\ \\mathrm{m/s}$."
+  },
+  "hints": [
+    {
+      "en": "Rearrange $K = \\frac{1}{2}mv^2$ to solve for $v^2 = \\frac{2K}{m}$."
+    },
+    {
+      "en": "Divide $2 \\times 3.6$ by $0.8$ to find $v^2$, then take the square root."
+    }
+  ],
+  "tags": [
+    "kinetic-energy",
+    "speed",
+    "algebraic-rearrangement"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 9,
+      "feedback": {
+        "en": "This is $v^2$. Take the square root to get the speed."
+      }
+    },
+    {
+      "value": 2.12,
+      "feedback": {
+        "en": "This forgets the factor $2$ in $v^2 = \\frac{2K}{m}$."
+      }
+    }
+  ]
+}

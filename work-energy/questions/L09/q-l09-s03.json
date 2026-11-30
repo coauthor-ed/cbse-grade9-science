@@ -4,48 +4,85 @@
  "difficulty": "easy",
  "bloomLevel": "understand",
  "stem": {
-  "en": "A car brakes to a stop on a level road. What happens to its kinetic energy?"
+  "en": "A girl brakes hard and her bicycle stops on a level road. What happens to the bicycle's kinetic energy?"
  },
  "options": [
   {
    "id": "a",
    "text": {
-    "en": "It disappears, because the car has stopped."
+    "en": "It disappears, because the bicycle has stopped."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "misconception": "energy-used-up",
+   "feedback": {
+    "en": "The bicycle's motion stops, but its energy does not vanish. Touch the wheel rims after a hard stop: they are warm. The kinetic energy has become heat, with a little sound."
+   }
   },
   {
    "id": "b",
    "text": {
-    "en": "It becomes heat, and some sound, in the brakes, tyres and road."
+    "en": "It stays in the bicycle until she pedals again."
    },
-   "isCorrect": true
+   "isCorrect": false,
+   "feedback": {
+    "en": "A stopped bicycle has no kinetic energy left to keep. The energy has already left its motion and warmed the brake pads, rims and tyres."
+   }
   },
   {
    "id": "c",
    "text": {
-    "en": "It stays in the car until the car moves again."
+    "en": "It turns into potential energy as the bicycle slows."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "Potential energy needs a gain in height. On a level road the bicycle stays at the same height, so it gains none."
+   }
   },
   {
    "id": "d",
    "text": {
-    "en": "It becomes potential energy as the car slows down."
+    "en": "It becomes heat in the pads and rims, and sound."
    },
-   "isCorrect": false
+   "isCorrect": true
   }
  ],
- "correctOptionId": "b",
+ "correctOptionId": "d",
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "When the motion stops, the energy that came with it stops too."
+   },
+   "feedback": {
+    "en": "Energy never just ends. If it left the motion, it went somewhere: here, into warm brake pads, rims and tyres."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "The brake pads rub on the wheel rims, and rubbing warms them."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "The energy waits in the bicycle, so it can start moving again."
+   },
+   "feedback": {
+    "en": "To move again, the girl must pedal and do new work. The energy of the first ride is already spread out as heat."
+   }
+  }
+ ],
+ "correctReasonId": "r2",
  "explanation": {
-  "en": "Energy does not disappear. The brakes rub, and the kinetic energy becomes heat in the brakes, tyres and road, with some sound. The road is level, so the car gains no potential energy."
+  "en": "Energy does not disappear. The brake pads rub on the wheel rims, and the kinetic energy becomes heat in the pads, rims and tyres, with a little sound. The road is level, so the bicycle gains no potential energy."
  },
  "hints": [
   {
-   "en": "What do you feel if you touch the brakes after a hard stop?"
+   "en": "What do you feel if you touch the wheel rims after a hard stop?"
   },
   {
-   "en": "Does the car's height change?"
+   "en": "Does the bicycle's height change?"
   }
  ],
  "tags": [

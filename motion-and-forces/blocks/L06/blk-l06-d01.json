@@ -1,0 +1,26 @@
+{
+  "id": "blk-l06-d01",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "velocity-time-graph",
+  "board": "CBSE",
+  "markdown": {
+    "en": "# Slope or area?\n\n<!-- STEP id=\"units\" -->\nLet us test your idea with the units. Here a car's velocity rises in a straight line from 0 m/s to 8 m/s in 4 s.\n\nThe **slope** is rise over run. The rise is read on the velocity axis: $8 - 0 = 8$ m/s. The run is read on the time axis: 4 s. So the slope is $8 \\div 4 = 2$, in m/s per s, written m/s². A displacement is in m, so the slope cannot be the displacement. It says the velocity grows by 2 m/s in each second: that is the acceleration.\n\nThe **area** under the line multiplies a velocity by a time: $\\frac{1}{2} \\times 4 \\times 8 = 16$, in (m/s) × s = m. That is the displacement, 16 m.\n\n**On a velocity-time graph: slope = (m/s) ÷ s = m/s², the acceleration. Area = (m/s) × s = m, the displacement.**\n"
+  },
+  "simulation": {
+    "src": "simulations/L06/AreaWhatIfScene.js",
+    "position": "right",
+    "world": "detour"
+  },
+  "mediaStep": 0,
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

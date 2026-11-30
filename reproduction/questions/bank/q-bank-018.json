@@ -1,0 +1,52 @@
+{
+  "id": "q-bank-018",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "meiosis-and-variation",
+  "bloomLevel": "analyse",
+  "assertion": {
+    "en": "Children born to the same parents through sexual reproduction are not genetically identical to each other or to their parents."
+  },
+  "reason": {
+    "en": "In meiosis, the two chromosomes of each pair separate at random, so different gametes carry different mixes of chromosomes."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both are true, and the Reason is the cause: the random mix in each gamete is what makes each child different."
+    },
+    "c": {
+      "en": "The Reason is true. Each gamete gets one chromosome from each pair, picked at random, so gametes differ."
+    },
+    "d": {
+      "en": "The Assertion is true. Brothers and sisters get different mixes of chromosomes, so they are not identical."
+    }
+  },
+  "explanation": {
+    "en": "Both the Assertion and Reason are true, and the Reason correctly explains the Assertion. Human body cells contain $23$ pairs of chromosomes. During meiosis, each chromosome pair separates independently. Because each gamete receives only one randomly selected chromosome from each pair, a parent can produce millions of genetically distinct gametes. When two such gametes unite at fertilisation, the resulting child possesses a unique genetic makeup."
+  },
+  "hints": [
+    {
+      "en": "Check first if each statement is scientifically accurate on its own."
+    },
+    {
+      "en": "Then ask: does the random sorting of chromosome pairs in meiosis directly cause the genetic differences between siblings?"
+    }
+  ],
+  "tags": [
+    "assertion-reason",
+    "meiosis",
+    "variation",
+    "gametes",
+    "independent-assortment"
+  ],
+  "estimatedTimeSec": 80,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: Reason and feedback in plain words (no homologous)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

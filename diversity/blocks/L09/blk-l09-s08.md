@@ -6,4 +6,4 @@ One report says *bagh* and another says *puli*. With *Panthera tigris* written o
 <!-- STEP -->
 ## The Tiger on the Tree
 
-Here is the tree you have been growing, with the tiger's path lit. Every branch now can have this kind of address and name. Next we ask why scientists keep changing the groups.
+<!-- CUE:focus.tree -->Here is the tree you have been growing, with the tiger's path lit. Every branch now can have this kind of address and name. Next we ask why scientists keep changing the groups.

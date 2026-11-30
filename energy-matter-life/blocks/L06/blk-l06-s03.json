@@ -1,0 +1,64 @@
+{
+  "id": "blk-l06-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06/blk-l06-s03.md",
+  "simulation": {
+    "src": "simulations/L06/HillValleyScene.js",
+    "position": "right",
+    "world": "day",
+    "worlds": [
+      "day",
+      "night",
+      "slopes"
+    ],
+    "breakIt": [
+      {
+        "id": "bi-day",
+        "world": "night",
+        "goal": {
+          "en": "Make the air move UP both slopes."
+        },
+        "when": {
+          "time": "day"
+        },
+        "done": {
+          "en": "Yes. By day the slopes warm faster than the valley floor, so the air moves up them."
+        }
+      },
+      {
+        "id": "bi-night",
+        "world": "day",
+        "goal": {
+          "en": "Make the air move DOWN both slopes."
+        },
+        "when": {
+          "time": "night"
+        },
+        "done": {
+          "en": "Yes. After sunset the air over the slopes turns cool and dense and flows down into the valley."
+        }
+      },
+      {
+        "id": "bi-slopes",
+        "world": "slopes",
+        "goal": {
+          "en": "Show both slopes at night, with grass on one and bare rock on the other."
+        },
+        "when": {
+          "time": "night",
+          "surface": "mixed"
+        },
+        "done": {
+          "en": "Yes. Both slopes get a mountain breeze at night. Grass and rock take in and give out heat differently, so the two breezes can differ."
+        }
+      }
+    ]
+  },
+  "poeRole": "explain",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:55.057Z",
+    "reviewedBy": "review-bar"
+  }
+}

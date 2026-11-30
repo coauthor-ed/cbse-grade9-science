@@ -12,28 +12,42 @@
       "text": {
         "en": "5.0 s and about 5.2 s"
       },
-      "isCorrect": true
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. $1720 \\div 344 = 5.0$ s and $1720 \\div 331 \\approx 5.2$ s."
+      }
     },
     {
       "id": "b",
       "text": {
         "en": "5.2 s and 5.0 s"
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Which speed is slower? Does a slower sound take more time or less to cover the same 1720 m?"
+      }
     },
     {
       "id": "c",
       "text": {
-        "en": "0.2 s and 0.21 s"
+        "en": "0.2 s and about 0.19 s"
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "time-is-speed-over-distance",
+      "feedback": {
+        "en": "Look at the units. When you divide m/s by m, is what is left in seconds? And should a sound take a fifth of a second to cover 1720 m?"
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "5.0 s in both cases"
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "sound-has-one-speed",
+      "feedback": {
+        "en": "The two speeds are different. Can a sound cover the same 1720 m in the same time at two different speeds?"
+      }
     }
   ],
   "correctOptionId": "a",
@@ -56,5 +70,32 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-04T02:19:57.643Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Sound takes the same time to cover a distance in air, whatever the air is like."
+      },
+      "feedback": {
+        "en": "The speed of sound in air changes with temperature: about 344 m/s at 22 °C and 331 m/s at 0 °C. A different speed gives a different time."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Time = speed ÷ distance, so $344 \\div 1720 = 0.2$ s."
+      },
+      "feedback": {
+        "en": "m/s divided by m leaves \"per second\", not seconds. And a longer distance would then give a shorter time."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Time = distance ÷ speed, and the slower sound needs more time for the same distance."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

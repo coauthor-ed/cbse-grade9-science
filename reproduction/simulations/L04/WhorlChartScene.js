@@ -24,18 +24,21 @@ export class WhorlChartScene extends SvgScene {
     let a = backdrop('desk', W, H, { floor: H - 12, seed: 3 });
         const cx = (i) => m + name + cw * (i + 0.5);
     const showCol = (i) => i === 0 || b >= 1;
+    const flowerIds = ['flower-a', 'flower-b', 'flower-c', 'flower-d'];
+    const colIds = ['col-a', 'col-b', 'col-c', 'col-d'];
     ['A', 'B', 'C', 'D'].forEach((k, i) => {
       const al = showCol(i) ? (b === 2 && i !== 3 ? 0.35 : 1) : 0.28;
       const fx = b === 3 ? W * (i + 0.5) / 4 : cx(i);
-      if (k === 'D') a += fusedFlower(fx, fy, fs, { alpha: al });
-      else a += flowerSection(fx, fy, fs, { alpha: al, part: hide(k === 'A' ? ['stamen'] : k === 'C' ? ['pistil', 'ovary', 'ovule'] : []) });
+      const inner = k === 'D' ? fusedFlower(fx, fy, fs, { alpha: al })
+        : flowerSection(fx, fy, fs, { alpha: al, part: hide(k === 'A' ? ['stamen'] : k === 'C' ? ['pistil', 'ovary', 'ovule'] : []) });
+      a += `<g${b < 3 ? ` data-narr="${flowerIds[i]}"` : ''}>${inner}</g>`;
     });
     const ty = top, th = H - ty - 10, rh = th / 5;
     const rim = (x, y, w, h, col, r = 12) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" style="fill:${col};stroke:${ART_INK};stroke-width:3"/>`;
-    a += rim(m, ty, pw, th, 'var(--sim-bg-surface)');
+    a += `<g data-narr="table">${rim(m, ty, pw, th, 'var(--sim-bg-surface)')}</g>`;
     const lab = (x, y, t, o = {}) => words(x, y, t, { ink: 'var(--sim-label)', ...o });
     if (b < 3) {
-      ['A', 'B', 'C', 'D'].forEach((k, i) => { a += lab(cx(i), ty + rh * 0.68, k, { display: true, size: 22 }); });
+      ['A', 'B', 'C', 'D'].forEach((k, i) => { a += `<g${b < 3 ? ` data-narr="${colIds[i]}"` : ''}>${lab(cx(i), ty + rh * 0.68, k, { display: true, size: 22 })}</g>`; });
       if (b >= 1) a += lab(m + name + cw * 2.5, ty + rh + 0, '', {});
       ROWS.forEach((r, j) => {
         const y = ty + rh * (j + 1);
@@ -44,14 +47,14 @@ export class WhorlChartScene extends SvgScene {
         ['A', 'B', 'C', 'D'].forEach((k, i) => {
           if (!showCol(i)) return;
           const yes = COLS[k][j], dim = b === 2 && !(i === 3 && j < 2);
-          a += `<g style="opacity:${dim ? 0.35 : 1}">` + (yes
+          a += `<g data-narr="${colIds[i]}" style="opacity:${dim ? 0.35 : 1}">` + (yes
             ? `<rect x="${cx(i) - 25}" y="${y + rh / 2 - 15}" width="50" height="30" rx="15" ${fill('var(--sim-series-3)')}/>` + words(cx(i), y + rh / 2 + 6, 'Yes', { ink: ART_PALE, size: 16 })
             : `<rect x="${cx(i) - 25}" y="${y + rh / 2 - 15}" width="50" height="30" rx="15" style="fill:none;stroke:var(--sim-series-4);stroke-width:3"/>` + lab(cx(i), y + rh / 2 + 6, 'No', { size: 16 })) + '</g>';
         });
         if (b === 2 && j < 2) a += '';
       });
     } else {
-      a += lab(m + 14, ty + rh * 0.68, 'Part', { anchor: 'start', display: true, size: 19 }) + lab(m + name + 24, ty + rh * 0.68, 'Guess its job', { anchor: 'start', display: true, size: 19 });
+      a += `<g data-narr="col-job">${lab(m + 14, ty + rh * 0.68, 'Part', { anchor: 'start', display: true, size: 19 }) + lab(m + name + 24, ty + rh * 0.68, 'Guess its job', { anchor: 'start', display: true, size: 19 })}</g>`;
       ROWS.forEach((r, j) => {
         const y = ty + rh * (j + 1);
         a += `<path d="M${m} ${y}H${m + pw}" style="stroke:var(--sim-stroke);stroke-width:2;fill:none"/>`;

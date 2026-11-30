@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-022",
+  "type": "numeric-value@1",
+  "difficulty": "hard",
+  "topicId": "kinetic-energy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A loaded autorickshaw of mass $400\\ \\mathrm{kg}$ moves at $54\\ \\mathrm{km/h}$. The driver brakes. The brakes push back with a steady force of $2000\\ \\mathrm{N}$. How far, in metres, does it go while its speed falls to $5\\ \\mathrm{m/s}$?"
+  },
+  "expectedValue": 20,
+  "tolerance": 0.5,
+  "unit": "m",
+  "explanation": {
+    "en": "First change the speed: $54\\ \\mathrm{km/h} = 54 \\times 1000 / 3600 = 15\\ \\mathrm{m/s}$. Kinetic energy at the start is $\\frac{1}{2}(400)(15^2) = 45000\\ \\mathrm{J}$. At $5\\ \\mathrm{m/s}$ it is $\\frac{1}{2}(400)(5^2) = 5000\\ \\mathrm{J}$. The brakes do $-40000\\ \\mathrm{J}$ of work. So $2000 \\times s = 40000$, and $s = 20\\ \\mathrm{m}$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-022.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Change $54\\ \\mathrm{km/h}$ to metres per second first."
+    },
+    {
+      "en": "Find the kinetic energy at the start and at $5\\ \\mathrm{m/s}$."
+    },
+    {
+      "en": "The work done by the brakes equals the change in kinetic energy. Its size is force times distance."
+    }
+  ],
+  "tags": [
+    "kinetic-energy",
+    "work-energy-theorem",
+    "unit-change",
+    "negative-work"
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 22.5,
+      "feedback": {
+        "en": "This ignores the final kinetic energy. The speed only falls to $5\\ \\mathrm{m/s}$, so the car still has $5000\\ \\mathrm{J}$."
+      }
+    },
+    {
+      "value": 40,
+      "feedback": {
+        "en": "This leaves out the half in kinetic energy. Use $\\frac{1}{2}mv^2$ for both speeds."
+      }
+    }
+  ]
+}

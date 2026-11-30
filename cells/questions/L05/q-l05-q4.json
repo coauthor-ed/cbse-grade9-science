@@ -31,9 +31,12 @@
     {
       "id": "b",
       "text": {
-        "en": "Loose in the cytoplasm, they could break down healthy parts."
+        "en": "Loose in the cytoplasm, the enzymes could break down the healthy parts of the cell as well."
       },
-      "isCorrect": true
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes, that is right."
+      }
     },
     {
       "id": "c",
@@ -64,5 +67,32 @@
     {
       "en": "What do these enzymes act on?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The sac keeps water away from the enzymes, which would otherwise wash them out."
+      },
+      "feedback": {
+        "en": "The cytoplasm is mostly water anyway. The sac is about what the enzymes could break down."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The enzymes can break down the cell's own parts, so they are kept apart from healthy ones."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The sac is where the cell keeps its waste for good, so it must stay closed."
+      },
+      "feedback": {
+        "en": "Lysosomes break waste down. They do not keep it for ever."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

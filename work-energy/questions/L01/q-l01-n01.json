@@ -12,7 +12,11 @@
       "text": {
         "en": "Positive on the barbell, negative on the coins."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "work-without-motion",
+      "feedback": {
+        "en": "Check the barbell again. How far does it move while she holds it still, and what does $W = F \\times s$ give for that?"
+      }
     },
     {
       "id": "b",
@@ -26,14 +30,21 @@
       "text": {
         "en": "Zero on the barbell, positive on the coins."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "work-always-positive",
+      "feedback": {
+        "en": "Check the coins again. Which way does friction push a sliding coin, and which way does the coin move?"
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "Positive on the barbell, zero on the coins."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Check both again. How far does the barbell move while she holds it? And does friction on a coin push along its motion or against it?"
+      }
     }
   ],
   "correctOptionId": "b",
@@ -56,5 +67,33 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-03T12:26:50.051Z"
-  }
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The barbell has no displacement, and friction points against each coin's motion."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Holding up a heavy weight does work on it, even when it stays still."
+      },
+      "feedback": {
+        "en": "Work is force times displacement. The barbell stays still, so its displacement is 0 and her force does no work on it."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Friction does work on the coins, and work is always positive."
+      },
+      "feedback": {
+        "en": "Friction points back while each coin moves forward. Force and displacement are opposite, so the work is negative."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

@@ -4,36 +4,50 @@
   "difficulty": "medium",
   "bloomLevel": "evaluate",
   "stem": {
-    "en": "Potassium chloride, one of the salts in ORS, is an ionic compound. It is tested with the bulb when solid, when dissolved in water and when molten at 770 °C. What happens, and why?"
+    "en": "Potassium chloride, one of the salts in ORS (oral rehydration salts), is an ionic compound. It is tested with the bulb when solid, when dissolved in water and when molten at 770 °C. What happens, and why?"
   },
   "options": [
     {
       "id": "a",
       "text": {
-        "en": "Dark when solid, glows when dissolved and when molten, because the ions are free to move in both liquids."
+        "en": "Dark when solid, and glows both when dissolved and when molten."
       },
       "isCorrect": true
     },
     {
       "id": "b",
       "text": {
-        "en": "Glows when solid, because the ions are packed close together, and dark in both liquids, because they spread apart."
+        "en": "Glows when solid, and dark when dissolved and when molten."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ions packed together in a crystal cannot travel however close they are, so the bulb stays dark. In the liquids the ions are free, and then the bulb glows. This option has it backwards."
+      }
     },
     {
       "id": "c",
       "text": {
-        "en": "Dark when solid and when molten, and glows when dissolved, because only water can free the ions."
+        "en": "Dark when solid and when molten, and glows when dissolved."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "conducts-because-dissolves",
+      "probe": {
+        "en": "Salt melts at 801 °C with no water in the crucible. Are its ions still there, and can they move?"
+      },
+      "feedback": {
+        "en": "Molten salt conducts with no water at all. Heat also sets the ions free, so water is only one way of doing it. The same is true of potassium chloride."
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "Dark when solid, glows when dissolved and when molten, because dissolving and melting make new ions."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "water-makes-ions",
+      "feedback": {
+        "en": "The results in this option are right, but the reason is wrong. The ions were already in the solid, and dissolving or melting only sets them free. They are not made by water or by heat."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -53,6 +67,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The ions are present in all three states, so what matters is whether they can move, and in the solid they cannot."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Ions exist only in a liquid, so the solid has no charges at all."
+      },
+      "feedback": {
+        "en": "The ions are in the solid too. They formed when the electron moved, and a solid crystal is full of them. It is only their freedom to move that is missing."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Solid salt is dark because a crystal is too hard for a current to go through."
+      },
+      "feedback": {
+        "en": "Hardness does not stop a current: a metal is hard and conducts. The bulb stays dark because the ions are held in place, not because the crystal is hard."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

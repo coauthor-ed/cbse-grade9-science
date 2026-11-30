@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-018",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "longitudinal-waves",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "In a laboratory experiment on sound waves in air, acoustic sensors detect that the distance between two consecutive compressions is $84\\ \\mathrm{cm}$. Find the distance between a compression and the immediately adjacent rarefaction, in centimetres."
+  },
+  "expectedValue": 42,
+  "tolerance": 0.5,
+  "unit": "cm",
+  "explanation": {
+    "en": "In a longitudinal wave, the distance between two consecutive compressions is one full wavelength $\\lambda = 84\\ \\mathrm{cm}$. The distance between a compression and the immediately adjacent rarefaction is half of a wavelength, $\\frac{\\lambda}{2} = \\frac{84\\ \\mathrm{cm}}{2} = 42\\ \\mathrm{cm}$."
+  },
+  "hints": [
+    {
+      "en": "One full wavelength is the distance between two consecutive compressions or two consecutive rarefactions."
+    },
+    {
+      "en": "A rarefaction lies halfway between two successive compressions."
+    }
+  ],
+  "tags": [
+    "compression-spacing",
+    "rarefaction",
+    "wavelength-relation"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 84,
+      "feedback": {
+        "en": "$84\\ \\mathrm{cm}$ is a full wavelength. A compression and the next rarefaction are only half a wavelength apart."
+      }
+    },
+    {
+      "value": 168,
+      "feedback": {
+        "en": "This doubles the wavelength. The gap to the next rarefaction is smaller, not larger."
+      }
+    }
+  ]
+}

@@ -54,7 +54,7 @@ export class ThreeDishesScene extends SvgScene {
     const rh = (H - 12) / 3, r = Math.min(rh * 0.5, P ? 56 : 62), dx0 = P ? W * 0.3 : W * 0.46, dx1 = P ? W * 0.76 : W * 0.8;
     ROWS.forEach((row, i) => {
       const y = 6 + rh * (i + 0.5) + (P ? 12 : 0), on = row.id === lit;
-      s += `<g opacity="${lit && !on ? 0.34 : 1}">`;
+      s += `<g data-narr="${row.id}" opacity="${lit && !on ? 0.34 : 1}">`;
       if (on) s += `<rect x="6" y="${n1(y - rh / 2 + 3 - (P ? 12 : 0))}" width="${W - 12}" height="${n1(rh - 6)}" rx="12" ${fill(mx('elev-peak', 'sky-day', 84))}/>`;
       s += dish(dx0, y, r, 1, row.dots, i + 3) + dish(dx1, y, r, row.k, row.dots, i + 3);
       const a0 = dx0 + r + 8, a1 = dx1 - r - 8;

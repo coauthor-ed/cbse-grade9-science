@@ -1,0 +1,84 @@
+{
+  "id": "q-bank-062",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "levers-and-classes",
+  "bloomLevel": "apply",
+  "passageTitle": {
+    "en": "Balancing a metre scale with coins (illustrative data)"
+  },
+  "passage": {
+    "en": "A metre scale rests on a pivot at its $50\\ \\mathrm{cm}$ mark. Light pans hang on each side. Students put identical coins in the pans. They slide the pans until the scale stays level. Each distance is measured from the pivot. The numbers below are illustrative.\n\n| Trial | Left coins | Left distance (cm) | Right coins | Right distance (cm) |\n| :---: | :---: | :---: | :---: | :---: |\n| 1 | 4 | 15 | 6 | 10 |\n| 2 | 6 | 20 | a | 40 |\n| 3 | 3 | b | 9 | 10 |\n| 4 | 2 | 45 | 9 | 10 |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-062-i1",
+        "type": "numeric-value@1",
+        "stem": { "en": "How many coins, $a$, balance the scale in Trial 2?" },
+        "expectedValue": 3,
+        "tolerance": 0,
+        "unit": "coins",
+        "explanation": { "en": "Coins x distance must match on both sides: $6 \\times 20 = a \\times 40$. So $120 = 40a$ and $a = 3$." },
+        "hints": [ { "en": "Check Trial 1: $4 \\times 15 = 6 \\times 10$. Use the same rule for Trial 2." } ],
+        "wrongValues": [ {"value": 120, "feedback": {"en": "This is $6 \\times 20$. Divide by the right distance of $40\\ \\mathrm{cm}$ to get the coins."}}, {"value": 6, "feedback": {"en": "This copies the coins from Trial 1. Coins times distance must match on both sides."}} ]
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-062-i2",
+        "type": "numeric-value@1",
+        "stem": { "en": "Find the distance $b$, in centimetres, that balances the scale in Trial 3." },
+        "expectedValue": 30,
+        "tolerance": 0,
+        "unit": "cm",
+        "explanation": { "en": "$3 \\times b = 9 \\times 10 = 90$. So $b = 30\\ \\mathrm{cm}$." },
+        "hints": [ { "en": "Left coins x left distance = right coins x right distance." } ],
+        "wrongValues": [ {"value": 90, "feedback": {"en": "This is the right side product, $9 \\times 10$. Divide by the $3$ left coins."}}, {"value": 10, "feedback": {"en": "This copies the right distance. The sides have different numbers of coins, so the distances differ."}} ]
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-062-i3",
+        "type": "mcq-single@2",
+        "stem": { "en": "Which rule holds in every trial when the scale is level?" },
+        "options": [
+          { "id": "a", "text": { "en": "Same number of coins on each side" }, "feedback": { "en": "Trial 1 has 4 coins on the left and 6 on the right, yet it balances." } },
+          { "id": "b", "text": { "en": "Same distance on each side" }, "feedback": { "en": "In Trial 1 the distances are $15$ and $10\\ \\mathrm{cm}$, yet it balances." } },
+          { "id": "c", "text": { "en": "The heavier side sits farther out" }, "feedback": { "en": "It is the other way. The side with more coins sits closer to the pivot." } },
+          { "id": "d", "text": { "en": "Coins x distance is the same on each side" }, "feedback": { "en": "Right. $4 \\times 15 = 6 \\times 10$, $2 \\times 45 = 9 \\times 10$, and so on. Load x load arm = effort x effort arm." } }
+        ],
+        "correctOptionId": "d",
+        "explanation": { "en": "In every trial, coins x distance on the left equals coins x distance on the right. This is the lever rule: load x load arm = effort x effort arm." },
+        "hints": [ { "en": "Multiply coins by distance on each side for Trials 1 and 4." } ]
+      }
+    },
+    {
+      "id": "i4",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-062-i4",
+        "type": "mcq-single@2",
+        "stem": { "en": "The pivot is between the two pans. What class of lever is this, and how can it have an MA more than $1$?" },
+        "options": [
+          { "id": "a", "text": { "en": "Class III; MA is always below $1$" }, "feedback": { "en": "In Class III the effort is in the middle. Here the pivot is in the middle." } },
+          { "id": "b", "text": { "en": "Class I; MA is always exactly $1$" }, "feedback": { "en": "It is Class I, but the MA is $1$ only when the arms are equal. Trial 4 has arms of $45$ and $10\\ \\mathrm{cm}$." } },
+          { "id": "c", "text": { "en": "Class I; pivot nearer the load" }, "feedback": { "en": "Right. With the pivot in the middle it is Class I. Putting the pivot nearer the load makes the effort arm longer, so $\\text{MA} > 1$." } },
+          { "id": "d", "text": { "en": "Class II; pivot nearer the effort" }, "feedback": { "en": "In Class II the load is in the middle. A pivot nearer the effort would make the MA smaller, not larger." } }
+        ],
+        "correctOptionId": "c",
+        "explanation": { "en": "The pivot is between the two pans, so this is a Class I lever. $\\text{MA} = \\text{effort arm}/\\text{load arm}$. Placing the pivot nearer the load makes the effort arm longer, so the MA becomes more than $1$." },
+        "hints": [ { "en": "Which part is in the middle? Then use $\\text{MA} = \\text{effort arm}/\\text{load arm}$." } ]
+      }
+    }
+  ],
+  "tags": ["lever", "beam-balance", "case-study"],
+  "estimatedTimeSec": 280,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

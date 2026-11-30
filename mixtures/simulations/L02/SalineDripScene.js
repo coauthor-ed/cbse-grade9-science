@@ -106,6 +106,14 @@ export class SalineDripScene extends SimScene {
     this._card(ctx, c);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. The hanging bottle with
+  // its paper label (G 158,30,226,304; stopper to y 348; chamber 248..294, 350..406). The label
+  // (184..316, 90..146) is on the bottle, so it is inside this window; the reading card is not
+  // named by the prose.
+  narrParts() {
+    return { 'bottle': [146, 18, 250, 400] };
+  }
+
   _stand(ctx, c) {
     const steel = mix(c.stroke, c.label, 0.4);
     ctx.fillStyle = darken(steel, 0.35);

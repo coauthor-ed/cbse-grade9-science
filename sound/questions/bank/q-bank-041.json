@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-041",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "pitch-loudness-and-hearing",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Ravi is crossing a lane with his eyes on his phone. A scooter horn sounds on his left. He turns to the left at once, without looking around first. How did his brain know which side the sound came from?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "His left ear hears the horn at a higher pitch than his right ear does."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The horn has one pitch for both ears. What differs is when the sound reaches each ear."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Sound travels faster towards the left than towards the right."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "In the same air, sound travels at the same speed in every direction."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only one ear can hear a sound at a time, so the left ear blocked the right."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Both ears hear the horn. The brain compares the two."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The sound reaches his left ear a tiny moment before his right ear, and his brain compares the two."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. The left ear is closer to the horn, so it hears the sound first, often less than a thousandth of a second earlier."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "We have two ears, and they help the brain find where a sound comes from. The horn is on Ravi's left, so his left ear is a little closer to it. The sound reaches his left ear first. The difference is often less than a thousandth of a second, but the brain compares which ear heard it first."
+  },
+  "hints": [
+    {
+      "en": "Which ear is closer to the horn?"
+    },
+    {
+      "en": "Why do we have two ears and not one?"
+    }
+  ],
+  "tags": [
+    "hearing",
+    "two-ears",
+    "direction"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: replaced; 'same note, same loudness, why different' repeated L04 q-l04-s10, L05 q-l05-s09 and 042(c); now the L05 two-ears idea (coverage gap)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

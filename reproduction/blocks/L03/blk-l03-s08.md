@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## Two different cells
 
-In humans the sperm can swim, and the egg is much larger and does not swim. Each carries 23 chromosomes. This figure is not to scale.
+In humans the <!-- CUE:focus.sperm -->sperm can swim, and the <!-- CUE:focus.egg -->egg is much larger and does not swim. Each carries 23 chromosomes. This figure is not to scale.
 
 <!-- STEP -->
 ## Neither grows into a person alone

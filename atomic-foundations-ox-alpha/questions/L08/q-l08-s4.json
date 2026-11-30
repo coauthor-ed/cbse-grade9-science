@@ -19,14 +19,24 @@
       "text": {
         "en": "Its nucleus took in one extra proton from chlorine when the bond formed."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "ion-changes-element",
+      "probe": {
+        "en": "Sodium has 11 protons. If its nucleus took in one more proton, how many protons would it hold, and which element would that be?"
+      },
+      "feedback": {
+        "en": "Only electrons move when ions form, and the nucleus stays the same. A sodium nucleus that took in a proton would hold 12 protons and would no longer be sodium. A sodium ion still has 11 protons."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Its outer shell is now full, and a full shell always gives a charge of +1."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "A full outer shell does not give a charge of +1. Neon also has a full outer shell, and a neon atom has no charge at all. The charge comes from counting protons and electrons."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -46,6 +56,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Only electrons move when an ion forms, and each electron carries a charge of −1."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Losing any particle changes the charge by 1, whatever the particle is."
+      },
+      "feedback": {
+        "en": "A neutron has no charge, so losing one would not change the charge at all. The charge changes by 1 here because the particle lost is an electron, which carries a charge of −1."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Sodium is a metal, and metal ions are positive whatever their electrons are doing."
+      },
+      "feedback": {
+        "en": "A neutral sodium atom has a charge of 0. It becomes +1 only after it loses an electron. The charge always comes from counting protons and electrons, not from the kind of element."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

@@ -1,0 +1,97 @@
+{
+  "id": "q-bank-016",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "diffusion-and-osmosis",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "A cell is placed in a solution. Sort each statement under the solution type it describes."
+  },
+  "categories": [
+    {
+      "id": "cat-hypo",
+      "label": {
+        "en": "Hypotonic solution"
+      }
+    },
+    {
+      "id": "cat-iso",
+      "label": {
+        "en": "Isotonic solution"
+      }
+    },
+    {
+      "id": "cat-hyper",
+      "label": {
+        "en": "Hypertonic solution"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Water enters, and the cell swells"
+      },
+      "correctCategoryId": "cat-hypo"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "The solute outside is equal to the solute inside"
+      },
+      "correctCategoryId": "cat-iso"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "Water leaves, and the cell shrinks"
+      },
+      "correctCategoryId": "cat-hyper"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "The solute outside is less than the solute inside"
+      },
+      "correctCategoryId": "cat-hypo"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "The cell keeps its size"
+      },
+      "correctCategoryId": "cat-iso"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "The solute outside is more than the solute inside"
+      },
+      "correctCategoryId": "cat-hyper"
+    }
+  ],
+  "explanation": {
+    "en": "The three words name the solution outside, compared with the cell. Less solute outside means water enters and the cell swells. More solute outside means water leaves and the cell shrinks. Equal solute means no net change."
+  },
+  "hints": [
+    {
+      "en": "Compare the solute outside the cell with the solute inside it."
+    }
+  ],
+  "tags": [
+    "hypotonic",
+    "isotonic",
+    "hypertonic"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:24.778Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

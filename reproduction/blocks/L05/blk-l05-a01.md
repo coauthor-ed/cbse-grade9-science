@@ -18,7 +18,7 @@ Their **hypothesis**, a statement that a test can check, was that keeping bees i
 <!-- STEP -->
 ## The results
 
-Here are the numbers, read from the study's graph. Fruit set was 26 per cent at Place A and 40 per cent at Place B. Fruit drop was 35 per cent at Place A and only 8 per cent at Place B. So Place B did better on both measures.
+<!-- CUE:focus.all -->Here are the numbers, read from the study's graph. Fruit set was 26 per cent at <!-- CUE:focus.set-a -->Place A and 40 per cent at <!-- CUE:focus.set-b -->Place B. Fruit drop was 35 per cent at <!-- CUE:focus.drop-a -->Place A and only 8 per cent at <!-- CUE:focus.drop-b -->Place B. So <!-- CUE:focus.set-b+drop-b -->Place B did better on both measures.
 
 <!-- STEP -->
 ## Count the apples

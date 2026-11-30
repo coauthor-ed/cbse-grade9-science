@@ -42,7 +42,7 @@ export class ThreeFeaturesScene extends SvgScene {
   paint(st) {
     const W = st.W, H = st.H, P = st.portrait, R = Math.min(W * 0.42, H * 0.38), cx = W / 2, cy = R + 32, v = this._v, mag = MAGS[v.m];
     const scale = mag / 1000, blur = (mag / 400) * 1.1 / v.r, fil = `blur(${n1(blur)}px) contrast(${v.c === 2 ? 1.5 : 0.62}) saturate(${v.c === 2 ? 1.5 : 0.55})`;
-    const body = `<g style="filter:${fil}" transform="translate(${n1(cx)} ${n1(cy)}) scale(${n1(scale)})">${animalCell(0, 0, R * 0.92, { seed: 9 })}</g>`;
+    const body = `<g data-narr="picture" style="filter:${fil}" transform="translate(${n1(cx)} ${n1(cy)}) scale(${n1(scale)})">${animalCell(0, 0, R * 0.92, { seed: 9 })}</g>`;
     let s = `<defs>${cwDefs()}</defs>` + eyepiece(W, H, cx, cy, R, body, { id: 'tf-e', tint: 'blue' });
     s += label(W / 2, cy + R + 34, `${mag}X, ${v.r >= 3 ? 'sharp' : mag > 400 ? 'blurred' : 'small'}${v.c === 2 ? ', strong contrast' : ''}`, { size: P ? 18 : 22, display: true });
     return { svg: frame(st, 'tf', s) };

@@ -17,7 +17,19 @@
       "blockRef": "blocks/L04/blk-l04-s2.json"
     },
     {
-      "blockRef": "questions/L04/q-l04-s3.json"
+      "blockRef": "questions/L04/q-l04-g01.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-s3.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "atoms-are-tiny-solids": "detours/L04-d-solid-ball.json",
+          "default": null
+        },
+        "rejoin": "next"
+      }
     },
     {
       "blockRef": "blocks/L04/blk-l04-s4.json"
@@ -42,6 +54,7 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
   }
 }

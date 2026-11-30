@@ -19,14 +19,20 @@
       "text": {
         "en": "Atoms combine in simple whole-number ratios, so the mass stays the same."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Atoms combining in whole-number ratios explains why a compound always has the same ratio by mass, as with water at 1:8. It says nothing about whether atoms are lost or gained, so it does not explain why the total mass stays the same."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Atoms of different elements have different masses, so the totals always match."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Atoms of different elements do have different masses, and that is useful for ratios by mass. But different masses do not show whether any atom was lost or gained, and the law is about exactly that."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -46,6 +52,8 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true
 }

@@ -1,0 +1,97 @@
+{
+  "id": "q-bank-065",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "nitrogen-cycle",
+  "chapterId": "iesc1-ch13",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Sort each name into the step of the nitrogen cycle that it takes part in."
+  },
+  "categories": [
+    {
+      "id": "fixation",
+      "label": {
+        "en": "Nitrogen fixation"
+      }
+    },
+    {
+      "id": "nitrification",
+      "label": {
+        "en": "Nitrification"
+      }
+    },
+    {
+      "id": "denitrification",
+      "label": {
+        "en": "Denitrification"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-rhizobium",
+      "text": {
+        "en": "Rhizobium"
+      },
+      "correctCategoryId": "fixation"
+    },
+    {
+      "id": "chip-azotobacter",
+      "text": {
+        "en": "Azotobacter"
+      },
+      "correctCategoryId": "fixation"
+    },
+    {
+      "id": "chip-nitrosomonas",
+      "text": {
+        "en": "Nitrosomonas"
+      },
+      "correctCategoryId": "nitrification"
+    },
+    {
+      "id": "chip-nitrobacter",
+      "text": {
+        "en": "Nitrobacter"
+      },
+      "correctCategoryId": "nitrification"
+    },
+    {
+      "id": "chip-pseudomonas",
+      "text": {
+        "en": "Pseudomonas"
+      },
+      "correctCategoryId": "denitrification"
+    },
+    {
+      "id": "chip-lightning",
+      "text": {
+        "en": "Lightning"
+      },
+      "correctCategoryId": "fixation"
+    }
+  ],
+  "explanation": {
+    "en": "Rhizobium (in root nodules) and Azotobacter (in the soil) fix nitrogen gas into ammonia, and lightning also fixes a tiny amount as nitrogen oxides. Nitrosomonas changes ammonia into nitrite and Nitrobacter changes nitrite into nitrate, which together are nitrification. Pseudomonas changes nitrate back into nitrogen gas, which is denitrification."
+  },
+  "hints": [
+    {
+      "en": "Ask what each one starts with and what it makes. Which one makes nitrogen gas?"
+    }
+  ],
+  "tags": [
+    "nitrogen-cycle",
+    "bacteria",
+    "fixation",
+    "nitrification",
+    "denitrification"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "estimatedTimeSec": 75
+}

@@ -1,0 +1,136 @@
+{
+  "id": "q-bank-062",
+  "type": "semantic-descriptive@1",
+  "difficulty": "hard",
+  "topicId": "menstrual-cycle-and-pregnancy",
+  "bloomLevel": "analyse",
+  "prompt": {
+    "en": "Each month the inner lining of the uterus becomes thick. Explain what happens to this lining (1) when the egg is not fertilised, and (2) when a zygote forms. Then (3) say how the uterus helps the baby until birth."
+  },
+  "rubric": [
+    {
+      "id": "unfertilised-shedding",
+      "label": {
+        "en": "No fertilisation: the egg breaks down and the thick lining is shed with some blood, as a period"
+      },
+      "level1": {
+        "en": "If no sperm meets the egg, is the thick lining still needed?"
+      },
+      "clue": {
+        "en": "The egg lives about a day. With no zygote to feed, the thick lining is not needed."
+      },
+      "level2Template": {
+        "en": "If the egg is not fertilised, it breaks down, and the thick lining ___ with some blood through the vagina."
+      },
+      "accepted": [
+        "is shed",
+        "sheds",
+        "breaks down and leaves the body",
+        "comes out",
+        "leaves the body"
+      ]
+    },
+    {
+      "id": "fertilised-retention",
+      "label": {
+        "en": "Zygote forms: it implants in the thick lining, which is kept and nourishes it, so there is no period"
+      },
+      "level1": {
+        "en": "Where does the dividing zygote attach, and what does it need from that place?"
+      },
+      "clue": {
+        "en": "The dividing zygote implants in the thick lining, which is rich in blood vessels, to get nourishment."
+      },
+      "level2Template": {
+        "en": "If a zygote forms, it implants in the thick lining, so the lining is ___ to nourish it."
+      },
+      "accepted": [
+        "kept",
+        "not shed",
+        "not lost",
+        "kept in place",
+        "needed"
+      ]
+    },
+    {
+      "id": "uterine-support",
+      "label": {
+        "en": "Support and birth: the uterus protects and nourishes the baby, and its muscles push the baby out at birth"
+      },
+      "level1": {
+        "en": "What does the uterus do through the nine months, and what does it do at birth?"
+      },
+      "clue": {
+        "en": "The uterus protects and nourishes the baby. At birth, strong contractions of its muscles help the baby come out."
+      },
+      "level2Template": {
+        "en": "The uterus protects and nourishes the baby, and at birth its muscles contract strongly to ___ through the birth canal."
+      },
+      "accepted": [
+        "push the baby out",
+        "push the foetus out",
+        "deliver the baby",
+        "push out the baby"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "No fertilisation"
+      },
+      "text": {
+        "en": "If the egg is not fertilised, it breaks down after about a day. The thick lining is not needed, so it ___ and leaves the body with some blood."
+      },
+      "rubricId": "unfertilised-shedding"
+    },
+    {
+      "eyebrow": {
+        "en": "Zygote forms"
+      },
+      "text": {
+        "en": "If a zygote forms, it implants in the thick lining, so the lining is ___ to nourish it."
+      },
+      "rubricId": "fertilised-retention"
+    },
+    {
+      "eyebrow": {
+        "en": "Support and birth"
+      },
+      "text": {
+        "en": "The uterus protects and nourishes the baby. At birth, its muscles contract strongly to ___ through the birth canal."
+      },
+      "rubricId": "uterine-support"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "If the egg is not fertilised, it breaks down after about a day, and the thick lining is shed with some blood. This is a period. If a zygote forms, it implants in the thick lining, which is rich in blood vessels, and the lining is kept to nourish it. Through the nine months, the uterus protects and nourishes the baby. At birth, strong contractions of its muscles help push the baby out through the birth canal."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-062.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Compare a month with no zygote and a month when a zygote implants."
+    }
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: prompt, rubric and slide in plain words (no vascular, endometrium, hormonal signals, placenta); part 2 no longer asks 'why periods stop' (L08 s07); ASCII only"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

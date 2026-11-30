@@ -13,4 +13,4 @@ The coin pushes back on the striker, against the striker's motion. So the coin d
 <!-- STEP -->
 ## Coin on coin
 
-The white coin then hits a black coin, and the same thing happens again. The black coin gains energy and slides into the pocket.
+The <!-- CUE:focus.white-coin -->white coin then hits a <!-- CUE:focus.black-coin -->black coin, and the same thing happens again. The black coin <!-- CUE:focus.black-bar -->gains energy and slides into the pocket.

@@ -1,0 +1,97 @@
+{
+  "id": "q-l05-s09b",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "tags": [
+    "greenhouse-effect",
+    "infrared"
+  ],
+  "stem": {
+    "en": "Which of these is mainly responsible for warming the Earth?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Solar radiation is immediately absorbed by carbon dioxide, which then releases all of it as heat."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Carbon dioxide absorbs little of the incoming sunlight. It absorbs the heat going out."
+      },
+      "misconception": "sun-heats-air-directly"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The atmosphere's tiny particles absorb incoming solar radiation, and this directly heats the Earth."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Particles absorb a little sunlight, but most of the warming starts at the surface."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The Earth's surface absorbs solar radiation, which is re-radiated and trapped by greenhouse gases."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The surface takes in sunlight, gives out infrared, and greenhouse gases hold back part of it."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The Earth's environment is heated only by the solar radiation that is reflected by the clouds."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sunlight reflected by clouds goes back to space, so it does not heat the Earth."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The surface absorbs sunlight and gives the energy out again as infrared. Greenhouse gases absorb part of this outgoing heat, which keeps the Earth warm."
+  },
+  "hints": [
+    {
+      "en": "Start at the ground. What does it do with the sunlight it takes in?"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-02T00:39:49.435Z"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The ground takes in sunlight and gives out infrared. Greenhouse gases hold back part of that heat."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Carbon dioxide takes in most of the sunlight and warms the air straight away."
+      },
+      "feedback": {
+        "en": "Carbon dioxide takes in little of the incoming sunlight. It takes in the heat that the ground gives out."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Clouds reflect the sunlight, so clouds do the warming."
+      },
+      "feedback": {
+        "en": "Sunlight reflected by clouds goes back to space and does not warm the Earth. The warming starts at the ground."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

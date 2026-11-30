@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-031",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "seed-plants-and-flowers",
+  "bloomLevel": "understand",
+  "stem": { "en": "Cycad seeds are called naked. A student says this means the young plant inside has no protection. Which fact corrects the student?" },
+  "options": [
+    { "id": "a", "text": { "en": "A cone is a kind of fruit" }, "isCorrect": false, "feedback": { "en": "A cone is not a fruit. Gymnosperm seeds are not enclosed in fruits." } },
+    { "id": "b", "text": { "en": "Cycad seeds sit inside fruits" }, "isCorrect": false, "feedback": { "en": "Cycads are gymnosperms. Their seeds have no fruit around them, and that is why they are called naked." } },
+    { "id": "c", "text": { "en": "The seed itself protects it" }, "isCorrect": true, "feedback": { "en": "Yes. Naked means only that there is no fruit around the seed. The seed protects the embryo and holds stored food." } },
+    { "id": "d", "text": { "en": "Cycads are not seed plants" }, "isCorrect": false, "feedback": { "en": "Cycads are gymnosperms, so they do make seeds." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "Gymnos means naked and spermos means seed. A cycad seed has no fruit around it. That is all the word means. The seed itself still protects the embryo, the young plant inside, and holds stored food for it." },
+  "hints": [
+    { "en": "Naked tells you what is missing around the seed. Is that a fruit, or protection?" }
+  ],
+  "tags": ["gymnosperm", "naked-seed"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

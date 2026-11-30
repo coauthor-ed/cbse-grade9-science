@@ -65,7 +65,7 @@ export class MammalianEvidenceScene extends BioStage {
       const r = Math.floor(i / cols), n = r === rows - 1 ? GROUPS.length - cols * (rows - 1) : cols;
       const off = (W - 20 - n * cw - (n - 1) * gap) / 2;
       const x = 10 + off + (i % cols) * (cw + gap), y = top + r * (ch + gap);
-      g += `<g class="bs-pop" style="--d:${(i * 0.08).toFixed(2)}s">` + panel(x, y, cw, ch, lc('white'));
+      g += `<g class="bs-pop" data-narr="${name.toLowerCase()}" style="--d:${(i * 0.08).toFixed(2)}s">` + panel(x, y, cw, ch, lc('white'));
       const k = P ? 1 : 1.22;
       g += art(x + cw / 2, y + ch - 34, k) + words(x + cw / 2, y + ch - 10, name, { size: 16, display: true, ink: INK }) + '</g>';
     });

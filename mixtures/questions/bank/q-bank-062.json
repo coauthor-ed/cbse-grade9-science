@@ -1,0 +1,17 @@
+{
+  "id": "q-bank-062",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "choosing-methods",
+  "bloomLevel": "analyse",
+  "assertion": { "en": "A sugar mill uses a spinning drum with tiny holes to take the crystals out of the syrup." },
+  "reason": { "en": "Every spinning machine separates parts by their density." },
+  "correctOptionId": "c",
+  "explanation": { "en": "The assertion is true, but the reason is false. In the mill's drum, the syrup is thrown out through the tiny holes and the crystals are too big to follow. That spin uses size, like a filter. A centrifuge for blood or muddy water uses density instead. So not every spin uses density." },
+  "hints": [
+    { "en": "What stops the crystals from leaving the drum?" }
+  ],
+  "tags": ["centrifugation", "sugarcane"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: new item for L09"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

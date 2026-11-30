@@ -1,0 +1,24 @@
+{
+  "id": "q-bank-019",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch8",
+  "topicId": "electron-discovery",
+  "bloomLevel": "understand",
+  "stem": { "en": "Put the steps in order, from rays in a glass tube to a part inside every atom." },
+  "items": [
+    { "id": "a", "text": { "en": "The rays bend towards the positive plate" } },
+    { "id": "b", "text": { "en": "So electrons are a part of every atom" } },
+    { "id": "c", "text": { "en": "A high voltage sends rays from the cathode" } },
+    { "id": "d", "text": { "en": "The same rays come from every metal and gas" } },
+    { "id": "e", "text": { "en": "So the rays are negatively charged particles" } }
+  ],
+  "correctOrder": ["c", "a", "e", "d", "b"],
+  "explanation": { "en": "First the high voltage makes rays leave the cathode. Between charged plates, they bend towards the positive plate. So they are negatively charged particles. Changing the metal or the gas gives the same particles. So they must be a part of every atom." },
+  "hints": [
+    { "en": "Start with how the rays are made. End with what they tell us about all atoms." }
+  ],
+  "tags": ["cathode-rays", "electron", "argument"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

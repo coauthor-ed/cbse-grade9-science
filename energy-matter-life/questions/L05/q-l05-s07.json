@@ -1,0 +1,99 @@
+{
+  "id": "q-l05-s07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "What does the ozone layer do, and what happens at the ground if it gets thinner?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It reflects most sunlight to space, so a thinner layer makes the ground much darker."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ozone absorbs UV rays. Most visible sunlight passes through it."
+      },
+      "misconception": "ozone-reflects-sunlight"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It holds back infrared heat, so a thinner layer would make every night colder."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Holding back infrared is mainly the job of greenhouse gases, not of the ozone layer."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It makes the oxygen in the air, so a thinner layer leaves less air to breathe."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Oxygen comes mainly from plants, and ozone is a tiny part of the air."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It absorbs harmful UV rays, so a thinner layer lets more UV reach the ground."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The same UV arrives, and less of it is absorbed on the way down."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Ozone in the stratosphere absorbs harmful UV rays, and this heats the air there. When the layer gets thinner, more UV reaches the ground, where it can harm living things."
+  },
+  "hints": [
+    {
+      "en": "Ask which part of sunlight the ozone layer takes in."
+    }
+  ],
+  "tags": [
+    "ozone",
+    "ultraviolet",
+    "stratosphere"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:02.298Z",
+    "reviewedBy": "review-bar"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Ozone absorbs the harmful UV, so with less ozone less UV is absorbed and more reaches the ground."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Ozone sends the UV back to space, so a thin layer sends back less."
+      },
+      "feedback": {
+        "en": "Ozone does not send UV back. It absorbs UV, and this heats the stratosphere."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Ozone holds back the heat from the ground, so a thin layer lets that heat escape."
+      },
+      "feedback": {
+        "en": "Holding back the heat from the ground is the job of greenhouse gases such as CO2, CH4 and water vapour. The ozone layer absorbs UV."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

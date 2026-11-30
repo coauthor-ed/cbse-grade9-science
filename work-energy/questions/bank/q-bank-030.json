@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-030",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "potential-energy",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "The potential energy an object gains depends only on how high it is raised. It does not depend on the path taken."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "When an external force stretches or compresses a spring, the work done is stored as elastic potential energy in the deformed spring."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "Work done against friction while dragging a crate across a rough floor is stored as potential energy in the crate."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "Gravitational potential energy near the Earth's surface is directly proportional to both the mass of the object and its height above the ground."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Gravitational potential energy near the surface of the Earth is given by $U = mgh$. It is directly proportional to both mass $m$ and vertical height $h$, and depends solely on vertical displacement, not on the path taken. Work done to deform elastic objects like springs is stored as elastic potential energy. However, work done against friction is dissipated as thermal energy and sound; it cannot be recovered and is not stored as potential energy."
+  },
+  "hints": [
+    {
+      "en": "Recall whether work against friction can be stored and later recovered as mechanical energy."
+    },
+    {
+      "en": "Consider the formula $U = mgh$ and what factors determine the gravitational potential energy of an object."
+    }
+  ],
+  "tags": [
+    "potential-energy",
+    "gravitational-potential-energy",
+    "elastic-potential-energy",
+    "friction",
+    "path-independence"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

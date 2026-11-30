@@ -1,0 +1,26 @@
+{
+  "id": "q-bank-079",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "threats-and-conservation",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "What does a forest rich in life give? Is each statement true or false?"
+  },
+  "statements": [
+    { "id": "1", "text": { "en": "Mangroves can lower the harm a cyclone does to villages." }, "isTrue": true },
+    { "id": "2", "text": { "en": "Forest plants make food and oxygen that others use." }, "isTrue": true },
+    { "id": "3", "text": { "en": "Forest soil microbes break down dead leaves but never pollutants." }, "isTrue": false },
+    { "id": "4", "text": { "en": "Fungi and bacteria return nutrients from fallen leaves to the soil." }, "isTrue": true },
+    { "id": "5", "text": { "en": "A forest helps people only by giving wood." }, "isTrue": false }
+  ],
+  "explanation": {
+    "en": "Plants make food and oxygen. Fungi and bacteria break down fallen leaves, and the nutrients go back to the soil. Diverse microbes in forest soils can also break down some pollutants, which improves water quality. Mangroves act as a physical barrier: villages with more mangroves had less destruction in a cyclone. So a forest gives far more than wood."
+  },
+  "hints": [
+    { "en": "Recall the three kinds of barrier a rich forest gives." }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["threats", "forests", "barriers", "nutrient-cycling"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

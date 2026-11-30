@@ -39,7 +39,11 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Not when it turns back. Then the displacement is smaller than the distance."
+        "en": "Not always. Sarang swam $25 + 25 = 50$ m in 50 s, an average speed of $50 \\div 50 = 1$ m/s, but he ended at the wall he started from. His displacement was 0 m, so his average velocity was $0 \\div 50 = 0$ m/s."
+      },
+      "misconception": "speed-velocity-same",
+      "probe": {
+        "en": "Sarang swam 50 m in 50 s and ended where he started. Were his two averages the same?"
       }
     }
   ],
@@ -59,9 +63,40 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Speed and velocity describe the same motion, so their averages always have the same size."
+      },
+      "feedback": {
+        "en": "They use different lengths. Average speed uses the distance travelled; average velocity uses the displacement. For Sarang's swim these were 50 m and 0 m, so his averages were 1 m/s and 0 m/s."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Only then is the distance travelled equal to the size of the displacement."
+      },
+      "feedback": {
+        "en": "Right. Both averages divide by the same time, so they are equal exactly when the two lengths are equal. Moving one way without turning back, every metre swum adds a metre to the displacement."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Only then does the object move at a steady speed."
+      },
+      "feedback": {
+        "en": "A steady speed does not decide it. Sarang swam at a steady 1 m/s and turned back at the far wall: his average velocity was 0 m/s. What matters is whether the distance equals the size of the displacement."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

@@ -1,0 +1,101 @@
+{
+  "id": "q-l04-d01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "_comment": "P-144 04A check inside the refute detour L04-d-dragged-box (misconception work-always-stored).",
+  "stem": {
+    "en": "A girl pushes a 15 kg crate 4 m along a rough level floor with a steady push of 50 N. Then she lifts the same crate slowly onto a table 1 m high. Take $g = 10\\ \\mathrm{m/s^2}$. Which is right?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both are stored: 200 J from the push and 150 J from the lift."
+      },
+      "isCorrect": false,
+      "misconception": "work-always-stored",
+      "feedback": {
+        "en": "The push does $50 \\times 4 = 200$ J of work, but the crate's height does not change, and nothing pushes it back along the floor. That 200 J goes into heat and sound. Only the lift stores energy: $15 \\times 10 \\times 1 = 150$ J."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Only the push is stored, because it does more work."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "More work does not mean more stored. The push leaves the crate at the same height, so $mgh$ does not change. The lift stores $15 \\times 10 \\times 1 = 150$ J."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only the lift stores energy: 150 J of potential energy."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The lift stores $mgh = 15 \\times 10 \\times 1 = 150$ J. The push does $50 \\times 4 = 200$ J of work against friction, which goes into heat and sound."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neither, because the crate ends at rest both times."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "At rest means no kinetic energy, but potential energy depends on height. On the table the crate is 1 m up: $mgh = 15 \\times 10 \\times 1 = 150$ J stored."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The push does $W = Fd = 50 \\times 4 = 200$ J against friction. The crate stays at the same height and nothing pushes it back, so this work is not stored: it goes into heat and sound. The lift raises the crate 1 m and stores $U = mgh$ $= 15 \\times 10 \\times 1$ $= 150$ J; let go, and the crate falls back."
+  },
+  "hints": [
+    {
+      "en": "Which of the two changes the crate's height?"
+    },
+    {
+      "en": "$U = mgh$."
+    }
+  ],
+  "tags": [
+    "potential-energy",
+    "work",
+    "detour"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": []
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Any work done on the crate is stored in it."
+      },
+      "feedback": {
+        "en": "The push does work, but the crate's height does not change and nothing pushes it back. That work goes into heat and sound."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "At rest means no energy is stored."
+      },
+      "feedback": {
+        "en": "At rest means no kinetic energy. Potential energy depends on height, and the table is 1 m up."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Only a change in height stores energy here, and only the lift raises the crate."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
+}

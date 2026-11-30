@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-077",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "first-law-and-inertia",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Is each statement about inertia and mass true or false?"
+  },
+  "statements": [
+    {
+      "id": "1",
+      "text": {
+        "en": "Inertia is a force that keeps objects moving."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Inertia is not a force. It is the tendency of an object to resist a change in its rest or its motion."
+      }
+    },
+    {
+      "id": "2",
+      "text": {
+        "en": "With zero net force, a moving object keeps its velocity."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "3",
+      "text": {
+        "en": "The same force gives a smaller acceleration to a larger mass."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "4",
+      "text": {
+        "en": "An object at rest needs a net force to start moving."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    }
+  ],
+  "explanation": {
+    "en": "Inertia is a tendency, not a force. With zero net force, a moving object keeps its velocity and an object at rest stays at rest. A net force is needed to change either. For the same force, a larger mass has a smaller acceleration."
+  },
+  "hints": [
+    {
+      "en": "Can a tendency push or pull an object?"
+    }
+  ],
+  "tags": [
+    "inertia",
+    "first-law-of-motion"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:15.174Z"
+  }
+}

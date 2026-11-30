@@ -1,0 +1,68 @@
+{
+  "id": "q-entry-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Two huts in a hot village are the same in size and shape. One has a white roof, and the other has a black roof. Sunlight falls on both. Which statement explains why the white hut stays cooler?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The white roof reflects a larger part of the sunlight, so it absorbs less."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. A high albedo means a large part of the sunlight is reflected."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The white roof has a high albedo, so it absorbs more sunlight and keeps it inside."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "High albedo means more reflected, not more absorbed. A white surface absorbs less."
+      },
+      "misconception": "high-albedo-absorbs-more"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The black roof gets more sunlight falling on it than the white roof."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The same sunlight falls on both roofs. The black roof reflects less and absorbs more."
+      },
+      "misconception": "dark-gets-more-sunlight"
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Both roofs get equally hot, because the Sun is the same."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The Sun is the same, but the roofs treat the light differently. The black roof absorbs more of it."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Albedo is the fraction of sunlight a surface reflects. A white roof has a high albedo, so it reflects more and absorbs less than a black roof."
+  },
+  "tags": [
+    "entry",
+    "albedo",
+    "reflection"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

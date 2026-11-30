@@ -1,0 +1,98 @@
+{
+  "id": "q-l02-d01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "displacement-definition",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A lift starts at the ground floor. It goes up to the fifth floor, then down to the second floor. Each floor is 4 m high. What is the magnitude of the lift's displacement?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "32 m"
+      },
+      "isCorrect": false,
+      "misconception": "displacement-is-distance",
+      "feedback": {
+        "en": "32 m is the distance travelled: up $5 \\times 4 = 20$ m and down $3 \\times 4 = 12$ m. Displacement looks only at where the lift starts and where it stops."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "8 m"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. It stops on the second floor, two floors above the ground floor: $2 \\times 4 = 8$ m, upward."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "20 m"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "20 m is how far it goes up. It does not stay on the fifth floor: it comes back down to the second."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The lift starts on the ground floor and stops on the second floor, 2 x 4 m = 8 m higher. Its displacement is 8 m upward. Its distance travelled is 20 m up + 12 m down = 32 m."
+  },
+  "hints": [
+    {
+      "en": "On which floor does the lift stop?"
+    }
+  ],
+  "tags": [
+    "displacement",
+    "detour"
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The lift moves 20 m up and 12 m down, and both parts add to its displacement."
+      },
+      "feedback": {
+        "en": "Adding both parts gives the distance travelled, 32 m. Displacement is only the change from the start floor to the stop floor."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Only the highest point it reaches matters, the fifth floor."
+      },
+      "feedback": {
+        "en": "The fifth floor is where it turns, not where it stops. Displacement ends at the stop floor."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "It ends two floors above where it started, whatever happened in between."
+      },
+      "feedback": {
+        "en": "Yes. Start floor to stop floor is all that displacement needs."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

@@ -1,0 +1,74 @@
+{
+ "id": "q-l05-d01",
+ "type": "mcq-single@2",
+ "difficulty": "easy",
+ "bloomLevel": "apply",
+ "_comment": "P-144 05A check inside the refute detour L05-d-air-takes-energy (misconception mechanical-energy-always-conserved).",
+ "stem": {
+  "en": "A shuttlecock is dropped from rest from a balcony 7.2 m up, in real air. With no air, $v = \\sqrt{2gh}$ $= \\sqrt{2 \\times 10 \\times 7.2}$ $= \\sqrt{144} = 12$ m/s. How fast does it really land?"
+ },
+ "options": [
+  {
+   "id": "a",
+   "text": {
+    "en": "At exactly 12 m/s, because K + U is always conserved."
+   },
+   "isCorrect": false,
+   "misconception": "mechanical-energy-always-conserved",
+   "feedback": {
+    "en": "K + U stays the same only when no air resistance does work. A light shuttlecock with its wide feathers is pushed back hard by the air."
+   }
+  },
+  {
+   "id": "b",
+   "text": {
+    "en": "Faster than 12 m/s, because the air pushes it down."
+   },
+   "isCorrect": false,
+   "feedback": {
+    "en": "Still air does not push a falling body down. It pushes up, against the motion."
+   }
+  },
+  {
+   "id": "c",
+   "text": {
+    "en": "Slower than 12 m/s, because the air takes energy."
+   },
+   "isCorrect": true,
+   "feedback": {
+    "en": "Yes. The air pushes up against the fall and does negative work, so part of $mgh$ becomes heat and moving air, not kinetic energy."
+   }
+  },
+  {
+   "id": "d",
+   "text": {
+    "en": "At exactly 12 m/s, because its mass cancels out."
+   },
+   "isCorrect": false,
+   "misconception": "mechanical-energy-always-conserved",
+   "feedback": {
+    "en": "The mass cancels only in the no-air formula. In real air the air does work on the shuttlecock as well, so $\\sqrt{2gh}$ is not its real landing speed."
+   }
+  }
+ ],
+ "correctOptionId": "c",
+ "explanation": {
+  "en": "The 12 m/s is what $mgh = \\tfrac{1}{2}mv^2$ gives with no air. In real air the air pushes up on the shuttlecock, against its motion, so it does negative work. Part of the potential energy goes into the air, and the shuttlecock lands slower than 12 m/s."
+ },
+ "hints": [
+  {
+   "en": "Which way does the air push on a falling body?"
+  },
+  {
+   "en": "Is that push along the motion or against it?"
+  }
+ ],
+ "tags": [
+  "conservation",
+  "air-resistance"
+ ],
+ "authoring": {
+  "status": "human-approved",
+  "flags": []
+ }
+}

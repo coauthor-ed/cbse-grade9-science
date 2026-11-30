@@ -1,0 +1,116 @@
+{
+  "id": "q-bank-023",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch13",
+  "topicId": "albedo-surface-heating",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "At 9 pm, long after sunset, a concrete terrace feels warmer than a grass field next to it. Both had the same sunlight during the day. Which explanation is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Concrete reflects most of the sunlight by day, so that heat comes back out again after dark"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Reflected sunlight leaves at once. The heat felt at night is heat that the concrete absorbed."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Concrete has a higher albedo than grass, so it takes in more heat and holds it after dark"
+      },
+      "isCorrect": false,
+      "misconception": "high-albedo-absorbs-more",
+      "feedback": {
+        "en": "A higher albedo means more sunlight is reflected, so less is absorbed."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Sunlight still reaches the concrete for some time after sunset, so it keeps on heating up"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "After sunset no sunlight falls on the terrace. The heat comes from what the concrete stored earlier."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Concrete absorbs heat by day and re-radiates it at night, but grass cools by transpiration"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Concrete gives out the heat it took in, while plants and their shade keep a field cool."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Absorbed heat is re-radiated after dark, and plants lose water as vapour, which cools the air."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A higher albedo means a surface absorbs more sunlight and so stays hotter."
+      },
+      "feedback": {
+        "en": "A higher albedo means more is reflected, so less is absorbed."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Concrete is warmed by the Moon after sunset."
+      },
+      "feedback": {
+        "en": "The Moon gives no heat to the terrace. The warmth was absorbed from the Sun during the day."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Concrete absorbs sunlight by day and re-radiates the stored heat after sunset. A grass field has shade and plants that give out water vapour, so it stays cooler."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-023-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-023-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-023-03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Ask where the heat felt at 9 pm came from, since no sunlight is falling now."
+    }
+  ],
+  "tags": [
+    "albedo",
+    "re-radiation",
+    "urban-heat-island"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

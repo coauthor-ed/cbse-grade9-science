@@ -19,21 +19,35 @@
       "text": {
         "en": "More compressions pass a fixed place each second."
       },
-      "isCorrect": true
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. More compressions pass a fixed place each second."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "The sound travels faster through the air."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "sound-speed-set-by-source",
+      "feedback": {
+        "en": "The speed of sound in air depends on the air, not on the source. Faster vibration raises the frequency, not the speed."
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "The wavelength gets longer."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "longer-wavelength-higher-frequency",
+      "probe": {
+        "en": "In the same air the speed $v$ stays the same. Use $v = \\lambda \\times \\nu$: if $\\nu$ goes up, what must $\\lambda$ do?"
+      },
+      "feedback": {
+        "en": "In the same air the speed stays the same. With $v = \\lambda \\times \\nu$, a higher frequency means a shorter wavelength, not a longer one."
+      }
     }
   ],
   "correctOptionId": "b",
@@ -56,5 +70,32 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-04T02:19:57.643Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The source now sends its sound out faster, so compressions arrive more often."
+      },
+      "feedback": {
+        "en": "In the same air the speed stays the same. The source sets how often compressions are made, not how fast they travel."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Frequency counts the compressions passing a fixed place each second, and the source now makes more each second."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A higher frequency makes each wave longer, so the compressions spread out."
+      },
+      "feedback": {
+        "en": "At the same speed, more compressions each second sit closer together, not farther apart."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

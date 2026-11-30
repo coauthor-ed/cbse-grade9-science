@@ -1,0 +1,106 @@
+{
+  "id": "q-bank-061",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch2",
+  "topicId": "cell-theory-and-lifespan",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Who is linked to each step in the story of the cell? Sort the steps."
+  },
+  "categories": [
+    {
+      "id": "cat-hooke",
+      "label": {
+        "en": "Robert Hooke"
+      }
+    },
+    {
+      "id": "cat-schleiden",
+      "label": {
+        "en": "Matthias Schleiden"
+      }
+    },
+    {
+      "id": "cat-schwann",
+      "label": {
+        "en": "Theodor Schwann"
+      }
+    },
+    {
+      "id": "cat-virchow",
+      "label": {
+        "en": "Rudolf Virchow"
+      }
+    },
+    {
+      "id": "cat-haberlandt",
+      "label": {
+        "en": "Gottlieb Haberlandt"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Looked at a slice of cork in 1665"
+      },
+      "correctCategoryId": "cat-hooke"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "Found in 1839 that all animals are made of cells"
+      },
+      "correctCategoryId": "cat-schwann"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "Said in 1855 that new cells come from existing cells"
+      },
+      "correctCategoryId": "cat-virchow"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "Reported in 1838 that all plants are made of cells"
+      },
+      "correctCategoryId": "cat-schleiden"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "Proposed in 1902 that one plant cell can grow into a whole plant"
+      },
+      "correctCategoryId": "cat-haberlandt"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "Named the box-like rooms he saw as cells"
+      },
+      "correctCategoryId": "cat-hooke"
+    }
+  ],
+  "explanation": {
+    "en": "Hooke saw and named cells in cork in 1665. Schleiden reported plant cells in 1838, and Schwann reported animal cells in 1839. Virchow said in 1855 that new cells form only from existing cells. In 1902 Haberlandt proposed that a plant cell can grow into a complete plant."
+  },
+  "hints": [
+    {
+      "en": "Match the year first. Then think of who looked at plants and who looked at animals."
+    }
+  ],
+  "tags": [
+    "cell-theory",
+    "history"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:30.934Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

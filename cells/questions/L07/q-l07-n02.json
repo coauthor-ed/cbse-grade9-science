@@ -47,6 +47,9 @@
       "isCorrect": false,
       "feedback": {
         "en": "Stored food is only useful if its energy can be released."
+      },
+      "probe": {
+        "en": "On the slide about glucose and ATP, where was the glucose broken down to release its energy?"
       }
     },
     {
@@ -56,7 +59,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Yes. Most cell activities depend on the energy mitochondria supply."
+        "en": "Yes, that is right."
       }
     }
   ],
@@ -68,5 +71,32 @@
     {
       "en": "What do mitochondria supply, and which activities need it?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Most of the cell's activities run on energy that its mitochondria release from food."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Stored food can give its energy to the cell directly."
+      },
+      "feedback": {
+        "en": "Stored food holds energy, but a part of the cell must first release it."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The nucleus controls the cell, so it can take over any job."
+      },
+      "feedback": {
+        "en": "The nucleus holds the DNA and directs the cell. It does not release energy from food."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

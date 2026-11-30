@@ -3,7 +3,7 @@
 <!-- STEP -->
 ## It comes apart like one
 
-Look at the spun tube again. A centrifuge separated the parts of blood, just as it separated mud from water. Blood also coagulates, which is what the alum made the mud do.
+Look at the spun <!-- CUE:focus.tube -->tube again. A centrifuge separated the parts of blood, just as it separated <!-- CUE:focus.muddy-tube -->mud from water. Blood also coagulates, which is what the alum made the mud do.
 
 So you might say that blood is a suspension. A solution could not be spun apart like this.
 

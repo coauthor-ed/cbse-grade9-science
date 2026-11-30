@@ -1,0 +1,138 @@
+{
+  "id": "q-bank-029",
+  "type": "semantic-descriptive@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "membrane-and-cell-wall",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 180,
+  "poolable": true,
+  "prompt": {
+    "en": "A plant cell and an animal cell are each put in plain water. Explain why the animal cell swells and changes shape, but the plant cell keeps its shape."
+  },
+  "rubric": [
+    {
+      "id": "water-enters",
+      "label": {
+        "en": "Plain water has less solute, so water enters both cells by osmosis"
+      },
+      "level1": {
+        "en": "Compare the solute in plain water with the solute inside the cells. Which way does the water go?"
+      },
+      "clue": {
+        "en": "Plain water has almost no solute, so water goes into both cells, through the selectively permeable membrane."
+      },
+      "level2Template": {
+        "en": "Water enters both cells by ___."
+      },
+      "accepted": [
+        "osmosis",
+        "net movement of water",
+        "diffusion of water"
+      ]
+    },
+    {
+      "id": "plant-wall",
+      "label": {
+        "en": "The plant cell has a rigid wall that keeps its shape"
+      },
+      "level1": {
+        "en": "Which layer outside the membrane of a plant cell does not change in size?"
+      },
+      "clue": {
+        "en": "A plant cell has a rigid layer outside its membrane. It helps the cell stay firm in its original shape."
+      },
+      "level2Template": {
+        "en": "The plant cell has a rigid ___ outside its membrane, which keeps its shape."
+      },
+      "accepted": [
+        "cell wall",
+        "wall",
+        "cellulose wall"
+      ]
+    },
+    {
+      "id": "animal-no-wall",
+      "label": {
+        "en": "The animal cell has no wall, so it changes shape easily"
+      },
+      "level1": {
+        "en": "What does an animal cell not have outside its membrane?"
+      },
+      "clue": {
+        "en": "Without a rigid wall, nothing holds the outline of an animal cell, so it changes shape easily."
+      },
+      "level2Template": {
+        "en": "The animal cell has no wall, so it can change ___ easily."
+      },
+      "accepted": [
+        "shape",
+        "its shape",
+        "size and shape"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "Plain water has almost no solute, so it is a hypotonic solution for both cells."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "First point"
+      },
+      "text": {
+        "en": "Water enters both cells by ___."
+      },
+      "rubricId": "water-enters"
+    },
+    {
+      "eyebrow": {
+        "en": "Second point"
+      },
+      "text": {
+        "en": "The plant cell has a rigid ___ outside its membrane, which keeps its shape."
+      },
+      "rubricId": "plant-wall"
+    },
+    {
+      "eyebrow": {
+        "en": "Third point"
+      },
+      "text": {
+        "en": "The animal cell has no wall, so it swells and can change ___ easily."
+      },
+      "rubricId": "animal-no-wall"
+    }
+  ],
+  "explanation": {
+    "en": "Plain water has almost no solute, so water enters both cells by osmosis. A plant cell has a rigid cell wall outside its membrane, so it stays firm in its original shape. An animal cell has no cell wall, so it swells and changes shape easily."
+  },
+  "hints": [
+    {
+      "en": "Compare the solute in plain water with the solute inside the cell."
+    },
+    {
+      "en": "Think about what a plant cell has outside its membrane that an animal cell does not."
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "answerMode": "text",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:26.497Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

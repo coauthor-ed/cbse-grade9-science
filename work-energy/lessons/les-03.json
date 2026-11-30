@@ -47,13 +47,40 @@
       "blockRef": "blocks/L03/blk-l03-s11.json"
     },
     {
-      "blockRef": "questions/L03/q-l03-s04.json"
+      "blockRef": "questions/L03/q-l03-s04.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "ke-used-up-by-moving": "detours/L03-d-energy-used-up.json",
+          "default": null
+        },
+        "unless": "retired",
+        "rejoin": "retry"
+      }
     },
     {
-      "blockRef": "questions/L03/q-l03-s06.json"
+      "blockRef": "questions/L03/q-l03-s06.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "ke-linear-in-speed": "detours/L03-d-twice-speed.json",
+          "default": null
+        },
+        "unless": "retired",
+        "rejoin": "retry"
+      }
+    },
+    {
+      "blockRef": "questions/L03/q-l03-s07.json"
     },
     {
       "blockRef": "questions/L03/q-l03-n01.json"
+    },
+    {
+      "blockRef": "blocks/L03/blk-l03-p00.json"
+    },
+    {
+      "blockRef": "questions/L03/q-l03-p01.json"
     },
     {
       "blockRef": "blocks/L03/blk-l03-s10.json"
@@ -63,6 +90,6 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-03T04:16:02.964Z"
+    "reviewedAt": "2026-11-27T17:23:45.166Z"
   }
 }

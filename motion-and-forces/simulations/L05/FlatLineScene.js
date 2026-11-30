@@ -49,7 +49,7 @@ export class FlatLineScene extends SimScene {
     ctx.restore();
     drawPoint(ctx, c, f, [t, X], 9, { r: 11, col: tone });
     drawTag(ctx, c, X + ' m', nx + CAR / 2 + 10, spec.y - 38, { align: 'left', col: tone });   // beside the car, off the road strip
-    drawTag(ctx, c, X + ' m', f.plot.x + 12, dy - 30, { align: 'left', col: tone, segs: DATA.map(f.at), prefer: [[0, 0], [0, -8], [40, 0]] });
+    drawTag(ctx, c, X + ' m', f.plot.x + 12, dy - 30, { align: 'left', col: tone, segs: DATA.map(f.at), prefer: this.lineTagPrefer ?? [[0, 0], [0, -8], [40, 0]] });
     drawStopwatch(ctx, c, { x: 584, y: 340, r: 58, seconds: t, text: t.toFixed(1) + ' s' });
   }
 }

@@ -1,0 +1,109 @@
+{
+  "id": "blk-l09-w01",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "net-force-calculation",
+  "board": "CBSE",
+  "markdown": {
+    "en": "# Change one thing\n\nBack to the block on the table, with 10 N to the right and 6 N to the left. Change one of the two forces and work out the net force again: its size and its direction.\n"
+  },
+  "simulation": {
+    "src": "simulations/L09/NetForceWhatIfScene.js",
+    "position": "right",
+    "whatIf": {
+      "id": "g-l09-net",
+      "ask": {
+        "en": "The two forces on the block act in opposite directions, so subtract: $10 - 6 = 4$ N, towards the larger force, to the right. Pick one change. Before you see it, say whether the size of the net force goes up, goes down or stays the same, and which way it points."
+      },
+      "pick": "learner",
+      "params": {
+        "R": 10,
+        "L": 6
+      },
+      "levers": [
+        {
+          "id": "equal",
+          "label": {
+            "en": "The left force grows to 10 N"
+          },
+          "world": "equal",
+          "why": {
+            "en": "The two forces are now equal, 10 N each, in opposite directions. Subtract: $10 - 10 = 0$ N. They cancel, so the net force is zero and the block stays still. Adding them as plain numbers, $10 + 10 = 20$ N, would make the block move, and it does not."
+          }
+        },
+        {
+          "id": "bigger",
+          "label": {
+            "en": "The left force grows to 14 N"
+          },
+          "world": "bigger",
+          "why": {
+            "en": "The forces still act in opposite directions, so subtract the smaller from the larger: $14 - 10 = 4$ N. The left force is now the larger one, so the net force of 4 N points to the left."
+          }
+        },
+        {
+          "id": "turned",
+          "label": {
+            "en": "The left force turns round and grows to 8 N"
+          },
+          "world": "turned",
+          "why": {
+            "en": "Both forces now act in the same direction, to the right, so add them: $10 + 8 = 18$ N, to the right. Only when the forces point the same way does adding the two numbers give the net force."
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "id": "size",
+          "label": {
+            "en": "Size of the net force"
+          },
+          "kind": "number",
+          "tol": 0.1,
+          "unit": "N"
+        },
+        {
+          "id": "dir",
+          "label": {
+            "en": "Which way the net force points"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "right",
+              "label": {
+                "en": "To the right"
+              },
+              "value": 1
+            },
+            {
+              "id": "left",
+              "label": {
+                "en": "To the left"
+              },
+              "value": -1
+            },
+            {
+              "id": "none",
+              "label": {
+                "en": "Nowhere: it is zero"
+              },
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "mediaStep": 0,
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

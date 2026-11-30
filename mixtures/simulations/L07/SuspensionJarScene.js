@@ -144,6 +144,13 @@ export class SuspensionJarScene extends SimScene {
     drawVignette(ctx, c, 0.4);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. Stage 1: the jar (JAR
+  // 180,96,320,322). +12 -> below.
+  narrParts() {
+    if (this.stage === 1) return { 'jar': [168, 84, 344, 346] };
+    return {};
+  }
+
   // ---- stage 0 -----------------------------------------------------------------------------------
   _stirJar(ctx, c) {
     const s = SAMPLES[this._sample];

@@ -44,6 +44,36 @@
     }
   ],
   "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The pointer moves as the spring stretches, so the reading is a length."
+      },
+      "feedback": {
+        "en": "The spring does stretch, but the scale beside the pointer is marked in newtons, so the reading is a force."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The scale is marked in newtons, and the spring stretches more when the pull is larger."
+      },
+      "feedback": {
+        "en": "Right. The harder you pull the hook, the more the spring stretches, and the scale shows that pull in newtons."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A balance shows a weight, so this reading is the weight of something on it."
+      },
+      "feedback": {
+        "en": "Nothing hangs from the hook here; only your hand pulls it. The reading is the force of that pull."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
   "explanation": {
     "en": "A spring balance measures the magnitude of the force on its hook. Here that force is your pull, 6 N."
   },
@@ -59,7 +89,8 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null

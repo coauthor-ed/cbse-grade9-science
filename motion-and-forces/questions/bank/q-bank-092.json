@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-092",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "using-the-second-law",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A wicketkeeper draws his gloves back as a fast ball lands in them. What does this change?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The mass of the ball"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The mass of the ball stays the same. Moving the gloves does not change it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The speed the ball arrives with"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The ball has already arrived with its speed. The gloves act only after that."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The ball's change in velocity"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The ball still goes from its speed to zero. That change in velocity is the same."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The time the ball takes to stop"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The ball stops over a longer time, so the force on his hands is smaller."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The ball must still lose all its velocity. Drawing the gloves back makes this take a longer time. The acceleration of the ball is smaller, so the force on the hands is smaller."
+  },
+  "hints": [
+    {
+      "en": "The ball ends at rest in both cases. What is different about how long it takes?"
+    }
+  ],
+  "tags": [
+    "second-law-of-motion",
+    "force-and-stopping-time"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:17.035Z"
+  }
+}

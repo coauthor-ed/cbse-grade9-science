@@ -1,0 +1,56 @@
+{
+  "id": "q-bank-044",
+  "type": "assertion-reason@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "plant-permanent-tissues",
+  "difficulty": "olympiad",
+  "bloomLevel": "evaluate",
+  "assertion": {
+    "en": "A poison kills every living cell in a band around a young tree's stem. The leaves above the band wilt first, while the roots below it still get food."
+  },
+  "reason": {
+    "en": "Xylem is made mostly of dead cells, and phloem is made mostly of living cells."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "The Assertion is false. Work out which tissue the poison stops, and which one it leaves working."
+    },
+    "b": {
+      "en": "The Assertion is false. Check what each tissue carries, and which of the two needs living cells."
+    },
+    "c": {
+      "en": "The Reason is true. Most xylem cells are dead and phloem is made mostly of living cells."
+    }
+  },
+  "explanation": {
+    "en": "The Reason is true. Most xylem cells are dead, hollow tubes, so the poison does not stop them from carrying water. The leaves above the band keep getting water and stay fresh for some time. Phloem is mostly living cells, and its sieve tubes depend on companion cells. The poison stops phloem, so food from the leaves cannot pass the band. The roots below it starve. The Assertion says the opposite, so it is false."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-044.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Which tissue carries water up, and which carries food down?"
+    },
+    {
+      "en": "Which of the two tissues stops working when its living cells are killed?"
+    }
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer C 2026-11-19: olympiad, key d (A false, R true); source chapter lines 311-333 (xylem mostly dead, phloem mostly living, companion cells control sieve tubes); band idea related to lesson L06 s13 but cause differs (poison, not removal)"
+    ],
+    "reviewedAt": "2026-11-19T13:44:23.255Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

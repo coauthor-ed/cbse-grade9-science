@@ -1,0 +1,85 @@
+{
+  "id": "q-bank-033",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "pollination-and-fertilisation",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each event by the kind of pollination. Look at where the pollen starts and where it ends."
+  },
+  "categories": [
+    {
+      "id": "self-pollination",
+      "label": {
+        "en": "Self-pollination"
+      }
+    },
+    {
+      "id": "cross-pollination",
+      "label": {
+        "en": "Cross-pollination"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "Pollen drops from an anther onto the stigma of the same china rose flower."
+      },
+      "correctCategoryId": "self-pollination"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "A bee carries pollen between two flowers on one mustard plant."
+      },
+      "correctCategoryId": "self-pollination"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "In a tomato flower, pollen from its anthers falls onto its own stigma."
+      },
+      "correctCategoryId": "self-pollination"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "A bee carries pollen from a mustard plant to a mustard plant in the next field."
+      },
+      "correctCategoryId": "cross-pollination"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "Wind blows pollen from one rice plant onto the stigma of another rice plant."
+      },
+      "correctCategoryId": "cross-pollination"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "A sunbird carries pollen from one coral tree to a flower on a second coral tree."
+      },
+      "correctCategoryId": "cross-pollination"
+    }
+  ],
+  "explanation": {
+    "en": "Self-pollination is the transfer of pollen to the stigma of the same flower, or of another flower on the same plant. Cross-pollination is the transfer of pollen from a flower of one plant to a flower of another plant of the same type. What decides it is the plant, not the carrier: a bee can do either."
+  },
+  "hints": [
+    {
+      "en": "Two flowers on the same plant still count as self-pollination."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: chips rebuilt with new cases (china rose, mustard, tomato, rice, coral tree) away from L05 a02/s01; the same carrier (a bee) now appears in both groups"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

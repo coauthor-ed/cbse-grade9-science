@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-064",
+  "type": "semantic-descriptive@1",
+  "difficulty": "hard",
+  "topicId": "choosing-methods",
+  "bloomLevel": "create",
+  "prompt": { "en": "A fishing boat is far from the coast and its drinking water has run out. The crew can only collect sea water, which a storm has filled with sand. Explain how they can get drinking water, in three points:\n1. How they remove the sand, and why it works.\n2. Why that is not enough, and which method they use next.\n3. Why the salt is left behind by that method." },
+  "rubric": [
+    {
+      "id": "filter-sand",
+      "label": { "en": "Says filter (or let it settle and pour off) to remove the sand, because sand does not dissolve and its grains are too large to pass" },
+      "level1": { "en": "Does sand dissolve in sea water?" },
+      "clue": { "en": "Grains that do not dissolve can be held back by cloth or filter paper." },
+      "level2Template": { "en": "They ___ the water through cloth or paper, because sand grains do not dissolve and cannot pass." },
+      "accepted": ["filter", "strain", "sieve"]
+    },
+    {
+      "id": "distil",
+      "label": { "en": "Says the salt is dissolved, so it passes the filter, and the clear water needs distillation" },
+      "level1": { "en": "After filtering, is the water fit to drink yet?" },
+      "clue": { "en": "Dissolved salt goes through a filter. Boiling the water and cooling the vapour gives water without the salt." },
+      "level2Template": { "en": "The salt is dissolved and passes the filter, so they ___ the clear water." },
+      "accepted": ["distil", "distill", "boil and condense", "distillation"]
+    },
+    {
+      "id": "salt-stays",
+      "label": { "en": "Says the water turns to vapour and is cooled back to liquid, while the dissolved salt does not turn to vapour and stays behind" },
+      "level1": { "en": "When the water boils, what happens to the salt?" },
+      "clue": { "en": "Only the water leaves as vapour. Cooling the vapour turns it back into liquid water." },
+      "level2Template": { "en": "Only the water turns to ___, which is cooled back to liquid, while the salt stays in the pot." },
+      "accepted": ["vapour", "vapor", "steam", "gas"]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "Point 1: The sand" }, "text": { "en": "They ___ the water through cloth or paper, because sand grains do not dissolve and cannot pass." }, "rubricId": "filter-sand" },
+    { "eyebrow": { "en": "Point 2: The salt" }, "text": { "en": "The salt is dissolved and passes the filter, so they ___ the clear water." }, "rubricId": "distil" },
+    { "eyebrow": { "en": "Point 3: Why it works" }, "text": { "en": "Only the water turns to ___, which is cooled back to liquid, while the salt stays in the pot." }, "rubricId": "salt-stays" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "mode": "full-answer",
+  "explanation": { "en": "Sand does not dissolve, so a cloth or filter holds it back. The salt is dissolved, so it goes through the filter, and the water is still too salty to drink. The clear water needs distillation: it is boiled, with the vapour cooled back into liquid in a separate pot. Only the water turns to vapour; the salt stays behind. Filtering first keeps sand out of the boiling pot." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-064.json" } ] },
+  "hints": [
+    { "en": "There are two unwanted parts. One is in grains and one is dissolved." },
+    { "en": "Which method gives back the water from a solution?" }
+  ],
+  "tags": ["choosing-methods", "distillation", "filtration"],
+  "estimatedTimeSec": 240,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: new hard SD for L09"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

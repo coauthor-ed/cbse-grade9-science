@@ -25,11 +25,11 @@
     {
       "id": "b",
       "text": {
-        "en": "Your foot pushes the floor backwards, and friction pushes you forwards. A wet polished floor gives much less friction."
+        "en": "A wet polished floor gives much less friction."
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Right. You move forward because friction from the floor pushes your foot forwards. With little friction, the foot slides back."
+        "en": "Right. With little friction, your foot slides instead of gripping."
       }
     },
     {
@@ -57,11 +57,42 @@
     "third-law-of-motion"
   ],
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "To step, your foot pushes the floor backwards, and the floor pushes your foot forwards."
+      },
+      "feedback": {
+        "en": "Right. The forward push on your foot is friction from the floor. On a wet polished floor it is small, so the foot slides back."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Water on the floor pushes your foot forwards faster than you meant to step."
+      },
+      "feedback": {
+        "en": "The water does not push your foot along. Your foot slides back, because the floor can push it forwards only a little."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Water makes your foot press down on the floor less."
+      },
+      "feedback": {
+        "en": "Your weight presses down the same on a wet floor. What changes is the friction between your foot and the floor."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

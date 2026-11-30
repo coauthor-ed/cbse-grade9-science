@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-019",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "kinetic-energy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Arrange the following moving objects in order of their kinetic energy, from least to greatest."
+  },
+  "items": [
+    {
+      "id": "item-arrow",
+      "text": {
+        "en": "An arrow of mass $0.04\\ \\mathrm{kg}$ flying at $50\\ \\mathrm{m/s}$."
+      }
+    },
+    {
+      "id": "item-tennis",
+      "text": {
+        "en": "A tennis ball of mass $0.05\\ \\mathrm{kg}$ moving at $20\\ \\mathrm{m/s}$."
+      }
+    },
+    {
+      "id": "item-sprinter",
+      "text": {
+        "en": "A runner of mass $60\\ \\mathrm{kg}$ sprinting at $8\\ \\mathrm{m/s}$."
+      }
+    },
+    {
+      "id": "item-bowling",
+      "text": {
+        "en": "A bowling ball of mass $5\\ \\mathrm{kg}$ rolling at $6\\ \\mathrm{m/s}$."
+      }
+    }
+  ],
+  "correctOrder": [
+    "item-tennis",
+    "item-arrow",
+    "item-bowling",
+    "item-sprinter"
+  ],
+  "explanation": {
+    "en": "Calculating the kinetic energy ($K = \\frac{1}{2}mv^2$) for each object: the tennis ball has $K = \\frac{1}{2} \\times 0.05\\ \\mathrm{kg} \\times (20\\ \\mathrm{m/s})^2 = 10\\ \\mathrm{J}$. The arrow has $K = \\frac{1}{2} \\times 0.04\\ \\mathrm{kg} \\times (50\\ \\mathrm{m/s})^2 = 50\\ \\mathrm{J}$. The bowling ball has $K = \\frac{1}{2} \\times 5\\ \\mathrm{kg} \\times (6\\ \\mathrm{m/s})^2 = 90\\ \\mathrm{J}$. The runner has $K = \\frac{1}{2} \\times 60\\ \\mathrm{kg} \\times (8\\ \\mathrm{m/s})^2 = 1920\\ \\mathrm{J}$. In increasing order: $10\\ \\mathrm{J} < 50\\ \\mathrm{J} < 90\\ \\mathrm{J} < 1920\\ \\mathrm{J}$."
+  },
+  "hints": [
+    {
+      "en": "Calculate $K = \\frac{1}{2}mv^2$ for each object before comparing."
+    }
+  ],
+  "tags": [
+    "kinetic-energy",
+    "ordering",
+    "comparison"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

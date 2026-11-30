@@ -1,0 +1,48 @@
+{
+  "id": "q-bank-054",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "colloids",
+  "bloomLevel": "analyse",
+  "prompt": { "en": "Meena says packet milk is a suspension, because it looks cloudy. Give three test results that show it is a colloid instead:\n1. What happens when it is poured through filter paper.\n2. What a thin beam shows when it passes through.\n3. What happens when it stands for some days." },
+  "rubric": [
+    {
+      "id": "filter",
+      "label": { "en": "Says milk passes through filter paper unchanged, because its particles are smaller than the gaps; a suspension leaves grains on the paper" },
+      "level1": { "en": "Does the milk leave anything on the filter paper?" },
+      "clue": { "en": "Milk comes through the paper as white as it went in." },
+      "level2Template": { "en": "Milk ___ through filter paper unchanged, so its particles are smaller than the gaps." },
+      "accepted": ["passes", "goes", "runs", "comes"]
+    },
+    {
+      "id": "beam",
+      "label": { "en": "Says a thin beam shows a visible path in milk (Tyndall effect), so it is not a solution either" },
+      "level1": { "en": "Can you see the beam's path in milk from the side?" },
+      "clue": { "en": "The particles in milk scatter light, as dust does." },
+      "level2Template": { "en": "A thin beam shows a ___ path in milk, because its particles scatter light." },
+      "accepted": ["visible", "bright", "clear"]
+    },
+    {
+      "id": "settle",
+      "label": { "en": "Says packet milk does not settle or form a layer on standing, while a suspension settles" },
+      "level1": { "en": "Does a layer form at the bottom of packet milk?" },
+      "clue": { "en": "Chalk in water forms a layer at the bottom. Packet milk stays the same all through." },
+      "level2Template": { "en": "Packet milk does not ___ on standing, unlike a suspension." },
+      "accepted": ["settle", "separate"]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "Result 1: Filter paper" }, "text": { "en": "Milk ___ through filter paper unchanged, so its particles are smaller than the gaps." }, "rubricId": "filter" },
+    { "eyebrow": { "en": "Result 2: Thin beam" }, "text": { "en": "A thin beam shows a ___ path in milk, because its particles scatter light." }, "rubricId": "beam" },
+    { "eyebrow": { "en": "Result 3: Standing" }, "text": { "en": "Packet milk does not ___ on standing, unlike a suspension." }, "rubricId": "settle" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "mode": "full-answer",
+  "explanation": { "en": "A suspension leaves grains on filter paper and settles on standing. Packet milk does neither: it passes through the paper unchanged and stays the same all through. Yet a thin beam shows a bright path in it, so it is not a solution. Particles that scatter a beam but pass the filter and do not settle belong to a colloid, 1 to 1000 nm across." },
+  "hints": [
+    { "en": "Which tests does a suspension fail, and which test does a solution fail?" }
+  ],
+  "tags": ["colloids", "mixture-tests"],
+  "estimatedTimeSec": 150,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged id; rubric rebuilt to the full SD contract, practice test"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

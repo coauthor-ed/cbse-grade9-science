@@ -1,0 +1,48 @@
+{
+  "id": "q-bank-089",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "mixed-review",
+  "bloomLevel": "apply",
+  "prompt": { "en": "You find an unknown organism in a drop of pond water. Describe in three points how you would place it in a kingdom. For each point, name the feature you check and what it tells you." },
+  "rubric": [
+    {
+      "id": "cell-type",
+      "label": { "en": "Checks the cell type first: whether its cells have a true nucleus; with no true nucleus it goes in Monera" },
+      "level1": { "en": "What is the first test about the cell itself?" },
+      "clue": { "en": "Monera have no true nucleus. All the other kingdoms have one." },
+      "level2Template": { "en": "First I check whether its cells have a true ___. If not, it belongs in Monera." },
+      "accepted": ["nucleus", "true nucleus", "membrane-bound nucleus"]
+    },
+    {
+      "id": "cell-number",
+      "label": { "en": "Counts its cells: one cell or many; most one-celled organisms with a nucleus are protists, while plants, animals and most fungi have many cells" },
+      "level1": { "en": "After the nucleus, what do you count?" },
+      "clue": { "en": "Protista holds mostly one-celled organisms with a nucleus. Plants and animals have many cells." },
+      "level2Template": { "en": "Next I count its cells: one cell or ___. Most one-celled organisms with a nucleus are protists." },
+      "accepted": ["many", "many cells", "multicellular"]
+    },
+    {
+      "id": "nutrition-wall",
+      "label": { "en": "Checks how it gets food (makes its own with chlorophyll, absorbs it, or eats other organisms) and its cell wall, to tell plants, fungi and animals apart" },
+      "level1": { "en": "How do plants, fungi and animals differ in getting food?" },
+      "clue": { "en": "Plants make food and have a cellulose wall. Fungi absorb food and have a chitin wall. Animals depend on others and have no wall." },
+      "level2Template": { "en": "Last I check its mode of ___ and its cell wall, which split plants, fungi and animals." },
+      "accepted": ["nutrition", "feeding", "getting food"]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "Point 1: Cell type" }, "text": { "en": "First I check whether its cells have a true ___. If not, it belongs in Monera." }, "rubricId": "cell-type" },
+    { "eyebrow": { "en": "Point 2: Number of cells" }, "text": { "en": "Next I count its cells: one cell or ___. Most one-celled organisms with a nucleus are protists." }, "rubricId": "cell-number" },
+    { "eyebrow": { "en": "Point 3: Food and wall" }, "text": { "en": "Last I check its mode of ___ and its cell wall, which split plants, fungi and animals." }, "rubricId": "nutrition-wall" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "mode": "full-answer",
+  "explanation": { "en": "Use the same tests as the five kingdoms. First, look for a true nucleus: with none, the organism is in Monera. Next, count its cells. Most one-celled organisms with a nucleus are protists, though yeast shows that a one-celled organism can be a fungus. Last, check how it gets food and what its cell wall is like. Plants make food and have a cellulose wall. Fungi absorb food and have a chitin wall. Animals depend on others for food and have no wall. Where it lives does not decide the kingdom." },
+  "hints": [
+    { "en": "Use the tests of the five kingdoms in order, starting with the cell." }
+  ],
+  "tags": ["mixed-review", "five-kingdoms", "classifying"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

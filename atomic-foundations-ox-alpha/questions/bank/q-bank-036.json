@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-036",
+  "type": "assertion-reason@1",
+  "chapterId": "iesc1-ch8",
+  "difficulty": "medium",
+  "topicId": "protons-neutrons",
+  "bloomLevel": "understand",
+  "assertion": { "en": "Electrons are not counted in the mass number of an atom." },
+  "reason": { "en": "Electrons have no mass at all." },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": { "en": "The assertion is true, but check the reason. Is an electron's mass really zero, or only very small?" },
+    "b": { "en": "Check the reason again. An electron does have mass. It is only very small." }
+  },
+  "explanation": { "en": "The assertion is true: the mass number counts only the protons and neutrons in the nucleus. The reason is false. An electron does have mass, but its mass is so small that it can be ignored. That, not zero mass, is why electrons are left out." },
+  "hints": [
+    { "en": "Is an electron's mass zero, or just very small?" }
+  ],
+  "tags": ["mass-number", "electron-mass"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

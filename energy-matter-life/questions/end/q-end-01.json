@@ -1,0 +1,57 @@
+{
+  "id": "q-end-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Rain falls on a hill. It runs into a stream, and a banyan tree on the bank takes some of it through its roots. A student says, \"The rain, the stream and the tree each hold their own water.\" Which reply is best?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It is the same water. It falls as rain, flows in the stream, and then moves into the tree: from the atmosphere to the hydrosphere to the biosphere."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. One water moves from sphere to sphere; it is not three separate stores."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The tree makes its own water, so it holds none of the stream's water."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The tree takes water through its roots. It does not make that water."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The stream water stays in the stream until it is frozen."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Water moves between the spheres all the time, and it does not need to freeze first."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Water is the same substance in the stream and in the tree. It moves between the spheres and is not kept in separate boxes."
+  },
+  "tags": [
+    "end",
+    "spheres",
+    "hydrosphere",
+    "biosphere"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

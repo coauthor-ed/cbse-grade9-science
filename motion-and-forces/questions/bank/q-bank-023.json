@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-023",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "acceleration",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A scooter speeds up from 5 m/s to 15 m/s in 4 s. Find its average acceleration, in $\\text{m/s}^2$."
+  },
+  "expectedValue": 2.5,
+  "tolerance": 0.05,
+  "unit": "m/s²",
+  "wrongValues": [
+    {
+      "value": 10,
+      "feedback": {
+        "en": "Found the change in velocity but did not divide by the time."
+      }
+    },
+    {
+      "value": 3.75,
+      "feedback": {
+        "en": "Used the final velocity instead of the change in velocity."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "$a = (v - u) / t = (15 - 5) / 4 = 2.5\\ \\text{m/s}^2$."
+  },
+  "hints": [
+    {
+      "en": "First find the change in velocity. Then divide by the time."
+    }
+  ],
+  "tags": [
+    "acceleration",
+    "numeric"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:08.253Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

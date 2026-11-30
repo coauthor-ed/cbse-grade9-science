@@ -5,11 +5,18 @@
   "options": [
     {
       "id": "a",
-      "text": "Each chlorine atom has 35 nucleons and half of a neutron."
+      "text": "Each chlorine atom has 35 nucleons and half of a neutron.",
+      "feedback": {
+        "en": "The question says that protons and neutrons come whole, so an atom cannot be built with half a neutron. This answer takes 35.5 to be the mass of one chlorine atom and then looks for a way to make that number. Think about what else 35.5 might be telling us, and then watch the observation."
+      }
     },
     {
       "id": "b",
-      "text": "Each chlorine atom has 35 nucleons, and its electrons add the other 0.5."
+      "text": "Each chlorine atom has 35 nucleons, and its electrons add the other 0.5.",
+      "misconception": "atom-mass-from-electrons",
+      "feedback": {
+        "en": "An electron is far lighter than a proton or a neutron. In Lesson 5 you saw that an electron has only about 1/1836 of the mass of a hydrogen atom. The 17 electrons of a chlorine atom add only about 0.009 u together, which is nowhere near 0.5 u. Think about what else could make the number end in a half, and then watch the observation."
+      }
     },
     {
       "id": "c",
@@ -21,6 +28,35 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Protons and neutrons come only in whole numbers, so no single atom can be made of 35.5 of them."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Electrons are heavy enough to add half a unit to the mass of an atom."
+      },
+      "feedback": {
+        "en": "An electron has only about 1/1836 of the mass of a hydrogen atom, as Lesson 5 showed. The 17 electrons of a chlorine atom add about 0.009 u together, which is far less than 0.5 u."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Chlorine is a gas, and the mass of a gas does not have to be a whole number."
+      },
+      "feedback": {
+        "en": "Hydrogen and oxygen are gases too, and the lesson used 1 for hydrogen and 16 for oxygen, which are whole numbers. Being a gas does not make a mass end in a half."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

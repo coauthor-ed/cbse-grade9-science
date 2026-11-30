@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-038",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "suspensions",
+  "bloomLevel": "apply",
+  "stem": { "en": "Four tubes are spun in a centrifuge for ten minutes. Which tube still looks the same all through afterwards?" },
+  "options": [
+    { "id": "a", "text": { "en": "Muddy pond water" }, "feedback": { "en": "Mud is denser than water, so it is pushed to the bottom of the tube." } },
+    { "id": "b", "text": { "en": "Chalk powder in water" }, "feedback": { "en": "Chalk grains are denser than water. The spin packs them at the bottom." } },
+    { "id": "c", "text": { "en": "Blue copper sulfate solution" } },
+    { "id": "d", "text": { "en": "A sample of blood" }, "feedback": { "en": "Blood separates into layers: red cells at the bottom, plasma on top." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "A spin moves separate particles that are denser than the liquid. Mud, chalk and blood cells are such particles, so they gather at the bottom. In a solution the copper sulfate is dissolved, so there are no separate particles to push. The solution stays the same blue all through. A solution cannot be spun apart." },
+  "hints": [
+    { "en": "Which tube has no separate particles in it at all?" }
+  ],
+  "tags": ["centrifugation", "solution"],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": ["P-018 lead fix 2026-11-19: replaced (old 038 'red cells denser, sink' shared its idea with lesson q-l07-s02); new angle: a solution cannot be spun apart (blk-l07-s08.md:8)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

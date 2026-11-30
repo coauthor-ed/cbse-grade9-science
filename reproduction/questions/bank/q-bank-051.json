@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-051",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "human-reproductive-systems",
+  "bloomLevel": "analyse",
+  "assertion": {
+    "en": "A human sperm and a human egg each have $23$ chromosomes, half the number in body cells."
+  },
+  "reason": {
+    "en": "A human egg is much larger than a sperm because it stores nutrients."
+  },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": {
+      "en": "Both are true, but the Reason is about size. The halving of chromosomes comes from meiosis."
+    },
+    "c": {
+      "en": "The Reason is true. The egg stores nutrients, so it is large; the sperm has none."
+    },
+    "d": {
+      "en": "The Assertion is true. Gametes have $23$ chromosomes, and body cells have $46$."
+    }
+  },
+  "explanation": {
+    "en": "Both statements are true. Gametes are made by meiosis, so each has $23$ chromosomes, half of the $46$ in body cells. The egg is large because it stores nutrients. That explains its size, not its chromosome number, so the Reason does not explain the Assertion."
+  },
+  "hints": [
+    {
+      "en": "Recall what type of cell division produces gametes and what happens to the chromosome count when two gametes fuse."
+    }
+  ],
+  "tags": [
+    "gametogenesis",
+    "meiosis",
+    "chromosomes",
+    "fertilisation",
+    "haploid-diploid"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: key spread (bank had 9/9 a): Reason now true but not the explanation, key b"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "q-bank-035",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "chromatography",
+  "bloomLevel": "apply",
+  "stem": { "en": "Which solvent should carry each sample up the strip? Sort each sample." },
+  "categories": [
+    { "id": "water", "label": { "en": "Water works" } },
+    { "id": "alcohol", "label": { "en": "Needs alcohol" } }
+  ],
+  "chips": [
+    { "id": "chip-ink", "text": { "en": "Black sketch-pen ink" }, "correctCategoryId": "water" },
+    { "id": "chip-food", "text": { "en": "Green food colour" }, "correctCategoryId": "water" },
+    { "id": "chip-spinach", "text": { "en": "Green extract of spinach leaves" }, "correctCategoryId": "alcohol" },
+    { "id": "chip-marigold", "text": { "en": "Colour from marigold petals" }, "correctCategoryId": "alcohol" }
+  ],
+  "explanation": { "en": "A solvent can only carry what it dissolves. Sketch-pen ink and green food colour dissolve in water, so water separates them. The spinach and marigold colours do not dissolve in water. Water climbs past them and they stay on the line, so alcohol is used instead." },
+  "hints": [
+    { "en": "A solvent can only carry what dissolves in it. Which colours stayed on the line in water?" }
+  ],
+  "tags": ["chromatography", "solvent-choice"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten for L05 (old 2-chip match)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

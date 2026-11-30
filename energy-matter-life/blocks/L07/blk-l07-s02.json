@@ -1,0 +1,36 @@
+{
+  "id": "blk-l07-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L07/blk-l07-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Salt pulls the water down on one side"
+    },
+    {
+      "id": "b",
+      "text": "Cold polar water pushes each circle"
+    },
+    {
+      "id": "c",
+      "text": "The Earth's rotation bends the water"
+    },
+    {
+      "id": "d",
+      "text": "Continents push the water round"
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L07/GyreSpinScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:07.482Z",
+    "reviewedBy": "review-bar"
+  }
+}

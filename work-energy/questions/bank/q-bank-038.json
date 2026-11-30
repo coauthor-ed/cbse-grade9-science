@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-038",
+  "type": "semantic-descriptive@1",
+  "difficulty": "hard",
+  "topicId": "conservation-mechanical-energy",
+  "bloomLevel": "analyse",
+  "mode": "full-answer",
+  "prompt": {
+    "en": "A girl and her cycle have a total mass of $80\\ \\mathrm{kg}$. She starts from rest at the top of a hill road $20\\ \\mathrm{m}$ high. She does not pedal. At the bottom her speed is $15\\ \\mathrm{m/s}$. Take $g = 10\\ \\mathrm{m/s^2}$. Find the potential energy she loses. Find her kinetic energy at the bottom. Explain why the two are not equal, and say how much energy is missing."
+  },
+  "rubric": [
+    {
+      "id": "pe-lost",
+      "label": { "en": "Potential energy lost is mgh = 16000 J" },
+      "level1": { "en": "Use $U = mgh$ with the full height of the hill." },
+      "clue": { "en": "80 x 10 x 20." },
+      "level2Template": { "en": "The potential energy she loses is ___." },
+      "accepted": ["16000 J", "16000", "16000 joules"]
+    },
+    {
+      "id": "ke-bottom",
+      "label": { "en": "Kinetic energy at the bottom is $\\frac{1}{2}mv^2 = 9000\\ \\mathrm{J}$" },
+      "level1": { "en": "Use $K = \\frac{1}{2}mv^2$ with $v = 15\\ \\mathrm{m/s}$." },
+      "clue": { "en": "0.5 x 80 x 225." },
+      "level2Template": { "en": "Her kinetic energy at the bottom is ___." },
+      "accepted": ["9000 J", "9000", "9000 joules"]
+    },
+    {
+      "id": "energy-missing",
+      "label": { "en": "7000 J is missing; friction and air resistance turned it into heat and sound, so mechanical energy is not conserved" },
+      "level1": { "en": "Subtract. What forces act against her as she rolls down?" },
+      "clue": { "en": "16000 - 9000. Friction and air push against her motion." },
+      "level2Template": { "en": "About ___ of energy was taken by friction and air resistance and became heat and sound." },
+      "accepted": ["7000 J", "7000", "7000 joules"]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": { "en": "Energy at the top" },
+      "text": { "en": "Going down $20\\ \\mathrm{m}$, she loses $U = 80 \\times 10 \\times 20$ = ___." },
+      "rubricId": "pe-lost"
+    },
+    {
+      "eyebrow": { "en": "Energy at the bottom" },
+      "text": { "en": "At $15\\ \\mathrm{m/s}$, her kinetic energy is $\\frac{1}{2} \\times 80 \\times 15^2$ = ___." },
+      "rubricId": "ke-bottom"
+    },
+    {
+      "eyebrow": { "en": "The missing energy" },
+      "text": { "en": "Friction and air resistance do negative work on her. The difference, ___, becomes heat and sound." },
+      "rubricId": "energy-missing"
+    }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "explanation": {
+    "en": "Potential energy lost: $80 \\times 10 \\times 20 = 16000\\ \\mathrm{J}$. Kinetic energy at the bottom: $\\frac{1}{2} \\times 80 \\times 15^2 = 9000\\ \\mathrm{J}$. The difference is $7000\\ \\mathrm{J}$. Friction and air resistance act against her motion and turn this energy into heat and sound. So her mechanical energy is not conserved, but the total energy still is."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-038.json" } ]
+  },
+  "hints": [
+    { "en": "Find $mgh$ for the whole hill, then $\\frac{1}{2}mv^2$ at the bottom." },
+    { "en": "If the two differ, some force must have done negative work on her." }
+  ],
+  "tags": ["conservation-of-energy", "friction", "energy-accounting"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

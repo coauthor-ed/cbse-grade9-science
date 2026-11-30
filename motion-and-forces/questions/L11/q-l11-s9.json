@@ -30,6 +30,10 @@
       "isCorrect": false,
       "feedback": {
         "en": "Equal and opposite forces give zero net force. That does not stop a moving object."
+      },
+      "misconception": "force-needed-to-keep-moving",
+      "probe": {
+        "en": "Think back to the block on the spring balance in \"Measuring friction\". Once it moved at a steady velocity, what was the net force on it?"
       }
     },
     {
@@ -39,7 +43,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Right. The forces balance, so the velocity does not change."
+        "en": "Right. The crate slides on as it did before."
       }
     }
   ],
@@ -57,11 +61,42 @@
     "balanced-forces"
   ],
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Equal forces cancel, and with no net force left, a moving object comes to rest."
+      },
+      "feedback": {
+        "en": "Zero net force does not stop a moving object. To slow the crate down, a net force must act backward, against its motion."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Zero net force means zero acceleration, so nothing changes how the crate moves."
+      },
+      "feedback": {
+        "en": "Right. Your push cancels the friction, so the crate keeps the velocity it already had."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Any push on a moving crate adds to its speed."
+      },
+      "feedback": {
+        "en": "Your push is cancelled by the friction, so the net force is $0$ N. A push makes the crate speed up only when it is larger than the friction."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

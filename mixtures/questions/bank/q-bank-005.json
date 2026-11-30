@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-005",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "mixture-tests",
+  "bloomLevel": "evaluate",
+  "stem": { "en": "Ravi pours a cloudy white liquid through filter paper. Nothing stays on the paper. He calls it a solution. What is wrong?" },
+  "options": [
+    { "id": "a", "text": { "en": "Paper stops all particles" }, "feedback": { "en": "No. Very small particles pass through the holes in the paper." } },
+    { "id": "b", "text": { "en": "It may scatter a beam, like milk" } },
+    { "id": "c", "text": { "en": "A solution leaves some residue" }, "feedback": { "en": "A solution leaves nothing on the paper, so this is not the problem." } },
+    { "id": "d", "text": { "en": "One test is always enough" }, "feedback": { "en": "One test can miss something. Milk passes the paper test and is still heterogeneous." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "Milk in water also runs through the paper and leaves nothing. But it shows a beam path, so it is heterogeneous. Ravi needs the beam test too before he can call the liquid a solution." },
+  "hints": [
+    { "en": "Which other liquid on the bench ran through the paper, still cloudy?" }
+  ],
+  "tags": ["three-tests", "misconception"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten for L01 (was a colloid match before its lesson)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

@@ -5,7 +5,8 @@
   "options": [
     {
       "id": "a",
-      "text": "The one with crests far apart, because its waves are longer."
+      "text": "The one with crests far apart, because its waves are longer.",
+      "misconception": "longer-wavelength-higher-frequency"
     },
     {
       "id": "b",
@@ -17,7 +18,8 @@
     },
     {
       "id": "d",
-      "text": "Whichever wave is louder."
+      "text": "Whichever wave is louder.",
+      "misconception": "louder-means-higher"
     }
   ],
   "correctOptionId": "b",
@@ -32,5 +34,32 @@
     "flags": [],
     "reviewedAt": "2026-10-21T17:55:48.502Z",
     "reviewedBy": "review-bar"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A longer wave is more wave, so it makes the density go up and down more times."
+      },
+      "feedback": {
+        "en": "Longer waves have their crests farther apart. Both waves move at the same speed. How often does a far-apart crest reach one place?"
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A louder wave pushes the air up and down more often."
+      },
+      "feedback": {
+        "en": "Loudness is about how far the density swings, not how often it swings. Neither wave here is said to be louder: they differ only in how far apart the crests are."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Both waves move at the same speed, so the wave with crests closer together brings more crests to the place each second."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

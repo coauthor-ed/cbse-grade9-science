@@ -12,7 +12,13 @@
       "text": {
         "en": "4.5 : 1"
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "probe": {
+        "en": "Which trip takes longer? Over the same distance, does a longer trip mean the sound is faster or slower?"
+      },
+      "feedback": {
+        "en": "Over the same distance, speed = distance $\\div$ time. The air trip takes 4.5 times as long, so sound in air is 4.5 times slower: the speeds go the other way round from the times."
+      }
     },
     {
       "id": "b",
@@ -40,6 +46,33 @@
   "explanation": {
     "en": "For the same distance, speed = distance ÷ time. The air trip takes 4.5 times as long, so sound in air is 4.5 times slower. Speed in air : speed in water = 1 : 4.5."
   },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The air trip takes 4.5 times as long, so the speed in air is 4.5 times the speed in water: the speeds follow the times."
+      },
+      "feedback": {
+        "en": "You walk to school and a friend cycles the same road. Who takes longer, and who is faster?"
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Over the same distance, speed = distance $\\div$ time. A trip that takes 4.5 times as long is 4.5 times slower."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Sound is the same kind of wave in air and in water, so it travels at the same speed in both."
+      },
+      "feedback": {
+        "en": "If the speeds were the same, could two trips over the same distance take different times?"
+      }
+    }
+  ],
+  "correctReasonId": "r2",
   "hints": [
     {
       "en": "For the same distance, a longer time means a lower speed."

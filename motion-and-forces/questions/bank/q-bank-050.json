@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-050",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "kinematic-equations",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A scooter brakes the same way each time. From 10 m/s it stops in 12 m. How far does it go from 30 m/s?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$36\\ \\text{m}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This grows the distance by the same factor as the speed. It depends on the square of the speed."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$48\\ \\text{m}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is the answer for a speed of 20 m/s, twice the first speed. Here the speed is three times as much."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$72\\ \\text{m}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This multiplies by 3 and then by 2. The distance grows by the square of the speed ratio."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$108\\ \\text{m}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The speed is 3 times, so the distance is $3^2 = 9$ times: $9 \\times 12 = 108\\ \\text{m}$."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "With the same acceleration, the braking distance is $s = u^2 / (2|a|)$. It depends on $u^2$. The speed becomes 3 times, so the distance becomes $3^2 = 9$ times. So $s = 9 \\times 12 = 108\\ \\text{m}$."
+  },
+  "hints": [
+    {
+      "en": "With $v = 0$, how does the braking distance depend on the starting speed?"
+    }
+  ],
+  "tags": [
+    "kinematic-equations",
+    "stopping-distance",
+    "proportion"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:11.694Z"
+  }
+}

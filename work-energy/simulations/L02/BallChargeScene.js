@@ -65,7 +65,7 @@ export class BallChargeScene extends SimScene {
   static DRAGGABLE = false;
   static NOTE_STAGE = -1;
   static CONTROLS = [];
-  static ARIA_LABEL = 'A fielder on a cricket field throws a ball toward three big stumps in front. While the hand pushes the ball forward, the force arrow F and the hand\'s path s point the same way and the ball\'s energy bar fills; after release it holds. The ball hits the stumps: the ball pushes them (F) and they move the same way (s), so the ball does work on them; the ball\'s energy bar drops as the stumps fly. Then a flowerpot is raised onto a balcony and its energy bar rises with it; a dashed line shows where it would fall, onto a bicycle parked below.';
+  static ARIA_LABEL = 'A fielder on a cricket field throws a ball toward three big stumps in front; an energy bar sits beside the ball. The ball hits the stumps and they fly. Then a flowerpot is raised onto a balcony, with a bicycle parked below.';
 
   enter() { this.mt = 0; }
 

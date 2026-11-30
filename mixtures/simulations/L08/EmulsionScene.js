@@ -114,6 +114,14 @@ export class EmulsionScene extends SimScene {
     drawVignette(ctx, c, 0.35);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. Stage 1: the lens (340,228
+  // r 176). +12 -> below. The drops and the medium are both inside it (the drops are spread
+  // through the medium), so they share this one window.
+  narrParts() {
+    if (this.stage === 1) return { 'lens': [152, 40, 376, 376] };
+    return {};
+  }
+
   _jar(ctx, c) {
     const wob = this._jolt > 0 ? Math.sin(this._jolt * 34) * 12 : 0;
     const g = glassBox('jar', JAR.x + wob, JAR.y, JAR.w, JAR.h);

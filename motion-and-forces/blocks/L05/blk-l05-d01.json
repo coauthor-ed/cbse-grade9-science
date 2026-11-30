@@ -1,0 +1,25 @@
+{
+  "id": "blk-l05-d01",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "position-time-graph",
+  "board": "CBSE",
+  "markdown": {
+    "en": "# Suppose the height gave the velocity\n\n<!-- STEP id=\"parked\" -->\nLet us test your idea. Here a car is parked with its centre on the 40 m mark, and a stopwatch runs from 0 s to 3 s. The dot draws its position-time line.\n\nIf 40 m on the graph were the car's velocity, 40 m/s, the car would be 40 m further on after each second: 80 m at 1 s, 120 m at 2 s, 160 m at 3 s. The dashed line shows that idea. But the car stays on the 40 m mark, and the line stays at 40 m. In 3 s its position changes by $40 - 40 = 0$ m, so its velocity is $0 \\div 3 = 0$ m/s.\n\n**The height of a position-time line is the position. The velocity is the slope: how much the position changes in each second.**\n"
+  },
+  "simulation": {
+    "src": "simulations/L05/FlatLineTestScene.js",
+    "position": "right"
+  },
+  "mediaStep": 0,
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

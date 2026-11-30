@@ -23,6 +23,9 @@ const SETS = [
   { id: 'R', light: false, air: true, liquid: true, res: 'reduced', up: false },
 ];
 const LAMP = mx('gold', 'elev-peak', 40), AIR = mx('series-1', 'elev-peak', 40), AIR_D = mx('series-1', INK, 60), GOOD = T('good'), DOWN = mx('series-6', INK, 80);
+// focus ids: one per flask, and the two reason lenses on the last beat
+const SET_ID = { P: 'set-p', Q: 'set-q', R: 'set-r' };
+const LENS_ID = ['solid-lens', 'liquid-lens'];
 
 function lamp(x, y, on) {
   let s = `<path d="M${n(x)} 0V${n(y - 22)}" style="fill:none;stroke:${INK};stroke-width:2;opacity:.6"/>`;
@@ -80,7 +83,7 @@ export class CultureConditions extends SvgScene {
       const has = (t) => (this.pick === 'all' ? t.light && t.air && t.liquid : t[this.pick]);
       SETS.forEach((t, i) => {
         const x = xs[i], dim = step === 2 && !has(t);
-        let g = '';
+        let g = '', wt = '';
         // light from a lamp, or a dark hood over the flask
         if (t.light) g += `<path d="M${n(x - 12)} ${n(by - fh - 46)}L${n(x - fh * 0.5)} ${n(by)}L${n(x + fh * 0.5)} ${n(by)}L${n(x + 12)} ${n(by - fh - 46)}Z" style="fill:${LAMP};opacity:.28"/>` + lamp(x, by - fh - 40, true);
         const b = flaskBox(x, by + 6, fh, { level: 0.42 });
@@ -112,12 +115,13 @@ export class CultureConditions extends SvgScene {
         ['light', 'air', 'medium'].forEach((kd, j) => { g += badge(rowx, by + (P ? 72 : 50) + j * 32, kd, kd === 'medium' ? t.liquid : t[kd], bw); });
         if (step >= 1) {
           const ry = P ? by - fh * 0.55 : by - fh * 0.62, col = t.up ? GOOD : DOWN;
-          g += `<g class="ba-pop">${P ? arrowUp(x - (t.up ? 60 : 50), by + 18, t.up, col) : arrowUp(x + fh * 0.3 + 10, ry, t.up, col)}</g>`;
+          wt += `<g class="ba-pop">${P ? arrowUp(x - (t.up ? 60 : 50), by + 18, t.up, col) : arrowUp(x + fh * 0.3 + 10, ry, t.up, col)}</g>`;
           const tw = t.up ? (P ? 'increased' : 'increased 20 per cent') : 'reduced';
-          g += tag(x, by + 18, tw, { size: P ? 14 : 15, display: true, rim: col });
-          if (P && t.up) g += txt(x, by + 50, '20 per cent', { size: 14, weight: 800 });
+          wt += tag(x, by + 18, tw, { size: P ? 14 : 15, display: true, rim: col });
+          if (P && t.up) wt += txt(x, by + 50, '20 per cent', { size: 14, weight: 800 });
         }
-        s += `<g style="opacity:${dim ? 0.32 : 1}">${g}</g>`;
+        // flask set and its weight readout are siblings (no nested tags): 'set-x' lights both, 'weight' only the readouts
+        s += `<g style="opacity:${dim ? 0.32 : 1}"><g data-narr="${SET_ID[t.id]}">${g}</g>${wt ? `<g data-narr="${SET_ID[t.id]} weight">${wt}</g>` : ''}</g>`;
       });
       if (step === 0) s += txt(W / 2, P ? H - 6 : H - 6, 'every medium has nutrients', { size: fs, display: true });
       if (step >= 1 && !P) s += txt(W / 2, H - 8, 'fresh weight of the cells (sizes show up or down only)', { size: 16 });
@@ -141,9 +145,10 @@ export class CultureConditions extends SvgScene {
           for (let k = 0; k < 8; k++) { const a = k * 0.785, x0 = cx + Math.cos(a) * cr * 2.2, y0 = cy + Math.sin(a) * cr * 2.2, x1 = cx + Math.cos(a) * cr * 1.3, y1 = cy + Math.sin(a) * cr * 1.3; body += `<path d="M${n(x0)} ${n(y0)}L${n(x1)} ${n(y1)}M${n(x1 + Math.cos(a + 0.5) * 7)} ${n(y1 + Math.sin(a + 0.5) * 7)}L${n(x1)} ${n(y1)}L${n(x1 + Math.cos(a - 0.5) * 7)} ${n(y1 + Math.sin(a - 0.5) * 7)}" style="fill:none;stroke:${k % 2 ? AIR_D : mx('gold', INK, 64)};stroke-width:3;stroke-linecap:round"/>`; }
           for (const k of [0, 1]) body += `<path d="M${n(cx - r)} ${n(cy + r * (0.62 + k * 0.16))}q${n(r * 0.5)} ${n(-r * 0.14)} ${n(r)} 0t${n(r)} 0" style="fill:none;stroke:${mx(MEDIUM, INK, 50)};stroke-width:2;opacity:.45"/>`;
         }
-        s += `<circle cx="${n(cx + 3)}" cy="${n(cy + 6)}" r="${n(r + 6)}" style="fill:${INK};opacity:.2;filter:url(#cw-blur3)"/><circle cx="${n(cx)}" cy="${n(cy)}" r="${n(r + 6)}" style="fill:${mx('strata-5', 'strata-6', 50)}"/><clipPath id="${id}"><circle cx="${n(cx)}" cy="${n(cy)}" r="${n(r)}"/></clipPath><g clip-path="url(#${id})">${body}</g>`;
-        s += tag(cx, cy - r - (P ? 12 : 20), i === 0 ? 'P: on a solid medium' : 'Q: in a stirred liquid', { size: fs + 1, display: true });
-        s += txt(cx, cy + r + (P ? 24 : 30), i === 0 ? 'food reaches one side' : 'food and air on every side', { size: fs, display: true });
+        let cd = `<circle cx="${n(cx + 3)}" cy="${n(cy + 6)}" r="${n(r + 6)}" style="fill:${INK};opacity:.2;filter:url(#cw-blur3)"/><circle cx="${n(cx)}" cy="${n(cy)}" r="${n(r + 6)}" style="fill:${mx('strata-5', 'strata-6', 50)}"/><clipPath id="${id}"><circle cx="${n(cx)}" cy="${n(cy)}" r="${n(r)}"/></clipPath><g clip-path="url(#${id})">${body}</g>`;
+        cd += tag(cx, cy - r - (P ? 12 : 20), i === 0 ? 'P: on a solid medium' : 'Q: in a stirred liquid', { size: fs + 1, display: true });
+        cd += txt(cx, cy + r + (P ? 24 : 30), i === 0 ? 'food reaches one side' : 'food and air on every side', { size: fs, display: true });
+        s += `<g data-narr="${LENS_ID[i]}">${cd}</g>`;
       });
       s += tag(P ? W / 2 : W / 2, P ? 18 : 22, 'possible reasons (suggestions)', { size: fs, rim: T('warning') });
       if (!P) s += txt(W / 2, H - 14, 'air: oxygen for respiration. Light may help in other ways.', { size: fs });

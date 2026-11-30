@@ -1,0 +1,446 @@
+{
+  "id": "q-l06-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch10",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Two cliffs and one clap"
+  },
+  "stem": {
+    "en": "You stand between two tall cliffs and clap once. You hear two echoes, one from each cliff.\n\n- Time from the clap to the first echo: {{p.t1}} s\n- Time from the first echo to the second echo: {{p.dt}} s\n- Speed of sound: {{p.v}} m/s"
+  },
+  "hero": {
+    "en": "clap"
+  },
+  "params": {
+    "t1": 1.5,
+    "dt": 1.0,
+    "v": 340
+  },
+  "simulation": {
+    "src": "simulations/L06/TwoCliffsProblemScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The first echo comes from the nearer cliff, {{p.t1}} s after the clap."
+      },
+      "ask": {
+        "en": "How do you find the distance to the nearer cliff, in m?"
+      },
+      "options": [
+        {
+          "id": "half",
+          "method": "half",
+          "kind": "right",
+          "label": {
+            "en": "$d = v t \\div 2$"
+          },
+          "work": [
+            {
+              "en": "In {{p.t1}} s the sound goes to the cliff and back: ${{p.v}} \\times {{p.t1}} = {{truth.path1}}$ m"
+            },
+            {
+              "en": "That trip is twice the distance to the cliff: $2 d_1 = {{truth.path1}}$ m"
+            },
+            {
+              "en": "$d_1 = \\tfrac{1}{2} \\times {{truth.path1}} = {{truth.d1}}$ m"
+            }
+          ],
+          "result": {
+            "en": "The sound went out and back in {{p.t1}} s, so the cliff is half of {{truth.path1}} m away: {{truth.d1}} m."
+          }
+        },
+        {
+          "id": "noHalf",
+          "method": "noHalf",
+          "kind": "trap",
+          "misconception": "echo-time-is-one-way",
+          "label": {
+            "en": "$d = v \\times t$"
+          },
+          "work": [
+            {
+              "en": "$d = v \\times t$"
+            },
+            {
+              "en": "$d = {{p.v}} \\times {{p.t1}}$"
+            },
+            {
+              "en": "$d_1 = {{claim.d1}}$ m"
+            }
+          ],
+          "result": {
+            "en": "It says the nearer cliff is {{claim.d1}} m away."
+          },
+          "contradiction": {
+            "en": "In {{p.t1}} s the sound went to the cliff and came back. So {{claim.d1}} m is the whole trip, out and back. The cliff is half of it away: {{truth.d1}} m."
+          }
+        },
+        {
+          "id": "fl",
+          "method": "fl",
+          "kind": "dead",
+          "label": {
+            "en": "Use $v = \\nu\\lambda$ to find the wavelength first"
+          },
+          "work": [
+            {
+              "en": "Look for a frequency $\\nu$ or a wavelength $\\lambda$ in the question: neither is given"
+            }
+          ],
+          "contradiction": {
+            "en": "No frequency or wavelength is given, and a wavelength is not the distance to the cliff."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "The second echo comes from the farther cliff, {{p.dt}} s after the first echo."
+      },
+      "ask": {
+        "en": "How do you find the distance to the farther cliff, in m?"
+      },
+      "options": [
+        {
+          "id": "fromFirst",
+          "method": "fromFirst",
+          "kind": "trap",
+          "misconception": "later-echo-timed-from-first",
+          "label": {
+            "en": "Use the {{p.dt}} s after the first echo in $d = v t \\div 2$"
+          },
+          "work": [
+            {
+              "en": "Time for the second echo: {{p.dt}} s"
+            },
+            {
+              "en": "$d_2 = \\tfrac{1}{2} \\times {{p.v}} \\times {{p.dt}}$"
+            },
+            {
+              "en": "$d_2 = {{claim.d2}}$ m"
+            }
+          ],
+          "result": {
+            "en": "It says the farther cliff is {{claim.d2}} m away."
+          },
+          "contradiction": {
+            "en": "The {{p.dt}} s is counted from the first echo, not from the clap. Both echoes started at the clap. The second echo came ${{p.t1}} + {{p.dt}} = {{truth.t2}}$ s after the clap, so $d_2 = \\tfrac{1}{2} \\times {{p.v}} \\times {{truth.t2}} = {{truth.d2}}$ m."
+          }
+        },
+        {
+          "id": "fromClap",
+          "method": "fromClap",
+          "kind": "right",
+          "label": {
+            "en": "Time from the clap, then $d = v t \\div 2$"
+          },
+          "work": [
+            {
+              "en": "Time from the clap: $t_2 = {{p.t1}} + {{p.dt}} = {{truth.t2}}$ s"
+            },
+            {
+              "en": "Out and back: ${{p.v}} \\times {{truth.t2}} = {{truth.path2}}$ m"
+            },
+            {
+              "en": "$d_2 = \\tfrac{1}{2} \\times {{truth.path2}} = {{truth.d2}}$ m"
+            },
+            {
+              "when": "same",
+              "en": "Here the two echoes arrive together, so both cliffs are equally far away"
+            }
+          ],
+          "result": {
+            "en": "The second echo also left at the clap, so its time counts from the clap: {{truth.t2}} s out and back, and the farther cliff is {{truth.d2}} m away."
+          }
+        },
+        {
+          "id": "noHalf2",
+          "method": "noHalf2",
+          "kind": "trap",
+          "misconception": "echo-time-is-one-way",
+          "label": {
+            "en": "Time from the clap, then $d = v \\times t$"
+          },
+          "work": [
+            {
+              "en": "$t_2 = {{p.t1}} + {{p.dt}} = {{truth.t2}}$ s"
+            },
+            {
+              "en": "$d_2 = {{p.v}} \\times {{truth.t2}}$"
+            },
+            {
+              "en": "$d_2 = {{claim.d2}}$ m"
+            }
+          ],
+          "result": {
+            "en": "It says the farther cliff is {{claim.d2}} m away."
+          },
+          "contradiction": {
+            "en": "In {{truth.t2}} s the sound went to the farther cliff and came back. So {{claim.d2}} m is the whole trip; the cliff is half of it away: {{truth.d2}} m."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "You stand between the cliffs, on the line joining them."
+      },
+      "ask": {
+        "en": "How do you find the distance between the two cliffs, in m?"
+      },
+      "options": [
+        {
+          "id": "totalTime",
+          "method": "totalTime",
+          "kind": "trap",
+          "misconception": "echo-time-is-one-way",
+          "label": {
+            "en": "Speed $\\times$ the sum of the two echo times"
+          },
+          "work": [
+            {
+              "en": "${{p.t1}} + {{truth.t2}} = {{claim.tSum}}$ s"
+            },
+            {
+              "en": "$d = {{p.v}} \\times {{claim.tSum}}$"
+            },
+            {
+              "en": "$d = {{claim.gapM}}$ m"
+            }
+          ],
+          "result": {
+            "en": "It says the cliffs are {{claim.gapM}} m apart."
+          },
+          "contradiction": {
+            "en": "Each echo time is a trip out and back, so {{claim.gapM}} m counts every metre twice. Half of it is $d_1 + d_2 = {{truth.gapM}}$ m."
+          }
+        },
+        {
+          "id": "difference",
+          "method": "difference",
+          "kind": "trap",
+          "misconception": "between-cliffs-is-difference",
+          "label": {
+            "en": "Farther distance minus nearer distance"
+          },
+          "work": [
+            {
+              "en": "$d_2 - d_1$"
+            },
+            {
+              "en": "$= {{truth.d2}} - {{truth.d1}}$"
+            },
+            {
+              "en": "$= {{claim.gapM}}$ m"
+            }
+          ],
+          "result": {
+            "en": "It says the cliffs are {{claim.gapM}} m apart."
+          },
+          "contradiction": {
+            "en": "Subtracting gives how much farther one cliff is, as if both were on the same side of you. Here one cliff is in front of you and one is behind, so the distances add: {{truth.gapM}} m."
+          }
+        },
+        {
+          "id": "sum",
+          "method": "sum",
+          "kind": "right",
+          "label": {
+            "en": "Nearer distance plus farther distance"
+          },
+          "work": [
+            {
+              "en": "You stand between the cliffs, so the two distances add"
+            },
+            {
+              "en": "$d_1 + d_2 = {{truth.d1}} + {{truth.d2}}$"
+            },
+            {
+              "en": "$= {{truth.gapM}}$ m"
+            }
+          ],
+          "result": {
+            "en": "One cliff is on each side of you, so the gap is the near distance plus the far distance: {{truth.gapM}} m."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "t1": 0.8,
+      "dt": 0.6
+    },
+    "stem": {
+      "en": "Another pair of cliffs, with new echo times.\n\n- Time from the clap to the first echo: {{p.t1}} s\n- Time from the first echo to the second echo: {{p.dt}} s\n- Speed of sound: {{p.v}} m/s"
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "d1",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 1,
+        "label": {
+          "en": "(a) distance to the nearer cliff, in m"
+        },
+        "hints": [
+          {
+            "en": "The first echo time is a trip to the nearer cliff and back."
+          },
+          {
+            "en": "Find $v \\times t$ for the first echo, then take half of it."
+          }
+        ],
+        "work": [
+          {
+            "en": "Out and back: ${{p.v}} \\times {{p.t1}} = {{truth.path1}}$ m"
+          },
+          {
+            "en": "That is twice the distance: $2 d_1 = {{truth.path1}}$ m"
+          },
+          {
+            "en": "$d_1 = \\tfrac{1}{2} \\times {{truth.path1}} = {{truth.d1}}$ m"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "d2",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 1,
+        "label": {
+          "en": "(b) distance to the farther cliff, in m"
+        },
+        "hints": [
+          {
+            "en": "Count the second echo's time from the clap, not from the first echo."
+          },
+          {
+            "en": "Add the two times to get $t_2$, then take half of $v \\times t_2$."
+          }
+        ],
+        "work": [
+          {
+            "en": "$t_2 = {{p.t1}} + {{p.dt}} = {{truth.t2}}$ s after the clap"
+          },
+          {
+            "en": "Out and back: ${{p.v}} \\times {{truth.t2}} = {{truth.path2}}$ m"
+          },
+          {
+            "en": "$d_2 = \\tfrac{1}{2} \\times {{truth.path2}} = {{truth.d2}}$ m"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "gapM",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 1,
+        "label": {
+          "en": "(c) distance between the two cliffs, in m"
+        },
+        "hints": [
+          {
+            "en": "Where do you stand: between the cliffs, or on one side of both?"
+          },
+          {
+            "en": "One cliff is on each side of you. Put the two distances together."
+          }
+        ],
+        "work": [
+          {
+            "en": "You stand between the cliffs, so the two distances add"
+          },
+          {
+            "en": "$d_1 + d_2 = {{truth.d1}} + {{truth.d2}}$"
+          },
+          {
+            "en": "$= {{truth.gapM}}$ m"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "t1",
+        "param": "t1",
+        "values": [
+          0.5,
+          1.5,
+          3.0
+        ],
+        "unit": "s",
+        "label": {
+          "en": "Time of the first echo"
+        }
+      },
+      {
+        "id": "dt",
+        "param": "dt",
+        "values": [
+          0,
+          1.0,
+          2.0
+        ],
+        "unit": "s",
+        "label": {
+          "en": "Time between the two echoes"
+        }
+      }
+    ],
+    "rows": [
+      "d1",
+      "d2",
+      "gapM"
+    ]
+  },
+  "method": {
+    "en": "Each echo time is a trip out and back, so the distance to a cliff is half of $v t$. Count the second echo's time from the clap. You stand between the cliffs, so the cliff-to-cliff distance is the two distances added."
+  },
+  "explanation": {
+    "en": "(a) Half of $v t_1$ gives the nearer cliff. (b) Add the two times to get the second echo's time from the clap, then take half of $v t_2$. (c) The cliffs are on opposite sides of you, so add $d_1$ and $d_2$."
+  },
+  "tags": [
+    "echo",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

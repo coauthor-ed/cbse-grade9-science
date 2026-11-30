@@ -1,0 +1,30 @@
+{
+  "id": "q-bank-015",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "chapterId": "iesc1-ch9",
+  "topicId": "balance-laws-dalton",
+  "bloomLevel": "analyze",
+  "stem": { "en": "Three samples of a black powder are split into copper and oxygen (illustrative data).\n\n- Sample P: 20 g of copper and 5 g of oxygen\n- Sample Q: 36 g of copper and 9 g of oxygen\n- Sample R: 30 g of copper and 10 g of oxygen\n\nTwo samples are the same compound. Which sample cannot be that compound?" },
+  "options": [
+    { "id": "a", "text": { "en": "Sample P, because its masses are the smallest of the three" }, "feedback": { "en": "The law is about the ratio of the masses, not their size. A small sample of a compound has the same ratio as a large one." } },
+    { "id": "b", "text": { "en": "Sample Q, because 36 g and 9 g match neither of the others" }, "feedback": { "en": "Divide 36 by 9. Q has the same ratio of copper to oxygen as P." } },
+    { "id": "c", "text": { "en": "Sample R, because its copper to oxygen ratio is not the same" } },
+    { "id": "d", "text": { "en": "None of them, because a compound can have any ratio of elements" }, "feedback": { "en": "Only a mixture can have any ratio. A compound always has its elements in a fixed ratio by mass." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "Find copper : oxygen for each sample. P: 20 : 5 = 4 : 1. Q: 36 : 9 = 4 : 1. R: 30 : 10 = 3 : 1. A compound always has its elements in a fixed ratio by mass, whatever the size of the sample. P and Q share the ratio 4 : 1, so they can be the same compound. R has a different ratio, so it cannot be that compound. It may be a mixture." },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      { "blockRef": "explanations/bank/exp-q-bank-015.json" }
+    ]
+  },
+  "hints": [
+    { "en": "Divide the mass of copper by the mass of oxygen for each sample." },
+    { "en": "In a compound, is it the masses or the ratio that stays fixed?" }
+  ],
+  "tags": ["constant-proportions", "ratio", "data"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

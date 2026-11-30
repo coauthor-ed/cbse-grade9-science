@@ -9,7 +9,8 @@
     },
     {
       "id": "b",
-      "text": "All bounce back, because each atom is a solid ball that the particles cannot get past."
+      "text": "All bounce back, because each atom is a solid ball that the particles cannot get past.",
+      "misconception": "atoms-are-tiny-solids"
     },
     {
       "id": "c",
@@ -21,6 +22,35 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "In Thomson's atom the positive charge is spread through the whole atom, so it gives a passing alpha particle only a weak push."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "There are wide gaps between one gold atom and the next, and the alpha particles travel through these gaps."
+      },
+      "feedback": {
+        "en": "In a solid foil the atoms are packed close together, and the particles go through the atoms themselves, not round them. The reason has to come from what is inside Thomson's atom."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "An alpha particle is so small that it cannot meet anything inside an atom."
+      },
+      "feedback": {
+        "en": "An alpha particle is charged, so it feels a push from charge inside an atom even when it touches nothing. Whether the push is weak or strong is what matters, not whether the particle touches something."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

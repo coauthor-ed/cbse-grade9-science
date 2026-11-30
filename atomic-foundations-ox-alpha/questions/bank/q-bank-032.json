@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-032",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch8",
+  "difficulty": "easy",
+  "topicId": "protons-neutrons",
+  "bloomLevel": "remember",
+  "stem": { "en": "To name the element an atom belongs to, which count do you need?" },
+  "options": [
+    { "id": "a", "text": { "en": "Neutrons in the nucleus" }, "feedback": { "en": "Atoms of one element can differ in neutrons. The neutron count does not name the element." } },
+    { "id": "b", "text": { "en": "Protons and neutrons together" }, "feedback": { "en": "That is the mass number. Different elements can share one mass number." } },
+    { "id": "c", "text": { "en": "All particles in the atom" }, "feedback": { "en": "This count mixes three kinds of particle. Only one kind decides the element." } },
+    { "id": "d", "text": { "en": "Protons in the nucleus" } }
+  ],
+  "correctOptionId": "d",
+  "explanation": { "en": "The number of protons is the atomic number, Z. It decides which element an atom is. Every atom with 6 protons is carbon. An atom with any other number of protons is not carbon." },
+  "hints": [
+    { "en": "Which count has its own name, written Z?" }
+  ],
+  "tags": ["atomic-number", "element"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

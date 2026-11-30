@@ -57,7 +57,7 @@ export class CellPartsScene extends SvgScene {
   paint(st) {
     const g = this._g(st), { W, P, w, h, x, y } = g, step = this.stepIndex, all = step === 1;
     let s = depthField(W, g.H, { tone: 'green', seed: 91 });
-    s += plantCell(x, y, w, h, { seed: 4 });
+    s += `<g data-narr="cell">${plantCell(x, y, w, h, { seed: 4 })}</g>`;
     PARTS.forEach((p, i) => {
       const [dx, dy] = g.disc[i], px = x + p.p[0] * w * 0.5, py = y + p.p[1] * h * 0.5, on = all || this._done.has(i);
       s += leader(dx, dy, px, py, mx('strata-6', 'strata-3', 80), 2.2);

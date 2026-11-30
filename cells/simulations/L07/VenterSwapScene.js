@@ -75,7 +75,7 @@ export class VenterSwapScene extends SvgScene {
     } else if (step === 2) {
       s += title('The cell grows and divides');
       const k = P ? 0.96 : 1.08, rows = P ? [[W / 2 - 24, 104]] : [[W * 0.2, H * 0.5]], kids = P ? [[W / 2 - 24, 234], [W / 2 - 24, 332]] : [[W * 0.66, H * 0.3], [W * 0.66, H * 0.7]];
-      for (const [x, y] of rows) s += myco(x, y, k, { seed: 15 }) + dnaLoop(x, y, k * 0.8, NEW);
+      for (const [x, y] of rows) s += `<g data-narr="cell">${myco(x, y, k, { seed: 15 })}${dnaLoop(x, y, k * 0.8, NEW)}</g>`;
       for (const [x, y] of kids) s += `<g class="sv-pop">${myco(x, y, k * 0.86, { seed: 16 })}${dnaLoop(x, y, k * 0.8, NEW)}</g>`;
       s += P ? leader(W / 2 - 24, 146, W / 2 - 24, 186, T('elev-peak')) : leader(W * 0.2 + 118, H * 0.46, W * 0.66 - 110, H * 0.32, T('elev-peak')) + leader(W * 0.2 + 118, H * 0.54, W * 0.66 - 110, H * 0.68, T('elev-peak'));
     } else {

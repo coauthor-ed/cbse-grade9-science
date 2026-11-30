@@ -1,0 +1,68 @@
+{
+  "id": "q-end-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A white car and a black car stand side by side in the sun in a Jaipur car park. After two hours, the black car is hotter inside. Which statement explains this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The black paint reflects less light and absorbs more, so it heats up more quickly."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. A low albedo means a surface reflects less and absorbs more."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The black paint has the higher albedo, so it takes in more heat."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A high albedo means more is reflected. The black paint has a low albedo."
+      },
+      "misconception": "high-albedo-absorbs-more"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "More sunlight falls on the black car than on the white car."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The same sunlight falls on both cars. The black car absorbs more of it."
+      },
+      "misconception": "dark-gets-more-sunlight"
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The white car reflects light, so it makes the air outside cooler than the black car does."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Reflection keeps the white car's surface cooler. It does not cool the air around it."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Both cars receive the same sunlight. Dark surfaces have a low albedo, so they reflect less and absorb more."
+  },
+  "tags": [
+    "end",
+    "albedo",
+    "reflection"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

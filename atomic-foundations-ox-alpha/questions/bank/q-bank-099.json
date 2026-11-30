@@ -1,0 +1,29 @@
+{
+  "id": "q-bank-099",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch8",
+  "topicId": "isotopes-atomic-mass",
+  "bloomLevel": "apply",
+  "stem": { "en": "Each chip is a pair of atoms. Sort each pair: isotopes, isobars or neither." },
+  "categories": [
+    { "id": "isotopes", "label": { "en": "Isotopes" } },
+    { "id": "isobars", "label": { "en": "Isobars" } },
+    { "id": "neither", "label": { "en": "Neither" } }
+  ],
+  "chips": [
+    { "id": "chip-neon", "text": { "en": "Neon-20 and neon-22" }, "correctCategoryId": "isotopes" },
+    { "id": "chip-12p", "text": { "en": "12 protons, 12 neutrons and 12 protons, 13 neutrons" }, "correctCategoryId": "isotopes" },
+    { "id": "chip-36", "text": { "en": "Sulfur-36 (atomic number 16) and argon-36 (atomic number 18)" }, "correctCategoryId": "isobars" },
+    { "id": "chip-58", "text": { "en": "26 protons, 32 neutrons and 28 protons, 30 neutrons" }, "correctCategoryId": "isobars" },
+    { "id": "chip-na-mg", "text": { "en": "Sodium-23 and magnesium-24" }, "correctCategoryId": "neither" },
+    { "id": "chip-6p-7p", "text": { "en": "6 protons, 7 neutrons and 7 protons, 7 neutrons" }, "correctCategoryId": "neither" }
+  ],
+  "explanation": { "en": "Isotopes have the same number of protons and different mass numbers, like neon-20 and neon-22. Isobars have different numbers of protons and the same mass number. 26 + 32 and 28 + 30 both make 58, so that pair are isobars. Sodium-23 and magnesium-24 differ in both. So do 6 + 7 = 13 and 7 + 7 = 14." },
+  "hints": [
+    { "en": "For each pair, compare the protons first. Then add protons and neutrons to get each mass number." }
+  ],
+  "tags": ["isotopes", "isobars", "mass-number"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

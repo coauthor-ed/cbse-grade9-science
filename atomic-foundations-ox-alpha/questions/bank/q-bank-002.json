@@ -1,0 +1,30 @@
+{
+  "id": "q-bank-002",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "two-grains-elements",
+  "bloomLevel": "remember",
+  "stem": { "en": "An element is one kind of atom. A compound is made of two or more elements joined together. Sort each substance." },
+  "categories": [
+    { "id": "element", "label": { "en": "Element" } },
+    { "id": "compound", "label": { "en": "Compound" } }
+  ],
+  "chips": [
+    { "id": "chip-sodium", "text": { "en": "Sodium" }, "correctCategoryId": "element" },
+    { "id": "chip-chlorine", "text": { "en": "Chlorine" }, "correctCategoryId": "element" },
+    { "id": "chip-carbon", "text": { "en": "Carbon" }, "correctCategoryId": "element" },
+    { "id": "chip-hydrogen", "text": { "en": "Hydrogen" }, "correctCategoryId": "element" },
+    { "id": "chip-oxygen", "text": { "en": "Oxygen" }, "correctCategoryId": "element" },
+    { "id": "chip-water", "text": { "en": "Water" }, "correctCategoryId": "compound" },
+    { "id": "chip-salt", "text": { "en": "Common salt" }, "correctCategoryId": "compound" },
+    { "id": "chip-sugar", "text": { "en": "Sugar" }, "correctCategoryId": "compound" }
+  ],
+  "explanation": { "en": "Sodium, chlorine, carbon, hydrogen and oxygen are each one kind of atom, so they are elements. Water is made of hydrogen and oxygen. Common salt is made of sodium and chlorine. Sugar is made of carbon, hydrogen and oxygen. So these three are compounds." },
+  "hints": [
+    { "en": "Can the substance be split into simpler kinds of atoms? Then it is a compound." }
+  ],
+  "tags": ["elements", "compounds"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

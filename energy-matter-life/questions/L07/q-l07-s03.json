@@ -1,0 +1,72 @@
+{
+  "id": "q-l07-s03",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each kind of ocean water: does it tend to stay near the surface, or sink to deeper levels?"
+  },
+  "categories": [
+    {
+      "id": "surface",
+      "label": {
+        "en": "Stays near the surface"
+      }
+    },
+    {
+      "id": "deep",
+      "label": {
+        "en": "Sinks to the deeper levels"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-warm-equatorial",
+      "text": {
+        "en": "Warm water from the equator"
+      },
+      "correctCategoryId": "surface"
+    },
+    {
+      "id": "chip-low-salinity",
+      "text": {
+        "en": "Water with lower salinity"
+      },
+      "correctCategoryId": "surface"
+    },
+    {
+      "id": "chip-cold-dense",
+      "text": {
+        "en": "Cold, dense water"
+      },
+      "correctCategoryId": "deep"
+    },
+    {
+      "id": "chip-high-salinity",
+      "text": {
+        "en": "Water with higher salinity"
+      },
+      "correctCategoryId": "deep"
+    }
+  ],
+  "explanation": {
+    "en": "Less dense water stays near the surface: warm water and water with lower salinity. Denser water sinks: cold water and water with higher salinity."
+  },
+  "hints": [
+    {
+      "en": "Ask which water is denser. Denser water sinks."
+    }
+  ],
+  "tags": [
+    "salinity",
+    "density",
+    "ocean-layers"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:07.482Z",
+    "reviewedBy": "review-bar"
+  }
+}

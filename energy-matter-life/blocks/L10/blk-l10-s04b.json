@@ -1,0 +1,138 @@
+{
+  "id": "blk-l10-s04b",
+  "type": "content-block@1",
+  "_comment": "wave 5 (ai-draft). No-sim spine what-if (block whatIf with params + derive, thinking-layer.md line 138). Base photo=1, use=1; o2 = photo - use, co2 = use - photo, food = photo. From the chapter: photosynthesis restores O2, uses CO2, forms glucose; respiration and combustion use O2 and release CO2.",
+  "markdownRef": "blocks/L10/blk-l10-s04b.md",
+  "whatIf": {
+    "ask": {
+      "en": "What if one of them stopped? Pick the change."
+    },
+    "pick": "learner",
+    "params": {
+      "photo": 1,
+      "use": 1
+    },
+    "derive": {
+      "o2": "photo - use",
+      "co2": "use - photo",
+      "food": "photo"
+    },
+    "levers": [
+      {
+        "id": "nophoto",
+        "label": {
+          "en": "Photosynthesis stopped everywhere"
+        },
+        "set": {
+          "photo": 0
+        },
+        "why": {
+          "en": "Respiration and burning keep using oxygen and releasing CO2, and nothing restores the oxygen or makes new food. So oxygen falls, CO2 rises, and no new food is made."
+        }
+      },
+      {
+        "id": "nouse",
+        "label": {
+          "en": "All respiration and burning stopped"
+        },
+        "set": {
+          "use": 0
+        },
+        "why": {
+          "en": "Photosynthesis goes on making oxygen and using CO2, and nothing uses the oxygen. So oxygen rises, CO2 falls, and plants still make food."
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "id": "o2",
+        "label": {
+          "en": "Oxygen in the air"
+        },
+        "kind": "category",
+        "options": [
+          {
+            "id": "falls",
+            "label": {
+              "en": "Falls"
+            },
+            "value": -1
+          },
+          {
+            "id": "steady",
+            "label": {
+              "en": "Stays steady"
+            },
+            "value": 0
+          },
+          {
+            "id": "rises",
+            "label": {
+              "en": "Rises"
+            },
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "co2",
+        "label": {
+          "en": "Carbon dioxide in the air"
+        },
+        "kind": "category",
+        "options": [
+          {
+            "id": "rises",
+            "label": {
+              "en": "Rises"
+            },
+            "value": 1
+          },
+          {
+            "id": "steady",
+            "label": {
+              "en": "Stays steady"
+            },
+            "value": 0
+          },
+          {
+            "id": "falls",
+            "label": {
+              "en": "Falls"
+            },
+            "value": -1
+          }
+        ]
+      },
+      {
+        "id": "food",
+        "label": {
+          "en": "New food made by plants"
+        },
+        "kind": "category",
+        "options": [
+          {
+            "id": "yes",
+            "label": {
+              "en": "Yes"
+            },
+            "value": 1
+          },
+          {
+            "id": "no",
+            "label": {
+              "en": "No"
+            },
+            "value": 0
+          }
+        ]
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

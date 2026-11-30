@@ -1,0 +1,91 @@
+{
+  "id": "q-bank-061",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "force-and-net-force",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Sort each situation by whether the forces on the object are balanced or unbalanced."
+  },
+  "categories": [
+    {
+      "id": "bal",
+      "label": {
+        "en": "Balanced forces"
+      }
+    },
+    {
+      "id": "unb",
+      "label": {
+        "en": "Unbalanced forces"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Two teams pull a rope with equal force and it does not move"
+      },
+      "correctCategoryId": "bal"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "A stronger team pulls a rope and it moves towards them"
+      },
+      "correctCategoryId": "unb"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "A ball floats still on water"
+      },
+      "correctCategoryId": "bal"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "Two people push a stalled car and it starts to move"
+      },
+      "correctCategoryId": "unb"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "A girl holds a barbell steady above her head"
+      },
+      "correctCategoryId": "bal"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "A box is pushed with 40 N, and friction on it is 25 N"
+      },
+      "correctCategoryId": "unb"
+    }
+  ],
+  "explanation": {
+    "en": "Balanced forces are equal in size and opposite in direction, so the net force is zero. If one force is larger, or the forces act in the same direction, they are unbalanced and a net force acts."
+  },
+  "hints": [
+    {
+      "en": "Does the object move, or stay still? Are the forces equal and opposite?"
+    }
+  ],
+  "tags": [
+    "balanced-forces",
+    "unbalanced-forces"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:13.106Z"
+  }
+}

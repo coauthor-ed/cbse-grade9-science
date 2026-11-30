@@ -13,6 +13,48 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": "ladder",
+      "ask": {
+        "en": "K to L takes 10 units. A pulse brings 11 units. What happens to the electron in K?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "It jumps to L and keeps the 1 unit that is left over."
+          },
+          "reply": {
+            "en": "The electron can take in only an amount equal to the difference between two shells. It cannot take 10 units and keep 1 unit extra, because the pulse brings all its 11 units at once, and 11 matches no step."
+          },
+          "tag": "energy-any-amount"
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "It jumps a little past L, to a place between L and M."
+          },
+          "reply": {
+            "en": "An electron can never be between two shells, so there is no place for it in a gap. The pulse of 11 units matches no step."
+          },
+          "tag": "energy-any-amount"
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "It stays in K."
+          },
+          "reply": {
+            "en": "Yes. A jump needs a pulse equal to the difference between two shells. 11 units is more than 10 but it is not the difference to any shell, so nothing moves. The next part lets you try it."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ]
 }

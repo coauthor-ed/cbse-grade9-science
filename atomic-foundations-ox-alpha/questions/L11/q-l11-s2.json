@@ -10,7 +10,7 @@
     {
       "id": "a",
       "text": {
-        "en": "The two atoms hold electrons equally, so moving an electron would take far more energy than the attraction gives back. Sharing gives each atom 2 electrons."
+        "en": "The two atoms hold their electrons equally, so moving an electron would take far more energy than the attraction gives back."
       },
       "isCorrect": true
     },
@@ -19,14 +19,24 @@
       "text": {
         "en": "Hydrogen atoms are too small for an electron to travel between them."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Distance is not the problem: the shared pair sits across this same gap, between the two nuclei. One atom does not take the other's electron because both atoms hold their electrons equally."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Hydrogen atoms want to be fair to each other, so they choose to share."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "atoms-want-things",
+      "probe": {
+        "en": "In the picture you pulled one atom away. What pulled it back: a decision made by the atom, or the shared pair attracting both nuclei?"
+      },
+      "feedback": {
+        "en": "An atom makes no choice and has no idea of being fair. The two atoms share a pair because together they have lower energy than they have apart."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -45,6 +55,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Moving an electron works only when one atom holds it loosely and the other attracts it strongly, as with sodium and chlorine."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A hydrogen atom has no electron to spare."
+      },
+      "feedback": {
+        "en": "Each hydrogen atom has one electron. In H₂ that electron is not given away but shared, so having one electron does not stop a move. What stops it is that both atoms hold their electrons equally."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Atoms can share electrons but can never move one to another atom."
+      },
+      "feedback": {
+        "en": "In salt an electron did move from sodium to chlorine. Whether an electron moves or is shared depends on how strongly each atom holds it."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

@@ -12,13 +12,90 @@
   },
   "simulation": {
     "src": "simulations/L03/PoolLapScene.js",
-    "position": "right"
+    "position": "right",
+    "whatIf": {
+      "id": "g-l03-pool",
+      "ask": {
+        "en": "Here Sarang swims two lengths of the 25 m pool in 50 s: average speed 1 m/s, average velocity 0 m/s. Pick one change. Before you see it, say his average speed and his average velocity, in m/s."
+      },
+      "pick": "learner",
+      "params": {
+        "L": 25,
+        "lengths": 2,
+        "time": 50
+      },
+      "levers": [
+        {
+          "id": "threeLengths",
+          "label": {
+            "en": "Three lengths of the 25 m pool, in 75 s"
+          },
+          "world": "threeLengths",
+          "why": {
+            "en": "Three lengths are $3 \\times 25 = 75$ m in 75 s, so average speed $= 75 \\div 75 = 1$ m/s. He turns back at each wall but ends at the far wall, 25 m from the start, so his displacement is 25 m and average velocity $= 25 \\div 75 \\approx 0.33$ m/s. The two averages differ because the distance, 75 m, is bigger than the displacement, 25 m."
+          },
+          "misconceptions": [
+            {
+              "output": "velocity",
+              "misconception": "speed-velocity-same"
+            }
+          ]
+        },
+        {
+          "id": "faster",
+          "label": {
+            "en": "The same two lengths, in 25 s"
+          },
+          "world": "faster",
+          "why": {
+            "en": "The same 50 m in 25 s gives average speed $= 50 \\div 25 = 2$ m/s, twice as much. He still ends where he started, so his displacement is 0 m and average velocity $= 0 \\div 25 = 0$ m/s. Swimming faster does not change where he ends."
+          },
+          "misconceptions": [
+            {
+              "output": "velocity",
+              "misconception": "speed-velocity-same"
+            }
+          ]
+        },
+        {
+          "id": "bigPool",
+          "label": {
+            "en": "Two lengths of a 50 m pool, in 100 s"
+          },
+          "world": "bigPool",
+          "why": {
+            "en": "Two lengths of a 50 m pool are $50 + 50 = 100$ m in 100 s, so average speed $= 100 \\div 100 = 1$ m/s. He ends at the start wall, so his displacement is 0 m and average velocity $= 0 \\div 100 = 0$ m/s."
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "id": "speed",
+          "label": {
+            "en": "Average speed"
+          },
+          "kind": "number",
+          "tol": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "id": "velocity",
+          "label": {
+            "en": "Average velocity"
+          },
+          "kind": "number",
+          "tol": 0.01,
+          "unit": "m/s"
+        }
+      ]
+    }
   },
   "mediaStep": 0,
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null

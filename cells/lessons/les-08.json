@@ -38,7 +38,16 @@
       "blockRef": "questions/L07/q-l07-q3.json"
     },
     {
-      "blockRef": "questions/L08/q-l08-n01.json"
+      "blockRef": "questions/L08/q-l08-n01.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "cells-mitosis-halves": "detours/L08-d-copy-then-share.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L07/blk-l07-s10a.json"

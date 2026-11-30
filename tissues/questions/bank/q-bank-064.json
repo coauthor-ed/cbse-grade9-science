@@ -1,0 +1,52 @@
+{
+  "id": "q-bank-064",
+  "type": "assertion-reason@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "totipotency",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "One living phloem cell of a carrot can grow into a whole carrot plant."
+  },
+  "reason": {
+    "en": "Phloem cells keep dividing all the time inside the carrot root."
+  },
+  "optionSet": "standard4",
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "The reason is false. Phloem is a permanent tissue, and its cells have stopped dividing inside the root."
+    },
+    "b": {
+      "en": "The reason is not true, so it cannot be a true statement that fails to explain. Phloem cells do not keep dividing in the root."
+    },
+    "c": {
+      "en": "Correct. The assertion is true: in the right medium, one phloem cell grew into a whole plant. The reason is false, because phloem cells do not divide inside the root."
+    },
+    "d": {
+      "en": "The assertion is true. Steward grew a whole carrot plant from a single phloem cell."
+    }
+  },
+  "explanation": {
+    "en": "Steward showed that one phloem cell, grown in a nutrient medium, can divide and grow into a whole carrot plant. This is why such cells are called totipotent. Inside the root, though, phloem is a permanent tissue and its cells do not divide. The cells began to divide again only in the medium."
+  },
+  "hints": [
+    {
+      "en": "Ask whether a phloem cell is living, and whether it divides inside the root."
+    }
+  ],
+  "tags": [
+    "totipotency"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer E 2026-11-19: key c (A true, R false); source chapter lines 738-760, permanent tissue from chapter plant tissue section"
+    ],
+    "reviewedAt": "2026-11-19T13:44:25.683Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

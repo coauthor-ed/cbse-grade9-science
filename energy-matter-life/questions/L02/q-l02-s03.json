@@ -1,0 +1,74 @@
+{
+  "id": "q-l02-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "The solar constant is about 1.4 kW per square metre. What does this number measure?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Energy per second on each square metre facing the Sun, above the air"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. It is measured at the top of the atmosphere, before anything is lost."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Energy per second reaching each square metre of clear ground at noon in India"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is insolation, which is about 1 kW per square metre under a clear sky."
+      },
+      "probe": {
+        "en": "Where is a 1.4 kW reading taken: above the air or on the ground? Has the air taken any of the sunlight at that place yet?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "All the energy that the Sun sends out in every direction"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "It counts only one square metre facing the Sun at the Earth, not the whole output."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The energy that the ozone layer absorbs every second"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The ozone layer absorbs only part of the radiation. This number is measured above the atmosphere."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The solar constant is the energy received per second on one square metre facing the Sun at the top of the atmosphere. Less reaches the ground, about 1 kW per square metre under a clear sky."
+  },
+  "hints": [
+    {
+      "en": "Is this number measured before or after the air has acted on the sunlight?"
+    }
+  ],
+  "tags": [
+    "solar-constant",
+    "insolation",
+    "electromagnetic-spectrum"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:40.729Z",
+    "reviewedBy": "review-bar"
+  }
+}

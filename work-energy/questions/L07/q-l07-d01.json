@@ -1,0 +1,102 @@
+{
+  "id": "q-l07-d01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "_comment": "P-144 07A check inside the refute detour L07-d-ramp-work (misconception machine-saves-work).",
+  "stem": {
+    "en": "A 40 kg sack has to go onto a platform 1 m high. Take $g = 10\\ \\mathrm{m/s^2}$, so lifting it straight up needs 400 N through 1 m. Instead it is pushed slowly up a smooth ramp 5 m long with a push of 80 N. How much work does the push do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Less: $80 \\times 1 = 80$ J, as the push is smaller."
+      },
+      "isCorrect": false,
+      "misconception": "machine-saves-work",
+      "feedback": {
+        "en": "The 80 N push acts along the ramp, over all 5 m, not over the 1 m rise. $80 \\times 5 = 400$ J, the same as $400 \\times 1$ for a straight lift."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The same: $80 \\times 5 = 400$ J."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. $80 \\times 5 = 400$ J, the same as $400 \\times 1 = 400$ J straight up, and the sack holds $mgh = 40 \\times 10 \\times 1 = 400$ J on the platform."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "More: $400 \\times 5 = 2000$ J, as the path is longer."
+      },
+      "isCorrect": false,
+      "misconception": "ramp-more-work",
+      "feedback": {
+        "en": "On the ramp the push is 80 N, not the 400 N of a straight lift. $80 \\times 5 = 400$ J, the same as lifting straight up."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "None: the sack moves along the ramp, not up."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The sack moves along the ramp in the direction of the push, so the push does work: $80 \\times 5 = 400$ J. The sack also ends 1 m higher."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Work = force $\\times$ distance along the force. The push is 80 N along the 5 m ramp: $80 \\times 5 = 400$ J. Straight up it is $400 \\times 1 = 400$ J. On the platform the sack holds $mgh = 40 \\times 10 \\times 1 = 400$ J either way. The ramp made the force smaller, not the work."
+  },
+  "hints": [
+    {
+      "en": "Over what distance does the 80 N push act?"
+    },
+    {
+      "en": "Work = force $\\times$ distance along the force."
+    }
+  ],
+  "tags": [
+    "inclined-plane",
+    "work",
+    "detour"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": []
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The push acts over the 5 m of ramp, and $80 \\times 5$ equals $mgh$ for the sack."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A smaller push always does less work."
+      },
+      "feedback": {
+        "en": "Work is force $\\times$ distance. The push is a fifth of the weight, but it acts over five times the distance."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A longer path always takes more work."
+      },
+      "feedback": {
+        "en": "Only if the force stayed the same. On the smooth ramp the push is smaller by the same factor that the path is longer."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

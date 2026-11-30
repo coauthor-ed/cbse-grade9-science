@@ -19,8 +19,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Cells that keep dividing stay small and alike. To become specialised, a cell must stop dividing and change in structure."
-      }
+        "en": "Think back to the dividing cells you saw at the root tip. Did any of them look like the older, specialised cells farther back?"
+      },
+      "misconception": "tis-dividing-cells-specialise"
     },
     {
       "id": "b",
@@ -47,7 +48,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "The plant in the question has cells that never stop dividing, so they never become specialised in the first place."
-      }
+      },
+      "misconception": "tis-permanent-cells-keep-dividing"
     }
   ],
   "explanation": {
@@ -66,5 +68,32 @@
     "aiConversionHash": "58fa5a77",
     "reviewedAt": "2026-08-30T00:00:00.000Z"
   },
-  "correctOptionId": "b"
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A cell must stop dividing before it can change into a support or transport cell."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "More cell division always makes a tissue stronger, because it gives more cells."
+      },
+      "feedback": {
+        "en": "More division gives more cells, but here they all stay small, thin-walled and alike. A strong tissue needs cells with thick walls."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Cells become specialised first, and they can start dividing later whenever the plant needs it."
+      },
+      "feedback": {
+        "en": "In this plant the new cells never stop dividing, so there is no time at which they become specialised."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

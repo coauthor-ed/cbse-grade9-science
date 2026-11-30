@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-067",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "energy-dissipation-and-synthesis",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A motorised crane uses $2500\\ \\mathrm{J}$ of electrical energy to lift a $20\\ \\mathrm{kg}$ load vertically through a height of $10\\ \\mathrm{m}$. Take $g = 10\\ \\mathrm{m/s^2}$. How much energy, in joules, is dissipated as heat and sound during the lift?"
+  },
+  "expectedValue": 500,
+  "tolerance": 1,
+  "unit": "J",
+  "explanation": {
+    "en": "The useful work done in lifting the load straight up against gravity equals the gravitational potential energy gained: $W_{\\text{out}} = mgh = 20\\ \\mathrm{kg} \\times 10\\ \\mathrm{m/s^2} \\times 10\\ \\mathrm{m} = 2000\\ \\mathrm{J}$. The total electrical energy input is $E_{\\text{in}} = 2500\\ \\mathrm{J}$. By conservation of energy, the energy dissipated as heat and sound is the difference between total input and useful output: $E_{\\text{dissipated}} = E_{\\text{in}} - W_{\\text{out}} = 2500\\ \\mathrm{J} - 2000\\ \\mathrm{J} = 500\\ \\mathrm{J}$."
+  },
+  "hints": [
+    {
+      "en": "Calculate the useful work output using $W = mgh$ with $m = 20\\ \\mathrm{kg}$, $g = 10\\ \\mathrm{m/s^2}$, and $h = 10\\ \\mathrm{m}$."
+    },
+    {
+      "en": "Subtract the useful work from the total electrical energy input ($2500\\ \\mathrm{J}$) to find the dissipated energy."
+    }
+  ],
+  "tags": [
+    "energy-dissipation",
+    "efficiency",
+    "work-output",
+    "conservation-of-energy"
+  ],
+  "estimatedTimeSec": 70,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 2000,
+      "feedback": {
+        "en": "This is the useful work. The energy lost is the input minus this."
+      }
+    },
+    {
+      "value": 2300,
+      "feedback": {
+        "en": "This takes the load as $20\\ \\mathrm{kg}$ times $10\\ \\mathrm{m}$ and forgets $g$, so the useful work is $200\\ \\mathrm{J}$."
+      }
+    },
+    {
+      "value": 540,
+      "feedback": {
+        "en": "This uses $g = 9.8$, but the question says to take $g = 10\\ \\mathrm{m/s^2}$."
+      }
+    }
+  ]
+}

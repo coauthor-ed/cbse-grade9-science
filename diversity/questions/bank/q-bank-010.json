@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-010",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "two-to-five-kingdoms",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Paramecium swims and takes in food, so the two kingdom rule calls it an animal. What does the movement test miss?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It makes its own food in light" },
+      "isCorrect": false,
+      "feedback": { "en": "Paramecium does not make its own food. It is heterotrophic, as the stem says." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It lives only in water" },
+      "isCorrect": false,
+      "feedback": { "en": "Grouping by where an organism lives was Aristotle's idea. It does not decide a kingdom." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It is too small to see" },
+      "isCorrect": false,
+      "feedback": { "en": "Size does not settle a kingdom. What matters is how its body is built." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Its whole body is one cell" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. Animals are multicellular, but Paramecium is a single cell. Movement says nothing about the number of cells." }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Paramecium moves and depends on others for food, so the two kingdom rule puts it in Animalia. But animals are multicellular, and Paramecium is one cell. Movement cannot show this, which is why Protista was added for unicellular organisms."
+  },
+  "hints": [
+    { "en": "Plants and animals are made of many cells. Is Paramecium?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["two-kingdom", "movement"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

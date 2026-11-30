@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-013",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "work-energy-theorem-and-forms",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "In a hydroelectric power station, water stored behind a high dam flows downward through tunnels to spin a turbine that turns a generator. Which sequence correctly lists the primary chain of energy transformations?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Potential energy $\\rightarrow$ Kinetic energy $\\rightarrow$ Mechanical energy $\\rightarrow$ Electrical energy"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Water at height has potential energy, which converts to kinetic energy as it rushes down, turns the turbine (mechanical energy), and drives the generator to make electrical energy."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Chemical energy $\\rightarrow$ Thermal energy $\\rightarrow$ Mechanical energy $\\rightarrow$ Electrical energy"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Hydroelectric plants do not burn fuel; this sequence describes a coal-fired thermal power station."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Electrical energy $\\rightarrow$ Mechanical energy $\\rightarrow$ Kinetic energy $\\rightarrow$ Potential energy"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is the reverse direction, which would describe using an electric pump to pump water back up into a reservoir."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Potential energy $\\rightarrow$ Nuclear energy $\\rightarrow$ Electrical energy $\\rightarrow$ Light energy"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Hydroelectric generation involves mechanical water flow, not nuclear reactions."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Water stored at an elevation behind a dam possesses gravitational potential energy. When released, this converts into kinetic energy of rushing water. As the water strikes the turbine runner, it transfers mechanical energy of rotation to the shaft, which powers an electric generator to produce electrical energy."
+  },
+  "hints": [
+    {
+      "en": "Trace what kind of energy the water has at the top of the dam, while flowing down, at the turbine wheel, and finally at the generator output."
+    }
+  ],
+  "tags": [
+    "energy-transformations",
+    "hydroelectric",
+    "energy-chain"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

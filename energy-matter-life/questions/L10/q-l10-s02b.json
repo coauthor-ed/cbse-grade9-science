@@ -1,0 +1,96 @@
+{
+  "id": "q-l10-s02b",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "tags": [],
+  "stem": {
+    "en": "Suppose photosynthesis stopped everywhere on the Earth. What would follow?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Little would change, as animals also make oxygen"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Animals use oxygen. They do not make it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Oxygen and carbon dioxide would both rise"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Respiration and burning would use oxygen, so it could not rise."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Oxygen would slowly fall and food would run out"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Nothing would restore the oxygen, and plants make the food that others eat."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Carbon dioxide would disappear from the air"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Respiration and burning keep adding CO2, and nothing would take it out by photosynthesis."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Respiration and burning would keep using oxygen and adding CO2, and nothing would put oxygen back or make new food."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Animals breathe all the time, so animals would make the oxygen instead."
+      },
+      "feedback": {
+        "en": "Animals use oxygen. They do not make it. Only photosynthesis makes oxygen."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Only photosynthesis stops, so the use of oxygen would stop too."
+      },
+      "feedback": {
+        "en": "Respiration and burning do not need photosynthesis. They would go on using oxygen."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Photosynthesis is the main way oxygen is restored to the air, and it makes the food that nearly all living things depend on. Without it, respiration and burning would slowly lower the oxygen and raise the carbon dioxide, and food chains would fail."
+  },
+  "hints": [
+    {
+      "en": "What does photosynthesis add to the air?"
+    },
+    {
+      "en": "Where does the food of animals come from in the end?"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-02T00:39:49.435Z"
+  }
+}

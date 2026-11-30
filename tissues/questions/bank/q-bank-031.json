@@ -1,0 +1,102 @@
+{
+  "id": "q-bank-031",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "meristem-to-permanent-cells",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each feature into the kind of cell it belongs to."
+  },
+  "categories": [
+    {
+      "id": "cat-mer",
+      "label": {
+        "en": "Meristem cell"
+      }
+    },
+    {
+      "id": "cat-per",
+      "label": {
+        "en": "Permanent cell"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "Dense cytoplasm and a large nucleus"
+      },
+      "correctCategoryId": "cat-mer"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "Has lost the ability to divide"
+      },
+      "correctCategoryId": "cat-per"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "Tightly packed, with almost no gaps"
+      },
+      "correctCategoryId": "cat-mer"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "Has changed to suit one job"
+      },
+      "correctCategoryId": "cat-per"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "Divides again and again"
+      },
+      "correctCategoryId": "cat-mer"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "Has a large vacuole inside"
+      },
+      "correctCategoryId": "cat-per"
+    },
+    {
+      "id": "chip-7",
+      "text": {
+        "en": "Has no large vacuole"
+      },
+      "correctCategoryId": "cat-mer"
+    },
+    {
+      "id": "chip-8",
+      "text": {
+        "en": "Stores food, carries water or gives support"
+      },
+      "correctCategoryId": "cat-per"
+    }
+  ],
+  "explanation": {
+    "en": "Meristem cells divide again and again. They have dense cytoplasm, a large nucleus, no large vacuole, and sit tightly packed. Permanent cells have lost the ability to divide. They have changed for one job, such as storage, transport or support, and a large vacuole fills much of the cell."
+  },
+  "estimatedTimeSec": 75,
+  "hints": [
+    {
+      "en": "Ask which cells are still dividing and which have settled into one job."
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer C 2026-11-19: 4 chips per bin; source chapter 3.2.3 (lines 197-211)"
+    ],
+    "reviewedAt": "2026-11-19T13:44:21.686Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

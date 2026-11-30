@@ -1,0 +1,261 @@
+{
+  "id": "q-bank-031",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "flower-structure-and-whorls",
+  "passageTitle": {
+    "en": "Rina's Flower Record"
+  },
+  "passage": {
+    "en": "Rina collects four flowers in Chandigarh. She opens each one from the outside in and counts its parts. Flowers X and Y both come from one cucumber plant.\n\n| Flower | Sepals | Petals | Stamens | Pistil |\n|---|:---:|:---:|:---:|:---:|\n| Mustard | 4 | 4 | 6 | 1 |\n| China rose | 5 | 5 | many | 1 |\n| Cucumber flower X | 5 | 5 | 3 | 0 |\n| Cucumber flower Y | 5 | 5 | 0 | 1 |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-031-i1",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "Which flowers in the table can make pollen grains?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Only cucumber flower X"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "X has stamens, but so do the mustard and the china rose."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Mustard, china rose and cucumber flower X"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Yes. Pollen is made in the anthers of the stamens, and these three flowers have stamens."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "All four flowers in the table"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Flower Y has no stamens, so it makes no pollen."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Only the mustard and the china rose"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Flower X has no pistil, but it has 3 stamens, so it does make pollen."
+            }
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": {
+          "en": "The stamen is the male part. Its anther makes pollen grains. Every flower with at least one stamen can make pollen: the mustard, the china rose and flower X."
+        }
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-031-i2",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "Flower Y has a pistil but no stamens. In which part of Y are its egg cells?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "In the stigma, at the tip of the pistil"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The stigma receives pollen. The egg cells are deeper down, in the ovary."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "In the anthers, at the centre of the flower"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Anthers are part of the stamens, and Y has no stamens."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "In the style, the thin tube of the pistil"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The style joins the stigma to the ovary. It holds no egg cells."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "In the ovules, inside the ovary"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Yes. The ovary holds ovules, and each ovule has an egg cell."
+            }
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": {
+          "en": "The pistil has three parts: stigma, style and ovary. The ovary is the swollen base. It contains ovules, and each ovule has an egg cell, the female gamete."
+        }
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-031-i3",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "How many of the four flowers in the table are complete flowers?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Two: the mustard and the china rose"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Yes. Only these two have all four parts: sepals, petals, stamens and a pistil."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Four, as every flower has sepals and petals"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "A complete flower needs stamens and a pistil too. X and Y each lack one."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One: only the china rose, as it has many stamens"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The number of stamens does not matter. The mustard also has all four parts."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Three: all but cucumber flower X"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Flower Y has no stamens, so it is not complete either."
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "A complete flower has four parts: sepals, petals, stamens and a pistil. The mustard and the china rose have all four. Flower X has no pistil and flower Y has no stamens."
+        }
+      }
+    },
+    {
+      "id": "i4",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-031-i4",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "A week later, a flower of the Y kind has begun to form a small cucumber. Where must the pollen on its stigma have come from?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "From its own anthers"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Flower Y has no stamens, so it has no anthers and makes no pollen of its own."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "From its own sepals"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Sepals protect the bud. They do not make pollen."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "From a flower with stamens, such as X"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Yes. Y has no stamens, so its pollen must have come from a flower that has them, such as X."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "From the ovules inside its own ovary"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Ovules hold the egg cells. Pollen is made in the anthers of stamens."
+            }
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": {
+          "en": "A fruit forms only after pollen reaches the stigma. Pollen is made in the anthers, which are part of the stamens. Flower Y has no stamens, so the pollen on its stigma must have come from another flower that has them, such as flower X."
+        }
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Stamens make pollen. The pistil receives it and holds the egg cells."
+    }
+  ],
+  "tags": [
+    "flower-parts",
+    "complete-flower",
+    "pollination"
+  ],
+  "estimatedTimeSec": 240,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: set replaced. The old pea-bagging set repeated L04 s02/s06 (i1, i2), had an absurd distractor (i2 d), a percent-of-N numeric (i3) and an les-05 idea (i4). New set: flower-part table (mustard, china rose, two cucumber flowers), four mcqs, keys b d a c; i4 then rewritten (no bagging, which matched L04 s03): Y's pollen must come from a flower with stamens"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-078",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "conservation-mechanical-energy",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "In a park, a $40\\ \\mathrm{kg}$ child pushes off from the top of a slide $3.2\\ \\mathrm{m}$ high at $2\\ \\mathrm{m/s}$. On the way down, friction turns $560\\ \\mathrm{J}$ into heat. At the bottom she slides onto a rough level mat and stops after $2\\ \\mathrm{m}$. Take $g = 10\\ \\mathrm{m/s^2}$ and ignore the air. The mat's friction force is steady. Find it, in newtons."
+  },
+  "expectedValue": 400,
+  "tolerance": 1,
+  "unit": "N",
+  "explanation": {
+    "en": "At the top: kinetic energy $\\frac{1}{2} \\times 40 \\times 2^2 = 80\\ \\mathrm{J}$; potential energy $40 \\times 10 \\times 3.2 = 1280\\ \\mathrm{J}$. Total $1360\\ \\mathrm{J}$. Friction on the slide takes $560\\ \\mathrm{J}$, so at the bottom she has $1360 - 560 = 800\\ \\mathrm{J}$, all kinetic. The mat must take all $800\\ \\mathrm{J}$ in $2\\ \\mathrm{m}$: $F \\times 2 = 800$, so $F = 400\\ \\mathrm{N}$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-078.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "At the top she has both kinetic and potential energy. Find both."
+    },
+    {
+      "en": "Subtract the energy friction turned into heat on the slide. What is left is her kinetic energy at the bottom."
+    },
+    {
+      "en": "The mat's friction does negative work equal to that kinetic energy. Work is force times distance."
+    }
+  ],
+  "tags": [
+    "mechanical-energy",
+    "friction-heat",
+    "energy-bookkeeping"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 360,
+      "feedback": {
+        "en": "This leaves out the starting kinetic energy of $80\\ \\mathrm{J}$ at the top."
+      }
+    },
+    {
+      "value": 680,
+      "feedback": {
+        "en": "This forgets the $560\\ \\mathrm{J}$ lost to friction on the slide."
+      }
+    },
+    {
+      "value": 387.2,
+      "feedback": {
+        "en": "This uses $g = 9.8$, but the question says to take $g = 10\\ \\mathrm{m/s^2}$."
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-013",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "organs-and-organ-systems",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A leaf has all its tissues, but its epidermis lies deep inside. Why does it work badly?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It has too many tissues"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A leaf needs its four tissues: epidermis, ground tissue, xylem and phloem. Having them is not the trouble."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The tissues are in wrong places"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "A leaf needs only one tissue"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A leaf is an organ, so it needs more than one tissue working together."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It lacks an organ system"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A leaf is a single organ. The trouble is how its tissues are arranged, not a missing organ system."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A leaf has an outer layer of epidermis, with food-making ground tissue, xylem and phloem inside. Having every tissue is not enough. Each must also be in the right place, as in the organised body."
+  },
+  "hints": [
+    {
+      "en": "Nothing is missing from this leaf. Ask what is different."
+    }
+  ],
+  "tags": [
+    "organ"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:19.495Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

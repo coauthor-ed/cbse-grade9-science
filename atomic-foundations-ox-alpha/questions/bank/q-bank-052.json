@@ -1,0 +1,24 @@
+{
+  "id": "q-bank-052",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch8",
+  "topicId": "shells-valency",
+  "bloomLevel": "apply",
+  "stem": { "en": "You know only the atomic number of an element. Put the steps for finding its valency in order." },
+  "items": [
+    { "id": "1", "text": { "en": "Take the number of electrons to be equal to the atomic number" } },
+    { "id": "2", "text": { "en": "Fill K, then L, then M, keeping to each shell's limit" } },
+    { "id": "3", "text": { "en": "Read the last number of the configuration to get the valence electrons" } },
+    { "id": "4", "text": { "en": "Check whether the valence electrons are fewer than 4, more than 4, or exactly 4" } },
+    { "id": "5", "text": { "en": "Count the electrons lost, gained or shared to reach 8" } }
+  ],
+  "correctOrder": ["1", "2", "3", "4", "5"],
+  "explanation": { "en": "A neutral atom has as many electrons as protons, so the atomic number gives the electrons. Placing them shell by shell gives the configuration. Its last number is the valence electrons. That number tells you whether the atom tends to lose, gain or share. The number lost, gained or shared is the valency." },
+  "hints": [
+    { "en": "You cannot read valence electrons until you have the configuration." }
+  ],
+  "tags": ["valency", "method"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

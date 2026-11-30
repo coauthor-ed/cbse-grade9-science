@@ -6,7 +6,7 @@ A field holds rows of roses, all raised from cuttings of one bush. A disease rea
 <!-- STEP -->
 ## Then the next, and the next
 
-Press **Next week** to watch. The next plant is genetically identical to the sick one, so it has the same weakness, and so does every plant after it.
+<!-- CUE:focus.all -->Press **Next week** to watch. The next plant is genetically identical to the sick one, so it has the same weakness, and so does every plant after it.
 
 <!-- STEP -->
 ## Why seed-grown plants differ

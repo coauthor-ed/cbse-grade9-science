@@ -1,0 +1,511 @@
+{
+  "id": "q-l03-p01",
+  "type": "decision-problem@1",
+  "chapterId": "iesc1-ch7",
+  "title": {
+    "en": "The wet-road brake test"
+  },
+  "stem": {
+    "en": "A car moves toward a closed railway level-crossing barrier, and the driver brakes hard all the way. The road is wet at first and dry after that, and the brakes and road hold the car back less on the wet part.\n\n- Mass of the car: {{p.m}} kg\n- Speed of the car at the start of the wet stretch: {{p.u}} m/s\n- Length of the wet stretch: {{p.Lw}} m\n- Force holding the car back on the wet road: {{p.Fw}} N\n- Force holding the car back on the dry road: {{p.Fd}} N\n- Distance to the barrier, from the start of the wet stretch: {{p.xb}} m\n\nThe road is level; ignore air drag.\n\n> **Symbols:** $F_w$ and $F_d$ forces on the wet and the dry road, $L_w$ length of the wet stretch, $x_b$ distance to the barrier, $K_0$ kinetic energy at the start, $K_{\\text{wet}}$ kinetic energy as the car leaves the wet stretch, $s$ distance in which the car stops on the wet and dry road, measured from the start of the wet stretch."
+  },
+  "params": {
+    "m": 1000,
+    "u": 20,
+    "Fw": 3000,
+    "Fd": 4000,
+    "Lw": 24,
+    "xb": 48
+  },
+  "simulation": {
+    "src": "simulations/L03/BrakeTestScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The car enters the wet stretch at {{p.u}} m/s, with the brakes on. Nobody timed it: you know only the forces and the distances."
+      },
+      "ask": {
+        "en": "How do you find the speed of the car as it leaves the wet stretch?"
+      },
+      "options": [
+        {
+          "id": "fovm",
+          "method": "fovm",
+          "kind": "trap",
+          "misconception": "deceleration-is-speed-lost",
+          "label": {
+            "en": "The speed drops by $F/m$: $v = u - \\dfrac{F_w}{m}$"
+          },
+          "work": [
+            {
+              "en": "Treat the force on the car as a drop in its speed: $\\dfrac{F_w}{m} = \\dfrac{ {{p.Fw}} }{ {{p.m}} } = {{claim.dv}}\\,\\text{m/s}^2$"
+            },
+            {
+              "en": "Take it away from the starting speed: $v = {{p.u}} - {{claim.dv}} = {{claim.vWet}}\\,\\text{m/s}$"
+            },
+            {
+              "en": "The energy this leaves: $K = \\tfrac{1}{2} \\times {{p.m}} \\times {{claim.vWet}}^2 = {{claim.KwetJ}}\\,\\text{J} = {{claim.Kwet}}\\,\\text{kJ}$, so only {{claim.heatWet}} kJ would have become heat"
+            }
+          ],
+          "result": {
+            "en": "It says the car leaves the wet stretch at {{claim.vWet}} m/s."
+          },
+          "contradiction": {
+            "en": "$F/m$ is the deceleration, in $\\text{m/s}^2$: it says how much speed the car loses in each second, not in the whole stretch. To use it you would need the time, and no time is given. The energy sum needs only the distance: the road does work ${{p.Fw}}\\,\\text{N} \\times {{p.Lw}}\\,\\text{m} = {{truth.wetTakeJ}}\\,\\text{J}$ against the car, so the car really keeps {{truth.Kwet}} kJ and leaves at {{truth.vWet}} m/s. Check it with the numbers: this method leaves the car {{claim.Kwet}} kJ, so only {{claim.heatWet}} kJ would have become heat, but the wet road does {{truth.wetTake}} kJ of work against the car. The wet-heat bar in the scene shows the same gap."
+          }
+        },
+        {
+          "id": "energy",
+          "method": "energy",
+          "kind": "right",
+          "label": {
+            "en": "Work and energy: $K = K_0 - F_w \\times L_w$"
+          },
+          "work": [
+            {
+              "en": "Kinetic energy at the start: $K_0 = \\tfrac{1}{2}mu^2 = \\tfrac{1}{2} \\times {{p.m}} \\times {{p.u}}^2 = {{truth.K0J}}\\,\\text{J} = {{truth.K0}}\\,\\text{kJ}$"
+            },
+            {
+              "en": "On the wet stretch the road does work $-F_w L_w$ on the car, so the car loses $F_w \\times L_w = {{p.Fw}}\\,\\text{N} \\times {{p.Lw}}\\,\\text{m} = {{truth.wetTakeJ}}\\,\\text{J} = {{truth.wetTake}}\\,\\text{kJ}$. This energy becomes heat.",
+              "when": "!stopsOnWet & !noGrip"
+            },
+            {
+              "en": "No force holds the car back on the wet stretch, so no work is done there and no heat is made: the car keeps all {{truth.K0}} kJ.",
+              "when": "noGrip"
+            },
+            {
+              "en": "Kinetic energy left: $K = K_0 - F_w L_w = {{truth.K0}} - {{truth.wetTake}} = {{truth.Kwet}}\\,\\text{kJ}$",
+              "when": "!stopsOnWet & !noGrip"
+            },
+            {
+              "en": "$\\tfrac{1}{2}mv^2 = K$, so $v^2 = \\dfrac{2K}{m} = \\dfrac{2 \\times {{truth.KwetJ}}}{ {{p.m}} } = {{truth.v2Wet}}$ and $v = \\sqrt{ {{truth.v2Wet}} } = {{truth.vWet}}\\,\\text{m/s}$",
+              "when": "!stopsOnWet"
+            },
+            {
+              "en": "The wet stretch could take $F_w L_w = {{truth.wetTake}}\\,\\text{kJ}$, but the car has only {{truth.K0}} kJ. So it stops on the wet stretch, at $s = \\dfrac{K_0}{F_w} = \\dfrac{ {{truth.K0J}} }{ {{p.Fw}} } = {{truth.stopAt}}\\,\\text{m}$, and never leaves it. Part (a) has no answer here: the car does not leave the wet stretch.",
+              "when": "stopsOnWet"
+            },
+            {
+              "en": "Here the barrier at {{p.xb}} m stands on the wet stretch, so the car reaches the barrier first, still moving. The numbers above are what the brakes alone would give if the barrier were not there.",
+              "when": "barrierOnWet & !stopsShort"
+            }
+          ],
+          "result": {
+            "en": "No time was needed: the force and the distance give the work, and the work gives the change in kinetic energy. {{truth.heatWet}} kJ became heat in the brakes, tyres and road."
+          }
+        },
+        {
+          "id": "vuat",
+          "method": "vuat",
+          "kind": "dead",
+          "label": {
+            "en": "Motion equation: $v = u + at$"
+          },
+          "work": [
+            {
+              "en": "$v = u + at$ needs the time $t$ the car spends on the wet stretch."
+            },
+            {
+              "en": "The problem gives forces and distances, but no time."
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: with no time given, $v = u + at$ cannot start. (The equation $v^2 = u^2 + 2as$ with $a = -F_w/m$ would work, because it uses the distance. The work-energy sum is the same idea in one line.)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "After the wet stretch the road is dry, and the brakes grip better: {{p.Fd}} N instead of {{p.Fw}} N."
+      },
+      "ask": {
+        "en": "How do you find the distance in which the car would stop if the barrier were not there?"
+      },
+      "options": [
+        {
+          "id": "alldry",
+          "method": "alldry",
+          "kind": "trap",
+          "misconception": "one-force-whole-path",
+          "label": {
+            "en": "All of $K_0$ against the dry force: $s = \\dfrac{K_0}{F_d}$"
+          },
+          "work": [
+            {
+              "en": "Use all the energy the car started with: $K_0 = {{claim.K0}}\\,\\text{kJ}$"
+            },
+            {
+              "en": "Divide by the dry braking force: $s = \\dfrac{K_0}{F_d} = \\dfrac{ {{claim.K0J}} }{ {{p.Fd}} }$"
+            },
+            {
+              "en": "$s = {{claim.stopAt}}\\,\\text{m}$ from the start of the wet stretch"
+            }
+          ],
+          "result": {
+            "en": "It says the car would stop in {{claim.stopAt}} m."
+          },
+          "contradiction": {
+            "en": "This treats the whole road as dry. On the first {{p.Lw}} m the road holds the car back with only {{p.Fw}} N, so there each metre takes less energy than dry road would. The car really leaves the wet stretch with {{truth.Kwet}} kJ and needs {{truth.dryLen}} m more: the brakes alone would stop it at {{truth.stopAt}} m, which is {{claim.gap}} m further than this method says. A driver who trusted this number would expect to stop {{claim.gap}} m sooner than the car really can."
+          }
+        },
+        {
+          "id": "allwet",
+          "method": "allwet",
+          "kind": "trap",
+          "label": {
+            "en": "All of $K_0$ against the wet force: $s = \\dfrac{K_0}{F_w}$"
+          },
+          "work": [
+            {
+              "en": "Use all the energy the car started with: $K_0 = {{claim.K0}}\\,\\text{kJ}$"
+            },
+            {
+              "en": "Divide by the wet force: $s = \\dfrac{K_0}{F_w} = \\dfrac{ {{claim.K0J}} }{ {{p.Fw}} }$"
+            },
+            {
+              "en": "$s = {{claim.stopAt}}\\,\\text{m}$ from the start of the wet stretch"
+            }
+          ],
+          "result": {
+            "en": "It says the car would stop in {{claim.stopAt}} m."
+          },
+          "contradiction": {
+            "en": "The wet force acts only on the first {{p.Lw}} m. After that the dry road holds the car back harder, with {{p.Fd}} N, so the car would stop sooner than this: really at {{truth.stopAt}} m, not {{claim.stopAt}} m."
+          },
+          "misconception": "one-force-whole-path"
+        },
+        {
+          "id": "wetleft",
+          "method": "wetleft",
+          "kind": "right",
+          "label": {
+            "en": "The energy left after the wet stretch, against the dry force: $s = L_w + \\dfrac{K_{\\text{wet}}}{F_d}$"
+          },
+          "work": [
+            {
+              "en": "After the wet stretch the car has $K_{\\text{wet}} = {{truth.Kwet}}\\,\\text{kJ}$ (from the first step)",
+              "when": "!stopsOnWet"
+            },
+            {
+              "en": "The dry road does work $F_d \\times s$ against it until no kinetic energy is left: $s = \\dfrac{K_{\\text{wet}}}{F_d} = \\dfrac{ {{truth.KwetJ}} }{ {{p.Fd}} } = {{truth.dryLen}}\\,\\text{m}$",
+              "when": "!stopsOnWet"
+            },
+            {
+              "en": "Total from the start of the wet stretch: ${{p.Lw}} + {{truth.dryLen}} = {{truth.stopAt}}\\,\\text{m}$",
+              "when": "!stopsOnWet"
+            },
+            {
+              "en": "The car never leaves the wet stretch, so only the wet force acts: $s = \\dfrac{K_0}{F_w} = \\dfrac{ {{truth.K0J}} }{ {{p.Fw}} } = {{truth.stopAt}}\\,\\text{m}$",
+              "when": "stopsOnWet"
+            },
+            {
+              "en": "That is less than the {{p.Lw}} m of wet road, so the car never reaches the dry road.",
+              "when": "stopsOnWet"
+            },
+            {
+              "en": "Here the barrier at {{p.xb}} m comes first, so the car hits it still moving: {{truth.stopAt}} m is where it would stop if the barrier were not there.",
+              "when": "barrierOnWet & !stopsShort"
+            }
+          ],
+          "result": {
+            "en": "The car needs {{truth.stopAt}} m to stop. Compare it with the {{p.xb}} m to the barrier: the last step asks what that means for the car."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "The barrier is {{p.xb}} m from the start of the wet stretch."
+      },
+      "ask": {
+        "en": "How do you find the speed with which the car reaches the barrier?"
+      },
+      "options": [
+        {
+          "id": "partway",
+          "method": "partway",
+          "kind": "right",
+          "label": {
+            "en": "The energy left at the barrier itself: $K = K_{\\text{wet}} - F_d \\times (x_b - L_w)$, unless the car stops before it gets there"
+          },
+          "work": [
+            {
+              "en": "Dry road before the barrier: ${{p.xb}} - {{p.Lw}} = {{truth.dryToBar}}\\,\\text{m}$",
+              "when": "!stopsShort & !barrierOnWet"
+            },
+            {
+              "en": "Work done against the car there, which becomes heat: ${{p.Fd}}\\,\\text{N} \\times {{truth.dryToBar}}\\,\\text{m} = {{truth.heatDryBarJ}}\\,\\text{J} = {{truth.heatDryBar}}\\,\\text{kJ}$",
+              "when": "!stopsShort & !barrierOnWet"
+            },
+            {
+              "en": "Kinetic energy left at the barrier: $K = {{truth.Kwet}} - {{truth.heatDryBar}} = {{truth.Kbar}}\\,\\text{kJ}$",
+              "when": "!stopsShort & !barrierOnWet"
+            },
+            {
+              "en": "The barrier stands on the wet stretch, so only the wet force acts before it: ${{p.Fw}}\\,\\text{N} \\times {{p.xb}}\\,\\text{m} = {{truth.heatBarJ}}\\,\\text{J} = {{truth.heatBar}}\\,\\text{kJ}$, and $K = {{truth.K0}} - {{truth.heatBar}} = {{truth.Kbar}}\\,\\text{kJ}$",
+              "when": "barrierOnWet & !stopsShort"
+            },
+            {
+              "en": "$v^2 = \\dfrac{2K}{m} = \\dfrac{2 \\times {{truth.KbarJ}}}{ {{p.m}} } = {{truth.v2Bar}}$, so $v = \\sqrt{ {{truth.v2Bar}} } = {{truth.vBar}}\\,\\text{m/s}$",
+              "when": "!stopsShort"
+            },
+            {
+              "en": "The car stops at {{truth.stopAt}} m, before the barrier at {{p.xb}} m. It never reaches the barrier: $v = {{truth.vBar}}$ there.",
+              "when": "stopsShort"
+            }
+          ],
+          "result": {
+            "en": "The stopping distance alone does not answer this part: you need the energy left at the barrier itself. The car reaches the barrier still moving when this energy is more than zero."
+          }
+        },
+        {
+          "id": "wetall",
+          "method": "wetall",
+          "kind": "trap",
+          "label": {
+            "en": "The wet force all the way to the barrier: $K = K_0 - F_w \\times x_b$"
+          },
+          "work": [
+            {
+              "en": "Take the wet force over the whole ${{p.xb}}\\,\\text{m}$: ${{p.Fw}}\\,\\text{N} \\times {{p.xb}}\\,\\text{m} = {{claim.heatBarJ}}\\,\\text{J}$"
+            },
+            {
+              "en": "Kinetic energy left: $K = {{claim.K0}} - {{claim.heatBar}} = {{claim.Kbar}}\\,\\text{kJ}$"
+            },
+            {
+              "en": "$v^2 = \\dfrac{2 \\times {{claim.KbarJ}}}{ {{p.m}} } = {{claim.v2Bar}}$, so $v = {{claim.vBar}}\\,\\text{m/s}$"
+            }
+          ],
+          "result": {
+            "en": "It says the car reaches the barrier at {{claim.vBar}} m/s."
+          },
+          "contradiction": {
+            "en": "Only the first {{p.Lw}} m are wet. On the last {{truth.dryToBar}} m the dry road holds the car back with {{p.Fd}} N, not {{p.Fw}} N, so more energy becomes heat: {{truth.heatBar}} kJ by the barrier, not {{claim.heatBar}} kJ. The car really reaches the barrier at {{truth.vBar}} m/s."
+          },
+          "misconception": "one-force-whole-path"
+        },
+        {
+          "id": "linear",
+          "method": "linear",
+          "kind": "trap",
+          "misconception": "speed-falls-evenly-with-distance",
+          "label": {
+            "en": "The speed falls evenly with distance: $v = u\\left(1 - \\dfrac{x_b}{s}\\right)$"
+          },
+          "work": [
+            {
+              "en": "The car stops after $s = {{claim.stopAt}}\\,\\text{m}$ (your answer from the second step), so take the speed as falling evenly over that distance"
+            },
+            {
+              "en": "The part of the stop still to go at the barrier: $\\dfrac{s - x_b}{s} = \\dfrac{ {{claim.stopAt}} - {{p.xb}} }{ {{claim.stopAt}} } = \\dfrac{ {{claim.ahead}} }{ {{claim.stopAt}} }$"
+            },
+            {
+              "en": "$v = {{p.u}} \\times \\dfrac{ {{claim.ahead}} }{ {{claim.stopAt}} } = \\dfrac{ {{claim.uAhead}} }{ {{claim.stopAt}} } = {{claim.vBar}}\\,\\text{m/s}$"
+            }
+          ],
+          "result": {
+            "en": "It says the car only creeps into the barrier, at {{claim.vBar}} m/s."
+          },
+          "contradiction": {
+            "en": "Kinetic energy, not speed, falls evenly with distance on one stretch: each metre of dry road takes away the same energy, {{p.Fd}} J per metre. $K$ goes with $v^2$, so the speed stays high for most of the stop and falls fast only at the end. At the barrier the car really has {{truth.Kbar}} kJ left and moves at {{truth.vBar}} m/s, not {{claim.vBar}} m/s."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "m": 800,
+      "u": 25,
+      "Fw": 4000,
+      "Fd": 5000,
+      "Lw": 40,
+      "xb": 50
+    },
+    "stem": {
+      "en": "A new test: a lighter, faster car and a longer wet stretch.\n\n- Mass of the car: {{p.m}} kg\n- Speed of the car at the start of the wet stretch: {{p.u}} m/s\n- Length of the wet stretch: {{p.Lw}} m\n- Force holding the car back on the wet road: {{p.Fw}} N\n- Force holding the car back on the dry road: {{p.Fd}} N\n- Distance to the barrier, from the start of the wet stretch: {{p.xb}} m"
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "vWet",
+        "unit": "m/s",
+        "tol": 0.05,
+        "label": {
+          "en": "(a) speed of the car as it leaves the wet stretch, in m/s"
+        },
+        "hints": [
+          {
+            "en": "Find the kinetic energy at the start, then the work the wet road does against the car."
+          },
+          {
+            "en": "Take $F_w \\times L_w$ away from $\\tfrac{1}{2}mu^2$, then solve $\\tfrac{1}{2}mv^2 = K$ for $v$."
+          }
+        ],
+        "work": [
+          {
+            "en": "$K_0 = \\tfrac{1}{2} \\times {{p.m}} \\times {{p.u}}^2 = {{truth.K0}}\\,\\text{kJ}$"
+          },
+          {
+            "en": "Work on the wet road: ${{p.Fw}}\\,\\text{N} \\times {{p.Lw}}\\,\\text{m} = {{truth.wetTakeJ}}\\,\\text{J} = {{truth.wetTake}}\\,\\text{kJ}$, so $K = {{truth.K0}} - {{truth.wetTake}} = {{truth.Kwet}}\\,\\text{kJ}$"
+          },
+          {
+            "en": "$v^2 = \\dfrac{2 \\times {{truth.KwetJ}}}{ {{p.m}} } = {{truth.v2Wet}}$, so $v = {{truth.vWet}}\\,\\text{m/s}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "stopAt",
+        "unit": "m",
+        "tol": 0.1,
+        "label": {
+          "en": "(b) distance in which the car would stop if the barrier were not there, measured from the start of the wet stretch, in m"
+        },
+        "hints": [
+          {
+            "en": "How much kinetic energy does the car still have when it reaches the dry road?"
+          },
+          {
+            "en": "Divide that energy by the dry force, then add the length of the wet stretch."
+          }
+        ],
+        "work": [
+          {
+            "en": "Kinetic energy after the wet stretch: $K = {{truth.Kwet}}\\,\\text{kJ}$"
+          },
+          {
+            "en": "Dry road needed: $s = \\dfrac{ {{truth.KwetJ}} }{ {{p.Fd}} } = {{truth.dryLen}}\\,\\text{m}$"
+          },
+          {
+            "en": "Total: ${{p.Lw}} + {{truth.dryLen}} = {{truth.stopAt}}\\,\\text{m}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "vBar",
+        "unit": "m/s",
+        "tol": 0.05,
+        "label": {
+          "en": "(c) speed with which the car reaches the barrier, in m/s"
+        },
+        "hints": [
+          {
+            "en": "How much dry road lies between the end of the wet stretch and the barrier?"
+          },
+          {
+            "en": "Take $F_d \\times$ that distance away from the energy left after the wet stretch, then find $v$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Dry road before the barrier: ${{p.xb}} - {{p.Lw}} = {{truth.dryToBar}}\\,\\text{m}$, where ${{p.Fd}}\\,\\text{N} \\times {{truth.dryToBar}}\\,\\text{m} = {{truth.heatDryBarJ}}\\,\\text{J} = {{truth.heatDryBar}}\\,\\text{kJ}$ becomes heat"
+          },
+          {
+            "en": "Kinetic energy left at the barrier: $K = {{truth.Kwet}} - {{truth.heatDryBar}} = {{truth.Kbar}}\\,\\text{kJ}$"
+          },
+          {
+            "en": "$v^2 = \\dfrac{2 \\times {{truth.KbarJ}}}{ {{p.m}} } = {{truth.v2Bar}}$, so $v = {{truth.vBar}}\\,\\text{m/s}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m/s",
+      "m",
+      "kJ",
+      "N"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "Fw",
+        "param": "Fw",
+        "values": [
+          0,
+          3000,
+          6000,
+          9000
+        ],
+        "unit": "N",
+        "label": {
+          "en": "Force on the wet road"
+        }
+      },
+      {
+        "id": "Fd",
+        "param": "Fd",
+        "values": [
+          2000,
+          4000,
+          8000
+        ],
+        "unit": "N",
+        "label": {
+          "en": "Force on the dry road"
+        }
+      },
+      {
+        "id": "u",
+        "param": "u",
+        "values": [
+          10,
+          20,
+          30
+        ],
+        "unit": "m/s",
+        "label": {
+          "en": "Starting speed"
+        }
+      },
+      {
+        "id": "Lw",
+        "param": "Lw",
+        "values": [
+          12,
+          24,
+          36,
+          60
+        ],
+        "unit": "m",
+        "label": {
+          "en": "Length of the wet stretch"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "stopAt",
+      "vBar"
+    ],
+    "rows": [
+      "stopAt",
+      "vBar"
+    ]
+  },
+  "method": {
+    "en": "Keep one energy account along the road. The car starts with $K_0 = \\tfrac{1}{2}mu^2$. On each stretch the road does work force $\\times$ distance against the car, and that work becomes heat. Whatever is left is still kinetic energy, so $v = \\sqrt{2K/m}$ at any point. No time is needed, and a force that changes from one stretch to the next is no problem: take each stretch in turn."
+  },
+  "explanation": {
+    "en": "(a) $K_0 = \\tfrac{1}{2}mu^2$; the wet road takes $F_w L_w$; then $\\tfrac{1}{2}mv^2 = K_0 - F_w L_w$. (b) The energy left after the wet stretch, divided by the dry force, gives the dry distance; add the wet length. (c) Do not use the stopping distance: take $F_d \\times (x_b - L_w)$ away from the energy after the wet stretch and find $v$ at the barrier itself. If that energy is more than zero, the car reaches the barrier still moving."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T17:23:45.166Z"
+  }
+}

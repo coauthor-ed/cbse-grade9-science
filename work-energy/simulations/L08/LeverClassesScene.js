@@ -26,9 +26,10 @@ const GROUND = 452;
 const STEP_S = 0.6, GLOW_S = 0.5;
 const SQUEEZE_S = 0.7;
 
+// P-144 fix1: the tongs beat moved to its own slide (blk-l08-s10b, LeverTongsScene,
+// shown after q-l08-s04), so this slide has one beat; TONGS_ONLY draws b1 there.
 const BEAT_STEP_MAP = [
   [{ idx: 0, dwellMs: null }],
-  [{ idx: 1, dwellMs: null }],
 ];
 
 const col = (c, k) => c[ROLE[k]];
@@ -377,11 +378,13 @@ export class LeverClassesScene extends SimScene {
   static DRAGGABLE = false;
   static NOTE_STAGE = -1;
   static CONTROLS = [];
-  static ARIA_LABEL = 'Three lever schematics side by side, each a bar on a triangle fulcrum with a load arrow and an effort arrow: class I with the fulcrum in the middle, class II with the load in the middle, class III with the effort in the middle. All three effort arrows point down, as the book draws them. Under each is a real example with its parts in the same order: scissors cutting card, a lemon squeezer pressed at its handle, and tweezers pinched in the middle; the middle part of each is ringed in turn. Then two tongs: tongs crossed at a pivot (class I) and tongs joined at one end (class III), both closing on what they hold.';
+  static ARIA_LABEL = 'Three lever schematics side by side, each a bar on a triangle fulcrum with a load arrow and an effort arrow: class I with the fulcrum in the middle, class II with the load in the middle, class III with the effort in the middle. All three effort arrows point down, as the book draws them. Under each is a real example with its parts in the same order: scissors cutting card, a lemon squeezer pressed at its handle, and tweezers pinched in the middle; the middle part of each is ringed in turn.';
 
   enter() { this.motionT = 0; }
 
-  get tongs() { return this.stage === 1; }
+  static TONGS_ONLY = false;
+
+  get tongs() { return this.constructor.TONGS_ONLY || this.stage === 1; }
 
   pointerDown() {
     this.motionT = 0;
@@ -396,6 +399,16 @@ export class LeverClassesScene extends SimScene {
     drawBackdrop(ctx, c, 'grid');
     if (this.tongs) this.drawTongs(ctx, c);
     else this.drawClasses(ctx, c);
+  }
+
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn.
+  narrParts() {
+    if (this.tongs) return {};
+    return {
+      'class-i': [20, 0, 226, 462],
+      'class-ii': [246, 0, 206, 462],
+      'class-iii': [452, 0, 228, 462],
+    };
   }
 
   drawClasses(ctx, c) {

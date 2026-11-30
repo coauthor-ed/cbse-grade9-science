@@ -29,7 +29,7 @@ The uterus opens into the **vagina** through a narrow passage called the **cervi
 <!-- STEP -->
 ## Where the two routes meet
 
-During sexual intercourse, millions of sperm enter through the vagina. They swim through the uterus and may reach an egg in an oviduct.
+During sexual intercourse, millions of sperm enter through the <!-- CUE:focus.vagina -->vagina. They swim through the <!-- CUE:focus.uterus -->uterus and may reach an egg in an <!-- CUE:focus.tube -->oviduct.
 
 The egg's route and the sperm's route meet in that tube. It is not a contest won by the fastest swimmer, and the egg is not waiting still, because the tube keeps moving it along.
 

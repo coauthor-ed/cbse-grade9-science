@@ -19,7 +19,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Right. The velocity is constant, so the acceleration is zero, and F = ma = 0."
+        "en": "Right. The net force is zero."
       }
     },
     {
@@ -29,7 +29,7 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "This is 0.1 kg x 0.5 m/s. But F = ma uses the acceleration, not the velocity."
+        "en": "This is $0.1 \\times 0.5 = 0.05$, the mass in kg times the velocity. But $F = ma$ uses the acceleration, not the velocity."
       }
     },
     {
@@ -39,13 +39,17 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "A constant velocity means zero acceleration. No net force acts."
+        "en": "0.5 m/s is the velocity of the car, not a force. A car at a constant velocity needs no net force to keep moving: its acceleration is zero, so $F = ma = 0$."
+      },
+      "misconception": "force-needed-to-keep-moving",
+      "probe": {
+        "en": "The car moves at 0.5 m/s, and a second later it still moves at 0.5 m/s. By how much does its velocity change each second? What does that make its acceleration?"
       }
     }
   ],
   "correctOptionId": "a",
   "explanation": {
-    "en": "At a constant velocity the acceleration is zero. So the net force F = ma is zero, whatever the mass."
+    "en": "At a constant velocity the acceleration is zero. So the net force $F = ma$ is zero, whatever the mass."
   },
   "hints": [
     {
@@ -56,11 +60,42 @@
     "second-law-of-motion"
   ],
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Its velocity does not change, so $a = 0$, and $F = m \\times 0$."
+      },
+      "feedback": {
+        "en": "Right. Any mass times zero acceleration gives no net force."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A moving car needs a force to keep it going, and here that force matches its 0.5 m/s."
+      },
+      "feedback": {
+        "en": "The cart on the table with no friction kept moving after you let go, with no force on it. A net force changes a velocity; it is not needed to keep one."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "$F = ma$ uses how fast the car goes, so $F = 0.1 \\times 0.5 = 0.05$ N."
+      },
+      "feedback": {
+        "en": "0.5 m/s is the velocity. The $a$ in $F = ma$ is the change in velocity each second, and here that is zero."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

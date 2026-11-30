@@ -1,0 +1,27 @@
+{
+  "id": "q-bank-024",
+  "type": "match-categorize@1",
+  "chapterId": "iesc1-ch8",
+  "difficulty": "easy",
+  "topicId": "gold-foil-nucleus",
+  "bloomLevel": "understand",
+  "stem": { "en": "Sort each gold foil result by what it told Rutherford." },
+  "categories": [
+    { "id": "empty", "label": { "en": "Most of an atom is empty space" } },
+    { "id": "centre", "label": { "en": "Positive charge sits in a tiny centre" } }
+  ],
+  "chips": [
+    { "id": "chip-straight", "text": { "en": "Most particles went straight through" }, "correctCategoryId": "empty" },
+    { "id": "chip-sharp", "text": { "en": "Some particles turned sharply" }, "correctCategoryId": "centre" },
+    { "id": "chip-back", "text": { "en": "A few particles bounced almost straight back" }, "correctCategoryId": "centre" },
+    { "id": "chip-behind", "text": { "en": "Most flashes were straight behind the foil" }, "correctCategoryId": "empty" },
+    { "id": "chip-thick", "text": { "en": "Most particles got through a foil many atoms thick" }, "correctCategoryId": "empty" }
+  ],
+  "explanation": { "en": "Particles that go straight on met nothing that pushed them, so most of the atom is empty. Even a foil many atoms thick let most of them through, so each atom must be mostly empty. A sharp turn or a bounce back needs a very strong push. Only positive charge packed into a tiny centre can give it." },
+  "hints": [
+    { "en": "Which results need a strong push, and which show that nothing pushed?" }
+  ],
+  "tags": ["gold-foil", "evidence", "nucleus"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

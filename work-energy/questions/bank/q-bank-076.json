@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-076",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "potential-energy",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Eight bricks lie flat on the ground, side by side. Each brick has a mass of $2\\ \\mathrm{kg}$ and is $10\\ \\mathrm{cm}$ thick. A mason stacks them, one on top of another, into a single column. He lifts each brick slowly. Take $g = 10\\ \\mathrm{m/s^2}$. What is the least total work he must do, in joules?"
+  },
+  "expectedValue": 56,
+  "tolerance": 0.5,
+  "unit": "J",
+  "explanation": {
+    "en": "Lifting slowly, the work on each brick equals the gain in its potential energy, $mgh$, where $h$ is how far that brick rises. The bottom brick stays on the ground: $h = 0$. The second rises $0.1\\ \\mathrm{m}$, the third $0.2\\ \\mathrm{m}$, and so on up to the eighth, which rises $0.7\\ \\mathrm{m}$. Total rise: $0 + 0.1 + 0.2 + \\dots + 0.7 = 2.8\\ \\mathrm{m}$. Work $= 2 \\times 10 \\times 2.8 = 56\\ \\mathrm{J}$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-076.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Each brick gains $mgh$, where $h$ is how far that brick rises, not the height of the whole column."
+    },
+    {
+      "en": "The bottom brick does not rise at all. The next one rises by $10\\ \\mathrm{cm}$, the height of one brick."
+    },
+    {
+      "en": "Add the rises: $0 + 0.1 + 0.2 + \\dots$ up to the eighth brick."
+    }
+  ],
+  "tags": [
+    "potential-energy",
+    "only-height-counts",
+    "sum-of-parts"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 72,
+      "feedback": {
+        "en": "This lifts the bottom brick too, or counts eight rises. The bottom brick stays on the ground, so there are seven rises."
+      }
+    },
+    {
+      "value": 112,
+      "feedback": {
+        "en": "This lifts all eight bricks through $0.7\\ \\mathrm{m}$. Each brick rises a different height."
+      }
+    },
+    {
+      "value": 14,
+      "feedback": {
+        "en": "This is the work for the top brick only. Every brick except the bottom one is lifted."
+      }
+    }
+  ]
+}

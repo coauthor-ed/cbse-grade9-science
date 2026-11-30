@@ -3,7 +3,7 @@
 <!-- STEP -->
 ## The speed is squared
 
-Double the speed of the car: $\tfrac{1}{2}m(2v)^2 = 4 \times \tfrac{1}{2}mv^2$.
+Earlier you predicted how much more kinetic energy the car has at twice the speed. Now check your prediction. Double the speed of the car: $\tfrac{1}{2}m(2v)^2 = 4 \times \tfrac{1}{2}mv^2$.
 
 **Twice the speed gives four times the kinetic energy.**
 

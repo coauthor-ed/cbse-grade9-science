@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-012",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "work-energy-theorem-and-forms",
+  "bloomLevel": "evaluate",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "When an electric water pump lifts water into an overhead tank, electrical energy is converted into mechanical energy."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "Energy can be transferred from one object to another only when the two objects are in direct physical contact."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "When negative net work is done on an object by opposing forces, the kinetic energy of the object decreases."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "A flying bird possesses both kinetic energy due to its motion and gravitational potential energy due to its height."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "An electric pump converts electrical energy into mechanical energy of the moving water. Energy can be transferred across empty space without contact, such as solar radiation from the Sun traveling across the vacuum of space. By the work-energy theorem ($W = \\Delta K$), negative work reduces kinetic energy. A flying bird is in motion and above ground level, so it possesses both kinetic energy and gravitational potential energy."
+  },
+  "hints": [
+    {
+      "en": "Consider how sunlight travels across the vacuum of space to reach the Earth."
+    },
+    {
+      "en": "Think about what forms of mechanical energy an object high in the air and moving forward has."
+    }
+  ],
+  "tags": [
+    "energy-transfer",
+    "energy-transformation",
+    "work-energy-theorem",
+    "mechanical-energy"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

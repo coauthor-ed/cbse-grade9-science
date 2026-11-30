@@ -27,7 +27,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "Water moves here, not the salt. The cells lose water and do not burst."
-      }
+      },
+      "misconception": "solute-crosses-membrane"
     },
     {
       "id": "b",
@@ -36,7 +37,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Yes. The solution outside has far more solute than the inside of the cell."
+        "en": "Yes, that is right."
       }
     },
     {
@@ -68,5 +69,32 @@
     {
       "en": "Which way does water move when there is more solute outside the cell?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Salt and sugar pass into the cells, and the cells swell until they burst."
+      },
+      "feedback": {
+        "en": "The salt and sugar stay outside. Water leaves the cells, so they shrink."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "There is far more solute outside the cell, so water moves out of it."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Bacteria and fungi need light to grow, and the strong solution blocks it."
+      },
+      "feedback": {
+        "en": "Bacteria and fungi in a closed jar grow without light."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

@@ -87,7 +87,8 @@ export class PickTheInstrumentGame extends GameBoard {
       this.root.querySelectorAll('.pi-opts button').forEach((x) => { x.disabled = true; });
       if (this._round === ROUNDS.length - 1) { this._won = true; finishGame(this); } else this.root.querySelector('.pi-next').hidden = false;
     } else {
-      b.setAttribute('data-bad', ''); say.textContent = `Not this one. ${r.key === 'light' && r.n.includes('living') ? 'Think about whether the specimen stays alive.' : 'Look where the dot sits on the strip, then try again.'}`;
+      b.setAttribute('data-bad', ''); const living = r.key === 'light' && r.n.includes('living');
+      say.textContent = `Not this one. ${living && b.dataset.k === 'eye' ? 'Your eye sees it only as a speck. To watch it change shape and move, you need it magnified while it is alive.' : living ? 'Think about whether the specimen stays alive.' : 'Look where the dot sits on the strip, then try again.'}`;
     }
     this.relayout?.();
   }

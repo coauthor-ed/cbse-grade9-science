@@ -1,0 +1,99 @@
+{
+  "id": "q-bank-002",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch2",
+  "topicId": "cell-and-organisation",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each item by its level of organisation."
+  },
+  "categories": [
+    {
+      "id": "cat-cell",
+      "label": {
+        "en": "Cell"
+      }
+    },
+    {
+      "id": "cat-tissue",
+      "label": {
+        "en": "Tissue"
+      }
+    },
+    {
+      "id": "cat-organ",
+      "label": {
+        "en": "Organ"
+      }
+    },
+    {
+      "id": "cat-system",
+      "label": {
+        "en": "Organ system"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "A fish egg"
+      },
+      "correctCategoryId": "cat-cell"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "The trachea"
+      },
+      "correctCategoryId": "cat-organ"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "Similar cells doing the same work together"
+      },
+      "correctCategoryId": "cat-tissue"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "The respiratory system"
+      },
+      "correctCategoryId": "cat-system"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "One bacterium"
+      },
+      "correctCategoryId": "cat-cell"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "The nasal cavity"
+      },
+      "correctCategoryId": "cat-organ"
+    }
+  ],
+  "explanation": {
+    "en": "A fish egg and a bacterium are single cells. A group of similar cells doing the same work is a tissue. The trachea and the nasal cavity are organs. Together with other organs they form the respiratory system, which is an organ system."
+  },
+  "hints": [
+    {
+      "en": "Which items are one cell, and which are made of many parts?"
+    }
+  ],
+  "tags": [
+    "levels-of-organisation"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:23.007Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

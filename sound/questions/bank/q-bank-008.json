@@ -1,0 +1,145 @@
+{
+  "id": "q-bank-008",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "sound-production-and-vibration",
+  "bloomLevel": "understand",
+  "prompt": {
+    "en": "Describe how sound is produced when a human speaks or sings. In your answer, identify the organ responsible, the specific vibrating structures within it, and how air from the lungs causes them to vibrate."
+  },
+  "rubric": [
+    {
+      "id": "voice-box-larynx",
+      "label": {
+        "en": "Identifies the larynx (voice box) in the throat as the organ producing sound"
+      },
+      "level1": {
+        "en": "Name the organ in the upper neck or throat responsible for human voice production."
+      },
+      "clue": {
+        "en": "In humans, sound is produced by the voice box, scientifically called the larynx, located at the upper end of the windpipe."
+      },
+      "level2Template": {
+        "en": "In humans, sound is produced by the voice box, scientifically known as the ___."
+      },
+      "accepted": [
+        "larynx",
+        "voice box",
+        "human larynx",
+        "larynx or voice box"
+      ]
+    },
+    {
+      "id": "vocal-cords-slit",
+      "label": {
+        "en": "States that two vocal cords are stretched across the larynx leaving a narrow slit between them"
+      },
+      "level1": {
+        "en": "What specific muscular folds or cords are stretched inside the voice box?"
+      },
+      "clue": {
+        "en": "Two vocal cords are stretched across the larynx such that a narrow slit is left between them for air to pass."
+      },
+      "level2Template": {
+        "en": "Inside the larynx, two muscular bands called ___ are stretched leaving a narrow slit between them."
+      },
+      "accepted": [
+        "vocal cords",
+        "vocal folds",
+        "vocal cord membranes"
+      ]
+    },
+    {
+      "id": "forced-air-vibration",
+      "label": {
+        "en": "Explains that air forced from the lungs through the narrow slit makes the vocal cords vibrate"
+      },
+      "level1": {
+        "en": "How does the air stream from the lungs cause the vocal cords to produce sound?"
+      },
+      "clue": {
+        "en": "When the lungs force air through the narrow slit between the vocal cords, the cords vibrate rapidly to produce sound."
+      },
+      "level2Template": {
+        "en": "When the lungs force air through the narrow slit, the vocal cords begin to ___, producing sound."
+      },
+      "accepted": [
+        "vibrate",
+        "vibrate rapidly",
+        "oscillate",
+        "move to and fro"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "Human voice production is a mechanical process driven by lung airflow and muscular folds in the throat."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Sound-producing organ"
+      },
+      "text": {
+        "en": "Sound is produced in the throat by the voice box, scientifically known as the ___."
+      },
+      "rubricId": "voice-box-larynx"
+    },
+    {
+      "eyebrow": {
+        "en": "Vibrating structures"
+      },
+      "text": {
+        "en": "Inside this organ, two elastic bands of tissue called the ___ are stretched with a narrow slit between them."
+      },
+      "rubricId": "vocal-cords-slit"
+    },
+    {
+      "eyebrow": {
+        "en": "Mechanism of vibration"
+      },
+      "text": {
+        "en": "When the lungs force air through this narrow opening, the cords ___ to produce audible sound waves."
+      },
+      "rubricId": "forced-air-vibration"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "In humans, sound is produced by the larynx, commonly called the voice box, located at the upper end of the windpipe. Inside the larynx, two vocal cords are stretched across in such a way that a narrow slit is left between them for the passage of air. When the lungs force air through this slit, the vocal cords vibrate rapidly. This vibration disturbs the air column above, producing audible speech or singing."
+  },
+  "hints": [
+    {
+      "en": "Name the voice box located at the top of the windpipe."
+    },
+    {
+      "en": "Describe the two elastic cords stretched across it and the narrow slit between them."
+    },
+    {
+      "en": "Explain what air expelled by the lungs does when it is forced through that narrow slit."
+    }
+  ],
+  "tags": [
+    "vocal-cords",
+    "larynx",
+    "voice-box",
+    "sound-production",
+    "human-speech"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

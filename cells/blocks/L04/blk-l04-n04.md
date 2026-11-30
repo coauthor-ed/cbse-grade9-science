@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## Rhoeo Under Sugar
 
-Rhoeo cells have a coloured inner content, which makes this easy to see. Drag **Minutes in sugar** from 0 to 30 and watch one cell.
+Rhoeo cells have a coloured inner content, which makes this easy to see. <!-- CUE:focus.all -->Drag **Minutes in sugar** from 0 to 30 and watch one cell.
 
 The outer boundary stays exactly where it was. The coloured content shrinks, and the space between the inner and outer boundaries grows.
 

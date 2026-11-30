@@ -1,0 +1,88 @@
+{
+  "id": "q-bank-049",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "human-reproductive-systems",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Sort each feature by whether it describes a human sperm or a human egg."
+  },
+  "categories": [
+    {
+      "id": "sperm",
+      "label": {
+        "en": "Human sperm"
+      }
+    },
+    {
+      "id": "egg",
+      "label": {
+        "en": "Human egg"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-motile-tail",
+      "text": {
+        "en": "Swims with a long tail"
+      },
+      "correctCategoryId": "sperm"
+    },
+    {
+      "id": "chip-stored-nutrients",
+      "text": {
+        "en": "Large cell with stored food"
+      },
+      "correctCategoryId": "egg"
+    },
+    {
+      "id": "chip-millions-produced",
+      "text": {
+        "en": "Made in millions in the testes"
+      },
+      "correctCategoryId": "sperm"
+    },
+    {
+      "id": "chip-one-released",
+      "text": {
+        "en": "Usually one is released each month"
+      },
+      "correctCategoryId": "egg"
+    },
+    {
+      "id": "chip-tiny-head",
+      "text": {
+        "en": "Very small, with a head that holds the genetic material"
+      },
+      "correctCategoryId": "sperm"
+    },
+    {
+      "id": "chip-non-motile",
+      "text": {
+        "en": "Cannot move by itself"
+      },
+      "correctCategoryId": "egg"
+    }
+  ],
+  "explanation": {
+    "en": "Sperm and eggs differ in size, number and structure. A sperm is very small, has no stored food, and swims with its long tail. Millions are made. An egg is large, stores food, and cannot move by itself. From puberty, usually one mature egg is released each month."
+  },
+  "hints": [
+    {
+      "en": "Think about how each cell moves and how many of each are made."
+    },
+    {
+      "en": "Ask which cell must hold stored food for a new life."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: chips and explanation in plain words (no whiplike, microscopic, streamlined, non-motile)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

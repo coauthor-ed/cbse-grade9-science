@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-056",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "menstrual-cycle-and-pregnancy",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "An egg is released but not fertilised. For about how long does it stay alive?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "About 3 to 7 days"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "3 to 7 days is how long a period usually lasts. The egg itself lives about a day."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "About 14 days"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "In a 28-day cycle, the egg is often released around day 14. That is a day in the cycle, not how long the egg lives."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "About one day"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. An egg that is not fertilised stays alive for about a day, and then it breaks down."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "About 28 days"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "28 days is a common length for the whole cycle, not for the life of the egg."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "If an egg is not fertilised, it stays alive for about a day and then breaks down. The thick lining of the uterus is then not needed, so it is shed with some blood. This is menstruation, or a period."
+  },
+  "hints": [
+    {
+      "en": "Think of a short time, much shorter than a period."
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: option ids a-d, key moved to c, plain feedback (no luteal phase, viable, ovum)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

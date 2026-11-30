@@ -1,0 +1,33 @@
+{
+  "id": "q-bank-010",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "work-energy-theorem-and-forms",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Which form of energy does each thing mainly have?"
+  },
+  "categories": [
+    { "id": "chemical", "label": { "en": "Chemical energy" } },
+    { "id": "thermal", "label": { "en": "Thermal energy" } },
+    { "id": "electrical", "label": { "en": "Electrical energy" } },
+    { "id": "sound", "label": { "en": "Sound energy" } }
+  ],
+  "chips": [
+    { "id": "chip-diesel", "text": { "en": "Diesel in a truck's tank" }, "correctCategoryId": "chemical" },
+    { "id": "chip-tea", "text": { "en": "A cup of hot tea" }, "correctCategoryId": "thermal" },
+    { "id": "chip-wire", "text": { "en": "A current in a copper wire" }, "correctCategoryId": "electrical" },
+    { "id": "chip-sitar", "text": { "en": "The notes from a sitar" }, "correctCategoryId": "sound" },
+    { "id": "chip-roti", "text": { "en": "A roti you are about to eat" }, "correctCategoryId": "chemical" },
+    { "id": "chip-iron", "text": { "en": "A hot iron for pressing clothes" }, "correctCategoryId": "thermal" }
+  ],
+  "explanation": {
+    "en": "Fuels and food store chemical energy (diesel, roti). Hot bodies have thermal energy (hot tea, a hot iron). A current in a wire carries electrical energy. The notes from a sitar carry sound energy through the air."
+  },
+  "hints": [
+    { "en": "Ask: is it a fuel or food, something hot, a current, or something you hear?" }
+  ],
+  "tags": ["energy-forms", "classification"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

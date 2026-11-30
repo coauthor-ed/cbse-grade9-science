@@ -12,7 +12,8 @@
       "text": {
         "en": "In both places, because both walls are hard."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "every-reflection-is-echo"
     },
     {
       "id": "b",
@@ -26,7 +27,14 @@
       "text": {
         "en": "Only where it takes 0.06 s, because a nearer wall gives a stronger reflection."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "louder-reflection-is-the-echo",
+      "probe": {
+        "en": "Is the question about how strong the reflection is, or about whether you hear it apart from your shout? How soon after the shout does each reflection arrive?"
+      },
+      "feedback": {
+        "en": "A near wall does reflect well, but its reflection is back only 0.06 s after your shout. That is less than 0.1 s, so it mixes with the shout and is not heard apart."
+      }
     },
     {
       "id": "d",
@@ -60,5 +68,32 @@
     "flags": [],
     "reviewedAt": "2026-10-21T17:55:58.326Z",
     "reviewedBy": "review-bar"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A farther wall reflects sound more strongly than a nearer one."
+      },
+      "feedback": {
+        "en": "Both walls are hard and both reflect well. What decides it is how long after the shout the reflection arrives."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A sound must travel at least 340 m before it can be reflected."
+      },
+      "feedback": {
+        "en": "Sound reflects from a wall at any distance. A near wall reflects too; its reflection just comes back very soon."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "1.2 s is more than 0.1 s but 0.06 s is less, so only the 1.2 s reflection arrives late enough to stand apart from the shout."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

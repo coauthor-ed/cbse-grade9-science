@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-071",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-crystal",
+  "bloomLevel": "evaluate",
+  "prompt": { "en": "A grain of salt is full of charged ions. Yet the grain as a whole has no charge. Explain why." },
+  "rubric": [
+    {
+      "id": "ions",
+      "label": { "en": "Says the grain is made of positive sodium ions and negative chloride ions, formed when one electron moved from each sodium atom to a chlorine atom" },
+      "level1": { "en": "How did the sodium and chloride ions get their charges?" },
+      "clue": { "en": "One electron moved from each sodium atom to a chlorine atom, giving $\\text{Na}^{+}$ and $\\text{Cl}^{-}$." },
+      "level2Template": { "en": "One electron moved from each sodium atom to a ___ atom, so the grain holds $\\text{Na}^{+}$ and $\\text{Cl}^{-}$ ions." },
+      "accepted": ["chlorine", "chloride"]
+    },
+    {
+      "id": "ratio",
+      "label": { "en": "Says the crystal has one sodium ion for every chloride ion, a 1:1 ratio, as NaCl shows" },
+      "level1": { "en": "How many sodium ions are there for each chloride ion in the crystal?" },
+      "clue": { "en": "The formula NaCl gives the ratio 1:1: one $\\text{Na}^{+}$ for every $\\text{Cl}^{-}$." },
+      "level2Template": { "en": "The crystal has ___ sodium ion for every chloride ion." },
+      "accepted": ["one", "1"]
+    },
+    {
+      "id": "cancel",
+      "label": { "en": "Says each +1 is cancelled by a -1, because every electron one atom lost another atom gained, so the charges add up to zero" },
+      "level1": { "en": "What happens when you add the charges of one $\\text{Na}^{+}$ and one $\\text{Cl}^{-}$?" },
+      "clue": { "en": "Every electron that a sodium atom lost, a chlorine atom gained. So +1 and -1 cancel all through the grain." },
+      "level2Template": { "en": "Each +1 is cancelled by a -1, so the charges of the grain add up to ___." },
+      "accepted": ["zero", "0", "nothing"]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "Where the charges come from" }, "text": { "en": "One electron moved from each sodium atom to a ___ atom, so the grain holds $\\text{Na}^{+}$ and $\\text{Cl}^{-}$ ions." }, "rubricId": "ions" },
+    { "eyebrow": { "en": "How many of each" }, "text": { "en": "The crystal has ___ sodium ion for every chloride ion." }, "rubricId": "ratio" },
+    { "eyebrow": { "en": "Plus and minus cancel" }, "text": { "en": "Each +1 is cancelled by a -1, so the charges of the grain add up to ___." }, "rubricId": "cancel" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "mode": "full-answer",
+  "explanation": { "en": "The grain is made of $\\text{Na}^{+}$ and $\\text{Cl}^{-}$ ions. They formed when one electron moved from each sodium atom to a chlorine atom. Every electron that a sodium atom lost, a chlorine atom gained. So the crystal has one $\\text{Na}^{+}$ for every $\\text{Cl}^{-}$, as the formula NaCl shows. Each +1 is cancelled by a -1, so the charges of the whole grain add up to zero." },
+  "hints": [
+    { "en": "How did each ion get its charge?" },
+    { "en": "How many sodium ions are there for each chloride ion?" },
+    { "en": "What do +1 and -1 add up to?" }
+  ],
+  "tags": ["crystal", "charge-balance", "formula-unit"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

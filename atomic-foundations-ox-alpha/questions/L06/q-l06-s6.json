@@ -19,21 +19,32 @@
       "text": {
         "en": "Bohr said that electrons do not move, so they do not accelerate and give out no light."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "electrons-stuck-in-place",
+      "feedback": {
+        "en": "Bohr's electrons still move. In his model an electron in a shell keeps going round, and what he assumed is that it does not lose energy while it does so."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Bohr said that shells are solid rings that hold each electron in place, like a bead on a wire."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "electrons-stuck-in-place",
+      "feedback": {
+        "en": "A shell is not a solid ring. It is an allowed energy, and the electron keeps moving in it. Nothing holds the electron in place like a bead on a wire."
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "Bohr proved that moving charges can never give out light, so Rutherford's worry was simply a mistake."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Bohr did not prove anything about moving charges. He assumed, as a postulate, that an electron in a shell keeps its energy, and the assumption was kept because it explained experiments."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -54,6 +65,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Bohr assumed, without proof, that an electron in a shell does not lose energy, and the assumption was kept because it explained experiments."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Bohr proved by experiment that an electron in a shell gives out no light."
+      },
+      "feedback": {
+        "en": "Bohr did not prove it. He assumed it as a postulate, and the model was kept because it explained experiments, not because the assumption was shown to be true."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Bohr's electrons are not accelerating, because they stay on their shells."
+      },
+      "feedback": {
+        "en": "An electron in a shell still goes round in a circle, so its direction keeps changing. Bohr's change was to assume that such an electron loses no energy, not that it stopped accelerating."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

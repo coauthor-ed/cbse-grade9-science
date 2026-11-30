@@ -1,0 +1,98 @@
+{
+  "id": "q-bank-056",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "levers-and-classes",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Classify each everyday tool according to its class of lever."
+  },
+  "categories": [
+    {
+      "id": "class-1",
+      "label": {
+        "en": "Class I (Fulcrum between load and effort)"
+      }
+    },
+    {
+      "id": "class-2",
+      "label": {
+        "en": "Class II (Load between fulcrum and effort)"
+      }
+    },
+    {
+      "id": "class-3",
+      "label": {
+        "en": "Class III (Effort between fulcrum and load)"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-crowbar",
+      "text": {
+        "en": "Crowbar"
+      },
+      "correctCategoryId": "class-1"
+    },
+    {
+      "id": "chip-bottle-opener",
+      "text": {
+        "en": "Bottle opener"
+      },
+      "correctCategoryId": "class-2"
+    },
+    {
+      "id": "chip-tweezers",
+      "text": {
+        "en": "Tweezers"
+      },
+      "correctCategoryId": "class-3"
+    },
+    {
+      "id": "chip-lemon-squeezer",
+      "text": {
+        "en": "Lemon squeezer"
+      },
+      "correctCategoryId": "class-2"
+    },
+    {
+      "id": "chip-scissors",
+      "text": {
+        "en": "Scissors"
+      },
+      "correctCategoryId": "class-1"
+    },
+    {
+      "id": "chip-broom",
+      "text": {
+        "en": "Sweeping broom"
+      },
+      "correctCategoryId": "class-3"
+    }
+  ],
+  "explanation": {
+    "en": "Crowbars and scissors are Class I levers because the pivot (fulcrum) sits between the effort and the load. Bottle openers and lemon squeezers are Class II levers because the load sits between the hinge (fulcrum) and the handles (effort). Tweezers and sweeping brooms are Class III levers because the effort is applied between the pivot and the load."
+  },
+  "hints": [
+    {
+      "en": "Identify which part serves as the pivot, where your hands apply force, and where the load is acted upon."
+    },
+    {
+      "en": "If the pivot is in the middle, it is Class I; if the object being pressed or lifted is in the middle, it is Class II; if force is applied between the pivot and the outer end, it is Class III."
+    }
+  ],
+  "tags": [
+    "levers",
+    "lever-classification",
+    "simple-machines",
+    "everyday-tools"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

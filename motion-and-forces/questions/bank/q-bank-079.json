@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-079",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "first-law-and-inertia",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A loaded cart and an empty cart move at the same speed. The same braking force acts on each. Which takes longer to stop?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Loaded: it slows down less"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The same force gives a larger mass a smaller acceleration, so it loses speed more slowly."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Both, as the force is equal"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The force is equal, but the masses are not. The acceleration is F / m, so it differs."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Empty: it slows down less"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The empty cart has the smaller mass, so the same force slows it down more."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Loaded: gravity pulls it more"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Gravity acts downward. It does not change how fast the cart loses speed along the road."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The braking force is the same, so a = F / m is smaller for the larger mass. The loaded cart loses speed more slowly. It takes longer to stop."
+  },
+  "hints": [
+    {
+      "en": "Compare a = F / m for the two masses."
+    }
+  ],
+  "tags": [
+    "inertia",
+    "mass",
+    "second-law-of-motion"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:15.429Z"
+  }
+}

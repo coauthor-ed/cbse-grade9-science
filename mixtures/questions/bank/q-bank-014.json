@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-014",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "concentration-solubility",
+  "bloomLevel": "apply",
+  "stem": { "en": "Water is added to 100 mL of a 10 % m/v sugar solution until it makes 250 mL. Find the new % m/v." },
+  "expectedValue": 4,
+  "tolerance": 0.05,
+  "unit": "% m/v",
+  "wrongValues": [
+    { "value": 10, "feedback": { "en": "10 g is the mass of sugar, and it does not change. Divide it by the new volume and multiply by 100." } },
+    { "value": 6.67, "feedback": { "en": "You divided by 150 mL, the volume of water added. Divide by the whole 250 mL." } }
+  ],
+  "explanation": { "en": "100 mL of 10 % m/v holds 10 g of sugar. Adding water does not change the sugar, so the flask holds 10 g in 250 mL. New percentage = (10 g / 250 mL) x 100 = 4 % m/v." },
+  "hints": [
+    { "en": "How many grams of sugar are in the first 100 mL?" },
+    { "en": "Does adding water change the mass of sugar?" }
+  ],
+  "tags": ["concentration", "dilution"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten (dead feedback map); dilution item"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

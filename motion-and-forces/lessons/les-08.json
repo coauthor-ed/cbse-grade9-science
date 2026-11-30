@@ -22,6 +22,9 @@
       "blockRef": "questions/L08/q-l08-s6.json"
     },
     {
+      "blockRef": "blocks/L08/blk-l08-w01.json"
+    },
+    {
       "blockRef": "blocks/L08/blk-l08-s4.json"
     },
     {
@@ -37,7 +40,16 @@
       "blockRef": "blocks/L08/blk-l08-n03.json"
     },
     {
-      "blockRef": "questions/L08/q-l08-s5.json"
+      "blockRef": "questions/L08/q-l08-s5.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "steady-speed-no-acceleration": "detours/L08-d-turning-is-accelerating.json",
+          "default": null
+        },
+        "rejoin": "retry",
+        "unless": "retired"
+      }
     },
     {
       "blockRef": "questions/L08/q-l08-n01.json"

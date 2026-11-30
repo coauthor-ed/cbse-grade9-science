@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## Pick the shoots
 
-Watch a gardener at work. Overgrown branches are often cut at the end of the plant's growing season. Shoots for planting are collected in the morning.
+Watch a gardener at work. Overgrown branches are often cut at the end of the plant's growing season. <!-- CUE:focus.shoot -->Shoots for planting are collected in the morning.
 
 <!-- STEP -->
 ## Count the nodes
@@ -16,7 +16,7 @@ Remove the leaves from the lower half of the cutting, and leave the upper ones o
 <!-- STEP -->
 ## Plant it at a slant
 
-Push the cutting into soil mixed with compost, up to about half its length, at about 45-60° from the soil surface. Move the slider to set the angle.
+Push the cutting into soil mixed with compost, up to about half its length, at about 45-60° from the soil surface. <!-- CUE:focus.all -->Move the slider to set the angle.
 
 <!-- STEP -->
 ## Water it and watch

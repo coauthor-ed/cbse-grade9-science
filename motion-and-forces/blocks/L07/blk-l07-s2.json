@@ -14,7 +14,8 @@
     },
     {
       "id": "b",
-      "text": "Twice as far"
+      "text": "Twice as far",
+      "misconception": "stopping-distance-proportional-to-speed"
     },
     {
       "id": "c",
@@ -23,6 +24,37 @@
   ],
   "correctOptionId": "c",
   "deferVerdict": true,
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "In $v^2 = u^2 + 2as$ the speed is squared, so the braking distance grows faster than the speed."
+      },
+      "feedback": {
+        "en": "Right. When the car stops, $v = 0$, so $0 = u^2 - 8s$ and $s = u^2 / 8$. Twice the speed makes $u^2$, and so the distance, $2 \\times 2 = 4$ times as large."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The faster car brakes for twice as long, so it goes twice as far."
+      },
+      "feedback": {
+        "en": "The braking time does double: 54 km/h is 15 m/s, which takes $15 \\div 4 = 3.75$ s to lose, and 30 m/s takes $30 \\div 4 = 7.5$ s. But the faster car also moves twice as fast on average while it brakes, so it covers $2 \\times 2 = 4$ times the distance, not 2 times."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Both cars brake with the same acceleration, so they stop in the same distance."
+      },
+      "feedback": {
+        "en": "The same acceleration takes away the same speed every second, 4 m/s each second. It does not give the same distance. The faster car has 30 m/s to lose instead of 15 m/s, so it brakes for longer and at a higher speed, and needs more road."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
   "simulation": {
     "src": "simulations/L07/StoppingScene.js",
     "position": "right",
@@ -31,9 +63,11 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-135"
     ],
     "model": "claude-opus-5-5",
-    "reviewedBy": null
+    "reviewedBy": null,
+    "reviewedAt": "2026-11-27T17:26:49.225Z"
   }
 }

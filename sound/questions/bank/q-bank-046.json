@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-046",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "echo-and-reverberation",
+  "bloomLevel": "analyse",
+  "assertion": {
+    "en": "Large halls and cinema halls are often fitted with sound-absorbing panels, cushioned seats and curtains."
+  },
+  "reason": {
+    "en": "Too much reverberation makes speech and music hard to understand."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both are true, and R is the reason for A. The panels, seats and curtains absorb sound, which cuts the extra reverberation that makes speech unclear."
+    },
+    "c": {
+      "en": "R is true. When many reflections keep a sound going, each word runs into the next, and speech is hard to follow."
+    },
+    "d": {
+      "en": "A is true. Halls are designed to have the right amount of reverberation, and absorbing panels, cushioned seats and curtains help with this."
+    }
+  },
+  "explanation": {
+    "en": "Both A and R are true, and R explains A. In a big hall, sound reflects many times off the walls, ceiling and floor, and keeps going after the source stops. Too much of this reverberation makes speech and music hard to understand. Soft materials absorb sound, so panels, cushioned seats and curtains cut the unwanted reverberation."
+  },
+  "hints": [
+    {
+      "en": "What happens to a speech in a big hall with bare, hard walls?"
+    },
+    {
+      "en": "Do soft materials reflect sound or absorb it?"
+    }
+  ],
+  "tags": [
+    "reverberation",
+    "sound-absorption"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: old list (compressed fibreboard, rough plaster, heavy draperies) replaced with the source's panels, cushioned seats and curtains; source says rough surfaces scatter sound; key unchanged"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

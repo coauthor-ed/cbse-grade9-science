@@ -12,13 +12,86 @@
   },
   "simulation": {
     "src": "simulations/L05/SlopeCompareScene.js",
-    "position": "right"
+    "position": "right",
+    "whatIf": {
+      "id": "g-l05-slopes",
+      "ask": {
+        "en": "Here A and B start at O at 0 s. A's line reaches 60 m at 6 s, so its velocity is $(60 - 0) \\div (6 - 0) = 10$ m/s. B's line reaches 120 m at 6 s, so its velocity is $(120 - 0) \\div (6 - 0) = 20$ m/s. Pick one change. Before you see it, say A's velocity and B's velocity, in m/s."
+      },
+      "pick": "learner",
+      "params": {
+        "vA": 10,
+        "vB": 20,
+        "sA": 0,
+        "sB": 0,
+        "delayB": 0
+      },
+      "levers": [
+        {
+          "id": "aHigh",
+          "label": {
+            "en": "A's line starts at 40 m"
+          },
+          "world": "aHigh",
+          "why": {
+            "en": "A's line now runs from 40 m at 0 s to 100 m at 6 s. Its slope is $(100 - 40) \\div (6 - 0) = 60 \\div 6 = 10$ m/s, the same as before. For the first 4 s A's line is higher than B's, but B's slope is still $(120 - 0) \\div (6 - 0) = 20$ m/s. A higher line is a larger position, not a larger velocity."
+          },
+          "misconceptions": [
+            {
+              "output": "vA",
+              "misconception": "graph-height-is-velocity"
+            }
+          ]
+        },
+        {
+          "id": "bLate",
+          "label": {
+            "en": "B starts 1 s later"
+          },
+          "world": "bLate",
+          "why": {
+            "en": "B stays at 0 m until 1 s. Then its line rises from 0 m at 1 s to 100 m at 6 s, so its slope is $(100 - 0) \\div (6 - 1) = 100 \\div 5 = 20$ m/s, the same as before. B's line ends lower, at 100 m, only because B moves for 5 s, not 6 s. A's slope is still 10 m/s."
+          }
+        },
+        {
+          "id": "bSlow",
+          "label": {
+            "en": "B's line reaches 50 m at 5 s"
+          },
+          "world": "bSlow",
+          "why": {
+            "en": "B's line now runs from 0 m at 0 s to 50 m at 5 s, so its slope is $(50 - 0) \\div (5 - 0) = 10$ m/s, the same as A's. A and B start together and move at the same velocity, so B's line lies on A's (B is drawn dashed). A's slope is still 10 m/s."
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "id": "vA",
+          "label": {
+            "en": "A's velocity"
+          },
+          "kind": "number",
+          "tol": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "id": "vB",
+          "label": {
+            "en": "B's velocity while it moves"
+          },
+          "kind": "number",
+          "tol": 0.01,
+          "unit": "m/s"
+        }
+      ]
+    }
   },
   "mediaStep": 0,
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null

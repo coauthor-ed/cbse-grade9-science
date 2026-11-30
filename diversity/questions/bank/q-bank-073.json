@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-073",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "classification-changes",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "A virus cannot be placed in any of the five kingdoms."
+  },
+  "reason": {
+    "en": "A virus has no genetic material of its own."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": { "en": "The Reason is false. A virus does contain genetic material, as living things do." },
+    "b": { "en": "Both cannot be true. A virus does contain genetic material." },
+    "d": { "en": "The Assertion is true. Every kingdom holds organisms made of cells, and a virus has no cell." }
+  },
+  "explanation": {
+    "en": "The Assertion is true. Every kingdom holds organisms made of cells, and the first test asks about the cell. A virus has no cell membrane, no cytoplasm and no nucleus, so it cannot enter the system. The Reason is false. A virus does contain genetic material. What it lacks is cellular organisation."
+  },
+  "hints": [
+    { "en": "A virus is like living things in one way. Which way?" }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": ["classification-changes", "virus", "five-kingdoms"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

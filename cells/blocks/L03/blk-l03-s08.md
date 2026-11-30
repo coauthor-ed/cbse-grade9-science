@@ -13,6 +13,6 @@ Now there is more sugar on the right, and so less water there for each bit of su
 <!-- STEP -->
 ## When the net flow stops
 
-The right side gets more dilute as water arrives. When the two sides are equal, water still crosses, but equally both ways. Try the slider, then set the two sides the same.
+The right side gets more dilute as water arrives. When the two sides are equally dilute (the same water for each bit of sugar), water still crosses, but equally both ways. <!-- CUE:focus.all -->Try the slider, then set the two sides the same.
 
 **Osmosis is the diffusion of water across a selectively permeable membrane.**

@@ -1,0 +1,86 @@
+{
+  "id": "q-bank-050",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "echo-and-reverberation",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Rohan stands between two tall, parallel cliffs in a valley. He fires a starting pistol. He hears the first echo after $1.5\\ \\mathrm{s}$ and the second echo after $2.5\\ \\mathrm{s}$. Sound travels at $340\\ \\mathrm{m/s}$. How far apart are the cliffs? And how many seconds after the shot does he hear the third echo?"
+  },
+  "options": [
+    {
+      "id": "opt-680m-4s",
+      "text": {
+        "en": "Cliff separation is $680\\ \\mathrm{m}$; third echo arrives at $4.0\\ \\mathrm{s}$."
+      },
+      "feedback": {
+        "en": "Correct! The distances to the cliffs are $d_1 = 340 \\times 1.5 / 2 = 255\\ \\mathrm{m}$ and $d_2 = 340 \\times 2.5 / 2 = 425\\ \\mathrm{m}$, so the cliff separation is $255 + 425 = 680\\ \\mathrm{m}$. The third echo corresponds to waves bouncing between both cliffs and returning, covering a total distance of $2(d_1 + d_2) = 1360\\ \\mathrm{m}$ in $t_1 + t_2 = 1.5 + 2.5 = 4.0\\ \\mathrm{s}$."
+      }
+    },
+    {
+      "id": "opt-1360m-4s",
+      "text": {
+        "en": "Cliff separation is $1360\\ \\mathrm{m}$; third echo arrives at $4.0\\ \\mathrm{s}$."
+      },
+      "feedback": {
+        "en": "The value $1360\\ \\mathrm{m}$ is the sum of the two round-trip distances ($2d_1 + 2d_2$). The physical distance between the cliffs is half of that total, which is $d_1 + d_2 = 680\\ \\mathrm{m}$."
+      }
+    },
+    {
+      "id": "opt-680m-5s",
+      "text": {
+        "en": "Cliff separation is $680\\ \\mathrm{m}$; third echo arrives at $5.0\\ \\mathrm{s}$."
+      },
+      "feedback": {
+        "en": "While the cliff separation is $680\\ \\mathrm{m}$, the third echo does not take twice the second echo's time. It reflects across both cliffs, arriving at $t_1 + t_2 = 4.0\\ \\mathrm{s}$, not $5.0\\ \\mathrm{s}$."
+      }
+    },
+    {
+      "id": "opt-170m-3s",
+      "text": {
+        "en": "Cliff separation is $170\\ \\mathrm{m}$; third echo arrives at $3.0\\ \\mathrm{s}$."
+      },
+      "feedback": {
+        "en": "The separation between the two cliffs is the sum of the two distances ($d_1 + d_2$), not their difference ($d_2 - d_1$)."
+      }
+    }
+  ],
+  "correctOptionId": "opt-680m-4s",
+  "explanation": {
+    "en": "For sound reflecting from a cliff, $2d = v \\times t$. The distance to the nearer cliff is $d_1 = (340\\ \\mathrm{m/s} \\times 1.5\\ \\mathrm{s}) / 2 = 255\\ \\mathrm{m}$, and the distance to the further cliff is $d_2 = (340\\ \\mathrm{m/s} \\times 2.5\\ \\mathrm{s}) / 2 = 425\\ \\mathrm{m}$. The total separation between the cliffs is $D = d_1 + d_2 = 255\\ \\mathrm{m} + 425\\ \\mathrm{m} = 680\\ \\mathrm{m}$. The third echo is produced by sound reflecting off one cliff, travelling across the canyon, reflecting off the opposite cliff, and returning to Rohan. The total distance travelled is $2D = 1360\\ \\mathrm{m}$, taking $t_3 = 1360 / 340 = 4.0\\ \\mathrm{s}$ (which equals $t_1 + t_2 = 1.5 + 2.5 = 4.0\\ \\mathrm{s}$)."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-050.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Use the round-trip formula $2d = v \\times t$ to calculate the distance from Rohan to each cliff."
+    },
+    {
+      "en": "Add the two individual distances together to get the total distance between the cliffs."
+    },
+    {
+      "en": "Consider the path of sound that bounces off one cliff, travels across to the other cliff, and returns."
+    }
+  ],
+  "tags": [
+    "echo",
+    "parallel-cliffs",
+    "multiple-reflections",
+    "round-trip-time"
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: stem split into short sentences (register, 32 words); key unchanged"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

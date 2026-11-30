@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-006",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "earth-spheres-linked",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "The air over the Earth gets warmer for many years. Put the chain of changes in order, from the first to the last."
+  },
+  "items": [
+    {
+      "id": "step-3",
+      "text": {
+        "en": "Sea levels rise and low-lying coasts flood."
+      }
+    },
+    {
+      "id": "step-1",
+      "text": {
+        "en": "The temperature of the atmosphere rises."
+      }
+    },
+    {
+      "id": "step-4",
+      "text": {
+        "en": "Plants and animals lose their habitats."
+      }
+    },
+    {
+      "id": "step-2",
+      "text": {
+        "en": "Glaciers and polar ice melt faster."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-1",
+    "step-2",
+    "step-3",
+    "step-4"
+  ],
+  "explanation": {
+    "en": "A warmer atmosphere speeds up the melting of glaciers and polar ice in the cryosphere. The melted ice raises sea levels and floods low-lying coasts, and living things in the biosphere can lose their habitats."
+  },
+  "hints": [
+    {
+      "en": "Start with the change that begins the chain, then ask what the warmer air does to ice."
+    }
+  ],
+  "estimatedTimeSec": 90,
+  "tags": [
+    "spheres",
+    "disturbance",
+    "cascade"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

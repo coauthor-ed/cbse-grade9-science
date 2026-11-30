@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-003",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "mixture-tests",
+  "bloomLevel": "apply",
+  "stem": { "en": "Turmeric powder is stirred into water. A beam path shows. After ten minutes a yellow layer forms. What kind of mixture is it?" },
+  "options": [
+    { "id": "a", "text": { "en": "Homogeneous, it looks even" }, "feedback": { "en": "It looked even at first, but its parts settled. A solution never does that." } },
+    { "id": "b", "text": { "en": "Heterogeneous, its parts settle" } },
+    { "id": "c", "text": { "en": "A solution, it was stirred well" }, "feedback": { "en": "Stirring spreads the powder, but it does not make it dissolve." } },
+    { "id": "d", "text": { "en": "Homogeneous, no grains are seen" }, "feedback": { "en": "The beam and the layer both show separate parts, even if your eye misses them." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "Two tests found separate parts. The beam path shows particles that scatter light, and the yellow layer shows parts that settle. A solution shows neither, so this mixture is heterogeneous." },
+  "hints": [
+    { "en": "Would salt water show a beam path or form a layer?" }
+  ],
+  "tags": ["heterogeneous", "three-tests"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten for L01 (was a Tyndall item before its lesson)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

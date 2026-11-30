@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-007",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "position-and-reference",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A bus passes one milestone when the clock reads t = 12 s. It passes the next at t = 47 s. What is the time interval?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "59 s"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the two readings added. A time interval is the difference between them."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "47 s"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is only the second clock reading, an instant. The interval is measured from the first reading."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "12 s"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is only the first clock reading, an instant."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "35 s"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. 47 s - 12 s = 35 s."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A time interval is the time between two clock readings. From t = 12 s to t = 47 s, the interval is 47 s - 12 s = 35 s."
+  },
+  "hints": [
+    {
+      "en": "A time interval is the time between two readings. Which operation gives it?"
+    }
+  ],
+  "tags": [
+    "time-interval",
+    "instant"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:06.165Z"
+  }
+}

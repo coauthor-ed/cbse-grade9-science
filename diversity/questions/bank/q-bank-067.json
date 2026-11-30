@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-067",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "naming-and-hierarchy",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "If two animals are in one family, they must also be in one order."
+  },
+  "reason": {
+    "en": "Every lower group in classification is a part of the group above it."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": { "en": "Both are true, and the Reason is exactly why. A family sits inside one order." },
+    "c": { "en": "The Reason is true. Every lower group sits inside the group above it." },
+    "d": { "en": "The Assertion is true. A family cannot be split between two orders." }
+  },
+  "explanation": {
+    "en": "A family is a lower level than an order. Every lower group is a part of the group above it, so each family sits inside one order. Two animals in one family are therefore in one order too. Felidae, for example, sits inside Carnivora. The Reason explains the Assertion."
+  },
+  "hints": [
+    { "en": "Which is larger, an order or a family?" }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": ["hierarchy", "family", "order"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

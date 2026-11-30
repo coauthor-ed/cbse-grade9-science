@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-066",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "totipotency",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Carrot cells in light, air and liquid nutrients gain 20% in weight. The same flask is kept in the dark. What happens?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The cells lose weight."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. In Steward's results, cells with air and liquid nutrients but no light lost weight."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The cells gain more weight."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. The cells gained weight only when light, air and a liquid medium were all present."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The weight stays the same."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. Without light the weight did not stay the same. It went down."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The cells gain a little less."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. Without light the cells did not gain any weight. They lost weight."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Steward changed light, air and the kind of medium. Only the set with light, air and a liquid medium gained weight, by 20%. When the same cells with air and a liquid medium were kept without light, their weight went down."
+  },
+  "hints": [
+    {
+      "en": "Only one set of conditions gave a gain in weight."
+    }
+  ],
+  "tags": [
+    "totipotency"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer E 2026-11-19: key a; source chapter lines 772-780 (Table 3.6) and FIGURES.md ticks: row 3 = no light, air yes, liquid medium + nutrients, reduced"
+    ],
+    "reviewedAt": "2026-11-19T13:44:25.929Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

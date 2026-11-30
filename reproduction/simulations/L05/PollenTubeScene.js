@@ -108,6 +108,26 @@ export class PollenTubeScene extends SimScene {
     this._swellAt = -1;
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. Only the blocked beat
+  // (S_BLOCK) is cued; there the camera is CAM_FLOWER (the whole flower). The style, the grain
+  // at its top and the tube/gamete inside it are one nested structure, so they share one window;
+  // the egg cell in the open ovule is the only separate part. Rects are mapped world -> screen.
+  narrParts() {
+    if (this.stage !== S_BLOCK || this._block !== 'blocked') return { 'style': null, 'egg': null };
+    const z = CAM_FLOWER.z, cx = CAM_FLOWER.x, cy = CAM_FLOWER.y;
+    const SX = (wx) => 340 + (wx - cx) * z;   // world -> screen (toScreen with CAM_FLOWER)
+    const SY = (wy) => 260 + (wy - cy) * z;
+    // style structure, world: plate x 264..336, grain top y 62, style-column base y 340
+    let x0 = SX(264), x1 = SX(336), y0 = SY(62), y1 = SY(340);
+    // its "style" callout pill is drawn at screen (140,230), about x 104..176, y 214..246
+    x0 = Math.min(x0, 104); x1 = Math.max(x1, 176); y0 = Math.min(y0, 214); y1 = Math.max(y1, 246);
+    const style = [Math.floor(x0) - 12, Math.floor(y0) - 12, Math.ceil(x1) - Math.floor(x0) + 24, Math.ceil(y1) - Math.floor(y0) + 24];
+    // the egg cell (EGG) in the open ovule
+    const ex = SX(EGG.x), ey = SY(EGG.y), er = EGG.r * z + 12;
+    const egg = [Math.floor(ex - er), Math.floor(ey - er), Math.ceil(er * 2) + 1, Math.ceil(er * 2) + 1];
+    return { 'style': style, 'egg': egg };
+  }
+
   /** A design size that reaches at least 12 px on screen: on a phone the stage is drawn at under half size. */
   _px(design) {
     const w = this._canvas?.getBoundingClientRect?.().width;

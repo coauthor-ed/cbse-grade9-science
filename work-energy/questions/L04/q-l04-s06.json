@@ -4,45 +4,56 @@
  "difficulty": "medium",
  "bloomLevel": "analyse",
  "stem": {
-  "en": "A heavy box is dragged across a rough floor at a steady speed. Which statement about the work done against friction is correct?"
+  "en": "A carpenter pushes a wooden block to and fro across a sheet of rough sandpaper at a steady speed. Which statement about the work done against friction is correct?"
  },
  "options": [
   {
    "id": "a",
    "text": {
-    "en": "It is stored in the box, and the box will move back when it is let go."
+    "en": "It is stored in the block, and the block will slide back when it is let go."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "misconception": "work-always-stored",
+   "feedback": {
+    "en": "This answer stores the work in the block. Stored energy can come back out: a lifted ball falls, a stretched band snaps back. Let go of the block. Does anything push it back?"
+   }
   },
   {
    "id": "b",
    "text": {
-    "en": "It is stored in the box as potential energy, because the box was pushed."
+    "en": "It is stored in the block as potential energy, because the block was pushed."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "misconception": "work-always-stored",
+   "feedback": {
+    "en": "Potential energy is stored when an object's shape changes, or when objects that pull on each other change position. Has the block's height or shape changed?"
+   }
   },
   {
    "id": "c",
    "text": {
-    "en": "It is stored in the floor, because the floor is scratched as the box moves."
+    "en": "It is stored in the sandpaper, because the sandpaper is worn away as the block moves."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "Worn sandpaper does not push the block back or spring up again. Is anything in the sandpaper ready to come back out as motion?"
+   }
   },
   {
    "id": "d",
    "text": {
-    "en": "It is not stored: it goes into heat and sound in the box and the floor."
+    "en": "It is not stored: it goes into heat and sound in the block and the sandpaper."
    },
    "isCorrect": true
   }
  ],
  "correctOptionId": "d",
  "explanation": {
-  "en": "Work done against friction is not stored. Nothing pulls the box back, so it will not move back by itself. The energy goes into heat and sound: the box and the floor get a little warmer. Potential energy is stored only when the shape of an object changes, or when objects that attract or repel each other change position."
+  "en": "Work done against friction is not stored. Nothing pushes the block back, so it will not slide back by itself. The energy goes into heat and sound: the block and the sandpaper get warmer. Potential energy is stored only when the shape of an object changes, or when objects that attract or repel each other change position."
  },
  "hints": [
   {
-   "en": "Let go of the box. Does anything make it move back?"
+   "en": "Let go of the block. Does anything make it slide back?"
   },
   {
    "en": "Rub your hands together hard. Where does the work go?"
@@ -57,5 +68,33 @@
   "status": "human-approved",
   "flags": [],
   "reviewedAt": "2026-10-03T04:16:02.978Z"
- }
+ },
+ "confidence": true,
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "Work done on a body always stays in it as stored energy."
+   },
+   "feedback": {
+    "en": "Stored energy can come back out as motion: a lifted ball falls back. Does anything make the block slide back?"
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "Nothing pushes the block back, and the block and the sandpaper get warm."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "The block was pushed by a force, so it gains potential energy."
+   },
+   "feedback": {
+    "en": "Potential energy changes with height or shape. Has the block risen, or changed its shape?"
+   }
+  }
+ ],
+ "correctReasonId": "r2"
 }

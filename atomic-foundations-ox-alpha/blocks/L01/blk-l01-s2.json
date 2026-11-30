@@ -5,7 +5,11 @@
   "options": [
     {
       "id": "a",
-      "text": "Both glasses light the bulb, because dissolving any crystal sets electric charges free."
+      "text": "Both glasses light the bulb, because dissolving any crystal sets electric charges free.",
+      "misconception": "conducts-because-dissolves",
+      "feedback": {
+        "en": "This idea says that dissolving is what sets charge free, and so any crystal should work. It leaves out what each crystal is made of. Two grains can both disappear in water and still carry different things into it, so think about whether dissolving alone could be enough. The observation will show."
+      }
     },
     {
       "id": "b",
@@ -13,7 +17,10 @@
     },
     {
       "id": "c",
-      "text": "Neither glass lights the bulb, because dissolving is only a physical change."
+      "text": "Neither glass lights the bulb, because dissolving is only a physical change.",
+      "feedback": {
+        "en": "Dissolving may well be a physical change, but that does not tell us whether the liquid can carry charge. Whether the bulb glows depends on what is in the water, and the bulb is the way to find out. The observation will show."
+      }
     }
   ],
   "correctOptionId": "b",
@@ -21,6 +28,35 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The two grains taste different, so something inside them is different, and the bulb may show it."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The grains look the same and dissolve the same way, so the bulb must behave the same way in both glasses."
+      },
+      "feedback": {
+        "en": "Looks and dissolving show only the outside of the grains. The lesson has just said that the taste shows something inside them is different, so the bulb could still tell the two glasses apart."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Pure water did not light the bulb, so anything stirred into it will leave the bulb dark."
+      },
+      "feedback": {
+        "en": "Pure water only tells us what water alone does. A dissolved grain adds whatever it is made of to the water, so the glasses with salt and sugar may behave differently from pure water."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

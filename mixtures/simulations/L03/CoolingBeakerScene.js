@@ -114,6 +114,14 @@ export class CoolingBeakerScene extends SimScene {
     this._top(ctx, c);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. The beaker with the
+  // thermometer standing in it and the temperature pill above: BK 208,146,256,290 (floor 430),
+  // thermometer (402,86)-(360,374) with its bulb to y 385, pill at y 62 size 30 (39.5..84.5).
+  // +12 -> x 196..476, y 28..448. The lens (x 519..627) is a separate object, not named.
+  narrParts() {
+    return { 'beaker': [196, 28, 280, 420] };
+  }
+
   _beaker(ctx, c) {
     const g = glassBox('beaker', BK.x, BK.y, BK.w, BK.h, { wall: 6, r: 14 });
     const tone = mix(mix(c.glass, c.bgSurface, 0.25), c.gold, 0.32);   // a pale straw colour: blue is copper sulfate's

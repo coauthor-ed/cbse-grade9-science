@@ -22,7 +22,16 @@
       "blockRef": "blocks/L01/blk-l01-s3.json"
     },
     {
-      "blockRef": "questions/L01/q-l01-q3.json"
+      "blockRef": "questions/L01/q-l01-q3.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "tis-cell-count-decides": "detours/L01-d-clump-count.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L01/blk-l01-s6.json"
@@ -37,7 +46,16 @@
       "blockRef": "questions/L01/q-l01-n01.json"
     },
     {
-      "blockRef": "questions/L01/q-l01-q4.json"
+      "blockRef": "questions/L01/q-l01-q4.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "tis-every-cell-every-job": "detours/L01-d-every-cell.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L01/blk-l01-n01.json"

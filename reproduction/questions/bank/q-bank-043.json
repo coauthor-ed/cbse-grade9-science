@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-043",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "animal-reproductive-strategies",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "The egg of a pigeon holds much more yolk than the egg of a frog."
+  },
+  "reason": {
+    "en": "A young pigeon hatches as a larva that must find its own food."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "Check the Reason. A pigeon has no larva stage. A young pigeon hatches from the egg as a chick."
+    },
+    "b": {
+      "en": "The Reason is false. Larvae hatch from eggs with little yolk, such as those of frogs and butterflies."
+    },
+    "d": {
+      "en": "The Assertion is true. A bird's egg has enough yolk to feed the young one until it hatches."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is true. Birds lay few eggs, and each egg has enough yolk to nourish the young one until it hatches. The Reason is false. A larva hatches when an egg has only a little yolk, as in frogs. A pigeon chick hatches with no larva stage, because its egg had plenty of yolk."
+  },
+  "hints": [
+    {
+      "en": "Compare how much food each kind of egg needs to hold."
+    },
+    {
+      "en": "Check what a young pigeon looks like when it hatches."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: new angle away from L06 s05 (lizard egg stores food): pigeon, Reason now false (no larva), key c; short sentences (was 27-word Reason)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

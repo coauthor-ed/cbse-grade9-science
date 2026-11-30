@@ -19,17 +19,53 @@
       "text": {
         "en": "It sits outside the atom, too far away for the detectors of that time to reach."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "The neutron is not outside the atom. It is in the nucleus, close to the protons, and the detectors could reach it. What hid it was its lack of charge, not its position."
+      }
     },
     {
       "id": "c",
       "text": {
-        "en": "It is much lighter than an electron, so it hits too softly to be noticed."
+        "en": "It is much lighter than a proton, so it hits too softly to be noticed."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "probe": {
+        "en": "A neutron knocked protons out of wax at high speed. Could a particle much lighter than a proton do that to a proton?"
+      },
+      "feedback": {
+        "en": "A neutron is not light. Its mass is about the same as a proton's, which is why it could knock protons out of wax. Its lack of charge, not its mass, kept it hidden for so long."
+      }
     }
   ],
   "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "It has no charge, so charged plates do not bend it, and it shows itself only by what it hits."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "It is so light that it hits too softly to be noticed."
+      },
+      "feedback": {
+        "en": "A neutron is about as heavy as a proton. That is why it could knock protons out of wax at high speed."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "It is hidden deep inside the nucleus, where nothing can reach it."
+      },
+      "feedback": {
+        "en": "The neutrons in beryllium were knocked out by alpha particles, so they could be reached. What hid the neutron was its lack of charge, not its place in the atom."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
   "explanation": {
     "en": "Electrons and protons were found because they bend between charged plates. A neutron has no charge, so it passes between the plates unbent, and it shows itself only when it hits something. It is not outside the atom: it is in the nucleus. It is not light either: its mass is about the same as a proton's, which is why it could knock protons out of wax."
   },
@@ -46,6 +82,7 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
   }
 }

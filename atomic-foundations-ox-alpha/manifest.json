@@ -9,6 +9,9 @@
   "modules": [
     "modules/atomic-foundations.json"
   ],
+  "banks": [
+    "banks/bank-atomic-foundations-ox-alpha.json"
+  ],
   "lessons": [
     "lessons/les-01.json",
     "lessons/les-02.json",
@@ -82,7 +85,7 @@
   },
   "cover": "showcase/cover.jpg",
   "estHours": 3.5,
-  "sizeMB": 0.8,
+  "sizeMB": 1.2,
   "schemaVersion": 1,
   "audience": "school",
   "board": "CBSE",
@@ -98,7 +101,7 @@
   },
   "license": "CC-BY-4.0",
   "version": "1.0.0",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-11-30",
   "features": {
     "story": false,
     "games": true,

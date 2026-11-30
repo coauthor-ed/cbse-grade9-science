@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-001",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch2",
+  "topicId": "cell-and-organisation",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Yeast is unicellular. What does this tell us about one yeast?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It is made of many tissues"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Tissues are groups of cells. A unicellular organism has only one cell."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Its one cell does all its work"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is a group of similar cells"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A group of similar cells is a tissue. One yeast is a single cell."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It is too small to be alive"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Size does not decide this. Yeast is alive, and its body is one cell."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Unicellular means made of only one cell. That one cell does everything the organism needs to stay alive. Bacteria are also unicellular."
+  },
+  "hints": [
+    {
+      "en": "Uni means one. How many cells make up the body?"
+    }
+  ],
+  "tags": [
+    "unicellular",
+    "yeast"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:22.880Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

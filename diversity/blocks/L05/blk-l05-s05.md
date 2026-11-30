@@ -23,4 +23,4 @@ Only gymnosperms and angiosperms make seeds, and only angiosperms enclose them i
 <!-- STEP -->
 ## Advantages and Challenges
 
-Tap a group name under the picture. Each group has an advantage for survival and a challenge it still faces, because every plant group is suited to where it lives.
+<!-- CUE:focus.all -->Tap a group name under the picture. Each group has an advantage for survival and a challenge it still faces, because every plant group is suited to where it lives.

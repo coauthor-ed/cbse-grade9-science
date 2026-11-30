@@ -1,0 +1,101 @@
+{
+  "id": "q-l03-s04b",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Surface P has an albedo of 0.6 and surface Q has an albedo of 0.2. Both lie under the same sunlight. Which one warms more, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "P, because more sunlight falls on it"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The same sunlight falls on both. Albedo does not change what arrives."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Q, because it absorbs more of the sunlight"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Q absorbs 0.8 of the sunlight and P absorbs only 0.4."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "P, because a high albedo means more is absorbed"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A high albedo means more is reflected, so less is absorbed."
+      },
+      "misconception": "high-albedo-absorbs-more",
+      "probe": {
+        "en": "P has an albedo of 0.6. What share of the light does it send back, and what share is left to warm it?"
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neither, because the same sunlight warms both equally"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The sunlight is the same, but the share each surface absorbs is different."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The fraction absorbed is 1 minus the albedo. P absorbs 1 - 0.6 = 0.4 and Q absorbs 1 - 0.2 = 0.8. Q takes in twice as much of the same sunlight, so it warms more."
+  },
+  "hints": [
+    {
+      "en": "Work out 1 minus the albedo for each surface."
+    }
+  ],
+  "tags": [
+    "albedo",
+    "review-question"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:45.721Z",
+    "reviewedBy": "review-bar"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Q reflects only 0.2 of the light, so it absorbs 1 - 0.2 = 0.8 of the same sunlight."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "P has the higher albedo, so more light lands on it."
+      },
+      "feedback": {
+        "en": "Albedo does not change how much light arrives. It tells the share that is reflected."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A high albedo means the surface takes in more of the light."
+      },
+      "feedback": {
+        "en": "A high albedo means more light is reflected, so less is absorbed. Snow has a high albedo and stays cold."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

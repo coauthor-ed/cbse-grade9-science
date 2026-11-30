@@ -19,8 +19,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "By the third law, the two forces are equal, whatever the masses."
-      }
+        "en": "Not quite. Think about what the extra load really changes when the carts meet."
+      },
+      "misconception": "bigger-object-bigger-force"
     },
     {
       "id": "b",
@@ -45,11 +46,11 @@
     {
       "id": "d",
       "text": {
-        "en": "the two carts exert forces of equal magnitude on each other."
+        "en": "the two carts push on each other equally hard."
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Right. This is Newton's third law. The effects differ because the masses differ."
+        "en": "Right. The pushes match, even though only one cart is loaded."
       }
     }
   ],
@@ -66,11 +67,42 @@
     "third-law-of-motion"
   ],
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The two carts are built the same, so they push equally."
+      },
+      "feedback": {
+        "en": "Being built the same is not the reason. The 5 kg gun and the 0.1 kg bullet are not alike at all, and they push each other with 2 N each."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The carts move at the same speed when they meet, so the forces match."
+      },
+      "feedback": {
+        "en": "The speeds do not decide it. The two forces of a pair are equal at any speed."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The two forces are an action and reaction pair, and such a pair is always equal in size, whatever the masses."
+      },
+      "feedback": {
+        "en": "Right. The loaded cart has more mass, so the same force gives it the smaller acceleration."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

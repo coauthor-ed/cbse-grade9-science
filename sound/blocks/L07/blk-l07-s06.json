@@ -4,7 +4,73 @@
   "markdownRef": "blocks/L07/blk-l07-s06.md",
   "simulation": {
     "src": "simulations/L07/SonarScene.js",
-    "position": "below"
+    "position": "below",
+    "whatIf": {
+      "ask": {
+        "en": "The echo came back after 0.90 s, in seawater where sound travels at 1530 m/s. What if the trip were different? Pick a change."
+      },
+      "pick": "learner",
+      "params": {
+        "t": 0.9,
+        "v": 1530
+      },
+      "levers": [
+        {
+          "id": "longer",
+          "label": {
+            "en": "The echo takes 1.80 s"
+          },
+          "set": {
+            "t": 1.8
+          },
+          "why": {
+            "en": "The echo time is still for the trip down and back, so the time to reach the object is 1.80 s ÷ 2 = 0.90 s. Distance = 1530 m/s × 0.90 s = 1377 m. The echo time doubled, so the depth doubled too."
+          }
+        },
+        {
+          "id": "slower",
+          "label": {
+            "en": "Water where sound travels at 1500 m/s"
+          },
+          "set": {
+            "v": 1500
+          },
+          "why": {
+            "en": "The echo still takes 0.90 s, so the burst still reaches the object after 0.90 s ÷ 2 = 0.45 s. Distance = 1500 m/s × 0.45 s = 675 m. Sound is a little slower in this water, so in the same time it covers a little less: the object is a little closer."
+          }
+        },
+        {
+          "id": "shorter",
+          "label": {
+            "en": "The echo takes 1.20 s"
+          },
+          "set": {
+            "t": 1.2
+          },
+          "why": {
+            "en": "Half the echo time is the time to reach the object: 1.20 s ÷ 2 = 0.60 s. Distance = 1530 m/s × 0.60 s = 918 m. A longer echo time means the object is deeper."
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "id": "oneWay",
+          "label": {
+            "en": "Time for the burst to reach the object"
+          },
+          "kind": "number",
+          "unit": "s"
+        },
+        {
+          "id": "depth",
+          "label": {
+            "en": "Distance of the object from the ship"
+          },
+          "kind": "number",
+          "unit": "m"
+        }
+      ]
+    }
   },
   "authoring": {
     "status": "human-approved",

@@ -6,4 +6,4 @@ Gymnosperm and angiosperm share the ending sperm, from spermos, seed. So the dif
 <!-- STEP -->
 ## Read the Pieces
 
-Read the pieces of each name on the board, and pick the plant it describes. Two other plant groups are mixed in.
+<!-- CUE:focus.all -->Read the pieces of each name on the board, and pick the plant it describes. Two other plant groups are mixed in.

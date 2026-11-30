@@ -1,0 +1,102 @@
+{
+  "id": "q-bank-057",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "chapterId": "iesc1-ch13",
+  "topicId": "water-carbon-cycles",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A plant respires, a dead leaf decomposes and a log burns. What do all three do to the $\\text{CO}_2$ in the air?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Leave the $\\text{CO}_2$ unchanged"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each of the three releases carbon as $\\text{CO}_2$, so the amount in the air goes up."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Take $\\text{CO}_2$ out of it"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Only photosynthesis and ocean absorption take $\\text{CO}_2$ out of the air. Plants respire too."
+      },
+      "misconception": "plants-do-not-respire"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Turn $\\text{CO}_2$ into glucose"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is photosynthesis. It is a different process from these three."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Put $\\text{CO}_2$ into it"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Respiration, decomposition and burning all return carbon to the air as $\\text{CO}_2$."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Respiration, decomposition and the burning of a fuel all release carbon as $\\text{CO}_2$ into the air. Photosynthesis is the process that takes $\\text{CO}_2$ out."
+  },
+  "hints": [
+    {
+      "en": "Ask where the carbon in the plant, the leaf and the log ends up."
+    }
+  ],
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Respiration, decomposition and burning each release carbon as $\\text{CO}_2$."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A plant only takes in $\\text{CO}_2$, so a plant cannot add any."
+      },
+      "feedback": {
+        "en": "Plants take in $\\text{CO}_2$ by day, but their cells also respire and release it."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Burning uses up the carbon, so there is less $\\text{CO}_2$ afterwards."
+      },
+      "feedback": {
+        "en": "Burning does not destroy carbon. It returns the carbon to the air as $\\text{CO}_2$."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "tags": [
+    "carbon-cycle",
+    "co2-sources"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

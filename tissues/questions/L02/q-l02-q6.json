@@ -1,6 +1,6 @@
 {
   "id": "q-l02-q6",
-  "type": "semantic-descriptive@1",
+  "type": "semantic-descriptive@2",
   "subject": "science",
   "grade": 9,
   "chapterId": "iesc1-ch3",
@@ -26,14 +26,71 @@
         "en": "Air must first come in through the nose and pass down the windpipe before it fills the lungs."
       },
       "level2Template": {
-        "en": "The lungs do only ___ of the job of breathing."
+        "en": "The ___ of breathing."
       },
       "accepted": [
-        "part",
-        "one part",
-        "a part",
-        "some",
-        "a share"
+        "lungs do only part of the job",
+        "lungs do only one part of the job",
+        "lungs do only one part",
+        "lungs only do part of the job",
+        "lungs only do one part of the job",
+        "lungs do just one part",
+        "lungs do just part of the job",
+        "lungs do one part of the job",
+        "lungs are only one part",
+        "lungs are just one part",
+        "lungs are only part",
+        "lungs are one part of the breathing system",
+        "lungs are one part of the system",
+        "lungs cannot do the whole job alone",
+        "lungs need the nose and windpipe",
+        "lungs need the windpipe and nose",
+        "lungs need other organs",
+        "lungs need help from the nose and windpipe",
+        "they do only part of the job",
+        "they do only one part of the job",
+        "they do only one part",
+        "they only do part of the job",
+        "they only do one part of the job",
+        "they do just one part",
+        "they do just part of the job",
+        "they do one part of the job",
+        "they are only one part",
+        "they are just one part",
+        "they are only part",
+        "they are one part of the breathing system",
+        "they are one part of the system",
+        "they cannot do the whole job alone",
+        "they need the nose and windpipe",
+        "they need the windpipe and nose",
+        "they need other organs",
+        "they need help from the nose and windpipe",
+        "air must first pass through the nose",
+        "air must pass through the nose and windpipe",
+        "nose and windpipe must bring the air in",
+        "nose and windpipe bring the air in",
+        "nose and windpipe bring air",
+        "other organs do the rest of the job",
+        "other organs do the rest of breathing",
+        "other organs do the rest of the breathing",
+        "other organs must do the rest"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "wi-lungs-alone",
+          "anchors": [
+            "the lungs pull the air in from outside all by themselves",
+            "healthy lungs can breathe without help from any other part of the body",
+            "the lungs are a whole organ system on their own"
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "How does air get from outside the body to the lungs?"
+            }
+          },
+          "tag": "tis-organs-independent"
+        }
       ]
     },
     {
@@ -48,13 +105,34 @@
         "en": "The nose, windpipe and lungs work together. Organs that work together on one big job form an organ system."
       },
       "level2Template": {
-        "en": "The nose, windpipe and lungs work together as an ___."
+        "en": "Breathing needs ___ as one organ system."
       },
       "accepted": [
-        "organ system",
-        "respiratory system",
-        "system",
-        "organ-system"
+        "several organs working together",
+        "needs several organs working together",
+        "needs organs working together",
+        "needs several organs",
+        "needs many organs",
+        "breathing needs several organs",
+        "breathing needs organs",
+        "several organs work together",
+        "many organs work together",
+        "organs work together as one",
+        "organs work together as an organ system",
+        "organs working together as one organ system",
+        "nose, windpipe and lungs work together",
+        "nose, windpipe and lungs all work together",
+        "lungs work with the nose and windpipe",
+        "lungs work together with the nose and windpipe",
+        "lungs, nose and windpipe work together",
+        "many organs cooperate",
+        "several organs cooperate",
+        "organs cooperate as one system",
+        "whole organ system does breathing",
+        "breathing is the work of a whole organ system",
+        "breathing is the work of an organ system",
+        "breathing is done by an organ system",
+        "breathing is done by several organs"
       ]
     }
   ],
@@ -79,8 +157,8 @@
     }
   ],
   "thresholds": {
-    "high": 0.6,
-    "low": 0.4,
+    "high": 0.91,
+    "low": 0.45,
     "blank": 0.78
   },
   "authoring": {
@@ -89,5 +167,6 @@
     "reviewedAt": "2026-08-31T00:00:00.000Z",
     "importBatchId": "sprint-duolingo-kurzgesagt"
   },
-  "answerMode": "text"
+  "answerMode": "text",
+  "selfMark": true
 }

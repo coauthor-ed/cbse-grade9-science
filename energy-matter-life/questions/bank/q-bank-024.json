@@ -1,0 +1,101 @@
+{
+  "id": "q-bank-024",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch13",
+  "topicId": "latitude-earth-shape",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "The equator stays warm all year, but the poles are very cold. Why is the equator warmer?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Its rays fall on a smaller area"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The same beam is concentrated on less ground at the equator, so each square metre gets more energy."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Its rays fall on a larger area"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "It is the other way round. The beam is spread over a larger area near the poles."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The poles get no sunlight"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The poles do receive sunlight. It falls at a low angle and is spread thin."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It is much nearer the Sun"
+      },
+      "isCorrect": false,
+      "misconception": "seasons-from-distance",
+      "feedback": {
+        "en": "The difference in distance is far too small to matter. The angle of the rays is what changes."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The Earth is a sphere, so the rays reach the equator more directly than the poles."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The Sun is nearer to the equator than to the poles."
+      },
+      "feedback": {
+        "en": "The Earth is a sphere, but the distance from the Sun changes very little between the equator and the poles."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The poles are covered in ice, so no sunlight reaches them."
+      },
+      "feedback": {
+        "en": "Sunlight does reach the poles. Ice reflects much of it, but that is a separate effect."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The Earth is a sphere, so the Sun's rays strike different latitudes at different angles. At the equator the radiation is concentrated over a smaller area, and near the poles it is spread over a larger area."
+  },
+  "hints": [
+    {
+      "en": "Think about how much ground one beam of sunlight covers at the equator and near the poles."
+    }
+  ],
+  "tags": [
+    "latitude",
+    "uneven-heating"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

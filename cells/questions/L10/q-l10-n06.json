@@ -36,7 +36,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Yes. Cells stop dividing when they touch, and rigid plant walls change this."
+        "en": "Yes, that is right."
       }
     },
     {
@@ -68,5 +68,32 @@
     {
       "en": "What stops division when cells touch?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Cells keep dividing until their food runs out, so touching does not matter."
+      },
+      "feedback": {
+        "en": "Healthy animal cells stop dividing when they touch their neighbours, long before food runs out."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Plant cells are packed tightly, so touching stops them dividing even more."
+      },
+      "feedback": {
+        "en": "Plant cells are packed, but their rigid walls give them a different pattern of growth."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Animal cells stop dividing on touch; rigid walls change how plants grow."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-054",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "bones-muscles-joints",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 45,
+  "stem": {
+    "en": "When a muscle contracts, which strong band passes its pull on to a bone?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Ligament"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A ligament joins one bone to another bone. It does not join a muscle to a bone."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Cartilage"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Cartilage is soft and flexible. It cushions the ends of bones, but it does not pass on a muscle's pull."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Muscle fibre"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Muscle fibres make the pull by shortening. The band that carries the pull to the bone is a different tissue."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Tendon"
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Muscles are attached to bones by strong, flexible bands called tendons. When a muscle contracts, the tendon passes the force to the bone."
+  },
+  "hints": [
+    {
+      "en": "One band joins muscle to bone. Another joins bone to bone."
+    }
+  ],
+  "tags": [
+    "tendon"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer D 2026-11-19: key d; source chapter lines 540-542, 601-605"
+    ],
+    "reviewedAt": "2026-11-19T13:44:24.455Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

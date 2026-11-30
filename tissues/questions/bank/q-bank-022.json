@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-022",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "meristems-and-growth",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 45,
+  "stem": {
+    "en": "A seedling's root goes deeper each week. Where do the dividing cells that make this growth lie?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Along the whole root"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. Cells along the whole root do not divide. Only the cells at the tip do."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "At the tip of the root"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The root tip holds the dividing cells, called the apical meristem."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Near the stem"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. The root grows longer at its tip, far from the stem."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "In the leaves"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. Leaves make food. The dividing cells that lengthen a root are in the root tip."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Roots grow longer at their tips. The tip holds a group of small cells that keep dividing. This group is the apical meristem, and each division adds new cells."
+  },
+  "hints": [
+    {
+      "en": "Apical means at the tip."
+    }
+  ],
+  "tags": [
+    "apical-meristem",
+    "root-growth"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:20.606Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

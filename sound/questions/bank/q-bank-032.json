@@ -1,0 +1,91 @@
+{
+  "id": "q-bank-032",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "wave-characteristics-and-speed",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Two sources, $S_1$ and $S_2$, send steady sound waves through the same air. Sound travels at $340\\ \\mathrm{m/s}$ in this air. The wave from $S_1$ has a wavelength of $1.70\\ \\mathrm{m}$. The wave from $S_2$ has $2.5$ times the frequency of the wave from $S_1$. Along a straight path $680\\ \\mathrm{m}$ long, how many more complete cycles (whole wavelengths) of the $S_2$ wave fit than of the $S_1$ wave?"
+  },
+  "options": [
+    {
+      "id": "opt-600",
+      "text": {
+        "en": "$600$ cycles"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Wave 1 has $\\lambda_1 = 1.70\\ \\mathrm{m}$, fitting $680 / 1.70 = 400$ cycles. Because both waves travel at $340\\ \\mathrm{m/s}$ in the same air, Wave 2 has $\\lambda_2 = 1.70 / 2.5 = 0.68\\ \\mathrm{m}$, fitting $680 / 0.68 = 1000$ cycles. The difference is $1000 - 400 = 600$ cycles."
+      }
+    },
+    {
+      "id": "opt-400",
+      "text": {
+        "en": "$400$ cycles"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$400$ is the total number of complete wave cycles of Wave 1 alone ($680 / 1.70 = 400$), not the difference between the two waves."
+      }
+    },
+    {
+      "id": "opt-1000",
+      "text": {
+        "en": "$1000$ cycles"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$1000$ is the total number of complete wave cycles of Wave 2 alone ($680 / 0.68 = 1000$), not the difference between them."
+      }
+    },
+    {
+      "id": "opt-250",
+      "text": {
+        "en": "$250$ cycles"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$250$ is obtained by multiplying the difference factor by $100$ without calculating the actual cycle counts over $680\\ \\mathrm{m}$."
+      }
+    }
+  ],
+  "correctOptionId": "opt-600",
+  "explanation": {
+    "en": "Because both waves travel through the same air at $340\\ \\mathrm{m/s}$, their propagation speeds are identical. Wave 1 has a wavelength of $1.70\\ \\mathrm{m}$, so $680\\ \\mathrm{m} / 1.70\\ \\mathrm{m} = 400$ complete cycles span the distance. Wave 2 has $2.5$ times the frequency, so its wavelength is $\\lambda_2 = \\frac{1.70\\ \\mathrm{m}}{2.5} = 0.68\\ \\mathrm{m}$, fitting $680\\ \\mathrm{m} / 0.68\\ \\mathrm{m} = 1000$ complete cycles. The difference is $1000 - 400 = 600$ cycles."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-032.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Remember that both waves propagate through the same air at the identical speed of $340\\ \\mathrm{m/s}$."
+    },
+    {
+      "en": "How does multiplying frequency by $2.5$ affect the wavelength of the second wave?"
+    },
+    {
+      "en": "Calculate how many wavelengths of each wave fit into the $680\\ \\mathrm{m}$ path length."
+    }
+  ],
+  "tags": [
+    "wave-cycles",
+    "frequency-wavelength-relation",
+    "speed-of-sound",
+    "multi-step",
+    "hard-numerical"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: stem split into short sentences (register, 32 words); slide no longer says 'elastic and inertial properties' or 15 C; key unchanged"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

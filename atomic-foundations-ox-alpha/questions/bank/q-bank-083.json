@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-083",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "covalent-bonds",
+  "bloomLevel": "apply",
+  "stem": { "en": "Which pair of elements is most likely to join by sharing electrons, not by moving them?" },
+  "options": [
+    { "id": "a", "text": { "en": "Sodium and chlorine" }, "feedback": { "en": "Sodium is a metal. Metals tend to form ions with non-metals, so these two make an ionic compound." } },
+    { "id": "b", "text": { "en": "Magnesium and oxygen" }, "feedback": { "en": "Magnesium, 2,8,2, loses 2 electrons and oxygen gains them. The two form Mg\u00b2\u207a and O\u00b2\u207b ions." } },
+    { "id": "c", "text": { "en": "Calcium and chlorine" }, "feedback": { "en": "Calcium loses electrons, as metals do. It forms Ca\u00b2\u207a ions, and chlorine forms Cl\u207b ions." } },
+    { "id": "d", "text": { "en": "Carbon and chlorine" } }
+  ],
+  "correctOptionId": "d",
+  "explanation": { "en": "Metals tend to form ions with non-metals. Sodium, magnesium and calcium each lose electrons and form positive ions. Carbon and chlorine are both non-metals, so they share electrons. Carbon has valency 4 and chlorine 1, which gives CCl\u2084." },
+  "hints": [
+    { "en": "Look for a metal. A pair with no metal usually shares electrons." }
+  ],
+  "tags": ["ionic-vs-covalent", "metals", "non-metals"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

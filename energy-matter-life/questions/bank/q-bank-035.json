@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-035",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "chapterId": "iesc1-ch13",
+  "topicId": "atmosphere-layers-greenhouse",
+  "estimatedTimeSec": 60,
+  "template": {
+    "en": "The ozone layer absorbs harmful {a} rays from the Sun."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "ultraviolet"
+      ],
+      "options": [
+        {
+          "value": "infrared",
+          "label": {
+            "en": "infrared"
+          }
+        },
+        {
+          "value": "ultraviolet",
+          "label": {
+            "en": "ultraviolet"
+          }
+        },
+        {
+          "value": "visible",
+          "label": {
+            "en": "visible"
+          }
+        },
+        {
+          "value": "radio",
+          "label": {
+            "en": "radio"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The ozone layer in the stratosphere absorbs most of the harmful ultraviolet (UV) rays from the Sun, so less of them reach the ground."
+  },
+  "hints": [
+    {
+      "en": "UV stands for the rays that have a shorter wavelength than violet light."
+    }
+  ],
+  "tags": [
+    "ozone",
+    "ultraviolet"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

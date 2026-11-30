@@ -217,7 +217,7 @@ export class SimpleTissues extends SvgScene {
     if (step === 4) return { svg: cwFrame(st, 'stp', defs + this._bendView(W, H, P)) };
     const R = P ? 128 : 170, fx = P ? W / 2 : W * 0.33, fy = P ? R + 40 : H / 2 + 8;
     let s = `<rect width="${W}" height="${H}" style="fill:${mx('strata-1', W_, 30)}"/>` + bench(W, P ? fy + R + 30 : H * 0.8, H, { planks: 3 });
-    s += eyepiece(W, P ? fy + R + 30 : H, fx, fy, R, FIELDS[step](fx, fy, R + 4), { id: 'stp-eye', tint: 'pale' });
+    s += eyepiece(W, P ? fy + R + 30 : H, fx, fy, R, `<g data-narr="cells">${FIELDS[step](fx, fy, R + 4)}</g>`, { id: 'stp-eye', tint: 'pale' });
     // the stage round the lens: the glass slide's edges, a soft pool of light and darker corners
     { const sh = P ? fy + R + 30 : H, ro = R + 28;
       s += `<radialGradient id="stp-vg" gradientUnits="userSpaceOnUse" cx="${n1(fx)}" cy="${n1(fy)}" r="${n1(Math.max(W, sh))}"><stop offset="${n1(ro / Math.max(W, sh))}" style="stop-color:${W_};stop-opacity:.1"/><stop offset=".55" style="stop-color:${INK};stop-opacity:0"/><stop offset="1" style="stop-color:${INK};stop-opacity:.4"/></radialGradient>`;
@@ -225,10 +225,10 @@ export class SimpleTissues extends SvgScene {
       s += `<g clip-path="url(#stp-out)"><rect width="${W}" height="${n1(sh)}" style="fill:url(#stp-vg) transparent"/><rect x="-10" y="${n1(fy - R * 0.62)}" width="${W + 20}" height="${n1(R * 1.24)}" style="fill:${W_};opacity:.06"/><path d="M-10 ${n1(fy - R * 0.62)}H${W + 10}M-10 ${n1(fy + R * 0.62)}H${W + 10}" style="fill:none;stroke:${W_};stroke-width:2;opacity:.28"/></g>`; }
     s += label(fx, P ? 24 : 28, TITLE[step], { size: P ? 18 : 21, display: true, ink: W_, halo: INK });
     const ox = P ? W / 2 : W * 0.78, oy = P ? H - 70 : H * 0.62, k = P ? 0.8 : 1;
-    if (step === 0) s += cutPotato(ox, oy, k * 1.3) + label(ox, oy + (P ? 64 : 84), 'potato: stores food', { size: P ? 15 : 17 });
+    if (step === 0) s += `<g data-narr="potato">${cutPotato(ox, oy, k * 1.3)}</g>` + label(ox, oy + (P ? 64 : 84), 'potato: stores food', { size: P ? 15 : 17 });
     if (step === 1) s += lotusPond(ox, oy - (P ? 0 : 20), P ? 300 : 210, P ? 130 : 220, k) + label(ox, P ? H - 10 : oy + 112, 'lotus floats', { size: P ? 15 : 17 });
     if (step === 2) s += tendril(ox + 10, oy + (P ? 56 : 92), P ? 0.42 : 0.92) + label(ox, P ? H - 8 : oy + 118, 'tendril bends', { size: P ? 15 : 17 });
-    if (step === 3) s += coconutWalnut(ox, oy - 10, k * 1.15) + label(ox, oy + (P ? 54 : 78), 'coconut husk, walnut shell', { size: P ? 14 : 16 });
+    if (step === 3) s += `<g data-narr="husk">${coconutWalnut(ox, oy - 10, k * 1.15)}</g>` + label(ox, oy + (P ? 54 : 78), 'coconut husk, walnut shell', { size: P ? 14 : 16 });
     s += this._fieldLabels(step, fx, fy, R, P);
     return { svg: cwFrame(st, 'stp', defs + s) };
   }

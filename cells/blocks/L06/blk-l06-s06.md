@@ -11,9 +11,9 @@ Inside the nucleus is the **nucleolus**, a dense round body. This is where ribos
 <!-- STEP -->
 ## Two Pieces, One Ribosome
 
-Press **Send subunits** in the picture. The subunits leave the nucleus through the pores. In the cytoplasm, one large and one small subunit assemble to form a **ribosome**.
+<!-- CUE:focus.all -->Press **Send subunits** in the picture. The subunits leave the nucleus through the pores. In the cytoplasm, one large and one small subunit assemble to form a **ribosome**.
 
 <!-- STEP -->
 ## An Entangled Mass of Threads
 
-The rest of the nucleus is filled with **chromatin** material, which looks like an entangled mass of thin threads. These threads hold the coded instructions, so we look at them more closely next.
+The rest of the nucleus is filled with <!-- CUE:focus.chromatin -->**chromatin** material, which looks like an entangled mass of thin threads. These threads hold the coded instructions, so we look at them more closely next.

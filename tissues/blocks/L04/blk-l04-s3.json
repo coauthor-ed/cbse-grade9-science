@@ -10,7 +10,8 @@
   "options": [
     {
       "id": "a",
-      "text": "They keep growing at the same speed as the roots in Jar A."
+      "text": "They keep growing at the same speed as the roots in Jar A.",
+      "misconception": "tis-growth-everywhere"
     },
     {
       "id": "b",
@@ -22,10 +23,12 @@
     },
     {
       "id": "d",
-      "text": "They grow more slowly than the roots in Jar A, but still get longer each day."
+      "text": "They grow more slowly than the roots in Jar A, but still get longer each day.",
+      "misconception": "tis-growth-everywhere"
     }
   ],
   "correctOptionId": "c",
+  "confidence": true,
   "authoring": {
     "status": "human-approved",
     "aiConversionHash": "821c3374",

@@ -28,7 +28,16 @@
       "blockRef": "blocks/L10/blk-l10-s2.json"
     },
     {
-      "blockRef": "questions/L10/q-l10-q2.json"
+      "blockRef": "questions/L10/q-l10-q2.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "tis-clones-differ": "detours/L10-d-one-plant-cells.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "questions/L10/q-l10-q4.json"

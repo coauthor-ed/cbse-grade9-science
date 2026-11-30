@@ -1,0 +1,97 @@
+{
+  "id": "q-l01-t01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "_comment": "P-144 thinking layer. New item after blk-l01-s05 (moved from after q-l01-s02, audit 91 #3): mass-used-as-force trap.",
+  "stem": {
+    "en": "A 4 kg box is lifted slowly from the floor by 2 m. Take $g = 10$ m/s$^2$. How much work does the lifting force do on the box, in joules?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "20 J"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This divides the weight by the displacement. Work is force times displacement: the lifting force is $mg = 4 \\times 10 = 40$ N, so $W = 40 \\times 2 = 80$ J."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "8 J"
+      },
+      "isCorrect": false,
+      "misconception": "mass-used-as-force",
+      "feedback": {
+        "en": "This uses the mass, 4 kg, as if it were the force. The lifting force is the weight, $mg = 4 \\times 10 = 40$ N, so $W = 40 \\times 2 = 80$ J."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "80 J"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "0 J"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Lifting slowly still moves the box 2 m up, along the lifting force. So the force does work: $W = 40 \\times 2 = 80$ J."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "To lift the box slowly, the force must equal its weight: $F = mg = 4 \\times 10 = 40$ N. The box moves 2 m up, along the force. $W = F \\times s = 40 \\times 2 = 80$ J."
+  },
+  "hints": [
+    {
+      "en": "The lifting force is the weight, $mg$, in newtons."
+    },
+    {
+      "en": "Multiply that force by the displacement in metres."
+    }
+  ],
+  "tags": [
+    "work",
+    "joule"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": []
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The force is the mass, so $W = 4 \\times 2$."
+      },
+      "feedback": {
+        "en": "Mass is in kg and force is in N. The lifting force is the weight, $mg = 40$ N."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The lifting force is the weight, $mg = 40$ N, and the box moves 2 m along it."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Lifting slowly does no work, because the box does not speed up."
+      },
+      "feedback": {
+        "en": "Work needs a displacement along the force, not a change of speed. The box moves 2 m up, along the lifting force."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
+}

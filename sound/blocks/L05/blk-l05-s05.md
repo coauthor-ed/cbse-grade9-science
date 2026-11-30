@@ -3,9 +3,9 @@
 <!-- STEP -->
 ## A small change and a big change
 
-Here are two sound waves with the same wavelength. In one, the density changes only a little from the average. In the other, it changes a lot.
+Here are two sound waves with the same wavelength. <!-- CUE:focus.small-wave -->In one, the density changes only a little from the average. <!-- CUE:focus.large-wave -->In the other, it changes a lot.
 
-The **amplitude** is the biggest change in density from the average, in a compression or a rarefaction.
+The <!-- CUE:focus.amplitude -->**amplitude** is the biggest change in density from the average, in a compression or a rarefaction.
 
 <!-- STEP -->
 ## More energy

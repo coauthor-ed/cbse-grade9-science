@@ -26,13 +26,32 @@
         "en": "The organism cannot move to reach resources. Which other group of living things faces exactly that constraint?"
       },
       "level2Template": {
-        "en": "Whatever it is composed of, this organism is ___, exactly as a plant is."
+        "en": "Its structural ___, not like a grazing animal's."
       },
       "accepted": [
-        "fixed in one position and unable to move to its resources",
-        "anchored in place",
-        "unable to relocate",
-        "stationary and must bring resources to itself"
+        "solutions will be like those of a plant",
+        "solutions will be more like a plant's",
+        "solutions will be like a plant's",
+        "solutions will resemble those of a plant",
+        "will be more like a plant's",
+        "will be more like a plant",
+        "will be more like plants",
+        "will be like those of a plant",
+        "will be like a plant's",
+        "will be similar to those of a plant",
+        "will resemble those of a plant",
+        "will resemble a plant",
+        "tissues will be like a plant's",
+        "will have plant-like tissues",
+        "will be plant-like",
+        "more like a plant than an animal",
+        "more like a plant than a grazing animal",
+        "more like plants than animals",
+        "faces the same problem as a plant",
+        "it needs stiff walls",
+        "will need stiff walls",
+        "will have stiff walls like a plant",
+        "will need supporting tissue like a plant"
       ]
     }
   ],
@@ -57,8 +76,8 @@
     }
   ],
   "thresholds": {
-    "high": 0.6,
-    "low": 0.4,
+    "high": 0.93,
+    "low": 0.45,
     "blank": 0.78
   },
   "authoring": {

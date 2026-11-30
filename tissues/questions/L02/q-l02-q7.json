@@ -20,6 +20,10 @@
       "isCorrect": false,
       "feedback": {
         "en": "Their tissues are unchanged, but they still need blood brought to them through the blocked tube."
+      },
+      "misconception": "tis-organs-independent",
+      "probe": {
+        "en": "Their own tissues are fine. What do those tissues still need from other parts of the body, and how does it reach them?"
       }
     },
     {
@@ -47,7 +51,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "Organs do not work apart from the others. They depend on blood, carried from the heart, for food and oxygen."
-      }
+      },
+      "misconception": "tis-organs-independent"
     }
   ],
   "explanation": {
@@ -66,5 +71,32 @@
     "aiConversionHash": "7c71c5a9",
     "reviewedAt": "2026-08-30T00:00:00.000Z"
   },
-  "correctOptionId": "c"
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Far organs get their food and oxygen from blood that the heart sends to them."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A tissue that has not changed keeps on working, whatever happens elsewhere in the body."
+      },
+      "feedback": {
+        "en": "The tissues of the far organs are unchanged, but they still need food and oxygen brought to them. With less blood arriving, they cannot keep working normally."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "When its supplies run short, an organ can make the food and oxygen it lacks for itself."
+      },
+      "feedback": {
+        "en": "An organ cannot make its own oxygen, or the food it needs. It depends on other parts of the body, and the blood brings these to it."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

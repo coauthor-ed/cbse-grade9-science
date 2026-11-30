@@ -1,0 +1,142 @@
+{
+  "id": "q-bank-008",
+  "type": "semantic-descriptive@1",
+  "difficulty": "hard",
+  "topicId": "vegetative-propagation",
+  "bloomLevel": "evaluate",
+  "mode": "full-answer",
+  "prompt": {
+    "en": "A farmer in Ratnagiri plans a new orchard of 500 mango trees. She will raise every tree by grafting stem pieces from one tree that gives very good fruit. She will not sow any seeds. Give one advantage of this plan and two risks."
+  },
+  "rubric": [
+    {
+      "id": "same-good-fruit",
+      "label": {
+        "en": "Advantage: many trees of the one good variety, quickly, all alike"
+      },
+      "level1": {
+        "en": "Think about how the 500 grafted trees will compare with the tree the stem pieces came from."
+      },
+      "clue": {
+        "en": "Grafted stem pieces carry what their parent tree carries, so the fruit above every join will be like that good tree's fruit."
+      },
+      "level2Template": {
+        "en": "The advantage is that she gets many trees quickly, and all of them give the same ___ as the parent tree."
+      },
+      "accepted": [
+        "good fruit",
+        "fruit",
+        "good quality fruit",
+        "kind of fruit"
+      ]
+    },
+    {
+      "id": "shared-weakness",
+      "label": {
+        "en": "Risk: all trees share one weakness, so one disease can harm the whole orchard"
+      },
+      "level1": {
+        "en": "What happens if a disease arrives that the parent variety cannot resist?"
+      },
+      "clue": {
+        "en": "The fruit-bearing parts are genetically identical, so if one tree cannot resist a disease, none of them can."
+      },
+      "level2Template": {
+        "en": "One risk is that all the trees share the same weakness, so a disease that harms one tree can spread to ___."
+      },
+      "accepted": [
+        "all the trees",
+        "the whole orchard",
+        "every tree",
+        "all of them"
+      ]
+    },
+    {
+      "id": "no-variation",
+      "label": {
+        "en": "Risk: no differences among the trees, so the orchard cannot adapt when surroundings change"
+      },
+      "level1": {
+        "en": "Can a group of identical trees cope when the weather or the soil changes over the years?"
+      },
+      "clue": {
+        "en": "Small differences between plants help some of them survive changes. Copies of one tree have no such differences."
+      },
+      "level2Template": {
+        "en": "A second risk is that the trees have no differences, so the orchard cannot ___ to changing surroundings."
+      },
+      "accepted": [
+        "adapt",
+        "adjust",
+        "cope",
+        "adapt well"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Context"
+      },
+      "text": {
+        "en": "Raising every tree from one parent has one clear gain and two dangers."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Advantage"
+      },
+      "text": {
+        "en": "The advantage is that she gets many trees quickly, and all of them give the same ___ as the parent tree."
+      },
+      "rubricId": "same-good-fruit"
+    },
+    {
+      "eyebrow": {
+        "en": "First risk"
+      },
+      "text": {
+        "en": "One risk is that all the trees share the same weakness, so a disease that harms one tree can spread to ___."
+      },
+      "rubricId": "shared-weakness"
+    },
+    {
+      "eyebrow": {
+        "en": "Second risk"
+      },
+      "text": {
+        "en": "A second risk is that the trees have no differences, so the orchard cannot ___ to changing surroundings."
+      },
+      "rubricId": "no-variation"
+    }
+  ],
+  "explanation": {
+    "en": "Grafting from one good tree gives many trees of that variety quickly, all with the same good fruit. But the trees are alike, so a disease that one tree cannot resist can spread through all of them. And with no differences among them, the orchard cannot adapt when its surroundings change."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-008.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Think about what a grafted stem piece carries from its parent tree."
+    },
+    {
+      "en": "Think about what happens to a group of identical trees when a disease comes."
+    }
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: rewritten in les-01 words (no clone, cross-pollination, earlier fruiting); grafting setting; slide rewritten to match"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

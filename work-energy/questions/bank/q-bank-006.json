@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-006",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "work-constant-force",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A heavy iron sphere of mass $2\\ \\mathrm{kg}$ rolls along a smooth, perfectly horizontal laboratory table for a distance of $1.5\\ \\mathrm{m}$. How much work is done on the sphere by the gravitational force during this motion? (Take $g = 10\\ \\mathrm{m/s^2}$)."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$+30\\ \\mathrm{J}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This would be the work done if the sphere were lifted vertically upward by $1.5\\ \\mathrm{m}$, but here motion is horizontal."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$-30\\ \\mathrm{J}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Gravity does negative work only when an object moves upward opposite to the gravitational pull."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$0\\ \\mathrm{J}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Gravity acts vertically downward while the displacement is horizontal ($90^\\circ$ angle), so gravity does zero work."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$+15\\ \\mathrm{J}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The force of gravity and the displacement are perpendicular, so no fraction of the gravitational force acts along the displacement."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The gravitational force acts vertically downwards ($F_g = mg = 2\\ \\mathrm{kg} \\times 10\\ \\mathrm{m/s^2} = 20\\ \\mathrm{N}$), whereas the displacement of the sphere is strictly horizontal. Because the force and the displacement are at right angles ($90^\\circ$), there is no displacement in the direction of the gravitational force. Consequently, the work done by gravity is zero ($0\\ \\mathrm{J}$)."
+  },
+  "hints": [
+    {
+      "en": "Identify the direction of the gravitational force and compare it with the direction of the sphere's motion."
+    }
+  ],
+  "tags": [
+    "gravity",
+    "perpendicular-force",
+    "zero-work"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

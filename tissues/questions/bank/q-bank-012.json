@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-012",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "organs-and-organ-systems",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "heart-organ",
+      "text": {
+        "en": "The heart is an organ made of more than one type of tissue."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "resp-system",
+      "text": {
+        "en": "The nose, windpipe and lungs are part of the respiratory system."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "system-def",
+      "text": {
+        "en": "An organ system is made of different organs that work together on one big job."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "amoeba-organs",
+      "text": {
+        "en": "An amoeba has organs, because its one cell does every job."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "An amoeba is one cell. It has no tissues, organs or organ systems."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "An organ is made of more than one type of tissue, like the heart. An organ system is made of different organs that work together. An amoeba is only one cell, so it has no tissues, organs or organ systems."
+  },
+  "hints": [
+    {
+      "en": "Think about which levels of organisation a single cell can have."
+    }
+  ],
+  "tags": [
+    "organ system"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:19.369Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

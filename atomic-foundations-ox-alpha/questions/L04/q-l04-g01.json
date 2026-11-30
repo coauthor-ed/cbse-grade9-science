@@ -1,0 +1,130 @@
+{
+  "id": "q-l04-g01",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "subatomic-particles",
+  "stem": {
+    "en": "Alpha particles are fired at a very thin gold foil. For each model of the atom, predict what happens to each kind of alpha particle."
+  },
+  "columns": [
+    {
+      "id": "thomson",
+      "label": {
+        "en": "Thomson's atom"
+      },
+      "world": "thomson",
+      "cast": "teacher",
+      "note": {
+        "en": "Positive charge spread through the whole atom"
+      }
+    },
+    {
+      "id": "rutherford",
+      "label": {
+        "en": "Rutherford's atom"
+      },
+      "world": "rutherford",
+      "cast": "elder",
+      "note": {
+        "en": "All the positive charge and most of the mass in a tiny nucleus"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "id": "far",
+      "text": {
+        "en": "An alpha particle that passes far from the centre of every gold atom"
+      }
+    },
+    {
+      "id": "near",
+      "text": {
+        "en": "An alpha particle that passes near the centre of a gold atom"
+      }
+    },
+    {
+      "id": "head",
+      "text": {
+        "en": "An alpha particle that comes very close to the middle of a gold atom"
+      }
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "straight",
+      "text": {
+        "en": "Goes straight through"
+      }
+    },
+    {
+      "id": "little",
+      "text": {
+        "en": "Turns a little"
+      }
+    },
+    {
+      "id": "lot",
+      "text": {
+        "en": "Turns a lot"
+      }
+    },
+    {
+      "id": "back",
+      "text": {
+        "en": "Bounces back"
+      }
+    }
+  ],
+  "answers": {
+    "thomson": {
+      "far": "straight",
+      "near": "little",
+      "head": "little"
+    },
+    "rutherford": {
+      "far": "straight",
+      "near": "lot",
+      "head": "back"
+    }
+  },
+  "observed": {
+    "far": "straight",
+    "near": "lot",
+    "head": "back"
+  },
+  "confidence": true,
+  "reveal": "worlds",
+  "skin": "showdown",
+  "showdownCopy": "models",
+  "explain": {
+    "thomson": {
+      "en": "The positive charge is spread through the whole atom, so its push on a passing particle is weak everywhere. A particle can be turned a little, but nothing in this atom is strong enough to turn one back."
+    },
+    "rutherford": {
+      "en": "All the positive charge and most of the mass sit in a tiny nucleus. Far from it there is almost no push. Close to it the push is very strong, so the particle turns sharply, and a particle heading straight at it is thrown back."
+    }
+  },
+  "explanation": {
+    "en": "In the real experiment most particles went straight through, some were turned through large angles, and about 1 in 8000 came almost straight back. Only an atom with a tiny, heavy, positive nucleus explains all three results."
+  },
+  "hints": [
+    {
+      "en": "Which atom can give a strong push to a particle: one with its charge spread out, or one with its charge in a tiny place?"
+    }
+  ],
+  "tags": [
+    "gold-foil",
+    "thomson-model",
+    "rutherford-model",
+    "prediction"
+  ],
+  "simulation": {
+    "src": "simulations/L04/GoldFoilScene.js"
+  },
+  "authoring": {
+    "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+    "flags": []
+  }
+}

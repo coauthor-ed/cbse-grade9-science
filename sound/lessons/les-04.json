@@ -53,7 +53,15 @@
       "blockRef": "blocks/L04/blk-l04-s07.json"
     },
     {
-      "blockRef": "questions/L04/q-l04-n04.json"
+      "blockRef": "questions/L04/q-l04-n04.json",
+      "fork": {
+        "on": "option",
+        "paths": {
+          "c": "detours/L04-d-time-units.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L04/blk-l04-a01.json"
@@ -63,6 +71,12 @@
     },
     {
       "blockRef": "questions/L04/q-l04-s08.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-p00.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-p01.json"
     },
     {
       "blockRef": "blocks/L04/blk-l04-n02.json"

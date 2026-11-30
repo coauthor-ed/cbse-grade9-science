@@ -4,7 +4,7 @@
  "difficulty": "medium",
  "bloomLevel": "evaluate",
  "stem": {
-  "en": "A student says: \"Mechanical energy is conserved, so a ball dropped from 20 m in real air lands at exactly v = sqrt(2gh).\" What is wrong with this claim?"
+  "en": "A student says: \"Mechanical energy is conserved, so a ball dropped from 20 m in real air lands at exactly $v = \\sqrt{2gh}$.\" What is wrong with this claim?"
  },
  "options": [
   {
@@ -12,7 +12,11 @@
    "text": {
     "en": "Nothing. The formula is exact for every fall."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "misconception": "mechanical-energy-always-conserved",
+   "feedback": {
+    "en": "Check the claim again. Which forces act on a ball falling through real air, and does each one do work on it?"
+   }
   },
   {
    "id": "b",
@@ -38,7 +42,7 @@
  ],
  "correctOptionId": "d",
  "explanation": {
-  "en": "Conservation of mechanical energy holds only when no other force, such as air resistance, acts. In real air, air resistance takes a little energy away as heat, so the ball lands a little slower than sqrt(2gh). The mass cancels out of the formula, so it is not missing. Gravity is the force the potential energy describes, so it does not stop us using the rule."
+  "en": "Conservation of mechanical energy holds only when no other force, such as air resistance, acts. In real air, air resistance takes a little energy away as heat, so the ball lands a little slower than $\\sqrt{2gh}$. The mass cancels out of the formula, so it is not missing. Gravity is the force the potential energy describes, so it does not stop us using the rule."
  },
  "hints": [
   {
@@ -64,5 +68,33 @@
   "status": "human-approved",
   "flags": [],
   "reviewedAt": "2026-10-03T04:16:02.985Z"
- }
+ },
+ "confidence": true,
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "In real air a second force acts against the fall and does negative work on the ball."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "K + U always stays the same, whatever forces act on the ball."
+   },
+   "feedback": {
+    "en": "K + U stays the same only when gravity is the only force doing work. A force that pushes against the motion takes some of that energy away."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "A formula without the mass in it cannot give the right speed."
+   },
+   "feedback": {
+    "en": "The mass appears on both sides of $mgh = \\tfrac{1}{2}mv^2$ and cancels, so leaving it out is not the problem."
+   }
+  }
+ ],
+ "correctReasonId": "r1"
 }

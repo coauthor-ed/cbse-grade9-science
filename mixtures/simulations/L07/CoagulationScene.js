@@ -156,6 +156,15 @@ export class CoagulationScene extends SimScene {
     drawVignette(ctx, c, 0.35);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. Stage 0: the lens (478,224
+  // r 150) with its "same charge" pill at y 34. Stage 4: the beaker (170,118,340,300) with its
+  // "hot milk"/"paneer" pill at y 36. +12 -> below.
+  narrParts() {
+    if (this.stage === 0) return { 'lens': [316, 11, 324, 375] };
+    if (this.stage === 4) return { 'beaker': [158, 13, 364, 417] };
+    return {};
+  }
+
   /** One beaker. o: { cloud 0..1, clump 0..1, fall 0..1, box } */
   _beaker(ctx, c, box, o) {
     const mud = mudOf(c);

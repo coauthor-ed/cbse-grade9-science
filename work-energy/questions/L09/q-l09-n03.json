@@ -19,24 +19,61 @@
    "text": {
     "en": "Its parts wear out in time, and only that stops it."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "misconception": "perpetual-fails-by-wear",
+   "feedback": {
+    "en": "Wear is real, but it is not what stops the wheel. Even a brand-new wheel loses a little energy to friction and air at every turn, and lifting the load takes energy too. Nothing puts that energy back."
+   }
   },
   {
    "id": "c",
    "text": {
     "en": "It works, but its force is too small to be useful."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "A wheel that slows and stops does not keep working with a small force. The trouble is energy: each turn loses some, the load needs some, and nothing replaces it."
+   }
   },
   {
    "id": "d",
    "text": {
     "en": "It fails only when the wheel is heavy; a light wheel would run for ever."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "A light wheel also rubs on its axle and pushes through the air, so it loses energy at every turn too. It stops as well."
+   }
   }
  ],
  "correctOptionId": "a",
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "A new wheel would run for ever; it stops only once its parts are worn."
+   },
+   "feedback": {
+    "en": "A new wheel also rubs on its axle and pushes air aside from the very first turn. It slows from the start, long before anything wears out."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "The push gives the wheel a force, and that force gets used up as it turns."
+   },
+   "feedback": {
+    "en": "The push gave the wheel energy, not a store of force. What matters is where that energy goes at each turn."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "Each turn changes a little energy into heat and sound, and nothing puts it back."
+   }
+  }
+ ],
+ "correctReasonId": "r3",
  "explanation": {
   "en": "At every turn, friction and air resistance change some mechanical energy into heat and sound. Lifting a load also needs energy. Nothing puts this energy back, so the wheel slows down and stops. Wear is a separate problem; even a new machine stops."
  },

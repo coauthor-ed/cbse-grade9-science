@@ -1,0 +1,75 @@
+{
+  "id": "q-l05-s11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "Plants need carbon dioxide. Why is too much of it in the atmosphere still a problem?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It pushes oxygen out of the air, so animals can no longer breathe."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Carbon dioxide is a tiny part of the air, and oxygen stays about 21 per cent."
+      },
+      "misconception": "co2-pushes-out-oxygen",
+      "probe": {
+        "en": "Oxygen is about 21 parts in every 100 parts of air, and carbon dioxide is a tiny part. If carbon dioxide grows a little, does the oxygen share fall much?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It holds back more heat, so the Earth warms and the climate changes."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Excess carbon dioxide strengthens the greenhouse effect."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It settles on leaves, because it is heavy, so plants cannot grow."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Carbon dioxide mixes through the air, and plants take it in through their leaves."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It reflects sunlight back to space, so crops receive too little light."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Carbon dioxide does not reflect sunlight. It absorbs the heat going out."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Carbon dioxide is one of the gases that keep the Earth warm enough for life. Excess carbon dioxide from human activities strengthens this greenhouse effect and causes global warming."
+  },
+  "hints": [
+    {
+      "en": "Think about what carbon dioxide does to the heat leaving the ground."
+    }
+  ],
+  "tags": [
+    "carbon-dioxide",
+    "greenhouse-effect",
+    "climate"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:02.298Z",
+    "reviewedBy": "review-bar"
+  }
+}

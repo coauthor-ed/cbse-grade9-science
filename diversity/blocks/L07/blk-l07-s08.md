@@ -6,4 +6,4 @@ Send six animals to five groups, and let the snail and the octopus reach Mollusc
 <!-- STEP -->
 ## Test Your Key
 
-Run all six animals through. The board shows any animal that lands in the wrong place, and you can rebuild as often as you like.
+<!-- CUE:focus.all -->Run all six animals through. The board shows any animal that lands in the wrong place, and you can rebuild as often as you like.

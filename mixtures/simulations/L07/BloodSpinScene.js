@@ -179,6 +179,22 @@ export class BloodSpinScene extends SimScene {
     drawVignette(ctx, c, 0.4);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. Stage 0: the blood tube
+  // (TUBE 300,92,84,296) and the water tube (462,170,58,218) with their pills at y 36/134.
+  // Stage 2: the lens (510,214 r 118) with its band pill at y 356. Stage 4: the two spun tubes
+  // (LEFT 152,92,84,296 and 444,92,84,296) with their pills. +12 -> below.
+  narrParts() {
+    const s = this.stage;
+    if (s === 0) {
+      return { 'tube': [288, 13, 108, 387], 'water-tube': [450, 111, 82, 289] };
+    }
+    if (s === 2) return { 'lens': [380, 84, 260, 295] };
+    if (s === 4) {
+      return { 'tube': [140, 13, 108, 387], 'muddy-tube': [432, 13, 108, 387] };
+    }
+    return {};
+  }
+
   _tube(ctx, c, b, u, paint) {
     const t = drawSampleTube(ctx, c, {
       x: b.x, y: b.y, w: b.w, h: b.h, fill: FILL, capH: 28, surface: u > 0.5 ? BLOOD_TONES.plasma : BLOOD_TONES.mixed,

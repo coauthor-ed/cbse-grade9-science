@@ -26,7 +26,10 @@
    "text": {
     "en": "MA = 2; it halves the force needed to lift the load."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "probe": {
+    "en": "With a single fixed pulley, how does the pull on your end of the rope compare with the weight of the load?"
+   }
   },
   {
    "id": "d",
@@ -56,5 +59,32 @@
   "status": "human-approved",
   "flags": [],
   "reviewedAt": "2026-10-03T04:16:02.997Z"
- }
+ },
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "A pulley always halves the force needed."
+   },
+   "feedback": {
+    "en": "With a single fixed pulley the pull on the rope equals the load. The pulley turns the force round; it does not make it smaller."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "The pull equals the load, so $MA = \\dfrac{\\text{load}}{\\text{effort}} = 1$, and you pull down to lift the load up."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "The pull keeps both its size and its direction."
+   },
+   "feedback": {
+    "en": "You pull down on the rope and the load goes up. The pulley turns the direction of the force round."
+   }
+  }
+ ],
+ "correctReasonId": "r2"
 }

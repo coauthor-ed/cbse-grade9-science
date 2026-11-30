@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-058",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "topicId": "levers-and-classes",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Arrange the four levers in order of their ideal mechanical advantage, from smallest to greatest."
+  },
+  "items": [
+    {
+      "id": "item-a",
+      "text": {
+        "en": "A lever with effort arm $0.3\\ \\mathrm{m}$ and load arm $0.6\\ \\mathrm{m}$."
+      }
+    },
+    {
+      "id": "item-b",
+      "text": {
+        "en": "A lever with effort arm $0.5\\ \\mathrm{m}$ and load arm $0.5\\ \\mathrm{m}$."
+      }
+    },
+    {
+      "id": "item-c",
+      "text": {
+        "en": "A lever with effort arm $1.2\\ \\mathrm{m}$ and load arm $0.4\\ \\mathrm{m}$."
+      }
+    },
+    {
+      "id": "item-d",
+      "text": {
+        "en": "A lever with effort arm $2.0\\ \\mathrm{m}$ and load arm $0.4\\ \\mathrm{m}$."
+      }
+    }
+  ],
+  "correctOrder": [
+    "item-a",
+    "item-b",
+    "item-c",
+    "item-d"
+  ],
+  "explanation": {
+    "en": "The ideal mechanical advantage of a lever is $\\text{MA} = \\frac{\\text{effort arm}}{\\text{load arm}}$. Calculating for each lever:\n- A lever with effort arm $0.3\\ \\mathrm{m}$ and load arm $0.6\\ \\mathrm{m}$ has $\\text{MA} = \\frac{0.3\\ \\mathrm{m}}{0.6\\ \\mathrm{m}} = 0.5$.\n- A lever with effort arm $0.5\\ \\mathrm{m}$ and load arm $0.5\\ \\mathrm{m}$ has $\\text{MA} = \\frac{0.5\\ \\mathrm{m}}{0.5\\ \\mathrm{m}} = 1.0$.\n- A lever with effort arm $1.2\\ \\mathrm{m}$ and load arm $0.4\\ \\mathrm{m}$ has $\\text{MA} = \\frac{1.2\\ \\mathrm{m}}{0.4\\ \\mathrm{m}} = 3.0$.\n- A lever with effort arm $2.0\\ \\mathrm{m}$ and load arm $0.4\\ \\mathrm{m}$ has $\\text{MA} = \\frac{2.0\\ \\mathrm{m}}{0.4\\ \\mathrm{m}} = 5.0$.\nIn increasing order of mechanical advantage: $0.5 < 1.0 < 3.0 < 5.0$."
+  },
+  "hints": [
+    {
+      "en": "Calculate the mechanical advantage for each lever using $\\text{MA} = \\frac{\\text{effort arm}}{\\text{load arm}}$."
+    },
+    {
+      "en": "Order the resulting values from the lowest numerical value to the highest."
+    }
+  ],
+  "tags": [
+    "levers",
+    "mechanical-advantage",
+    "ordering",
+    "effort-arm-load-arm"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

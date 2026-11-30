@@ -1,0 +1,103 @@
+{
+  "id": "energy-matter-life",
+  "moduleId": "energy-matter-life",
+  "type": "module",
+  "authorId": "energy-matter-life",
+  "title": {
+    "en": "Earth as a System: Energy, Matter, and Life"
+  },
+  "curriculumAlignment": "core",
+  "chapterId": "iesc1-ch13",
+  "pedagogicalProfile": {
+    "themeTags": [
+      "earths-five-spheres",
+      "insolation",
+      "albedo",
+      "latitude-and-day-length",
+      "atmospheric-layers-and-greenhouse",
+      "air-pressure-and-wind",
+      "ocean-currents-and-gyres",
+      "water-cycle",
+      "carbon-cycle",
+      "nitrogen-cycle",
+      "oxygen-cycle",
+      "biogeochemical-cycles",
+      "human-impact-on-cycles"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonRef": "lessons/les-01.json",
+      "title": {
+        "en": "What are the Earth's five spheres, and how are they linked?"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-02.json",
+      "title": {
+        "en": "What energy reaches us from the Sun?"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-03.json",
+      "title": {
+        "en": "Why do some surfaces get hotter than others?"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-04.json",
+      "title": {
+        "en": "Why is the equator warmer than the poles?"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-05.json",
+      "title": {
+        "en": "What does the atmosphere do for us?"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-06.json",
+      "title": {
+        "en": "How does uneven heating make winds?"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-07.json",
+      "title": {
+        "en": "What moves the water of the oceans?"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-08.json",
+      "title": {
+        "en": "How do water and carbon go round?"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-09.json",
+      "title": {
+        "en": "How does nitrogen reach living things?"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-10.json",
+      "title": {
+        "en": "How does oxygen go round, and how are people changing the cycles?"
+      }
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-02T00:39:49.435Z"
+  },
+  "entryCheck": {
+    "questions": [
+      "questions/entry/q-entry-01.json",
+      "questions/entry/q-entry-02.json",
+      "questions/entry/q-entry-03.json",
+      "questions/entry/q-entry-04.json",
+      "questions/entry/q-entry-05.json"
+    ]
+  }
+}

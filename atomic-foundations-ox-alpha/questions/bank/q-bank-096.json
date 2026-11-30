@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-096",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch8",
+  "topicId": "isotopes-atomic-mass",
+  "bloomLevel": "understand",
+  "stem": { "en": "Magnesium-24 and magnesium-26 are isotopes of magnesium. What is different in their atoms?" },
+  "options": [
+    { "id": "a", "text": { "en": "The number of protons" }, "feedback": { "en": "Both are magnesium, so both have 12 protons. The proton count decides the element." } },
+    { "id": "b", "text": { "en": "The number of electrons" }, "feedback": { "en": "A neutral atom has as many electrons as protons. Both have 12 protons, so both have 12 electrons." } },
+    { "id": "c", "text": { "en": "Their chemical properties" }, "feedback": { "en": "Isotopes have the same electrons and the same electronic configuration, so they react in the same way." } },
+    { "id": "d", "text": { "en": "The number of neutrons" } }
+  ],
+  "correctOptionId": "d",
+  "explanation": { "en": "Isotopes have the same atomic number but different mass numbers. Magnesium has 12 protons. Magnesium-24 has 24 - 12 = 12 neutrons, and magnesium-26 has 26 - 12 = 14. So only the neutrons differ." },
+  "hints": [
+    { "en": "The number after the name is the mass number. What does it count?" }
+  ],
+  "tags": ["isotopes", "neutrons"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

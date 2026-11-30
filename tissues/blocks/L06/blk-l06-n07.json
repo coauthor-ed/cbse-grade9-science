@@ -10,7 +10,8 @@
   "options": [
     {
       "id": "a",
-      "text": "Living, because only living cells can carry water up a plant."
+      "text": "Living, because only living cells can carry water up a plant.",
+      "misconception": "tis-water-tubes-must-be-living"
     },
     {
       "id": "b",
@@ -29,5 +30,32 @@
     "reviewedAt": "2026-11-02T14:28:04.000Z",
     "importBatchId": "scene-polish-tissues-text-C",
     "flags": []
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Only living cells can do the work of moving water up a plant."
+      },
+      "feedback": {
+        "en": "Ask whether the tube itself has to do any work, or only has to give the water an open path."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A living cell is full of water, so water can flow through it easily."
+      },
+      "feedback": {
+        "en": "Being full is not the same as letting water flow through. Think about what else fills a living cell."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Water flows most easily through a tube with nothing inside to block its path."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

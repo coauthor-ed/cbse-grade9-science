@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-127",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "movable-pulleys",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A bucket of sand with its movable pulley has mass 40 kg. Find the pull that holds it still, in newtons. Use g = 9.8 N/kg."
+  },
+  "expectedValue": 196,
+  "tolerance": 1,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 392,
+      "tol": 1,
+      "feedback": {
+        "en": "This is the full weight. Two segments share it, so halve it."
+      }
+    },
+    {
+      "value": 20,
+      "tol": 0.5,
+      "feedback": {
+        "en": "You halved the mass but forgot $g$. Find the weight first."
+      }
+    },
+    {
+      "value": 784,
+      "tol": 1,
+      "feedback": {
+        "en": "You doubled the weight. Two segments share the load, so the pull is half of it."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The weight is $W = 40 \\times 9.8 = 392\\ \\text{N}$. Two segments hold it, so $2T = W$. Then $T = 392 / 2 = 196\\ \\text{N}$."
+  },
+  "hints": [
+    {
+      "en": "Find the weight first. Then think how many segments share it."
+    }
+  ],
+  "tags": [
+    "movable-pulley",
+    "numeric"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:21.433Z"
+  }
+}

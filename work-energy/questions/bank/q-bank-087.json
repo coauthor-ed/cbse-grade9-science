@@ -1,0 +1,48 @@
+{
+  "id": "q-bank-087",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "energy-dissipation-and-synthesis",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A small hydro plant in the hills is fed by a stream. The water drops $25\\ \\mathrm{m}$ to the turbine. Turbine and generator together have an efficiency of $80\\%$: they turn $80\\%$ of the potential energy the water loses into electrical energy. The plant gives $40000\\ \\mathrm{W}$ of electrical power. Count only the height lost. Take $g = 10\\ \\mathrm{m/s^2}$. How much water must flow through each second?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "$160\\ \\mathrm{kg}$" },
+      "feedback": { "en": "That would be enough only with no losses. Each kilogram gives just $80\\%$ of $250\\ \\mathrm{J}$, which is $200\\ \\mathrm{J}$, so more water is needed." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "$128\\ \\mathrm{kg}$" },
+      "feedback": { "en": "You took the electrical energy per kilogram as $250 / 0.8$. Losses make it smaller than $250\\ \\mathrm{J}$, not larger: $0.8 \\times 250 = 200\\ \\mathrm{J}$." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "$2000\\ \\mathrm{kg}$" },
+      "feedback": { "en": "You left out $g$. The potential energy lost by $1\\ \\mathrm{kg}$ is $mgh = 1 \\times 10 \\times 25 = 250\\ \\mathrm{J}$, not $25\\ \\mathrm{J}$." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "$200\\ \\mathrm{kg}$" },
+      "feedback": { "en": "Right. Each kilogram loses $250\\ \\mathrm{J}$ and gives $200\\ \\mathrm{J}$ of electrical energy. The plant needs $40000\\ \\mathrm{J}$ each second: $40000 / 200 = 200\\ \\mathrm{kg}$." }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "$40000\\ \\mathrm{W}$ means $40000\\ \\mathrm{J}$ of electrical energy each second. One kilogram of water falling $25\\ \\mathrm{m}$ loses $1 \\times 10 \\times 25 = 250\\ \\mathrm{J}$ of potential energy. At $80\\%$ efficiency it gives $0.8 \\times 250 = 200\\ \\mathrm{J}$ of electrical energy. So the plant needs $40000 / 200 = 200\\ \\mathrm{kg}$ of water each second. The other $50\\ \\mathrm{J}$ per kilogram becomes heat and sound."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-087.json" } ]
+  },
+  "hints": [
+    { "en": "Power is energy per second. How many joules of electrical energy each second?" },
+    { "en": "Find the potential energy lost by one kilogram falling $25\\ \\mathrm{m}$." },
+    { "en": "Only $80\\%$ of that becomes electrical energy. Then divide." }
+  ],
+  "tags": ["efficiency", "power", "potential-energy"],
+  "estimatedTimeSec": 150,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-065",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "naming-and-hierarchy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Potato is *Solanum tuberosum*. Brinjal is *Solanum melongena*. Which statement must be true?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Their genus names differ" },
+      "isCorrect": false,
+      "feedback": { "en": "The genus is the first word. Both first words are Solanum, so the genus is the same." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "They share a class, not an order" },
+      "isCorrect": false,
+      "feedback": { "en": "Two species of one genus share every group above the genus. So the order is shared too." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The second word names the family" },
+      "isCorrect": false,
+      "feedback": { "en": "The second word names the species. The family is not written in the name at all." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They belong to one family" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. Both names start with Solanum, so they share a genus. A genus sits inside one family." }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The first word of a scientific name is the genus. The second word is the species. Both names start with *Solanum*, so the potato and the brinjal share a genus. A genus sits inside one family, and the family sits inside one order and one class. So they share the family and every group above it. The second words differ, so they are two species."
+  },
+  "hints": [
+    { "en": "Each group sits inside the group above it. Which group do both names show?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["hierarchy", "genus", "family"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

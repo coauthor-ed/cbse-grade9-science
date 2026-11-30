@@ -20,7 +20,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "No. If every cell divided, the uncut part of each root in Jar B would have kept growing. It did not grow at all."
-      }
+      },
+      "misconception": "tis-growth-everywhere"
     },
     {
       "id": "b",
@@ -54,6 +55,34 @@
     }
   ],
   "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Cut roots heal their wound first, and only after that do they start growing again."
+      },
+      "feedback": {
+        "en": "Jar B's roots never started again. They stayed at 1.6 cm on every day after the cut, so healing does not explain the result."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The base of a root grows and pushes the tip down, so a root with no tip has nothing to push."
+      },
+      "feedback": {
+        "en": "The base of each root in Jar B was not touched. If growth happened at the base, Jar B's roots would still have got longer."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Only the tip was removed, and growth stopped, though most of each root was still there."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
   "explanation": {
     "en": "Only about 1 cm was cut from each root in Jar B, and most of each root was still there. Yet the roots stopped getting longer. So the cells that make a root longer must be at its tip. These dividing cells at the tips of roots and shoots form the apical meristem."
   },

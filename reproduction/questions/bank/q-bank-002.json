@@ -1,0 +1,91 @@
+{
+  "id": "q-bank-002",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "vegetative-propagation",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Sort each thing a gardener does by the method it belongs to."
+  },
+  "categories": [
+    {
+      "id": "cutting",
+      "label": {
+        "en": "Stem cutting"
+      }
+    },
+    {
+      "id": "grafting",
+      "label": {
+        "en": "Grafting"
+      }
+    },
+    {
+      "id": "layering",
+      "label": {
+        "en": "Layering"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "A piece of money plant stem is pushed into a pot of soil."
+      },
+      "correctCategoryId": "cutting"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "A twig of a sweet mango is fitted into a slit on a wild mango plant."
+      },
+      "correctCategoryId": "grafting"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "A jasmine branch is bent down and its middle is covered with soil, still on the bush."
+      },
+      "correctCategoryId": "layering"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "Cloth is wrapped round the place where two stems were joined."
+      },
+      "correctCategoryId": "grafting"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "The jasmine branch is cut from the bush once roots show under the soil."
+      },
+      "correctCategoryId": "layering"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "A rose stem piece with no roots is planted alone at a slant in compost."
+      },
+      "correctCategoryId": "cutting"
+    }
+  ],
+  "explanation": {
+    "en": "In a stem cutting, a piece of stem is planted on its own and grows its own roots. In grafting, a stem piece of one plant is fitted into a slit on a rooted plant, and the join is wrapped until it heals. In layering, a twig is buried while still joined to the parent plant, and it is cut free only after roots form."
+  },
+  "hints": [
+    {
+      "en": "For each chip, ask: is the piece planted alone, joined to another plant, or still on the parent?"
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: chips rebuilt with new plants (money plant, mango, jasmine) away from L01 s08 (sugarcane, scion, lemon twig); plain words"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

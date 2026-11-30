@@ -14,9 +14,15 @@
   "difficulty": "medium",
   "bloomLevel": "apply",
   "stem": {
-    "en": "Sort each structure by where it is found: a bacterial cell, an animal cell, both or neither."
+    "en": "Sort each structure by where it is found: only in a bacterial cell, only in an animal cell, or in both."
   },
   "categories": [
+    {
+      "id": "bact",
+      "label": {
+        "en": "Bacterial cell only"
+      }
+    },
     {
       "id": "both",
       "label": {
@@ -27,12 +33,6 @@
       "id": "animal",
       "label": {
         "en": "Animal cell only"
-      }
-    },
-    {
-      "id": "neither",
-      "label": {
-        "en": "Neither cell"
       }
     }
   ],
@@ -45,32 +45,25 @@
       "correctCategoryId": "animal"
     },
     {
-      "id": "c-mito",
+      "id": "c-genetic",
       "text": {
-        "en": "Mitochondria"
+        "en": "Genetic material"
+      },
+      "correctCategoryId": "both"
+    },
+    {
+      "id": "c-orgs",
+      "text": {
+        "en": "Membrane-bound organelles"
       },
       "correctCategoryId": "animal"
     },
     {
-      "id": "c-golgi",
+      "id": "c-wall",
       "text": {
-        "en": "Golgi complex"
+        "en": "Cell wall"
       },
-      "correctCategoryId": "animal"
-    },
-    {
-      "id": "c-rods",
-      "text": {
-        "en": "Rod-shaped chromosomes in a nucleus"
-      },
-      "correctCategoryId": "animal"
-    },
-    {
-      "id": "c-chromo",
-      "text": {
-        "en": "Chromoplasts"
-      },
-      "correctCategoryId": "neither"
+      "correctCategoryId": "bact"
     },
     {
       "id": "c-membrane",
@@ -80,19 +73,26 @@
       "correctCategoryId": "both"
     },
     {
-      "id": "c-ribo",
+      "id": "c-nucleoid",
       "text": {
-        "en": "Ribosomes"
+        "en": "Nucleoid"
+      },
+      "correctCategoryId": "bact"
+    },
+    {
+      "id": "c-cyto",
+      "text": {
+        "en": "Cytoplasm"
       },
       "correctCategoryId": "both"
     }
   ],
   "explanation": {
-    "en": "A bacterial cell has a membrane and ribosomes, and it has one circular DNA molecule with proteins in its nucleoid, not rod-shaped chromosomes in a nucleus. Animal cells have a nucleus, mitochondria and Golgi. Chromoplasts are plastids, so they are found in neither."
+    "en": "Both cells have a cell membrane, cytoplasm and genetic material. In the bacterial cell the genetic material lies in a nucleoid with no membrane around it, and a cell wall surrounds the membrane. The animal cell has no cell wall; its genetic material is in a well-defined nucleus, and it has membrane-bound organelles."
   },
   "hints": [
     {
-      "en": "Which structures need a well-defined nucleus or their own membrane?"
+      "en": "Look back at your table: which rows had a tick for the bacterial cell, and which for the animal cell?"
     }
   ]
 }

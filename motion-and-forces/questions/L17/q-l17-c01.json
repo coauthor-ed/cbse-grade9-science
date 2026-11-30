@@ -1,0 +1,97 @@
+{
+  "id": "q-l17-c01",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "board": "CBSE",
+  "type": "mcq-single@2",
+  "topicId": "TODO-science-rope-on-table-g9",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Two chains, P and Q, have the same length and lie on a smooth, level table. Each has $\\dfrac{2}{5}$ of its length hanging over the edge. Chain P has twice the mass of chain Q. Both are let go at the same moment. Which chain slides off faster?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "P, because its hanging part is heavier"
+      },
+      "isCorrect": false,
+      "misconception": "heavier-falls-faster",
+      "feedback": {
+        "en": "P's hanging part is heavier, so it pulls harder, but it also has twice the mass to move. For each chain the hanging part is $\\dfrac{2}{5}$ of the weight, so with $g = 9.8$ N/kg, $a = \\dfrac{2}{5} \\times 9.8 = 3.92\\,\\text{m/s}^2$ for both."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Q, because it has less mass to move"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Q has less mass to move, but its hanging part is lighter by the same factor, so it is pulled less hard too. With $g = 9.8$ N/kg, $a = \\dfrac{2}{5} \\times 9.8 = 3.92\\,\\text{m/s}^2$ for both chains."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both slide off at the same rate"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Both chains slide off at $3.92\\,\\text{m/s}^2$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The heavier chain is pulled harder by its hanging part, so it wins."
+      },
+      "feedback": {
+        "en": "It is pulled twice as hard, but it has twice the mass to move, so the two changes cancel."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each hanging part pulls with $\\dfrac{2}{5}$ of its own chain's weight and has to move that whole chain."
+      },
+      "feedback": {
+        "en": "Right. $a = \\dfrac{\\frac{2}{5} M g}{M} = \\dfrac{2}{5} \\times 9.8 = 3.92\\,\\text{m/s}^2$, whatever the mass $M$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The lighter chain has less inertia, so it is easier to get moving."
+      },
+      "feedback": {
+        "en": "It has less inertia, but its hanging part is lighter by the same factor, so the pull on it is smaller too."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "For a chain of mass $M$ with $\\dfrac{2}{5}$ of it hanging, the only unbalanced force is $\\dfrac{2}{5} M g$, and it moves the whole mass $M$: $a = \\dfrac{2}{5} g = 0.4 \\times 9.8 = 3.92\\,\\text{m/s}^2$. The mass cancels, so P and Q slide off together."
+  },
+  "hints": [
+    {
+      "en": "Write the acceleration as the hanging part's weight divided by the whole chain's mass."
+    }
+  ],
+  "tags": [
+    "rope-on-table"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

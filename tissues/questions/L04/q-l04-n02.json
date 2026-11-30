@@ -50,10 +50,40 @@
       "isCorrect": false,
       "feedback": {
         "en": "No. From 25 to 30 years the trunk grew 4 cm in 5 years, about 0.8 cm a year. A bigger tree does not always grow faster."
+      },
+      "probe": {
+        "en": "How many cm a year did the trunk grow from 25 to 30 years? Work out the same for each other period, then pick again."
       }
     }
   ],
   "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Dividing each period's cm by its years gives the most cm a year from 10 to 20 years."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The period in which the trunk grew the most cm in total is always the fastest one."
+      },
+      "feedback": {
+        "en": "The periods are not all the same length, so the total alone can mislead. You can be sure only after dividing the cm by the years: 16 cm in 10 years is 1.6 cm a year."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "An older tree always grows faster, so the trunk keeps speeding up as it gets older."
+      },
+      "feedback": {
+        "en": "The trunk did not keep speeding up. From 30 to 40 years it grew 8 cm in 10 years, only 0.8 cm a year."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
   "explanation": {
     "en": "Work out how much the trunk grew in each period, per year. From 10 to 20 years it grew 16 cm in 10 years, about 1.6 cm a year. In every other period it grew about 0.8 cm a year. The number of rings is always equal to the age, because the tree adds one annual ring each year. The trunk grows wider because of the lateral meristem, the ring of dividing cells in the stem."
   },

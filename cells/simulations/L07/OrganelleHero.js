@@ -9,6 +9,8 @@ import { n1, rnd, mx, T, stroke } from '../shared/CellWorld.js';
 const W_ = T('elev-peak'), INK = T('strata-6');
 const tint = (n, p) => mx(n, W_, p), deep = (n, p) => mx(n, INK, p);
 const G = (a, body) => `<g opacity="${a}">${body}</g>`;
+// GN: the same group, tagged for focus reading (narration.md 8c); n is the part the prose names
+const GN = (n, a, body) => `<g opacity="${a}" data-narr="${n}">${body}</g>`;
 const poly = (p, close = true) => `M${p.map(([x, y]) => `${n1(x)} ${n1(y)}`).join('L')}${close ? 'Z' : ''}`;
 
 /** The outline of a capsule: a superellipse. */
@@ -111,11 +113,11 @@ export function chloroHero(cx, cy, rx, ry, o = {}) {
 <linearGradient id="${id}d" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:${tint(c, 56)}"/><stop offset=".45" style="stop-color:${tint(c, 80)}"/><stop offset="1" style="stop-color:${deep(c, 70)}"/></linearGradient>
 <clipPath id="${id}c"><path d="${core}"/></clipPath></defs>`;
   let s = `<ellipse cx="10" cy="${n1(ry * 0.2)}" rx="${n1(rx * 0.98)}" ry="${n1(ry * 0.92)}" style="fill:${INK};opacity:.26;filter:url(#cw-blur3)"/>`;
-  s += G(dim('outer'), `<path d="${out}" style="fill:url(#${id}o) ${T(c)};stroke:${deep(c, 54)};stroke-width:3"/><path d="M${n1(-rx * 0.72)} ${n1(-ry * 0.62)}Q${n1(-rx * 0.2)} ${n1(-ry * 1.02)} ${n1(rx * 0.4)} ${n1(-ry * 0.84)}" ${stroke(tint(c, 30), Math.max(3, ry * 0.05))} opacity=".7"/>`);
-  s += G(dim('inner'), `<path d="${inn}" style="fill:${deep(c, 76)};stroke:${tint(c, 60)};stroke-width:2.4"/>`);
+  s += GN('outer', dim('outer'), `<path d="${out}" style="fill:url(#${id}o) ${T(c)};stroke:${deep(c, 54)};stroke-width:3"/><path d="M${n1(-rx * 0.72)} ${n1(-ry * 0.62)}Q${n1(-rx * 0.2)} ${n1(-ry * 1.02)} ${n1(rx * 0.4)} ${n1(-ry * 0.84)}" ${stroke(tint(c, 30), Math.max(3, ry * 0.05))} opacity=".7"/>`);
+  s += GN('inner', dim('inner'), `<path d="${inn}" style="fill:${deep(c, 76)};stroke:${tint(c, 60)};stroke-width:2.4"/>`);
   let grain = '';
   for (let i = 0; i < 110; i++) grain += `<circle cx="${n1((q() - 0.5) * rx * 1.8)}" cy="${n1((q() - 0.5) * ry * 1.7)}" r="${n1(0.8 + q() * 1.5)}" style="fill:${deep(c, 58)};opacity:${n1(0.12 + q() * 0.22)}"/>`;
-  s += G(dim('stroma'), `<path d="${core}" style="fill:url(#${id}s) ${tint(c, 50)}"/><g clip-path="url(#${id}c)">${grain}</g>`);
+  s += GN('stroma', dim('stroma'), `<path d="${core}" style="fill:url(#${id}s) ${tint(c, 50)}"/><g clip-path="url(#${id}c)">${grain}</g>`);
   // sheets joining the stacks, then the stacks of discs: each disc a coin with a lit top
   const stacks = [[-0.6, 0.06, 5], [-0.34, -0.38, 6], [-0.26, 0.36, 7], [0.02, -0.08, 8], [0.28, -0.46, 5], [0.3, 0.4, 6], [0.58, -0.02, 6]];
   const dw = rx * 0.105, dh = Math.max(4.8, ry * 0.058);
@@ -131,7 +133,7 @@ export function chloroHero(cx, cy, rx, ry, o = {}) {
     }
     st += `<ellipse cx="${n1(x)}" cy="${n1(y0 - ((n - 1) / 2) * dh - dh * 0.35)}" rx="${n1(dw * 0.96)}" ry="${n1(dh * 0.56)}" style="fill:${tint(c, 34)};stroke:${deep(c, 56)};stroke-width:1"/><ellipse cx="${n1(x - dw * 0.3)}" cy="${n1(y0 - ((n - 1) / 2) * dh - dh * 0.42)}" rx="${n1(dw * 0.3)}" ry="${n1(dh * 0.18)}" style="fill:${W_};opacity:.6"/>`;
   }
-  s += G(dim('discs'), `<path d="${sheet}" ${stroke(deep(c, 70), Math.max(3.4, ry * 0.05))}/><path d="${sheet}" ${stroke(tint(c, 70), Math.max(1.4, ry * 0.02))}/>${st}`);
+  s += GN('discs', dim('discs'), `<path d="${sheet}" ${stroke(deep(c, 70), Math.max(3.4, ry * 0.05))}/><path d="${sheet}" ${stroke(tint(c, 70), Math.max(1.4, ry * 0.02))}/>${st}`);
   // starch granules, DNA, ribosomes in the stroma
   let star = '';
   for (const [a, b, r, t] of [[-0.74, -0.2, 0.09, 20], [0.05, 0.54, 0.1, -14], [0.72, 0.28, 0.085, 40], [0.05, -0.6, 0.07, 10]]) {
@@ -140,8 +142,8 @@ export function chloroHero(cx, cy, rx, ry, o = {}) {
   s += G(dim('starch'), star);
   const u = Math.max(2.1, rx * 0.011); let rib = '';
   for (const [a, b] of [[-0.48, -0.1], [-0.12, -0.42], [0.18, 0.18], [0.46, -0.3], [0.46, 0.2], [-0.48, 0.42], [0.72, -0.2], [-0.05, 0.28]]) rib += `<circle cx="${n1(a * rx)}" cy="${n1(b * ry)}" r="${n1(u * 1.45)}" style="fill:url(#cw-ribo) ${T('sea-deep')}"/><circle cx="${n1(a * rx + u * 2.4)}" cy="${n1(b * ry + u)}" r="${n1(u)}" style="fill:url(#cw-ribo) ${T('sea-deep')}"/>`;
-  s += G(dim('ribo'), rib);
+  s += GN('ribo', dim('ribo'), rib);
   const dx = rx * 0.46, dy = -ry * 0.56, loop = `M${n1(dx - 22)} ${n1(dy)}c-8 -18 18 -28 26 -13s26 -8 28 8s-20 22 -30 11s-20 12 -24 -6Z`;
-  s += G(dim('dna'), `<path d="${loop}" ${stroke(deep('series-6', 70), Math.max(3, u * 1.2))}/><path d="${loop}" ${stroke(tint('series-6', 54), Math.max(1.4, u * 0.6))}/>`);
+  s += GN('dna', dim('dna'), `<path d="${loop}" ${stroke(deep('series-6', 70), Math.max(3, u * 1.2))}/><path d="${loop}" ${stroke(tint('series-6', 54), Math.max(1.4, u * 0.6))}/>`);
   return `${defs}<g transform="translate(${n1(cx)} ${n1(cy)}) rotate(${o.rot ?? -9})">${s}</g>`;
 }

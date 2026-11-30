@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-085",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch9",
+  "topicId": "covalent-bonds",
+  "bloomLevel": "understand",
+  "prompt": { "en": "Arjun names CO as \"monocarbon monooxide\". The correct name is carbon monoxide. Explain how the correct name still shows one carbon atom and one oxygen atom. In your answer, say what no prefix on carbon means, what mono- on oxide means, and why it is not \"monooxide\"." },
+  "rubric": [
+    {
+      "id": "no-prefix-first",
+      "label": { "en": "Says mono- is left out for the first element, so a first element with no prefix has one atom" },
+      "level1": { "en": "Carbon has no prefix in the name. How many carbon atoms does that mean?" },
+      "clue": { "en": "Mono- is left out for the first element. With no prefix, the first element has just one atom." },
+      "level2Template": { "en": "Mono- is left out for the first element, so carbon with no prefix means ___ carbon atom." },
+      "accepted": ["one", "1", "a single", "only one"]
+    },
+    {
+      "id": "mono-second",
+      "label": { "en": "Says mono- is used for the second element, so monoxide means one oxygen atom" },
+      "level1": { "en": "Is mono- left out for the second element too?" },
+      "clue": { "en": "Mono- is used for the second element, and oxygen ends in -ide as oxide." },
+      "level2Template": { "en": "Mono- is kept for the second element, so monoxide means ___ oxygen atom." },
+      "accepted": ["one", "1", "a single", "only one"]
+    },
+    {
+      "id": "vowel-drop",
+      "label": { "en": "Says the o at the end of mono- is dropped because oxide starts with a vowel" },
+      "level1": { "en": "Say \"monooxide\" aloud. Which letter is dropped, and why?" },
+      "clue": { "en": "If a prefix ends in o or a and the element starts with a vowel, the last vowel of the prefix is dropped." },
+      "level2Template": { "en": "The last ___ of mono- is dropped because oxide starts with a vowel." },
+      "accepted": ["o", "letter o", "vowel", "o of mono"]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "The first element" }, "text": { "en": "Mono- is left out for the first element, so carbon with no prefix means ___ carbon atom." }, "rubricId": "no-prefix-first" },
+    { "eyebrow": { "en": "The second element" }, "text": { "en": "Mono- is kept for the second element, so monoxide means ___ oxygen atom." }, "rubricId": "mono-second" },
+    { "eyebrow": { "en": "Easy to say" }, "text": { "en": "The last ___ of mono- is dropped because oxide starts with a vowel." }, "rubricId": "vowel-drop" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "mode": "full-answer",
+  "explanation": { "en": "Mono- is left out for the first element. So carbon with no prefix already means one carbon atom, and \"monocarbon\" adds nothing. Mono- is kept for the second element, so monoxide means one oxygen atom. Mono- ends in o, and oxide starts with a vowel. So the o is dropped, and we say monoxide, not monooxide." },
+  "hints": [
+    { "en": "What does a first element with no prefix tell you?" },
+    { "en": "Is mono- left out for the second element as well?" },
+    { "en": "What happens when a prefix ends in o and the next word starts with a vowel?" }
+  ],
+  "tags": ["naming", "prefixes", "covalent-compounds"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

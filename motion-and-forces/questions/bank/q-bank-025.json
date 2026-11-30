@@ -1,0 +1,56 @@
+{
+  "id": "q-bank-025",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "acceleration",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "A train slows from 30 m/s to 10 m/s in 8 s. Taking its motion as positive, find its average acceleration, in $\\text{m/s}^2$."
+  },
+  "expectedValue": -2.5,
+  "tolerance": 0.05,
+  "unit": "m/s²",
+  "wrongValues": [
+    {
+      "value": 2.5,
+      "feedback": {
+        "en": "Dropped the minus sign. A slowing train has acceleration opposite to its velocity."
+      }
+    },
+    {
+      "value": -20,
+      "feedback": {
+        "en": "Found the change in velocity but did not divide by the time."
+      }
+    },
+    {
+      "value": -3.75,
+      "feedback": {
+        "en": "Divided the starting velocity by the time."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "$a = (v - u) / t = (10 - 30) / 8 = -2.5\\ \\text{m/s}^2$. The minus sign shows that the acceleration is opposite to the velocity."
+  },
+  "hints": [
+    {
+      "en": "Final velocity minus initial velocity: is it positive or negative?"
+    }
+  ],
+  "tags": [
+    "acceleration",
+    "numeric",
+    "slowing-down"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:08.497Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

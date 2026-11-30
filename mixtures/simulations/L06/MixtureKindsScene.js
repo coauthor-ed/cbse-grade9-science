@@ -40,7 +40,7 @@ function gasSvg(mixed, divider) {
     const x = mixed ? 14 + r() * 252 : (a ? lx : 150 + lx * 0.98);
     const y = mixed ? 14 + r() * 112 : ly;
     if (!mixed) r();
-    dots += `<circle class="mk-gasdot" style="--i:${i}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${a ? 5 : 7}" fill="var(${a ? '--sim-series-1' : '--sim-series-6'})" stroke="var(--sim-stroke)" stroke-width="1.5"/>`;
+    dots += `<g data-narr="${a ? 'hydrogen' : 'oxygen'}"><circle class="mk-gasdot" style="--i:${i}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${a ? 5 : 7}" fill="var(${a ? '--sim-series-1' : '--sim-series-6'})" stroke="var(--sim-stroke)" stroke-width="1.5"/></g>`;
   }
   const wall = divider ? '<rect x="136" y="4" width="8" height="132" rx="3" fill="var(--sim-label-muted)" stroke="var(--sim-stroke)" stroke-width="2"/>' : '';
   return `<svg class="mk-box" viewBox="0 0 280 140" role="img" aria-label="${mixed ? 'Both gases spread evenly through the box' : 'Hydrogen on the left, oxygen on the right of a divider'}">`
@@ -84,10 +84,10 @@ function traySvg(state) {
       + '<rect x="-16" y="-5" width="4" height="10" rx="1" fill="var(--sim-waste)" stroke="var(--sim-stroke)" stroke-width="1.5"/></g>';
   }
   const mag = state === 'idle' ? 2 : 14;
-  const magnet = `<g class="mk-magnet" transform="translate(0 ${mag})"><rect x="40" y="8" width="200" height="22" rx="6" fill="var(--sim-error)" stroke="var(--sim-stroke)" stroke-width="2.5"/>`
+  const magnet = `<g class="mk-magnet" data-narr="magnet" transform="translate(0 ${mag})"><rect x="40" y="8" width="200" height="22" rx="6" fill="var(--sim-error)" stroke="var(--sim-stroke)" stroke-width="2.5"/>`
     + '<rect x="40" y="8" width="60" height="22" rx="6" fill="var(--sim-series-1)" stroke="var(--sim-stroke)" stroke-width="2.5"/><path d="M140 0 v8" stroke="var(--sim-stroke)" stroke-width="3"/></g>';
   return `<svg class="mk-box" viewBox="0 0 280 146" role="img" aria-label="${lifted ? 'The magnet has lifted the nails; the sawdust stayed in the tray' : 'Iron nails mixed into sawdust in a tray, a magnet above'}">`
-    + `${magnet}<path d="M20 104 h240 l-10 34 H30 Z" fill="color-mix(in oklab, var(--sim-strata-2) 35%, var(--sim-bg-cell))" stroke="var(--sim-stroke)" stroke-width="2.5" stroke-linejoin="round"/>${dust}${nails}</svg>`;
+    + `${magnet}<path d="M20 104 h240 l-10 34 H30 Z" fill="color-mix(in oklab, var(--sim-strata-2) 35%, var(--sim-bg-cell))" stroke="var(--sim-stroke)" stroke-width="2.5" stroke-linejoin="round"/><g data-narr="sawdust">${dust}</g><g data-narr="nails">${nails}</g></svg>`;
 }
 
 export class MixtureKindsScene extends DomSimulation {

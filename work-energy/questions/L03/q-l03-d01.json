@@ -1,0 +1,104 @@
+{
+  "id": "q-l03-d01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "_comment": "P-134 check inside the refute detour L03-d-twice-speed (misconception ke-linear-in-speed).",
+  "stem": {
+    "en": "A car's brakes stop it in 20 m when it moves at 20 m/s. With the same brakes, in what distance does it stop from 30 m/s?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "30 m"
+      },
+      "isCorrect": false,
+      "misconception": "ke-linear-in-speed",
+      "feedback": {
+        "en": "That makes the distance grow in step with the speed. With the same brakes the distance grows with the kinetic energy, so with $v^2$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "45 m"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. $(30/20)^2 = 2.25$, so the car has 2.25 times the energy and needs $20\\times2.25 = 45$ m."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "40 m"
+      },
+      "isCorrect": false,
+      "misconception": "ke-linear-in-speed",
+      "feedback": {
+        "en": "40 m is twice the distance, but the speed went up only 1.5 times. The distance grows with $v^2$, and $(30/20)^2 = 2.25$, not 2."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "20 m"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A faster car carries more kinetic energy, so the same brakes need more than 20 m to take it all out."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The brakes take out the same energy every metre, so the stopping distance is in proportion to $K$, and so to $v^2$. From 20 m/s to 30 m/s, $v^2$ becomes $(30/20)^2 = 2.25$ times as large. So the distance is $20\\times2.25 = 45$ m."
+  },
+  "hints": [
+    {
+      "en": "The brakes are the same, so the stopping distance is in proportion to the kinetic energy."
+    },
+    {
+      "en": "What is $(30/20)^2$?"
+    }
+  ],
+  "tags": [
+    "kinetic-energy",
+    "speed",
+    "stopping-distance",
+    "detour"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T17:23:45.166Z"
+  },
+  "reasons": [
+    {
+      "id": "r2",
+      "text": {
+        "en": "The stopping distance grows in step with the speed."
+      },
+      "feedback": {
+        "en": "With the same brakes each metre takes the same energy, so the distance grows with $K$, and $K$ grows with $v^2$, not with $v$."
+      }
+    },
+    {
+      "id": "r1",
+      "text": {
+        "en": "Each metre of braking takes the same energy, and $K$ grows with $v^2$: $(30/20)^2 = 2.25$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The same brakes always stop a car in the same distance."
+      },
+      "feedback": {
+        "en": "A faster car carries more kinetic energy, so the same braking force must act over a longer distance to take it all out."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

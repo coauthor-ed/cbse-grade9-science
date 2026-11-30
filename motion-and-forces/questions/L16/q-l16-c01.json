@@ -1,0 +1,98 @@
+{
+  "id": "q-l16-c01",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "board": "CBSE",
+  "type": "mcq-single@2",
+  "topicId": "system-of-objects",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A force of 15 N pulls a 4 kg box across a floor with no friction. A 1 kg box is tied behind it by a string, and both boxes move together. What is their acceleration, in $\\text{m/s}^2$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$3\\,\\text{m/s}^2$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right, $3\\,\\text{m/s}^2$ for both boxes."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$3.75\\,\\text{m/s}^2$"
+      },
+      "isCorrect": false,
+      "misconception": "system-acceleration-uses-one-mass",
+      "feedback": {
+        "en": "$15 \\div 4 = 3.75$ uses only the 4 kg box. The string drags the 1 kg box along at the same speed, so the 15 N has to speed up $4 + 1 = 5$ kg: $a = 15 \\div 5 = 3\\,\\text{m/s}^2$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$15\\,\\text{m/s}^2$"
+      },
+      "isCorrect": false,
+      "misconception": "system-acceleration-uses-one-mass",
+      "feedback": {
+        "en": "$15 \\div 1 = 15$ uses only the 1 kg box. The 4 kg box it is tied to must speed up too, so the 15 N moves $4 + 1 = 5$ kg: $a = 15 \\div 5 = 3\\,\\text{m/s}^2$."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The 15 N is applied to the 4 kg box, so the 4 kg box's mass is the one to use."
+      },
+      "feedback": {
+        "en": "The 15 N is applied there, but the string makes the 1 kg box speed up at the same rate. The force has to move both: $4 + 1 = 5$ kg."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The light box at the back is the one being dragged, so its mass sets the motion."
+      },
+      "feedback": {
+        "en": "The 1 kg box is dragged, but the 4 kg box must speed up too. The force moves both: $4 + 1 = 5$ kg."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Both boxes speed up together on one string, so the 15 N has to move the mass of both."
+      },
+      "feedback": {
+        "en": "Right. Total mass $4 + 1 = 5$ kg, so $a = \\dfrac{15\\,\\text{N}}{5\\,\\text{kg}} = 3\\,\\text{m/s}^2$."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Take the two boxes and the string as one system of mass $4 + 1 = 5$ kg. Only the external force of 15 N changes its motion, so $a = \\dfrac{F}{m_1 + m_2} = \\dfrac{15\\,\\text{N}}{5\\,\\text{kg}} = 3\\,\\text{m/s}^2$."
+  },
+  "hints": [
+    {
+      "en": "Which boxes does the 15 N have to speed up?"
+    }
+  ],
+  "tags": [
+    "system-of-objects"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

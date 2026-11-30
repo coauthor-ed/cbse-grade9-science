@@ -1,0 +1,39 @@
+{
+  "id": "q-bank-003",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "biodiversity-and-grouping",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": { "en": "Animals seen in the same place must be close relatives." },
+      "isTrue": false
+    },
+    {
+      "id": "st2",
+      "text": { "en": "The same animal can fall into different groups when you change the criterion." },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": { "en": "A clear rule lets another person sort the same animals into the same groups." },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": { "en": "Once an animal is placed in a group, no other criterion can move it." },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "Sharing a place shows only that animals live in the same habitat. Shared inherited features point to relatives. The group an animal falls in depends on the criterion you choose, so a new criterion can move it. A rule is useful when someone else, using only that rule, gets the same groups."
+  },
+  "hints": [
+    { "en": "Think about why animals share a place. Is that the same as sharing a feature?" },
+    { "en": "Ask what changes when you pick a different criterion." }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["criterion", "grouping"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

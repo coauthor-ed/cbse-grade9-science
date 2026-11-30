@@ -1,0 +1,140 @@
+{
+  "id": "q-bank-074",
+  "type": "semantic-descriptive@1",
+  "difficulty": "olympiad",
+  "topicId": "human-reproductive-systems",
+  "bloomLevel": "analyse",
+  "prompt": {
+    "en": "A doctor finds that one of Kavya's two oviducts is blocked. The other oviduct is open, and both her ovaries work. The doctor says Kavya can still become pregnant, but not in every month. Explain this in three steps. Say where each month's egg comes from, what can happen when the egg enters the open oviduct, and why some months cannot lead to pregnancy."
+  },
+  "rubric": [
+    {
+      "id": "one-ovary-each-month",
+      "label": {
+        "en": "Each month usually one egg is released, from one of the two ovaries, into the oviduct on that side"
+      },
+      "level1": {
+        "en": "How many eggs are released each month, and from where?"
+      },
+      "clue": {
+        "en": "From puberty, usually one mature egg is released each month. It comes from one ovary and moves into the oviduct joined to that ovary."
+      },
+      "level2Template": {
+        "en": "Each month usually one mature egg is released from ___, and it moves into the oviduct on that side."
+      },
+      "accepted": [
+        "one of the two ovaries",
+        "one of the ovaries",
+        "one ovary",
+        "either ovary",
+        "only one ovary"
+      ]
+    },
+    {
+      "id": "open-side-fertilisation",
+      "label": {
+        "en": "Open side: a sperm can reach the egg in the open oviduct, so a zygote can form and implant in the uterus"
+      },
+      "level1": {
+        "en": "Where do a sperm and an egg usually meet? Is that path clear on the open side?"
+      },
+      "clue": {
+        "en": "Sperm swim up through the uterus into the oviducts. A sperm meets the egg in the oviduct, and the zygote then moves to the uterus."
+      },
+      "level2Template": {
+        "en": "In a month when the egg enters the open oviduct, ___, so a zygote can form and implant in the uterus."
+      },
+      "accepted": [
+        "a sperm can reach the egg",
+        "a sperm can reach it",
+        "sperm can meet the egg",
+        "the egg can be fertilised",
+        "fertilisation can happen"
+      ]
+    },
+    {
+      "id": "blocked-side-no-zygote",
+      "label": {
+        "en": "Blocked side: sperm cannot get past the block to the egg, so no zygote forms that month"
+      },
+      "level1": {
+        "en": "What happens in a month when the egg comes from the other ovary?"
+      },
+      "clue": {
+        "en": "The egg is then in the blocked oviduct. Sperm coming up from the uterus are stopped by the block."
+      },
+      "level2Template": {
+        "en": "In a month when the egg enters the blocked oviduct, ___, so no zygote forms that month."
+      },
+      "accepted": [
+        "sperm cannot reach the egg",
+        "sperm cannot reach it",
+        "sperm cannot get past the block",
+        "the sperm and egg cannot meet",
+        "the egg cannot be fertilised"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Where the egg comes from"
+      },
+      "text": {
+        "en": "Each month usually one mature egg is released from ___, and it moves into the oviduct on that side."
+      },
+      "rubricId": "one-ovary-each-month"
+    },
+    {
+      "eyebrow": {
+        "en": "The open side"
+      },
+      "text": {
+        "en": "In a month when the egg enters the open oviduct, ___, so a zygote can form and implant in the uterus."
+      },
+      "rubricId": "open-side-fertilisation"
+    },
+    {
+      "eyebrow": {
+        "en": "The blocked side"
+      },
+      "text": {
+        "en": "In a month when the egg enters the blocked oviduct, ___, so no zygote forms that month."
+      },
+      "rubricId": "blocked-side-no-zygote"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "Each month usually one mature egg is released from one of the two ovaries, and it moves into the oviduct on that side. In a month when the egg enters the open oviduct, sperm can swim up through the uterus and reach it. A zygote can form there, move to the uterus and implant, so pregnancy can begin. In a month when the egg enters the blocked oviduct, sperm cannot get past the block, so the sperm and egg cannot meet and no zygote forms. So pregnancy is possible only in the months when the egg comes from the ovary on the open side."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-074.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Trace the egg from the ovary, and the sperm from the vagina. Where must they meet?"
+    },
+    {
+      "en": "Each ovary has its own oviduct. Which ovary does each month's egg come from?"
+    }
+  ],
+  "estimatedTimeSec": 240,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 olympiad tier 2026-11-19: new item; inference from one blocked oviduct (one egg a month from one ovary, meeting in the oviduct)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

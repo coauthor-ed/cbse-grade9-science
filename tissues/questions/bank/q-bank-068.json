@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-068",
+  "type": "assertion-reason@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "totipotency",
+  "difficulty": "olympiad",
+  "bloomLevel": "evaluate",
+  "estimatedTimeSec": 150,
+  "assertion": {
+    "en": "Carrot cells with nutrients were grown in three sets. P had light, no air and a solid medium, and its weight went down. Q had light, air and a liquid medium, and its weight went up by 20%. R had no light, air and a liquid medium, and its weight went down. These results alone show that missing air made the cells in P lose weight."
+  },
+  "reason": {
+    "en": "Comparing Q with R shows that light is needed for the cells to gain weight."
+  },
+  "optionSet": "standard4",
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "The Assertion is false. Check how many conditions differ between P and Q."
+    },
+    "b": {
+      "en": "The Assertion is false. P and Q differ in more than one condition, so one cause cannot be picked out."
+    },
+    "c": {
+      "en": "The Reason is true. Q and R differ only in light, and only Q gained weight."
+    }
+  },
+  "explanation": {
+    "en": "To find the cause of a change, two sets must differ in one condition only. Q and R differ only in light, so the Reason is true: light is needed to gain weight. P and Q differ in air and also in the medium, which is solid in P and liquid in Q. So the loss of weight in P could come from either one, and the results alone do not show that air is the cause. The Assertion is false."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-068.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Make a list of the conditions in P and in Q. How many are different?"
+    },
+    {
+      "en": "A cause can be named only when two sets differ in one condition."
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer E 2026-11-19: olympiad, key d (A false, R true); source chapter lines 772-780 (Table 3.6) and FIGURES.md ticks: P light yes, air no, solid; Q light yes, air yes, liquid; R light no, air yes, liquid; one-condition comparison idea is from lesson block blk-l09-n01 (reading the table, P has two changes); web search off"
+    ],
+    "reviewedAt": "2026-11-19T13:44:26.174Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

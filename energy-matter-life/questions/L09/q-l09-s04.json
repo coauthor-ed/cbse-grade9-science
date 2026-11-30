@@ -1,0 +1,76 @@
+{
+  "id": "q-l09-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "A newspaper says that more than half the nitrogen atoms in your body came through a factory. Which process does this mean, and what is its energy use?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Denitrification, about half of global energy"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Denitrification returns nitrogen to the air and takes place in soil, not in factories."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Nitrification, about 1 to 2 per cent of global energy"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nitrification is done by soil bacteria, and it does not fix nitrogen from the air."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Haber-Bosch, about 1 to 2 per cent of global energy"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. This process makes ammonia from air and uses about 1 to 2 per cent of global energy."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Haber-Bosch, about half of global energy"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The process is right but the number is far too large."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The Haber-Bosch process makes ammonia from atmospheric nitrogen. Most fertilisers today come from it, and more than half the nitrogen atoms in the human body come from it. It uses about 1 to 2 per cent of global energy."
+  },
+  "hints": [
+    {
+      "en": "Which process makes ammonia in a factory?"
+    },
+    {
+      "en": "Is the energy use large as a share of the whole world? Think of a small percentage."
+    }
+  ],
+  "tags": [
+    "haber-bosch",
+    "fertiliser",
+    "green-revolution",
+    "energy",
+    "nitrogen-cycle"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:17.834Z",
+    "reviewedBy": "review-bar"
+  }
+}

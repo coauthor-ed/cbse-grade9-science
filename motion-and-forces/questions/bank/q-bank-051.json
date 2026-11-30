@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-051",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "kinematic-equations",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A bus brakes and comes to a stop. In the equations for this braking, which quantity is zero?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The starting velocity $u$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The bus is moving when the driver begins to brake. So $u$ is not zero."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The final velocity $v$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The bus ends at rest, so the final velocity is zero."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The acceleration $a$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The bus is slowing down, so its acceleration is not zero. It is negative."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The displacement $s$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The bus moves forward while it brakes. $s$ is the braking distance, so it is not zero."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The bus is moving at the start, so $u$ is not zero. It slows down, so $a$ is negative. It moves forward while braking, so $s$ is not zero. It ends at rest, so $v = 0$."
+  },
+  "hints": [
+    {
+      "en": "What is the velocity of the bus at the end of braking?"
+    }
+  ],
+  "tags": [
+    "kinematic-equations",
+    "stopping",
+    "final-velocity"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:11.819Z"
+  }
+}

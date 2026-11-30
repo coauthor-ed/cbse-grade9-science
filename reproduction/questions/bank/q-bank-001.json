@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-001",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "vegetative-propagation",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Aarav cuts a potato into pieces and plants them in damp soil. New potato plants grow, though no seed was sown. Why is this possible?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A potato holds tiny seeds inside its flesh."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A potato is not a fruit and carries no seeds. The new plants grow from the potato itself."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A potato is a fleshy stem that can sprout new shoots and roots."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. A potato is a fleshy underground stem, a growing part of the plant, so it can sprout a new plant."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Pollen in the soil joins the potato pieces."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No pollen is needed here. Only one parent, the potato, is involved."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Roots of nearby plants grow into the pieces."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The roots come from the potato piece itself, not from other plants."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Potato and ginger have fleshy underground stems. These are growing parts of the plant, so they sprout new shoots and roots without making seeds. This is vegetative propagation, and it needs only one parent."
+  },
+  "hints": [
+    {
+      "en": "No seed was sown. So think about which part of the potato piece grows."
+    },
+    {
+      "en": "Which parts of a plant can sprout shoots and roots?"
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: key no longer the longest option; distractors are real mistakes; stem shortened",
+      "P-018 2026-11-19: no 'bud' before les-02 (idea now 'fleshy stem, a growing part'); option ids a-d; key moved to b; plain feedback"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "blk-l01-d01",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "linear-motion",
+  "board": "CBSE",
+  "markdown": {
+    "en": "# Suppose a body were at rest in itself\n\n<!-- STEP id=\"bus\" -->\nLet us test your idea. If a body were at rest or in motion in itself, one look would settle it, from any reference point. Watch this passenger. Her distance from her seat stays the same, so with the bus as the reference point she is at rest. The tree by the road falls farther behind her every second, so with the road as the reference point her position changes: she is in motion.\n\nOne passenger, at the same moment, gets two answers. So the question is never only \"Is she at rest?\" but \"At rest with respect to what?\"\n\n**Rest and motion always need a reference point.**\n"
+  },
+  "simulation": {
+    "src": "simulations/L01/RelativeRestScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

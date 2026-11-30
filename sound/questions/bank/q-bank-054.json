@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-054",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "ultrasound-infrasound-and-sonar",
+  "bloomLevel": "analyse",
+  "assertion": {
+    "en": "Ultrasonic waves are used to find defects inside metal blocks."
+  },
+  "reason": {
+    "en": "Humans cannot hear ultrasonic waves."
+  },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": {
+      "en": "Both are true, but not hearing them is not why they find defects. They reflect from a defect."
+    },
+    "c": {
+      "en": "The Reason is true. Ultrasound is above $20$ kHz, beyond human hearing."
+    },
+    "d": {
+      "en": "The Assertion is true. Finding defects in metal blocks is a listed use of ultrasound."
+    }
+  },
+  "explanation": {
+    "en": "Both statements are true. Ultrasound is used to detect defects inside metal blocks during construction and testing, because it reflects from a defect. Humans cannot hear ultrasound (above $20$ kHz), but that is not why it finds defects."
+  },
+  "hints": [
+    {
+      "en": "Think about what happens to ultrasound when it meets a crack inside metal."
+    },
+    {
+      "en": "Ask: does \"humans cannot hear it\" explain how a defect is found?"
+    }
+  ],
+  "tags": [
+    "ultrasound",
+    "flaw-detection",
+    "assertion-reason"
+  ],
+  "estimatedTimeSec": 80,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: Reason relied on diffraction (not in chapter); rewritten from the chapter uses table; key b; hints/tags no longer mention diffraction"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

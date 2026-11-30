@@ -1,0 +1,92 @@
+{
+  "id": "q-bank-058",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "growth-and-cell-division",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A cube-shaped model cell has sides 1 unit long. Its sides grow to 3 units. How does the surface for each unit of inside change?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It stays the same, because surface and inside both grow 9 times."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The surface grows 9 times, but the inside grows 27 times. They do not grow by the same amount."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It becomes 3 times larger, because every side is 3 times longer."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Longer sides do not make the surface 3 times larger for each unit of inside. Count the surface and the inside separately."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It becomes 3 times smaller, because surface grows 9 times and inside 27 times."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. 9 / 27 is one third, so each unit of inside has 3 times less surface."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It becomes 9 times smaller, because the inside grows 9 times."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The inside grows 27 times, not 9 times. The surface is the part that grows 9 times."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A cube has 6 faces. With sides of 1 unit, the surface is 6 square units and the inside is 1 cubic unit. With sides of 3 units, the surface is 54 square units and the inside is 27 cubic units. The surface for each unit of inside falls from 6 to 2, which is 3 times smaller. A large cell has less surface for what is inside it, so cells divide into small cells."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-058-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-058-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-058-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "A cube has 6 faces. Find the surface and the inside for each size."
+    },
+    {
+      "en": "Divide the surface by the inside for each cube. Then compare the two answers."
+    }
+  ],
+  "tags": [
+    "surface-area-to-volume-ratio",
+    "cell-size"
+  ],
+  "estimatedTimeSec": 150,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:30.525Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

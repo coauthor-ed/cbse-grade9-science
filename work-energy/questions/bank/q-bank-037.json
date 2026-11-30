@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-037",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "conservation-mechanical-energy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A steel sphere is dropped from rest from a height of $3.2\\ \\mathrm{m}$ above a cushioned mat. Taking $g = 10\\ \\mathrm{m/s^2}$ and neglecting air resistance, calculate the speed of the sphere, in metres per second, just before it hits the mat."
+  },
+  "expectedValue": 8,
+  "tolerance": 0.1,
+  "unit": "m/s",
+  "explanation": {
+    "en": "By conservation of mechanical energy, the gravitational potential energy at release equals the kinetic energy just before impact: $mgh = \\frac{1}{2}mv^2$. Cancelling the mass $m$ gives $v^2 = 2gh = 2 \\times 10\\ \\mathrm{m/s^2} \\times 3.2\\ \\mathrm{m} = 64\\ \\mathrm{m^2/s^2}$. Taking the square root gives $v = 8\\ \\mathrm{m/s}$."
+  },
+  "hints": [
+    {
+      "en": "Equate the initial gravitational potential energy $mgh$ to the final kinetic energy $\\frac{1}{2}mv^2$."
+    },
+    {
+      "en": "Notice that mass cancels out, giving $v = \\sqrt{2gh}$."
+    }
+  ],
+  "tags": [
+    "conservation-mechanical-energy",
+    "speed-calculation",
+    "free-fall",
+    "kinematics-energy"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 64,
+      "feedback": {
+        "en": "This is $v^2$. Take the square root to get the speed."
+      }
+    },
+    {
+      "value": 5.66,
+      "feedback": {
+        "en": "This leaves out the $2$ in $v^2 = 2gh$."
+      }
+    }
+  ]
+}

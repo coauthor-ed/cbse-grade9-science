@@ -1,0 +1,24 @@
+{
+  "id": "q-bank-044",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "simple-animals",
+  "bloomLevel": "analyze",
+  "stem": { "en": "Four worms are found.\nP: flat body, one opening for food and waste.\nQ: long, round body, smooth, with a mouth and an anus.\nR: long, round body, divided into segments, with a mouth and an anus.\nS: flat body, hooks and suckers, no gut at all.\nWhich grouping into phyla is right?" },
+  "options": [
+    { "id": "a", "text": { "en": "P with S; Q with R" }, "isCorrect": false, "feedback": { "en": "Q and R share a shape and two openings, but R's segments put it in a different phylum." } },
+    { "id": "b", "text": { "en": "P alone; S alone; Q with R" }, "isCorrect": false, "feedback": { "en": "S is a flat body with hooks and suckers, as in tapeworms. Having no gut does not make it a new phylum. And R's segments set it apart from Q." } },
+    { "id": "c", "text": { "en": "P alone; S alone; Q alone; R alone" }, "isCorrect": false, "feedback": { "en": "P and S are both flatworms. Tapeworms are flatworms with no gut, so S fits with P." } },
+    { "id": "d", "text": { "en": "P with S; Q alone; R alone" }, "isCorrect": true, "feedback": { "en": "Yes. P and S are flatworms, Q is a roundworm, and segmented R belongs to a fifth phylum." } }
+  ],
+  "correctOptionId": "d",
+  "explanation": { "en": "P and S both have flat bodies. Many flatworms are parasites with hooks and suckers, and tapeworms have no gut at all. So P and S are both Platyhelminthes. Q and R look alike: long, round and with two openings. But R's body is divided into segments, as an earthworm's is. Q is a roundworm (Nematoda), and R belongs to another phylum. So there are three phyla." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-044.json" } ] },
+  "hints": [
+    { "en": "Does having no gut put a flat worm outside the flatworms?" },
+    { "en": "Look closer at Q and R. What does R's body have that Q's lacks?" }
+  ],
+  "tags": ["platyhelminthes", "nematoda", "segments", "comparing"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

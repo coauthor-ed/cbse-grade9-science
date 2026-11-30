@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-072",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "work-energy-theorem-and-forms",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A cart rolls along a smooth, level floor. Because it moves, it has $50\\ \\mathrm{J}$ of energy. Meena pushes it forward with a steady $12\\ \\mathrm{N}$ for $5\\ \\mathrm{m}$. Then she stops pushing. Arjun pushes back on it with a steady $20\\ \\mathrm{N}$ until the cart stops. Ignore friction. How far, in metres, does the cart move while Arjun pushes?"
+  },
+  "expectedValue": 5.5,
+  "tolerance": 0.05,
+  "unit": "m",
+  "explanation": {
+    "en": "Work done on the cart equals the change in its energy. Meena does $12 \\times 5 = 60\\ \\mathrm{J}$ of positive work, so the cart's energy rises to $50 + 60 = 110\\ \\mathrm{J}$. Arjun's push is opposite to the motion, so he does negative work. He must take away all $110\\ \\mathrm{J}$ for the cart to stop. So $20 \\times s = 110$, and $s = 5.5\\ \\mathrm{m}$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-072.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Work done on the cart equals the change in its energy."
+    },
+    {
+      "en": "Find the cart's energy after Meena's push. Do not forget the $50\\ \\mathrm{J}$ it had at the start."
+    },
+    {
+      "en": "Arjun's negative work must take the cart's energy down to zero."
+    }
+  ],
+  "tags": [
+    "work-energy-theorem",
+    "negative-work",
+    "energy-bookkeeping"
+  ],
+  "estimatedTimeSec": 150,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 2.5,
+      "feedback": {
+        "en": "This ignores Meena's push. Arjun must remove the starting $50\\ \\mathrm{J}$ and the $60\\ \\mathrm{J}$ she added."
+      }
+    },
+    {
+      "value": 3,
+      "feedback": {
+        "en": "This takes away only Meena's $60\\ \\mathrm{J}$. The cart also had $50\\ \\mathrm{J}$ at the start."
+      }
+    }
+  ]
+}

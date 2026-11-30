@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-026",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "potential-energy",
+  "bloomLevel": "analyse",
+  "assertion": {
+    "en": "The formula $U = mgh$ gives the right potential energy for a satellite very far above the Earth."
+  },
+  "reason": {
+    "en": "Far from the Earth, the value of $g$ becomes smaller."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": { "en": "The Assertion is false. $U = mgh$ uses one fixed value of $g$, so it works only near the Earth's surface." },
+    "b": { "en": "The Assertion is false. Because $g$ changes far away, $U = mgh$ does not give the right value there." },
+    "c": { "en": "The Reason is true: $g$ does become smaller far from the Earth. It is the Assertion that is false." }
+  },
+  "explanation": {
+    "en": "$U = mgh$ takes $g$ as fixed. That is true only near the Earth's surface. Far from the Earth, $g$ becomes smaller, so the formula no longer gives the right value. The Assertion is false and the Reason is true."
+  },
+  "hints": [
+    { "en": "In $U = mgh$, $g$ is taken as one fixed number. Where is that true?" }
+  ],
+  "tags": ["potential-energy", "near-the-earth"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

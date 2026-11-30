@@ -20,6 +20,12 @@
       "isCorrect": false,
       "feedback": {
         "en": "On a round trip the displacement is zero, but the vehicle still uses fuel."
+      },
+      "misconception": "displacement-is-distance",
+      "whatIf": {
+        "text": {
+          "en": "Suppose the fuel used depended on the displacement. A taxi drives 5 km from its stand to the station and 5 km back to the stand. It ends where it started, so its displacement is 0 km, and it would use no fuel at all. Yet it has driven 5 km + 5 km = 10 km, and its tank is lower than before."
+        }
       }
     },
     {
@@ -59,9 +65,40 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Displacement tells how far the vehicle ends up from its start, so it measures how much the trip took."
+      },
+      "feedback": {
+        "en": "A trip that ends at its start has 0 displacement, but the engine still worked the whole way there and back."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The engine has to turn the wheels for every metre driven, whichever way the vehicle goes."
+      },
+      "feedback": {
+        "en": "Yes. Every metre driven, forward or back, adds to the distance travelled and uses fuel."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Fuel depends only on how long the engine runs, not on how far the vehicle goes."
+      },
+      "feedback": {
+        "en": "A longer drive at the same pace keeps the engine running longer and uses more fuel, so how far the vehicle goes does matter."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

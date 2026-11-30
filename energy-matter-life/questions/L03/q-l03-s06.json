@@ -1,0 +1,139 @@
+{
+  "id": "q-l03-s06",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "prompt": {
+    "en": "Explain, in three or four sentences, why a city is warmer than the farmland beside it, and why that difference is largest at night."
+  },
+  "rubric": [
+    {
+      "id": "urban-materials",
+      "label": {
+        "en": "The city's built surfaces are steel, concrete, brick and asphalt, which absorb solar radiation and retain heat"
+      },
+      "level1": {
+        "en": "Think about what the city is made of, rather than about how big it is."
+      },
+      "clue": {
+        "en": "Cities are built from materials like steel, concrete, brick and asphalt roads, and all of those take in sunlight and hold on to the heat."
+      },
+      "level2Template": {
+        "en": "The city is warmer than the countryside because ___ absorb solar radiation and retain heat."
+      },
+      "accepted": [
+        "concrete",
+        "steel",
+        "brick",
+        "asphalt",
+        "built-up surfaces",
+        "artificial surfaces",
+        "man-made surfaces"
+      ]
+    },
+    {
+      "id": "vegetation-cools",
+      "label": {
+        "en": "Rural areas and forests have more vegetation, which cools by shade and by transpiration"
+      },
+      "level1": {
+        "en": "What do the plants outside the city do that the roofs and roads inside it cannot?"
+      },
+      "clue": {
+        "en": "Leaves shade the ground beneath them, and plants lose water vapour through their leaves, which is transpiration. Both keep the place cooler."
+      },
+      "level2Template": {
+        "en": "The countryside stays cooler because its plants give ___ and lose water vapour from their leaves."
+      },
+      "accepted": [
+        "shade",
+        "shades the ground",
+        "shading",
+        "transpiration",
+        "transpiring",
+        "loses water through its leaves",
+        "evaporates water from its leaves",
+        "loses water vapour from its leaves"
+      ]
+    },
+    {
+      "id": "re-radiated-at-night",
+      "label": {
+        "en": "The stored heat is re-radiated at night, which is why the gap between city and countryside is widest then"
+      },
+      "level1": {
+        "en": "The city is hottest after dark. What is the heat doing at that time of day?"
+      },
+      "clue": {
+        "en": "The heat stored in those materials is re-radiated, and this keeps the city warm after dark."
+      },
+      "level2Template": {
+        "en": "The difference is greatest at night because the heat stored in those materials is ___ back out then."
+      },
+      "accepted": [
+        "re-radiated",
+        "radiated",
+        "given out",
+        "released",
+        "comes back out",
+        "emitted"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "The effect"
+      },
+      "text": {
+        "en": "Cities are warmer than the rural areas around them, especially in summer and especially at night: this is the urban heat island effect."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "The city's surfaces"
+      },
+      "text": {
+        "en": "Cities have more built-up areas: buildings of steel, concrete and brick, and roads of concrete and asphalt, and all of these absorb solar radiation and retain heat."
+      },
+      "rubricId": "urban-materials"
+    },
+    {
+      "eyebrow": {
+        "en": "The countryside's cover"
+      },
+      "text": {
+        "en": "Rural areas and forests have more vegetation, and stay cool through shade and transpiration, which means losing water vapour through the leaves."
+      },
+      "rubricId": "vegetation-cools"
+    },
+    {
+      "eyebrow": {
+        "en": "Why night is when it shows"
+      },
+      "text": {
+        "en": "The re-radiated heat from those materials warms the city more than the countryside around it. The heat keeps coming out after sunset, so the difference shows most at night."
+      },
+      "rubricId": "re-radiated-at-night"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "tags": [
+    "urban-heat-island",
+    "stored-heat",
+    "vegetation",
+    "night-radiation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:45.721Z",
+    "reviewedBy": "review-bar"
+  },
+  "answerMode": "text"
+}

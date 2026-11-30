@@ -1,0 +1,26 @@
+{
+  "id": "q-bank-094",
+  "type": "sequence-order@1",
+  "difficulty": "hard",
+  "chapterId": "iesc1-ch9",
+  "topicId": "laws-explained",
+  "bloomLevel": "analyze",
+  "stem": { "en": "Show why every sample of methane must be 3:1 by mass, carbon to hydrogen. The first step is: \"A carbon atom has mass 12 and a hydrogen atom has mass 1.\" Put the other steps in order." },
+  "items": [
+    { "id": "a", "text": { "en": "So one molecule has carbon and hydrogen in the ratio 12:4, which is 3:1" } },
+    { "id": "b", "text": { "en": "Methane is one compound, so all its molecules have the same atoms" } },
+    { "id": "c", "text": { "en": "A different ratio would need molecules with other numbers of atoms, which is a different compound" } },
+    { "id": "d", "text": { "en": "So every molecule has 1 carbon and 4 hydrogen atoms: 12 of carbon and 4 of hydrogen" } },
+    { "id": "e", "text": { "en": "Each added molecule adds 3 more parts of carbon for every 1 part of hydrogen, so any sample is 3:1" } }
+  ],
+  "correctOrder": ["b", "d", "a", "e", "c"],
+  "explanation": { "en": "All methane molecules are alike, with 1 carbon and 4 hydrogen atoms. With masses 12 and 1, one molecule holds 12 of carbon and 4 of hydrogen. 12:4 is 3:1. A sample is just many of these molecules, each adding the same 3:1 share. So every sample is 3:1. A sample with another ratio would need other atom counts. That would be a different compound, not methane." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-094.json" } ] },
+  "hints": [
+    { "en": "After the atom masses, you need the atoms in one molecule. Which step says all molecules are alike?" },
+    { "en": "The last step answers why the ratio cannot be anything else." }
+  ],
+  "tags": ["constant-proportions", "methane", "argument"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

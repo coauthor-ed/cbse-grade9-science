@@ -61,6 +61,24 @@ export class StewardCulture extends SvgScene {
   static ARIA_LABEL = 'Steward\'s carrot experiment, as in the book\'s figure. A carrot root is cut across; tiny 2 mg pieces of its phloem go into a flask of liquid nutrient medium that is kept stirring. Stirring breaks single cells away from the pieces. A single cell divides: one, two, four, many. The cells form a mass of alike, unspecialised cells. The mass takes the shape of a tiny embryo, like the young plant in a seed. On agar in a tube it grows into a plantlet with roots and a shoot, and planted in soil it grows into an adult flowering carrot plant.';
   static CONTROLS = [];
 
+  // Per-view text: the setup and each step name only what has been shown so far; the last step carries the full label.
+  _aria() {
+    const step = this.hostRole === 'setup' ? SETUP : this.stepIndex;
+    if (step === SETUP) return 'Steward\'s carrot experiment, as in the book\'s figure. A carrot root is cut across, and a notch is taken from the phloem in its cross section. Tiny 2 mg pieces of that phloem go into a flask of liquid nutrient medium that is kept stirring.';
+    if (step >= 5) return this.constructor.ARIA_LABEL;
+    const base = 'Steward\'s carrot experiment: tiny pieces of carrot phloem in a flask of liquid nutrient medium that is kept stirring.';
+    if (step === 1) return base + ' Seen through a lens, the stirring breaks single cells away from a piece of phloem, and they float free in the liquid.';
+    if (step === 2) return base + ' A single cell divides: one, two, four, many cells, still in the liquid medium.';
+    if (step === 3) return base + ' The cells form a mass of alike, unspecialised cells, with no special job yet.';
+    return base + ' The mass of cells takes the shape of a tiny embryo, shoot end up and root end down, like the young plant inside a seed.';
+  }
+  repaint() {
+    super.repaint();
+    const t = this._aria();
+    this.root?.setAttribute('aria-label', t);
+    this.root?.querySelector('.sv-main')?.setAttribute('aria-label', t);
+  }
+
   css() { return '.svs { padding: 6px; } .sim-dom-root--portrait.svs { padding: 2px 0; }' + BODY_CSS + ' svg .sc-pop { transform-box: fill-box; transform-origin: center; animation: sc-pop .45s var(--look-spring-soft, ease-out) var(--d, 0s) both; } @keyframes sc-pop { from { transform: scale(.4); opacity: 0; } }'; }
   stageHeight(st) { return st.portrait ? 470 : 430; }
 

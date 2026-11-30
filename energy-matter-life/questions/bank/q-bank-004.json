@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-004",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "earth-spheres-linked",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Which of these belongs to the geosphere?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Water stored in the soil"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Water keeps its own sphere, the hydrosphere, even when it sits inside soil."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Snow lying on the hill"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Snow is frozen water, so it belongs to the cryosphere."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Grass growing on the hill"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Grass is a living thing, so it belongs to the biosphere."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Rocks and soil of the hill"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The geosphere is the solid ground: rocks, soil and landforms."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The geosphere is made of solid rocks, soil and landforms. Water in the soil is hydrosphere, snow is cryosphere, and grass is biosphere."
+  },
+  "hints": [
+    {
+      "en": "Look for the option that is solid ground and nothing else."
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": [
+    "spheres",
+    "geosphere"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

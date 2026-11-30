@@ -1,0 +1,148 @@
+{
+  "id": "q-bank-042",
+  "type": "semantic-descriptive@1",
+  "difficulty": "hard",
+  "topicId": "pitch-loudness-and-hearing",
+  "bloomLevel": "analyze",
+  "prompt": {
+    "en": "A wedding band plays in a street in Lucknow. The dhol, a big drum, makes a deep sound and is much louder than everything else. The shehnai makes a high, shrill sound, and it is softer than the dhol.\nExplain in three points:\n(a) Why the dhol sounds deep and the shehnai sounds shrill.\n(b) Why the dhol sounds louder.\n(c) How a listener can tell the shehnai from a flute when both play the same note, equally loudly."
+  },
+  "rubric": [
+    {
+      "id": "pitch-frequency",
+      "label": {
+        "en": "Relates pitch to frequency: the shehnai vibrates more times each second (higher frequency), so its pitch is higher"
+      },
+      "level1": {
+        "en": "Which wave property decides whether a sound is deep or shrill?"
+      },
+      "clue": {
+        "en": "We hear frequency as pitch. A higher frequency gives a higher, shriller pitch."
+      },
+      "level2Template": {
+        "en": "Pitch depends on ___, so the shrill shehnai vibrates more times each second than the deep dhol."
+      },
+      "accepted": [
+        "frequency",
+        "the frequency",
+        "frequency of vibration"
+      ]
+    },
+    {
+      "id": "loudness-amplitude",
+      "label": {
+        "en": "Relates loudness to amplitude: the louder dhol makes a wave of larger amplitude, which carries more energy"
+      },
+      "level1": {
+        "en": "Which wave property decides how loud a sound is?"
+      },
+      "clue": {
+        "en": "We hear the amplitude of a sound as its loudness. A larger amplitude carries more energy."
+      },
+      "level2Template": {
+        "en": "Loudness depends on ___, so the dhol makes a wave with a larger one, carrying more energy."
+      },
+      "accepted": [
+        "amplitude",
+        "the amplitude",
+        "amplitude of the wave"
+      ]
+    },
+    {
+      "id": "timbre-overtones",
+      "label": {
+        "en": "Names timbre: each instrument gives the same fundamental with a different mix of overtones"
+      },
+      "level1": {
+        "en": "Same note, same loudness: what is still different between two instruments?"
+      },
+      "clue": {
+        "en": "A note is a mixture of frequencies. Each instrument's shape, material and construction set its overtones."
+      },
+      "level2Template": {
+        "en": "They differ in ___, because each instrument adds its own mix of overtones to the same fundamental."
+      },
+      "accepted": [
+        "timbre",
+        "quality",
+        "timbre or quality",
+        "quality or timbre"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Point (a): Deep and shrill"
+      },
+      "text": {
+        "en": "Pitch depends on ___, so the shrill shehnai vibrates more times each second than the deep dhol."
+      },
+      "rubricId": "pitch-frequency"
+    },
+    {
+      "eyebrow": {
+        "en": "Point (b): Loud and soft"
+      },
+      "text": {
+        "en": "Loudness depends on ___, so the dhol makes a wave with a larger one, carrying more energy."
+      },
+      "rubricId": "loudness-amplitude"
+    },
+    {
+      "eyebrow": {
+        "en": "Point (c): Same note, different sound"
+      },
+      "text": {
+        "en": "They differ in ___, because each instrument adds its own mix of overtones to the same fundamental."
+      },
+      "rubricId": "timbre-overtones"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "(a) We hear frequency as pitch. The shehnai vibrates many more times each second than the dhol, so it has a higher frequency and a shriller pitch. (b) We hear amplitude as loudness. The dhol is louder, so its wave has a larger amplitude and carries more energy. (c) A note is a mixture of frequencies: the lowest is the fundamental, the others are overtones. The shehnai and the flute can play the same fundamental equally loudly, but each adds its own overtones. This quality is called timbre."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-042-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-042-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-042-03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Pitch, loudness and timbre each go with a different property of the sound."
+    },
+    {
+      "en": "Deep or shrill is pitch. Loud or soft is loudness."
+    }
+  ],
+  "tags": [
+    "pitch",
+    "loudness",
+    "timbre",
+    "amplitude",
+    "frequency"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: stem now says the dhol is louder (old stem never did) and drops the carrying-distance claim; setting changed to a wedding band; 'Overview' level3 segment without a rubric removed"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

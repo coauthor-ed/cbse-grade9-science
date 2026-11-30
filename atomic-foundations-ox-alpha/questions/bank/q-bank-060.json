@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-060",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ions-ionic-formulae",
+  "bloomLevel": "apply",
+  "stem": { "en": "Sodium ions are $\\text{Na}^{+}$ and carbonate ions are $\\text{CO}_3^{2-}$. What is the formula of sodium carbonate?" },
+  "options": [
+    { "id": "a", "text": { "en": "$\\text{NaCO}_3$" }, "feedback": { "en": "Here the charges are +1 and -2. They do not add up to zero." } },
+    { "id": "b", "text": { "en": "$\\text{Na}(\\text{CO}_3)_2$" }, "feedback": { "en": "Each number stayed on its own ion. Cross them: the 2 goes to sodium." } },
+    { "id": "c", "text": { "en": "$\\text{Na}_2\\text{CO}_3^{2-}$" }, "feedback": { "en": "The ratio is right, but charges are not written in the formula of a compound." } },
+    { "id": "d", "text": { "en": "$\\text{Na}_2\\text{CO}_3$" } }
+  ],
+  "correctOptionId": "d",
+  "explanation": { "en": "Cross the numbers. The 2 from carbonate goes to sodium, and the 1 from sodium goes to carbonate. A 1 is not written, and one carbonate ion needs no brackets. So the formula is $\\text{Na}_2\\text{CO}_3$. Check: $2 \\times (+1) + (-2) = 0$." },
+  "hints": [
+    { "en": "Each ion's charge number becomes the other ion's subscript." }
+  ],
+  "tags": ["criss-cross", "formulae", "polyatomic-ions"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

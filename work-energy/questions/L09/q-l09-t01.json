@@ -1,0 +1,96 @@
+{
+ "id": "q-l09-t01",
+ "type": "mcq-single@2",
+ "difficulty": "easy",
+ "bloomLevel": "apply",
+ "stem": {
+  "en": "A ball rolls across level grass, slows down and stops. Where is its kinetic energy now?"
+ },
+ "options": [
+  {
+   "id": "a",
+   "text": {
+    "en": "It is used up, so it is gone now."
+   },
+   "isCorrect": false,
+   "misconception": "energy-used-up",
+   "feedback": {
+    "en": "The ball's motion is gone, but its energy is not. The grass rubs on the ball as it rolls, and that rubbing warms the ball and the grass a little and makes a soft sound."
+   }
+  },
+  {
+   "id": "b",
+   "text": {
+    "en": "It stays stored in the ball, ready for later."
+   },
+   "isCorrect": false,
+   "feedback": {
+    "en": "A ball at rest on level grass has no kinetic energy and no extra height. Nothing is waiting in it: it will not start rolling again on its own."
+   }
+  },
+  {
+   "id": "c",
+   "text": {
+    "en": "It is now heat in the ball, grass and air."
+   },
+   "isCorrect": true
+  },
+  {
+   "id": "d",
+   "text": {
+    "en": "It has gone back into the person who rolled it."
+   },
+   "isCorrect": false,
+   "feedback": {
+    "en": "The energy left the person's arm when the ball was rolled, and it does not travel back. It went from the moving ball into the grass and the air."
+   }
+  }
+ ],
+ "correctOptionId": "c",
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "The grass rubs on the rolling ball, and rubbing makes heat."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "The ball has stopped, so it has no energy left anywhere."
+   },
+   "feedback": {
+    "en": "The ball has no kinetic energy left, but the energy did not vanish. It is now in the slightly warmer grass and ball, and in the sound."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "A ball at rest still holds the energy of its roll inside it."
+   },
+   "feedback": {
+    "en": "A ball at rest on level ground has no kinetic energy. The energy of its roll has already left it as heat and sound."
+   }
+  }
+ ],
+ "correctReasonId": "r1",
+ "explanation": {
+  "en": "The grass rubs on the ball all the way. That rubbing changes the ball's kinetic energy into heat in the ball and the grass, with a little sound. The energy is not used up; it changes form. The grass is level, so the ball gains no potential energy."
+ },
+ "hints": [
+  {
+   "en": "What does rubbing do to two surfaces?"
+  },
+  {
+   "en": "Did the ball's height change?"
+  }
+ ],
+ "tags": [
+  "energy-conversion",
+  "friction"
+ ],
+ "authoring": {
+  "status": "human-approved",
+  "flags": []
+ }
+}

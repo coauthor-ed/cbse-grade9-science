@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-065",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "choosing-methods",
+  "bloomLevel": "understand",
+  "stem": { "en": "In a sewage plant, the water passes down through beds of sand and gravel. What difference does this step use?" },
+  "options": [
+    { "id": "a", "text": { "en": "Boiling point" }, "feedback": { "en": "Nothing is heated in this step." } },
+    { "id": "b", "text": { "en": "Size" } },
+    { "id": "c", "text": { "en": "Magnetism" }, "feedback": { "en": "Sand and gravel are not magnets." } },
+    { "id": "d", "text": { "en": "Density" }, "feedback": { "en": "Density is used in the settling tank, before this step." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "The sand and gravel bed works like filter paper. Water passes through the gaps, and bits larger than the gaps are held back. So the difference used is size." },
+  "hints": [
+    { "en": "A sand bed has gaps. What can pass through a gap?" }
+  ],
+  "tags": ["sewage", "filtration"],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: new item for L09"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

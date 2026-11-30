@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-026",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "plant-groups-water-to-land",
+  "bloomLevel": "understand",
+  "stem": { "en": "These statements are about how plants get water. Is each one true or false?" },
+  "shuffle": true,
+  "statements": [
+    { "id": "1", "text": { "en": "A pond alga needs no tissue to carry water to its cells." }, "isTrue": true },
+    { "id": "2", "text": { "en": "A moss can grow tall because its rhizoids pull water up." }, "isTrue": false, "modelCorrection": { "en": "Rhizoids only hold the moss to the surface. A moss has no tissue to carry water up, so it stays low." } },
+    { "id": "3", "text": { "en": "Mosses grow well on dry, sunny rocks." }, "isTrue": false, "modelCorrection": { "en": "Mosses survive only in moist, shady places." } },
+    { "id": "4", "text": { "en": "In a fern, xylem carries water from the roots to the leaves." }, "isTrue": true }
+  ],
+  "explanation": { "en": "An alga's cells all touch the water, so no tissue is needed to carry it. A moss has rhizoids, which hold it down, but no xylem or phloem. So it stays low, in moist and shady places. A fern has xylem, which carries water up to every leaf." },
+  "hints": [
+    { "en": "Which of these plants has xylem and phloem?" }
+  ],
+  "tags": ["water", "rhizoids", "xylem"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

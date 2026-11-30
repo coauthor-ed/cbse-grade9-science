@@ -1,0 +1,95 @@
+{
+  "id": "q-l06-d1",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "plant-tissue-types",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A gardener coats the underside of some leaves of a money plant with petroleum jelly, which seals all the pores there. The other leaves are left as they are. After a few sunny days, which leaves have most likely made the least food?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The coated leaves, because the jelly keeps carbon dioxide from getting in."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The uncoated leaves, because water escapes through their open pores and this leaves them too weak to make much food."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Open pores do let some water out, but they also let carbon dioxide in. A leaf with its pores sealed gets almost none."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both kinds the same, because air passes through the jelly as easily as through open pores."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The jelly is greasy and waterproof. Like the plastic round a leaf, it keeps gases out as well as water in."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Both kinds the same, because a leaf makes food from water and sunlight alone."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A leaf also needs carbon dioxide from the air to make food."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The jelly seals the pores, so carbon dioxide can no longer enter those leaves, and they make less food. The uncoated leaves can open their pores to take in carbon dioxide and close them when they lose too much water."
+  },
+  "hints": [
+    {
+      "en": "Which gas does a leaf take in through its pores?"
+    }
+  ],
+  "tags": [],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A coated leaf keeps its water, and keeping water is all a leaf needs to make food."
+      },
+      "feedback": {
+        "en": "Keeping water is only one need. A leaf also takes in carbon dioxide, and the jelly blocks it."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Carbon dioxide comes in through the pores, so sealed pores mean little gas for making food."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Air soaks through greasy jelly, so the coat changes nothing for the leaf."
+      },
+      "feedback": {
+        "en": "A waterproof coat keeps gases out too, just as the plastic round a leaf did."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "authoring": {
+    "status": "human-approved",
+    "importBatchId": "P-144-04-build-06",
+    "flags": []
+  }
+}

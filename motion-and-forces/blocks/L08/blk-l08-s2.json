@@ -31,9 +31,40 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The marble is already moving round, and its speed carries it on round the same circle."
+      },
+      "feedback": {
+        "en": "Speed alone does not turn a marble. While it went round, something kept changing its direction. Ask what that was, and what happens when it is gone."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "While the marble goes round, it is always being pulled outward, away from the centre."
+      },
+      "feedback": {
+        "en": "No outward pull acts on the marble. The only thing touching it from the side was the ring, and the ring pushed it towards the centre, not away."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Only the ring was turning the marble. Once the ring is gone, nothing changes the marble's direction."
+      },
+      "feedback": {
+        "en": "Right. The ring was the only thing changing the marble's direction. Without it, the marble keeps the direction it had at the moment the ring was lifted."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

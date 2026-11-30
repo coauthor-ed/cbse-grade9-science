@@ -1,0 +1,72 @@
+{
+  "id": "q-l08-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Glaciers in the hills melt faster than before. Which pair of effects follows?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Less water in rivers and lower seas"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Melt water flows into rivers, so rivers gain water, and the sea rises."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "More water in rivers and lower seas"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The first part is right. But melt water ends up in the sea, so the sea rises."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Less water in rivers and higher seas"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The second part is right. But melt water adds to rivers."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "More water in rivers and higher seas"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Rivers gain water, and in the long run sea levels rise."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Melting glaciers add more water to rivers. In the long run this raises sea levels, which threatens coastal cities such as Mumbai and Chennai."
+  },
+  "hints": [
+    {
+      "en": "Follow the melt water: where does it go first, and where does it end up?"
+    }
+  ],
+  "tags": [
+    "water-cycle",
+    "climate-change",
+    "cryosphere",
+    "sea-level"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:12.746Z",
+    "reviewedBy": "review-bar"
+  }
+}

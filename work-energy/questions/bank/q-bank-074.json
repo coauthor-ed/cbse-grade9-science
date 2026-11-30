@@ -1,0 +1,48 @@
+{
+  "id": "q-bank-074",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "kinetic-energy",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A loaded truck has $8$ times the mass of a car. The car moves $3$ times as fast as the truck. On a level road, both brake with the same steady force until they stop. Ignore air and any other force along the road. Which one stops in the longer distance, and by how much?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The truck goes $\\frac{8}{3}$ times as far" },
+      "feedback": { "en": "You compared mass with speed as if both counted the same. Kinetic energy has the speed squared, so the car's $3$ times speed gives $9$ times the energy per kilogram." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both stop in the same distance" },
+      "feedback": { "en": "Close, but not equal. The truck's kinetic energy is $8$ units and the car's is $9$ units, in the same units. With the same braking force, distance follows energy." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The car goes $3$ times as far" },
+      "feedback": { "en": "You used speed alone. Stopping distance follows kinetic energy, which depends on mass too. Car: $\\frac{1}{2} m (3v)^2$. Truck: $\\frac{1}{2} (8m) v^2$." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The car goes $\\frac{9}{8}$ times as far" },
+      "feedback": { "en": "Right. The brakes must take away all the kinetic energy. Car: $\\frac{9}{2} m v^2$. Truck: $\\frac{8}{2} m v^2$. Same force, so the distances are in the ratio $9 : 8$." }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Let the car have mass $m$ and speed $3v$; the truck has mass $8m$ and speed $v$. Car: $K = \\frac{1}{2} m (3v)^2 = \\frac{9}{2} m v^2$. Truck: $K = \\frac{1}{2} (8m) v^2 = \\frac{8}{2} m v^2$. The brakes do negative work equal to the kinetic energy: force times stopping distance. With the same force, distance is in proportion to kinetic energy. So the car goes $\\frac{9}{8}$ times as far as the truck."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-074.json" } ]
+  },
+  "hints": [
+    { "en": "The brakes must do enough negative work to remove all the kinetic energy." },
+    { "en": "Write each kinetic energy using $m$ and $v$ for the truck's mass and speed." },
+    { "en": "With the same force, distance is kinetic energy divided by that force." }
+  ],
+  "tags": ["kinetic-energy", "stopping-distance", "ratio"],
+  "estimatedTimeSec": 150,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

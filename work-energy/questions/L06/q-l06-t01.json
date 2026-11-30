@@ -1,0 +1,101 @@
+{
+  "id": "q-l06-t01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "_comment": "P-144 06A. Kinetic energy from a speed in km/h; traps kmh-used-as-ms and ke-no-half.",
+  "stem": {
+    "en": "A scooter and its rider have a mass of 100 kg together. They start from rest and reach 36 km/h. How much kinetic energy do they gain, in joules?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "5000 J"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. $36$ km/h $= 36\\times1000\\div3600 = 10$ m/s, so $K = \\tfrac12\\times100\\times10^2 = 5000$ J."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "64 800 J"
+      },
+      "isCorrect": false,
+      "misconception": "kmh-used-as-ms",
+      "feedback": {
+        "en": "This puts 36 straight into $\\tfrac12 mv^2$: $\\tfrac12\\times100\\times36^2 = 64\\,800$. The formula needs the speed in m/s, so convert 36 km/h first."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "10 000 J"
+      },
+      "isCorrect": false,
+      "misconception": "ke-no-half",
+      "feedback": {
+        "en": "This is $mv^2 = 100\\times10^2 = 10\\,000$. The speed is right, but kinetic energy is $\\tfrac12 mv^2$: the half is missing."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "1800 J"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is $\\tfrac12\\times100\\times36$: the speed was left in km/h and not squared. Convert to m/s, then square it."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "First change the speed to m/s: $36\\times1000\\div3600 = 10$ m/s. They start from rest, so the kinetic energy gained is $K = \\tfrac12 mv^2$ $= \\tfrac12\\times100\\times10^2$ $= 5000$ J."
+  },
+  "hints": [
+    {
+      "en": "Change 36 km/h to m/s before you use the formula."
+    },
+    {
+      "en": "$K = \\tfrac12 mv^2$. Do not forget the half."
+    }
+  ],
+  "tags": [
+    "kinetic-energy",
+    "unit-conversion"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": []
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The speed can stay in km/h, as long as the mass is in kg."
+      },
+      "feedback": {
+        "en": "Joules come from kg, m and s. A speed in km/h gives a number about 13 times too big in $v^2$, so convert to m/s first."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Kinetic energy is mass $\\times$ speed squared."
+      },
+      "feedback": {
+        "en": "Kinetic energy is $\\tfrac12 mv^2$. Without the half the answer is twice too big."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Convert first: $36\\div3.6 = 10$ m/s, then $\\tfrac12\\times100\\times10^2 = 5000$ J."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-081",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "threats-and-conservation",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "On one coast, many mangroves are cut down to make room for farms. What may happen when the next cyclone comes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The cyclone will be weaker" },
+      "isCorrect": false,
+      "feedback": { "en": "Cutting trees does not weaken a cyclone. Mangroves helped by standing between the sea and the villages." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Only the farms will be harmed" },
+      "isCorrect": false,
+      "feedback": { "en": "Storm water reaches the villages too, and now less stands in its way." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Villages may suffer more harm" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. Mangroves act as a physical barrier. Villages with more mangroves had less destruction." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "There will be no change at all" },
+      "isCorrect": false,
+      "feedback": { "en": "Mangroves made a real difference in the 1999 super cyclone." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "In the super cyclone of 1999, villages with more mangroves had less destruction. The mangroves acted as a physical barrier between the sea and the land. With fewer mangroves, the next cyclone may cause more harm to nearby villages. Mangroves lower the risk; they do not remove it."
+  },
+  "hints": [
+    { "en": "What did villages with more mangroves see in the 1999 cyclone?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["threats", "mangroves", "barriers"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

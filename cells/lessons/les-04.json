@@ -44,7 +44,16 @@
       "blockRef": "blocks/L04/blk-l04-s06.json"
     },
     {
-      "blockRef": "questions/L04/q-l04-q1.json"
+      "blockRef": "questions/L04/q-l04-q1.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "wall-controls-entry": "detours/L04-d-wall-sieve.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L04/blk-l04-s08.json"

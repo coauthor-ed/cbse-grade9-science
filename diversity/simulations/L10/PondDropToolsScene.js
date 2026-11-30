@@ -34,7 +34,7 @@ export class PondDropToolsScene extends BioStage {
     let g = `<rect width="${W}" height="${H}" ${fill(mx(lc('leaf'), lc('sand'), 0.5))}/>`;
     g += `<rect width="${W}" height="${H}" ${fill(lc('white'), 'opacity:0.5')}/>`;
     g += `<defs><clipPath id="pd-c"><circle cx="${cx}" cy="${cy}" r="${r - 6}"/></clipPath></defs>`;
-    g += `<circle cx="${cx}" cy="${cy}" r="${r}" ${fill(mx(lc('water'), lc('white'), 0.6), `stroke:${INK};stroke-width:10`)}/>`;
+    g += `<g data-narr="drop"><circle cx="${cx}" cy="${cy}" r="${r}" ${fill(mx(lc('water'), lc('white'), 0.6), `stroke:${INK};stroke-width:10`)}/></g>`;
     g += `<path d="M${cx - r * 0.7} ${cy - r * 0.42}A${r * 0.82} ${r * 0.82} 0 0 1 ${cx - r * 0.18} ${cy - r * 0.78}" ${stroke(lc('white'), 9, 'stroke-linecap:round;opacity:0.8')}/>`;
     g += `<g clip-path="url(#pd-c)">`;
     if (step === 0) {

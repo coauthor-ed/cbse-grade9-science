@@ -79,7 +79,7 @@ export class LibrarySortScene extends SvgScene {
     if (this._sorted) {
       for (let i = 0; i < L.shelves; i++) svg += `<rect x="${st.W / 2 - 46}" y="${L.top + i * L.rowH - 6}" width="92" height="20" rx="6" style="fill:${bc('white')}"/>` + words(st.W / 2, L.top + i * L.rowH + 9, SUBJECTS[i], { size: 14, ink: bc('ink') });
     }
-    svg += `<g data-books>${this._books(L, st, this._sorted ? 1 : 0)}</g>`;
+    svg += `<g data-books data-narr="books">${this._books(L, st, this._sorted ? 1 : 0)}</g>`;
     if (this._found) {
       const bw = (L.w - 26) / 10, x = L.x0 + 13 + 4 * bw + bw / 2, y = L.top + 2 * L.rowH + 62;
       svg += `<path d="M${x} ${y + 8}L${x} ${st.H - 50}" style="fill:none;stroke:${bc('ink')};stroke-width:2.5"/>`;

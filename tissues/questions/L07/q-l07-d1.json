@@ -1,0 +1,99 @@
+{
+  "id": "q-l07-d1",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "tissue-function",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "Raju says: \"My heart and my intestine both work without my thought, so their walls must be made of the same muscle.\" Is he right?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Yes. Both work on their own, so both use the one kind of involuntary muscle."
+      },
+      "isCorrect": false,
+      "misconception": "tis-involuntary-muscle-all-same",
+      "feedback": {
+        "en": "No. Both are involuntary, but their cells are different: spindle-shaped cells in the gut wall, branched fibres in the heart."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "No. The gut wall has spindle-shaped cells, but the heart has branched fibres."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Both work without thought, but they are two different muscles: smooth muscle in the gut, cardiac muscle in the heart."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "No. The heart is under his control, because he can make it beat faster by running."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. Running makes the heart beat faster, but Raju does not choose each beat. The heart works without conscious control."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Yes. The heart and the intestine are both hollow, and hollow organs share one muscle."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. Being hollow does not decide the muscle. The heart has its own muscle, cardiac muscle, found only in the heart."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The heart and the intestine both work without conscious control, but they are made of different muscles. The gut wall has smooth muscle, with spindle-shaped cells and no bands. The heart has cardiac muscle, with branched fibres and faint bands, found only in the heart."
+  },
+  "hints": [
+    {
+      "en": "Compare the cells of the two muscles, not only how they are controlled."
+    }
+  ],
+  "tags": [],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Two organs that move without thought must be built the same way."
+      },
+      "feedback": {
+        "en": "Both move without thought, yet their cells look different. Compare the cells, not the control."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A muscle is known by its cells, and spindle cells and branched fibres belong to two different muscles."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The heart beats faster when he runs, so the heart must be a voluntary muscle."
+      },
+      "feedback": {
+        "en": "Running changes how fast the heart beats, but Raju does not choose each beat."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "authoring": {
+    "status": "human-approved",
+    "importBatchId": "P-144-23-build-07",
+    "flags": []
+  }
+}

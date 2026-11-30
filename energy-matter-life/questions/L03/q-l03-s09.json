@@ -1,0 +1,100 @@
+{
+  "id": "q-l03-s09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "How does albedo affect the temperature of the Earth's surface and the climate of a region?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Dark ground receives more sunlight, so its albedo is higher"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Dark ground receives the same sunlight. It reflects less, so its albedo is lower."
+      },
+      "misconception": "dark-gets-more-sunlight"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A high albedo means more is absorbed, so snowy regions warm fast"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A high albedo means more is reflected. Snowy regions absorb little and stay cold."
+      },
+      "misconception": "high-albedo-absorbs-more"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Snow and ice reflect most sunlight, so polar regions stay cold"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. A high albedo means little sunlight is absorbed, and this keeps polar regions very cold."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Albedo decides how much sunlight reaches a place in the first place"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Albedo only tells what share of the arriving sunlight is reflected."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Albedo is the fraction of sunlight a surface reflects. Snow and ice reflect a large share, which makes polar regions very cold. Black soil and ocean water reflect less and absorb more, so they are relatively warmer."
+  },
+  "hints": [
+    {
+      "en": "Think about what snow does with most of the sunlight that reaches it."
+    }
+  ],
+  "tags": [
+    "albedo",
+    "energy-budget",
+    "limits-of-the-concept"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:45.721Z",
+    "reviewedBy": "review-bar"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Snow and ice reflect most of the sunlight, so they absorb little and stay cold."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Snow takes in a lot of light and then gives it all out again."
+      },
+      "feedback": {
+        "en": "A high albedo means most light is reflected, so little is taken in at all."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Dark ground gets more sunlight, so light ground gets less."
+      },
+      "feedback": {
+        "en": "The same sunlight falls on dark and light ground. Dark ground reflects less, so it absorbs more."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

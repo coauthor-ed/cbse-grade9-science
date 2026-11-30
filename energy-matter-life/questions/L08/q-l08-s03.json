@@ -1,0 +1,140 @@
+{
+  "id": "q-l08-s03",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "prompt": {
+    "en": "Explain how climate change affects the water cycle. Give three examples. (3 marks)"
+  },
+  "rubric": [
+    {
+      "id": "warmer-air-moisture",
+      "label": {
+        "en": "A warmer atmosphere holds more moisture, causing heavier rains in some areas and droughts elsewhere"
+      },
+      "level1": {
+        "en": "Think about warm air and water vapour. What does warmer air do with moisture?"
+      },
+      "clue": {
+        "en": "A warmer atmosphere holds more moisture. This causes heavier rains in some areas and droughts elsewhere."
+      },
+      "level2Template": {
+        "en": "A warmer atmosphere holds more ___, causing heavier rains in some areas and droughts elsewhere."
+      },
+      "accepted": [
+        "moisture",
+        "water vapour",
+        "water",
+        "more moisture"
+      ]
+    },
+    {
+      "id": "glaciers-sea-level",
+      "label": {
+        "en": "Melting glaciers add water to rivers and raise sea levels in the long run"
+      },
+      "level1": {
+        "en": "Think about the ice on the mountains. Where does its water go, and what happens to the sea?"
+      },
+      "clue": {
+        "en": "Melting glaciers add more water to rivers. In the long run this raises sea levels and threatens coastal cities."
+      },
+      "level2Template": {
+        "en": "Melting glaciers add water to rivers and raise ___ levels in the long run."
+      },
+      "accepted": [
+        "sea",
+        "the sea",
+        "ocean"
+      ]
+    },
+    {
+      "id": "bursts-run-off",
+      "label": {
+        "en": "Sudden bursts of rain cause more run off and less infiltration, so less ground water is recharged"
+      },
+      "level1": {
+        "en": "Think about very heavy rain in a short time. Does it soak in, or run away?"
+      },
+      "clue": {
+        "en": "Sudden bursts of rain cause more run off, which erodes soil. Less water soaks in, so less ground water is recharged."
+      },
+      "level2Template": {
+        "en": "Sudden bursts of rain cause more ___ and less infiltration, so less ground water is recharged."
+      },
+      "accepted": [
+        "run off",
+        "runoff",
+        "run-off",
+        "surface flow"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "A warmer atmosphere holds more moisture, so some areas get heavier rain and others get drought. Melting glaciers feed rivers and raise sea levels. Sudden bursts of rain run off and erode soil, so less ground water is recharged."
+  },
+  "hints": [
+    {
+      "en": "Start with warm air and moisture."
+    },
+    {
+      "en": "Then think about ice, and about heavy rain."
+    }
+  ],
+  "tags": [
+    "water-cycle",
+    "evaporation",
+    "salinity",
+    "descriptive"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:12.746Z",
+    "reviewedBy": "review-bar"
+  },
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "The plan"
+      },
+      "text": {
+        "en": "This answer has three parts: warmer air, melting ice, and sudden bursts of rain."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Warmer air"
+      },
+      "text": {
+        "en": "A warmer atmosphere holds more ___, causing heavier rains in some areas and droughts elsewhere."
+      },
+      "rubricId": "warmer-air-moisture"
+    },
+    {
+      "eyebrow": {
+        "en": "Melting ice"
+      },
+      "text": {
+        "en": "Melting glaciers add water to rivers and raise ___ levels in the long run."
+      },
+      "rubricId": "glaciers-sea-level"
+    },
+    {
+      "eyebrow": {
+        "en": "Sudden bursts"
+      },
+      "text": {
+        "en": "Sudden bursts of rain cause more ___ and less infiltration, so less ground water is recharged."
+      },
+      "rubricId": "bursts-run-off"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "answerMode": "text"
+}

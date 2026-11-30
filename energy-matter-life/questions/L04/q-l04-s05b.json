@@ -1,0 +1,73 @@
+{
+  "id": "q-l04-s05b",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "On a clear afternoon, a thermometer lies just above a black tarred road. A second thermometer hangs in the air 2 m above the road. Which one reads higher, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The one above the road, because the road warms the air touching it"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The road takes in the sunlight and gets hot, and it warms the air next to it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Both read the same, because the rays heat all the air they pass through equally"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Most of the sunlight passes through the air. The air is heated from the ground, so the air nearest the road is warmest."
+      },
+      "misconception": "sun-heats-air-directly"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The one at 2 m, because it is nearer the Sun"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The Sun is about 15 crore km away, so 2 m of height makes no real difference to the sunlight."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The one above the road, because the road reflects the sunlight into the air"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A dark road reflects little of the light. It absorbs most of it, and that is what warms the road."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The air of the troposphere is heated from the Earth's surface. The road absorbs sunlight and gets hot, and the air touching it is warmed first. Higher up the air is cooler."
+  },
+  "hints": [
+    {
+      "en": "Ask where the sunlight is taken in."
+    }
+  ],
+  "tags": [
+    "troposphere",
+    "heating",
+    "road",
+    "detour"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

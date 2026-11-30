@@ -2,6 +2,9 @@
 // Beat 0: 1 unit wide: surface 6, inside 1. Beat 1: Double the width: surface 24 (4 times), inside 8 (8 times). Beat 2:
 // Split into small cells: 8 small cubes, inside 8, surface 48 (2 times the large cube). Beat 3: the three side by side.
 // Numbers: side a, surface 6a^2, inside a^3. Control names: Double the width, Split into small cells.
+// What-if grid (blk-l07-s02, last beat): PARAMS { width: 2 }; pure static outcome({ width }) gives surface 6w^2,
+//   inside w^3 and ratio 6/w to 1 decimal. applyWorldParams({ width }) redraws beat 3 as one cube w wide (1-4),
+//   built of w^3 unit blocks, with its sums on the board; aria follows the width. enter() clears the world.
 import { SvgScene } from 'simulations/base/kit/SimSvg.js';
 import { PLANT_COLOR_MAP, ctlBar, stroke } from '../shared/PlantArt.js';
 import { cwFrame, T, mx, n1 } from '../shared/CellWorld.js';
@@ -24,6 +27,11 @@ function block(x, y, n, u) {
   for (let k = 0; k < n; k++) for (let i = n - 1; i >= 0; i--) for (let j = n - 1; j >= 0; j--) s += cube(x + (i - j) * c, y - (i + j) * h - k * u, u);
   return s;
 }
+/** Sums for a cube w unit blocks wide. Ratio rounds to 1 decimal as the grid shows it (1.5 at w 4). */
+function sums(w) {
+  const surface = 6 * w * w, inside = w * w * w;
+  return { surface, inside, ratio: Math.round((surface / inside) * 10) / 10 };
+}
 const SUM = {
   1: { a: 1, surf: 6, ins: 1, s: '1 cube, 1 wide' },
   2: { a: 2, surf: 24, ins: 8, s: '1 cube, 2 wide' },
@@ -40,6 +48,37 @@ export class SizeLimitScene extends SvgScene {
   static MIN_SCALE = 0.85;
   static ARIA_LABEL = 'Wooden cubes on a bench with a chalkboard behind. A cube 1 unit wide has surface 6 and inside 1. Doubled in width it has surface 24, 4 times as much, and inside 8, 8 times as much. Split into 8 small cubes the inside stays 8 and the surface becomes 48, 2 times that of the large cube. This is a model.';
   static CONTROLS = [];
+  static PARAMS = { width: 2 };
+  // World params for the what-if grid (worlds-audit reads names from here); applyWorldParams draws them.
+  static WORLDS = {
+    w1: { label: { en: '1 wide' }, params: { width: 1 } },
+    w2: { label: { en: '2 wide' }, params: { width: 2 } },
+    w3: { label: { en: '3 wide' }, params: { width: 3 } },
+    w4: { label: { en: '4 wide' }, params: { width: 4 } },
+  };
+
+  // What-if truth (blk-l07-s02 grid): pure, same sums() the board shows.
+  static outcome({ width = 2 } = {}) {
+    const w = Math.max(1, Math.min(4, Math.round(Number(width) || 2)));
+    return sums(w);
+  }
+  static ariaFor(w) {
+    const o = sums(w);
+    return `Wooden cubes on a bench with a chalkboard behind. One cube ${w} unit${w > 1 ? 's' : ''} wide, built of ${o.inside} unit block${o.inside > 1 ? 's' : ''}. Its surface is 6 times ${w} times ${w}, which is ${o.surface}. Its inside is ${w} times ${w} times ${w}, which is ${o.inside}. That is ${o.ratio} units of surface for each unit of inside. This is a model.`;
+  }
+
+  /** What-if world: one cube width w (1-4), drawn on beat 3. */
+  applyWorldParams(rest) {
+    const n = Math.round(Number(rest?.width));
+    if (Number.isFinite(n) && n >= 1 && n <= 4) this._w = n;
+    this.repaint();
+  }
+  worldValues() { return { ...(super.worldValues?.() ?? {}), width: this._w ?? 2 }; }
+  repaint() {
+    super.repaint();
+    const svg = this.sv?.wrap?.querySelector?.('.sv-main');
+    if (svg) svg.setAttribute('aria-label', this._w != null && this.stepIndex === 3 ? SizeLimitScene.ariaFor(this._w) : this.constructor.ARIA_LABEL);
+  }
 
   async setup() {
     this._st = 1;
@@ -50,6 +89,7 @@ export class SizeLimitScene extends SvgScene {
   css() { return '.svs { padding: 6px; } .sim-dom-root--portrait.svs { padding: 2px 0; }'; }
   stageHeight(st) { return st.portrait ? 400 : 400; }
   enter(step) {
+    this._w = null;
     this._st = step === 2 ? 2 : step === 3 ? 8 : 1;
     if (!this.ctl) return;
     this.ctl.show('act', step === 1 || step === 2);
@@ -72,6 +112,19 @@ export class SizeLimitScene extends SvgScene {
     s += bench(W, gy, H, { planks: 1 });
     const chalk = (x, y, t, o = {}) => `<text x="${n1(x)}" y="${n1(y)}" text-anchor="${o.a ?? 'middle'}" style="font-family:var(--sim-font-display);font-weight:600;font-size:${o.size ?? 20}px;fill:${o.col ?? T('elev-peak')}">${t}</text>`;
     const px = P ? W * 0.5 : W * 0.3;
+    if (step === 3 && this._w != null) {
+      const w = this._w, o = sums(w), u = P ? 22 : 36;
+      const cxm = P ? W * 0.5 : W * 0.3, ym = gy + (P ? 30 : 40);
+      s += `<g data-narr="cube">${block(cxm, ym, w, u)}</g>`;
+      const cx = P ? W / 2 : W * 0.72, f = P ? 18 : 22, ty = P ? 46 : 66, g = P ? 27 : 44;
+      s += chalk(cx, ty, `1 cube, ${w} wide`, { size: f - 1, col: mx('gold', 'elev-peak', 34) });
+      s += chalk(cx, ty + g, `Surface ${o.surface}`, { size: f });
+      s += chalk(cx, ty + 2 * g, `Inside ${o.inside}`, { size: f });
+      s += chalk(cx, ty + 3 * g - (P ? 2 : 6), P ? 'Surface for each unit of inside' : 'Surface for each', { size: P ? 15 : 17, col: mx('gold', 'elev-peak', 34) });
+      if (!P) s += chalk(cx, ty + 3 * g + 16, 'unit of inside', { size: 17, col: mx('gold', 'elev-peak', 34) });
+      s += chalk(cx, ty + 3 * g + (P ? 22 : 48), `${o.surface} \u00f7 ${o.inside} = ${o.ratio}`, { size: f });
+      return { svg: cwFrame(st, 'sl', s) };
+    }
     if (step === 3) {
       const u = P ? 24 : 36, xs = P ? [W * 0.15, W * 0.43, W * 0.74] : [W * 0.14, W * 0.42, W * 0.79], tx = P ? [W * 0.18, W * 0.46, W * 0.77] : xs, y = gy + (P ? 44 : 60);
       s += block(xs[0], y, 1, u) + block(xs[1], y, 2, u);
@@ -82,9 +135,11 @@ export class SizeLimitScene extends SvgScene {
       return { svg: cwFrame(st, 'sl', s) };
     }
     const u = P ? 38 : 50, y = gy + (P ? 30 : 40);
-    if (this._st === 1) s += block(px, y, 1, u * 1.1);
-    else if (this._st === 2) s += block(px, y, 2, u * 0.82);
-    else for (let i = 0; i < 8; i++) { const c = (i % 4) - 1.5, r = i >> 2; s += cube(px + c * u * (P ? 1.56 : 1.4) + (r ? u * 0.5 : 0), y + (r ? 18 : -22), u * 0.72); }
+    let model = '';
+    if (this._st === 1) model = block(px, y, 1, u * 1.1);
+    else if (this._st === 2) model = block(px, y, 2, u * 0.82);
+    else for (let i = 0; i < 8; i++) { const c = (i % 4) - 1.5, r = i >> 2; model += cube(px + c * u * (P ? 1.56 : 1.4) + (r ? u * 0.5 : 0), y + (r ? 18 : -22), u * 0.72); }
+    s += `<g data-narr="cube">${model}</g>`;
     const cx = P ? W / 2 : W * 0.72, a = P ? 'middle' : 'middle', f = P ? 19 : 24, ty = P ? 56 : 80, g = P ? 30 : 46;
     const x1 = this._st === 1 ? '' : this._st === 2 ? '  = 4 times' : '  = 2 times';
     const x2 = this._st === 2 ? '  = 8 times' : this._st === 8 ? '  = the same' : '';

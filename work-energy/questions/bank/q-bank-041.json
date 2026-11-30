@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-041",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "power-and-energy-rate",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A hoist lifts a $250\\ \\mathrm{kg}$ crate of bricks straight up by $12\\ \\mathrm{m}$, at a steady speed. It takes $15\\ \\mathrm{s}$. Take $g = 10\\ \\mathrm{m/s^2}$. What is the average power of the hoist motor, in watts?"
+  },
+  "expectedValue": 2000,
+  "tolerance": 5,
+  "unit": "W",
+  "explanation": {
+    "en": "The work done by the hoist against gravity is $W = mgh = 250\\ \\mathrm{kg} \\times 10\\ \\mathrm{m/s^2} \\times 12\\ \\mathrm{m} = 30000\\ \\mathrm{J}$. The average power delivered is work divided by time: $P = \\frac{W}{t} = \\frac{30000\\ \\mathrm{J}}{15\\ \\mathrm{s}} = 2000\\ \\mathrm{W}$."
+  },
+  "hints": [
+    {
+      "en": "Calculate the work done against gravity using $W = mgh$."
+    },
+    {
+      "en": "Divide the work done by the time taken to find power ($P = W/t$)."
+    }
+  ],
+  "tags": [
+    "power",
+    "lifting-work",
+    "hoist",
+    "watt-unit"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 30000,
+      "feedback": {
+        "en": "This is the work done. Divide by the time of $15\\ \\mathrm{s}$ to get power."
+      }
+    },
+    {
+      "value": 1960,
+      "feedback": {
+        "en": "This uses $g = 9.8$, but the question says to take $g = 10\\ \\mathrm{m/s^2}$."
+      }
+    },
+    {
+      "value": 200,
+      "feedback": {
+        "en": "This leaves out $g$. The work is $mgh$."
+      }
+    }
+  ]
+}

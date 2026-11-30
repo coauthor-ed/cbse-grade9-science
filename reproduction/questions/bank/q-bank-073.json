@@ -1,0 +1,86 @@
+{
+  "id": "q-bank-073",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "pollination-and-fertilisation",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "These are rough values for one flower of each kind.\n\n- **Wind-pollinated grasses**: 5,00,000 to 10,00,000 pollen grains, and 50 to 200 seeds.\n- **Insect-pollinated plants**: 20,000 to 40,000 pollen grains, and 800 to 1,000 seeds.\n\nRiya says a grass always releases far more pollen for each seed. From these ranges alone, a grass releases at least how many times as many grains per seed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "400 times"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That uses the most grains per seed for both kinds. For the smallest gap, the grass should be at its best and the insect plant at its worst."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "125 times"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That uses the fewest grains per seed for both kinds. The insect plant can use as many as 50 grains per seed, not only 20."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "50 times"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The grass uses at least 2,500 grains per seed, and the insect plant at most 50. 2,500 divided by 50 is 50."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "1,000 times"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the largest gap, not the smallest. It puts the grass at its worst and the insect plant at its best."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Grains per seed is the number of grains divided by the number of seeds. It is smallest when the grains are fewest and the seeds most. For a grass, the smallest is 5,00,000 divided by 200, which is 2,500. For an insect-pollinated plant, the largest is 40,000 divided by 800, which is 50. Even then the grass uses 2,500 divided by 50, which is 50 times as many grains per seed."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-073.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Grains per seed = grains divided by seeds. When is this number smallest, and when is it largest?"
+    },
+    {
+      "en": "For the smallest gap, take the grass at its best and the insect plant at its worst."
+    }
+  ],
+  "tags": [
+    "pollen-per-seed",
+    "range-reasoning",
+    "wind-and-insect-pollination"
+  ],
+  "estimatedTimeSec": 150,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 olympiad tier 2026-11-19: new item; least-favourable case from the two ranges (distractors: both lowest 125, both highest 400, widest gap 1,000)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

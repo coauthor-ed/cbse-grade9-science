@@ -125,6 +125,21 @@ export class ChromatographyScene extends SimScene {
     else this._reading(ctx, c);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. The paper strip (SB 205.5,
+  // 92, 63, 341) with the pencil line and ink spot on it, the water in the jar (surface 359..422,
+  // floor 437) and, on the lens beat, the lens (522,222 r 128) with its "all three keep moving"
+  // pill at y 382. +12 -> below. The strip's foot stands in the water, so those two windows
+  // overlap there; they are never lit together (one cue per part per beat).
+  narrParts() {
+    if (this.stage === S_PARTS || this.stage === S_ABOVE) {
+      return { 'strip': [194, 80, 86, 365], 'water': [100, 347, 274, 102] };
+    }
+    if (this.stage === S_LENS) {
+      return { 'strip': [194, 80, 86, 365], 'lens': [382, 82, 280, 323] };
+    }
+    return {};
+  }
+
   _hanger(ctx, c) {
     // a glass rod across the jar, just under the watch glass; the strip folds over it
     ctx.strokeStyle = darken(c.glass, 0.25); ctx.lineWidth = 5; ctx.lineCap = 'round';

@@ -19,8 +19,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "No. All the cells of one plant carry the same characters, so plants grown from any of its parts are like the parent."
-      }
+        "en": "Not yet. Think back to Steward's carrot. One cell from its root grew into a whole plant, with leaves and a stem as well as a root."
+      },
+      "misconception": "tis-clones-differ"
     },
     {
       "id": "b",
@@ -73,5 +74,33 @@
     "importBatchId": "sprint-duolingo-kurzgesagt",
     "convertedFrom": "semantic-descriptive@1",
     "reviewedAt": "2026-08-31T00:00:00.000Z"
-  }
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Each piece came from a different part of the plant, so each piece gives its own kind of plant."
+      },
+      "feedback": {
+        "en": "Think of Steward's carrot. What did one cell from its root grow into?"
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Cells grown in a glass vessel change, so plants from a lab are never like plants in a field."
+      },
+      "feedback": {
+        "en": "Ask why a farmer would pay for plantlets grown from one good plant."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Every plantlet grew from cells of one plant, and those cells carry its characters."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

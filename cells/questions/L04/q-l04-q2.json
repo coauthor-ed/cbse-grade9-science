@@ -36,6 +36,10 @@
       "isCorrect": false,
       "feedback": {
         "en": "If the wall had shrunk, the outline would be smaller, and it is not."
+      },
+      "misconception": "wall-shrinks-with-cell",
+      "probe": {
+        "en": "If the wall had shrunk, what would have happened to the outer outline of the cell?"
       }
     },
     {
@@ -53,7 +57,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "The membrane does not let salt through in this way. The cell lost water by osmosis."
-      }
+      },
+      "misconception": "solute-crosses-membrane"
     }
   ],
   "correctOptionId": "c",
@@ -67,5 +72,32 @@
     {
       "en": "The outline stayed. Which layer moved?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The wall shrinks along with the cell, so the outline that stayed must be something else."
+      },
+      "feedback": {
+        "en": "A shrinking wall would make the outline smaller. Here the outline stayed the same size."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Salt from the solution entered the cell and pushed its content into a smaller space."
+      },
+      "feedback": {
+        "en": "Salt does not cross the membrane in this way. The content became smaller because something left it."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The wall is rigid, so it stays put while the cell loses water and its content shrinks."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

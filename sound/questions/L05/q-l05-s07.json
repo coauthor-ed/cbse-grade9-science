@@ -12,28 +12,44 @@
       "text": {
         "en": "The second note is an octave higher, and it travels twice as fast through the air."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "sound-speed-set-by-source",
+      "probe": {
+        "en": "Think of a band playing on a far stage. Do its high notes reach you before its low notes?"
+      },
+      "feedback": {
+        "en": "500 Hz is double 250 Hz, so it is an octave higher. But a higher frequency does not make sound travel faster: in the same air, high and low notes reach you together."
+      }
     },
     {
       "id": "b",
       "text": {
         "en": "The second note is an octave higher, and it travels at the same speed through the air."
       },
-      "isCorrect": true
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The second note is an octave higher, at the same speed."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "The second note is the same note, played twice as loudly."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "The question says it is played just as loudly. The fundamental changed from 250 Hz to 500 Hz. Is that a change in loudness or in pitch?"
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "The second note is not an octave higher, because an octave is a change in loudness."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "An octave is about frequency: two notes are an octave apart when one has double the frequency of the other. Is 500 Hz double 250 Hz?"
+      }
     }
   ],
   "correctOptionId": "b",
@@ -60,5 +76,32 @@
     "flags": [],
     "reviewedAt": "2026-10-21T17:55:53.398Z",
     "reviewedBy": "review-bar"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The string vibrates twice as fast, so it sends its sound out twice as fast."
+      },
+      "feedback": {
+        "en": "The string vibrates more times each second, but the speed of sound is set by the air. High and low notes from far away reach you at the same time."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A higher note is a louder note, so it must be a change in loudness."
+      },
+      "feedback": {
+        "en": "The question says it is played just as loudly. Pitch is set by frequency, and loudness by amplitude."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "$500 = 2 \\times 250$, so the frequency doubles: an octave. The speed in air does not depend on the frequency."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-033",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "immiscible-sublimation-alloys",
+  "bloomLevel": "understand",
+  "stem": { "en": "Camphor and sand are heated under an upside-down funnel. Why is the funnel's nozzle plugged with cotton?" },
+  "options": [
+    { "id": "a", "text": { "en": "To keep the funnel warm" }, "feedback": { "en": "The funnel must stay cool, so that the vapour turns back into solid on it." } },
+    { "id": "b", "text": { "en": "To filter out the sand" }, "feedback": { "en": "The sand never leaves the dish. It does not sublime." } },
+    { "id": "c", "text": { "en": "To stop the vapour escaping" } },
+    { "id": "d", "text": { "en": "To hold the funnel in place" }, "feedback": { "en": "The funnel rests on the dish. The plug is in the nozzle for another reason." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "Camphor vapour rises into the funnel. Without the plug, some of it escapes through the nozzle, and you can smell camphor in the room. With the plug in, nearly all of it turns back into solid on the cool funnel wall, so you keep nearly all the camphor." },
+  "hints": [
+    { "en": "What could leave through an open nozzle?" }
+  ],
+  "tags": ["sublimation", "apparatus"],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged; stem names the nozzle, feedback and explanation added"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

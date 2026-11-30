@@ -12,15 +12,109 @@
   },
   "simulation": {
     "src": "simulations/L07/StoppingScene.js",
-    "position": "right"
+    "position": "right",
+    "whatIf": {
+      "id": "g-l07-stop",
+      "ask": {
+        "en": "Here the slow car stops in 28.1 m and the fast car in 112.5 m, so 4 of the slow car's strips fill the fast car's distance. Pick one change. Before you see it, say what happens to the fast car's braking distance and to the number of strips."
+      },
+      "pick": "learner",
+      "params": {
+        "u1": 15,
+        "u2": 30,
+        "a1": 4,
+        "a2": 4
+      },
+      "levers": [
+        {
+          "id": "halfSpeed",
+          "label": {
+            "en": "Both cars at half speed: 27 km/h and 54 km/h"
+          },
+          "world": "halfSpeed",
+          "why": {
+            "en": "54 km/h is 15 m/s, so the fast car now needs $15^2 \\div 8 = 28.1$ m, a quarter of 112.5 m. Half the speed gives $\\tfrac12 \\times \\tfrac12 = \\tfrac14$ of the distance. The slow car, at 7.5 m/s, also needs a quarter of its old distance, $7.5^2 \\div 8 = 7.0$ m (to one decimal), so 4 of its strips still fill the fast car's distance."
+          },
+          "misconceptions": [
+            {
+              "output": "share",
+              "misconception": "stopping-distance-proportional-to-speed"
+            }
+          ]
+        },
+        {
+          "id": "strongBrakes",
+          "label": {
+            "en": "Both cars brake twice as hard, at -8 m/s²"
+          },
+          "world": "strongBrakes",
+          "why": {
+            "en": "With $a = -8$ m/s$^2$, $0 = u^2 - 16s$, so $s = u^2 \\div 16$. The fast car needs $900 \\div 16 = 56.25$, about 56.3 m, half of 112.5 m. The slow car needs $225 \\div 16 = 14.1$ m, also half of its 28.1 m. Both distances halve, so their ratio does not change: the fast car still needs 4 strips."
+          }
+        },
+        {
+          "id": "twiceBrakes",
+          "label": {
+            "en": "Only the fast car brakes twice as hard, at -8 m/s²"
+          },
+          "world": "twiceBrakes",
+          "why": {
+            "en": "The fast car needs $900 \\div 16 = 56.25$, about 56.3 m, half of 112.5 m. The slow car still brakes at $-4$ m/s$^2$ and needs $225 \\div 8 = 28.125$ m. Since $2 \\times 28.125 = 56.25$ m, only 2 strips fill the fast car's distance. With these speeds, \"twice as fast, twice as far\" comes true only when the fast car's brakes are twice as strong."
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "id": "share",
+          "label": {
+            "en": "The fast car's braking distance"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "same",
+              "label": {
+                "en": "112.5 m"
+              },
+              "value": 1
+            },
+            {
+              "id": "half",
+              "label": {
+                "en": "56.25 m, half"
+              },
+              "value": 0.5
+            },
+            {
+              "id": "quarter",
+              "label": {
+                "en": "28.1 m, a quarter"
+              },
+              "value": 0.25
+            }
+          ]
+        },
+        {
+          "id": "ratio",
+          "label": {
+            "en": "Slow-car strips that fill the fast car's distance"
+          },
+          "kind": "number",
+          "tol": 0.05,
+          "unit": "strips"
+        }
+      ]
+    }
   },
   "mediaStep": 0,
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-135"
     ],
     "model": "claude-opus-5-5",
-    "reviewedBy": null
+    "reviewedBy": null,
+    "reviewedAt": "2026-11-27T17:26:49.225Z"
   }
 }

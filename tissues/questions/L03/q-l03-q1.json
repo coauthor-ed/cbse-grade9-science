@@ -50,6 +50,11 @@
       "isCorrect": false,
       "feedback": {
         "en": "No. Being heavier does not make a body firm. Without support, a heavy soft body would still bend and tear in fast water."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose being heavy were enough. Then a heavy but soft body would hold its shape in fast water. A soft body bends wherever the water pushes it, however heavy it is, and in the end it tears."
+        }
       }
     }
   ],
@@ -76,5 +81,33 @@
     "importBatchId": "sprint-duolingo-kurzgesagt",
     "convertedFrom": "semantic-descriptive@1",
     "reviewedAt": "2026-08-31T00:00:00.000Z"
-  }
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A heavier body is a firmer body, so it bends far less when fast water pushes."
+      },
+      "feedback": {
+        "en": "Weight does not make a body firm. A heavy, soft body still bends and tears when fast water pushes on it."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A body that cannot move away from a push needs firm support against it."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A body that feels the push growing stronger can hold on against it better."
+      },
+      "feedback": {
+        "en": "Feeling the push does not stop it. The body still has to stand against the water, and only firm support lets it do that."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

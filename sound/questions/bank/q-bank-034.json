@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-034",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "pitch-loudness-and-hearing",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "In the Gir forest, a lion gives a loud, deep roar. Nearby, a small sunbird sings a soft, high-pitched song. Which statement compares the two sounds correctly?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The lion's roar has a larger amplitude and lower frequency, while the sunbird's chirp has a smaller amplitude and higher frequency."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Loudness depends on wave amplitude, so the loud roar has a larger amplitude. Pitch depends on frequency, so the shrill, high-pitched chirp has a higher frequency."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The lion's roar has a higher frequency and smaller amplitude, while the sunbird's chirp has a lower frequency and larger amplitude."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A low, deep sound corresponds to a lower frequency, not a higher frequency. The intense roar carries large amplitude vibrations."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both sounds have the same frequency, but the lion's roar travels at a much higher speed through air."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "All audible sound waves travel at the same speed through the same air at a given temperature, regardless of their pitch or loudness."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The lion's roar has both a higher frequency and a larger amplitude than the sunbird's chirp."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "If the lion's roar had a higher frequency, it would sound shriller than the bird's chirp. A deep bass roar has a low frequency."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Pitch and loudness depend on two distinct wave characteristics. Pitch is determined by frequency: the faster the source vibrates, the higher the frequency and the shriller the pitch (the sunbird's chirp). Loudness is determined by amplitude: stronger vibrations impart greater energy, producing larger pressure and density variations (the lion's roar). In the same ambient air, both sound waves propagate at the same speed."
+  },
+  "hints": [
+    {
+      "en": "Recall which wave property determines how shrill a sound is, and which property determines how loud it is."
+    }
+  ],
+  "tags": [
+    "pitch",
+    "loudness",
+    "frequency",
+    "amplitude"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: stem shortened (register, 31 words); key unchanged"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

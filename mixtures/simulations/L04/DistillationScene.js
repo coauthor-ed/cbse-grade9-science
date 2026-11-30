@@ -127,6 +127,17 @@ export class DistillationScene extends SimScene {
     this._graph(ctx, c);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. The flask (FL 132,296 r 88,
+  // neck at 132, stopper 120..138), the collecting vessel (V1 348,318,116,130) and the graph card
+  // (CARD 416,18,252,262). +12 -> the rects below.
+  narrParts() {
+    return {
+      'flask': [32, 108, 200, 288],
+      'vessel': [278, 306, 140, 154],
+      'reading': [404, 6, 276, 286],
+    };
+  }
+
   _toneA(c) { return c.s4; }
   _toneB(c) { return c.s7; }
 

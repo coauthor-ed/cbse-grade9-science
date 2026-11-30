@@ -218,6 +218,13 @@ export class MethodBenchScene extends SimScene {
     else this._hint(ctx, c);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. Stage S_DIFF: the
+  // differences card (306,136,360,298). +12 -> below.
+  narrParts() {
+    if (this.stage === S_DIFF) return { 'card': [294, 124, 384, 322] };
+    return {};
+  }
+
   _lastKind() {
     if (!this._last) return null;
     return this._last === 'both' ? 'distil' : this._last;

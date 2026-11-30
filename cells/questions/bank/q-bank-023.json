@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-023",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "membrane-and-cell-wall",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "The membrane of a neem leaf cell is about 10 nm thick. Which two kinds of molecules make it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Lipids and proteins"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Cellulose and lipids"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Cellulose makes the cell wall, not the membrane."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Cellulose and proteins"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Cellulose makes the cell wall. The membrane has lipids with its proteins."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Water and minerals"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "These pass through a membrane. They are not what it is made of."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The cell membrane is made of lipids (fats) and proteins. Cellulose is the main material of a plant cell wall."
+  },
+  "hints": [
+    {
+      "en": "One of these materials is a fat. The other helps substances pass through."
+    }
+  ],
+  "tags": [
+    "cell-membrane",
+    "lipids",
+    "proteins"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:25.684Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

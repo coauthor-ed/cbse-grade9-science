@@ -1,0 +1,153 @@
+{
+  "id": "q-bank-071",
+  "type": "semantic-descriptive@1",
+  "difficulty": "hard",
+  "topicId": "nitrogen-cycle",
+  "chapterId": "iesc1-ch13",
+  "bloomLevel": "understand",
+  "mode": "full-answer",
+  "prompt": {
+    "en": "Describe how nitrogen from the air becomes available to a plant, and how some of it later returns to the air. (3 marks)"
+  },
+  "rubric": [
+    {
+      "id": "fixation-to-ammonia",
+      "label": {
+        "en": "Nitrogen-fixing bacteria change nitrogen gas from the air into ammonia"
+      },
+      "level1": {
+        "en": "Plants cannot use nitrogen gas. Which living things change it into a form that can be used?"
+      },
+      "clue": {
+        "en": "Rhizobium lives in the root nodules of legumes and Azotobacter lives in the soil. Both change $N_2$ into a compound."
+      },
+      "level2Template": {
+        "en": "In the first step, nitrogen-fixing bacteria such as Rhizobium ___."
+      },
+      "accepted": [
+        "change nitrogen gas from the air into ammonia",
+        "convert atmospheric nitrogen into ammonia",
+        "fix nitrogen gas into ammonia",
+        "convert N2 into NH3"
+      ]
+    },
+    {
+      "id": "nitrification-and-uptake",
+      "label": {
+        "en": "Nitrifying bacteria change ammonia into nitrite and then nitrate, which the plant takes up"
+      },
+      "level1": {
+        "en": "Ammonia is changed twice before the plant takes it up. What does it become?"
+      },
+      "clue": {
+        "en": "Nitrosomonas makes nitrite and Nitrobacter makes nitrate. Plants then absorb the nitrate."
+      },
+      "level2Template": {
+        "en": "Nitrosomonas changes ammonia into nitrite, Nitrobacter changes nitrite into nitrate, and the plant ___."
+      },
+      "accepted": [
+        "takes up the nitrate from the soil through its roots",
+        "assimilates the nitrate from the soil",
+        "absorbs the nitrate from the soil water"
+      ]
+    },
+    {
+      "id": "denitrification-return",
+      "label": {
+        "en": "Denitrifying bacteria change nitrate back into nitrogen gas, which returns to the air"
+      },
+      "level1": {
+        "en": "Which bacteria take nitrogen out of the soil and put it back in the air?"
+      },
+      "clue": {
+        "en": "Pseudomonas works on nitrate, the last compound of the nitrification steps."
+      },
+      "level2Template": {
+        "en": "Denitrifying bacteria such as Pseudomonas ___, so nitrogen returns to the air."
+      },
+      "accepted": [
+        "convert some nitrate back into nitrogen gas",
+        "change nitrate in the soil into nitrogen gas",
+        "turn nitrate back into N2 gas"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "The starting point"
+      },
+      "text": {
+        "en": "Nitrogen gas is not reactive, so a plant cannot use it straight from the air."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Step one"
+      },
+      "text": {
+        "en": "Nitrogen-fixing bacteria such as Rhizobium and Azotobacter ___."
+      },
+      "rubricId": "fixation-to-ammonia"
+    },
+    {
+      "eyebrow": {
+        "en": "Step two"
+      },
+      "text": {
+        "en": "Nitrosomonas changes ammonia into nitrite, Nitrobacter changes nitrite into nitrate, and the plant ___."
+      },
+      "rubricId": "nitrification-and-uptake"
+    },
+    {
+      "eyebrow": {
+        "en": "Step three"
+      },
+      "text": {
+        "en": "Denitrifying bacteria such as Pseudomonas ___, which completes the cycle."
+      },
+      "rubricId": "denitrification-return"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "Fixing bacteria change nitrogen gas into ammonia, nitrifying bacteria change the ammonia into nitrate, the plant takes up the nitrate, and denitrifying bacteria change some nitrate back into nitrogen gas."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-071-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-071-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-071-s03.json"
+      }
+    ]
+  },
+  "tags": [
+    "nitrogen-cycle",
+    "fixation",
+    "nitrification",
+    "denitrification"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "estimatedTimeSec": 180,
+  "hints": [
+    {
+      "en": "Three kinds of bacteria do the work, one after another. Say what each kind changes."
+    }
+  ]
+}

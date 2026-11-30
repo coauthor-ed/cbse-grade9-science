@@ -2,16 +2,128 @@
   "id": "blk-l13-s3",
   "type": "content-block@1",
   "markdown": {
-    "en": "<!-- STEP id=\"simple\" -->\n# Where 35.5 Comes From\n\n## The Simple Average Does Not Work\n\nThe obvious thing to try is the simple average of the two isotopes: (35 + 37) ÷ 2 = 36 u. That is not the 35.5 u in the table. A simple average treats both isotopes as equally common, and they are not. In nature there are about 3 atoms of chlorine-35 for every 1 atom of chlorine-37.\n\n<!-- STEP id=\"weighted\" -->\n## Count Every Atom\n\nTake four chlorine atoms, mixed as they are in nature: three of 35 u and one of 37 u. Their total mass is 105 + 37 = 142 u, so the average is 142 ÷ 4 = **35.5 u**.\n\nThe same sum with percentages uses 75% and 25%: (35 × 75/100) + (37 × 25/100) = 35.5 u. This is called the **weighted average atomic mass**, because each isotope counts according to how common it is.\n\nTry it: change the mix and see where the average lands.\n\n<!-- STEP id=\"lakh\" -->\n## Ten Lakh Atoms\n\nThis does not mean that any chlorine atom has a mass of 35.5 u. Take 10 lakh chlorine atoms: 7.5 lakh of them have a mass of 35 u and 2.5 lakh have a mass of 37 u. Not one atom has 35.5 u, but that is the average of all of them.\n\n<!-- STEP id=\"takeaway\" -->\n## What the Table Tells You\n\nIf you predicted an average, you were right. Half a neutron does not exist, and 17 electrons are far too light to add 0.5 u.\n\n**The atomic mass of an element is a weighted average of its isotopes, not the mass of any one atom.**"
+    "en": "<!-- STEP id=\"simple\" -->\n<!-- CUE:focus.all -->\n# Where 35.5 Comes From\n\n## The Simple Average Does Not Work\n\nThe obvious thing to try is the simple average of the two isotopes: (35 + 37) ÷ 2 = 36 u. That is not the 35.5 u in the table. A simple average treats both isotopes as equally common, and they are not. In nature there are about 3 atoms of chlorine-35 for every 1 atom of chlorine-37.\n\n<!-- STEP id=\"weighted\" -->\n## Count Every Atom\n\nTake four chlorine atoms, mixed as they are in nature: three of 35 u and one of 37 u. Their total mass is 105 + 37 = 142 u, so the average is 142 ÷ 4 = **35.5 u**.\n\nThe same sum with percentages uses 75% and 25%: (35 × 75/100) + (37 × 25/100) = 35.5 u. This is called the **weighted average atomic mass**, because each isotope counts according to how common it is.\n\nTry it: change the mix and see where the average lands.\n\n<!-- STEP id=\"lakh\" -->\n## Ten Lakh Atoms\n\nThis does not mean that any chlorine atom has a mass of 35.5 u. Take 10 lakh chlorine atoms: 7.5 lakh of them have a mass of 35 u and 2.5 lakh have a mass of 37 u. Not one atom has 35.5 u, but that is the average of all of them.\n\n<!-- STEP id=\"takeaway\" -->\n## What the Table Tells You\n\nIf you predicted an average, you were right. Half a neutron does not exist, and 17 electrons are far too light to add 0.5 u.\n\n**The atomic mass of an element is a weighted average of its isotopes, not the mass of any one atom.**"
   },
   "simulation": {
     "src": "simulations/L13/WeightedAverageScene.js",
-    "position": "right"
+    "position": "right",
+    "whatIf": {
+      "id": "g-l13-mix",
+      "ask": {
+        "en": "In nature, chlorine is a mix of 3 atoms of chlorine-35 for every 1 atom of chlorine-37, and the average atomic mass is 35.5 u. Pick one change to the mix. Then say what happens to the average atomic mass, and which element the atoms are."
+      },
+      "pick": "learner",
+      "params": {
+        "a": 3,
+        "b": 1
+      },
+      "levers": [
+        {
+          "id": "equal",
+          "label": {
+            "en": "Equal numbers of atoms with 18 neutrons and with 20 neutrons"
+          },
+          "set": {
+            "a": 1,
+            "b": 1
+          },
+          "why": {
+            "en": "With 1 atom of each, the total is 35 + 37 = 72 u for 2 atoms, so the average is 72 ÷ 2 = 36.0 u. This is the simple average from the first step, and it is not the mix found in nature. Every atom still has 17 protons, so the atoms are still chlorine."
+          },
+          "misconceptions": [
+            {
+              "output": "element",
+              "misconception": "isotope-is-new-element"
+            }
+          ]
+        },
+        {
+          "id": "only35",
+          "label": {
+            "en": "Only atoms with 18 neutrons"
+          },
+          "set": {
+            "a": 1,
+            "b": 0
+          },
+          "why": {
+            "en": "With only chlorine-35, every atom has a mass of 35 u, so the average is 35.0 u. Having no chlorine-37 does not change the protons, and 17 protons still make chlorine."
+          },
+          "misconceptions": [
+            {
+              "output": "element",
+              "misconception": "isotope-is-new-element"
+            }
+          ]
+        },
+        {
+          "id": "heavy",
+          "label": {
+            "en": "1 atom with 18 neutrons for every 3 with 20 neutrons"
+          },
+          "set": {
+            "a": 1,
+            "b": 3
+          },
+          "why": {
+            "en": "The total is 35 + (3 × 37) = 146 u for 4 atoms, so the average is 146 ÷ 4 = 36.5 u. The mix has moved towards the heavier isotope, and the atoms are still chlorine, because each has 17 protons."
+          },
+          "misconceptions": [
+            {
+              "output": "element",
+              "misconception": "isotope-is-new-element"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "average",
+          "label": {
+            "en": "Average atomic mass in u"
+          },
+          "kind": "number",
+          "unit": "u",
+          "tol": 0.1
+        },
+        {
+          "id": "element",
+          "label": {
+            "en": "Which element the atoms are"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "chlorine",
+              "label": {
+                "en": "Chlorine"
+              },
+              "value": "chlorine"
+            },
+            {
+              "id": "sulfur",
+              "label": {
+                "en": "Sulfur"
+              },
+              "value": "sulfur"
+            },
+            {
+              "id": "argon",
+              "label": {
+                "en": "Argon"
+              },
+              "value": "argon"
+            }
+          ]
+        }
+      ]
+    }
   },
   "mediaStep": 0,
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
   }
 }

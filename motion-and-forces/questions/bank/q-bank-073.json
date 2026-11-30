@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-073",
+  "type": "sequence-order@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "friction",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "You push a box on the floor, and the push grows from zero. Put the events in order."
+  },
+  "items": [
+    {
+      "id": "s3",
+      "text": {
+        "en": "Your push becomes larger than the friction."
+      }
+    },
+    {
+      "id": "s1",
+      "text": {
+        "en": "You push gently, and the box stays at rest."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "A net force acts forward, and the box starts to move."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "You push harder, and the friction grows to match your push."
+      }
+    }
+  ],
+  "correctOrder": [
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+  ],
+  "explanation": {
+    "en": "At first the friction is as large as the push, so the box stays at rest. When the push becomes larger than the friction, a net force acts forward and the box starts to move."
+  },
+  "hints": [
+    {
+      "en": "When does a net force act on the box?"
+    }
+  ],
+  "tags": [
+    "friction",
+    "net-force"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:14.659Z"
+  }
+}

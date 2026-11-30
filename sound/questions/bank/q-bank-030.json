@@ -1,0 +1,97 @@
+{
+  "id": "q-bank-030",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "wave-characteristics-and-speed",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each medium by how fast sound travels in it."
+  },
+  "categories": [
+    {
+      "id": "solid",
+      "label": {
+        "en": "Fastest: solid"
+      }
+    },
+    {
+      "id": "liquid",
+      "label": {
+        "en": "In between: liquid"
+      }
+    },
+    {
+      "id": "gas",
+      "label": {
+        "en": "Slowest: gas"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-steel",
+      "text": {
+        "en": "Steel rail"
+      },
+      "correctCategoryId": "solid"
+    },
+    {
+      "id": "chip-aluminium",
+      "text": {
+        "en": "Aluminium rod"
+      },
+      "correctCategoryId": "solid"
+    },
+    {
+      "id": "chip-river-water",
+      "text": {
+        "en": "River water"
+      },
+      "correctCategoryId": "liquid"
+    },
+    {
+      "id": "chip-sea-water",
+      "text": {
+        "en": "Sea water"
+      },
+      "correctCategoryId": "liquid"
+    },
+    {
+      "id": "chip-air",
+      "text": {
+        "en": "Ambient air in a room"
+      },
+      "correctCategoryId": "gas"
+    },
+    {
+      "id": "chip-oxygen",
+      "text": {
+        "en": "Oxygen gas in a balloon"
+      },
+      "correctCategoryId": "gas"
+    }
+  ],
+  "explanation": {
+    "en": "Sound travels fastest in solids, slower in liquids and slowest in gases. At $15$ degrees C it is about $5000$ m/s in steel, $1500$ m/s in water and $340$ m/s in air."
+  },
+  "hints": [
+    {
+      "en": "Recall the speed table: sound travels fastest in solids, intermediate in liquids, and slowest in gases."
+    }
+  ],
+  "tags": [
+    "speed-of-sound",
+    "solids-liquids-gases",
+    "table-10-1",
+    "classification"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: category labels gave approx speeds that are wrong for aluminium/sea water; now fastest/in between/slowest by state; textbook ref removed"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

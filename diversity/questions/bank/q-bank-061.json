@@ -1,0 +1,33 @@
+{
+  "id": "q-bank-061",
+  "type": "assertion-reason@1",
+  "difficulty": "hard",
+  "topicId": "vertebrate-classes",
+  "bloomLevel": "evaluate",
+  "assertion": {
+    "en": "A test \"Can it fly?\" would put a bat with the birds and leave an ostrich out."
+  },
+  "reason": {
+    "en": "Feathers and wings always make an animal able to fly."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": { "en": "The Reason is false. An ostrich has feathers and wings, yet it cannot fly." },
+    "b": { "en": "The Reason is false, so both cannot be true. Look at the ostrich again." },
+    "d": { "en": "The Assertion is true. A bat flies, so the test lets it in. An ostrich cannot fly, so the test leaves it out." }
+  },
+  "explanation": {
+    "en": "The Assertion is true. A bat flies, so the test would count it as a bird. An ostrich cannot fly, so the test would leave it out. The Reason is false. An ostrich has feathers and wings and still cannot fly. Feathers mark a bird, and milk marks a mammal like the bat. Flying decides neither."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-061.json" } ]
+  },
+  "hints": [
+    { "en": "Judge the Assertion by running the bat and the ostrich through the test." },
+    { "en": "Does every animal with feathers and wings fly?" }
+  ],
+  "estimatedTimeSec": 90,
+  "tags": ["vertebrates", "birds", "mammals"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

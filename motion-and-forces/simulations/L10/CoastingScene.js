@@ -35,7 +35,7 @@ const GIRL = { ...LOOKS.girl, outfit: 'kurti', top: 's6', bottom: 'denim', hairS
 export class CoastingScene extends SimScene {
   static BEAT_STEP_MAP = [[{ idx: 0, dwellMs: null }], [{ idx: 1, dwellMs: null }]];
   static BEAT_MAPS = { [Number.MAX_SAFE_INTEGER]: [[{ idx: SETUP, dwellMs: null }]] };
-  static ARIA_LABEL = 'A girl rides a bicycle along a long level road, pedalling at a steady speed. Then she stops pedalling: her feet rest still on the pedals. The bicycle slows down and stops, because friction keeps acting backward, against the motion. A ball pushed along a floor does the same: it rolls, slows down and stops. Then the road is imagined glassy, with no friction at all, and a large question mark asks how things would move then.';
+  static ARIA_LABEL = 'A girl rides a bicycle along a long level road, pedalling at a steady speed. Then she stops pedalling: her feet rest still on the pedals.';
 
   constructor(container, config) { super(container, config); this.cur = 0; }
   enter(stage) { this.cur = stage; }

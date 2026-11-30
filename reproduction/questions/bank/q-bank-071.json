@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-071",
+  "type": "statement-judgment@1",
+  "difficulty": "olympiad",
+  "topicId": "asexual-spores-budding-mitosis",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "Kiran wants to find out where bread mould comes from. She sets up four boxes. Each box has one slice of bread on cotton.\n\n- **Box P**: the bread and cotton are wet. The box stays open to the kitchen air for an hour, then she closes it. It is kept warm.\n- **Box Q**: the bread is heated strongly, and the cotton is wet with pre-boiled water. She closes the box at once and never opens it. It is kept warm.\n- **Box R**: set up like Box P, but kept in a refrigerator.\n- **Box S**: set up like Box P, but the bread and cotton are dry.\n\nAfter three days: Box P has a lot of mould. Box Q has none. Box R has very little. Box S has none.\n\nMark a statement True only if her results support it."
+  },
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "From Box P and Box Q alone, Kiran can be sure the spores came from the air and not from the bread."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "Box P and Box S show that mould needs moisture to grow."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "Box R shows that cold slows the growth of mould but does not stop it fully."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "Box Q shows that mould can arise from bread alone when it is warm and moist."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "Box P and Box Q differ in two ways: the bread in Q was heated, and Q was never open to the air. Heat could have killed spores already on the bread, so these two boxes alone cannot show where the spores came from. Box P and Box S differ only in water, and only the wet one grew mould, so mould needs moisture. Box R grew a little mould, so cold slowed it but did not stop it fully. Box Q was warm and moist but grew no mould, so mould did not arise from the bread alone. New life comes only from life that is already there."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-071.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "For each pair of boxes, list every way the two set-ups differ."
+    },
+    {
+      "en": "A fair comparison changes only one thing. How many things differ between Box P and Box Q?"
+    }
+  ],
+  "tags": [
+    "fair-test",
+    "spores",
+    "bread-mould"
+  ],
+  "estimatedTimeSec": 150,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 olympiad tier 2026-11-19: new item, fair-test reasoning on the moist chamber (two changed factors in P vs Q)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

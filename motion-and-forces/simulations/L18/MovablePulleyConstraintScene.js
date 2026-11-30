@@ -59,9 +59,8 @@ export class MovablePulleyConstraintScene extends CanvasSimulation {
   static WIDTH = W;
   static HEIGHT = H;
   static ARIA_LABEL =
-    'The same movable-pulley rig, now measuring distance. Two string segments support the box, so lifting it by ' +
-    'one metre shortens each segment by one metre — two metres pulled in at the hand in total. A freeplay slider ' +
-    'on the final beat sets how much string is pulled in, and the box rises live at exactly half that distance.';
+    'The same movable-pulley rig, now measuring distance: how far the box rises and how much string is pulled ' +
+    'in at the hand. A freeplay slider on the final beat sets how much string is pulled in.';
 
   static CONTROLS = [
     { type: 'slider', id: 'pull', label: 'String pulled in (m):', min: 0, max: MAX_PULL_M, step: 0.1, value: 2, suffix: 'm' },

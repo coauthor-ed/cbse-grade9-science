@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-041",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "suspensions",
+  "bloomLevel": "apply",
+  "stem": { "en": "Pick the best method for each job." },
+  "categories": [
+    { "id": "spin", "label": { "en": "Spin it" } },
+    { "id": "clump", "label": { "en": "Clump it with alum" } },
+    { "id": "filter", "label": { "en": "Filter it" } }
+  ],
+  "chips": [
+    { "id": "chip-plasma", "text": { "en": "Plasma from a small tube of blood" }, "correctCategoryId": "spin" },
+    { "id": "chip-clinic", "text": { "en": "Red cells packed in a clinic with no electricity" }, "correctCategoryId": "spin" },
+    { "id": "chip-tank", "text": { "en": "Fine mud from a big tank of pond water" }, "correctCategoryId": "clump" },
+    { "id": "chip-well", "text": { "en": "Cloudy well water that passes through paper" }, "correctCategoryId": "clump" },
+    { "id": "chip-sand", "text": { "en": "Sand from a jar of water" }, "correctCategoryId": "filter" },
+    { "id": "chip-tea", "text": { "en": "Tea leaves from a cup of tea" }, "correctCategoryId": "filter" }
+  ],
+  "explanation": { "en": "A spin suits a small sample whose parts differ in density, and a paperfuge needs no electricity. A big tank will not fit in a centrifuge, and its finest grains pass through paper, so alum clumps them. Sand and tea leaves are large enough to stay on a filter." },
+  "hints": [
+    { "en": "Will the sample fit in a tube? Are the grains big enough to stay on paper?" }
+  ],
+  "tags": ["centrifugation", "coagulation", "filtration"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged id; 'muddy water by filtration' contradicted L07, now 6 chips in 3 bins"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

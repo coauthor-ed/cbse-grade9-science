@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-082",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "covalent-bonds",
+  "bloomLevel": "understand",
+  "stem": { "en": "Sugar dissolves in water, but the bulb stays dark. Is each statement about this true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "Sugar molecules cannot move through the water." }, "isTrue": false, "modelCorrection": { "en": "Sugar molecules move freely through the water. Being free to move is not what is missing." } },
+    { "id": "2", "text": { "en": "A sugar molecule carries no overall charge." }, "isTrue": true, "modelCorrection": null },
+    { "id": "3", "text": { "en": "Water breaks each sugar molecule open into ions." }, "isTrue": false, "modelCorrection": { "en": "Water separates the sugar molecules from one another, but it does not break them open. No ions form." } },
+    { "id": "4", "text": { "en": "Adding much more sugar still leaves the bulb dark." }, "isTrue": true, "modelCorrection": null }
+  ],
+  "explanation": { "en": "Sugar is made of neutral molecules, whose atoms share electrons. Water separates the molecules but does not break them open. The molecules move freely, but they carry no charge. So no charge travels between the electrodes, however much sugar you add." },
+  "hints": [
+    { "en": "A current needs charges that can move. Which part is missing in sugar water: the moving, or the charge?" }
+  ],
+  "tags": ["covalent-compounds", "conductivity", "sugar"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "q-l06-s07",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Sort each description into the wind belt it belongs to."
+  },
+  "categories": [
+    {
+      "id": "trades",
+      "label": {
+        "en": "Trade winds"
+      }
+    },
+    {
+      "id": "westerlies",
+      "label": {
+        "en": "Westerlies"
+      }
+    },
+    {
+      "id": "polar-easterlies",
+      "label": {
+        "en": "Polar easterlies"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-range-trades",
+      "text": {
+        "en": "Between the equator and 30 degrees, in both hemispheres"
+      },
+      "correctCategoryId": "trades"
+    },
+    {
+      "id": "chip-dir-trades",
+      "text": {
+        "en": "Blows towards the equator and is turned westwards"
+      },
+      "correctCategoryId": "trades"
+    },
+    {
+      "id": "chip-range-westerlies",
+      "text": {
+        "en": "Between 30 and 60 degrees, in both hemispheres"
+      },
+      "correctCategoryId": "westerlies"
+    },
+    {
+      "id": "chip-dir-westerlies",
+      "text": {
+        "en": "Blows towards the poles and comes out of the west"
+      },
+      "correctCategoryId": "westerlies"
+    },
+    {
+      "id": "chip-range-polar",
+      "text": {
+        "en": "From 60 degrees out to the pole"
+      },
+      "correctCategoryId": "polar-easterlies"
+    },
+    {
+      "id": "chip-dir-polar",
+      "text": {
+        "en": "Blows from the poles and comes out of the east"
+      },
+      "correctCategoryId": "polar-easterlies"
+    }
+  ],
+  "explanation": {
+    "en": "Trade winds blow between the equator and 30 degrees, towards the equator, and are turned west. Westerlies blow between 30 and 60 degrees, towards the poles, and come out of the west. Polar easterlies blow from the poles towards 60 degrees and come out of the east."
+  },
+  "hints": [
+    {
+      "en": "A wind is named for where it comes from. Work out which way the air moves near the ground in each band."
+    }
+  ],
+  "tags": [
+    "wind-belts",
+    "planetary-winds",
+    "latitude"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:55.057Z",
+    "reviewedBy": "review-bar"
+  }
+}

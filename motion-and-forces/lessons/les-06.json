@@ -31,7 +31,16 @@
       "blockRef": "questions/L06/q-l06-s5.json"
     },
     {
-      "blockRef": "questions/L06/q-l06-s6.json"
+      "blockRef": "questions/L06/q-l06-s6.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "vt-slope-is-displacement": "detours/L06-d-slope-or-area.json",
+          "default": null
+        },
+        "rejoin": "retry",
+        "unless": "retired"
+      }
     },
     {
       "blockRef": "questions/L06/q-l06-s7.json"
@@ -41,6 +50,9 @@
     },
     {
       "blockRef": "questions/L06/q-l06-n01.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-w01.json"
     },
     {
       "blockRef": "questions/L06/q-l06-n02.json"

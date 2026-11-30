@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-019",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "monera-protista-fungi",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A mould grows on a decaying fruit. Fine threads spread all through the fruit. What do these threads do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They make food using sunlight" },
+      "isCorrect": false,
+      "feedback": { "en": "Fungi do not make their own food. The threads are inside the dark fruit, away from light." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "They are roots, like a plant's" },
+      "isCorrect": false,
+      "feedback": { "en": "A mould is not a plant. Its threads are part of the fungus body, not roots." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "They let the mould move about" },
+      "isCorrect": false,
+      "feedback": { "en": "The threads spread as the mould grows. They are for feeding, not for moving about." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They absorb nutrients from it" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. The threads form a network called mycelium, and nutrients are absorbed through them." }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A mould is a fungus. Its fine threads spread through dead and decaying matter and together form a network called mycelium. The fungus absorbs nutrients through these threads, because it does not make its own food."
+  },
+  "hints": [
+    { "en": "How does a fungus get its food?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["fungi", "mycelium"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

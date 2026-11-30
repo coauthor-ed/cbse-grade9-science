@@ -1,0 +1,99 @@
+{
+  "id": "q-bank-008",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "solar-insolation",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Which three regions of the spectrum hold about 99 per cent of the Sun's energy?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "UV, visible and infrared"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. These three regions shape the Earth's climate and support life."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Gamma rays, X-rays and UV"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Gamma rays and X-rays have very high energy, but the upper air filters most of them out. The 99 per cent lies in ultraviolet, visible and infrared."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Visible, infrared, microwaves"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Microwaves carry very little energy. Ultraviolet takes their place among the three."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Infrared, microwaves, radio"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Microwaves and radio waves carry very little energy to warm the Earth."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "About 99 per cent of the Sun's energy lies in ultraviolet, visible and infrared. Gamma rays and X-rays are mostly filtered high up, and microwaves and radio waves carry very little energy."
+  },
+  "hints": [
+    {
+      "en": "Think of the three regions that either warm the Earth, light it, or are stopped by the ozone layer."
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Gamma rays and X-rays are mostly filtered out high up, and microwaves and radio waves carry very little energy, so the other three carry nearly all of it."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The waves with the highest energy carry most of the Sun's energy, so gamma rays and X-rays must be among the three."
+      },
+      "feedback": {
+        "en": "Gamma rays and X-rays are mostly filtered by the upper air. The 99 per cent lies in ultraviolet, visible and infrared."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Radio waves are the longest waves, so they must carry the most energy."
+      },
+      "feedback": {
+        "en": "Radio waves carry very little energy to warm the Earth. The 99 per cent lies in ultraviolet, visible and infrared."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "estimatedTimeSec": 60,
+  "tags": [
+    "spectrum",
+    "solar-radiation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

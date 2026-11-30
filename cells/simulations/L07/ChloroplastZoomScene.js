@@ -65,7 +65,9 @@ export class ChloroplastZoomScene extends SvgScene {
     }
     if (step === 3 && !this.tl.any()) {
       const hex = (x, y) => `<path d="M${n1(x + 8)} ${n1(y)}l-4 7h-8l-4 -7l4 -7h8Z" style="fill:${T('series-2')};stroke:${mx('series-2', 'strata-6', 60)};stroke-width:1.6"/>`;
-      for (const [a, b] of [[-0.46, -0.14], [-0.12, 0.2], [0.2, -0.22], [0.44, 0.2], [-0.04, -0.3], [0.5, -0.32]]) s += hex(cx + a * rx, cy + b * ry);
+      let starch = '';
+      for (const [a, b] of [[-0.46, -0.14], [-0.12, 0.2], [0.2, -0.22], [0.44, 0.2], [-0.04, -0.3], [0.5, -0.32]]) starch += hex(cx + a * rx, cy + b * ry);
+      s += `<g data-narr="starch">${starch}</g>`;
     }
     const name = (this.tl.any() ? (() => { const c = CHIPS.find((q) => q.targets[0] === on[0]); return c?.name ?? c?.label; })() : ['', 'Two membranes', 'Discs catch the light', 'Sugars and starch stored'][step]) ?? '';
     s += label(W / 2, H - (P ? 12 : 16), name, { size: P ? 17 : 21, display: true });

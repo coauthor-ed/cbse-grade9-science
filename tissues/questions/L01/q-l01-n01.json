@@ -30,7 +30,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "These cells are not similar in structure and do not share one job, so together they are not one tissue."
-      }
+      },
+      "misconception": "tis-tissue-any-cell-mix"
     },
     {
       "id": "c",
@@ -40,6 +41,10 @@
       "isCorrect": false,
       "feedback": {
         "en": "Each of these cells does every job, so there is no division of labour. The cells of a tissue share one specific job."
+      },
+      "misconception": "tis-every-cell-every-job",
+      "probe": {
+        "en": "Muscle tissue moves your arm. Do its cells also digest food and carry messages?"
       }
     },
     {
@@ -69,5 +74,32 @@
     "reviewedAt": "2026-11-02T14:28:04.000Z",
     "importBatchId": "scene-polish-tissues-text-A",
     "flags": []
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A tissue is a group of similar cells that share one job."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "All the cells in the arm belong to its muscle."
+      },
+      "feedback": {
+        "en": "The arm also has skin, bone and nerve cells. They are not muscle cells, and they do other jobs."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Muscle is one long cell that runs the whole length of the arm."
+      },
+      "feedback": {
+        "en": "A tissue is a group of many cells. One cell doing every job is how an amoeba lives."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

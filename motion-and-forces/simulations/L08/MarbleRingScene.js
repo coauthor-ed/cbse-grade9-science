@@ -39,14 +39,30 @@ export class MarbleRingScene extends SimScene {
   static BEAT_STEP_MAP = [[{ idx: 0, dwellMs: null }]];
   // The predict setup mount sends beat and count Number.MAX_SAFE_INTEGER: map it to stage 1 (setup).
   static BEAT_MAPS = { [Number.MAX_SAFE_INTEGER]: [[{ idx: 1, dwellMs: null }]] };
-  static ARIA_LABEL = 'Top view of a smooth table with an adhesive tape ring lying on it. A glass marble runs round and round inside the ring, along its inner wall, at a steady speed. A hand rests two fingers on the ring, ready to lift it. When the ring is lifted away, the marble does not keep going round: it moves off in a straight line at the same speed, along the tangent to the circle at the point where it was released. Equal-time dots behind it stay equally spaced. The old circle is left as a faint dashed line.';
+  /** P-144 P1: the setup aria shows the marble going round only, never where it goes after release (asked on the predict). */
+  static ariaFor(setup = false) {
+    return setup ? 'Top view of a smooth table with an adhesive tape ring lying on it. A glass marble runs round and round inside the ring, along its inner wall, at a steady speed. A hand rests two fingers on the ring, ready to lift it. The picture stops with the marble still going round, before the ring is lifted.'
+      : 'Top view of a smooth table with an adhesive tape ring lying on it. A glass marble runs round and round inside the ring, along its inner wall, at a steady speed. A hand rests two fingers on the ring, ready to lift it. When the ring is lifted away, the marble does not keep going round: it moves off in a straight line at the same speed, along the tangent to the circle at the point where it was released. Equal-time dots behind it stay equally spaced. The old circle is left as a faint dashed line.';
+  }
+  static ARIA_LABEL = MarbleRingScene.ariaFor(true);
 
   constructor(container, config) { super(container, config); this.cur = 0; }
   enter(stage) { this.cur = stage; }
   isSetup() { return this.hostRole === 'setup' || this.cur === 1 || this.cur === Number.MAX_SAFE_INTEGER; }
   busy() { return this.isSetup() ? this.age < LEAD + S_ROUNDS * S_PERIOD + S_EXTRA + 0.3 : this.age < T_REL + T_LINE + 1.4; }
 
+  /** The canvas names what this stage shows (no pixels change). */
+  syncAria() {
+    const cv = this._canvas;
+    if (!cv) return;
+    const txt = this.constructor.ariaFor(this.isSetup());
+    if (cv.getAttribute('aria-label') === txt) return;
+    cv.setAttribute('role', 'img');
+    cv.setAttribute('aria-label', txt);
+  }
+
   draw(ctx, c) {
+    this.syncAria();
     drawBackdrop(ctx, c, 'dots');
     this.table(ctx, c);
     if (this.isSetup()) this.setupFrame(ctx, c); else this.releaseFrame(ctx, c);

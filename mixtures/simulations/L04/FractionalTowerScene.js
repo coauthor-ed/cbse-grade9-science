@@ -110,6 +110,26 @@ export class FractionalTowerScene extends SimScene {
     else this._pen(ctx, c);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. S_HEAT: the furnace
+  // (46,348,138,96 with its "Crude oil" pill at y 326) and the tower shell (228,34,168,410).
+  // S_SUM: the three method cards (28, 88/226/364, 624, 122). S_INK: the flask (72,124,184,260)
+  // with its "black ink" pill at y 60. +12 -> below.
+  narrParts() {
+    const s = this.stage;
+    if (s === S_HEAT) {
+      return { 'furnace': [34, 303, 162, 153], 'tower': [216, 22, 192, 434] };
+    }
+    if (s === S_SUM) {
+      return {
+        'crystallization': [16, 76, 648, 138],
+        'distillation': [16, 214, 648, 138],
+        'fractional': [16, 352, 648, 146],
+      };
+    }
+    if (s === S_INK) return { 'ink': [60, 32, 208, 364] };
+    return {};
+  }
+
   /** How far a fraction has got: 0 on the way, 1 when it has reached its level. */
   _arrived(i) {
     if (this.stage !== S_HEAT) return this.stage === S_COLD ? 0 : 1;

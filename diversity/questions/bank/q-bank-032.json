@@ -1,0 +1,27 @@
+{
+  "id": "q-bank-032",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "seed-plants-and-flowers",
+  "bloomLevel": "understand",
+  "stem": { "en": "Sort each seed plant into gymnosperm or angiosperm." },
+  "categories": [
+    { "id": "gymnosperm", "label": { "en": "Gymnosperm" } },
+    { "id": "angiosperm", "label": { "en": "Angiosperm" } }
+  ],
+  "chips": [
+    { "id": "chip-pine", "text": { "en": "Pine, seeds on cone scales" }, "correctCategoryId": "gymnosperm" },
+    { "id": "chip-cycad", "text": { "en": "Cycad, seeds with no fruit" }, "correctCategoryId": "gymnosperm" },
+    { "id": "chip-gulmohar", "text": { "en": "Gulmohar tree" }, "correctCategoryId": "angiosperm" },
+    { "id": "chip-mango", "text": { "en": "Mango, seed inside the fruit" }, "correctCategoryId": "angiosperm" },
+    { "id": "chip-grass", "text": { "en": "Grass, with no bright petals" }, "correctCategoryId": "angiosperm" },
+    { "id": "chip-bean", "text": { "en": "Bean plant" }, "correctCategoryId": "angiosperm" }
+  ],
+  "explanation": { "en": "Gymnosperms, such as pines and cycads, have seeds that are not enclosed in a fruit. Angiosperms make flowers and enclose their seeds in fruits. Gulmohar, mango, grass and bean are all angiosperms. A grass flower is small and plain, but it is still a flower." },
+  "hints": [
+    { "en": "Ask one question: is the seed enclosed in a fruit?" }
+  ],
+  "tags": ["gymnosperm", "angiosperm", "sorting"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

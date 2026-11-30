@@ -1,0 +1,87 @@
+{
+  "id": "q-bank-067",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "totipotency",
+  "difficulty": "hard",
+  "bloomLevel": "evaluate",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Deepa says: \"Steward grew a whole carrot plant from one cell. So one animal cell in a nutrient medium will also grow into a whole animal.\" Which reply is best?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "She is right, because every living cell is totipotent when it gets sugars and hormones."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. Steward showed this for carrot phloem cells. It does not show that every kind of cell can do it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "She is wrong, because animal cells cannot divide in a nutrient medium at all."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. Many kinds of animal cells can be grown in a nutrient medium in a lab. As far as we know, they do not grow into a whole animal."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The carrot result is for plant cells, so animal cells need a separate test of their own."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The result tells us about a plant cell. It does not tell us what a body cell of an animal can do."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "She is right, because a zygote is one cell and it grows into a whole animal."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. A zygote is the cell a life begins from. A body cell that has taken up a job is not the same as a zygote."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Steward's result is about the phloem cells of a carrot. It shows that some mature plant cells are totipotent. It does not tell us what animal cells can do. Many kinds of animal cells grow in a nutrient medium in a lab, but as far as we know they do not grow into a whole animal. So the claim needs its own test, and a zygote is a different kind of cell."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-067.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "What kind of cells did Steward use?"
+    },
+    {
+      "en": "A zygote is the first cell of a life. Is a cell with a job the same?"
+    }
+  ],
+  "tags": [
+    "totipotency"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer E 2026-11-19: key c; source chapter lines 738-760 (totipotent plant cells, zygote comparison) and line 784 (animal-cell question left open); animal cells grow in a lab but not into a whole animal as far as we know is from lesson block blk-l10-n02"
+    ],
+    "reviewedAt": "2026-11-19T13:44:26.050Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

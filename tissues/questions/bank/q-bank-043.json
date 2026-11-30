@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-043",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "plant-permanent-tissues",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A sieve tube cell in phloem has a companion cell beside it. What does the companion cell do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Carries water up the stem"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Water is carried up by xylem. Phloem, with its sieve tubes, carries food."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Stores resin and latex"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Phloem parenchyma stores food, resin, tannins and latex. A companion cell has another job."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Controls the sieve tube's work"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The companion cell controls the sieve tube's work and looks after loading and unloading of sugars."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Makes the tube wall hard"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Hard walls come from lignin, mainly in fibres. A companion cell does not do this."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Sieve tubes carry food from the leaves to other parts of the plant. The work of the sieve tube cells is controlled by companion cells. A companion cell looks after the loading of sugars into the sieve tube, and their unloading where food is needed."
+  },
+  "estimatedTimeSec": 60,
+  "hints": [
+    {
+      "en": "Think of the sieve tube as a worker. Who looks after it?"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer C 2026-11-19: key c; source chapter lines 321-333"
+    ],
+    "reviewedAt": "2026-11-19T13:44:23.134Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

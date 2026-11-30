@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-025",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "chromatography",
+  "bloomLevel": "understand",
+  "stem": { "en": "Paper chromatography separates the dyes in an ink. Which difference between the dyes does it use?" },
+  "options": [
+    { "id": "a", "text": { "en": "Their boiling points" }, "feedback": { "en": "Nothing boils on the strip. Dyes do not boil apart; strong heat only burns them." } },
+    { "id": "b", "text": { "en": "How fast each moves up the paper" } },
+    { "id": "c", "text": { "en": "The size of their grains" }, "feedback": { "en": "The paper is not a filter here. Every dye is dissolved and every dye moves." } },
+    { "id": "d", "text": { "en": "Their densities" }, "feedback": { "en": "The strip does not sort by density. The same water carries every dye." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "The moving solvent dissolves each dye and carries it up, while the paper holds on to it. Each dye is carried and held by a different amount, so each moves at its own speed and stops at its own height." },
+  "hints": [
+    { "en": "All the dyes start from the same line. Why do they end at different heights?" }
+  ],
+  "tags": ["chromatography", "difference-used"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged id; key re-anchored from 'different solubilities' to the source's 'how fast they move' (source:859-861) and the lesson's wording"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

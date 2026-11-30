@@ -107,8 +107,19 @@ export class AmplitudeScene extends SimScene {
       if (tr) this.ampArrow(ctx, c, tr.x, g.avgY, tr.y, ramp(a, 0.8, 0.7));
       if (r.tag && k && tr && u >= 1) pill(ctx, c, 'amplitude', tr.x, k.y + 8, { bg: c.raised, size: 26, display: true });
       out[r.name] = k ? Math.round(g.avgY - k.y) : null;
+      if (r.tag && k && tr) this.nfAmp = [k.x - 22, k.y - 14, tr.x - k.x + 44 + 60, tr.y - k.y + 28];
     }
     this.probeOut = out;
+  }
+
+  /** Focus parts (canvasFocus.js), design px. b0 only: the two stacked waves and the large wave's amplitude arrows. */
+  narrParts() {
+    if (this.cur >= 1) return {};
+    return {
+      'small-wave': [X0 - 16, 4, WIDTH + 32, 270],
+      'large-wave': [X0 - 16, 284, WIDTH + 32, 270],
+      'amplitude': this.nfAmp || null,
+    };
   }
 
   /** A label-ink arrow from the average line (y0) to a crest or trough (y1), grown with u. */

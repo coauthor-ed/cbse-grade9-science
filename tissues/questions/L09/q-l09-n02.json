@@ -25,11 +25,15 @@
     {
       "id": "b",
       "text": {
-        "en": "They are meristem cells, which go on dividing all the time while they are in the root."
+        "en": "They must be meristem cells, because a cell of a permanent tissue can never divide again."
       },
       "isCorrect": false,
       "feedback": {
-        "en": "No. Phloem is a permanent tissue. Its cells do not divide in the carrot; they divided again only in the nutrient medium."
+        "en": "No. Think about where these cells came from. Inside the carrot root they were not dividing. Look at what changed for them in the flask."
+      },
+      "misconception": "tis-permanent-never-divides-again",
+      "probe": {
+        "en": "Were these phloem cells dividing while they were inside the carrot?"
       }
     },
     {
@@ -39,8 +43,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "No. The mass formed roots, a shoot and finally a whole plant, so it made many kinds of cell."
-      }
+        "en": "No. Think back to the flask and the tube. What grew out of the mass of cells: only more phloem, or something else?"
+      },
+      "misconception": "tis-mass-makes-only-own-kind"
     },
     {
       "id": "d",
@@ -68,5 +73,33 @@
     "flags": [],
     "reviewedBy": null,
     "reviewedAt": "2026-11-02T14:28:04.000Z"
-  }
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The cells divided, and only meristem cells can divide, so these must be meristem cells."
+      },
+      "feedback": {
+        "en": "Think back to the carrot root. What were these phloem cells doing there, before Steward took them out?"
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A mass made from phloem cells can only ever form more phloem cells."
+      },
+      "feedback": {
+        "en": "Look again at what grew out of the mass on the agar."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "One phloem cell gave rise to roots, a shoot and a whole plant, which is what a totipotent cell can do."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

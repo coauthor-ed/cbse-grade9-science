@@ -1,0 +1,56 @@
+{
+  "id": "q-bank-053",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "simple-machines-pulleys-inclines",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A mechanic uses a pulley system to raise an engine. He pulls $8\\ \\mathrm{m}$ of rope with a steady force of $300\\ \\mathrm{N}$. The engine rises $2\\ \\mathrm{m}$. Ignore friction. What is the weight of the engine, in newtons?"
+  },
+  "expectedValue": 1200,
+  "tolerance": 1,
+  "unit": "N",
+  "explanation": {
+    "en": "With no friction, the work put in equals the work done on the load. Work in $= 300 \\times 8 = 2400\\ \\mathrm{J}$. So weight $\\times 2 = 2400$, and the weight is $1200\\ \\mathrm{N}$. The mechanical advantage is $1200/300 = 4$."
+  },
+  "hints": [
+    {
+      "en": "A machine does not change the work. Find the work done by the mechanic."
+    },
+    {
+      "en": "That work raises the engine by $2\\ \\mathrm{m}$. Divide to find its weight."
+    }
+  ],
+  "tags": [
+    "pulley",
+    "work-unchanged",
+    "mechanical-advantage"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 2400,
+      "feedback": {
+        "en": "This is the work done. The weight is this work divided by the lift of $2\\ \\mathrm{m}$."
+      }
+    },
+    {
+      "value": 600,
+      "feedback": {
+        "en": "This multiplies the effort by the lift. Equate the work: effort times rope pulled equals weight times lift."
+      }
+    },
+    {
+      "value": 300,
+      "feedback": {
+        "en": "This is the effort. The engine weighs more because the pulley has a mechanical advantage."
+      }
+    }
+  ]
+}

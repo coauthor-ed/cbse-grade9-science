@@ -17,6 +17,6 @@ Lifting it by 1 m: $W$ = 50 N $\times$ 1 m = 50 J.
 <!-- STEP -->
 ## Which force, on what
 
-Always say which force does the work, and on which object. Here the force of your hands does work on the bag.
+Always say which force does the work, and on which object. Here the <!-- CUE:focus.hands -->force of your hands does work on the <!-- CUE:focus.bag -->bag.
 
 Your textbook calls the source of the force the agency.

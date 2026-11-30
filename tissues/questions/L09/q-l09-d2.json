@@ -1,0 +1,101 @@
+{
+  "id": "q-l09-d2",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "meristematic-tissue",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "In a lab, a mass of cells is grown from the living cells of one tobacco leaf, in a nutrient medium with sugars and hormones. The mass is then given the right hormones and kept in suitable conditions. What can it most likely form?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Only more leaf cells, because the whole mass came from the cells of a leaf."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Steward's mass came from phloem cells, and it did not make only phloem."
+      },
+      "misconception": "tis-mass-makes-only-own-kind"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Roots and a shoot, and in time a whole tobacco plant."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Like the carrot mass, this mass of unspecialised cells can form roots, a shoot and a whole plant."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only a bigger lump of cells, because a mass of cells can never turn into a plant."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The carrot mass took the shape of a tiny embryo and grew into a plant."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A whole plant, but only if a seed is first added to the medium to start it."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No seed was added to Steward's flask. The plant grew from the cells alone."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A mass grown from one kind of living plant cell is made of unspecialised cells. Under the right conditions these cells can take up new jobs and form roots, a shoot and finally a whole plant, as the carrot mass did."
+  },
+  "hints": [
+    {
+      "en": "What did the carrot mass grow into on the agar and in the soil?"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A mass always keeps the job of the cells it came from."
+      },
+      "feedback": {
+        "en": "The carrot mass came from phloem cells, but it formed roots and a shoot."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The cells of the mass have no special job yet, so they can still take up many different jobs."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A plant can only start from a seed, so a mass of cells alone cannot make one."
+      },
+      "feedback": {
+        "en": "No seed was used in Steward's experiment."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "authoring": {
+    "status": "human-approved",
+    "importBatchId": "P-144-28-build-09",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5"
+  }
+}

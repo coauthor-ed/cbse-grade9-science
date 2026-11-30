@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-067",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "friction",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "A sack of wheat slides towards the north across a godown floor. In which direction does the friction from the floor act on the sack?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Towards the north, with the motion"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Friction does not help the sliding. It acts against the motion."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Towards the south, against the motion"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Friction acts opposite to the motion, so it slows the sack down."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Straight up, away from the floor"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The upward push of the floor is the normal force. Friction acts along the floor."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Straight down, into the floor"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Straight down is the direction of the weight. Friction acts along the floor."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Friction acts between the two surfaces and opposes the motion. The sack moves north, so the friction on it acts towards the south."
+  },
+  "hints": [
+    {
+      "en": "Does friction help the motion or work against it?"
+    }
+  ],
+  "tags": [
+    "friction",
+    "direction"
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:13.892Z"
+  }
+}

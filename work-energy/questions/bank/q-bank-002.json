@@ -1,0 +1,53 @@
+{
+  "id": "q-bank-002",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "work-constant-force",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A pair of bullocks exerts a steady forward force of $140\\ \\mathrm{N}$ on a plough. If the field ploughed is $15\\ \\mathrm{m}$ long, calculate the work done by the bullocks on the plough, in joules."
+  },
+  "expectedValue": 2100,
+  "tolerance": 5,
+  "unit": "J",
+  "explanation": {
+    "en": "The forward force is $F = 140\\ \\mathrm{N}$ and the displacement is $s = 15\\ \\mathrm{m}$ in the direction of the force. Using $W = F \\times s$, the work done is $140\\ \\mathrm{N} \\times 15\\ \\mathrm{m} = 2100\\ \\mathrm{J}$."
+  },
+  "hints": [
+    {
+      "en": "Multiply the constant force in newtons by the displacement in metres: $W = Fs$."
+    }
+  ],
+  "tags": [
+    "work-calculation",
+    "constant-force",
+    "joules"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 155,
+      "feedback": {
+        "en": "This adds force and distance. Work is force multiplied by distance."
+      }
+    },
+    {
+      "value": 1050,
+      "feedback": {
+        "en": "This includes an extra half. For a constant force, $W = Fs$ with no $\\frac{1}{2}$."
+      }
+    },
+    {
+      "value": 9.33,
+      "feedback": {
+        "en": "This divides force by distance. Work is force multiplied by distance."
+      }
+    }
+  ]
+}

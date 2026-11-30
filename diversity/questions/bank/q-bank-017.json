@@ -1,0 +1,32 @@
+{
+  "id": "q-bank-017",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "monera-protista-fungi",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Sort each organism into its kingdom."
+  },
+  "categories": [
+    { "id": "monera", "label": { "en": "Monera" } },
+    { "id": "protista", "label": { "en": "Protista" } },
+    { "id": "fungi", "label": { "en": "Fungi" } }
+  ],
+  "chips": [
+    { "id": "chip-lactobacillus", "text": { "en": "Lactobacillus, the bacterium that turns milk into curd" }, "correctCategoryId": "monera" },
+    { "id": "chip-cyanobacterium", "text": { "en": "A cyanobacterium" }, "correctCategoryId": "monera" },
+    { "id": "chip-amoeba", "text": { "en": "Amoeba" }, "correctCategoryId": "protista" },
+    { "id": "chip-paramecium", "text": { "en": "Paramecium" }, "correctCategoryId": "protista" },
+    { "id": "chip-aspergillus", "text": { "en": "Aspergillus mould" }, "correctCategoryId": "fungi" },
+    { "id": "chip-yeast", "text": { "en": "Yeast" }, "correctCategoryId": "fungi" }
+  ],
+  "explanation": {
+    "en": "Bacteria and cyanobacteria are single-celled prokaryotes, so they are Monera, even though cyanobacteria make food. Amoeba and Paramecium are single-celled eukaryotes with no cell wall, so they are Protista. Aspergillus mould and yeast have chitin walls and absorb their food, so both are Fungi, although yeast is one cell."
+  },
+  "hints": [
+    { "en": "Check the nucleus first, then the cell wall." }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["monera", "protista", "fungi"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

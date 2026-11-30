@@ -1,0 +1,445 @@
+{
+  "id": "q-l05-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "position-time-graph",
+  "board": "CBSE",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "When does B catch A?"
+  },
+  "stem": {
+    "en": "Two cyclists, A and B, ride the same way along one straight road, each at a steady speed. On one position-time graph, each cyclist's motion is a straight line, and two points are read off each line.\n\n- First time read from the graph: {{p.t1}} s\n- Second time read from the graph: {{p.t2}} s\n- A's position at the first time: {{p.a1}} m\n- A's position at the second time: {{p.a2}} m\n- B's position at the first time: {{p.b1}} m\n- B's position at the second time: {{p.b2}} m\n\nBoth lines start at $t = {{p.zero}}\\,\\text{s}$."
+  },
+  "params": {
+    "t1": 2,
+    "t2": 5,
+    "a1": 40,
+    "a2": 70,
+    "b1": 30,
+    "b2": 75,
+    "zero": 0,
+    "vB": 15,
+    "x0": 20
+  },
+  "simulation": {
+    "src": "simulations/L05/CatchUpProblemScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "A's line passes through $({{p.t1}}\\,\\text{s},\\ {{p.a1}}\\,\\text{m})$ and $({{p.t2}}\\,\\text{s},\\ {{p.a2}}\\,\\text{m})$."
+      },
+      "ask": {
+        "en": "How do you find A's velocity, in m/s?"
+      },
+      "options": [
+        {
+          "id": "onepoint",
+          "method": "onepoint",
+          "kind": "trap",
+          "misconception": "velocity-is-position-over-time",
+          "label": {
+            "en": "Divide one position by its time"
+          },
+          "work": [
+            {
+              "en": "Take the second point: A is at ${{truth.a2}}\\,\\text{m}$ at ${{p.t2}}\\,\\text{s}$"
+            },
+            {
+              "en": "Velocity = position $\\div$ time"
+            },
+            {
+              "en": "$v_A = \\dfrac{ {{truth.a2}} }{ {{p.t2}} } = {{claim.vA}}\\,\\text{m/s}$"
+            }
+          ],
+          "result": {
+            "en": "It says A's velocity is ${{claim.vA}}\\,\\text{m/s}$."
+          },
+          "contradiction": {
+            "en": "In the scene your line runs from O to the second point, so it misses the first point. At ${{p.t1}}\\,\\text{s}$ your line is at ${{claim.vA}} \\times {{p.t1}} = {{claim.atT1}}\\,\\text{m}$, but A is at ${{truth.a1}}\\,\\text{m}$. A position divided by its time gives the velocity only for a line that starts at O. Velocity is the slope: the change in position divided by the change in time."
+          }
+        },
+        {
+          "id": "slope",
+          "method": "slope",
+          "kind": "right",
+          "label": {
+            "en": "Slope between the two points"
+          },
+          "work": [
+            {
+              "en": "Two points on A's line: $({{p.t1}}\\,\\text{s},\\ {{truth.a1}}\\,\\text{m})$ and $({{p.t2}}\\,\\text{s},\\ {{truth.a2}}\\,\\text{m})$"
+            },
+            {
+              "en": "Change in position: ${{truth.a2}} - {{truth.a1}} = {{truth.riseA}}\\,\\text{m}$. Change in time: ${{p.t2}} - {{p.t1}} = {{truth.dt}}\\,\\text{s}$"
+            },
+            {
+              "en": "$v_A = \\dfrac{ {{truth.riseA}} }{ {{truth.dt}} } = {{truth.vA}}\\,\\text{m/s}$"
+            }
+          ],
+          "result": {
+            "en": "A's velocity is ${{truth.vA}}\\,\\text{m/s}$: its line rises ${{truth.vA}}\\,\\text{m}$ every second."
+          }
+        },
+        {
+          "id": "needstart",
+          "method": "needstart",
+          "kind": "dead",
+          "label": {
+            "en": "First find when A set off"
+          },
+          "work": [
+            {
+              "en": "This needs the time when A set off, and the problem does not give it"
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: the velocity does not need the time A set off. Two points on A's straight line are enough."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Part (a) gave A's velocity. The first point on A's line is at ${{p.t1}}\\,\\text{s}$, not at the start."
+      },
+      "ask": {
+        "en": "How do you find A's position at $t = {{p.zero}}\\,\\text{s}$, in m?"
+      },
+      "options": [
+        {
+          "id": "back",
+          "method": "back",
+          "kind": "right",
+          "label": {
+            "en": "Go back along A's line to the start"
+          },
+          "work": [
+            {
+              "en": "From the start to ${{p.t1}}\\,\\text{s}$, A rides ${{truth.vA}} \\times {{p.t1}} = {{truth.backA}}\\,\\text{m}$"
+            },
+            {
+              "en": "At ${{p.t1}}\\,\\text{s}$ A is at ${{truth.a1}}\\,\\text{m}$, so at the start it was ${{truth.backA}}\\,\\text{m}$ behind that: ${{truth.a1}} - {{truth.backA}} = {{truth.xA0}}\\,\\text{m}$"
+            },
+            {
+              "en": "Check with the second point: ${{truth.xA0}} + {{truth.vA}} \\times {{p.t2}} = {{truth.a2}}\\,\\text{m}$"
+            }
+          ],
+          "result": {
+            "en": "At the start A is at ${{truth.xA0}}\\,\\text{m}$, ahead of O."
+          }
+        },
+        {
+          "id": "fromO",
+          "method": "fromO",
+          "kind": "trap",
+          "misconception": "velocity-is-position-over-time",
+          "label": {
+            "en": "Use $x = vt$, so $x = {{p.zero}}$ at the start"
+          },
+          "work": [
+            {
+              "en": "Velocity from part (a): ${{truth.vA}}\\,\\text{m/s}$"
+            },
+            {
+              "en": "Position = velocity $\\times$ time, so at $t = {{p.zero}}\\,\\text{s}$: $x = {{truth.vA}} \\times {{p.zero}}$"
+            },
+            {
+              "en": "So A starts at ${{claim.xA0}}\\,\\text{m}$, at O"
+            }
+          ],
+          "result": {
+            "en": "It says A starts at ${{claim.xA0}}\\,\\text{m}$."
+          },
+          "contradiction": {
+            "en": "In the scene your line starts at O and rises ${{truth.vA}}\\,\\text{m}$ each second, so at ${{p.t1}}\\,\\text{s}$ it is at ${{truth.vA}} \\times {{p.t1}} = {{claim.atT1}}\\,\\text{m}$. But A is at ${{truth.a1}}\\,\\text{m}$ then, so your line runs below both of A's points. $x = vt$ holds only for a line that starts at O."
+          }
+        },
+        {
+          "id": "subtime",
+          "method": "subtime",
+          "kind": "dead",
+          "label": {
+            "en": "Take the time away from the position"
+          },
+          "work": [
+            {
+              "en": "This takes ${{p.t1}}\\,\\text{s}$ away from ${{truth.a1}}\\,\\text{m}$, but seconds cannot be taken away from metres"
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: a time cannot be taken away from a position. Think about how far A rides in those ${{p.t1}}\\,\\text{s}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "B's line passes through $({{p.t1}}\\,\\text{s},\\ {{p.b1}}\\,\\text{m})$ and $({{p.t2}}\\,\\text{s},\\ {{p.b2}}\\,\\text{m})$. B catches A when both are at the same place at the same time."
+      },
+      "ask": {
+        "en": "How do you find when B catches A, in s?"
+      },
+      "options": [
+        {
+          "id": "addspeeds",
+          "method": "addspeeds",
+          "kind": "trap",
+          "misconception": "catch-up-adds-speeds",
+          "label": {
+            "en": "Divide the gap by the two speeds added"
+          },
+          "work": [
+            {
+              "en": "B's velocity: $\\dfrac{ {{truth.b2}} - {{truth.b1}} }{ {{p.t2}} - {{p.t1}} } = {{truth.vB}}\\,\\text{m/s}$. At the start B is at ${{truth.b1}} - {{truth.vB}} \\times {{p.t1}} = {{truth.xB0}}\\,\\text{m}$"
+            },
+            {
+              "en": "Gap at the start: ${{truth.xA0}} - {{truth.xB0}} = {{truth.gap}}\\,\\text{m}$. Speeds added: ${{truth.vB}} + {{truth.vA}} = {{truth.sumV}}\\,\\text{m/s}$"
+            },
+            {
+              "en": "$t = \\dfrac{ {{truth.gap}} }{ {{truth.sumV}} } = {{claim.tc}}\\,\\text{s}$"
+            }
+          ],
+          "result": {
+            "en": "It says B catches A at ${{claim.tc}}\\,\\text{s}$."
+          },
+          "contradiction": {
+            "en": "In the scene, at ${{claim.tc}}\\,\\text{s}$ B is at ${{claim.xBc}}\\,\\text{m}$ and A is at ${{claim.xAc}}\\,\\text{m}$: B has not caught A. Speeds add when two riders come towards each other. Here both ride the same way, so each second B closes the gap by only ${{truth.vB}} - {{truth.vA}} = {{truth.close}}\\,\\text{m}$."
+          }
+        },
+        {
+          "id": "nomeet",
+          "method": "nomeet",
+          "kind": "dead",
+          "label": {
+            "en": "No given point is shared: no answer"
+          },
+          "work": [
+            {
+              "en": "A's two points and B's two points are all different, so this says the catch time cannot be found"
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: the riders need not meet at a given point. Each straight line goes on before, between and after its two points, so follow both lines to see whether, and where, they cross."
+          }
+        },
+        {
+          "id": "equate",
+          "method": "equate",
+          "kind": "right",
+          "label": {
+            "en": "Write each position and set them equal"
+          },
+          "work": [
+            {
+              "en": "B's velocity: $v_B = \\dfrac{ {{truth.b2}} - {{truth.b1}} }{ {{p.t2}} - {{p.t1}} } = {{truth.vB}}\\,\\text{m/s}$. At the start B is at ${{truth.b1}} - {{truth.vB}} \\times {{p.t1}} = {{truth.xB0}}\\,\\text{m}$, at O"
+            },
+            {
+              "en": "At time $t$: A is at ${{truth.xA0}} + {{truth.vA}}\\,t$ and B is at ${{truth.vB}}\\,t$"
+            },
+            {
+              "when": "!same",
+              "en": "They meet when ${{truth.xA0}} + {{truth.vA}}\\,t = {{truth.vB}}\\,t$, so ${{truth.close}}\\,t = {{truth.gap}}$ and $t = \\dfrac{ {{truth.gap}} }{ {{truth.close}} } = {{truth.tc}}\\,\\text{s}$"
+            },
+            {
+              "when": "!same",
+              "en": "Check: A is at ${{truth.xA0}} + {{truth.vA}} \\times {{truth.tc}} = {{truth.xc}}\\,\\text{m}$ and B is at ${{truth.vB}} \\times {{truth.tc}} = {{truth.xc}}\\,\\text{m}$"
+            },
+            {
+              "when": "same",
+              "en": "Both lines rise ${{truth.vA}}\\,\\text{m}$ every second, so the ${{truth.gap}}\\,\\text{m}$ gap stays the same: the lines never cross and B never catches A"
+            }
+          ],
+          "result": {
+            "en": "B catches A at ${{truth.tc}}\\,\\text{s}$, at ${{truth.xc}}\\,\\text{m}$: there the two lines cross."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": false,
+    "params": {
+      "t1": 2,
+      "t2": 6,
+      "a1": 50,
+      "a2": 90,
+      "b1": 40,
+      "b2": 120,
+      "vB": 20,
+      "x0": 30
+    },
+    "stem": {
+      "en": "Another day, the same two cyclists ride the same way, with new readings on the graph.\n\n- First time read from the graph: {{p.t1}} s\n- Second time read from the graph: {{p.t2}} s\n- A's position at the first time: {{p.a1}} m\n- A's position at the second time: {{p.a2}} m\n- B's position at the first time: {{p.b1}} m\n- B's position at the second time: {{p.b2}} m\n\nBoth lines start at $t = {{p.zero}}\\,\\text{s}$."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "vA",
+        "unit": "m/s",
+        "units": [
+          "m/s"
+        ],
+        "tol": 0.05,
+        "label": {
+          "en": "(a) A's velocity, in m/s"
+        },
+        "hints": [
+          {
+            "en": "Velocity is the slope of the line: the change in position divided by the change in time."
+          },
+          {
+            "en": "Use both points on A's line, not one point alone."
+          }
+        ],
+        "work": [
+          {
+            "en": "Points $({{p.t1}}\\,\\text{s},\\ {{p.a1}}\\,\\text{m})$ and $({{p.t2}}\\,\\text{s},\\ {{p.a2}}\\,\\text{m})$"
+          },
+          {
+            "en": "$v_A = \\dfrac{ {{p.a2}} - {{p.a1}} }{ {{p.t2}} - {{p.t1}} } = \\dfrac{ {{truth.riseA}} }{ {{truth.dt}} }$"
+          },
+          {
+            "en": "$v_A = {{truth.vA}}\\,\\text{m/s}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "xA0",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.05,
+        "label": {
+          "en": "(b) A's position at the start, $t = {{p.zero}}\\,\\text{s}$, in m"
+        },
+        "hints": [
+          {
+            "en": "A's line does not start at O. Go back along it from the first point to the start."
+          },
+          {
+            "en": "How far does A ride in the first ${{p.t1}}\\,\\text{s}$ at the velocity from (a)?"
+          }
+        ],
+        "work": [
+          {
+            "en": "In the first ${{p.t1}}\\,\\text{s}$ A rides ${{truth.vA}} \\times {{p.t1}} = {{truth.backA}}\\,\\text{m}$"
+          },
+          {
+            "en": "Go back from the first point: ${{p.a1}} - {{truth.backA}} = {{truth.xA0}}\\,\\text{m}$"
+          },
+          {
+            "en": "Check: ${{truth.xA0}} + {{truth.vA}} \\times {{p.t2}} = {{p.a2}}\\,\\text{m}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "tc",
+        "unit": "s",
+        "units": [
+          "s"
+        ],
+        "tol": 0.05,
+        "label": {
+          "en": "(c) the time when B catches up with A, in s"
+        },
+        "hints": [
+          {
+            "en": "Find B's velocity and B's position at the start in the same way."
+          },
+          {
+            "en": "Write each position as start + velocity $\\times$ time, and set the two equal."
+          }
+        ],
+        "work": [
+          {
+            "en": "$v_B = \\dfrac{ {{p.b2}} - {{p.b1}} }{ {{p.t2}} - {{p.t1}} } = {{truth.vB}}\\,\\text{m/s}$, and at the start B is at ${{p.b1}} - {{truth.vB}} \\times {{p.t1}} = {{truth.xB0}}\\,\\text{m}$"
+          },
+          {
+            "en": "${{truth.xA0}} + {{truth.vA}}\\,t = {{truth.vB}}\\,t$, so ${{truth.close}}\\,t = {{truth.gap}}$"
+          },
+          {
+            "en": "$t = \\dfrac{ {{truth.gap}} }{ {{truth.close}} } = {{truth.tc}}\\,\\text{s}$, when both are at ${{truth.xc}}\\,\\text{m}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m/s",
+      "m",
+      "s"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "vB",
+        "param": "vB",
+        "values": [
+        12,
+        15,
+        30
+      ],
+        "unit": "m/s",
+        "label": {
+          "en": "B's velocity"
+        }
+      },
+      {
+        "id": "x0",
+        "param": "x0",
+        "values": [
+          20,
+          30,
+          50
+        ],
+        "unit": "m",
+        "label": {
+          "en": "A's position at the start"
+        }
+      }
+    ],
+    "rowsPass1": [
+      "vA",
+      "xA0"
+    ],
+    "rows": [
+      "tc"
+    ]
+  },
+  "method": {
+    "en": "The velocity is the slope of the line: take two points, then divide the change in position by the change in time. A line that does not start at O needs one more step: go back along it to the start. To find when one rider catches the other, write each position as start + velocity $\\times$ time and set the two equal."
+  },
+  "explanation": {
+    "en": "(a) Divide the change in position between A's two points by the change in time. (b) Go back along A's line to the start: take away the distance A rides before the first point. (c) Find B's velocity and start the same way, write both positions, set them equal and solve for $t$."
+  },
+  "tags": [
+    "position-time-graph",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

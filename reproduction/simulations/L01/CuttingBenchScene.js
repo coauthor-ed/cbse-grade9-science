@@ -42,10 +42,10 @@ export class CuttingBenchScene extends SvgScene {
   }
   destroy() { this.ctl?.destroy(); super.destroy(); }
 
-  bench(st, leaves, bare) {
+  bench(st, leaves, bare, tags = '') {
     const W = st.W, H = st.H, P = st.portrait, k = (W * 0.84) / LEN, y = H * 0.56, x0 = W * 0.08;
     let s = sky(W, H * 0.34, { warm: 0.9, sun: [W * 0.84, H * 0.3] }) + hedge(W, H * 0.2, H * 0.2, { seed: 4 }) + bench(W, H * 0.3, H, { planks: 3 }) + contact(W * 0.5, y + 34, W * 0.42, 9, 0.4);
-    s += svgStem(x0, y, k, { len: LEN, nodes: 4, w: 10, rot: 90, leaves });
+    s += `<g${tags ? ` data-narr="${tags}"` : ''}>${svgStem(x0, y, k, { len: LEN, nodes: 4, w: 10, rot: 90, leaves })}</g>`;
     for (const [u, side] of bare ?? []) s += svgLeaf(x0 + k * LEN * u + 6, H * 0.84, 0.8, { rot: 90 * side + 10, len: 40, wide: 22, teeth: 6 });
     const node = (i) => x0 + k * LEN * i / 4.6;
     return { s, node, y, P, W, H, k, x0 };
@@ -54,12 +54,12 @@ export class CuttingBenchScene extends SvgScene {
   paint(st) {
     const step = this.stepIndex;
     if (step === 4) {
-      const { s: b, P, W } = this.bench(st, [...LOW, ...UP]);
+      const { s: b, P, W } = this.bench(st, [...LOW, ...UP], null, 'shoot');
       return { svg: frame(st, 'cb', b + label(W * 0.42, 34, 'Morning: collect the shoots', { size: P ? 18 : 22, display: true })) };
     }
     if (step < 2) {
       if (step === 0) {
-        const { s: b, node, y, P, W, H } = this.bench(st, [...LOW, ...UP]);
+        const { s: b, node, y, P, W, H } = this.bench(st, [...LOW, ...UP], null, 'stem');
         let s = b + label(W * 0.42, 34, 'Count the nodes', { size: P ? 18 : 22, display: true });
         s += leader(node(2), y + 8, node(2), H * 0.68) + label(node(2), H * 0.72, 'Node', { size: 16 });
         const mid = (node(3) + node(4)) / 2;
@@ -68,7 +68,7 @@ export class CuttingBenchScene extends SvgScene {
         return { svg: frame(st, 'cb', s) };
       }
       const on = this._stripped;
-      const { s: b, node, P, W, H, y } = this.bench(st, on ? UP : [...LOW, ...UP], on ? [[0.1, 1], [0.28, -1]] : null);
+      const { s: b, node, P, W, H, y } = this.bench(st, on ? UP : [...LOW, ...UP], on ? [[0.1, 1], [0.28, -1]] : null, 'stem');
       let s = b + label(W / 2, 34, on ? 'Lower half is bare' : 'Lower half still has leaves', { size: P ? 18 : 22, display: true });
       const xm = x0m(node);
       s += label(node(1), H * 0.9, 'Lower half', { size: 16 }) + label(node(3.4), H * 0.9, 'Upper half', { size: 16 });

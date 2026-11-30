@@ -1,0 +1,31 @@
+{
+  "id": "q-bank-002",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "biodiversity-and-grouping",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Sort each species by where it lives naturally. Use only what each card says."
+  },
+  "categories": [
+    { "id": "one-region", "label": { "en": "Endemic: found naturally in one region only" } },
+    { "id": "many-regions", "label": { "en": "Not endemic: found naturally in many regions" } }
+  ],
+  "chips": [
+    { "id": "chip-hill-shrub", "text": { "en": "A shrub that grows wild only on one hill range" }, "correctCategoryId": "one-region" },
+    { "id": "chip-island-lizard", "text": { "en": "A lizard found in the wild only on one island" }, "correctCategoryId": "one-region" },
+    { "id": "chip-zoo-frog", "text": { "en": "A frog kept in zoos abroad, but wild only in one valley" }, "correctCategoryId": "one-region" },
+    { "id": "chip-crow", "text": { "en": "A crow seen in the wild in towns of many countries" }, "correctCategoryId": "many-regions" },
+    { "id": "chip-grass", "text": { "en": "A grass that grows wild in many countries" }, "correctCategoryId": "many-regions" },
+    { "id": "chip-pond-snail", "text": { "en": "A snail found in the wild in ponds across many regions" }, "correctCategoryId": "many-regions" }
+  ],
+  "explanation": {
+    "en": "An endemic species is restricted to one part of the world and is not found naturally anywhere else. The frog kept in zoos is still endemic, because the word is about where it lives naturally, not where people keep it. The crow, the grass and the snail live naturally in many regions, so they are not endemic."
+  },
+  "hints": [
+    { "en": "Look for the words that tell you where the species lives in the wild." }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["endemic"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-063",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "force-and-net-force",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Three horizontal forces act on a loaded cart on a straight road. Two people push it to the right with 85 N and 70 N. Friction pulls it to the left with 140 N. What is the size of the net force on the cart, in N?"
+  },
+  "expectedValue": 15,
+  "tolerance": 0.5,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 295,
+      "feedback": {
+        "en": "You added all three forces. The friction acts the other way, so it must be subtracted."
+      }
+    },
+    {
+      "value": 155,
+      "feedback": {
+        "en": "You added the two pushes but left out the friction."
+      }
+    },
+    {
+      "value": 55,
+      "feedback": {
+        "en": "You used only one push. Both pushes act to the right and must be added first."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The two pushes act to the right: 85 N + 70 N = 155 N. Friction acts to the left with 140 N. The forces are opposite, so subtract: 155 N - 140 N = 15 N, to the right, the direction of the larger force."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-063.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "First add the forces that act in the same direction."
+    },
+    {
+      "en": "Then subtract the total of the opposite side."
+    }
+  ],
+  "tags": [
+    "net-force",
+    "numeric",
+    "friction"
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:13.367Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

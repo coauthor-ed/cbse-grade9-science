@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-061",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "chapterId": "iesc1-ch13",
+  "topicId": "water-carbon-cycles",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Climate change is changing the water cycle. Mark each statement true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "A warmer atmosphere holds more moisture than a cooler one."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "When rain comes in sudden bursts, more water soaks in and the ground water is refilled."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Sudden bursts cause more run off and less infiltration, so less ground water is refilled."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "More run off from heavy rain can wear away the soil."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Over many years, glaciers that melt can raise the sea level and threaten coastal cities such as Chennai."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "A warmer atmosphere holds more moisture, which brings heavy rain in some areas. Sudden heavy rain runs off and erodes soil instead of soaking in, so less ground water is refilled. Melting glaciers add water to rivers and raise the sea level in the long run."
+  },
+  "hints": [
+    {
+      "en": "Ask whether heavy rain in a short time has time to soak into the ground."
+    }
+  ],
+  "tags": [
+    "water-cycle",
+    "climate-change",
+    "run-off"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

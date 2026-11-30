@@ -4,48 +4,67 @@
  "difficulty": "medium",
  "bloomLevel": "analyse",
  "stem": {
-  "en": "A crowbar lifts a rock with an effort smaller than the load. A student says: \"The crowbar gives out more work than I put in.\" Where is the student wrong?"
+  "en": "A carpenter pulls a nail out of a plank with a claw hammer, which works as a lever. Her hand moves 20 cm with a force of 50 N, and the claw pulls on the nail with a force of 400 N. Ignore friction in the hammer. A student says: \"The hammer gives out more work than she puts in.\" Which reply is right?"
  },
  "options": [
   {
    "id": "a",
    "text": {
-    "en": "Nowhere. A larger force at the rock means more work."
+    "en": "The student is right. The pull on the nail is 8 times larger, so more work comes out."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "misconception": "machine-makes-energy",
+   "whatIf": {
+    "text": {
+     "en": "Suppose the hammer did give out more work than she put in. Then the extra work could be used to push her end round again, and the hammer would keep pulling nails with nobody pushing. Nobody has ever made a tool that does this."
+    }
+   },
+   "feedback": {
+    "en": "A larger force alone does not tell you the work. Work is force $\\times$ distance at each end, so you also need how far the nail moves before you compare the two works."
+   }
   },
   {
    "id": "b",
    "text": {
-    "en": "The rock moves a shorter distance, so the work is the same."
+    "en": "Wrong. The nail moves only 2.5 cm, so work out equals work in."
    },
-   "isCorrect": true
+   "isCorrect": true,
+   "feedback": {
+    "en": "Yes. Work in is $50 \\times 0.20 = 10$ J. The nail gets the same 10 J: $400 \\times d_2 = 10$, so $d_2 = 0.025$ m $= 2.5$ cm."
+   }
   },
   {
    "id": "c",
    "text": {
-    "en": "The crowbar spreads the load, so it needs less work."
+    "en": "Wrong. The hammer saves work, because her force is smaller than the pull."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "misconception": "machine-saves-work",
+   "feedback": {
+    "en": "A smaller force does not mean less work. Her hand moves further than the nail, so ignoring friction the work she puts in equals the work done on the nail."
+   }
   },
   {
    "id": "d",
    "text": {
-    "en": "The rock gains no energy, so no work is done on it."
+    "en": "Wrong. The nail moves 20 cm too, as far as her hand."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "If the nail moved 20 cm, it would get $400 \\times 0.20 = 80$ J from only $50 \\times 0.20 = 10$ J put in. The claw end is much closer to the pivot, so it moves a much shorter way than her hand."
+   }
   }
  ],
  "correctOptionId": "b",
  "explanation": {
-  "en": "The crowbar gives a larger force at the rock, but the rock moves a shorter distance than your hand does. Ignoring friction, F1 x d1 = F2 x d2: the work you put in equals the work done on the rock. A lever reduces the force, not the work. The rock does gain potential energy as it rises."
+  "en": "The hammer is a lever. Ignoring friction, work in equals work out: $F_1 \\times d_1 = F_2 \\times d_2$. Work in is $50 \\times 0.20 = 10$ J. So $400 \\times d_2 = 10$, and $d_2 = 0.025$ m $= 2.5$ cm. The pull on the nail is 8 times her force, but the nail moves an eighth of the distance her hand moves. A lever reduces the force needed, not the work."
  },
  "hints": [
   {
-   "en": "How far does each end of the crowbar move?"
+   "en": "Work out her work in first: force $\\times$ distance, with the distance in metres."
   },
   {
-   "en": "Work = force x distance, at each end."
+   "en": "Ignoring friction, the nail gets the same work. What distance gives that work with a 400 N force?"
   }
  ],
  "tags": [
@@ -64,5 +83,33 @@
   "status": "human-approved",
   "flags": [],
   "reviewedAt": "2026-10-03T04:16:03.001Z"
- }
+ },
+ "confidence": true,
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "A larger force always means more work, whatever the distance."
+   },
+   "feedback": {
+    "en": "Work is force times distance. A larger force over a shorter distance can give the same work."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "Work in is $50 \\times 0.20 = 10$ J, and $400 \\times 0.025 = 10$ J out."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "A lever lets you put in less work for the same job."
+   },
+   "feedback": {
+    "en": "A lever reduces the force needed, not the work. Her hand pays for the smaller force by moving further."
+   }
+  }
+ ],
+ "correctReasonId": "r2"
 }

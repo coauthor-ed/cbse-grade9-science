@@ -3,11 +3,11 @@
 <!-- STEP -->
 ## What you see
 
-Aim the pointer at each beaker in turn.
+<!-- CUE:focus.all -->Aim the pointer at each beaker in turn.
 
-- **A**: the beam goes in and comes out, but you see no line in the liquid.
-- **B**: a bright red line crosses the liquid.
-- **C**: a bright red line crosses this liquid too.
+- <!-- CUE:focus.beaker-a -->**A**: the beam goes in and comes out, but you see no line in the liquid.
+- <!-- CUE:focus.beaker-b -->**B**: a bright red line crosses the liquid.
+- <!-- CUE:focus.beaker-c -->**C**: a bright red line crosses this liquid too.
 
 "Only B" was a reasonable guess, because B was the only beaker with grains you could see. But C shows the path as well.
 
@@ -16,9 +16,9 @@ Aim the pointer at each beaker in turn.
 <!-- STEP -->
 ## Why a beam can be seen
 
-You see something only when light from it reaches your eye. A laser beam goes straight ahead, so from the side none of its light comes towards you.
+You see something only when light from it reaches <!-- CUE:focus.eye -->your eye. A laser <!-- CUE:focus.beam -->beam goes straight ahead, so from the side none of its light comes towards you.
 
-In B and C, separate particles float in the water. When the beam hits one, some of the light is **scattered**, which means spread out in many directions. Some of that spread light reaches your eye, and you see the path.
+In B and C, separate <!-- CUE:focus.particles -->particles float in the water. When the beam hits one, some of the light is **scattered**, which means spread out in many directions. Some of that spread light reaches your eye, and you see the path.
 
 In A the salt has dissolved. There are no particles big enough to scatter the light, so the beam stays hidden.
 

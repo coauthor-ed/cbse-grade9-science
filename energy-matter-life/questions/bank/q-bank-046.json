@@ -1,0 +1,142 @@
+{
+  "id": "q-bank-046",
+  "type": "semantic-descriptive@1",
+  "mode": "full-answer",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "topicId": "winds-local-planetary",
+  "chapterId": "iesc1-ch13",
+  "estimatedTimeSec": 180,
+  "prompt": {
+    "en": "Two slopes face the Sun above the same valley. One is covered with snow, which has an albedo of 0.80 to 0.90. The other is crushed rock, which has an albedo of 0.25 to 0.30. Explain which slope warms more at midday and how this decides where the valley breeze is stronger. (3 marks)"
+  },
+  "rubric": [
+    {
+      "id": "albedo-difference",
+      "label": {
+        "en": "The snow slope has a high albedo, so it reflects most of the sunlight, while the rock slope has a lower albedo and absorbs more of it"
+      },
+      "level1": {
+        "en": "Which of the two slopes sends more of the sunlight back? What does the albedo tell you?"
+      },
+      "clue": {
+        "en": "A high albedo means a surface reflects most of the light that falls on it, and a low albedo surface absorbs more. Snow has the higher albedo."
+      },
+      "level2Template": {
+        "en": "The snow slope has a high albedo, so it ___, and the rock slope absorbs more sunlight."
+      },
+      "accepted": [
+        "reflects most of the sunlight",
+        "reflects back most of the sunlight",
+        "reflects most of the light that falls on it"
+      ]
+    },
+    {
+      "id": "rock-air-rises",
+      "label": {
+        "en": "The rock slope warms more, so the air over it becomes warm and rises, leaving a region of low pressure"
+      },
+      "level1": {
+        "en": "Which slope becomes warmer? What does warm air do?"
+      },
+      "clue": {
+        "en": "The slope that absorbs more sunlight warms more. The air over it becomes warm and rises, and low pressure is left behind."
+      },
+      "level2Template": {
+        "en": "The rock slope warms more, so the air over it becomes warm and ___, leaving a region of low pressure."
+      },
+      "accepted": [
+        "rises above the slope",
+        "rises and leaves low pressure",
+        "rises up from the slope"
+      ]
+    },
+    {
+      "id": "valley-breeze-clearer",
+      "label": {
+        "en": "Cooler air from the valley floor moves up the rock slope to replace the rising warm air, so the valley breeze is stronger over the rock slope than over the snow slope"
+      },
+      "level1": {
+        "en": "When warm air rises over a slope, where does the air that fills the gap come from?"
+      },
+      "clue": {
+        "en": "Cooler air from the valley floor moves up the slope to replace the rising warm air. More air rises over the slope that warms more."
+      },
+      "level2Template": {
+        "en": "Cooler air from the valley floor moves up the rock slope to replace the rising air, and this flow is the ___."
+      },
+      "accepted": [
+        "valley breeze",
+        "valley breezes",
+        "a valley breeze"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Surfaces differ"
+      },
+      "text": {
+        "en": "The snow slope has a high albedo, so it ___."
+      },
+      "rubricId": "albedo-difference"
+    },
+    {
+      "eyebrow": {
+        "en": "So the rock slope warms more"
+      },
+      "text": {
+        "en": "The rock slope absorbs more sunlight, and the air over it becomes warm and ___, leaving a region of low pressure."
+      },
+      "rubricId": "rock-air-rises"
+    },
+    {
+      "eyebrow": {
+        "en": "The breeze follows"
+      },
+      "text": {
+        "en": "Cooler air from the valley floor then moves up the rock slope to replace the rising air, and this flow is the ___. It is stronger here than over the snow slope, where less air rises."
+      },
+      "rubricId": "valley-breeze-clearer"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "Snow has a high albedo, so it reflects most sunlight and stays cool. Crushed rock has a lower albedo, so it absorbs more sunlight and warms more. The air over the rock slope rises, and cooler valley air moves up the slope to replace it, so the valley breeze is stronger there."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-046-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-046-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-046-03.json"
+      }
+    ]
+  },
+  "tags": [
+    "valley-breeze",
+    "albedo",
+    "uneven-heating"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "hints": [
+    {
+      "en": "Think about which slope sends more sunlight back, and what warm air does."
+    }
+  ]
+}

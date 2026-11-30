@@ -3,9 +3,9 @@
 <!-- STEP -->
 ## Again and again
 
-Move the piston forward and back again and again. Compressions and rarefactions travel down the tube one after another.
+Move the <!-- CUE:focus.piston -->piston forward and back again and again. <!-- CUE:focus.compression+rarefaction -->Compressions and rarefactions travel down the tube one after another.
 
-Watch the red particle. It moves to and fro about its own place. It never travels with them.
+Watch the <!-- CUE:focus.red-particle -->red particle. It moves to and fro about its own place. It never travels with them.
 
 <!-- STEP -->
 ## A sound wave

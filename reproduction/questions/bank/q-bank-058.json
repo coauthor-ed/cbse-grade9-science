@@ -1,0 +1,48 @@
+{
+  "id": "q-bank-058",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "menstrual-cycle-and-pregnancy",
+  "bloomLevel": "analyse",
+  "assertion": {
+    "en": "During a period, the genital area should be washed with plain water, not soap."
+  },
+  "reason": {
+    "en": "Hands should be washed with soap and water before and after changing a pad."
+  },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": {
+      "en": "Both are true, but hand washing does not explain why soap is avoided on the genital area."
+    },
+    "c": {
+      "en": "The Reason is true. Washing hands before and after changing a pad is a key hygiene step."
+    },
+    "d": {
+      "en": "The Assertion is true. Soap can disturb the natural bacterial balance, so plain water is used."
+    }
+  },
+  "explanation": {
+    "en": "Both statements are good hygiene practice during a period. Plain water is used on the genital area because soap can disturb the natural bacterial balance. Washing hands with soap is a separate step. It does not explain the Assertion."
+  },
+  "hints": [
+    {
+      "en": "Does washing your hands explain what is used on the genital area?"
+    }
+  ],
+  "tags": [
+    "menstrual-hygiene",
+    "reproductive-health",
+    "bacterial-balance"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: key spread: Reason now a separate true hygiene step, key b",
+      "P-018 2026-11-19: hint in plain words (no mucosal, flora)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "q-bank-040",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "suspensions",
+  "bloomLevel": "understand",
+  "assertion": { "en": "Laboratories spin blood samples in a centrifuge to get the plasma." },
+  "reason": { "en": "In a fast spin, the denser parts of a mixture move outwards, away from the centre." },
+  "correctOptionId": "a",
+  "explanation": { "en": "Both are true, and the reason explains the assertion. Blood cells are denser than plasma. In the spin they move outwards, to the bottom of the tube, and the plasma is left on top, where it can be drawn off." },
+  "hints": [
+    { "en": "Why does the plasma end up on top?" }
+  ],
+  "tags": ["centrifugation", "density"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged; off-source 'diagnostic' removed, explanation added"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "q-bank-064",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "naming-and-hierarchy",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "The pea plant's scientific name is *Pisum sativum*. Is each statement true or false?"
+  },
+  "statements": [
+    { "id": "1", "text": { "en": "It may be printed as *pisum Sativum*." }, "isTrue": false },
+    { "id": "2", "text": { "en": "*Pisum* is the name of the genus." }, "isTrue": true },
+    { "id": "3", "text": { "en": "By hand, it is written in capital letters to stand out." }, "isTrue": false },
+    { "id": "4", "text": { "en": "In print, the name is in italics." }, "isTrue": true },
+    { "id": "5", "text": { "en": "The genus name comes first, then the species name." }, "isTrue": true }
+  ],
+  "explanation": {
+    "en": "A scientific name has two parts: the genus first, then the species. The genus begins with a capital letter, and the species name is in small letters, so it is *Pisum sativum*. In print the name is in italics. By hand, each word is underlined, not written in capitals."
+  },
+  "hints": [
+    { "en": "Which word takes the capital letter?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["binomial-nomenclature", "writing-names"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

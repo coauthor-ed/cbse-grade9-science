@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-009",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "two-to-five-kingdoms",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "In the two kingdom system, what decided whether an organism was a plant or an animal?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Its size and its colour" },
+      "isCorrect": false,
+      "feedback": { "en": "Size and colour were not the rule. The two kingdoms were split by movement and food." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Its cell wall and nucleus" },
+      "isCorrect": false,
+      "feedback": { "en": "Cell wall and nucleus became tests much later, when microscopes improved." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Where it lived: land or water" },
+      "isCorrect": false,
+      "feedback": { "en": "Grouping by habitat was Aristotle's older system, not the two kingdom system." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Movement and source of food" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. Plantae stay in one place and make food. Animalia move and depend on others for food." }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "In the 18th century, scientists divided all living organisms into Plantae and Animalia. Plantae do not move from place to place and make their own food. Animalia move and depend on other organisms for food."
+  },
+  "hints": [
+    { "en": "Think of two things a plant does differently from an animal you can watch." }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["two-kingdom"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

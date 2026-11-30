@@ -26,13 +26,29 @@
         "en": "A root gets longer only in a short region near its tip."
       },
       "level2Template": {
-        "en": "Only the marks near the ___ move apart, and the marks further back keep their gaps."
+        "en": "Only ___, and the marks further back keep their gaps."
       },
       "accepted": [
-        "tip",
-        "root tip",
-        "growing tip",
-        "end of the root"
+        "the marks near the tip move apart",
+        "marks near the tip move apart",
+        "marks near the tip moved apart",
+        "marks near the tip have moved apart",
+        "marks near the tip spread",
+        "marks near the root tip move apart",
+        "marks near the root tip spread",
+        "marks close to the tip move apart",
+        "marks close to the tip spread",
+        "marks nearest the tip move apart",
+        "marks nearest the tip spread",
+        "marks close to the end of the root spread",
+        "marks near the end of the root spread",
+        "marks near the tip get further apart",
+        "marks near the tip get farther apart",
+        "marks near the tip are further apart",
+        "marks near the tip are farther apart",
+        "marks nearest the tip get further apart",
+        "marks further back keep their gaps",
+        "marks further back stay"
       ]
     },
     {
@@ -47,13 +63,28 @@
         "en": "The apical meristem at the tip makes new cells, and these new cells then grow longer."
       },
       "level2Template": {
-        "en": "The cells at the tip divide to make new cells, and the new cells just behind the tip grow ___."
+        "en": "The cells at the tip divide to make new cells, and ___."
       },
       "accepted": [
-        "longer",
-        "long",
-        "in length",
-        "longer and push the tip down"
+        "the new cells just behind the tip grow longer",
+        "new cells just behind the tip grow longer",
+        "new cells behind the tip grow longer",
+        "cells just behind the tip grow longer",
+        "cells behind the tip grow longer",
+        "cells just behind the tip get longer",
+        "cells behind the tip get longer",
+        "cells just behind the tip elongate",
+        "cells behind the tip elongate",
+        "new cells grow longer",
+        "new cells get longer",
+        "new cells then grow longer",
+        "new cells elongate",
+        "new cells then elongate",
+        "these new cells grow longer",
+        "new cells, and these cells then elongate",
+        "new cells stretch",
+        "cells just behind it grow longer",
+        "cells just behind it get longer"
       ]
     }
   ],
@@ -78,7 +109,7 @@
     }
   ],
   "thresholds": {
-    "high": 0.6,
+    "high": 0.97,
     "low": 0.4,
     "blank": 0.78
   },

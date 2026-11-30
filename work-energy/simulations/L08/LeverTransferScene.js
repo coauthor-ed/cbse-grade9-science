@@ -223,6 +223,18 @@ export class LeverTransferScene extends SimScene {
     if (s === 1) this.sums(ctx, c, t);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn.
+  narrParts() {
+    if (this.stage !== 1) return {};
+    return {
+      'sums': [12, 6, 500, 173],
+      'd1': [412, 208, 82, 198],
+      'f1': [494, 179, 174, 274],
+      'f2': [143, 226, 87, 162],
+      'd2': [73, 389, 95, 71],
+    };
+  }
+
   // dashed outlines of the bar and the rock edge where they started
   ghost(ctx, c) {
     ctx.save();

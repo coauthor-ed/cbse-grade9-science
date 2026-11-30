@@ -1,0 +1,103 @@
+{
+  "id": "q-l04-t01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "board": "CBSE",
+  "topicId": "acceleration",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A train runs on a straight track at a steady 100 km/h. Beside it, a scooter starts from rest and reaches 20 km/h in 5 s. Which has the larger acceleration in those 5 s?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The train"
+      },
+      "isCorrect": false,
+      "misconception": "fast-means-accelerating",
+      "feedback": {
+        "en": "The train is faster, but its velocity does not change: $100 - 100 = 0$ km/h in 5 s, so its acceleration is zero. The scooter's velocity rises from 0 to 20 km/h, so it is the one with an acceleration."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose the train had the larger acceleration. Then its velocity would have to change by more than the scooter's 20 km/h in those 5 s. But its speedometer reads 100 km/h at the start and 100 km/h at the end: a change of 0 km/h."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The scooter"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The scooter gains 20 km/h $= 20 \\times 1000 \\div 3600 \\approx 5.56$ m/s in 5 s, so $a \\approx 5.56 \\div 5 \\approx 1.1$ m/s$^2$. The train's velocity stays at 100 km/h, so its acceleration is 0."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both have the same acceleration"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Their velocities change by different amounts. The train's changes by $100 - 100 = 0$ km/h; the scooter's changes by $20 - 0 = 20$ km/h in the same 5 s. So the scooter has the larger acceleration."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The train covers far more road every second, so it has the larger acceleration."
+      },
+      "feedback": {
+        "en": "More road each second means a larger velocity, not a larger acceleration. The train's velocity stays at 100 km/h, a change of $100 - 100 = 0$ km/h, so its acceleration is zero."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Both move forward the whole time, so their accelerations are the same."
+      },
+      "feedback": {
+        "en": "Moving forward does not decide it. The train's velocity does not change; the scooter's rises from 0 to 20 km/h. Their accelerations are 0 and about 1.1 m/s$^2$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The scooter's velocity changes in those 5 s; the train's does not."
+      },
+      "feedback": {
+        "en": "Right. Acceleration is the change in velocity divided by the time. The scooter's change is 20 km/h $\\approx 5.56$ m/s, so $a \\approx 5.56 \\div 5 \\approx 1.1$ m/s$^2$; the train's change is 0, so its acceleration is 0."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Acceleration = change in velocity / time. Train: $(100 - 100) \\div 5 = 0$. Scooter: 20 km/h $= 20 \\times 1000 \\div 3600 \\approx 5.56$ m/s, so $a \\approx 5.56 \\div 5 \\approx 1.1$ m/s$^2$. How fast a body moves does not decide its acceleration."
+  },
+  "hints": [
+    {
+      "en": "Read each speedometer at the start and at the end of the 5 s. Whose reading changes?"
+    }
+  ],
+  "tags": [
+    "acceleration",
+    "steady-speed"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-019",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "distillation",
+  "bloomLevel": "apply",
+  "stem": { "en": "Which of these mixtures can be separated by simple distillation?" },
+  "options": [
+    { "id": "a", "text": { "en": "Acetone and water" } },
+    { "id": "b", "text": { "en": "Sand and water" }, "feedback": { "en": "Sand does not dissolve. A filter is simpler, and it keeps both parts." } },
+    { "id": "c", "text": { "en": "Oil and water" }, "feedback": { "en": "Oil and water do not mix, so they form layers. A separating funnel is used for these." } },
+    { "id": "d", "text": { "en": "Camphor and sand" }, "feedback": { "en": "These are two solids. Distillation needs liquids to boil." } }
+  ],
+  "correctOptionId": "a",
+  "explanation": { "en": "Acetone and water mix completely, and their boiling points (56 \u00b0C and 100 \u00b0C) are 44 \u00b0C apart. That is more than about 25 \u00b0C, so simple distillation separates them: acetone comes over first." },
+  "hints": [
+    { "en": "Distillation is for liquids that mix, with boiling points far apart." }
+  ],
+  "tags": ["distillation", "miscible"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged; feedback and explanation added (dead feedback map removed)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

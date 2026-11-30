@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-064",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "force-and-net-force",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A bag of mangoes hangs still from a spring balance. The Earth pulls it down with 20 N. What does the balance read?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "20 N, the pull of the Earth on the bag"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. A spring balance measures the weight, which is the pull of the Earth on the bag."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "0 N, because the net force on the bag is zero"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The net force is zero, but the balance does not show the net force. It shows the pull on its hook."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "40 N, because two forces pull on the bag"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The two forces are balanced. They do not add up to a bigger reading."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "10 N, because the pull is shared by the spring"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The pull is not shared. The whole 20 N pulls on the hook."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A spring balance measures the force that pulls on its hook. Here that force is the weight of the bag, 20 N. The spring pulls up with 20 N, so the two forces are balanced and the bag stays at rest."
+  },
+  "hints": [
+    {
+      "en": "What force does a spring balance measure?"
+    }
+  ],
+  "tags": [
+    "spring-balance",
+    "weight",
+    "balanced-forces"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:13.494Z"
+  }
+}

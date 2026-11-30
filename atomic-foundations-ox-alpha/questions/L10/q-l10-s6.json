@@ -4,13 +4,13 @@
   "difficulty": "medium",
   "bloomLevel": "analyze",
   "stem": {
-    "en": "A solid compound does not conduct electricity, but its solution in water conducts well. What does this tell you about the compound?"
+    "en": "A solid compound melts at about 800 °C. As a solid it does not conduct electricity, but its solution in water conducts well. What does this tell you about the compound?"
   },
   "options": [
     {
       "id": "a",
       "text": {
-        "en": "It is ionic: it already contains ions, which are fixed in the solid and free in the solution."
+        "en": "It is an ionic compound."
       },
       "isCorrect": true
     },
@@ -19,19 +19,30 @@
       "text": {
         "en": "It is covalent: dissolving in water always makes ions from covalent compounds."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "water-makes-ions",
+      "feedback": {
+        "en": "A compound that melts at about 800 °C and does not conduct as a solid fits a crystal of ions held in place. Covalent compounds such as sugar melt at much lower temperatures, and sugar gives no ions in water, so its solution does not conduct."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "It is a metal, because only metals conduct electricity."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "only-metals-conduct",
+      "probe": {
+        "en": "A metal conducts even when it is solid. Does this compound conduct as a solid?"
+      },
+      "feedback": {
+        "en": "A metal conducts as a solid, and this compound does not. Salt water conducts even though salt is not a metal, because moving ions carry charge too."
+      }
     }
   ],
   "correctOptionId": "a",
   "explanation": {
-    "en": "Dissolving sets free ions that are already there, so the solid must contain ions that were held in place. This is an ionic compound. Option b does not fit sugar, which is covalent and gives no ions when it dissolves. Option c does not fit either: a metal conducts as a solid, and salt water conducts although salt is not a metal."
+    "en": "The high melting point and the dark solid fit a crystal of ions held in place, and dissolving sets those ions free. This is an ionic compound. Option b does not fit: sugar is covalent, melts at only 186 °C and gives no ions when it dissolves. Option c does not fit either: a metal conducts as a solid, and salt water conducts although salt is not a metal."
   },
   "hints": [
     {
@@ -46,6 +57,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A high melting point and a conducting solution both fit ions that are fixed in the solid and free in the water."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The solid does not conduct, so it has no charged particles, and the water makes them."
+      },
+      "feedback": {
+        "en": "A solid can contain ions and still not conduct, because its ions are held in place. Dissolving frees ions that were already there. It does not make them."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Anything that dissolves in water must be ionic."
+      },
+      "feedback": {
+        "en": "Sugar dissolves in water, but it gives no ions and its solution does not conduct. The conducting solution is what shows ions, not the dissolving."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

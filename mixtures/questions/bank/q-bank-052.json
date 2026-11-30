@@ -1,0 +1,21 @@
+{
+  "id": "q-bank-052",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "choosing-methods",
+  "bloomLevel": "evaluate",
+  "stem": { "en": "Choosing a method means finding a difference between the parts. Is each statement true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "A magnet can separate iron filings from sand." }, "isTrue": true },
+    { "id": "2", "text": { "en": "Filtration can take the salt out of salt water." }, "isTrue": false },
+    { "id": "3", "text": { "en": "Distillation can give back pure water from salt water." }, "isTrue": true },
+    { "id": "4", "text": { "en": "Some physical method can separate the copper and zinc in brass." }, "isTrue": false }
+  ],
+  "explanation": { "en": "Iron is pulled by a magnet and sand is not. Dissolved salt passes through filter paper, so a filter cannot hold it back. Distillation boils off the water from salt water and cools it back to liquid, leaving the salt behind. Brass is an alloy, a homogeneous mixture with no separate parts, so no physical method in this chapter can separate it." },
+  "hints": [
+    { "en": "For each one, name the difference the method would need." }
+  ],
+  "tags": ["choosing-methods"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten as SJ on method limits (old 052 sequence idea moved to 050)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

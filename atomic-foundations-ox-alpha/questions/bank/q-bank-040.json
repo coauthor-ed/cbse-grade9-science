@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-040",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch8",
+  "topicId": "bohr-stability",
+  "bloomLevel": "remember",
+  "stem": { "en": "An electron goes round and round in the L-shell. What does Bohr say happens to its energy?" },
+  "options": [
+    { "id": "a", "text": { "en": "It falls a little on each turn" }, "feedback": { "en": "That is what older physics predicts for Rutherford's atom. Bohr's rule says the opposite." } },
+    { "id": "b", "text": { "en": "It stays the same" } },
+    { "id": "c", "text": { "en": "It falls until it reaches K" }, "feedback": { "en": "An electron in a shell keeps its energy. It moves to K only by one jump, giving out one flash of light." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "Bohr said that an electron moving in a shell does not lose energy. This is his postulate. It is taken as true without proof, and it is why the electron does not spiral in." },
+  "hints": [
+    { "en": "Recall Bohr's bold assumption about an electron while it moves in a shell." }
+  ],
+  "tags": ["bohr-model", "postulate", "energy-level"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

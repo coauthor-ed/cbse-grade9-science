@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-126",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "movable-pulleys",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "A box hangs from a movable pulley. How many string segments hold the box and pulley up?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Two"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Two segments share the load, so each carries half."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "One"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "One segment is a fixed pulley. A movable pulley has a segment on each side of it."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Three"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The rig in this lesson has two supporting segments, not three."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Four"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The rig in this lesson has two supporting segments, not four."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "One segment comes from the fixed ceiling point. The other goes to the fixed pulley and your hand. Both hold the box up, so the load is shared by two segments."
+  },
+  "hints": [
+    {
+      "en": "Count the segments that pull up on the box and its pulley."
+    }
+  ],
+  "tags": [
+    "movable-pulley"
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:21.309Z"
+  }
+}

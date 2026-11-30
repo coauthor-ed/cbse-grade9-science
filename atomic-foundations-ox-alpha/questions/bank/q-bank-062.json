@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-062",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ions-ionic-formulae",
+  "bloomLevel": "analyze",
+  "assertion": { "en": "Ferrous chloride has two chloride ions for each iron ion." },
+  "reason": { "en": "The ending -ous marks the larger of iron's two charges." },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": { "en": "Check the ending. -ous marks the smaller charge, 2+, and -ic marks the larger one, 3+." },
+    "d": { "en": "The assertion is true. Ferrous iron is $\\text{Fe}^{2+}$, so it needs two $\\text{Cl}^{-}$ ions." }
+  },
+  "explanation": { "en": "Iron forms two ions, $\\text{Fe}^{2+}$ and $\\text{Fe}^{3+}$. The ending -ous marks the smaller charge, so ferrous iron is $\\text{Fe}^{2+}$. Two chloride ions, each 1-, balance it, so the formula is $\\text{FeCl}_2$. The assertion is true. The reason is false, because -ic, not -ous, marks the larger charge." },
+  "hints": [
+    { "en": "Which of iron's two ions is ferrous, and which is ferric?" }
+  ],
+  "tags": ["ion-names", "iron", "charge-balance"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

@@ -116,6 +116,16 @@ export class PaperfugeScene extends SimScene {
     drawVignette(ctx, c, 0.35);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. Stage 1: the disc (340,186
+  // rx 126 ry 166) and the big copy of the tube (BIG 58,392,564,54) with its "centre side" and
+  // "outer end" pills at y 470. +12 -> below.
+  narrParts() {
+    if (this.stage === 1) {
+      return { 'disc': [202, 8, 276, 356], 'tube': [46, 380, 588, 113] };
+    }
+    return {};
+  }
+
   _string(ctx, c) {
     const off = this._going ? Math.sin(this._pullT) * TRAVEL : 0;
     const L = 70 - off, R = 610 + off, y = DISC.y;

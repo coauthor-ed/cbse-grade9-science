@@ -1,0 +1,89 @@
+{
+  "id": "q-l03-d2",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "cell-transport-processes",
+  "difficulty": "easy",
+  "bloomLevel": "analyze",
+  "board": "CBSE",
+  "stem": {
+    "en": "Piece B, from the salt solution, weighed less after the hour than at the start. What does this show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Salt moved into piece B, and salt makes a potato lighter."
+      },
+      "isCorrect": false,
+      "misconception": "solute-crosses-membrane",
+      "feedback": {
+        "en": "Adding anything to a piece makes it heavier, not lighter."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "More left piece B than went in, so salt is not the main mover."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Nothing crossed into or out of piece B during the hour."
+      },
+      "isCorrect": false,
+      "misconception": "membrane-sealed",
+      "feedback": {
+        "en": "Then piece B would weigh the same as at the start. It weighed less."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Salt is light, so a piece holding salt weighs less."
+      },
+      "feedback": {
+        "en": "Anything added to the piece adds to its weight, however light it is."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The balance is not exact, so a small change means nothing."
+      },
+      "feedback": {
+        "en": "Piece A gained and piece B lost. The two changes go opposite ways, so this is not an error of the balance."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A piece that gains more than it loses gets heavier. Piece B got lighter, so more left it than came in."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "If salt was the main thing moving in, piece B would have gained weight. It lost weight, so more left the piece than went into it. Salt moving in is not the main change."
+  },
+  "hints": [
+    {
+      "en": "Did piece B end heavier or lighter than at the start?"
+    }
+  ],
+  "tags": [
+    "osmosis",
+    "refutation"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": []
+  }
+}

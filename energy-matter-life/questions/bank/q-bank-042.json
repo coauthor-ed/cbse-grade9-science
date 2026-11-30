@@ -1,0 +1,88 @@
+{
+  "id": "q-bank-042",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "topicId": "winds-local-planetary",
+  "chapterId": "iesc1-ch13",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Each place below lies in a pressure belt. Sort it into a low pressure belt or a high pressure belt."
+  },
+  "categories": [
+    {
+      "id": "low",
+      "label": {
+        "en": "Low pressure belt"
+      }
+    },
+    {
+      "id": "high",
+      "label": {
+        "en": "High pressure belt"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-equator",
+      "text": {
+        "en": "Around the equator"
+      },
+      "correctCategoryId": "low"
+    },
+    {
+      "id": "chip-60n",
+      "text": {
+        "en": "Around 60 degrees North"
+      },
+      "correctCategoryId": "low"
+    },
+    {
+      "id": "chip-60s",
+      "text": {
+        "en": "Around 60 degrees South"
+      },
+      "correctCategoryId": "low"
+    },
+    {
+      "id": "chip-30n",
+      "text": {
+        "en": "Around 30 degrees North"
+      },
+      "correctCategoryId": "high"
+    },
+    {
+      "id": "chip-30s",
+      "text": {
+        "en": "Around 30 degrees South"
+      },
+      "correctCategoryId": "high"
+    },
+    {
+      "id": "chip-poles",
+      "text": {
+        "en": "Near the North and South Poles"
+      },
+      "correctCategoryId": "high"
+    }
+  ],
+  "explanation": {
+    "en": "Air rises at the equator and around 60 degrees, so these are low pressure belts. Air sinks around 30 degrees and near the poles, so these are high pressure belts."
+  },
+  "hints": [
+    {
+      "en": "Rising air leaves low pressure below it. Sinking air makes high pressure."
+    }
+  ],
+  "tags": [
+    "pressure-belts",
+    "rising-and-sinking-air"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

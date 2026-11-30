@@ -19,7 +19,11 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Stopping water loss is one job. The leaf also has to take in carbon dioxide to make food, and a sealed surface stops that."
+        "en": "Look back at the leaf wrapped in plastic. Water stayed in, but think about what else the plastic kept out."
+      },
+      "misconception": "tis-sealed-leaf-is-best",
+      "probe": {
+        "en": "What gas must enter a leaf for it to make food, and which way could it get in?"
       }
     },
     {
@@ -37,7 +41,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "A waterproof covering also blocks gases. Carbon dioxide cannot pass easily through it."
-      }
+      },
+      "misconception": "tis-cuticle-lets-gases-through"
     },
     {
       "id": "d",
@@ -66,5 +71,33 @@
     "aiConversionHash": "d3f3bf49",
     "reviewedAt": "2026-08-30T00:00:00.000Z"
   },
-  "correctOptionId": "b"
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A leaf only has to keep its water in; it needs nothing from the air outside."
+      },
+      "feedback": {
+        "en": "A leaf makes its food from carbon dioxide taken in from the air, so a leaf that only keeps water in cannot make food."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The leaf must take in carbon dioxide and also save water, so it needs openings that can close."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A waterproof skin still lets air soak through it slowly, so a sealed leaf gets enough gas."
+      },
+      "feedback": {
+        "en": "A covering that stops water also stops gases. The leaf in plastic got no carbon dioxide."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

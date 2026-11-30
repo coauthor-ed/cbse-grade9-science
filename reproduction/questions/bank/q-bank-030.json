@@ -1,0 +1,141 @@
+{
+  "id": "q-bank-030",
+  "type": "semantic-descriptive@1",
+  "difficulty": "hard",
+  "topicId": "flower-structure-and-whorls",
+  "bloomLevel": "apply",
+  "prompt": {
+    "en": "A plant breeder in Ludhiana wants seeds from a cross of two pea varieties. Plant X will form the seeds, and Plant Y will give the pollen. Describe three steps she must take so that only pollen from Plant Y reaches the flowers of Plant X."
+  },
+  "rubric": [
+    {
+      "id": "emasculation",
+      "label": {
+        "en": "Remove the stamens from a young bud of Plant X before they shed pollen"
+      },
+      "level1": {
+        "en": "A pea flower's own pollen reaches its stigma early. What must she take out of a young bud of Plant X to stop this?"
+      },
+      "clue": {
+        "en": "The stamens make pollen. They must be cut out while the bud is young, before any pollen is shed."
+      },
+      "level2Template": {
+        "en": "First, she must remove the ___ from a young bud of Plant X before they shed any pollen."
+      },
+      "accepted": [
+        "stamens",
+        "anthers",
+        "stamen"
+      ]
+    },
+    {
+      "id": "bagging",
+      "label": {
+        "en": "Cover the bud with a bag so that no pollen from outside reaches it"
+      },
+      "level1": {
+        "en": "Wind and insects carry pollen from other plants. How can she keep it out?"
+      },
+      "clue": {
+        "en": "A muslin cloth bag tied over the bud keeps stray pollen away from its stigma."
+      },
+      "level2Template": {
+        "en": "Next, she must cover the bud with a ___ so that no other pollen can reach its stigma."
+      },
+      "accepted": [
+        "bag",
+        "muslin bag",
+        "muslin cloth bag",
+        "cloth bag"
+      ]
+    },
+    {
+      "id": "pollination-and-rebagging",
+      "label": {
+        "en": "Later, dust pollen from Plant Y onto the stigma and cover the flower again"
+      },
+      "level1": {
+        "en": "Once the flower is ready, how does the chosen pollen get to the stigma?"
+      },
+      "clue": {
+        "en": "She dusts pollen from Plant Y onto the stigma by hand, then ties the bag back on."
+      },
+      "level2Template": {
+        "en": "Finally, she dusts pollen from Plant Y onto the ___ and covers the flower again."
+      },
+      "accepted": [
+        "stigma",
+        "stigma of the flower",
+        "stigma of Plant X"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Context"
+      },
+      "text": {
+        "en": "Three steps make sure that only the chosen pollen reaches the flower."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Step 1"
+      },
+      "text": {
+        "en": "First, she must remove the ___ from a young bud of Plant X before they shed any pollen."
+      },
+      "rubricId": "emasculation"
+    },
+    {
+      "eyebrow": {
+        "en": "Step 2"
+      },
+      "text": {
+        "en": "Next, she must cover the bud with a ___ so that no other pollen can reach its stigma."
+      },
+      "rubricId": "bagging"
+    },
+    {
+      "eyebrow": {
+        "en": "Step 3"
+      },
+      "text": {
+        "en": "Finally, she dusts pollen from Plant Y onto the ___ and covers the flower again."
+      },
+      "rubricId": "pollination-and-rebagging"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "A pea flower's own pollen reaches its stigma before the flower opens. So the breeder removes the stamens from a young bud of Plant X, before any pollen is shed. She covers the bud with a muslin bag to keep out other pollen. When the flower is ready, she dusts pollen from Plant Y onto its stigma and covers it again. This makes sure of cross-pollination with Plant Y only."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-030.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Stop the flower's own pollen, keep out other pollen, then add the chosen pollen."
+    }
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: prompt in short sentences (was 33 words); no emasculation/hybridization/viable/receptive words; slide rewritten to match"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "q-bank-072",
+  "type": "match-categorize@1",
+  "difficulty": "olympiad",
+  "topicId": "distillation",
+  "bloomLevel": "analyse",
+  "stem": { "en": "A beaker holds acetone (boils at 56 \u00b0C), water (boils at 100 \u00b0C), dissolved common salt, dissolved copper sulfate and some sand. A student filters it. She then distils the clear liquid, and changes the receiver when the reading climbs again. She stops before the flask is dry. Where does each part end up?" },
+  "categories": [
+    { "id": "paper", "label": { "en": "On the filter paper" } },
+    { "id": "first", "label": { "en": "First receiver" } },
+    { "id": "second", "label": { "en": "Second receiver" } },
+    { "id": "flask", "label": { "en": "Left in the flask" } }
+  ],
+  "chips": [
+    { "id": "chip-sand", "text": { "en": "Sand" }, "correctCategoryId": "paper" },
+    { "id": "chip-acetone", "text": { "en": "Acetone" }, "correctCategoryId": "first" },
+    { "id": "chip-water", "text": { "en": "Most of the water" }, "correctCategoryId": "second" },
+    { "id": "chip-salt", "text": { "en": "Common salt" }, "correctCategoryId": "flask" },
+    { "id": "chip-cuso4", "text": { "en": "Copper sulfate" }, "correctCategoryId": "flask" }
+  ],
+  "explanation": { "en": "Sand does not dissolve, so it stays on the paper. Salt and copper sulfate are dissolved, so they go through with the liquids. In the flask, acetone boils first, near 56 \u00b0C, and is collected in the first receiver. When the reading climbs to 100 \u00b0C, water comes over into the second receiver. The two dissolved solids do not turn to vapour, so they stay in the flask with the last of the water." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-072.json" } ] },
+  "hints": [
+    { "en": "Which parts are dissolved, and which is not?" },
+    { "en": "Acetone and water are 44 \u00b0C apart. Which comes over first?" },
+    { "en": "Does a dissolved solid turn to vapour at 100 \u00b0C?" }
+  ],
+  "tags": ["distillation", "filtration", "olympiad"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "human-approved", "flags": ["P-018 olympiad tier 2026-11-19 (restored after the owner set 5 per module)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

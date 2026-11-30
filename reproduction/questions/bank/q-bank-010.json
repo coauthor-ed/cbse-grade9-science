@@ -1,0 +1,94 @@
+{
+  "id": "q-bank-010",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "asexual-spores-budding-mitosis",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Rohan looks at mould from an old guava through a hand lens and a microscope. Sort what he notes by the name of the part."
+  },
+  "categories": [
+    {
+      "id": "hypha",
+      "label": {
+        "en": "Hypha"
+      }
+    },
+    {
+      "id": "sporangium",
+      "label": {
+        "en": "Sporangium"
+      }
+    },
+    {
+      "id": "spore",
+      "label": {
+        "en": "Spore"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "A long thin thread spread over the fruit"
+      },
+      "correctCategoryId": "hypha"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "A thread that holds up a round sac"
+      },
+      "correctCategoryId": "hypha"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "A round sac at the tip of a thread"
+      },
+      "correctCategoryId": "sporangium"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "A sac that holds many tiny round bodies"
+      },
+      "correctCategoryId": "sporangium"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "A tiny light body that floats in the air"
+      },
+      "correctCategoryId": "spore"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "A single cell that can grow into a new mould"
+      },
+      "correctCategoryId": "spore"
+    }
+  ],
+  "explanation": {
+    "en": "The body of a mould is made of long threads called hyphae. Some threads carry a round sac at the tip, called a sporangium. Each sac holds many tiny spores. Spores are light, usually single-celled, and float on air until they land somewhere warm and moist, where each can grow into a new mould."
+  },
+  "hints": [
+    {
+      "en": "Think of the mould as threads, sacs and tiny bodies."
+    },
+    {
+      "en": "For each chip, look at the shape it names and what it holds."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: categories are now part names (L02 s07 sorts by kind of body); chips in plain words"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

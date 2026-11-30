@@ -1,0 +1,98 @@
+{
+  "id": "q-l07-d01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "stopping-distance",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Two scooters brake with the same acceleration. One starts at 10 m/s and the other at 30 m/s. How many times as far does the faster scooter go before it stops?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "3 times as far"
+      },
+      "isCorrect": false,
+      "misconception": "stopping-distance-proportional-to-speed",
+      "feedback": {
+        "en": "The speed is $30 \\div 10 = 3$ times as large, but the braking distance $s = u^2 \\div 2a$, with $a$ the size of the braking acceleration, depends on the speed squared, not on the speed. So it is $3 \\times 3 = 9$ times as far."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "9 times as far"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The speed is $30 \\div 10 = 3$ times as large, and with the same $a$ the distance $s = u^2 \\div 2a$ ($a$ is the size of the braking acceleration) grows as $u^2$: $3 \\times 3 = 9$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "6 times as far"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The distance depends on the speed squared, so multiply the factor 3 by itself: $3 \\times 3 = 9$, not $3 \\times 2 = 6$."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "With the same brakes, the braking distance is $s = u^2 \\div 2a$, so it grows as the speed squared."
+      },
+      "feedback": {
+        "en": "Right. The speed is $30 \\div 10 = 3$ times as large, so the distance is $3^2 = 3 \\times 3 = 9$ times as large."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The distance grows in step with the speed, so 3 times the speed gives 3 times the distance."
+      },
+      "feedback": {
+        "en": "That holds only at a steady speed, where $s = v \\times t$ with the same time. Here the faster scooter also brakes for $30 \\div 10 = 3$ times as long, at 3 times the average speed, so it goes $3 \\times 3 = 9$ times as far."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The faster scooter takes the same time to stop, so only its speed counts."
+      },
+      "feedback": {
+        "en": "With the same acceleration, the speed falls by the same amount each second. The faster scooter has 3 times as much speed to lose, so it takes 3 times as long to stop: $30 \\div a$ seconds against $10 \\div a$."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "With the same acceleration, $s = u^2 \\div 2a$, where $a$ is the size of the braking acceleration (so the distance is never negative). So the braking distance grows as the speed squared. The faster scooter has $30 \\div 10 = 3$ times the speed, so it needs $3^2 = 9$ times the distance."
+  },
+  "hints": [
+    {
+      "en": "How many times as large is the speed? The distance depends on the speed squared."
+    }
+  ],
+  "tags": [
+    "stopping-distance"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-135"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null,
+    "reviewedAt": "2026-11-27T17:26:49.225Z"
+  }
+}

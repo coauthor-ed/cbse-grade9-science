@@ -35,16 +35,31 @@
       "blockRef": "blocks/L09/blk-l09-n01.json"
     },
     {
-      "blockRef": "blocks/L10/blk-l10-s3.json"
+      "blockRef": "blocks/L10/blk-l10-s3.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "forces-add-ignoring-direction": "detours/L09-d-opposite-pulls.json",
+          "default": null
+        },
+        "rejoin": "next",
+        "unless": "retired"
+      }
     },
     {
       "blockRef": "blocks/L10/blk-l10-s4.json"
+    },
+    {
+      "blockRef": "blocks/L09/blk-l09-w01.json"
     },
     {
       "blockRef": "blocks/L09/blk-l09-n02.json"
     },
     {
       "blockRef": "questions/L10/q-l10-s5.json"
+    },
+    {
+      "blockRef": "questions/L09/q-l09-t01.json"
     },
     {
       "blockRef": "questions/L10/q-l10-s6.json"

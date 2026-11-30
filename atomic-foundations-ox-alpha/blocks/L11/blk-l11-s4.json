@@ -5,7 +5,10 @@
   "options": [
     {
       "id": "a",
-      "text": "Yes, because melting sets ions free, as it did in salt."
+      "text": "Yes, because melting sets ions free, as it did in salt.",
+      "feedback": {
+        "en": "Melting sets free only the ions that a solid already holds. Think about what holds the atoms together in sugar, as you saw in this lesson, before you decide."
+      }
     },
     {
       "id": "b",
@@ -13,7 +16,10 @@
     },
     {
       "id": "c",
-      "text": "Yes, but only faintly, because any liquid conducts a little."
+      "text": "Yes, but only faintly, because any liquid conducts a little.",
+      "feedback": {
+        "en": "A liquid lights the bulb only if it has charged particles that are free to move. Being a liquid is not enough by itself."
+      }
     }
   ],
   "correctOptionId": "b",
@@ -21,6 +27,8 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true
 }

@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-049",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "simple-machines-pulleys-inclines",
+  "bloomLevel": "analyse",
+  "assertion": {
+    "en": "A smooth ramp lets a worker push a drum onto a truck with less force than lifting it straight up."
+  },
+  "reason": {
+    "en": "A ramp also reduces the total work needed to raise the drum."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": { "en": "The Reason is false. The smaller force acts over a longer distance, so the work stays the same." },
+    "b": { "en": "The Reason is false, not just a poor explanation. A smooth ramp needs the same work as a straight lift." },
+    "d": { "en": "The Assertion is true. The effort on a ramp is less than the load, so $\\text{MA} > 1$." }
+  },
+  "explanation": {
+    "en": "On a ramp the effort is smaller than the weight, so the Assertion is true. But the effort acts over the longer ramp. The work, force x distance, equals $mgh$, the same as a straight lift. So the Reason is false."
+  },
+  "hints": [
+    { "en": "Compare force x distance on the ramp with weight x height for a straight lift." }
+  ],
+  "tags": ["inclined-plane", "work-unchanged"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

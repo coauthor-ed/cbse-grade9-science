@@ -1,0 +1,106 @@
+{
+  "id": "blk-l09-s05",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L09/blk-l09-s05.md",
+  "simulation": {
+    "src": "simulations/L09/NitrogenBalanceScene.js",
+    "position": "below",
+    "whatIf": {
+      "ask": {
+        "en": "All five steps are working. What if the bacteria and fungi that break down dead matter stopped? Pick the change."
+      },
+      "pick": "learner",
+      "levers": [
+        {
+          "id": "nodecomp",
+          "label": {
+            "en": "Stop the decomposers"
+          },
+          "set": {
+            "decomposers": 0
+          },
+          "why": {
+            "en": "Decomposers return ammonia to the soil. With them stopped, dead matter piles up, less ammonia returns, and nitrate, which is made from ammonia, falls too. The bars show only rise and fall."
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "id": "deadMatter",
+          "label": {
+            "en": "Dead matter on the ground"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "piles",
+              "label": {
+                "en": "Piles up"
+              },
+              "value": 1
+            },
+            {
+              "id": "same",
+              "label": {
+                "en": "Stays the same"
+              },
+              "value": 0
+            }
+          ]
+        },
+        {
+          "id": "ammonia",
+          "label": {
+            "en": "Ammonia in the soil"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "falls",
+              "label": {
+                "en": "Falls"
+              },
+              "value": -1
+            },
+            {
+              "id": "steady",
+              "label": {
+                "en": "Stays steady"
+              },
+              "value": 0
+            }
+          ]
+        },
+        {
+          "id": "nitrate",
+          "label": {
+            "en": "Nitrate in the soil"
+          },
+          "kind": "category",
+          "options": [
+            {
+              "id": "falls",
+              "label": {
+                "en": "Falls"
+              },
+              "value": -1
+            },
+            {
+              "id": "steady",
+              "label": {
+                "en": "Stays steady"
+              },
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:17.834Z",
+    "reviewedBy": "review-bar"
+  }
+}

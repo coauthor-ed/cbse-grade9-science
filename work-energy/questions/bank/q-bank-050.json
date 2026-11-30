@@ -1,0 +1,39 @@
+{
+  "id": "q-bank-050",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "simple-machines-pulleys-inclines",
+  "bloomLevel": "analyse",
+  "statements": [
+    {
+      "id": "st1",
+      "text": { "en": "A single fixed pulley halves the effort needed to lift a bucket." },
+      "isTrue": false
+    },
+    {
+      "id": "st2",
+      "text": { "en": "Mechanical advantage is the load divided by the effort." },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": { "en": "For the same height, a longer ramp needs less effort to push a cart up." },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": { "en": "With friction, the work done pushing a box up a ramp is less than the potential energy it gains." },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "A single fixed pulley has $\\text{MA} = 1$. It only changes the direction of the pull, so the statement that it halves the effort is false. $\\text{MA} = \\text{load}/\\text{effort}$ is true. For a ramp, $\\text{MA} = \\text{length}/\\text{height}$, so a longer ramp of the same height needs less effort: true. With friction, extra work is done against friction, so the work done is more than $mgh$, not less: false."
+  },
+  "hints": [
+    { "en": "What is the MA of a single fixed pulley?" },
+    { "en": "Friction adds to the work you must do. Does it make the total more or less?" }
+  ],
+  "tags": ["pulley", "inclined-plane", "friction", "mechanical-advantage"],
+  "estimatedTimeSec": 80,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

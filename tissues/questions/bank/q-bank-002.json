@@ -1,0 +1,89 @@
+{
+  "id": "q-bank-002",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "division-of-labour-and-tissue",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Sort each plan: division of labour, or every cell does everything?"
+  },
+  "categories": [
+    {
+      "id": "cat-divided",
+      "label": {
+        "en": "Division of labour"
+      }
+    },
+    {
+      "id": "cat-all",
+      "label": {
+        "en": "Every cell does everything"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "Muscle cells move the body, skin cells protect it"
+      },
+      "correctCategoryId": "cat-divided"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "Bone cells support, blood cells carry materials"
+      },
+      "correctCategoryId": "cat-divided"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "Nerve cells carry messages and do little else"
+      },
+      "correctCategoryId": "cat-divided"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "Each cell of a clump takes in food, moves and divides"
+      },
+      "correctCategoryId": "cat-all"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "An amoeba feeds, moves and divides with one cell"
+      },
+      "correctCategoryId": "cat-all"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "Every copy cell protects itself and gets rid of its own waste"
+      },
+      "correctCategoryId": "cat-all"
+    }
+  ],
+  "explanation": {
+    "en": "In division of labour, groups of cells share the jobs, so muscle moves, skin protects and nerve carries messages. In a clump of identical cells, or in an amoeba, each cell does every job itself. Sort each chip by asking who does the work."
+  },
+  "hints": [
+    {
+      "en": "Ask whether the cells in each plan share the jobs or each cell does all of them."
+    }
+  ],
+  "tags": [
+    "division of labour"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:18.177Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

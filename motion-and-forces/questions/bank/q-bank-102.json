@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-102",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "third-law",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Two spring balances are hooked together. One end is held fixed. The balance you pull reads 6 N. What does the other read?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "3 N"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The force is not shared between the balances. Each one shows the full force."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "6 N"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The two balances pull on each other with equal forces."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "12 N"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The readings are not added. The two forces are equal."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "0 N"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The fixed balance also feels a pull. It shows the same reading."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The two balances pull on each other with forces that are equal in size and opposite in direction. So both scales show the same reading, 6 N."
+  },
+  "hints": [
+    {
+      "en": "What does the third law say about the forces the two balances exert on each other?"
+    }
+  ],
+  "tags": [
+    "third-law-of-motion",
+    "action-reaction"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:18.278Z"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "q-bank-010",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "solar-insolation",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Sort each kind of wave by how its frequency compares with visible light."
+  },
+  "categories": [
+    {
+      "id": "higher",
+      "label": {
+        "en": "Higher frequency than visible light"
+      }
+    },
+    {
+      "id": "lower",
+      "label": {
+        "en": "Lower frequency than visible light"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-gamma",
+      "text": {
+        "en": "Gamma radiation"
+      },
+      "correctCategoryId": "higher"
+    },
+    {
+      "id": "chip-xray",
+      "text": {
+        "en": "X-radiation"
+      },
+      "correctCategoryId": "higher"
+    },
+    {
+      "id": "chip-uv",
+      "text": {
+        "en": "UV rays"
+      },
+      "correctCategoryId": "higher"
+    },
+    {
+      "id": "chip-ir",
+      "text": {
+        "en": "IR rays"
+      },
+      "correctCategoryId": "lower"
+    },
+    {
+      "id": "chip-micro",
+      "text": {
+        "en": "Microwave radiation"
+      },
+      "correctCategoryId": "lower"
+    },
+    {
+      "id": "chip-radio",
+      "text": {
+        "en": "Radio signals"
+      },
+      "correctCategoryId": "lower"
+    }
+  ],
+  "explanation": {
+    "en": "On the electromagnetic spectrum, gamma rays, X-rays and ultraviolet have a higher frequency and a shorter wavelength than visible light. Infrared, microwaves and radio waves have a lower frequency and a longer wavelength."
+  },
+  "hints": [
+    {
+      "en": "The spectrum runs from gamma rays at the high-frequency end to radio waves at the low-frequency end, with visible light in the middle."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": [
+    "spectrum",
+    "frequency"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

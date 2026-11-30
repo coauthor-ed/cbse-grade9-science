@@ -3,7 +3,7 @@
 <!-- STEP -->
 ## Bring the dots closer
 
-The large view shows the real gap between the dots. The round view shows what your eye sees from 25 cm. Move the slider and stop when the dots look like one.
+The large view shows the real gap between the <!-- CUE:focus.dots -->dots. The <!-- CUE:focus.eye-view -->round view shows what your eye sees from 25 cm. Move the slider and stop when the dots look like one.
 
 <!-- STEP -->
 ## About 0.1 mm

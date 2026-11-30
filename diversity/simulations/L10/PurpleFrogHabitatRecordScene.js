@@ -24,7 +24,7 @@ export class PurpleFrogHabitatRecordScene extends BioStage {
     g += svgFern(W * 0.08, gy + 4, P ? 1.1 : 1.5) + svgFern(W * 0.92, gy + 6, P ? 1.2 : 1.6);
     for (let i = 0; i < 26; i++) { const x = 8 + (i * 67) % W, y = 8 + (i * 43) % (gy - 16); g += `<path d="M${x} ${y}l-6 16" ${stroke(lc('waterDeep'), 3, 'stroke-linecap:round;opacity:0.5')}/>`; }
     for (const [u, v, r] of [[0.2, 0.5, 34], [0.8, 0.66, 44], [0.56, 0.84, 26]]) g += `<ellipse cx="${W * u}" cy="${gy + (H - gy) * v}" rx="${r}" ry="${r * 0.2}" ${fill(lc('water'))}/>`;
-    g += `<g class="bs-pop">${purpleFrog(W / 2 - (P ? 6 : 8), gy + (P ? 44 : 52), P ? 0.92 : 1.3)}</g>`;
+    g += `<g class="bs-pop" data-narr="frog">${purpleFrog(W / 2 - (P ? 6 : 8), gy + (P ? 44 : 52), P ? 0.92 : 1.3)}</g>`;
     g += pill(P ? 90 : 110, 32, 'Western Ghats', { size: 16 });
     return g;
   }

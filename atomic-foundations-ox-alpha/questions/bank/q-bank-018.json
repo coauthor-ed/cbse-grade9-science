@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-018",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch8",
+  "topicId": "electron-discovery",
+  "bloomLevel": "remember",
+  "stem": { "en": "Is each statement about the electron true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "The charge of an electron is taken as +1." }, "isTrue": false },
+    { "id": "2", "text": { "en": "An electron has about 1/1836 of the mass of a hydrogen atom." }, "isTrue": true },
+    { "id": "3", "text": { "en": "Atoms of every element contain electrons." }, "isTrue": true },
+    { "id": "4", "text": { "en": "Electrons from a gold cathode are heavier than those from copper." }, "isTrue": false }
+  ],
+  "explanation": { "en": "An electron carries negative charge, taken as -1, not +1. Its mass is about 1/1836 of a hydrogen atom, the lightest atom. The rays were the same whatever the cathode metal, with the same charge and the same tiny mass. So electrons from gold and copper are alike, and every atom contains them." },
+  "hints": [
+    { "en": "Which plate did the rays bend towards? What changed when the metal changed?" }
+  ],
+  "tags": ["electron", "charge", "mass"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

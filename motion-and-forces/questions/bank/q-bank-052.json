@@ -1,0 +1,68 @@
+{
+  "id": "q-bank-052",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "kinematic-equations",
+  "difficulty": "olympiad",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "A truck moves at 20 m/s. A car follows it at 30 m/s. The truck brakes with acceleration -2 $\\text{m/s}^2$. The car driver sees the brake lights at that moment, reacts for 1 s, then brakes with acceleration -4 $\\text{m/s}^2$. Find the smallest gap between them, when the truck starts to brake, so that they do not touch, in m."
+  },
+  "expectedValue": 47,
+  "tolerance": 0.5,
+  "unit": "m",
+  "wrongValues": [
+    {
+      "value": 42.5,
+      "feedback": {
+        "en": "You took the difference of the two stopping distances. The car is still faster than the truck at the moment the truck stops, so the closest moment is earlier."
+      }
+    },
+    {
+      "value": 25,
+      "feedback": {
+        "en": "You forgot the 1 s of reaction time. The car moves on at 30 m/s during it."
+      }
+    },
+    {
+      "value": 138,
+      "feedback": {
+        "en": "This is only the distance of the car at the closest moment. Take away the distance of the truck."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The car is faster than the truck until their velocities are equal. After that the gap grows. So the closest moment is when both have the same velocity. Truck: $20 - 2t$. Car: $30 - 4(t - 1)$. Equal at $t = 7\\ \\text{s}$, when both move at 6 m/s. In 7 s the truck travels $20 \\times 7 - \\frac{1}{2} \\times 2 \\times 7^2 = 91\\ \\text{m}$. The car travels $30\\ \\text{m}$ in the first second, then $30 \\times 6 - \\frac{1}{2} \\times 4 \\times 6^2 = 108\\ \\text{m}$, which is $138\\ \\text{m}$. The gap must be at least $138 - 91 = 47\\ \\text{m}$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-052.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "The gap is smallest when the car stops closing in on the truck. What is true about their velocities then?"
+    },
+    {
+      "en": "Find the time when the two velocities are equal. Remember the car brakes only after 1 s."
+    }
+  ],
+  "tags": [
+    "kinematic-equations",
+    "braking",
+    "gap",
+    "olympiad"
+  ],
+  "estimatedTimeSec": 240,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:11.943Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

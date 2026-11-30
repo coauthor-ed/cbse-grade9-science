@@ -1,0 +1,48 @@
+{
+  "id": "q-bank-071",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "work-constant-force",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "At a railway station, a porter moves a $20\\ \\mathrm{kg}$ sack. He carries it up stairs that rise $6\\ \\mathrm{m}$. He walks $30\\ \\mathrm{m}$ along a level bridge. Then he carries it down stairs that drop $2\\ \\mathrm{m}$. Every move is slow and steady, so his force on the sack is always straight up and equal to its weight. Take $g = 10\\ \\mathrm{m/s^2}$. What is the total work done by the porter's force on the sack?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "$1600\\ \\mathrm{J}$" },
+      "feedback": { "en": "You counted the way down as positive work. Going down, his upward force is opposite to the displacement, so that part is $-400\\ \\mathrm{J}$." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "$1200\\ \\mathrm{J}$" },
+      "feedback": { "en": "You left out the way down. Lowering the sack, he holds it up while it moves down, so he does $-200 \\times 2 = -400\\ \\mathrm{J}$." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "$800\\ \\mathrm{J}$" },
+      "feedback": { "en": "Right. Up: $+1200\\ \\mathrm{J}$. Across: $0$, since the force is at right angles to the walk. Down: $-400\\ \\mathrm{J}$. Total $800\\ \\mathrm{J}$." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "$7600\\ \\mathrm{J}$" },
+      "feedback": { "en": "You multiplied the weight by every metre moved. Only displacement along his upward force counts. The level walk is at right angles to his force, so it adds nothing." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "His force is the sack's weight, $20 \\times 10 = 200\\ \\mathrm{N}$, pointing up. Going up $6\\ \\mathrm{m}$: $+200 \\times 6 = +1200\\ \\mathrm{J}$. Walking on the level bridge: force and displacement are at right angles, so $0$. Going down $2\\ \\mathrm{m}$: the force is up and the displacement is down, so $-200 \\times 2 = -400\\ \\mathrm{J}$. Total: $1200 + 0 - 400 = 800\\ \\mathrm{J}$. This is the weight times the net rise of $4\\ \\mathrm{m}$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-071.json" } ]
+  },
+  "hints": [
+    { "en": "His force is always straight up and equal to the weight, $mg$." },
+    { "en": "Split the trip into three parts: up, across, down. Find the work in each." },
+    { "en": "When the force is at right angles to the motion, the work is zero. When it is opposite, the work is negative." }
+  ],
+  "tags": ["zero-work", "negative-work", "whole-trip"],
+  "estimatedTimeSec": 150,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

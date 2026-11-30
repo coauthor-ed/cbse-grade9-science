@@ -30,7 +30,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "Q moves with a constant velocity, so no net force acts on it."
-      }
+      },
+      "misconception": "force-needed-to-keep-moving"
     },
     {
       "id": "c",
@@ -49,7 +50,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Right. On P, the net force is 5 N - 4 N = 1 N. Q has a constant velocity, so its net force is zero."
+        "en": "Right. The net force on P is 1 N, and on Q it is zero."
       }
     }
   ],
@@ -67,11 +68,42 @@
     "net-force"
   ],
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Q is moving, so some net force must act on it to keep it moving."
+      },
+      "feedback": {
+        "en": "Q moves with a constant velocity. A net force on Q would change its velocity, so the net force on Q is zero."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The two forces on P do not cancel, and the velocity of Q does not change."
+      },
+      "feedback": {
+        "en": "Right. On P the net force is $5 - 4 = 1$ N, in the direction of the 5 N force. The velocity of Q stays the same, so the net force on Q is zero."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The two forces on P act against each other, so they cancel."
+      },
+      "feedback": {
+        "en": "Opposite forces cancel only when they are equal. Here the net force on P is $5 - 4 = 1$ N."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

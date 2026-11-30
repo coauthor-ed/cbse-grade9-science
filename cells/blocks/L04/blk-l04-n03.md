@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## Heads Out, Tails In
 
-Press **Let them settle** in the picture. Water repels the tails, so with water on both sides a single layer cannot work: one row of tails would touch water. In two layers, the heads stay next to the water and the tails stay away from it.
+<!-- CUE:focus.all -->Press **Let them settle** in the picture. Water repels the tails, so with water on both sides a single layer cannot work: one row of tails would touch water. In two layers, the heads stay next to the water and the tails stay away from it.
 
 This double sheet is called the **lipid bilayer**: two layers of special fat molecules, with heads outwards and tails inwards.
 

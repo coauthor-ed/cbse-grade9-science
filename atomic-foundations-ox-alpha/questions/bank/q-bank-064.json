@@ -1,0 +1,25 @@
+{
+  "id": "q-bank-064",
+  "type": "statement-judgment@1",
+  "difficulty": "olympiad",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ions-ionic-formulae",
+  "bloomLevel": "analyze",
+  "stem": { "en": "A metal M forms only one kind of ion. Its nitrate has 9 oxygen atoms for each M ion. Is each statement about M true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "M forms the ion $\\text{M}^{3+}$." }, "isTrue": true, "modelCorrection": null },
+    { "id": "2", "text": { "en": "The oxide of M is $\\text{M}_2\\text{O}_3$." }, "isTrue": true, "modelCorrection": null },
+    { "id": "3", "text": { "en": "The sulfate of M is $\\text{M}_3(\\text{SO}_4)_2$." }, "isTrue": false, "modelCorrection": { "en": "Cross 3 and 2 the right way: the sulfate is $\\text{M}_2(\\text{SO}_4)_3$." } },
+    { "id": "4", "text": { "en": "The carbonate of M has 2 M ions for every 3 carbonate ions." }, "isTrue": true, "modelCorrection": null },
+    { "id": "5", "text": { "en": "The hydroxide of M also has 9 oxygen atoms for each M ion." }, "isTrue": false, "modelCorrection": { "en": "The hydroxide is $\\text{M}(\\text{OH})_3$. Each hydroxide ion has one oxygen, so there are 3 oxygen atoms for each M ion." } }
+  ],
+  "explanation": { "en": "Each nitrate ion, $\\text{NO}_3^{-}$, has 3 oxygen atoms. So 9 oxygen atoms means 3 nitrate ions for each M ion. Three 1- charges balance one M ion, so M is $\\text{M}^{3+}$. Crossing 3 with 2 gives the oxide $\\text{M}_2\\text{O}_3$ and the sulfate $\\text{M}_2(\\text{SO}_4)_3$. The carbonate is $\\text{M}_2(\\text{CO}_3)_3$, so 2 M ions go with 3 carbonate ions. The hydroxide is $\\text{M}(\\text{OH})_3$, with only 3 oxygen atoms for each M ion." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-064.json" } ] },
+  "hints": [
+    { "en": "How many oxygen atoms does one nitrate ion have? So how many nitrate ions go with one M ion?" },
+    { "en": "Find the charge on M first. Then cross charges for each of its other compounds." }
+  ],
+  "tags": ["charge-balance", "criss-cross", "reverse-reasoning"],
+  "estimatedTimeSec": 150,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

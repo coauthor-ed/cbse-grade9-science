@@ -3,7 +3,7 @@
 <!-- STEP -->
 ## Keep a record
 
-Collect a few flowers near you. Look at each one from the outer ring to the inner, and write yes or no for each part. Flower A in this table has no stamens, so it makes no pollen.
+Collect a few flowers near you. Look at each one from the outer ring to the inner, and write yes or no for each part. <!-- CUE:focus.col-a -->Flower A in this table has no stamens, so it makes no pollen.
 
 <!-- STEP -->
 ## Other flowers differ
@@ -13,12 +13,12 @@ Flowers B, C and D are made-up examples of what you may find. B has all four par
 <!-- STEP -->
 ## Other features
 
-The table has a column for other features. In some flowers both the sepals and the petals are **fused**, which means they are joined together. Flower D is like this.
+The table has a column for other features. In some flowers both the sepals and the petals are **fused**, which means they are joined together. <!-- CUE:focus.flower-d -->Flower D is like this.
 
 <!-- STEP -->
 ## Guess the job of each part
 
-The last column asks you to guess each part's job from what you can see.
+<!-- CUE:focus.col-job -->The last column asks you to guess each part's job from what you can see.
 
 - **Sepal:** protects the bud
 - **Petal:** attracts visitors with colour and scent

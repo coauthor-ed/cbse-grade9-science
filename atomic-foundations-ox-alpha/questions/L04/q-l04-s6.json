@@ -10,11 +10,11 @@
   "tolerance": 0,
   "unit": "times",
   "explanation": {
-    "en": "10⁻¹⁰ ÷ 10⁻¹⁵ = 10⁵ = 100,000, which is one lakh. If the atom were a cricket ground 100 m across, the nucleus would be a grain of black pepper a few millimetres wide at the centre."
+    "en": "10⁻¹⁰ ÷ 10⁻¹⁵ = 10⁵ = 100,000, which is one lakh. If the atom were a cricket ground 100 m across, the nucleus would be a speck about a millimetre wide at the centre."
   },
   "hints": [
     {
-      "en": "Divide the size of the atom by the size of the nucleus. To divide powers of ten, subtract the powers."
+      "en": "Divide the size of the atom by the size of the nucleus. To divide powers of ten, subtract the powers: -10 - (-15) = 5."
     }
   ],
   "tags": [
@@ -25,6 +25,30 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "wrongValues": [
+    {
+      "value": 5,
+      "tol": 0,
+      "feedback": {
+        "en": "5 is the power of ten, not the number of times. 10⁵ means 1 followed by five zeros, which is 100,000."
+      }
+    },
+    {
+      "value": 25,
+      "tol": 0,
+      "feedback": {
+        "en": "25 comes from adding the numbers 10 and 15. To divide powers of ten, subtract the powers: 10⁻¹⁰ ÷ 10⁻¹⁵ = 10⁵."
+      }
+    },
+    {
+      "value": 1e-05,
+      "tol": 1e-09,
+      "feedback": {
+        "en": "0.00001 is 10⁻⁵, which is what you get when you divide the nucleus by the atom. The question asks how many times smaller the nucleus is, so divide the atom by the nucleus."
+      }
+    }
+  ]
 }

@@ -1,0 +1,98 @@
+{
+  "id": "q-l07-s02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "The North Pacific Gyre rotates clockwise. On which side of the ocean does warm water move towards the pole?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "On the eastern side"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Clockwise water moves towards the equator on the eastern side, so that side is cooler."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "On the western side"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Clockwise water moves north on the western side, away from the equator."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "On both sides equally"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Water that goes north on one side must come back south on the other."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "On neither side at all"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A gyre does carry warm water away from the equator, on one of its sides."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Draw a clockwise circle with north at the top. The left side, which is the western side, moves north. That side carries warm water away from the equator, and the eastern side brings cooler water back."
+  },
+  "hints": [
+    {
+      "en": "Draw a clockwise circle. Which way does the left side of it move?"
+    }
+  ],
+  "tags": [
+    "gyres",
+    "warm-currents",
+    "cold-currents"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:07.482Z",
+    "reviewedBy": "review-bar"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A clockwise circle moves north on its left side, and the left side is the west. So warm water moves away from the equator on the western side."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Warm water comes from the equator, so it must move towards the pole on the eastern side, where the Sun rises."
+      },
+      "feedback": {
+        "en": "The side does not depend on where the Sun rises. It depends on the way the gyre turns. A clockwise gyre moves north on its western side."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Water in a circle moves towards the pole on both sides in the same way."
+      },
+      "feedback": {
+        "en": "In a circle, water that goes north on one side must come back south on the other side. That is why one side is warm and the other is cooler."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

@@ -10,7 +10,8 @@
   "options": [
     {
       "id": "a",
-      "text": "It stops at once."
+      "text": "It stops at once.",
+      "misconception": "force-needed-to-keep-moving"
     },
     {
       "id": "b",
@@ -29,9 +30,10 @@
     "role": "setup"
   },
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null

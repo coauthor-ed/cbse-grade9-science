@@ -1,0 +1,145 @@
+{
+  "id": "q-bank-024",
+  "type": "semantic-descriptive@1",
+  "difficulty": "hard",
+  "topicId": "longitudinal-waves",
+  "bloomLevel": "analyse",
+  "prompt": {
+    "en": "On Diwali night, a big firecracker bursts in a lane, 30 m from Kabir's house. A moment later, his window glass rattles. Yet no wind blows from the lane, and the smoke stays near the place of the burst.\nExplain this in three points:\n1. What the burst does to the air right next to it.\n2. How this reaches the window, though the air near the firecracker does not travel there.\n3. Why the window glass rattles."
+  },
+  "rubric": [
+    {
+      "id": "burst-compression",
+      "label": {
+        "en": "Says the burst heats the air, which expands very fast and crowds the air next to it into a compression (a sudden change in density)"
+      },
+      "level1": {
+        "en": "What happens to air that is heated very fast?"
+      },
+      "clue": {
+        "en": "The hot gas expands very fast and packs the air next to it closer than average."
+      },
+      "level2Template": {
+        "en": "The burst heats the air, which expands very fast and crowds the air next to it into a ___."
+      },
+      "accepted": [
+        "compression",
+        "region of high density",
+        "high density region",
+        "crowded region"
+      ]
+    },
+    {
+      "id": "particles-stay",
+      "label": {
+        "en": "Says each air particle only vibrates about its own place and pushes the next, so the disturbance travels but the air does not"
+      },
+      "level1": {
+        "en": "Do the air particles near the firecracker travel to the window?"
+      },
+      "clue": {
+        "en": "Each particle pushes on the particles ahead of it, then moves back. Only the change in density moves on."
+      },
+      "level2Template": {
+        "en": "Each air particle only vibrates about its own ___ and pushes the next one, so the disturbance moves on while the air stays."
+      },
+      "accepted": [
+        "place",
+        "own place",
+        "position",
+        "rest position",
+        "mean position"
+      ]
+    },
+    {
+      "id": "energy-reaches-glass",
+      "label": {
+        "en": "Says the sound carries energy to the window, and this energy makes the glass vibrate"
+      },
+      "level1": {
+        "en": "What does the sound bring to the window that can move the glass?"
+      },
+      "clue": {
+        "en": "In a sound wave, energy travels, not the particles of the medium."
+      },
+      "level2Template": {
+        "en": "The sound carries ___ to the window, and this makes the glass vibrate and rattle."
+      },
+      "accepted": [
+        "energy",
+        "sound energy",
+        "the energy"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Point 1: At the burst"
+      },
+      "text": {
+        "en": "The burst heats the air, which expands very fast and crowds the air next to it into a ___."
+      },
+      "rubricId": "burst-compression"
+    },
+    {
+      "eyebrow": {
+        "en": "Point 2: On the way"
+      },
+      "text": {
+        "en": "Each air particle only vibrates about its own ___ and pushes the next one, so the disturbance moves on while the air stays."
+      },
+      "rubricId": "particles-stay"
+    },
+    {
+      "eyebrow": {
+        "en": "Point 3: At the window"
+      },
+      "text": {
+        "en": "The sound carries ___ to the window, and this makes the glass vibrate and rattle."
+      },
+      "rubricId": "energy-reaches-glass"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "The burst heats the air very fast, and the hot gas expands very fast. It crowds the air next to it into a compression: a sudden rise in density. Each particle pushes on the next and then moves back, so it only vibrates about its own place. The compression travels outward, but the air itself stays, which is why no wind blows and the smoke stays put. The sound carries energy, not air. When it reaches the window, this energy makes the glass vibrate, so it rattles."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-024.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Air heated very fast expands very fast. What does that do to the air beside it?"
+    },
+    {
+      "en": "If the air itself travelled 30 m, what would Kabir feel?"
+    },
+    {
+      "en": "In a sound wave, what travels: the particles, or the energy?"
+    }
+  ],
+  "tags": [
+    "compression",
+    "particle-oscillation",
+    "energy-transport"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: replaced the powder-heaps tube setup (a standing-wave set-up not in the chapter) and the momentum/restoring-force explanation with the L03 firecracker idea"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

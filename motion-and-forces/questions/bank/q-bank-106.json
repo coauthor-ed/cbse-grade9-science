@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-106",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "gravity-and-equal-forces",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Is each statement about gravity and equal forces true or false?"
+  },
+  "statements": [
+    {
+      "id": "1",
+      "text": {
+        "en": "The Earth pulls a fruit, and the fruit pulls the Earth with a force of equal size."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "2",
+      "text": {
+        "en": "Two objects that pull each other with equal forces always get equal accelerations."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The acceleration is a = F / m. If the masses differ, the accelerations differ."
+      }
+    },
+    {
+      "id": "3",
+      "text": {
+        "en": "The third law holds for forces without contact, such as the pull of the Earth."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "4",
+      "text": {
+        "en": "The acceleration due to the Earth's pull, g, does not depend on the mass of the object."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    }
+  ],
+  "explanation": {
+    "en": "The Earth and a fruit pull each other with equal forces, with or without contact. Equal forces do not give equal accelerations when the masses differ. The value of g is the same for every object."
+  },
+  "hints": [
+    {
+      "en": "Use a = F / m for two objects of different mass."
+    }
+  ],
+  "tags": [
+    "gravitational-force",
+    "third-law-of-motion"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:18.795Z"
+  }
+}

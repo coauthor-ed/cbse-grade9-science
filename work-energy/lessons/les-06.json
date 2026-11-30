@@ -17,7 +17,16 @@
       "blockRef": "blocks/L06/blk-l06-s03.json"
     },
     {
-      "blockRef": "questions/L06/q-l06-s01.json"
+      "blockRef": "questions/L06/q-l06-s01.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "faster-does-more-work": "detours/L06-d-faster-same-work.json",
+          "default": null
+        },
+        "unless": "retired",
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L06/blk-l06-s05.json"
@@ -41,13 +50,22 @@
       "blockRef": "questions/L06/q-l06-s04.json"
     },
     {
-      "blockRef": "blocks/L06/blk-l06-s07.json"
+      "blockRef": "questions/L06/q-l06-t01.json"
     },
     {
       "blockRef": "questions/L06/q-l06-n01.json"
     },
     {
       "blockRef": "questions/L06/q-l06-s06.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s07.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-p00.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-p01.json"
     },
     {
       "blockRef": "blocks/L06/blk-l06-a01.json"

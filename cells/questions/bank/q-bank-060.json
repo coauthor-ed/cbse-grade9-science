@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-060",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch2",
+  "topicId": "cell-theory-and-lifespan",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A new tiny organism is found in pond water. What does the cell theory say about it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It is made of non-living parts"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The cell theory says all living things are made of cells, and cells are alive."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It must have many cells"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Some living things have only one cell. The theory says one or more cells."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is made of one or more cells"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Only its largest cells are alive"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The theory does not rank cells by size. Every cell of a living thing is alive."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The cell theory says all living organisms are made up of one or more cells. This holds for the smallest organism in a pond and for a giant tree."
+  },
+  "hints": [
+    {
+      "en": "Think of a bacterium and a tree. What are both made of?"
+    }
+  ],
+  "tags": [
+    "cell-theory"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:30.800Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-033",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "organelles-and-cell-types",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "In a bacterial cell, the genetic material lies in a nucleoid with no membrane around it."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "A bacterial cell has membrane-bound organelles, such as a nucleus bounded by a membrane."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "In a prokaryotic cell, most activities take place directly in the cytoplasm."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "A typical eukaryotic cell is larger than a typical prokaryotic cell."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "A prokaryotic cell has a nucleoid, not a nucleus, and it has no membrane-bound organelles. So most of its activities take place directly in the cytoplasm. A typical eukaryotic cell is 10 to 100 micrometres across, and a typical prokaryotic cell is 1 to 10 micrometres."
+  },
+  "hints": [
+    {
+      "en": "Ask whether a membrane surrounds the genetic material in each kind of cell."
+    },
+    {
+      "en": "Think about the usual size of a prokaryotic cell and a eukaryotic cell."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19T12:37:27.026Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

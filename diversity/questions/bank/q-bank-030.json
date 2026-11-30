@@ -1,0 +1,39 @@
+{
+  "id": "q-bank-030",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "plant-groups-water-to-land",
+  "bloomLevel": "understand",
+  "prompt": { "en": "Mosses grow as a low green mat on damp ground. Explain this in two points:\n1. Why a moss stays low.\n2. Why it needs a damp place." },
+  "rubric": [
+    {
+      "id": "no-transport",
+      "label": { "en": "States that a moss has no vascular tissue (no xylem or phloem) to carry water, so water must reach each part from the surface and the plant stays low" },
+      "level1": { "en": "Does a moss have tissue that carries water up through its body?" },
+      "clue": { "en": "Rhizoids hold the moss down, but there is no xylem to lift water. Each part must stay close to the damp surface." },
+      "level2Template": { "en": "A moss has no ___ to carry water, so each part must stay close to the damp surface." },
+      "accepted": ["vascular tissue", "xylem", "transport tissue", "xylem and phloem"]
+    },
+    {
+      "id": "water-reproduction",
+      "label": { "en": "States that a moss needs water to reproduce, because its male cells must swim through water to reach the female cells" },
+      "level1": { "en": "What must the male cells of a moss do to reach the female cells?" },
+      "clue": { "en": "The male cells swim. They need a film of water on the plant." },
+      "level2Template": { "en": "A moss needs water to reproduce, because its male cells must ___ to reach the female cells." },
+      "accepted": ["swim", "swim through water", "move through water"]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "Point 1: Why it stays low" }, "text": { "en": "A moss has no ___ to carry water, so each part must stay close to the damp surface." }, "rubricId": "no-transport" },
+    { "eyebrow": { "en": "Point 2: Why it needs damp ground" }, "text": { "en": "A moss needs water to reproduce, because its male cells must ___ to reach the female cells." }, "rubricId": "water-reproduction" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "mode": "full-answer",
+  "explanation": { "en": "A moss has rhizoids, which hold it down, but no xylem or phloem. Water cannot be carried up through its body, so the plant stays low and close to the damp surface. A moss also needs water to reproduce. Its male cells must swim through water to reach the female cells. So mosses grow in moist, shady places." },
+  "hints": [
+    { "en": "Think about two needs: getting water to every part, and reproducing." }
+  ],
+  "tags": ["bryophyta", "moss", "water"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

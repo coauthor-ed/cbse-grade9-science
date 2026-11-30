@@ -1,0 +1,93 @@
+{
+  "id": "q-bank-050",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "energy-and-plastids",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A green plant stands in a dark cupboard for a day. Then it is moved into bright sunlight. Which statement about its leaf cells is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Mitochondria work in the dark. In sunlight, chloroplasts also work and mitochondria go on working."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Mitochondria release energy by day and by night. Chloroplasts need sunlight to make food."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Mitochondria work only in the dark. In sunlight, only chloroplasts work and mitochondria stop."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Mitochondria do not stop in sunlight. The cell still needs energy from food, and a chloroplast does not release it."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Chloroplasts work in the dark and in sunlight. Mitochondria work only when the cell has no sunlight."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Chloroplasts absorb sunlight to make food. In the dark they cannot do this. Mitochondria work at all times."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "All the cell's work stops in the dark. In sunlight, chloroplasts and mitochondria start together."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A living cell still has work to do in the dark, so its mitochondria go on releasing energy."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Chloroplasts make food only in the presence of sunlight. Mitochondria release energy from food and store it as ATP, so they work in the dark and in sunlight. In the dark, only the mitochondria work. In sunlight, both work."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-050-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-050-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-050-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Which organelle needs sunlight to do its job? Which one does not?"
+    },
+    {
+      "en": "A living cell needs energy at every hour of the day."
+    }
+  ],
+  "tags": [
+    "chloroplast",
+    "mitochondria",
+    "day-and-night"
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:29.438Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

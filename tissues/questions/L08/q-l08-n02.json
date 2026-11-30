@@ -40,7 +40,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "No. The pivot joint is where the skull meets the backbone. The knee bends; it does not turn from side to side."
-      }
+      },
+      "misconception": "tis-pivot-bends-like-hinge"
     },
     {
       "id": "d",
@@ -73,5 +74,33 @@
     "flags": [],
     "reviewedBy": null,
     "reviewedAt": "2026-11-02T14:28:04.000Z"
-  }
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The knee keeps the leg firm when you stand, so it must be a joint that does not move."
+      },
+      "feedback": {
+        "en": "Bones and muscles keep you standing. The knee still bends every time you sit or jump."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The knee can turn the lower leg from side to side, just as the head turns on the neck."
+      },
+      "feedback": {
+        "en": "Try it: your knee bends and straightens, but it does not turn your lower leg from side to side."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The knee and the ankle each bend and straighten in one direction, like a door, which is how a hinge moves."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

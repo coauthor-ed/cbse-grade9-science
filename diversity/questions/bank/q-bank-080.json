@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-080",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "threats-and-conservation",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "If old trees are cut, fewer young hornbills may be raised, even while adults are still seen."
+  },
+  "reason": {
+    "en": "Hornbills feed on specific fruits."
+  },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": { "en": "Both are true, but fruit does not explain the loss of young. Hornbills nest in cavities in old trees." },
+    "c": { "en": "The Reason is true: hornbills do feed on specific fruits. It just does not explain the Assertion." },
+    "d": { "en": "The Assertion is true. Hornbills raise their young in cavities in large, old trees." }
+  },
+  "explanation": {
+    "en": "Both statements are true. Hornbills nest only in large, old trees with suitable cavities. If those trees go, fewer young can be raised, while the adults may still be seen for a while. Hornbills also feed on specific fruits, but that is not why losing old trees hurts the next generation. The nesting cavities explain it."
+  },
+  "hints": [
+    { "en": "Where do hornbills raise their young?" }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": ["threats", "hornbills", "habitat-loss"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

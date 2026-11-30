@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-017",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "longitudinal-waves",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "During a science demonstration in Jaipur, Rohan stretches a flexible slinky horizontally along a smooth bench and repeatedly pushes and pulls one end. As a longitudinal wave travels horizontally from left to right, how do the individual coils of the slinky move?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "They oscillate up and down vertically, perpendicular to the direction in which the wave travels."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Up-and-down oscillation perpendicular to wave travel describes a transverse wave, not a longitudinal wave."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "They oscillate back and forth horizontally, parallel to the direction in which the wave travels."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. In a longitudinal wave, particles of the medium vibrate parallel to the direction of wave propagation."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "They travel continuously from left to right along the bench until reaching the opposite end."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Particles do not travel along with the wave; each coil vibrates about its own equilibrium position."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "They spin in small vertical circles without any back-and-forth movement."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Circular motion occurs on water surfaces, not in a purely longitudinal spring wave."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "In a longitudinal wave, the particles of the medium (or coils of the slinky) vibrate back and forth along the same direction as the wave propagates. Because the disturbance travels horizontally from left to right, each coil oscillates horizontally back and forth about its mean position."
+  },
+  "hints": [
+    {
+      "en": "Recall how the definition of a longitudinal wave relates the direction of particle vibration to the direction of wave travel."
+    }
+  ],
+  "tags": [
+    "longitudinal-wave",
+    "particle-vibration",
+    "slinky-model"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

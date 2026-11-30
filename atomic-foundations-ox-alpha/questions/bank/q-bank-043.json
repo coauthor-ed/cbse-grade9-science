@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-043",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch8",
+  "topicId": "bohr-stability",
+  "bloomLevel": "understand",
+  "stem": { "en": "These statements are about Bohr's energy levels. Is each one true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "To move up from K to L, an electron must take in energy." }, "isTrue": true, "modelCorrection": null },
+    { "id": "2", "text": { "en": "An electron in the N-shell has more energy than one in the L-shell." }, "isTrue": true, "modelCorrection": null },
+    { "id": "3", "text": { "en": "An electron falling from M to L can give out light of any energy." }, "isTrue": false, "modelCorrection": { "en": "It gives out exactly the energy difference between M and L, as one flash." } },
+    { "id": "4", "text": { "en": "An electron can stay for a while between the L and M shells." }, "isTrue": false, "modelCorrection": { "en": "An electron can be in a shell, but never between two shells." } }
+  ],
+  "explanation": { "en": "Energy rises as you go out from the nucleus, so N is above L, and going up from K needs energy. A fall gives out exactly the difference between the two levels. An electron is always in some shell, never in the gap." },
+  "hints": [
+    { "en": "Think of a staircase. Where can a ball rest, and how much does one step down give?" }
+  ],
+  "tags": ["energy-level", "jumps"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

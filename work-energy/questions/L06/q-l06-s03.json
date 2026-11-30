@@ -19,21 +19,32 @@
       "text": {
         "en": "A does more work than B on the same load."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "faster-does-more-work",
+      "feedback": {
+        "en": "A more powerful engine works faster, but the work on the load is its weight $\\times$ the height. The same load to the same height means the same work, whichever engine lifts it."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "A does less work than B, because it is faster."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "longer-means-more-work",
+      "feedback": {
+        "en": "Working faster does not mean doing less work. The work is set by the load's weight and the height, and those are the same for both engines."
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "A and B take the same time, because the job is the same."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Same work in the same time would mean the same power. But A is more powerful, so it must finish the same work sooner."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -64,5 +75,32 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-10-03T04:16:02.991Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A more powerful engine puts more work into the same load."
+      },
+      "feedback": {
+        "en": "The work is the load's weight $\\times$ the height, so it is fixed by the job, not by the engine. Power tells you how fast that work is done."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The slower engine runs longer, so it does more work."
+      },
+      "feedback": {
+        "en": "Running longer does not add work. The same load lifted to the same height always takes the same work."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The work is weight $\\times$ height for both, and $P = W/t$, so the larger $P$ needs a smaller $t$."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

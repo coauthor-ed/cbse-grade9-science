@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-105",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "gravity-and-equal-forces",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A stone falls to the ground. The stone and the Earth pull each other equally. Why is the Earth's acceleration too small to notice?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The stone pulls with less force"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The two forces are equal. The reason lies elsewhere."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The Earth is held in place"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nothing holds the Earth. The force on it gives it an acceleration, but a very small one."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "No force acts on the Earth"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The stone pulls on the Earth, so a force does act on it."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The Earth's mass is huge"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. From a = F / m, a very large mass gives a very small acceleration."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The forces on the stone and on the Earth are equal. The acceleration is a = F / m. The mass of the Earth is so large, compared with the stone, that its acceleration is too small to notice."
+  },
+  "hints": [
+    {
+      "en": "Use a = F / m. The force is the same for both. What is different?"
+    }
+  ],
+  "tags": [
+    "gravitational-force",
+    "third-law-of-motion",
+    "second-law-of-motion"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:18.668Z"
+  }
+}

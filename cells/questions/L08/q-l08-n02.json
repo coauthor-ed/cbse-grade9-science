@@ -27,6 +27,9 @@
       "isCorrect": false,
       "feedback": {
         "en": "Four cells with half the chromosomes are not normal skin cells."
+      },
+      "probe": {
+        "en": "On the meiosis slide, did the four new cells keep the parent's number of chromosomes?"
       }
     },
     {
@@ -46,7 +49,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Yes. Repair needs cells with the same chromosomes as the parent."
+        "en": "Yes, that is right."
       }
     },
     {
@@ -68,5 +71,32 @@
     {
       "en": "How many chromosomes does each cell get from meiosis?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Meiosis makes four cells at a time, and more cells always mean faster healing."
+      },
+      "feedback": {
+        "en": "More cells help only if each one is a normal skin cell. Count the chromosomes in each."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Any new cell can fill the gap in a cut, whatever its chromosomes."
+      },
+      "feedback": {
+        "en": "New skin cells need the full set of chromosomes to do a skin cell's jobs."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Meiosis halves the number of chromosomes, so the new cells would not match the parent."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

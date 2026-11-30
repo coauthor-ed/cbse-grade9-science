@@ -1,0 +1,97 @@
+{
+  "id": "q-bank-039",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "pitch-loudness-and-hearing",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Classify each sound according to the frequency band it belongs to based on the limits of human hearing."
+  },
+  "categories": [
+    {
+      "id": "cat-infrasonic",
+      "label": {
+        "en": "Infrasonic (below $20\\ \\mathrm{Hz}$)"
+      }
+    },
+    {
+      "id": "cat-audible",
+      "label": {
+        "en": "Audible to humans ($20\\ \\mathrm{Hz}$ to $20\\ 000\\ \\mathrm{Hz}$)"
+      }
+    },
+    {
+      "id": "cat-ultrasonic",
+      "label": {
+        "en": "Ultrasonic (above $20\\ 000\\ \\mathrm{Hz}$)"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-elephant",
+      "text": {
+        "en": "Very low rumbles from an elephant herd at $14\\ \\mathrm{Hz}$"
+      },
+      "correctCategoryId": "cat-infrasonic"
+    },
+    {
+      "id": "chip-earthquake",
+      "text": {
+        "en": "Seismic ground vibrations produced just before an earthquake at $8\\ \\mathrm{Hz}$"
+      },
+      "correctCategoryId": "cat-infrasonic"
+    },
+    {
+      "id": "chip-speech",
+      "text": {
+        "en": "A school teacher speaking during a classroom lesson at $350\\ \\mathrm{Hz}$"
+      },
+      "correctCategoryId": "cat-audible"
+    },
+    {
+      "id": "chip-bell",
+      "text": {
+        "en": "The clear ringing tone of a brass school bell at $1200\\ \\mathrm{Hz}$"
+      },
+      "correctCategoryId": "cat-audible"
+    },
+    {
+      "id": "chip-bat",
+      "text": {
+        "en": "Short clicks a hunting bat sends out at $50\\ \\mathrm{kHz}$"
+      },
+      "correctCategoryId": "cat-ultrasonic"
+    },
+    {
+      "id": "chip-sonar",
+      "text": {
+        "en": "Pulses from a hospital scanner that shows organs, at $2\\ 000\\ 000\\ \\mathrm{Hz}$"
+      },
+      "correctCategoryId": "cat-ultrasonic"
+    }
+  ],
+  "explanation": {
+    "en": "The normal human audible range spans from $20\\ \\mathrm{Hz}$ to $20\\ 000\\ \\mathrm{Hz}$ ($20\\ \\mathrm{kHz}$). Sounds below $20\\ \\mathrm{Hz}$ are infrasonic; examples include elephant rumbles ($14\\ \\mathrm{Hz}$) and early seismic waves ($8\\ \\mathrm{Hz}$). Sounds between $20\\ \\mathrm{Hz}$ and $20\\ 000\\ \\mathrm{Hz}$ are audible; examples include human speech ($350\\ \\mathrm{Hz}$) and a brass bell ($1200\\ \\mathrm{Hz}$). Sounds above $20\\ 000\\ \\mathrm{Hz}$ are ultrasonic; examples include bat clicks ($50\\ \\mathrm{kHz}$) and the pulses of a hospital scanner ($2\\ 000\\ 000\\ \\mathrm{Hz}$)."
+  },
+  "hints": [
+    {
+      "en": "Check whether each frequency is below $20\\ \\mathrm{Hz}$, between $20\\ \\mathrm{Hz}$ and $20\\ 000\\ \\mathrm{Hz}$, or above $20\\ 000\\ \\mathrm{Hz}$ ($20\\ \\mathrm{kHz}$)."
+    }
+  ],
+  "tags": [
+    "infrasound",
+    "audible-range",
+    "ultrasound",
+    "classification"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: 'echolocation' (L07) and MHz (not in chapter) removed from chips and explanation; elephant chip no longer claims communication (source: elephants detect infrasound); key unchanged"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

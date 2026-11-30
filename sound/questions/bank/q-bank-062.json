@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-062",
+  "type": "statement-judgment@1",
+  "difficulty": "olympiad",
+  "topicId": "wave-characteristics-and-speed",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A loudspeaker plays a steady note in air, where sound travels at $340$ m/s. Points P and Q lie on a straight line from the speaker, and Q is $1.70$ m farther from the speaker than P. At P, the middle of a compression passes once every $2$ ms ($0.002$ s). At one instant, the middle of a compression is exactly at P. Mark each statement true or false."
+  },
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "The wavelength of this sound is $0.68$ m."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "The air particles that were at P at that instant reach Q $5$ ms later."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "At that same instant, the middle of a rarefaction is at Q."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "$1$ ms after that instant, the middle of a rarefaction is still at Q."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "A compression passes P every $2$ ms, so the time period is $0.002$ s and the wavelength is $340 \\times 0.002 = 0.68$ m. Q is $1.70 / 0.68 = 2.5$ wavelengths beyond P. Two whole wavelengths bring you to another compression, and the extra half wavelength brings you to a rarefaction, so a rarefaction is at Q. In $1$ ms (half a period) the wave moves $340 \\times 0.001 = 0.34$ m, half a wavelength, so the compression that was $0.34$ m before Q arrives at Q. The particles do not travel from P to Q: each one only moves to and fro about its own place. The $5$ ms is the time the disturbance takes to cover $1.70$ m."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-062.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "The time between two compressions at one place is the time period. Use $\\lambda = v \\times T$."
+    },
+    {
+      "en": "How many wavelengths is $1.70$ m? What lies half a wavelength from the middle of a compression?"
+    },
+    {
+      "en": "In half a period, how far does the wave move? And do the air particles travel with the wave?"
+    }
+  ],
+  "tags": [
+    "wavelength",
+    "time-period",
+    "compression",
+    "rarefaction",
+    "olympiad"
+  ],
+  "estimatedTimeSec": 210,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 olympiad tier 2026-11-19"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

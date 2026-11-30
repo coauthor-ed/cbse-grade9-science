@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-071",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "friction",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Asha pushes a heavy box on the floor with a force of 25 N. The box does not move. Which statement is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The friction is 0 N, because the box is at rest."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The friction is not zero. The floor acts on the box against the push."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The friction is less than 25 N, so the box moves."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "If the friction were smaller than the push, a net force would act forward and the box would move."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The friction is more than 25 N, so a net force acts backward."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A backward net force would make the box move backward. The box stays at rest."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The friction is 25 N, so the net force is zero."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The friction is as large as the push, so the forces are balanced and the box stays at rest."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The box is at rest, so the net force on it is zero. Friction acts opposite to the push and is as large as the push, which is 25 N. The box moves only when the push becomes larger than the friction."
+  },
+  "hints": [
+    {
+      "en": "The box does not move. What is the net force on it?"
+    }
+  ],
+  "tags": [
+    "friction",
+    "balanced-forces"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:14.411Z"
+  }
+}

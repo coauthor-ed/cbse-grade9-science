@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-084",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch9",
+  "topicId": "covalent-bonds",
+  "bloomLevel": "analyze",
+  "assertion": { "en": "The two atoms in an oxygen molecule, O\u2082, are joined by a double bond." },
+  "reason": { "en": "Each oxygen atom has only 2 valence electrons, and it shares both of them." },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": { "en": "The Reason is false. Oxygen is 2,6, so it has 6 valence electrons, not 2. It needs 2 more to make 8." },
+    "b": { "en": "The Reason is false. An oxygen atom has 6 valence electrons. The number 2 is how many more it needs." },
+    "d": { "en": "The Assertion is true. Two oxygen atoms share two pairs of electrons, which is a double bond, O=O." }
+  },
+  "explanation": { "en": "Oxygen is 2,6, so it has 6 valence electrons. It needs 2 more to complete its octet. So each oxygen atom shares 2 electrons, and the atoms share two pairs. Two shared pairs make a double bond, O=O. The Assertion is true. The Reason is false, because oxygen has 6 valence electrons, not 2." },
+  "hints": [
+    { "en": "Write oxygen's configuration. Does 2 tell you what it has, or what it needs?" }
+  ],
+  "tags": ["covalent-bond", "double-bond", "oxygen"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

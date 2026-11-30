@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-015",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "crystallization",
+  "bloomLevel": "apply",
+  "stem": { "en": "The solubility of potassium nitrate is 106 g per 100 g of water at 60 \u00b0C and 32 g at 20 \u00b0C. A saturated solution in 200 g of water cools from 60 \u00b0C to 20 \u00b0C. How many grams of crystals form?" },
+  "expectedValue": 148,
+  "tolerance": 0.05,
+  "unit": "g",
+  "wrongValues": [
+    { "value": 74, "feedback": { "en": "This is the answer for 100 g of water. Here there is 200 g, so double both values first." } }
+  ],
+  "explanation": { "en": "200 g of water is twice 100 g. At 60 \u00b0C it holds 2 x 106 g = 212 g. At 20 \u00b0C it can keep only 2 x 32 g = 64 g dissolved. So 212 g - 64 g = 148 g comes out as crystals." },
+  "hints": [
+    { "en": "The table values are for 100 g of water. How much does 200 g hold at each temperature?" },
+    { "en": "What comes out is what was dissolved minus what can stay dissolved." }
+  ],
+  "tags": ["crystallization", "solubility", "table"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten (dead feedback map); covers mass that crystallizes on cooling"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

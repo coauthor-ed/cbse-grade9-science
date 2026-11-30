@@ -1,0 +1,29 @@
+{
+  "id": "q-bank-017",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch8",
+  "topicId": "electron-discovery",
+  "bloomLevel": "understand",
+  "stem": { "en": "Each observation from the cathode ray tube showed one thing. Sort each observation by what it showed." },
+  "categories": [
+    { "id": "negative", "label": { "en": "The rays carry negative charge" } },
+    { "id": "every-atom", "label": { "en": "Electrons are in every atom" } },
+    { "id": "light-mass", "label": { "en": "Electrons are far lighter than atoms" } }
+  ],
+  "chips": [
+    { "id": "chip-bend-positive", "text": { "en": "The rays bend towards the positive plate" }, "correctCategoryId": "negative" },
+    { "id": "chip-away-negative", "text": { "en": "The rays bend away from the negative plate" }, "correctCategoryId": "negative" },
+    { "id": "chip-metals", "text": { "en": "A copper, aluminium or gold cathode gives the same rays" }, "correctCategoryId": "every-atom" },
+    { "id": "chip-gases", "text": { "en": "Hydrogen, air or carbon dioxide in the tube gives the same rays" }, "correctCategoryId": "every-atom" },
+    { "id": "chip-spot", "text": { "en": "The glowing spot moves a long way when the plates are on" }, "correctCategoryId": "light-mass" },
+    { "id": "chip-hydrogen", "text": { "en": "A charged hydrogen atom hardly bends under the same push" }, "correctCategoryId": "light-mass" }
+  ],
+  "explanation": { "en": "Opposite charges attract and like charges repel. So bending towards the positive plate, or away from the negative one, shows negative charge. The rays stay the same whatever the metal or gas, so they come from all atoms. The same push bends a light particle more than a heavy one. The rays bend far more than a charged hydrogen atom, so electrons are far lighter." },
+  "hints": [
+    { "en": "Which observations change the metal or the gas? Which compare how far things bend?" }
+  ],
+  "tags": ["cathode-rays", "electron", "evidence"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

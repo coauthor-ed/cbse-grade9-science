@@ -96,7 +96,7 @@ function rootSvg(cx, top, wd, t, o = {}) {
       if (dividing) row += `<path d="M${n1(cxm - nr * 1.1)} ${n1(cym)}h${n1(nr * 2.2)}" ${stroke(mx('series-5', INK, 60), 3.2)}/><path d="M${n1(cxm - nr)} ${n1(cym - 3)}l${n1(nr * 0.4)} 6M${n1(cxm)} ${n1(cym - 3)}v6M${n1(cxm + nr)} ${n1(cym - 3)}l${n1(-nr * 0.4)} 6" ${stroke(mx('series-5', INK, 50), 1.6)}/>`;
       else row += `<circle cx="${n1(nx)}" cy="${n1(ny)}" r="${n1(nr)}" style="fill:url(#cw-nuc) ${T('series-5')};stroke:${mx('series-5', INK, 55)};stroke-width:1"/><circle cx="${n1(nx - nr * 0.3)}" cy="${n1(ny - nr * 0.3)}" r="${n1(nr * 0.26)}" style="fill:${W_};opacity:.5"/>`;
     }
-    s += `<g opacity="${op(z)}">${row}</g>`;
+    s += `<g${o.tag && o.tag[z] ? ` data-narr="${o.tag[z]}"` : ''} opacity="${op(z)}">${row}</g>`;
   }
   // grain over the dense meristem
   s += `<rect x="${n1(cx - wd / 2)}" y="${n1(Y(MER))}" width="${n1(wd)}" height="${n1(MER - CAP)}" style="fill:${mx('series-5', INK, 60)};opacity:${n1(0.22 * op('mer'))};filter:url(#cw-grain)"/>`;
@@ -227,7 +227,9 @@ export class RootTipGrowth extends SvgScene {
       const K = step === 0 ? 1.9 : 1.36, cx = W * (P ? 0.4 : 0.47), wd0 = P ? 112 : 146, wd = wd0 * K, L = L0 + V * t;
       const dim = step === 0 ? (z) => z === 'elo' || z === 'mat' : (z) => z === 'cap';
       const rTop = step === 0 ? H - 30 - L * K : top;
-      const r0 = rootSvg(cx, rTop, wd0, t, { id: 'r1', dim, cols: P ? 6 : 7 });
+      // focus ids per zone, beat 2 only: the cells that grow longer, and the cells that have stopped
+      const zoneTag = step === 1 ? { elo: 'growing', mat: 'stopped' } : null;
+      const r0 = rootSvg(cx, rTop, wd0, t, { id: 'r1', dim, cols: P ? 6 : 7, tag: zoneTag });
       const r = { tipY: rTop + (r0.tipY - rTop) * K };
       if (!P) { const sd = seedling(80, 80, t, 0.9); s += sd.svg + `<rect x="${n1(sd.tip[0] - 14)}" y="${n1(sd.tip[1] - 34)}" width="28" height="42" rx="6" ${stroke(INK, 2.6, 'stroke-dasharray:5 4')}/><path d="M${n1(sd.tip[0] + 14)} ${n1(sd.tip[1] - 34)}L${n1(cx - wd / 2 - 8)} ${n1(Math.max(14, rTop + 20))}M${n1(sd.tip[0] + 14)} ${n1(sd.tip[1] + 8)}L${n1(cx - wd / 2 - 8)} ${n1(r.tipY)}" ${stroke(W_, 2, 'stroke-dasharray:6 5;opacity:.7')}/>`; over += chip('the seedling', 80, 18, { tone: 'plain', cls: 'sv-chip--sm' }); }
       s += `<g transform="translate(${n1(cx * (1 - K))} ${n1(rTop * (1 - K))}) scale(${K})">${r0.svg}</g>`;

@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-052",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "topicId": "ocean-currents-gulf-stream",
+  "chapterId": "iesc1-ch13",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "Many ports on the north-western coast of Europe stay free of ice in winter, even though they lie at high latitudes."
+  },
+  "reason": {
+    "en": "The North Atlantic Drift carries warm water towards that coast."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "a": {
+      "en": "Yes. Both statements are true, and the warm water explains why the ports stay free of ice."
+    },
+    "b": {
+      "en": "Both statements are true, but look again: the warm water of the Drift is exactly what keeps the ports free of ice."
+    },
+    "c": {
+      "en": "The Reason is true. The North Atlantic Drift is a warm current that flows towards north-western Europe."
+    },
+    "d": {
+      "en": "The Assertion is true. The warm current keeps many ports free of ice in winter."
+    }
+  },
+  "explanation": {
+    "en": "The North Atlantic Drift, an extension of the Gulf Stream, carries warm water towards the north-western coast of Europe. This keeps many ports free of ice in winter, even at high latitudes, so the Reason explains the Assertion."
+  },
+  "hints": [
+    {
+      "en": "Check that each statement is true. Then ask whether the warm water could keep ports free of ice."
+    }
+  ],
+  "tags": [
+    "north-atlantic-drift",
+    "gulf-stream",
+    "climate"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

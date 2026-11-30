@@ -24,7 +24,16 @@
       "blockRef": "blocks/L15/blk-l15-s10.json"
     },
     {
-      "blockRef": "questions/L15/q-l15-s6.json"
+      "blockRef": "questions/L15/q-l15-s6.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "bigger-object-bigger-force": "detours/L15-d-loaded-cart.json",
+          "default": null
+        },
+        "rejoin": "retry",
+        "unless": "retired"
+      }
     },
     {
       "blockRef": "questions/L15/q-l15-n01.json"
@@ -59,9 +68,10 @@
   ],
   "flow": {},
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null

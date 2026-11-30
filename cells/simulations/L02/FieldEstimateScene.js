@@ -50,7 +50,7 @@ export class FieldEstimateScene extends SvgScene {
       body += `<path d="M${n1(x0)} ${n1(cy)}H${n1(x0 + 2 * R)}" ${stroke(T('magma'), 2.2)}/>`;
       for (let i = 5; i <= counted; i += 5) if (x0 + (i - 0.5) * cw + 16 < cx + Math.sqrt(R * R - 625) - 4) body += label(x0 + (i - 0.5) * cw, cy + 25, String(i), { size: P ? 16 : 19, display: true });
     }
-    s += eyepiece(W, H, cx, cy, R, body, { id: `fe${step}`, tint: 'pale' });
+    s += eyepiece(W, H, cx, cy, R, `<g data-narr="${step <= 1 ? 'field' : 'cells'}">${body}</g>`, { id: `fe${step}`, tint: 'pale' });
     const ty = cy + R + (P ? 48 : 44);
     const line = [`field width: ${FIELD_MM} mm`, `${FIELD_MM} x 1000 = ${UM} \u00b5m`, `${N1} cells along the line`, `${UM} \u00b5m / ${N1} = ${UM / N1} \u00b5m`][step] ?? (this._n < N2 ? `counted so far: ${this._n}` : `${UM} \u00b5m / ${N2} = ${UM / N2} \u00b5m`);
     s += label(W / 2, ty, line, { size: P ? 20 : 24, display: true });

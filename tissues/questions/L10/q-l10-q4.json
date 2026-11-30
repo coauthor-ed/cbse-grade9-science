@@ -30,6 +30,10 @@
       "isCorrect": false,
       "feedback": {
         "en": "No. Tissue culture is used because it usually gives plants just like the parent. Here only a few plants differ."
+      },
+      "misconception": "tis-clones-differ",
+      "probe": {
+        "en": "How many of the thousands of plants had odd petals?"
       }
     },
     {
@@ -76,5 +80,32 @@
     "importBatchId": "sprint-duolingo-kurzgesagt",
     "convertedFrom": "semantic-descriptive@1",
     "reviewedAt": "2026-08-31T00:00:00.000Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "No two cells are ever alike, so every plant from culture differs from the parent."
+      },
+      "feedback": {
+        "en": "Look at the numbers in the question again. How many plants were odd?"
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Most plants match the parent, so the few odd ones point to a rare change in a few cells."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Plants grown without soil miss some minerals, so their flowers come out odd."
+      },
+      "feedback": {
+        "en": "The nutrient medium gives the minerals. Would a lack of them change only a few plants?"
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

@@ -33,6 +33,6 @@ The fluid nourishes the sperm, and it helps them stay active and move.
 <!-- STEP -->
 ## Head and tail
 
-Each sperm has a head, which contains its genetic material, and a long tail, which helps it swim towards the egg.
+Each <!-- CUE:focus.sperm -->sperm has a head, which contains its genetic material, and a long tail, which helps it swim towards the egg.
 
-Tap a part below to light it on the figure, and say its job aloud before you move on.
+<!-- CUE:focus.all -->Tap a part below to light it on the figure, and say its job aloud before you move on.

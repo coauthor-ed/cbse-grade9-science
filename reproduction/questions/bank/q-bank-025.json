@@ -1,0 +1,91 @@
+{
+  "id": "q-bank-025",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "flower-structure-and-whorls",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Anu opens a china rose flower and lists what she finds. Sort each thing by where it belongs."
+  },
+  "categories": [
+    {
+      "id": "male-organ",
+      "label": {
+        "en": "Part of the stamen"
+      }
+    },
+    {
+      "id": "female-organ",
+      "label": {
+        "en": "Part of the pistil"
+      }
+    },
+    {
+      "id": "outer-rings",
+      "label": {
+        "en": "Not part of either"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "Pollen grains that hold male gametes"
+      },
+      "correctCategoryId": "male-organ"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "A thin stalk with a head full of pollen"
+      },
+      "correctCategoryId": "male-organ"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "A thin long tube below a sticky tip"
+      },
+      "correctCategoryId": "female-organ"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "Ovules, each with an egg cell"
+      },
+      "correctCategoryId": "female-organ"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "Green parts that wrapped the bud"
+      },
+      "correctCategoryId": "outer-rings"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "Large red parts that draw insects"
+      },
+      "correctCategoryId": "outer-rings"
+    }
+  ],
+  "explanation": {
+    "en": "The stamen is the male part: a filament holds up the anther, which makes pollen grains with male gametes. The pistil is the female part: the sticky stigma, the thin style, and the ovary with its ovules, each holding an egg cell. The sepals and petals belong to neither. Sepals protect the bud, and petals attract insects with colour and scent."
+  },
+  "hints": [
+    {
+      "en": "Ask whether each thing makes pollen, holds the egg, or does neither."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: chips rebuilt as descriptions (pollen, filament+anther, style, ovules, sepals, petals) and sorted by organ, away from the six named chips of L04 s04; no 'pollinator'"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

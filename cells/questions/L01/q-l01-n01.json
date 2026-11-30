@@ -32,12 +32,13 @@
     {
       "id": "c",
       "text": {
-        "en": "The water in the springs is as old as the first cells."
+        "en": "Nothing can live in water this hot, so the springs show the Earth before life began."
       },
       "isCorrect": false,
       "feedback": {
-        "en": "The age of the water is not the point. Think about what the conditions are like."
-      }
+        "en": "One-celled organisms do live in this hot water. Think about what the conditions there are like."
+      },
+      "misconception": "heat-kills-all-life"
     },
     {
       "id": "d",
@@ -52,7 +53,7 @@
   ],
   "correctOptionId": "b",
   "explanation": {
-    "en": "**Why \"conditions seem similar to the early Earth\" is right**\n\nThe water is nearly at boiling point, and the environment changes. Conditions like these seem similar to those on Earth about 3.5 billion years ago, so the springs may hold clues about early life.\n\n**Why the others are not**\n\n- **The only place with bacteria** - bacteria are found in many places.\n- **Water as old as the first cells** - nothing tells us the age of the water.\n- **Large old animals** - the organisms here are mostly single-celled thermophiles."
+    "en": "**Why \"conditions seem similar to the early Earth\" is right**\n\nThe water is nearly at boiling point, and the environment changes. Conditions like these seem similar to those on Earth about 3.5 billion years ago, so the springs may hold clues about early life.\n\n**Why the others are not**\n\n- **The only place with bacteria** - bacteria are found in many places.\n- **Nothing can live there** - one-celled organisms live in the springs, so they are not a picture of a lifeless Earth.\n- **Large old animals** - the organisms here are mostly single-celled thermophiles."
   },
   "hints": [
     {
@@ -71,5 +72,32 @@
     "flags": [],
     "reviewedAt": "2026-11-02T09:14:33.000Z",
     "reviewedBy": "owner"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Bacteria are found only in very hot places like these, so the springs must be where they began."
+      },
+      "feedback": {
+        "en": "Bacteria live almost everywhere, not only in hot springs."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The nearly boiling water seems like the early Earth, so the springs may hold clues about the first cells."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "No living thing can stand water near boiling, so the springs show what the Earth was like with no life."
+      },
+      "feedback": {
+        "en": "One-celled organisms do live in this water."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

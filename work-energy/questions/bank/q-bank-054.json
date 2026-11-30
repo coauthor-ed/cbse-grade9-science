@@ -1,0 +1,83 @@
+{
+  "id": "q-bank-054",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "simple-machines-pulleys-inclines",
+  "bloomLevel": "apply",
+  "passageTitle": {
+    "en": "Two ramps for a school entrance (illustrative data)"
+  },
+  "passage": {
+    "en": "A school entrance is $1.0\\ \\mathrm{m}$ above the ground. Students test two ramps up to it. They pull a cart of weight $600\\ \\mathrm{N}$ up each ramp at a steady speed with a spring balance. The numbers below are illustrative.\n\n| Ramp | Length (m) | Height (m) | Measured pull (N) |\n| :---: | :---: | :---: | :---: |\n| A | 3.0 | 1.0 | 250 |\n| B | 5.0 | 1.0 | 140 |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-054-i1",
+        "type": "mcq-single@2",
+        "stem": { "en": "For smooth ramps, which ramp has the larger mechanical advantage, and what is the cost?" },
+        "options": [
+          { "id": "a", "text": { "en": "Both the same; same height" }, "feedback": { "en": "For a ramp, $\\text{MA} = \\text{length}/\\text{height}$. The lengths differ, so the MAs differ: $3$ and $5$." } },
+          { "id": "b", "text": { "en": "A, $3$; shorter ramp is easier" }, "feedback": { "en": "Ramp A has $\\text{MA} = 3$, but B has $5$. The longer ramp needs less force." } },
+          { "id": "c", "text": { "en": "B, $5$; cart goes a longer way" }, "feedback": { "en": "Right. $\\text{MA} = 5.0/1.0 = 5$. The force is smaller, but the cart moves $5\\ \\mathrm{m}$ instead of $3\\ \\mathrm{m}$." } },
+          { "id": "d", "text": { "en": "B, $5$; cart goes a shorter way" }, "feedback": { "en": "Ramp B is $5\\ \\mathrm{m}$ long, the longer of the two. Less force means a longer distance." } }
+        ],
+        "correctOptionId": "c",
+        "explanation": { "en": "For a smooth ramp, $\\text{MA} = \\text{length}/\\text{height}$. Ramp A: $3.0/1.0 = 3$. Ramp B: $5.0/1.0 = 5$. B needs less force, but the cart must travel the longer distance." },
+        "hints": [ { "en": "For a ramp, $\\text{MA} = \\text{length}/\\text{height}$." } ]
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-054-i2",
+        "type": "numeric-value@1",
+        "stem": { "en": "If Ramp B were perfectly smooth, what pull, in newtons, would move the cart up it at a steady speed?" },
+        "expectedValue": 120,
+        "tolerance": 0.5,
+        "unit": "N",
+        "explanation": { "en": "Work along the ramp equals work against gravity: $F \\times 5.0 = 600 \\times 1.0$. So $F = 600/5 = 120\\ \\mathrm{N}$." },
+        "hints": [ { "en": "Pull x length = weight x height." } ],
+        "wrongValues": [ {"value": 140, "feedback": {"en": "This is the measured pull on Ramp B, which has friction. A smooth ramp needs less."}}, {"value": 200, "feedback": {"en": "This uses the $3.0\\ \\mathrm{m}$ length of Ramp A. Ramp B is $5.0\\ \\mathrm{m}$ long."}}, {"value": 3000, "feedback": {"en": "This multiplies the weight by the length. Pull times length equals weight times height."}} ]
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-054-i3",
+        "type": "numeric-value@1",
+        "stem": { "en": "Using the measured pull on Ramp A, find its mechanical advantage in real use (load divided by effort)." },
+        "expectedValue": 2.4,
+        "tolerance": 0.05,
+        "explanation": { "en": "$\\text{MA} = \\text{load}/\\text{effort} = 600/250 = 2.4$. It is less than the smooth-ramp value of $3$ because of friction." },
+        "hints": [ { "en": "Divide the weight of the cart by the measured pull on Ramp A." } ],
+        "wrongValues": [ {"value": 0.42, "feedback": {"en": "This divides effort by load. Mechanical advantage is load divided by effort."}}, {"value": 3, "feedback": {"en": "This is the value for a smooth ramp. Use the measured pull of $250\\ \\mathrm{N}$."}} ]
+      }
+    },
+    {
+      "id": "i4",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-054-i4",
+        "type": "mcq-single@2",
+        "stem": { "en": "On Ramp A, compare the work done by the pull with the work needed to lift the cart straight up. Where does any extra go?" },
+        "options": [
+          { "id": "a", "text": { "en": "$750\\ \\mathrm{J}$ vs $600\\ \\mathrm{J}$; $150\\ \\mathrm{J}$ to heat" }, "feedback": { "en": "Right. Pull: $250 \\times 3.0 = 750\\ \\mathrm{J}$. Straight lift: $600 \\times 1.0 = 600\\ \\mathrm{J}$. Friction turns the extra $150\\ \\mathrm{J}$ into heat." } },
+          { "id": "b", "text": { "en": "$600\\ \\mathrm{J}$ both; nothing extra" }, "feedback": { "en": "That is true only for a smooth ramp. The measured pull is $250\\ \\mathrm{N}$, more than $200\\ \\mathrm{N}$, so friction acts." } },
+          { "id": "c", "text": { "en": "$250\\ \\mathrm{J}$; the ramp saves $350\\ \\mathrm{J}$" }, "feedback": { "en": "$250$ is the force in newtons. Work is force x distance, $250 \\times 3.0 = 750\\ \\mathrm{J}$. A ramp never saves work." } },
+          { "id": "d", "text": { "en": "$1500\\ \\mathrm{J}$; $900\\ \\mathrm{J}$ to heat" }, "feedback": { "en": "$1500\\ \\mathrm{J}$ would be $300\\ \\mathrm{N}$ over $5.0\\ \\mathrm{m}$. On Ramp A the pull is $250\\ \\mathrm{N}$ over $3.0\\ \\mathrm{m}$." } }
+        ],
+        "correctOptionId": "a",
+        "explanation": { "en": "Work by the pull on Ramp A $= 250 \\times 3.0 = 750\\ \\mathrm{J}$. Work to lift straight up $= 600 \\times 1.0 = 600\\ \\mathrm{J}$. The extra $150\\ \\mathrm{J}$ is done against friction and becomes heat." },
+        "hints": [ { "en": "Work = force x distance, for the ramp and for a straight lift." } ]
+      }
+    }
+  ],
+  "tags": ["inclined-plane", "mechanical-advantage", "friction", "case-study"],
+  "estimatedTimeSec": 300,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

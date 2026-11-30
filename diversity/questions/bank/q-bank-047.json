@@ -1,0 +1,33 @@
+{
+  "id": "q-bank-047",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "animal-phyla-and-chordates",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Each card names an animal and its main features. Sort each animal into its phylum."
+  },
+  "categories": [
+    { "id": "annelida", "label": { "en": "Annelida" } },
+    { "id": "arthropoda", "label": { "en": "Arthropoda" } },
+    { "id": "mollusca", "label": { "en": "Mollusca" } },
+    { "id": "echinodermata", "label": { "en": "Echinodermata" } }
+  ],
+  "chips": [
+    { "id": "chip-leech", "text": { "en": "Leech: soft, segmented, no legs" }, "correctCategoryId": "annelida" },
+    { "id": "chip-prawn", "text": { "en": "Prawn: jointed legs, hard cover" }, "correctCategoryId": "arthropoda" },
+    { "id": "chip-spider", "text": { "en": "Spider: eight jointed legs" }, "correctCategoryId": "arthropoda" },
+    { "id": "chip-snail", "text": { "en": "Snail: muscular foot, shell" }, "correctCategoryId": "mollusca" },
+    { "id": "chip-octopus", "text": { "en": "Octopus: soft body, no shell" }, "correctCategoryId": "mollusca" },
+    { "id": "chip-urchin", "text": { "en": "Sea urchin: spiny, plates inside" }, "correctCategoryId": "echinodermata" }
+  ],
+  "explanation": {
+    "en": "A leech is a segmented worm with no legs, so it is in Annelida. A prawn and a spider have jointed legs and a hard outer skeleton, so both are in Arthropoda. A snail and an octopus are molluscs: soft bodies with a muscular foot, with or without a shell. A sea urchin has spiny skin and a hard skeleton inside, so it is in Echinodermata."
+  },
+  "hints": [
+    { "en": "Jointed legs point to one phylum. A shell is not the test for a mollusc." }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": ["annelida", "arthropoda", "mollusca", "echinodermata"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

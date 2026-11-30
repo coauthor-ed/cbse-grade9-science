@@ -1,0 +1,473 @@
+{
+  "id": "q-l17-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "TODO-science-pulley-problems-g9",
+  "board": "CBSE",
+  "bloomLevel": "analyze",
+  "hero": {
+    "en": "blocks"
+  },
+  "title": {
+    "en": "The table and the hanging block"
+  },
+  "stem": {
+    "en": "A block rests on a smooth, level table. A light string tied to it runs over a light, smooth pulley at the edge of the table and down to a second block that hangs above the floor. The blocks are let go from rest.\n\n- Mass of the block on the table: {{p.m1}} kg\n- Mass of the hanging block: {{p.m2}} kg\n- Height of the hanging block above the floor: {{p.h}} m\n\nTake $g = {{p.g}}\\,\\text{N/kg}$."
+  },
+  "params": {
+    "m1": 5,
+    "m2": 2,
+    "h": 0.35,
+    "g": 9.8,
+    "u": 0
+  },
+  "simulation": {
+    "src": "simulations/L17/TablePulleyProblemScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The table is smooth, so no friction acts on the table block. Nothing has been measured yet: you know only the two masses and the drop."
+      },
+      "ask": {
+        "en": "How do you find the acceleration of the blocks, in $\\text{m/s}^2$?"
+      },
+      "options": [
+        {
+          "id": "free",
+          "method": "free",
+          "kind": "trap",
+          "misconception": "hanging-mass-falls-freely",
+          "label": {
+            "en": "$a = g$, as for a falling body"
+          },
+          "work": [
+            {
+              "en": "The hanging block is let go above the floor, so treat it as a falling body"
+            },
+            {
+              "en": "A body falling freely speeds up at $g = {{p.g}}\\,\\text{m/s}^2$"
+            },
+            {
+              "en": "$a = {{claim.a}}\\,\\text{m/s}^2$"
+            }
+          ],
+          "result": {
+            "en": "It says $a = {{claim.a}}\\,\\text{m/s}^2$."
+          },
+          "contradiction": {
+            "en": "The hanging block is not falling on its own: the string pulls up on it while it drags the {{p.m1}} kg block along the table. Its weight, ${{truth.drive}}\\,\\text{N}$, has to speed up both blocks, ${{truth.mtot}}\\,\\text{kg}$ in all, so $a = {{truth.drive}} \\div {{truth.mtot}} = {{truth.a}}\\,\\text{m/s}^2$."
+          }
+        },
+        {
+          "id": "sys",
+          "method": "sys",
+          "kind": "right",
+          "label": {
+            "en": "$a = \\dfrac{m_2 g}{m_1 + m_2}$"
+          },
+          "work": [
+            {
+              "en": "The pull that drives the blocks is the weight of the hanging block: $m_2 g = {{p.m2}} \\times {{p.g}} = {{truth.drive}}\\,\\text{N}$"
+            },
+            {
+              "en": "The string ties the blocks, so they move together: total mass $= {{p.m1}} + {{p.m2}} = {{truth.mtot}}\\,\\text{kg}$"
+            },
+            {
+              "en": "$a = \\dfrac{ {{truth.drive}} }{ {{truth.mtot}} }$"
+            },
+            {
+              "en": "$a = {{truth.a}}\\,\\text{m/s}^2$"
+            }
+          ],
+          "result": {
+            "en": "The weight of the hanging block speeds up both blocks at $a = {{truth.a}}\\,\\text{m/s}^2$."
+          }
+        },
+        {
+          "id": "onemass",
+          "method": "onemass",
+          "kind": "trap",
+          "misconception": "system-acceleration-uses-one-mass",
+          "label": {
+            "en": "$a = \\dfrac{m_2 g}{m_1}$"
+          },
+          "work": [
+            {
+              "en": "The pull is the weight of the hanging block: $m_2 g = {{p.m2}} \\times {{p.g}} = {{claim.drive}}\\,\\text{N}$"
+            },
+            {
+              "en": "It pulls the table block, so use the table block's mass, ${{p.m1}}\\,\\text{kg}$"
+            },
+            {
+              "en": "$a = \\dfrac{ {{claim.drive}} }{ {{p.m1}} }$"
+            },
+            {
+              "en": "$a = {{claim.a}}\\,\\text{m/s}^2$"
+            }
+          ],
+          "result": {
+            "en": "It says $a = {{claim.a}}\\,\\text{m/s}^2$."
+          },
+          "contradiction": {
+            "en": "The same pull also has to speed up the hanging block, because the two blocks move together on one string. So the mass to use is ${{p.m1}} + {{p.m2}} = {{truth.mtot}}\\,\\text{kg}$, and $a = {{truth.drive}} \\div {{truth.mtot}} = {{truth.a}}\\,\\text{m/s}^2$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Now you know the acceleration of the blocks. The string pulls the table block along the table and pulls up on the hanging block."
+      },
+      "ask": {
+        "en": "How do you find the tension in the string, in newtons?"
+      },
+      "options": [
+        {
+          "id": "table",
+          "method": "table",
+          "kind": "right",
+          "label": {
+            "en": "$T = m_1 a$, from the forces on the table block"
+          },
+          "work": [
+            {
+              "en": "Along the table, the only force on the table block is the pull of the string, $T$. The table is smooth, so there is no friction"
+            },
+            {
+              "en": "$T = m_1 a = {{p.m1}} \\times {{truth.a}}$"
+            },
+            {
+              "en": "$T = {{truth.T}}\\,\\text{N}$"
+            },
+            {
+              "en": "Check on the hanging block: net force $= m_2 g - T = {{truth.drive}} - {{truth.T}} = {{truth.net2}}\\,\\text{N}$, and $m_2 a = {{p.m2}} \\times {{truth.a}} = {{truth.net2}}\\,\\text{N}$"
+            }
+          ],
+          "result": {
+            "en": "The string pulls on each block with $T = {{truth.T}}\\,\\text{N}$."
+          }
+        },
+        {
+          "id": "weight",
+          "method": "weight",
+          "kind": "trap",
+          "misconception": "tension-equals-weight-always",
+          "label": {
+            "en": "$T = m_2 g$, the weight of the hanging block"
+          },
+          "work": [
+            {
+              "en": "The string holds up the hanging block, so take the tension as its weight"
+            },
+            {
+              "en": "$T = m_2 g = {{p.m2}} \\times {{p.g}}$"
+            },
+            {
+              "en": "$T = {{claim.T}}\\,\\text{N}$"
+            }
+          ],
+          "result": {
+            "en": "It says $T = {{claim.T}}\\,\\text{N}$."
+          },
+          "contradiction": {
+            "en": "If $T$ were ${{claim.T}}\\,\\text{N}$, the forces on the hanging block would cancel: net force $= {{truth.drive}} - {{claim.T}} = {{claim.net2}}\\,\\text{N}$. Then it could not speed up, but it speeds up at ${{truth.a}}\\,\\text{m/s}^2$. Use the table block instead, where $T$ is the only force along the table: $T = m_1 a = {{p.m1}} \\times {{truth.a}} = {{truth.T}}\\,\\text{N}$."
+          }
+        },
+        {
+          "id": "vert",
+          "method": "vert",
+          "kind": "dead",
+          "label": {
+            "en": "$T = m_1 g$, balancing the table block's weight"
+          },
+          "work": [
+            {
+              "en": "The table block's weight, $m_1 g$, acts straight down, but $T$ pulls the block sideways along the table"
+            },
+            {
+              "en": "Forces in different directions cannot balance each other. The table pushes up on the block and balances its weight"
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: the weight acts down and the tension acts sideways, so they cannot balance. Look at the forces that act along the table."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "The blocks start from rest and speed up evenly until the hanging block reaches the floor, {{p.h}} m below."
+      },
+      "ask": {
+        "en": "How do you find the speed of the hanging block as it reaches the floor, in m/s?"
+      },
+      "options": [
+        {
+          "id": "uat",
+          "method": "uat",
+          "kind": "dead",
+          "label": {
+            "en": "$v = u + at$"
+          },
+          "work": [
+            {
+              "en": "$v = u + at$ needs the time $t$ the block takes to reach the floor"
+            },
+            {
+              "en": "No time is given or found yet, so this has two unknowns, $v$ and $t$"
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: no time is known yet. You know the starting speed, the acceleration and the drop, ${{p.h}}\\,\\text{m}$."
+          }
+        },
+        {
+          "id": "ffall",
+          "method": "ffall",
+          "kind": "trap",
+          "misconception": "hanging-mass-falls-freely",
+          "label": {
+            "en": "$v^2 = 2gh$ with $h = {{p.h}}\\,\\text{m}$"
+          },
+          "work": [
+            {
+              "en": "Take the drop as a free fall from rest, with acceleration $g = {{p.g}}\\,\\text{m/s}^2$"
+            },
+            {
+              "en": "$v^2 = 2gh = 2 \\times {{p.g}} \\times {{p.h}} = {{claim.vsq}}\\,\\text{m}^2/\\text{s}^2$"
+            },
+            {
+              "en": "$v = \\sqrt{ {{claim.vsq}} } = {{claim.v}}\\,\\text{m/s}$"
+            }
+          ],
+          "result": {
+            "en": "It says $v = {{claim.v}}\\,\\text{m/s}$."
+          },
+          "contradiction": {
+            "en": "The hanging block does not fall freely: the string pulls up on it the whole way, so it speeds up at only ${{truth.a}}\\,\\text{m/s}^2$, not ${{p.g}}\\,\\text{m/s}^2$. Then $v^2 = 2 \\times {{truth.a}} \\times {{p.h}} = {{truth.vsq}}\\,\\text{m}^2/\\text{s}^2$ and $v = {{truth.v}}\\,\\text{m/s}$."
+          }
+        },
+        {
+          "id": "v2as",
+          "method": "v2as",
+          "kind": "right",
+          "label": {
+            "en": "$v^2 = u^2 + 2as$ with $s = {{p.h}}\\,\\text{m}$"
+          },
+          "work": [
+            {
+              "en": "The blocks start from rest, so $u = {{p.u}}$. They speed up at $a = {{truth.a}}\\,\\text{m/s}^2$ over $s = {{p.h}}\\,\\text{m}$"
+            },
+            {
+              "en": "$v^2 = u^2 + 2as = {{p.u}} + 2 \\times {{truth.a}} \\times {{p.h}} = {{truth.vsq}}\\,\\text{m}^2/\\text{s}^2$"
+            },
+            {
+              "en": "$v = \\sqrt{ {{truth.vsq}} } = {{truth.v}}\\,\\text{m/s}$"
+            }
+          ],
+          "result": {
+            "en": "The hanging block reaches the floor at ${{truth.v}}\\,\\text{m/s}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "m1": 3,
+      "m2": 4,
+      "h": 0.7,
+      "g": 9.8,
+      "u": 0
+    },
+    "stem": {
+      "en": "New blocks: the hanging block is now the heavier one, and it starts higher.\n\n- Mass of the block on the table: {{p.m1}} kg\n- Mass of the hanging block: {{p.m2}} kg\n- Height of the hanging block above the floor: {{p.h}} m\n\nTake $g = {{p.g}}\\,\\text{N/kg}$."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "a",
+        "unit": "m/s^2",
+        "units": [
+          "m/s^2"
+        ],
+        "tol": 0.05,
+        "label": {
+          "en": "(a) acceleration of the blocks, in $\\text{m/s}^2$"
+        },
+        "hints": [
+          {
+            "en": "Is the hanging block the only thing its weight has to speed up?"
+          },
+          {
+            "en": "Divide the weight of the hanging block by the mass of both blocks together."
+          }
+        ],
+        "work": [
+          {
+            "en": "$m_2 g = {{p.m2}} \\times {{p.g}} = {{truth.drive}}\\,\\text{N}$; total mass $= {{p.m1}} + {{p.m2}} = {{truth.mtot}}\\,\\text{kg}$"
+          },
+          {
+            "en": "$a = \\dfrac{ {{truth.drive}} }{ {{truth.mtot}} }$"
+          },
+          {
+            "en": "$a = {{truth.a}}\\,\\text{m/s}^2$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "T",
+        "unit": "N",
+        "units": [
+          "N"
+        ],
+        "tol": 0.2,
+        "label": {
+          "en": "(b) tension in the string, in newtons"
+        },
+        "hints": [
+          {
+            "en": "Which block has only the string pulling it along?"
+          },
+          {
+            "en": "Use $T = m_1 a$ for the block on the table."
+          }
+        ],
+        "work": [
+          {
+            "en": "Along the smooth table, only $T$ acts on the table block"
+          },
+          {
+            "en": "$T = m_1 a = {{p.m1}} \\times {{truth.a}}$"
+          },
+          {
+            "en": "$T = {{truth.T}}\\,\\text{N}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "v",
+        "unit": "m/s",
+        "units": [
+          "m/s"
+        ],
+        "tol": 0.05,
+        "label": {
+          "en": "(c) speed of the hanging block just as it reaches the floor, in m/s"
+        },
+        "hints": [
+          {
+            "en": "No time is given. Which equation links speed, acceleration and distance?"
+          },
+          {
+            "en": "Use $v^2 = u^2 + 2as$ with $u = {{p.u}}$ and $s$ = the drop."
+          }
+        ],
+        "work": [
+          {
+            "en": "$v^2 = {{p.u}} + 2 \\times {{truth.a}} \\times {{p.h}} = {{truth.vsq}}\\,\\text{m}^2/\\text{s}^2$"
+          },
+          {
+            "en": "$v = \\sqrt{ {{truth.vsq}} }$"
+          },
+          {
+            "en": "$v = {{truth.v}}\\,\\text{m/s}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m/s^2",
+      "N",
+      "m/s"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "m1",
+        "param": "m1",
+        "values": [
+          2,
+          5,
+          10
+        ],
+        "unit": "kg",
+        "label": {
+          "en": "Mass on the table"
+        }
+      },
+      {
+        "id": "m2",
+        "param": "m2",
+        "values": [
+          1.5,
+          2,
+          9
+        ],
+        "unit": "kg",
+        "label": {
+          "en": "Hanging mass"
+        }
+      },
+      {
+        "id": "h",
+        "param": "h",
+        "values": [
+          0.35,
+          1.05,
+          3.15
+        ],
+        "unit": "m",
+        "label": {
+          "en": "Drop to the floor"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "drive",
+      "mtot"
+    ],
+    "rows": [
+      "a",
+      "T",
+      "v"
+    ]
+  },
+  "method": {
+    "en": "The weight of the hanging block, $m_2 g$, has to speed up both blocks, because one string ties them together: $a = \\dfrac{m_2 g}{m_1 + m_2}$. The string is the only force along the smooth table on the table block, so $T = m_1 a$; this is less than $m_2 g$, or the hanging block could not speed up. No time is known, so $v^2 = u^2 + 2as$ gives the speed at the floor."
+  },
+  "explanation": {
+    "en": "(a) Divide the hanging weight by the total mass of both blocks, not by one mass, and not $a = g$: the string holds the hanging block back. (b) Use $T = m_1 a$ on the table block; $T = m_2 g$ would leave no net force on the hanging block. (c) Use $v^2 = u^2 + 2as$ with the acceleration from (a), not $g$."
+  },
+  "tags": [
+    "pulley-problems",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

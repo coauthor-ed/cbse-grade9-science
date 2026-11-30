@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-007",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "work-constant-force",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A motorised hoist lifts a bundle of roof tiles having a mass of $45\\ \\mathrm{kg}$ vertically through a height of $6\\ \\mathrm{m}$ at a constant speed. Taking $g = 10\\ \\mathrm{m/s^2}$, calculate the work done by the lifting force on the bundle, in joules."
+  },
+  "expectedValue": 2700,
+  "tolerance": 5,
+  "unit": "J",
+  "explanation": {
+    "en": "To lift the bundle at constant speed, the upward lifting force balances its weight: $F = mg = 45\\ \\mathrm{kg} \\times 10\\ \\mathrm{m/s^2} = 450\\ \\mathrm{N}$. The vertical displacement is $s = 6\\ \\mathrm{m}$ in the upward direction, matching the lifting force. Thus, $W = F \\times s = 450\\ \\mathrm{N} \\times 6\\ \\mathrm{m} = 2700\\ \\mathrm{J}$."
+  },
+  "hints": [
+    {
+      "en": "Find the upward force required to balance the weight of the tiles: $F = mg$."
+    },
+    {
+      "en": "Multiply this force by the vertical displacement: $W = Fs$."
+    }
+  ],
+  "tags": [
+    "lifting-work",
+    "gravity",
+    "weight",
+    "work-formula"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 2646,
+      "feedback": {
+        "en": "This uses $g = 9.8$, but the question says to take $g = 10\\ \\mathrm{m/s^2}$."
+      }
+    },
+    {
+      "value": 270,
+      "feedback": {
+        "en": "This uses the mass in place of the weight. The lifting force is $mg$."
+      }
+    },
+    {
+      "value": 450,
+      "feedback": {
+        "en": "This is only the force. Multiply by the height $6\\ \\mathrm{m}$ to get the work."
+      }
+    }
+  ]
+}

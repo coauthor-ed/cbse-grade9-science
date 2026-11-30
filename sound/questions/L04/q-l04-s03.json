@@ -26,14 +26,24 @@
       "text": {
         "en": "B's wave has twice the frequency and half the wavelength of A's wave, and both travel at the same speed."
       },
-      "isCorrect": true
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. B's wave has twice the frequency and half the wavelength, at the same speed."
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "B's wave travels faster, because B vibrates faster."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "sound-speed-set-by-source",
+      "probe": {
+        "en": "In the same air, what sets the speed of sound: the source or the air? If not the speed, what does B's faster vibration change?"
+      },
+      "feedback": {
+        "en": "B does vibrate faster, so its frequency is higher. But the air sets the speed of sound, not the source. In the same air, both waves travel at the same speed."
+      }
     }
   ],
   "correctOptionId": "c",
@@ -60,5 +70,32 @@
     "flags": [],
     "reviewedAt": "2026-10-21T17:55:48.502Z",
     "reviewedBy": "review-bar"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "In the same air both waves have the same speed, so with $v = \\lambda \\times \\nu$, twice the frequency needs half the wavelength."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A source that vibrates faster pushes its sound out faster."
+      },
+      "feedback": {
+        "en": "The speed of sound in air depends on the air, not on the source. Both sources are in the same air."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Two waves in the same air must have the same frequency and wavelength."
+      },
+      "feedback": {
+        "en": "The air sets only the speed. The source sets the frequency: here 200 Hz and 400 Hz."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

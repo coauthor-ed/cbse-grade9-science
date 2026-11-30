@@ -1,0 +1,27 @@
+{
+  "id": "q-bank-056",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "crystallization",
+  "bloomLevel": "understand",
+  "stem": { "en": "Sort each event into the process it belongs to." },
+  "categories": [
+    { "id": "evap", "label": { "en": "Evaporation" } },
+    { "id": "cryst", "label": { "en": "Crystallization" } }
+  ],
+  "chips": [
+    { "id": "chip-vapour", "text": { "en": "Water leaves a salt pan as vapour" }, "correctCategoryId": "evap" },
+    { "id": "chip-level", "text": { "en": "The level of sea water in a pan falls" }, "correctCategoryId": "evap" },
+    { "id": "chip-sun", "text": { "en": "Sun and wind carry the water away" }, "correctCategoryId": "evap" },
+    { "id": "chip-grains", "text": { "en": "Salt grains form once the pan is saturated" }, "correctCategoryId": "cryst" },
+    { "id": "chip-mishri", "text": { "en": "Mishri grows in a sugar syrup" }, "correctCategoryId": "cryst" },
+    { "id": "chip-blue", "text": { "en": "Blue crystals form as a saturated solution cools" }, "correctCategoryId": "cryst" }
+  ],
+  "explanation": { "en": "Evaporation removes the solvent: the water leaves as vapour and the level falls. Crystallization is the solid forming once the solution is saturated, whether by losing water (the salt pan) or by cooling (copper sulfate)." },
+  "hints": [
+    { "en": "Is the card about the water leaving, or about a solid forming?" }
+  ],
+  "tags": ["evaporation", "crystallization"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: new item (evaporation vs crystallization gap)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

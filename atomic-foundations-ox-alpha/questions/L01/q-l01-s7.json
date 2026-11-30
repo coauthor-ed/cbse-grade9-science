@@ -10,7 +10,7 @@
     {
       "id": "a",
       "text": {
-        "en": "A compound need not behave like its elements. What the hydrogen and oxygen atoms do to each other gives water new properties."
+        "en": "A substance made from elements need not behave like them. What the hydrogen and oxygen atoms do to each other gives water new properties."
       },
       "isCorrect": true
     },
@@ -19,26 +19,40 @@
       "text": {
         "en": "Water does contain hydrogen and oxygen, but the amounts are too small to burn."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "compound-like-its-elements",
+      "probe": {
+        "en": "Salt is made of sodium and chlorine, yet it is not like either of them. Could a larger amount of sodium or chlorine in the salt have changed that?"
+      },
+      "feedback": {
+        "en": "The amounts are not small, because water is made of nothing but hydrogen and oxygen. The mistake is the idea that a substance must behave like the elements it is made from, whatever the amounts."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Water does not really contain hydrogen and oxygen. Those are only names that chemists use."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "The elements really are in water, because water can be split back into hydrogen and oxygen. The chemists' names stand for real things, and the problem with the student's idea is somewhere else."
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "Water would burn, but only gases can burn and water is a liquid."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "compound-like-its-elements",
+      "feedback": {
+        "en": "Steam is a gas, and steam does not burn either, so the state of water is not the reason. Water does not burn because a substance made from elements need not behave like them."
+      }
     }
   ],
   "correctOptionId": "a",
   "explanation": {
-    "en": "Water puts out fire even though it is made of hydrogen and oxygen, just as salt is safe to eat even though it is made of sodium and chlorine. The amounts are not small: 9 g of water holds 1 g of hydrogen and 8 g of oxygen. The elements really are there, because water can be split back into them. And steam is a gas, yet steam does not burn either."
+    "en": "Water puts out fire even though it is made of hydrogen and oxygen, just as salt is safe to eat even though it is made of sodium and chlorine. The amounts are not small, because water is made of nothing but hydrogen and oxygen. The elements really are there, because water can be split back into them. And steam is a gas, yet steam does not burn either."
   },
   "hints": [
     {
@@ -53,6 +67,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Salt is made of sodium, which bursts into flame on water, and chlorine, a poisonous gas, but salt is neither of these things."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Hydrogen burns and oxygen helps things burn, so they cancel each other out when they join."
+      },
+      "feedback": {
+        "en": "Salt tastes salty, yet neither sodium nor chlorine is salty. So joining did not just cancel what the elements do. It gave the compound a new property of its own."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A substance can only have properties that its elements already have."
+      },
+      "feedback": {
+        "en": "Salt tastes salty, but neither sodium nor chlorine is salty. So a compound can have properties that none of its elements has."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

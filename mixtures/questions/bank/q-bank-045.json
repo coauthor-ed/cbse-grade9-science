@@ -1,0 +1,17 @@
+{
+  "id": "q-bank-045",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "suspensions",
+  "bloomLevel": "analyse",
+  "assertion": { "en": "Stirring a little alum into muddy water makes it clear after some time." },
+  "reason": { "en": "Alum dissolves the fine grains of mud." },
+  "correctOptionId": "c",
+  "explanation": { "en": "The assertion is true, but the reason is false. Alum does not dissolve the mud. It makes the tiny grains stick together into clumps. A clump is much bigger than one grain, so it sinks, and clear water is left on top. This is coagulation." },
+  "hints": [
+    { "en": "Where is the mud after the water clears: gone, or at the bottom?" }
+  ],
+  "tags": ["coagulation", "alum"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten for L07 coagulation gap (old 045 colloid A-R had a contestable key)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

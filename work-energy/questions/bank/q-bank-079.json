@@ -1,0 +1,48 @@
+{
+  "id": "q-bank-079",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "conservation-mechanical-energy",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A pendulum bob hangs on a $1\\ \\mathrm{m}$ string. It is pulled aside until it is $20\\ \\mathrm{cm}$ above its lowest point, then let go. A nail sits $60\\ \\mathrm{cm}$ straight below the support. When the string hits the nail, the bob swings on the last $40\\ \\mathrm{cm}$ of string only. The string's pull is always at right angles to the bob's motion. Ignore air and friction. How high above its lowest point does the bob rise on the other side?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "$8\\ \\mathrm{cm}$, since the swing is shorter" },
+      "feedback": { "en": "You scaled the height with the string length. The height reached depends on energy, not on the string. With no work done on the bob by the string or the nail, it rises back to $20\\ \\mathrm{cm}$." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "$20\\ \\mathrm{cm}$, the same height" },
+      "feedback": { "en": "Right. Gravity is the only force doing work on the bob. Its kinetic energy at the bottom turns back into the same potential energy, so it stops at the same height." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Less than $20\\ \\mathrm{cm}$, since the nail takes energy" },
+      "feedback": { "en": "The nail only holds the string. The string's pull is at right angles to the bob's motion, so it does no work. Without air or friction, no energy is lost." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "More than $20\\ \\mathrm{cm}$, since it swings faster" },
+      "feedback": { "en": "A shorter string does not add energy. The bob has only the $mgh$ it started with, so it cannot rise higher than where it began." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "At the start the bob is at rest $20\\ \\mathrm{cm}$ up: all its mechanical energy is $mgh$. At the lowest point it is all kinetic. The string's pull is always at right angles to the motion, so neither the string nor the nail does work on the bob. Only gravity does. So on the other side the bob stops when all its kinetic energy is potential again: at the same $20\\ \\mathrm{cm}$. The $40\\ \\mathrm{cm}$ string can reach that height, so the swing is just steeper."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-079.json" } ]
+  },
+  "hints": [
+    { "en": "Which forces do work on the bob? A force at right angles to the motion does no work." },
+    { "en": "Mechanical energy stays the same when only gravity does work." },
+    { "en": "Where does the bob stop? When all its kinetic energy has become potential energy again." }
+  ],
+  "tags": ["pendulum", "conservation", "zero-work"],
+  "estimatedTimeSec": 150,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

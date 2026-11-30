@@ -1,0 +1,64 @@
+{
+  "id": "blk-l08-s05",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L08/blk-l08-s05.md",
+  "simulation": {
+    "src": "simulations/L08/CarbonFastCycleScene.js",
+    "position": "right",
+    "world": "balanced",
+    "worlds": [
+      "balanced",
+      "noPlants",
+      "noAnimals",
+      "extraBurning"
+    ],
+    "breakIt": [
+      {
+        "id": "bi-noPlants",
+        "world": "noPlants",
+        "goal": {
+          "en": "Make the CO2 in the air stop rising."
+        },
+        "when": {
+          "airTrend": "steady"
+        },
+        "done": {
+          "en": "Yes. With the plants back, they take CO2 out of the air, so the CO2 stops rising. This is a simple model made for this lesson."
+        }
+      },
+      {
+        "id": "bi-noAnimals",
+        "world": "balanced",
+        "goal": {
+          "en": "Take the animals away and keep the carbon going round."
+        },
+        "when": {
+          "animals": 0,
+          "airTrend": "steady"
+        },
+        "done": {
+          "en": "Yes. The carbon still goes round without animals. Plants take CO2 in, and when plants die and rot, decomposition returns CO2 to the air."
+        }
+      },
+      {
+        "id": "bi-burning",
+        "world": "extraBurning",
+        "goal": {
+          "en": "Stop the rise in CO2 from extra burning."
+        },
+        "when": {
+          "airTrend": "steady"
+        },
+        "done": {
+          "en": "Yes. In this model the extra burning made the CO2 rise. With it stopped, the plants and the air are in balance again."
+        }
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:12.746Z",
+    "reviewedBy": "review-bar"
+  }
+}

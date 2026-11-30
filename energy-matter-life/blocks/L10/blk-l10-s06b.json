@@ -1,0 +1,128 @@
+{
+  "id": "blk-l10-s06b",
+  "type": "content-block@1",
+  "_comment": "wave 5 (ai-draft). Perspective pair, never scored: the same agreement ask before (after beat 0) and after (after beat 2). ForestLedgerScene 3-beat map: b0 forested hill above a growing village, b1 the hill cleared for fields, b2 the hill as forest.",
+  "markdownRef": "blocks/L10/blk-l10-s06b.md",
+  "simulation": {
+    "src": "simulations/L10/ForestLedgerScene.js",
+    "position": "below"
+  },
+  "asks": [
+    {
+      "id": "p_before",
+      "after": 0,
+      "ask": {
+        "en": "How far do you agree: this hill should be cleared for farms?"
+      },
+      "options": [
+        {
+          "id": "sa",
+          "text": {
+            "en": "Strongly agree"
+          },
+          "reply": {
+            "en": "Noted. Now read both sides."
+          }
+        },
+        {
+          "id": "ma",
+          "text": {
+            "en": "Mostly agree"
+          },
+          "reply": {
+            "en": "Noted. Now read both sides."
+          }
+        },
+        {
+          "id": "ns",
+          "text": {
+            "en": "Not sure"
+          },
+          "reply": {
+            "en": "Noted. Now read both sides."
+          }
+        },
+        {
+          "id": "md",
+          "text": {
+            "en": "Mostly disagree"
+          },
+          "reply": {
+            "en": "Noted. Now read both sides."
+          }
+        },
+        {
+          "id": "sd",
+          "text": {
+            "en": "Strongly disagree"
+          },
+          "reply": {
+            "en": "Noted. Now read both sides."
+          }
+        }
+      ],
+      "then": "next"
+    },
+    {
+      "id": "p_after",
+      "after": 2,
+      "ask": {
+        "en": "Now that you have read both sides: how far do you agree: this hill should be cleared for farms?"
+      },
+      "options": [
+        {
+          "id": "sa",
+          "text": {
+            "en": "Strongly agree"
+          },
+          "reply": {
+            "en": "Noted. Compare this with your first tap."
+          }
+        },
+        {
+          "id": "ma",
+          "text": {
+            "en": "Mostly agree"
+          },
+          "reply": {
+            "en": "Noted. Compare this with your first tap."
+          }
+        },
+        {
+          "id": "ns",
+          "text": {
+            "en": "Not sure"
+          },
+          "reply": {
+            "en": "Noted. Compare this with your first tap."
+          }
+        },
+        {
+          "id": "md",
+          "text": {
+            "en": "Mostly disagree"
+          },
+          "reply": {
+            "en": "Noted. Compare this with your first tap."
+          }
+        },
+        {
+          "id": "sd",
+          "text": {
+            "en": "Strongly disagree"
+          },
+          "reply": {
+            "en": "Noted. Compare this with your first tap."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

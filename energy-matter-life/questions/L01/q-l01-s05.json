@@ -1,0 +1,72 @@
+{
+  "id": "q-l01-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A farmer waters her fields with groundwater from under the farm. Which spheres do the water and the rock around it belong to?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Water and rock both belong to the geosphere"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The rock does, but groundwater is liquid water, so it is not geosphere."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Water to the biosphere, and rock to the hydrosphere"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Water is not alive, and rock is not water."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Water to the hydrosphere, rock to the geosphere"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Groundwater is liquid water, and rock is solid ground."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Water to the cryosphere, rock to the atmosphere"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Groundwater is liquid, not frozen, and rock is not air."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Oceans, rivers, lakes and groundwater are all in the hydrosphere. Solid rock and soil are in the geosphere. Groundwater shows two spheres touching."
+  },
+  "hints": [
+    {
+      "en": "Ask what the water is, then ask what holds it."
+    }
+  ],
+  "tags": [
+    "groundwater",
+    "hydrosphere",
+    "geosphere",
+    "two-bins"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:36.081Z",
+    "reviewedBy": "review-bar"
+  }
+}

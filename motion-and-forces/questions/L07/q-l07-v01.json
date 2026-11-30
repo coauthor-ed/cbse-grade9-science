@@ -1,0 +1,104 @@
+{
+  "id": "q-l07-v01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "kinematic-equations",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A scooter starts at 1 m/s. Its velocity-time graph is a curve that gets steeper and steeper: its speed goes up by 0.5 m/s in the first second, but by 3.5 m/s in the fourth second. Can you find its speed after 4 s with $v = u + at$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Yes. With $a = 0.5$ m/s² from the first second, $v = 1 + 0.5 \\times 4 = 3$ m/s."
+      },
+      "isCorrect": false,
+      "misconception": "kinematics-for-any-motion",
+      "feedback": {
+        "en": "This uses $a = 0.5$ m/s² for all 4 s, but 0.5 m/s is the gain in the first second only. In the fourth second the scooter gains 3.5 m/s. The acceleration is not constant, so $v = u + at$ does not hold for the whole 4 s."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose $v = u + at$ worked here. Then the speed would go up by the same 0.5 m/s every second, and the graph would be a straight line. But the fourth second adds 3.5 m/s, 7 times as much, and the graph is a curve. One value of a cannot describe it."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "No. The acceleration changes, so $v = u + at$ does not hold for the whole 4 s."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The equations of motion need one constant acceleration. Here the speed goes up by 0.5 m/s in the first second but by 3.5 m/s in the fourth, so a keeps growing. A trip like this has to be split into parts in which a is constant."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Yes, but use the fourth second's gain: $a = 3.5$ m/s², so $v = 1 + 3.5 \\times 4 = 15$ m/s."
+      },
+      "isCorrect": false,
+      "misconception": "kinematics-for-any-motion",
+      "feedback": {
+        "en": "3.5 m/s is the gain in the fourth second only; in the first second it was 0.5 m/s. No single value of a is right for all 4 s, so $v = u + at$ cannot be used for the whole trip."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The speed gained each second changes, from 0.5 m/s to 3.5 m/s, so there is no single value of a."
+      },
+      "feedback": {
+        "en": "Right. The acceleration is the speed gained each second, the slope of the graph. Here it grows from 0.5 m/s² to 3.5 m/s²."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The scooter does not start from rest, so the equation cannot be used."
+      },
+      "feedback": {
+        "en": "A starting speed is not a problem: it is the $u$ in $v = u + at$. The problem is that $a$ is not constant."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "4 s is too long a time for the equation."
+      },
+      "feedback": {
+        "en": "The length of time does not matter. $v = u + at$ works for any time, as long as the acceleration stays the same for all of it."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The equations of motion hold only when the acceleration is constant. This scooter gains 0.5 m/s in the first second and 3.5 m/s in the fourth, so its acceleration grows and no single value of a fits all 4 s. Its graph is a curve, not a straight line."
+  },
+  "hints": [
+    {
+      "en": "Does the scooter gain the same speed every second?"
+    }
+  ],
+  "tags": [
+    "kinematic-equations"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-135"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null,
+    "reviewedAt": "2026-11-27T17:26:49.225Z"
+  }
+}

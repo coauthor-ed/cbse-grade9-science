@@ -13,7 +13,7 @@ Different segments of an arthropod do different jobs. The name points to the leg
 <!-- STEP -->
 ## A Shell Is Not a Joint
 
-A snail also has a hard outer covering, but it moves on one muscular foot and has no jointed legs. It belongs to **Mollusca**: soft bodies with a distinct head, a muscular foot and a hump, and in many of them a protective shell.
+A snail also has a hard outer covering, but it moves on one <!-- CUE:focus.foot -->muscular foot and has no jointed legs. It belongs to **Mollusca**: soft bodies with a distinct <!-- CUE:focus.head -->head, a <!-- CUE:focus.foot -->muscular foot and a <!-- CUE:focus.hump -->hump, and in many of them a protective <!-- CUE:focus.shell -->shell.
 
 Your book also prints "segmented" here, but most molluscs show no segments.
 

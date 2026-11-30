@@ -1,0 +1,52 @@
+{
+  "id": "q-bank-028",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "wave-characteristics-and-speed",
+  "bloomLevel": "analyse",
+  "assertion": {
+    "en": "The same tuning fork makes a longer wavelength in water than in air."
+  },
+  "reason": {
+    "en": "Sound needs a medium to travel."
+  },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": {
+      "en": "Both are true, but the Reason does not explain it. Sound is faster in water, and $\\lambda = v / \\nu$."
+    },
+    "c": {
+      "en": "The Reason is true. Sound cannot travel through a vacuum."
+    },
+    "d": {
+      "en": "The Assertion is true. Sound is faster in water ($1500$ m/s) than in air ($340$ m/s), so $\\lambda$ is longer."
+    }
+  },
+  "explanation": {
+    "en": "Both statements are true. The fork has the same frequency in both. Sound is faster in water ($1500$ m/s) than in air ($340$ m/s), so by $\\lambda = v / \\nu$ the wavelength is longer in water. That sound needs a medium is true, but it does not explain the longer wavelength."
+  },
+  "hints": [
+    {
+      "en": "Recall what determines the frequency of a wave: is it the vibrating source or the medium?"
+    },
+    {
+      "en": "Compare the speed of sound in air ($340\\ \\mathrm{m/s}$) with water ($1500\\ \\mathrm{m/s}$) and use the relation $\\lambda = v / \\nu$."
+    }
+  ],
+  "tags": [
+    "refraction",
+    "sound-speed",
+    "frequency-invariance",
+    "wavelength-change",
+    "medium-properties"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: Assertion used elastic/inertial properties (not in chapter); rewritten from Table 10.1 speeds and v = nu x lambda (same fork, same frequency); key b (bank had 7/7 a)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

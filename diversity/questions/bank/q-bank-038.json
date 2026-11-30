@@ -1,0 +1,25 @@
+{
+  "id": "q-bank-038",
+  "type": "statement-judgment@1",
+  "difficulty": "olympiad",
+  "topicId": "seed-plants-and-flowers",
+  "bloomLevel": "evaluate",
+  "stem": { "en": "Five plants are described by one or two clues each.\nV: its seeds sit on the scales of a cone.\nW: its leaves have parallel veins, and its seeds form inside a fruit.\nX: it has true roots, stems and leaves, and it makes no seeds.\nY: a green mat held to a damp rock by rhizoids.\nZ: a green thread in a pond.\nIs each statement true or false?" },
+  "shuffle": false,
+  "statements": [
+    { "id": "1", "text": { "en": "X has xylem, so it can reproduce on dry ground." }, "isTrue": false, "modelCorrection": { "en": "X is a pteridophyte. It has xylem, but its male cells still need a film of water to swim." } },
+    { "id": "2", "text": { "en": "V does not need a film of water for fertilisation." }, "isTrue": true },
+    { "id": "3", "text": { "en": "Y's rhizoids carry water up, as the roots and xylem of X do." }, "isTrue": false, "modelCorrection": { "en": "Rhizoids only hold Y to the rock. Y is a bryophyte with no vascular tissue." } },
+    { "id": "4", "text": { "en": "W's seed most likely has one cotyledon." }, "isTrue": true },
+    { "id": "5", "text": { "en": "Of the five plants, only W encloses its seeds in a fruit." }, "isTrue": true }
+  ],
+  "explanation": { "en": "First name each group. V has seeds on a cone, so it is a gymnosperm. W has seeds in a fruit, so it is an angiosperm. X has true roots and no seeds, so it is a pteridophyte. Y has rhizoids, so it is a bryophyte. Z is an alga. Then use what each group does. Gymnosperms need no water for fertilisation, but pteridophytes do. Rhizoids only hold a moss down. Parallel veins usually mean a monocot, which has one cotyledon. Only angiosperms make fruits." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-038.json" } ] },
+  "hints": [
+    { "en": "Name the group of each plant first, then judge each statement." },
+    { "en": "Parallel veins are a clue to which group of flowering plants? What does that group have in its seed?" }
+  ],
+  "tags": ["plant-groups", "reasoning-chain", "olympiad"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

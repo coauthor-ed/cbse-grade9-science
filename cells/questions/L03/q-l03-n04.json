@@ -20,6 +20,11 @@
       "isCorrect": false,
       "feedback": {
         "en": "Gaining water makes a carrot firm. That is the first carrot."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose its cells gained water. Which carrot would it then match: the stiff one or the limp one?"
+        }
       }
     },
     {
@@ -67,5 +72,32 @@
     "flags": [],
     "reviewedAt": "2026-11-02T09:14:33.000Z",
     "reviewedBy": "owner"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Salt is harsh on cells and breaks down their walls."
+      },
+      "feedback": {
+        "en": "The cell walls stay in place. The change is in how much water the cells hold."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The solution outside has more solute, so water left the carrot cells and they went soft."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Too much water makes cells weak, so the limp carrot must hold extra water."
+      },
+      "feedback": {
+        "en": "The limp carrot was the one in salt solution, and it lost water."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "q-bank-056",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ions-ionic-formulae",
+  "bloomLevel": "apply",
+  "stem": { "en": "A magnesium atom is 2,8,2. What does it tend to do, and which ion does it form?" },
+  "options": [
+    { "id": "a", "text": { "en": "Gains 6 electrons: $\\text{Mg}^{6-}$" }, "feedback": { "en": "Gaining 6 is much harder than losing 2. An atom with fewer than 4 valence electrons tends to lose them." } },
+    { "id": "b", "text": { "en": "Loses 2 electrons: $\\text{Mg}^{2+}$" } },
+    { "id": "c", "text": { "en": "Loses 2 electrons: $\\text{Mg}^{2-}$" }, "feedback": { "en": "An electron is negative. Losing two of them leaves two protons unbalanced, so the ion is positive." } },
+    { "id": "d", "text": { "en": "Loses 2 protons: $\\text{Mg}^{2-}$" }, "feedback": { "en": "The nucleus does not change when an ion forms. Only electrons move." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "Magnesium has 2 valence electrons in its M-shell. It tends to lose them, so its full L-shell is on the outside. It keeps its 12 protons but has only 10 electrons. So its charge is +2, and the ion is $\\text{Mg}^{2+}$." },
+  "hints": [
+    { "en": "Is it easier to lose 2 electrons or to gain 6?" },
+    { "en": "Count the protons and electrons after the change." }
+  ],
+  "tags": ["ions", "cations", "magnesium"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

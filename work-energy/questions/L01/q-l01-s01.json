@@ -19,21 +19,35 @@
    "text": {
     "en": "Zero, because the tray moves at a steady speed."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "Zero is right, but not for this reason. A steady speed does not make the work zero. What matters is the direction: her force points up, and the tray does not move up or down."
+   }
   },
   {
    "id": "c",
    "text": {
     "en": "Some, because her arms hold up the tray's weight."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "misconception": "work-without-motion",
+   "probe": {
+    "en": "Her force points up. While she walks across the shop, how far does the tray move in that direction?"
+   },
+   "feedback": {
+    "en": "Holding the tray up takes effort, but effort is not work on the tray. Her force points up and the tray moves only sideways, so it has no displacement along her force."
+   }
   },
   {
    "id": "d",
    "text": {
     "en": "Some, because the tray moves across the whole shop."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "misconception": "carrying-level-does-work",
+   "feedback": {
+    "en": "The tray does move across the shop, but it moves sideways. Her force points up. Work counts only the displacement along the force, and the tray has none in that direction."
+   }
   }
  ],
  "correctOptionId": "a",
@@ -56,5 +70,32 @@
   "status": "human-approved",
   "flags": [],
   "reviewedAt": "2026-10-03T04:16:02.949Z"
- }
+ },
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "Holding up a weight takes effort, so her force does work on the tray."
+   },
+   "feedback": {
+    "en": "Effort makes her tired, but work on the tray needs the tray to move along her force. Her force points up and the tray moves only sideways."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "Her force points up, and the tray has no displacement up or down."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "The tray moves at a steady speed, and a steady speed means no work."
+   },
+   "feedback": {
+    "en": "A steady speed alone does not make the work zero. A bag lifted slowly at a steady speed still has work done on it."
+   }
+  }
+ ],
+ "correctReasonId": "r2"
 }

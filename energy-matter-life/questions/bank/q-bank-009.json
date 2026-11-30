@@ -1,0 +1,100 @@
+{
+  "id": "q-bank-009",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "solar-insolation",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "An illustrative reading on a school roof, under a clear sky at noon, is 0.95 kW per square metre. What is this reading called?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Albedo"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Albedo is the fraction of sunlight a surface reflects. It is not a reading in kW per square metre."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The solar constant"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The solar constant is measured at the top of the atmosphere, and it is about 1.4 kW per square metre."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Insolation"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Insolation is the Sun's energy that reaches the Earth's surface."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Re-radiation"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Re-radiation is heat that a warm surface sends out again. It is not the sunlight that arrives."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A reading taken on the ground is insolation. It is lower than the solar constant, because gases, clouds and dust take some of the energy on the way down."
+  },
+  "hints": [
+    {
+      "en": "Ask where the reading is taken: above the air or on the ground."
+    }
+  ],
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "It is measured on the ground, after the air has taken some of the sunlight."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "It is lower than 1.4 kW per square metre, so the Sun has become weaker."
+      },
+      "feedback": {
+        "en": "The Sun has not changed. Gases, clouds and dust take some energy before it reaches the ground."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Any reading in kW per square metre is a solar constant."
+      },
+      "feedback": {
+        "en": "The solar constant is the reading at the top of the atmosphere. A reading on the ground is insolation."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "estimatedTimeSec": 60,
+  "tags": [
+    "insolation",
+    "solar-constant"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

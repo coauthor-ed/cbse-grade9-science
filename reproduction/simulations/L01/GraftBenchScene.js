@@ -51,15 +51,15 @@ export class GraftBenchScene extends SvgScene {
       s += label(W * 0.74, jy - 2, 'Slit', { size: 17, display: true }) + leader(W * 0.67, jy - 4, ax + 20, jy);
       s += label(W * 0.5, 28, 'Fit Plant B into the slit', { size: P ? 18 : 22, display: true });
     } else if (step === 2) {
-      s += svgStem(ax + 8, jy, k * 0.95, { len: 110, nodes: 2, w: 15, rot: 34, leaves: [[0.86, 1, 34], [0.96, -1, 32]] });
+      s += `<g data-narr="plant-b">${svgStem(ax + 8, jy, k * 0.95, { len: 110, nodes: 2, w: 15, rot: 34, leaves: [[0.86, 1, 34], [0.96, -1, 32]] })}</g>`;
       s += `<g class="sv-pop"><rect x="${ax - 24 * k}" y="${jy - 26 * k}" width="${50 * k}" height="${50 * k}" rx="9" ${fill(pc('cloudShade'), `stroke:${pc('metalDark')};stroke-width:3`)}/><path d="M${ax - 22 * k} ${jy - 8 * k}l${46 * k} -12M${ax - 22 * k} ${jy + 8 * k}l${46 * k} -12M${ax - 22 * k} ${jy + 22 * k}l${46 * k} -12" ${stroke(pc('metalDark'), 2)}/></g>`;
       s += label(W * 0.76, jy - 6, 'Wrapped', { size: 17, display: true }) + leader(W * 0.67, jy - 2, ax + 27 * k, jy);
       s += label(W * 0.76, gy - 104 * k, 'Other branches cut', { size: 16 }) + leader(W * 0.58, gy - 106 * k, ax + 20 * k, gy - 106 * k);
       s += label(W * 0.5, 28, 'Pests kept out', { size: P ? 18 : 22, display: true });
     } else {
-      s += `<g class="sv-pop">${svgStem(ax + 6, jy, k, { len: 94, nodes: 2, w: 12, rot: 6, leaves: [[0.4, 1, 40], [0.62, -1, 42], [0.84, 1, 38]] })}`;
+      s += `<g data-narr="plant-b"><g class="sv-pop">${svgStem(ax + 6, jy, k, { len: 94, nodes: 2, w: 12, rot: 6, leaves: [[0.4, 1, 40], [0.62, -1, 42], [0.84, 1, 38]] })}`;
       s += svgStem(ax + 4, jy - 34 * k, k, { len: 92, nodes: 2, w: 7, rot: 44, leaves: [[0.6, 1, 34], [0.86, -1, 32]] });
-      s += svgRose(ax + 16 * k, jy - 104 * k, k * 1.12, { tint: 'yellow' }) + svgRose(ax + 66 * k, jy - 92 * k, k, { tint: 'yellow' }) + '</g>';
+      s += svgRose(ax + 16 * k, jy - 104 * k, k * 1.12, { tint: 'yellow' }) + svgRose(ax + 66 * k, jy - 92 * k, k, { tint: 'yellow' }) + '</g></g>';
       s += `<ellipse cx="${ax + 2}" cy="${jy + 2}" rx="${15 * k}" ry="${8 * k}" ${fill(pc('tuberDark'))}/>`;
       s += label(W * 0.8, jy - 40, 'Plant B', { size: 19, display: true }) + label(W * 0.8, jy - 18, 'yellow flowers', { size: 15 });
       s += label(W * 0.8, jy + 26, 'Join', { size: 17, display: true }) + leader(W * 0.72, jy + 20, ax + 14, jy + 4);

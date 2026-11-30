@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-082",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "threats-and-conservation",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A village grows six varieties of millet. One year the rains fail. What is the main gain of growing six varieties?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Some may survive the dry spell" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. Varieties differ, and some have drought tolerance. The village is less likely to lose its whole crop." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Every plant is sure to survive" },
+      "isCorrect": false,
+      "feedback": { "en": "Diversity lowers the risk of crop failure. It cannot promise that every plant survives." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Each plant needs less water" },
+      "isCorrect": false,
+      "feedback": { "en": "Growing many varieties does not change how much water each plant needs." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "All six ripen on the same day" },
+      "isCorrect": false,
+      "feedback": { "en": "Ripening time is not the point here. Think about the dry year." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Even one crop has many varieties, and they differ in features like drought tolerance. In a dry year, some varieties may wilt while others last longer. So a village with six varieties is less likely to lose its whole crop. This is why farmers have kept diverse varieties: diversity reduces the risk of crop failure. It does not remove the risk."
+  },
+  "hints": [
+    { "en": "Do all six varieties respond to a dry spell in the same way?" }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": ["threats", "crop-varieties", "drought"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

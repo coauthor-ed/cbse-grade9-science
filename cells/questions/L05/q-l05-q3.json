@@ -19,7 +19,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "The surface grew, but the inside it must serve grew more."
-      }
+      },
+      "misconception": "cells-cell-grows-without-limit"
     },
     {
       "id": "b",
@@ -38,7 +39,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Yes. Each part of the inside now has half as much surface to serve it."
+        "en": "Yes, that is right."
       }
     },
     {
@@ -70,5 +71,32 @@
     "flags": [],
     "reviewedAt": "2026-08-01T04:20:00.000Z"
   },
-  "topicId": "cell-structure"
+  "topicId": "cell-structure",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Any gain in surface means a better supply, whatever happens to the inside."
+      },
+      "feedback": {
+        "en": "The supply must reach every part inside. Compare how much the inside grew."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A stretched membrane gets thinner, so it lets more through at every point."
+      },
+      "feedback": {
+        "en": "The numbers settle this without the membrane: the surface grew 4 times. What did the inside do?"
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The inside that the surface must serve grew faster than the surface did."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

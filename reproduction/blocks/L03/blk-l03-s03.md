@@ -6,7 +6,7 @@ The child would have 92 chromosomes and the grandchild 184, so the number would 
 <!-- STEP -->
 ## Twenty-three pairs
 
-Humans have 23 pairs of chromosomes, which makes 46 in all. In each pair, one chromosome came from one parent and one from the other. Three pairs are drawn here.
+Humans have 23 pairs of chromosomes, which makes 46 in all. In each pair, one chromosome came from one parent and one from the other. <!-- CUE:focus.pair -->Three pairs are drawn here.
 
 <!-- STEP -->
 ## One from each pair

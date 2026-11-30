@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-059",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "levers-and-classes",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A crowbar $1.5\\ \\mathrm{m}$ long is used to lift a rock weighing $600\\ \\mathrm{N}$. The fulcrum is placed $0.3\\ \\mathrm{m}$ from the rock at one end, and effort is applied at the opposite end. What downward effort, in newtons, is needed to balance the rock?"
+  },
+  "expectedValue": 150,
+  "tolerance": 1,
+  "unit": "N",
+  "explanation": {
+    "en": "The crowbar has a total length of $1.5\\ \\mathrm{m}$. The load arm from the fulcrum to the rock is $d_L = 0.3\\ \\mathrm{m}$. The effort arm from the fulcrum to the opposite end is $d_e = 1.5\\ \\mathrm{m} - 0.3\\ \\mathrm{m} = 1.2\\ \\mathrm{m}$. By the principle of moments: $\\text{Effort} \\times d_e = \\text{Load} \\times d_L \\implies \\text{Effort} \\times 1.2\\ \\mathrm{m} = 600\\ \\mathrm{N} \\times 0.3\\ \\mathrm{m} = 180\\ \\mathrm{N\\cdot m}$. Therefore, $\\text{Effort} = \\frac{180}{1.2} = 150\\ \\mathrm{N}$."
+  },
+  "hints": [
+    {
+      "en": "Find the length of the effort arm by subtracting the load arm ($0.3\\ \\mathrm{m}$) from the total length of the crowbar ($1.5\\ \\mathrm{m}$)."
+    },
+    {
+      "en": "Apply the principle of moments: $\\text{Effort} \\times \\text{effort arm} = \\text{Load} \\times \\text{load arm}$."
+    }
+  ],
+  "tags": [
+    "levers",
+    "crowbar",
+    "principle-of-moments",
+    "effort-calculation"
+  ],
+  "estimatedTimeSec": 70,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 120,
+      "feedback": {
+        "en": "This uses the whole crowbar length as the effort arm. The effort arm is $1.5 - 0.3 = 1.2\\ \\mathrm{m}$."
+      }
+    },
+    {
+      "value": 2400,
+      "feedback": {
+        "en": "This swaps the two arms. The load is on the short arm, so the effort is smaller than the load."
+      }
+    },
+    {
+      "value": 180,
+      "feedback": {
+        "en": "This is the moment of the load, $600 \\times 0.3$. Divide by the effort arm of $1.2\\ \\mathrm{m}$."
+      }
+    }
+  ]
+}

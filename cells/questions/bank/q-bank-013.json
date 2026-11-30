@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-013",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch2",
+  "topicId": "microscopes-and-cell-size",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Is each statement about a microscope image true or false?"
+  },
+  "statements": [
+    {
+      "id": "1",
+      "text": {
+        "en": "Resolution is the difference in brightness between parts of an object."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Resolution is a measure of clarity. The difference in brightness is contrast."
+      }
+    },
+    {
+      "id": "2",
+      "text": {
+        "en": "Total magnification is the eyepiece power multiplied by the objective power."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "3",
+      "text": {
+        "en": "A nucleus that stands out from the rest of the cell shows good contrast."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    },
+    {
+      "id": "4",
+      "text": {
+        "en": "A larger image with the same resolution shows no new detail."
+      },
+      "isTrue": true,
+      "modelCorrection": null
+    }
+  ],
+  "explanation": {
+    "en": "Resolution is a measure of clarity, and contrast is the difference in brightness between parts of an object. Total magnification multiplies the two lens powers. After a point, more magnification only makes the picture larger and more blurred."
+  },
+  "hints": [
+    {
+      "en": "Which word means clarity, and which means a difference in brightness?"
+    }
+  ],
+  "tags": [
+    "resolution",
+    "contrast",
+    "magnification"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:24.406Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

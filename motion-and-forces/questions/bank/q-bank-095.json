@@ -1,0 +1,91 @@
+{
+  "id": "q-bank-095",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "using-the-second-law",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each chip by what it does to the time a moving object takes to stop."
+  },
+  "categories": [
+    {
+      "id": "cat-longer",
+      "label": {
+        "en": "Makes the stop longer"
+      }
+    },
+    {
+      "id": "cat-shorter",
+      "label": {
+        "en": "Makes the stop shorter"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "A fielder pulls her hands back with the ball"
+      },
+      "correctCategoryId": "cat-longer"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "A coconut is brought down on a hard surface"
+      },
+      "correctCategoryId": "cat-shorter"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "An airbag cushions the head and chest"
+      },
+      "correctCategoryId": "cat-longer"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "A fielder holds her hands stiff"
+      },
+      "correctCategoryId": "cat-shorter"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "A high jumper lands on a thick mat"
+      },
+      "correctCategoryId": "cat-longer"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "A head hits the hard steering wheel"
+      },
+      "correctCategoryId": "cat-shorter"
+    }
+  ],
+  "explanation": {
+    "en": "A soft cushion, a mat or hands drawn back make the stop take a longer time. The force is then smaller. A hard surface, stiff hands or a hard wheel stop the object in a very short time. The force is then very large."
+  },
+  "hints": [
+    {
+      "en": "Ask: is the object stopped slowly and softly, or quickly and hard?"
+    }
+  ],
+  "tags": [
+    "force-and-stopping-time",
+    "second-law-of-motion"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:17.412Z"
+  }
+}

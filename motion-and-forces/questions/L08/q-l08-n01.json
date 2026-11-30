@@ -20,6 +20,10 @@
       "isCorrect": false,
       "feedback": {
         "en": "The speedometer shows only the speed. The velocity can still change if the direction changes."
+      },
+      "misconception": "steady-speed-no-acceleration",
+      "probe": {
+        "en": "What does a speedometer show you, and what does it not show?"
       }
     },
     {
@@ -59,9 +63,40 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A speedometer shows everything about how the scooter is moving, so a steady reading means nothing changes."
+      },
+      "feedback": {
+        "en": "A speedometer shows how fast the scooter goes. It says nothing about which way the scooter is heading."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The scooter can only accelerate if it goes faster, and going downhill makes it go faster."
+      },
+      "feedback": {
+        "en": "The reading stays the same, so the scooter is not going faster, downhill or not. Acceleration can also come from a change of direction."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The speedometer shows only the speed. On a turn the direction changes, so the velocity changes."
+      },
+      "feedback": {
+        "en": "Right. A steady reading fixes the speed only. A turn changes the direction of the velocity, and a change in velocity is an acceleration."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

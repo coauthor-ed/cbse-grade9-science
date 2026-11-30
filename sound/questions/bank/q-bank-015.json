@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-015",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "sound-propagation-and-media",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "On a lake in Kerala, a sound pulse is sent into the water and into the air at the same moment. One microphone is under the water, $1500$ m away. Another is in the air, also $1500$ m away. Take the speed of sound as $1500$ m/s in the water and $340$ m/s in the air. Which microphone picks up the pulse first, and how much earlier?"
+  },
+  "options": [
+    {
+      "id": "b",
+      "text": {
+        "en": "The one in the air, about $3.41$ s earlier"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The pulse in the water moves at $1500$ m/s, much faster than $340$ m/s in the air. So it arrives first."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both at the same moment, because they are the same distance away"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The distances are equal, but the speeds given are not. Find the time for each: time = distance divided by speed."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The one under the water, about $1.00$ s earlier"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$1.00$ s is the time through the water alone. The question asks for the gap between the two times."
+      }
+    },
+    {
+      "id": "a",
+      "text": {
+        "en": "The one under the water, about $3.41$ s earlier"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Water: $1500 \\div 1500 = 1.00$ s. Air: $1500 \\div 340 \\approx 4.41$ s. The gap is $4.41 - 1.00 = 3.41$ s."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Time = distance divided by speed. Through the water: $1500 \\div 1500 = 1.00$ s. Through the air: $1500 \\div 340 \\approx 4.41$ s. So the microphone under the water picks up the pulse first, about $4.41 - 1.00 = 3.41$ s earlier."
+  },
+  "hints": [
+    {
+      "en": "Find the time for each path: time = distance divided by speed."
+    },
+    {
+      "en": "Then subtract the shorter time from the longer one."
+    }
+  ],
+  "tags": [
+    "medium",
+    "time-difference"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: kept at les-02 (both speeds are given, method is time = distance / speed); explanation no longer teaches the L04 medium-speed rule; stem shortened"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

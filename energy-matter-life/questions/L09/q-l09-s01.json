@@ -1,0 +1,103 @@
+{
+  "id": "q-l09-s01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "About 78 per cent of the air is nitrogen gas, and every wheat leaf is surrounded by it. Why can a wheat plant not use this nitrogen directly?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The air holds too little nitrogen gas"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nitrogen is 78 per cent of the air, so there is plenty of it. The problem is its form."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Nitrogen gas is rather non-reactive"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. N2 must first be converted into soluble compounds that a plant can absorb."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Wheat has no need for any nitrogen"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "All living things need nitrogen to build proteins and nucleic acids."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Nitrogen gas never reaches the leaves"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Air surrounds every leaf, so the gas does reach it. The leaf simply cannot use it."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Nitrogen gas, N2, is plentiful but rather non-reactive, so plants and animals cannot use it directly. It must first be converted into soluble compounds, such as ammonia and nitrate, which dissolve in soil water and can be absorbed by roots."
+  },
+  "hints": [
+    {
+      "en": "The nitrogen is there. Think about the form it is in."
+    },
+    {
+      "en": "Which word describes how easily N2 joins other substances?"
+    }
+  ],
+  "tags": [
+    "nitrogen-cycle",
+    "fixation",
+    "n2",
+    "plants",
+    "solubility"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:17.834Z",
+    "reviewedBy": "review-bar"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Nitrogen gas is rather non-reactive, so it must first be changed into soluble compounds such as ammonia or nitrate that roots can absorb."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "There is too little nitrogen in the air, so a plant cannot find enough."
+      },
+      "feedback": {
+        "en": "There is plenty: nitrogen is 78 per cent of the air. The problem is its form."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A leaf cannot let nitrogen gas in, so the gas never reaches the plant."
+      },
+      "feedback": {
+        "en": "The gas does reach the leaf, because air surrounds every leaf. The leaf cannot use it."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

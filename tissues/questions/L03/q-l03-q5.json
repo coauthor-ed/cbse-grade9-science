@@ -40,6 +40,9 @@
       "isCorrect": false,
       "feedback": {
         "en": "No. Animal cells have no cell wall at all. A cell wall is found in plant cells."
+      },
+      "probe": {
+        "en": "Think of the neem tree and the rabbit. Which of them is built of cells that have a cell wall?"
       }
     },
     {
@@ -75,5 +78,32 @@
   "correctOptionId": "b",
   "explanation": {
     "en": "Animal cells have no rigid cell wall. Without a wall, a cell can change shape easily, and this helps an animal's body to move. Plant cells are the opposite: their stiff walls hold each cell in shape, which keeps a plant firm and upright."
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A stiff wall holds a cell in one shape, and there is none around an animal cell."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Animal cells have a soft wall that stretches each time the legs move."
+      },
+      "feedback": {
+        "en": "Animal cells have no cell wall at all, soft or stiff. Only plant cells have a wall around the cell membrane."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The energy from food lets any cell change its shape, whether or not it has a wall."
+      },
+      "feedback": {
+        "en": "Energy alone is not enough. A plant cell gets energy too, but its stiff wall holds it in one shape."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

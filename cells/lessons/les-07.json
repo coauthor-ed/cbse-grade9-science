@@ -26,7 +26,16 @@
       "blockRef": "blocks/L07/blk-l07-n02.json"
     },
     {
-      "blockRef": "questions/L06/q-l06-q1.json"
+      "blockRef": "questions/L06/q-l06-q1.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "cells-chloroplast-not-mitochondria": "detours/L07-d-leaf-has-both.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L07/blk-l07-n03.json"
@@ -57,6 +66,9 @@
     },
     {
       "blockRef": "questions/L07/q-l07-n07.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-n05.json"
     }
   ],
   "authoring": {

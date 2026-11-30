@@ -20,7 +20,7 @@ export class ThallusExchangeScene extends BioStage {
       s += `<g style="opacity:0.8">${svgBio('Spirogyra', W * 0.5, gy - 26, k * 0.9, { cells: 4, rot: 2 })}</g>`;
       return s + pill(W / 2, 30, 'No water reaches its surface', { on: true, size: P ? 15 : 17 }) + pill(W / 2, H - 20, 'Thallus on a dry rock');
     }
-    let s = waterBack(W, H) + svgBio('Spirogyra', W * 0.5, cy, k, { cells: 4 });
+    let s = waterBack(W, H) + `<g data-narr="thallus">${svgBio('Spirogyra', W * 0.5, cy, k, { cells: 4 })}</g>`;
     [0.14, 0.38, 0.62, 0.86].forEach((u, i) => {
       const x = W * u, col = i % 2 ? lc('waterDeep') : lc('leafDark');
       s += flow(`M${x} ${cy - 76}V${cy - 28}`, col, 4.5) + head(x, cy - 24, 90, col, 7);

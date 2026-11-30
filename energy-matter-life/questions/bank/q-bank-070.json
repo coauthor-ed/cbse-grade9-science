@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-070",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "nitrogen-cycle",
+  "chapterId": "iesc1-ch13",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Read these statements about how nitrogen is fixed for crops. Mark each one true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Lightning fixes most of the nitrogen that crops use today."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Lightning fixes only a tiny amount of nitrogen. Today most nitrogen is fixed artificially, by the Haber-Bosch process."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "The Haber-Bosch process makes ammonia from nitrogen in the air."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Most of the fertilisers used today come from the Haber-Bosch process."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "The Haber-Bosch process uses about 1 to 2 per cent of the energy used in the world."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Lightning fixes only a tiny amount of nitrogen. Most fixing today is done by the Haber-Bosch process, which makes ammonia from nitrogen in the air and so provides most of our fertilisers. It needs a lot of energy: about 1 to 2 per cent of the world's energy."
+  },
+  "hints": [
+    {
+      "en": "Which is bigger, a lightning strike or a fertiliser factory?"
+    }
+  ],
+  "tags": [
+    "nitrogen-cycle",
+    "haber-bosch",
+    "fertiliser",
+    "lightning"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "estimatedTimeSec": 90
+}

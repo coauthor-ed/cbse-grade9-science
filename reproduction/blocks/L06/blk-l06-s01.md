@@ -3,7 +3,7 @@
 <!-- STEP -->
 ## A pond
 
-Most fish and frog eggs and young ones are lost, and a pond shows why. Reeds grow at one edge here, and a current moves across the water.
+Most fish and frog eggs and young ones are lost, and a pond shows why. <!-- CUE:focus.reeds -->Reeds grow at one edge here, and <!-- CUE:focus.current -->a current moves across the water.
 
 <!-- STEP -->
 ## Eggs, then sperm

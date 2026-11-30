@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-116",
+  "type": "assertion-reason@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "forces-on-a-system",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "assertion": {
+    "en": "Two boxes are tied by a string on a smooth floor. A force F pulls Box 1. The tension T in the string is smaller than F."
+  },
+  "reason": {
+    "en": "Box 2 pulls Box 1 back with a force larger than the force with which Box 1 pulls Box 2."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "The Reason is not true. Check it against the third law."
+    },
+    "b": {
+      "en": "The Reason is not true. The two tension forces are always equal."
+    },
+    "d": {
+      "en": "The Assertion is true. On Box 1, F acts forwards and T backwards, and Box 1 speeds up. So F is larger than T."
+    }
+  },
+  "explanation": {
+    "en": "Box 1 speeds up, so the net force on it is forwards: $F - T$ is more than zero, and T is smaller than F. The Reason is false. By the third law, the two forces between the boxes are equal."
+  },
+  "hints": [
+    {
+      "en": "On Box 1, F acts forwards and T acts backwards. Box 1 speeds up. Which is larger?"
+    }
+  ],
+  "tags": [
+    "system-of-objects",
+    "third-law-of-motion",
+    "tension"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:20.048Z"
+  }
+}

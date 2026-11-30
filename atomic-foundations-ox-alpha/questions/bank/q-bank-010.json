@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-010",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch9",
+  "topicId": "balance-laws-dalton",
+  "bloomLevel": "apply",
+  "stem": { "en": "Pure water always has hydrogen and oxygen in a mass ratio of 1:8. How much oxygen is in 63 g of pure water, in g?" },
+  "expectedValue": 56,
+  "tolerance": 0,
+  "unit": "g",
+  "wrongValues": [
+    { "value": 7, "feedback": { "en": "7 g is the hydrogen. The question asks for the oxygen, which is 8 times as much." } },
+    { "value": 504, "feedback": { "en": "You multiplied 63 by 8. Water is split into lots of 9 g (1 + 8), so divide 63 by 9 first." } }
+  ],
+  "explanation": { "en": "In 1:8, every 9 g of water holds 1 g of hydrogen and 8 g of oxygen. 63 g is 63 / 9 = 7 lots of 9 g. So the oxygen is 7 x 8 g = 56 g. Check: the hydrogen is 7 g, and 7 g + 56 g = 63 g." },
+  "hints": [
+    { "en": "1 g of hydrogen and 8 g of oxygen make how many grams of water?" }
+  ],
+  "tags": ["constant-proportions", "ratio"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

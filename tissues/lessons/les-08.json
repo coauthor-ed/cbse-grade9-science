@@ -46,7 +46,16 @@
       "blockRef": "blocks/L08/blk-l08-s7.json"
     },
     {
-      "blockRef": "questions/L08/q-l08-q3.json"
+      "blockRef": "questions/L08/q-l08-q3.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "tis-pivot-bends-like-hinge": "detours/L08-d-pivot-hinge.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "questions/L08/q-l08-n05.json"
@@ -88,7 +97,16 @@
       "blockRef": "blocks/L08/blk-l08-n04.json"
     },
     {
-      "blockRef": "questions/L08/blk-l08-s12.json"
+      "blockRef": "questions/L08/blk-l08-s12.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "tis-movement-is-muscles-alone": "detours/L08-d-muscle-alone.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L08/blk-l08-game.json"

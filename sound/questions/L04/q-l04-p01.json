@@ -1,0 +1,446 @@
+{
+  "id": "q-l04-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch10",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Ear on the rail"
+  },
+  "stem": {
+    "en": "You put your ear to a long metal rail, and a friend further along knocks on it once. You hear the knock twice: first through the rail, then through the air.\n\n- Distance from you to your friend, along the rail: {{p.d}} m\n- Frequency of the note in the rail: {{p.f}} kHz\n- One kHz equals: {{p.kHzHz}} Hz\n- Wavelength of the note in the rail: {{p.lambda}} m\n- Speed of sound in air: {{p.vAir}} m/s"
+  },
+  "hero": {
+    "en": "knock"
+  },
+  "params": {
+    "d": 850,
+    "f": 2.5,
+    "lambda": 2,
+    "vAir": 340,
+    "kHzHz": 1000
+  },
+  "simulation": {
+    "src": "simulations/L04/FenceProblemScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "In the rail the note has frequency {{p.f}} kHz and wavelength {{p.lambda}} m."
+      },
+      "ask": {
+        "en": "How do you find the speed of sound in the rail, in m/s?"
+      },
+      "options": [
+        {
+          "id": "asWritten",
+          "method": "asWritten",
+          "kind": "trap",
+          "misconception": "unit-mismatch",
+          "label": {
+            "en": "Put ${{p.f}}$ and ${{p.lambda}}$ into $v = \\nu\\lambda$"
+          },
+          "work": [
+            {
+              "en": "$v = \\nu\\lambda$"
+            },
+            {
+              "en": "$v = {{p.f}} \\times {{p.lambda}}$"
+            },
+            {
+              "en": "$v = {{claim.v}}\\,\\text{m/s}$"
+            }
+          ],
+          "result": {
+            "en": "It says sound moves through the rail at ${{claim.v}}\\,\\text{m/s}$."
+          },
+          "contradiction": {
+            "en": "The frequency is ${{p.f}}\\,\\text{kHz}$, which is ${{p.f}} \\times {{p.kHzHz}} = {{truth.fHz}}\\,\\text{Hz}$. The formula $v = \\nu\\lambda$ needs the frequency in hertz: ${{truth.fHz}} \\times {{p.lambda}} = {{truth.v}}\\,\\text{m/s}$. Sound in air already moves at ${{p.vAir}}\\,\\text{m/s}$, and sound moves faster in a solid than in air, so ${{claim.v}}\\,\\text{m/s}$ cannot be right."
+          }
+        },
+        {
+          "id": "fl",
+          "method": "fl",
+          "kind": "right",
+          "label": {
+            "en": "Change kHz to Hz, then use $v = \\nu\\lambda$"
+          },
+          "work": [
+            {
+              "en": "$\\nu = {{p.f}} \\times {{p.kHzHz}} = {{truth.fHz}}\\,\\text{Hz}$"
+            },
+            {
+              "en": "$v = \\nu\\lambda = {{truth.fHz}} \\times {{p.lambda}}$"
+            },
+            {
+              "en": "$v = {{truth.v}}\\,\\text{m/s}$"
+            }
+          ],
+          "result": {
+            "en": "Sound moves through the rail at ${{truth.v}}\\,\\text{m/s}$."
+          }
+        },
+        {
+          "id": "oneSpeed",
+          "method": "oneSpeed",
+          "kind": "trap",
+          "misconception": "sound-has-one-speed",
+          "label": {
+            "en": "Use the speed of sound, ${{p.vAir}}\\,\\text{m/s}$"
+          },
+          "work": [
+            {
+              "en": "Sound travels at ${{p.vAir}}\\,\\text{m/s}$"
+            },
+            {
+              "en": "Take the same speed in the rail"
+            },
+            {
+              "en": "$v = {{claim.v}}\\,\\text{m/s}$"
+            }
+          ],
+          "result": {
+            "en": "It says sound moves through the rail at ${{claim.v}}\\,\\text{m/s}$, the same as in air."
+          },
+          "contradiction": {
+            "en": "${{p.vAir}}\\,\\text{m/s}$ is the speed of sound in air. The speed of sound depends on the medium it travels through. In the rail, $v = \\nu\\lambda = {{truth.fHz}} \\times {{p.lambda}} = {{truth.v}}\\,\\text{m/s}$."
+          }
+        },
+        {
+          "id": "dt",
+          "method": "dt",
+          "kind": "dead",
+          "label": {
+            "en": "Use $v = d \\div t$ with the distance along the rail"
+          },
+          "work": [
+            {
+              "en": "$v = d \\div t$ needs the time $t$ the knock takes through the rail"
+            }
+          ],
+          "contradiction": {
+            "en": "This needs the time the knock takes through the rail, and no time is known yet."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "The rail is {{p.d}} m long from the knock to your ear."
+      },
+      "ask": {
+        "en": "How do you find the time the knock takes through the rail, in s?"
+      },
+      "options": [
+        {
+          "id": "vOverD",
+          "method": "vOverD",
+          "kind": "trap",
+          "misconception": "time-is-speed-over-distance",
+          "label": {
+            "en": "Divide the speed by the distance"
+          },
+          "work": [
+            {
+              "en": "$t = v \\div d$"
+            },
+            {
+              "en": "$t = {{truth.v}} \\div {{p.d}}$"
+            },
+            {
+              "en": "$t = {{claim.tS}}\\,\\text{s}$"
+            }
+          ],
+          "result": {
+            "en": "It says the knock takes ${{claim.tS}}\\,\\text{s}$ through the rail."
+          },
+          "contradiction": {
+            "en": "Check the units: speed $\\div$ distance is $\\text{m/s} \\div \\text{m}$, which leaves per second, not seconds. Time is distance $\\div$ speed: ${{p.d}} \\div {{truth.v}} = {{truth.tS}}\\,\\text{s}$."
+          }
+        },
+        {
+          "id": "flAgain",
+          "method": "flAgain",
+          "kind": "dead",
+          "label": {
+            "en": "Use $v = \\nu\\lambda$ again"
+          },
+          "work": [
+            {
+              "en": "$v = \\nu\\lambda = {{truth.fHz}} \\times {{p.lambda}} = {{truth.v}}\\,\\text{m/s}$, a speed again"
+            }
+          ],
+          "contradiction": {
+            "en": "It gives a speed, and you already have the speed. This step needs a time."
+          }
+        },
+        {
+          "id": "dOverV",
+          "method": "dOverV",
+          "kind": "right",
+          "label": {
+            "en": "Divide the distance by the speed"
+          },
+          "work": [
+            {
+              "en": "$t = d \\div v$"
+            },
+            {
+              "en": "$t = {{p.d}} \\div {{truth.v}}$"
+            },
+            {
+              "en": "$t = {{truth.tS}}\\,\\text{s}$"
+            }
+          ],
+          "result": {
+            "en": "The knock takes ${{truth.tS}}\\,\\text{s}$ through the rail."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "In air the knock also travels {{p.d}} m, at {{p.vAir}} m/s."
+      },
+      "ask": {
+        "en": "How do you find how long after the rail knock the air knock reaches you, in s?"
+      },
+      "options": [
+        {
+          "id": "subtract",
+          "method": "subtract",
+          "kind": "right",
+          "label": {
+            "en": "Find the air time, then subtract the rail time"
+          },
+          "work": [
+            {
+              "en": "Through air: $t = {{p.d}} \\div {{p.vAir}} = {{truth.tAir}}\\,\\text{s}$"
+            },
+            {
+              "en": "Gap $=$ air time $-$ rail time"
+            },
+            {
+              "when": "steelFirst",
+              "en": "Gap $= {{truth.tAir}} - {{truth.tS}} = {{truth.gap}}\\,\\text{s}$"
+            },
+            {
+              "when": "together",
+              "en": "Both knocks take ${{truth.tAir}}\\,\\text{s}$, so they arrive together: the gap is ${{truth.gap}}\\,\\text{s}$"
+            },
+            {
+              "when": "airFirst",
+              "en": "The air knock arrives first, ${{truth.lag}}\\,\\text{s}$ before the rail knock"
+            }
+          ],
+          "result": {
+            "en": "The air knock reaches you ${{truth.gap}}\\,\\text{s}$ after the rail knock."
+          }
+        },
+        {
+          "id": "speedDiff",
+          "method": "speedDiff",
+          "kind": "trap",
+          "misconception": "gap-from-speed-difference",
+          "label": {
+            "en": "Divide the distance by the difference of the two speeds"
+          },
+          "work": [
+            {
+              "en": "$v_{\\text{rail}} - v_{\\text{air}} = {{truth.v}} - {{p.vAir}} = {{claim.dv}}\\,\\text{m/s}$"
+            },
+            {
+              "en": "$t = {{p.d}} \\div {{claim.dv}}$"
+            },
+            {
+              "en": "$t = {{claim.gap}}\\,\\text{s}$"
+            }
+          ],
+          "result": {
+            "en": "It says the air knock comes ${{claim.gap}}\\,\\text{s}$ after the rail knock."
+          },
+          "contradiction": {
+            "en": "No sound travels at ${{claim.dv}}\\,\\text{m/s}$: each knock moves at its own speed, so find each time on its own. Air takes ${{p.d}} \\div {{p.vAir}} = {{truth.tAir}}\\,\\text{s}$ and the rail takes ${{truth.tS}}\\,\\text{s}$, so the gap is ${{truth.tAir}} - {{truth.tS}} = {{truth.gap}}\\,\\text{s}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "d": 1020,
+      "f": 2,
+      "lambda": 1.7
+    },
+    "stem": {
+      "en": "A rail of another metal, with your friend at a new distance.\n\n- Distance from you to your friend, along the rail: {{p.d}} m\n- Frequency of the note in the rail: {{p.f}} kHz\n- One kHz equals: {{p.kHzHz}} Hz\n- Wavelength of the note in the rail: {{p.lambda}} m\n- Speed of sound in air: {{p.vAir}} m/s"
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "v",
+        "unit": "m/s",
+        "units": [
+          "m/s"
+        ],
+        "tol": 1,
+        "label": {
+          "en": "(a) speed of sound in the metal, in $\\text{m/s}$"
+        },
+        "hints": [
+          {
+            "en": "The formula $v = \\nu\\lambda$ needs the frequency in hertz."
+          },
+          {
+            "en": "Change ${{p.f}}\\,\\text{kHz}$ into hertz first: multiply by ${{p.kHzHz}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "$\\nu = {{p.f}} \\times {{p.kHzHz}} = {{truth.fHz}}\\,\\text{Hz}$"
+          },
+          {
+            "en": "$v = \\nu\\lambda = {{truth.fHz}} \\times {{p.lambda}}$"
+          },
+          {
+            "en": "$v = {{truth.v}}\\,\\text{m/s}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "tS",
+        "unit": "s",
+        "units": [
+          "s"
+        ],
+        "tol": 0.005,
+        "label": {
+          "en": "(b) time the knock takes to travel through the rail, in $\\text{s}$"
+        },
+        "hints": [
+          {
+            "en": "Time is distance divided by speed."
+          },
+          {
+            "en": "Divide ${{p.d}}\\,\\text{m}$ by the speed you found in (a)."
+          }
+        ],
+        "work": [
+          {
+            "en": "$t = d \\div v$"
+          },
+          {
+            "en": "$t = {{p.d}} \\div {{truth.v}}$"
+          },
+          {
+            "en": "$t = {{truth.tS}}\\,\\text{s}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "gap",
+        "unit": "s",
+        "units": [
+          "s"
+        ],
+        "tol": 0.005,
+        "label": {
+          "en": "(c) how long after the rail knock the air knock reaches you, in $\\text{s}$"
+        },
+        "hints": [
+          {
+            "en": "Find the time the knock takes through air on its own."
+          },
+          {
+            "en": "Then take the rail time away from the air time."
+          }
+        ],
+        "work": [
+          {
+            "en": "Air: $t = {{p.d}} \\div {{p.vAir}} = {{truth.tAir}}\\,\\text{s}$"
+          },
+          {
+            "en": "Gap $=$ air time $-$ rail time"
+          },
+          {
+            "en": "Gap $= {{truth.tAir}} - {{truth.tS}} = {{truth.gap}}\\,\\text{s}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m/s",
+      "s"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "d",
+        "param": "d",
+        "values": [
+          850,
+          1700,
+          2550
+        ],
+        "unit": "m",
+        "label": {
+          "en": "Distance from the knock to your ear"
+        }
+      },
+      {
+        "id": "lambda",
+        "param": "lambda",
+        "values": [
+          1,
+          1.7,
+          2
+        ],
+        "unit": "m",
+        "label": {
+          "en": "Wavelength of the note in a different metal"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rows": [
+      "v",
+      "tS",
+      "gap"
+    ]
+  },
+  "method": {
+    "en": "Change kHz into Hz, then $v = \\nu\\lambda$ gives the speed in the metal. Time is distance divided by speed. Find the air time on its own and take the rail time away from it."
+  },
+  "explanation": {
+    "en": "(a) Change the frequency from kHz into Hz, then multiply by the wavelength: $v = \\nu\\lambda$. (b) Divide the distance by that speed. (c) Find the time through air the same way, and subtract the time through the rail: the gap is the difference of the two times, not the distance over the difference of the speeds."
+  },
+  "tags": [
+    "speed-of-sound",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

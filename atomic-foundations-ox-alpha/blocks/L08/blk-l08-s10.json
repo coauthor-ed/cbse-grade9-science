@@ -12,6 +12,77 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "whatIf": {
+    "id": "g-l08-formula",
+    "ask": {
+      "en": "Al³⁺ with O²⁻ gives Al₂O₃, so one formula unit holds 2 cations and 3 anions. Pick one ion to swap, then say what happens to the number of cations and the number of anions in one formula unit."
+    },
+    "pick": "learner",
+    "params": {
+      "cationCharge": 3,
+      "anionCharge": 2
+    },
+    "derive": {
+      "common": "gcd(cationCharge, anionCharge)",
+      "cations": "anionCharge / common",
+      "anions": "cationCharge / common"
+    },
+    "levers": [
+      {
+        "id": "na",
+        "label": {
+          "en": "Use Na⁺ in place of Al³⁺"
+        },
+        "set": {
+          "cationCharge": 1
+        },
+        "why": {
+          "en": "Na⁺ has a charge of +1 and O²⁻ has −2. Crossing the numbers puts a 2 on sodium and a 1 on oxygen, so the formula is Na₂O, with 2 cations and 1 anion. To check, 2 × (+1) + (−2) = 0."
+        }
+      },
+      {
+        "id": "n",
+        "label": {
+          "en": "Use N³⁻ in place of O²⁻"
+        },
+        "set": {
+          "anionCharge": 3
+        },
+        "why": {
+          "en": "N³⁻ has a charge of −3 and Al³⁺ has +3. Crossing the numbers gives Al₃N₃, but both subscripts divide by 3, so the formula is AlN, with 1 cation and 1 anion. To check, (+3) + (−3) = 0."
+        }
+      },
+      {
+        "id": "cl",
+        "label": {
+          "en": "Use Cl⁻ in place of O²⁻"
+        },
+        "set": {
+          "anionCharge": 1
+        },
+        "why": {
+          "en": "Cl⁻ has a charge of −1, and Al³⁺ has +3. Crossing the numbers puts a 1 on aluminium and a 3 on chlorine, so the formula is AlCl₃, with 1 cation and 3 anions. To check, (+3) + 3 × (−1) = 0."
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "id": "cations",
+        "label": {
+          "en": "Cations in one formula unit"
+        },
+        "kind": "number"
+      },
+      {
+        "id": "anions",
+        "label": {
+          "en": "Anions in one formula unit"
+        },
+        "kind": "number"
+      }
+    ]
   }
 }

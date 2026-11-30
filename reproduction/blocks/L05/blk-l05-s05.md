@@ -3,7 +3,7 @@
 <!-- STEP -->
 ## The ovary becomes the fruit
 
-While the embryo develops, the ovary around the ovules enlarges and develops into a **fruit**. Look at this tomato flower and the fruit that follows it.
+While the embryo develops, the ovary around the ovules enlarges and develops into a **fruit**. Look at this <!-- CUE:focus.flower -->tomato flower and the <!-- CUE:focus.fruit -->fruit that follows it.
 
 <!-- STEP -->
 ## The ovules become seeds

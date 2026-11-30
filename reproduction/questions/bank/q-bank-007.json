@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-007",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "vegetative-propagation",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "In Nashik, a grower fits a stem piece of a good grape variety into a slit on a rooted wild grape plant. Then she cuts away the other branches of the rooted plant. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "So the cut branches can turn into new roots."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Cut branches do not turn into roots. The rooted plant already has its roots."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "So the rooted plant cannot make any pollen."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Pollen has nothing to do with grafting. Only one stem piece and one rooted plant are joined."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "So water and food from the roots go to the new stem piece."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. With the other branches gone, what the roots take up goes to the stem piece that was fitted in."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "So both plants end up the same height."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Height is not the aim. The grower wants the fitted stem piece to grow well."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "After grafting, the fitted stem piece has no roots of its own. It gets water and food through the rooted plant. If the rooted plant kept its other branches, they would use up that supply. Cutting them away sends the supply to the new stem piece, so it grows well."
+  },
+  "hints": [
+    {
+      "en": "Think about where the water and food that a plant uses come from."
+    },
+    {
+      "en": "What would the other branches do with that supply?"
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: option ids a-d, key moved to c, new setting (grapes, Nashik), plain feedback"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

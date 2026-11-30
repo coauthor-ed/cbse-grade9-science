@@ -1,0 +1,102 @@
+{
+  "id": "q-l09-d1",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "meristematic-tissue",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Meena takes living food-storing cells from a potato. Inside the potato, these cells have stopped dividing. She puts them in a nutrient medium with sugars and hormones, like Steward's. What is most likely to happen?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "They stay as they are, because a cell that has stopped dividing can never divide again."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Steward's phloem cells had stopped dividing too, and in the flask they divided again."
+      },
+      "misconception": "tis-permanent-never-divides-again"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "They divide at once, because storage cells divide all the time inside the potato too."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Inside the potato these cells had stopped dividing. Only the medium gave them the chance to start again."
+      },
+      "misconception": "tis-permanent-cells-keep-dividing"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "They may divide again and form a mass of cells, as the carrot cells did."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. These are living cells. In the right medium, a living cell that had stopped dividing can divide again."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "They divide only after they are put back into a growing tip of the potato plant."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Steward's cells divided in a flask, far from any growing tip. The medium was enough."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A cell of a permanent tissue stops dividing while it is in the plant. That does not make it unable to divide for ever. Taken out and given sugars and hormones, a living cell like a potato storage cell or a carrot phloem cell can go back to dividing."
+  },
+  "hints": [
+    {
+      "en": "What did Steward's phloem cells do in the flask, although they had stopped dividing in the carrot?"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Cells that stop dividing inside a plant have lost the ability for good."
+      },
+      "feedback": {
+        "en": "Steward's phloem cells had stopped dividing in the carrot, yet they divided in the flask."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A cell can divide only while it is part of a growing tip."
+      },
+      "feedback": {
+        "en": "The carrot cells were in a flask, not in a growing tip, and they still divided."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The cells are alive, and a living cell given sugars and hormones can go back to dividing."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "authoring": {
+    "status": "human-approved",
+    "importBatchId": "P-144-28-build-09",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5"
+  }
+}

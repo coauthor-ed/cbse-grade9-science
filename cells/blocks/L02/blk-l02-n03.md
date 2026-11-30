@@ -3,7 +3,7 @@
 <!-- STEP -->
 ## Magnification alone
 
-You might expect that more magnification always shows more. Press **More magnification**. The picture grows, but after a point it only gets larger and more blurred, and no new detail appears.
+You might expect that more magnification always shows more. Press **More magnification**. The <!-- CUE:focus.picture -->picture grows, but after a point it only gets larger and more blurred, and no new detail appears.
 
 <!-- STEP -->
 ## Resolution

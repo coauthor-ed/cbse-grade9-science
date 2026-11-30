@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-059",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "vertebrate-classes",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A snake and a crow both lay eggs and both breathe with lungs. Which feature tells them apart?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Laying eggs or not" },
+      "isCorrect": false,
+      "feedback": { "en": "Both lay eggs, so this cannot separate them." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Lungs or gills" },
+      "isCorrect": false,
+      "feedback": { "en": "Both breathe with lungs, so this cannot separate them either." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Dry scales or feathers" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. A snake has dry scales and a crow has feathers. Body covering separates them." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Living on land or in water" },
+      "isCorrect": false,
+      "feedback": { "en": "Both live on land, and habitat alone does not decide a group." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A feature both animals share cannot tell them apart. Both lay eggs and both have lungs. Their body covering is different: a snake has dry scales, as reptiles do, and a crow has feathers, as birds do."
+  },
+  "hints": [
+    { "en": "Cross out every feature the two animals share." }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["reptiles", "birds", "body-covering"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

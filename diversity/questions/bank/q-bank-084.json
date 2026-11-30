@@ -1,0 +1,53 @@
+{
+  "id": "q-bank-084",
+  "type": "semantic-descriptive@1",
+  "difficulty": "olympiad",
+  "topicId": "threats-and-conservation",
+  "bloomLevel": "evaluate",
+  "prompt": { "en": "A bird nests only in holes in large, old trees, and it eats the fruit of a few kinds of tree. A reserve keeps this illustrative record:\n\n- Year 1: 40 adult birds, 14 nests with young, 30 old nest trees\n- Year 2: 41 adult birds, 11 nests with young, 26 old nest trees\n- Year 3: 40 adult birds, 8 nests with young, 21 old nest trees\n- Year 4: 39 adult birds, 5 nests with young, 17 old nest trees\n\nThe reserve's rule says: \"If the yearly count of adults stays steady, the bird is safe.\" Answer in three points:\n1. Why the steady adult count does not show that the bird is safe.\n2. How the other two records are linked, and what they warn about.\n3. One more thing the bird depends on that the record does not count, and why the reserve should record it." },
+  "rubric": [
+    {
+      "id": "present-not-safe",
+      "label": { "en": "States that a steady count of adults only shows the bird is present now; the adults counted were raised in earlier years, so the count does not show whether young are being raised or whether what the bird depends on will last" },
+      "level1": { "en": "When were the adults counted in Year 4 raised: this year, or in earlier years?" },
+      "clue": { "en": "A count shows who is present. Adults can still be seen while fewer young are being raised." },
+      "level2Template": { "en": "The adult count only shows the bird is ___ now. Those adults were raised in earlier years, so the count cannot show what comes next." },
+      "accepted": ["present", "still present", "still here", "still seen"]
+    },
+    {
+      "id": "trees-to-young",
+      "label": { "en": "Links the records: old nest trees fall (30 to 17), so fewer holes are left and nests with young fall (14 to 5); fewer young join each year, so the adult count will fall later" },
+      "level1": { "en": "Compare the nest trees and the nests with young. Do they fall together?" },
+      "clue": { "en": "Fewer old trees means fewer holes, and fewer holes means fewer nests with young." },
+      "level2Template": { "en": "As old nest trees fall from 30 to 17, nests with young fall from 14 to 5, so fewer young join and the ___ will fall later." },
+      "accepted": ["adult count", "number of adults", "adults", "adult birds"]
+    },
+    {
+      "id": "fruit-trees",
+      "label": { "en": "Suggests also recording the fruit trees the bird eats from, because it depends on them too; if they are lost, the bird may decline even with nest trees left" },
+      "level1": { "en": "Besides nest holes, what else does this bird depend on?" },
+      "clue": { "en": "The bird eats the fruit of only a few kinds of tree." },
+      "level2Template": { "en": "The reserve should also count the ___ the bird feeds on, because it depends on them as well." },
+      "accepted": ["fruit trees", "fruiting trees", "fruit-bearing trees", "trees whose fruit it eats"]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "Point 1: Present is not safe" }, "text": { "en": "The adult count only shows the bird is ___ now. Those adults were raised in earlier years, so the count cannot show what comes next." }, "rubricId": "present-not-safe" },
+    { "eyebrow": { "en": "Point 2: Trees to young to adults" }, "text": { "en": "As old nest trees fall from 30 to 17, nests with young fall from 14 to 5, so fewer young join and the ___ will fall later." }, "rubricId": "trees-to-young" },
+    { "eyebrow": { "en": "Point 3: One more record" }, "text": { "en": "The reserve should also count the ___ the bird feeds on, because it depends on them as well." }, "rubricId": "fruit-trees" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "mode": "full-answer",
+  "explanation": { "en": "The adults counted each year were raised in earlier years, so a steady count only shows that the bird is present now. The other two records fall together. Old nest trees drop from 30 to 17, and nests with young drop from 14 to 5. Fewer holes means fewer nests, and fewer young join each year. The adult count will fall later, when it may be hard to undo. The bird also depends on the fruit of a few kinds of tree, so the reserve should record those trees too. When something a species depends on is lost, the species may decline." },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-084.json" } ]
+  },
+  "hints": [
+    { "en": "Read each column on its own first. Which one changes the most?" },
+    { "en": "List everything the bird depends on. Which of these does the record not count?" }
+  ],
+  "tags": ["threats", "conservation", "records", "habitat-loss", "olympiad"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

@@ -45,7 +45,16 @@
       "blockRef": "questions/L01/q-l01-s9.json"
     },
     {
-      "blockRef": "questions/L01/q-l01-s4.json"
+      "blockRef": "questions/L01/q-l01-s4.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "rest-is-absolute": "detours/L01-d-rest-depends.json",
+          "default": null
+        },
+        "rejoin": "next",
+        "unless": "retired"
+      }
     },
     {
       "blockRef": "blocks/L01/blk-l01-game.json"

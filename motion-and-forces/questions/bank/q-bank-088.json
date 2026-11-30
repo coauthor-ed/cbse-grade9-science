@@ -1,0 +1,79 @@
+{
+  "id": "q-bank-088",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "second-law-and-weight",
+  "difficulty": "olympiad",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "A trolley of mass 4 kg rests on a smooth floor. A steady net force of 8 N pushes it for some time. Then the push stops. In the 4 s after that, it moves 32 m. Find the total distance it covers in the first 12 s from the start, in m."
+  },
+  "expectedValue": 80,
+  "tolerance": 0.5,
+  "unit": "m",
+  "wrongValues": [
+    {
+      "value": 144,
+      "tol": 1,
+      "feedback": {
+        "en": "You let the push act for all 12 s. The push stops once the speed reaches the speed of the later stretch."
+      }
+    },
+    {
+      "value": 96,
+      "tol": 1,
+      "feedback": {
+        "en": "You used the final speed for all 12 s. The trolley was speeding up at first."
+      }
+    },
+    {
+      "value": 64,
+      "tol": 1,
+      "feedback": {
+        "en": "This is only the distance after the push. Add the distance while the push acted."
+      }
+    },
+    {
+      "value": 112,
+      "tol": 1,
+      "feedback": {
+        "en": "You gave 12 s to the stretch after the push. The push lasted 4 s, so that stretch is 8 s."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The acceleration is $8 / 4 = 2\\ \\text{m/s}^2$. After the push the speed is steady: 32 m / 4 s = 8 m/s. The push lasted 8 / 2 = 4 s and covered 16 m. The remaining 8 s at 8 m/s cover 64 m. The total is 80 m."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-088.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "After the push stops, no net force acts. What is true about the speed then?"
+    },
+    {
+      "en": "The steady speed is the speed the trolley had when the push stopped. How long did the push take to give it?"
+    }
+  ],
+  "tags": [
+    "second-law-of-motion",
+    "first-law-of-motion",
+    "two-stage-motion",
+    "olympiad"
+  ],
+  "estimatedTimeSec": 240,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:16.548Z"
+  }
+}

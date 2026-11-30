@@ -1,0 +1,93 @@
+{
+  "id": "q-bank-030",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "position-time-graphs",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "The graph shows two cyclists, X and Y, on a straight road. Which cyclist has the lower velocity?"
+  },
+  "graph": {
+    "functions": [
+      {
+        "expression": "4*x",
+        "label": "X",
+        "color": "primary"
+      },
+      {
+        "expression": "20 + 2*x",
+        "label": "Y",
+        "color": "muted"
+      }
+    ],
+    "xDomain": [
+      0,
+      12
+    ],
+    "yDomain": [
+      0,
+      60
+    ],
+    "xStep": 2,
+    "yStep": 10,
+    "xLabel": "Time (s)",
+    "yLabel": "Position (m)",
+    "a11yCaption": "Position against time for two cyclists. X starts at 0 m and rises steeply. Y starts at 20 m and rises less steeply. The lines meet at 10 s."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "X, as its line starts lower."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The start of a line shows the starting position, not the velocity. The steepness shows the velocity."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Neither, as the lines meet."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The lines meet because X catches up with Y. The slopes still differ, so the velocities differ."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Y, as its line is less steep."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Y rises less in the same time, so its velocity is lower."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Compare the steepness of the two lines. X rises 40 m in 10 s. Y rises 20 m in 10 s. The less steep line has the lower velocity, so Y is slower."
+  },
+  "hints": [
+    {
+      "en": "Compare how much each line rises in the same 10 s."
+    }
+  ],
+  "tags": [
+    "position-time-graph",
+    "slope",
+    "comparison"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:09.132Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

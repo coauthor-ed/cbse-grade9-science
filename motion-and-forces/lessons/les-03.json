@@ -44,7 +44,25 @@
       "blockRef": "questions/L03/q-l03-n01.json"
     },
     {
-      "blockRef": "questions/L03/q-l03-n02.json"
+      "blockRef": "blocks/L03/blk-l03-p00.json"
+    },
+    {
+      "blockRef": "questions/L03/q-l03-p01.json"
+    },
+    {
+      "blockRef": "questions/L03/q-l03-n02.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "speed-velocity-same": "detours/L03-d-there-and-back.json",
+          "default": null
+        },
+        "rejoin": "retry",
+        "unless": "retired"
+      }
+    },
+    {
+      "blockRef": "questions/L03/q-l03-t01.json"
     },
     {
       "blockRef": "blocks/L03/blk-l03-game.json"

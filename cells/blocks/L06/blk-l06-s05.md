@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## Down Into the Nucleus
 
-In a cell that is not dividing, DNA is present as part of **chromatin** material. Press **Cell**, **Nucleus** and **Chromatin** to zoom in, and notice that nothing rod-shaped is visible yet.
+In a cell that is not dividing, DNA is present as part of **chromatin** material. <!-- CUE:focus.all -->Press **Cell**, **Nucleus** and **Chromatin** to zoom in, and notice that nothing rod-shaped is visible yet.
 
 <!-- STEP -->
 ## When the Cell Is About to Divide
@@ -18,4 +18,4 @@ Chromosomes are composed of **DNA** (deoxyribonucleic acid) and specific protein
 <!-- STEP -->
 ## Genes
 
-The functional segments of DNA are called **genes**. Each lit band in the picture stands for one gene, drawn much larger than a real gene.
+The functional segments of DNA are called **genes**. Each <!-- CUE:focus.genes -->lit band in the picture stands for one gene, drawn much larger than a real gene.

@@ -2,7 +2,7 @@
   "id": "blk-l08-s3",
   "type": "content-block@1",
   "markdown": {
-    "en": "# The Electron Moves\n\n<!-- STEP id=\"cation\" -->\n## Sodium Becomes a Positive Ion\n\nIt feels natural to say that losing something leaves you with a minus. But the thing lost here is an electron, and an electron carries a negative charge. Sodium keeps its 11 protons and now has only 10 electrons, so its charge is **+1**.\n\nThis is a sodium ion, written Na⁺. A positively charged ion is called a **cation**. It is still sodium, because its nucleus has not changed.\n\n<!-- STEP id=\"anion\" -->\n## Chlorine Becomes a Negative Ion\n\nChlorine keeps its 17 protons and now has 18 electrons, so its charge is **−1**. This is a chloride ion, written Cl⁻. A negatively charged ion is called an **anion**, and cations and anions together are called **ions**.\n\n<!-- STEP id=\"attract\" -->\n## Opposite Charges Attract\n\nNa⁺ is positive and Cl⁻ is negative, so they attract each other. This electrostatic force of attraction, the force between opposite charges, is what holds them together. It is called an **ionic bond**.\n\n**One electron moved, and two neutral atoms became two ions that attract each other.**\n\n<!-- STEP id=\"no-want\" -->\n## Atoms Do Not Want Anything\n\nYou will often hear that sodium \"wants\" to lose an electron, or that atoms \"want\" eight. It is a common way of speaking, but it is not true. An atom has no wishes, so it cannot want anything.\n\nThere is evidence too. Moving one electron from a lone sodium atom to a lone chlorine atom does not give out energy: it takes in a little energy. So reaching eight electrons cannot be the whole reason that salt forms.\n\n<!-- STEP id=\"energy\" -->\n## The Attraction Lowers the Energy\n\nThe rest of the reason is the attraction. As Na⁺ and Cl⁻ pull together, a large amount of energy is given out, much more than the move took in. The two ions together end up with less energy than the two atoms had at the start.\n\nA ball rolls down a slope for the same kind of reason. The ball wants nothing, but the lower place has less energy.\n\n**The octet is a pattern we observe, not a wish. Salt forms because the ions together have lower energy than the atoms had.**"
+    "en": "# The Electron Moves\n\n<!-- STEP id=\"cation\" -->\n<!-- CUE:focus.all -->\n## Sodium Becomes a Positive Ion\n\nIt feels natural to say that losing something leaves you with a minus. But the thing lost here is an electron, and an electron carries a negative charge. Sodium keeps its 11 protons and now has only 10 electrons, so its charge is **+1**.\n\nThis is a sodium ion, written Na⁺. A positively charged ion is called a **cation**. It is still sodium, because its nucleus has not changed.\n\n<!-- STEP id=\"anion\" -->\n## Chlorine Becomes a Negative Ion\n\nChlorine keeps its 17 protons and now has 18 electrons, so its charge is **−1**. This is a chloride ion, written Cl⁻. A negatively charged ion is called an **anion**, and cations and anions together are called **ions**.\n\n<!-- STEP id=\"attract\" -->\n## Opposite Charges Attract\n\nNa⁺ is positive and Cl⁻ is negative, so they attract each other. This electrostatic force of attraction, the force between opposite charges, is what holds them together. It is called an **ionic bond**.\n\n**One electron moved, and two neutral atoms became two ions that attract each other.**\n\n<!-- STEP id=\"no-want\" -->\n## Atoms Do Not Want Anything\n\nYou will often hear that sodium \"wants\" to lose an electron, or that atoms \"want\" eight. It is a common way of speaking, but it is not true. An atom has no wishes, so it cannot want anything.\n\nThere is evidence too. Moving one electron from a lone sodium atom to a lone chlorine atom does not give out energy: it takes in a little energy. So reaching eight electrons cannot be the whole reason that salt forms.\n\n<!-- STEP id=\"energy\" -->\n## The Attraction Lowers the Energy\n\nThe rest of the reason is the attraction. As Na⁺ and Cl⁻ pull together, a large amount of energy is given out, much more than the move took in. The two ions together end up with less energy than the two atoms had at the start.\n\nA ball rolls down a slope for the same kind of reason. The ball wants nothing, but the lower place has less energy.\n\n**The octet is a pattern we observe, not a wish. Salt forms because the ions together have lower energy than the atoms had.**"
   },
   "poeRole": "observe",
   "simulation": {
@@ -13,6 +13,47 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": "attract",
+      "ask": {
+        "en": "Why does the electron move from sodium to chlorine at all?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "Sodium wants a full outer shell, so it gives the electron away."
+          },
+          "reply": {
+            "en": "An atom has no wishes, so it cannot want anything. The next part shows that moving the electron on its own takes in a little energy, so wanting a full shell cannot be the whole reason."
+          },
+          "tag": "atoms-want-things"
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "The two ions attract, and the pair ends with less energy."
+          },
+          "reply": {
+            "en": "Yes. Moving the electron on its own takes in a little energy, but the attraction between Na⁺ and Cl⁻ gives out much more, so the pair has less energy than the two atoms had. The next parts go through this."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "Chlorine has more protons, so it pulls the electron off sodium."
+          },
+          "reply": {
+            "en": "Chlorine does have more protons, but a lone chlorine atom does not pull an electron off a lone sodium atom. Moving the electron on its own takes in a little energy. The reason is the attraction between the two ions that form, which the next parts explain."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ]
 }

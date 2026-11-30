@@ -29,18 +29,19 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Yes. Schleiden added plants, Schwann added animals, and Virchow added where new cells come from."
+        "en": "Yes, that is right."
       }
     },
     {
       "id": "c",
       "text": {
-        "en": "Nobody was sure enough to claim the whole idea for themselves alone."
+        "en": "Enough scientists found cells everywhere, and so many matching cases proved it."
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Shared credit shows how the evidence grew. It does not show doubt."
-      }
+        "en": "Matching cases support an idea but do not prove it. A part was still missing."
+      },
+      "misconception": "fit-means-proof"
     },
     {
       "id": "d",
@@ -71,5 +72,32 @@
     "flags": [],
     "importBatchId": "sprint-duolingo-kurzgesagt",
     "reviewedAt": "2026-08-31T00:00:00.000Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Finding cells in many plants and animals was already enough to prove the theory."
+      },
+      "feedback": {
+        "en": "Many matching cases support an idea, but they do not prove it. Where new cells come from was still an open question."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each scientist's work answered a question the others had left open."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Each new scientist showed that the ones before him had made a mistake."
+      },
+      "feedback": {
+        "en": "Schwann did not undo Schleiden's work. He found the same pattern in animals."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

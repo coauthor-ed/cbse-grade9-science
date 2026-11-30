@@ -10,6 +10,11 @@
 // ex     3 beats, one per line of the slide; each replays the trip to an object and back:
 //        e0 stopwatch 0.90 s on return; e1 adds "0.45 s" at the object; e2 adds the bracket 688.5 m.
 // Every time on screen is real time; the screen runs SLOW times slower (the kit outAndBack).
+// What-if grid (G7, blk-l07-s06 last beat): static PARAMS {t 0.90, v 1530}; pure static outcome({t, v})
+// -> { oneWay: round2(t/2), depth: round1(v*t/2) }. applyWorldParams({t, v}) holds a world on the example
+// view: it replays one trip with every e2 mark from t and v (stopwatch t, time at the object t/2, bracket
+// and object depth v*t/2 on one shared depth scale DEPTH_K, a pill naming the speed in this water). A move to
+// another beat drops the held world, so default play is exactly as before.
 import { SimScene } from 'simulations/base/kit/SimScene.js';
 import { pill, alpha, mix, lighten, darken, clamp01, mulberry32, ellipse } from 'simulations/base/kit/SimLook.js';
 import { drawSoundArcs, drawOutAndBack } from 'simulations/base/kit/SimWave.js';
@@ -24,6 +29,9 @@ const FLAT = (u) => 0.86 + 0.012 * Math.sin(u * 9);
 const SW = { x: 566, y: 106, r: 58 };
 const TS = 0.7;                                  // the burst leaves this long after landing
 const SLOW0 = 1.4, SLOWX = 3;                   // screen s per real s: b0 (2.0 s trip, at rest by 3.7 s), example (0.90 s trip, at rest by 3.4 s)
+const DEPTH_K = 0.13, BED_W = (u) => 0.95 + 0.008 * Math.sin(u * 9);   // held worlds: px per m (1377 m fits), deeper bed
+const round = (x, d) => { const f = 10 ** d; return Math.round(x * f + 1e-9) / f; };
+const num = (v, lo, hi) => { const n = Number(v); return Number.isFinite(n) && n >= lo && n <= hi ? n : null; };
 const B1P = 2.2;                                 // b1: a new burst this often, shorter than a trip, so bursts and echoes are always on screen
 
 const CLOUDS = (() => {
@@ -37,23 +45,77 @@ export class SonarScene extends SimScene {
   static BEAT_STEP_MAP = [[{ idx: 0, dwellMs: null }], [{ idx: 1, dwellMs: null }]];
   static BEAT_MAPS = { 2: [[{ idx: 0, dwellMs: null }], [{ idx: 1, dwellMs: null }]], 3: [[{ idx: 2, dwellMs: null }], [{ idx: 3, dwellMs: null }], [{ idx: 4, dwellMs: null }]] };
   static CONTINUOUS = true;          // setup and b1 repeat their bursts; b0 and the example come to rest (busy)
+  // Setup-only wording (P1): no echo-down time, no depth before the learner commits. Per-view aria in ariaFor().
   static ARIA_LABEL = 'A ship floats on the sea, seen in a side cut. Its sonar sends a burst of ultrasound straight down '
-    + 'and a stopwatch times it. The burst reaches the sea bed after 1.0 second and the echo is back at the ship '
-    + 'after 2.0 seconds; a bracket shows the depth, 1500 metres. Then bursts go down at angles to a submarine and to '
-    + 'a shipwreck and echoes come back from each: sonar. In the example the echo returns after 0.90 seconds, the '
-    + 'burst reached the object at 0.45 seconds, and the object is 688.5 metres away.';
+    + 'and a stopwatch times the echo from the sea bed. The echo is back after 2.0 seconds and sound travels at 1500 '
+    + 'metres per second in sea water. The depth is not shown.';
+  static VIEW_ARIA = [
+    'A ship\'s sonar sends a burst of ultrasound straight down and a stopwatch times it. The burst reaches the sea bed '
+      + 'after 1.0 second and the echo is back at the ship after 2.0 seconds; a bracket shows the depth, 1500 metres.',
+    'Bursts of ultrasound go down at angles to a submarine and to a shipwreck on the sea bed, and echoes come back from each: sonar.',
+    'A ship\'s sonar sends a burst down to a submarine and times the echo. The echo is back after 0.90 seconds; '
+      + 'sound travels at 1530 metres per second in the seawater.',
+    'A ship\'s sonar sends a burst down to a submarine and times the echo. The echo is back after 0.90 seconds and '
+      + 'a tag at the submarine shows the burst reached it after 0.45 seconds.',
+    'A ship\'s sonar sends a burst down to a submarine and times the echo. The echo is back after 0.90 seconds, the '
+      + 'burst reached the submarine after 0.45 seconds, and a bracket shows it is 688.5 metres from the ship.',
+  ];
+
+  static PARAMS = { t: 0.9, v: 1530 };
+  static WORLDS = {
+    example: { label: { en: 'The example: echo after 0.90 s, sound at 1530 m/s' }, params: { t: 0.9, v: 1530 } },
+    longer: { label: { en: 'The echo takes 1.80 s' }, params: { t: 1.8 } },
+    slower: { label: { en: 'Water where sound travels at 1500 m/s' }, params: { v: 1500 } },
+    shorter: { label: { en: 'The echo takes 1.20 s' }, params: { t: 1.2 } },
+  };
+  /** Pure: the grid's truth for an echo time t (s) and a speed of sound v (m/s). */
+  static outcome({ t = 0.9, v = 1530 } = {}) {
+    const T = Number(t), V = Number(v);
+    return { oneWay: round(T / 2, 2), depth: round(V * T / 2, 1) };
+  }
 
   constructor(container, config) {
     super(container, config);
     this.cur = 0;
+    this._held = null;              // a what-if world { t, v, t0 } on the example view, or null
   }
 
   isSetup() { return this.hostRole === 'setup' || this.beatCount > 1000; }
-  enter(stage) { this.cur = Math.max(0, Math.min(4, stage | 0)); }
+  enter(stage) {
+    const s = Math.max(0, Math.min(4, stage | 0));
+    if (s !== this.cur && this._held !== null) this._held = null;
+    this.cur = s;
+    this._aria();
+  }
+
+  /** A what-if world: replay the example trip at this echo time and speed; a missing key keeps the current one. */
+  applyWorldParams(p = {}) {
+    const cur = this._held ?? SonarScene.PARAMS;
+    const t = num(p.t, 0.2, 2) ?? cur.t, v = num(p.v, 300, 2000) ?? cur.v;
+    this._held = { t, v, t0: this.age };
+    this._aria();
+    this.animateFor?.(600);         // wake a parked loop; busy() keeps it awake until the trip is over
+    this.repaint?.();
+  }
+  worldValues() {
+    const h = this._held ?? SonarScene.PARAMS;
+    return { ...super.worldValues(), t: h.t, v: h.v, ...SonarScene.outcome(h) };
+  }
+  _aria() { this._canvas?.setAttribute?.('aria-label', this.ariaFor()); }
+  /** The accessible name for the world on screen: the givens of this trip, the picture shows the rest. */
+  ariaFor() {
+    const h = this._held;
+    if (this.isSetup()) return SonarScene.ARIA_LABEL;
+    if (h === null) return SonarScene.VIEW_ARIA[this.cur] ?? SonarScene.ARIA_LABEL;
+    return `A ship's sonar sends a burst down to a submarine and times the echo. In this world the echo is back after ${h.t.toFixed(2)} seconds `
+      + `and sound travels at ${h.v} metres per second in the water. The stopwatch shows the echo time, a tag at the submarine shows `
+      + 'the time to reach it, and a bracket shows how deep it is.';
+  }
   /** Scene time (one method, so a probe can pin a frame). */
   t() { return this.age; }
   busy() {
     if (this.isSetup() || this.cur === 1) return true;
+    if (this._held) return this.t() - this._held.t0 < TS + this._held.t * SLOWX + 0.8;
     return this.t() < TS + (this.cur === 0 ? 2.0 * SLOW0 : 0.9 * SLOWX) + 0.8;
   }
 
@@ -62,6 +124,7 @@ export class SonarScene extends SimScene {
     if (this.isSetup()) return this.setupView(ctx, c, t);
     if (this.cur === 0) this.depth(ctx, c, t);
     else if (this.cur === 1) this.survey(ctx, c, t);
+    else if (this._held) this.heldWorld(ctx, c, t - this._held.t0, this._held);
     else this.example(ctx, c, t, this.cur - 2);
   }
 
@@ -193,6 +256,27 @@ export class SonarScene extends SimScene {
     const km = clamp01((e - 0.45) / 0.05);
     if (step >= 1 && km > 0) pill(ctx, c, '0.45 s', b.x - 26, b.y - 78, { ...LBL, align: 'right', bg: c.s1, ink: c.bgSurface, alpha: km });
     if (step >= 2) this.bracket(ctx, c, 450, a.y, b.y, '688.5 m', km);
+    this.watch(ctx, c, secs, secs.toFixed(2) + ' s');
+    return sea;
+  }
+
+  // ---- what-if world: the example's three marks, all from t and v ------------------------------
+  heldWorld(ctx, c, t, { t: T, v: V }) {
+    const { oneWay, depth } = SonarScene.outcome({ t: T, v: V });
+    const sea = this.world(ctx, c, t, BED_W);
+    const ay = SURF + 38 * (SHIP.len / 270);         // the sonar bulb (drawShip transducer), before the ship is drawn
+    const by = ay + depth * DEPTH_K;
+    drawSubmarine(ctx, c, { x: SHIP.x + 20, y: by + 26, len: 230, dir: 1, spin: 0 });   // 20 px left of the example's, clear of the speed pill
+    const sh = this.ship(ctx, c);
+    const a = sh.transducer, b = { x: a.x, y: by };
+    const D = b.y - a.y, vs = D / (oneWay * SLOWX);
+    drawOutAndBack(ctx, c, { a, b, v: vs, t, start: TS, R: 28 });
+    const e = Math.max(0, t - TS) / SLOWX;
+    const secs = Math.min(T, e);
+    const km = clamp01((e - oneWay) / 0.05);
+    pill(ctx, c, 'speed of sound: ' + V + ' m/s', 664, 470, { ...LBL, size: 24, align: 'right', bg: c.raised, ink: c.label });
+    if (km > 0) pill(ctx, c, oneWay.toFixed(2) + ' s', b.x - 26, Math.max(a.y + 44, b.y - 50), { ...LBL, align: 'right', bg: c.s1, ink: c.bgSurface, alpha: km });
+    this.bracket(ctx, c, 450, a.y, b.y, depth + ' m', km);
     this.watch(ctx, c, secs, secs.toFixed(2) + ' s');
     return sea;
   }

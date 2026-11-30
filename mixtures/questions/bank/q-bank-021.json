@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-021",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "crystallization",
+  "bloomLevel": "understand",
+  "stem": { "en": "Crystallization is forming crystals from a saturated solution. Which of these is crystallization?" },
+  "options": [
+    { "id": "a", "text": { "en": "Frost forming on a window" }, "feedback": { "en": "Frost is made of crystals, but it comes from water vapour in the air, not from a solution." } },
+    { "id": "b", "text": { "en": "Ice cream melting in a bowl" }, "feedback": { "en": "Melting turns a solid into a liquid. No crystals form." } },
+    { "id": "c", "text": { "en": "Mishri growing in sugar syrup" } },
+    { "id": "d", "text": { "en": "Drops forming on a cold glass" }, "feedback": { "en": "These are drops of liquid water from the air, not crystals from a solution." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "Mishri is made from a saturated sugar solution left to stand. Sugar crystals grow in it, so this is crystallization. Frost is also made of crystals, but water vapour turns directly into ice, so no solution is involved." },
+  "hints": [
+    { "en": "Which one starts from a solution?" }
+  ],
+  "tags": ["crystallization", "crystal"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: rewritten; replaces old 013's wrong frost key (frost is now a distractor with the lesson's reason)"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

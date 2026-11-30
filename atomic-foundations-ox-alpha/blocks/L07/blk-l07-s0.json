@@ -5,15 +5,22 @@
   "options": [
     {
       "id": "a",
-      "text": "All 11 sit in the K-shell, because K has the lowest energy."
+      "text": "All 11 sit in the K-shell, because K has the lowest energy.",
+      "misconception": "all-electrons-in-lowest-shell",
+      "feedback": {
+        "en": "It is true that K has the lowest energy, and an electron in K has less energy than one further out. But this reasoning does not ask whether K has room for all 11. Having the lowest energy is not the same as having space for every electron, and the observation will test this."
+      }
     },
     {
       "id": "b",
-      "text": "Some sit in K and the rest in shells further out, because a shell holds only so many."
+      "text": "Some sit in K and the rest in shells further out."
     },
     {
       "id": "c",
-      "text": "They spread out evenly, with about the same number in every shell."
+      "text": "They spread out evenly, with about the same number in every shell.",
+      "feedback": {
+        "en": "Nothing you have seen so far says the shells hold equal numbers. The shells are at different distances from the nucleus and have different energies, so there is no evidence yet for an even spread. The observation will show what decides how many each shell gets."
+      }
     }
   ],
   "correctOptionId": "b",
@@ -21,6 +28,35 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Once a shell has no free place left, the next electron has to go to the shell outside it."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Every electron goes to the lowest energy it can reach, so they all end up in the shell nearest the nucleus."
+      },
+      "feedback": {
+        "en": "Low energy is part of the reason, but this leaves out that a shell has room for only some electrons. Once that room is used, another electron cannot join it, however low its energy would be there."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The electrons share the shells out evenly, so each shell gets about the same number."
+      },
+      "feedback": {
+        "en": "Nothing you have seen says that electrons are shared equally. The shells differ in energy and in how many electrons they can hold, so an equal split is a guess with no evidence behind it."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

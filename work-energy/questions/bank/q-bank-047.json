@@ -1,0 +1,42 @@
+{
+  "id": "q-bank-047",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "simple-machines-pulleys-inclines",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A movable pulley has a mechanical advantage of $2$. Compared with lifting the load straight up, what changes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Same effort, only the direction changes" },
+      "feedback": { "en": "That is a single fixed pulley, with $\\text{MA} = 1$. Here $\\text{MA} = 2$." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Half the effort, same rope pulled" },
+      "feedback": { "en": "A machine does not cut the work. With half the force, you must pull twice as much rope." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Twice the effort, half the rope" },
+      "feedback": { "en": "$\\text{MA} = \\text{load}/\\text{effort} = 2$ means the effort is half the load, not twice." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Half the effort, twice the rope" },
+      "feedback": { "en": "Right. The effort is half the load. The rope moves twice as far, so the work stays the same." }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "$\\text{MA} = \\text{load}/\\text{effort} = 2$, so the effort is half the load. A machine does not reduce the work. So with half the force, the rope must be pulled through twice the distance."
+  },
+  "hints": [
+    { "en": "$\\text{MA} = \\text{load}/\\text{effort}$. Then ask: can a machine reduce the work done?" }
+  ],
+  "tags": ["pulley", "mechanical-advantage", "work-unchanged"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

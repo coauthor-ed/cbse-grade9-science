@@ -30,6 +30,9 @@
       "isCorrect": false,
       "feedback": {
         "en": "This adds 10 and 40. The two magnifications are multiplied."
+      },
+      "probe": {
+        "en": "The 40X objective makes the image of the cell 40 times bigger. What does the 10X eyepiece then do to that image?"
       }
     },
     {
@@ -42,17 +45,18 @@
     {
       "id": "d",
       "text": {
-        "en": "20 m"
+        "en": "200 mm"
       },
       "isCorrect": false,
       "feedback": {
-        "en": "The multiplying is right, but 20,000 µm needs a careful change of units: 1000 µm is 1 mm."
-      }
+        "en": "The multiplying is right. Check the change from µm to mm again."
+      },
+      "misconception": "micro-milli-factor"
     }
   ],
   "correctOptionId": "c",
   "explanation": {
-    "en": "**Why 20 mm is right**\n\nTotal magnification = 10 x 40 = 400X. The image is 50 x 400 = 20,000 µm across. Since 1000 µm = 1 mm, this is 20 mm.\n\n**Why the others are not**\n\n- **2 mm** - this leaves out the eyepiece.\n- **2.5 mm** - this adds the two lenses instead of multiplying.\n- **20 m** - this comes from a mistake in the units."
+    "en": "**Why 20 mm is right**\n\nTotal magnification = 10 x 40 = 400X. The image is 50 x 400 = 20,000 µm across. Since 1000 µm = 1 mm, this is 20 mm.\n\n**Why the others are not**\n\n- **2 mm** - this leaves out the eyepiece.\n- **2.5 mm** - this adds the two lenses instead of multiplying.\n- **200 mm** - this takes 1 mm as 100 µm. It is 1000 µm."
   },
   "hints": [
     {
@@ -70,5 +74,32 @@
     "flags": [],
     "reviewedAt": "2026-11-02T09:14:33.000Z",
     "reviewedBy": "owner"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Each lens magnifies in turn: 10 x 40 = 400X, and 50 µm x 400 = 20,000 µm, which is 20 mm."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The objective does the magnifying. The eyepiece only lets the eye look into the tube."
+      },
+      "feedback": {
+        "en": "Both lenses magnify. The eyepiece makes the objective's image bigger again."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A school microscope always makes things 400 times bigger, whatever lenses are fitted."
+      },
+      "feedback": {
+        "en": "The total depends on the lenses in use. Other lenses give a different total."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

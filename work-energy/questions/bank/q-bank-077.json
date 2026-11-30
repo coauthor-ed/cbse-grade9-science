@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-077",
+  "type": "sequence-order@1",
+  "difficulty": "olympiad",
+  "topicId": "potential-energy",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Each object ends at rest. Take $g = 10\\ \\mathrm{m/s^2}$. Arrange them by the gain in gravitational potential energy from start to end, least first."
+  },
+  "items": [
+    {
+      "id": "item-box",
+      "text": { "en": "A $5\\ \\mathrm{kg}$ box carried up $4\\ \\mathrm{m}$ of stairs, then down $1\\ \\mathrm{m}$ to a landing." }
+    },
+    {
+      "id": "item-pot",
+      "text": { "en": "A $2\\ \\mathrm{kg}$ pot pulled straight up $8\\ \\mathrm{m}$ on a rope." }
+    },
+    {
+      "id": "item-sack",
+      "text": { "en": "A $10\\ \\mathrm{kg}$ sack dragged $20\\ \\mathrm{m}$ across a rough level floor, then lifted $1\\ \\mathrm{m}$ onto a cart." }
+    },
+    {
+      "id": "item-bag",
+      "text": { "en": "A $3\\ \\mathrm{kg}$ bag lifted $6\\ \\mathrm{m}$ to a roof, then lowered $3\\ \\mathrm{m}$ to a window." }
+    }
+  ],
+  "correctOrder": ["item-bag", "item-sack", "item-box", "item-pot"],
+  "explanation": {
+    "en": "Only the net change in height counts, $U = mgh$. Bag: net rise $3\\ \\mathrm{m}$, $3 \\times 10 \\times 3 = 90\\ \\mathrm{J}$. Sack: the drag on the level floor stores nothing, net rise $1\\ \\mathrm{m}$, $10 \\times 10 \\times 1 = 100\\ \\mathrm{J}$. Box: net rise $3\\ \\mathrm{m}$, $5 \\times 10 \\times 3 = 150\\ \\mathrm{J}$. Pot: $2 \\times 10 \\times 8 = 160\\ \\mathrm{J}$. Order: bag, sack, box, pot."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-077.json" } ]
+  },
+  "hints": [
+    { "en": "Potential energy depends only on height. Find each object's net rise from start to end." },
+    { "en": "Moving along a level floor does not change potential energy, even against friction." },
+    { "en": "Work out $mgh$ for each with the net rise, then compare." }
+  ],
+  "tags": ["potential-energy", "net-height", "friction-stores-nothing"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

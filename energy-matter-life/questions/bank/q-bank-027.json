@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-027",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch13",
+  "topicId": "latitude-earth-shape",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Sunlight is spread unevenly over the Earth because of its shape, its latitudes and one more thing. What is it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The speed of its spin"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The chapter links uneven sunlight to shape, latitude and tilt, not to the speed of the spin."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Its distance from the Sun"
+      },
+      "isCorrect": false,
+      "misconception": "seasons-from-distance",
+      "feedback": {
+        "en": "The distance from the Sun changes very little through the year. It does not cause the seasons."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The tilt of its axis"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The tilt gives the seasons and the changing length of daytime."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The height of its mountains"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Mountains do not decide how sunlight is spread over the whole globe."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The Earth's spherical shape and the tilt of its axis give the seasons and the changing length of daytime. Together with latitude, they spread sunlight unevenly over the globe."
+  },
+  "hints": [
+    {
+      "en": "Which feature of the Earth's axis gives us seasons?"
+    }
+  ],
+  "tags": [
+    "latitude",
+    "tilt",
+    "seasons"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

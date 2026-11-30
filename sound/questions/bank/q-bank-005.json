@@ -1,0 +1,96 @@
+{
+  "id": "q-bank-005",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "sound-production-and-vibration",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Match each sound-making action to the physical method used to set the object vibrating."
+  },
+  "categories": [
+    {
+      "id": "plucking",
+      "label": {
+        "en": "Plucking"
+      }
+    },
+    {
+      "id": "striking",
+      "label": {
+        "en": "Striking or Beating"
+      }
+    },
+    {
+      "id": "blowing",
+      "label": {
+        "en": "Blowing Air"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-sitar",
+      "text": {
+        "en": "Pulling and releasing a wire on a sitar"
+      },
+      "correctCategoryId": "plucking"
+    },
+    {
+      "id": "chip-tanpura",
+      "text": {
+        "en": "Flicking a stretched metallic string on a tanpura"
+      },
+      "correctCategoryId": "plucking"
+    },
+    {
+      "id": "chip-bell",
+      "text": {
+        "en": "Hitting a brass school bell with an iron clapper"
+      },
+      "correctCategoryId": "striking"
+    },
+    {
+      "id": "chip-thali",
+      "text": {
+        "en": "Tapping the rim of a stainless steel thali with a spoon"
+      },
+      "correctCategoryId": "striking"
+    },
+    {
+      "id": "chip-shehnai",
+      "text": {
+        "en": "Directing a breath of air through a shehnai"
+      },
+      "correctCategoryId": "blowing"
+    },
+    {
+      "id": "chip-whistle",
+      "text": {
+        "en": "Forcing air sharply into a referee's whistle"
+      },
+      "correctCategoryId": "blowing"
+    }
+  ],
+  "explanation": {
+    "en": "Different musical instruments and objects are set into vibration through different mechanical actions: pulling and releasing strings on a sitar or tanpura is plucking; hitting a bell or tapping a thali is striking; and forcing air into a shehnai or whistle sets an enclosed air column into vibration by blowing."
+  },
+  "hints": [
+    {
+      "en": "Look at the physical action performed by the person: is a string pulled, a surface hit, or an air stream forced in?"
+    }
+  ],
+  "tags": [
+    "musical-instruments",
+    "vibration-methods",
+    "plucking",
+    "striking",
+    "blowing"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

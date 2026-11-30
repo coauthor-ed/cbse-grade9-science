@@ -196,10 +196,10 @@ export class Differentiate extends SvgScene {
       const x0 = cx + rt.zone[0], x1 = cx + rt.zone[1], left = cx - L / 2 + 16;
       if (step === 0) {
         const yb = cy + w / 2 + 40, ya = cy - w / 2 - 40;
-        s += `<path d="M${n1(x0)} ${n1(yb)}H${n1(x1)}" style="stroke:${T('series-5')};stroke-width:5;stroke-linecap:round"/>`;
-        s += `<path d="M${n1(left)} ${n1(ya)}H${n1(x0 - 30)}" style="stroke:${T('series-3')};stroke-width:5;stroke-linecap:round"/>`;
-        s += lab(x1, yb + 28, 'stay meristematic, keep dividing', { anchor: 'end', size: 18, display: true });
-        s += lab((left + x0) / 2, ya - 14, 'left behind: stop dividing, change into permanent tissue', { size: 18, display: true });
+        s += `<path data-narr="dividing" d="M${n1(x0)} ${n1(yb)}H${n1(x1)}" style="stroke:${T('series-5')};stroke-width:5;stroke-linecap:round"/>`;
+        s += `<path data-narr="left-behind" d="M${n1(left)} ${n1(ya)}H${n1(x0 - 30)}" style="stroke:${T('series-3')};stroke-width:5;stroke-linecap:round"/>`;
+        s += `<g data-narr="dividing">${lab(x1, yb + 28, 'stay meristematic, keep dividing', { anchor: 'end', size: 18, display: true })}</g>`;
+        s += `<g data-narr="left-behind">${lab((left + x0) / 2, ya - 14, 'left behind: stop dividing, change into permanent tissue', { size: 18, display: true })}</g>`;
         s += `<g transform="translate(${n1(W - 160)} ${H - 40})"><rect x="0" y="-22" width="140" height="34" rx="17" style="fill:${mx('series-3', W_, 70)};stroke:${mx('series-3', INK, 50)};stroke-width:2"/>${label(70, 1, 'Both happen', { size: 17, display: true })}</g>`;
         return { svg: cwFrame(st, 'df', s) };
       }
@@ -217,12 +217,12 @@ export class Differentiate extends SvgScene {
     s += rt.svg;
     const zMid = (rt.zone[0] + rt.zone[1]) / 2;
     if (step === 0) {
-      s += `<path d="M${n1(rx + rw / 2 + 8)} ${n1(rt.zone[0])}V${n1(rt.zone[1])}" style="stroke:${T('series-5')};stroke-width:5;stroke-linecap:round"/>`;
-      s += `<path d="M${n1(rx + rw / 2 + 8)} ${n1(top + 30)}V${n1(rt.zone[0] - 40)}" style="stroke:${T('series-3')};stroke-width:5;stroke-linecap:round"/>`;
+      s += `<path data-narr="dividing" d="M${n1(rx + rw / 2 + 8)} ${n1(rt.zone[0])}V${n1(rt.zone[1])}" style="stroke:${T('series-5')};stroke-width:5;stroke-linecap:round"/>`;
+      s += `<path data-narr="left-behind" d="M${n1(rx + rw / 2 + 8)} ${n1(top + 30)}V${n1(rt.zone[0] - 40)}" style="stroke:${T('series-3')};stroke-width:5;stroke-linecap:round"/>`;
       const lx = rx + rw / 2 + 22;
-      s += lab(lx, zMid - 4, 'stay meristematic,', { anchor: 'start', size: P ? 15 : 18, display: true }) + lab(lx, zMid + (P ? 16 : 20), 'keep dividing', { anchor: 'start', size: P ? 15 : 18, display: true });
+      s += `<g data-narr="dividing">${lab(lx, zMid - 4, 'stay meristematic,', { anchor: 'start', size: P ? 15 : 18, display: true })}${lab(lx, zMid + (P ? 16 : 20), 'keep dividing', { anchor: 'start', size: P ? 15 : 18, display: true })}</g>`;
       const ly = (top + rt.zone[0]) / 2;
-      s += lab(lx, ly - 4, 'left behind: stop dividing,', { anchor: 'start', size: P ? 15 : 18, display: true }) + lab(lx, ly + (P ? 16 : 20), 'change into permanent tissue', { anchor: 'start', size: P ? 15 : 18, display: true });
+      s += `<g data-narr="left-behind">${lab(lx, ly - 4, 'left behind: stop dividing,', { anchor: 'start', size: P ? 15 : 18, display: true })}${lab(lx, ly + (P ? 16 : 20), 'change into permanent tissue', { anchor: 'start', size: P ? 15 : 18, display: true })}</g>`;
       s += `<g transform="translate(${n1(P ? W - 96 : W - 150)} ${P ? 28 : 34})"><rect x="0" y="-22" width="${P ? 86 : 132}" height="34" rx="17" style="fill:${mx('series-3', W_, 70)};stroke:${mx('series-3', INK, 50)};stroke-width:2"/>${label(P ? 43 : 66, 1, P ? 'Both!' : 'Both happen', { size: P ? 15 : 17, display: true })}</g>`;
       return { svg: cwFrame(st, 'df', s) };
     }

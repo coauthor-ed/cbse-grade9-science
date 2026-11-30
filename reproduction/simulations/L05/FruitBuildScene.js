@@ -21,14 +21,14 @@ export class FruitBuildScene extends SvgScene {
       if (port) {
         // Phone: flower above, fruit below, each far larger than a side-by-side pair could be.
         const x = W / 2, y1 = H * 0.27, y2 = H * 0.75;
-        a += tomatoFlower(x, y1, 1.2, { ovaryCol: P('leafLit'), coneCol: 'none' });
-        a += `<g class="sv-pop">${tomatoFruit(x, y2, 1.04, { r: 70 })}</g>`;
+        a += `<g data-narr="flower">${tomatoFlower(x, y1, 1.2, { ovaryCol: P('leafLit'), coneCol: 'none' })}</g>`;
+        a += `<g class="sv-pop" data-narr="fruit">${tomatoFruit(x, y2, 1.04, { r: 70 })}</g>`;
         a += `<path d="M${W - 44} ${y1 + 50}L${W - 44} ${y2 - 66}" ${stroke(ART_INK, 5)}/><path d="M${W - 56} ${y2 - 78}L${W - 44} ${y2 - 66}L${W - 32} ${y2 - 78}" ${stroke(ART_INK, 5)}/>`;
         a += big(50, y1 + 104, 'Ovary') + leader(62, y1 + 86, x - 8, y1 + 8) + big(50, y2 + 104 > H - 10 ? H - 14 : y2 + 104, 'Fruit');
       } else {
         const lx = W * 0.26, rx = W * 0.7, y = H * 0.5;
-        a += tomatoFlower(lx, y, 1.42, { ovaryCol: P('leafLit'), coneCol: 'none' });
-        a += `<g class="sv-pop">${tomatoFruit(rx, y, 1.44, { r: 70 })}</g>`;
+        a += `<g data-narr="flower">${tomatoFlower(lx, y, 1.42, { ovaryCol: P('leafLit'), coneCol: 'none' })}</g>`;
+        a += `<g class="sv-pop" data-narr="fruit">${tomatoFruit(rx, y, 1.44, { r: 70 })}</g>`;
         a += `<path d="M${lx + 108} ${y}L${rx - 124} ${y}" ${stroke(ART_INK, 5)}/><path d="M${rx - 136} ${y - 12}L${rx - 124} ${y}L${rx - 136} ${y + 12}" ${stroke(ART_INK, 5)}/>`;
         a += big(lx, y + 164, 'Ovary') + big(rx, y + 164, 'Fruit') + leader(lx, y + 142, lx, y + 18);
       }

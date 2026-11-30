@@ -6,7 +6,7 @@ Roundworms belong to the phylum **Nematoda**. A long, cylindrical body moves wel
 <!-- STEP -->
 ## Two Openings
 
-A roundworm has a mouth at one end and an anus at the other, so food travels in one direction and waste leaves by a different opening.
+A roundworm has a <!-- CUE:focus.mouth+anus -->mouth at one end and an anus at the other, so food travels in one direction and waste leaves by a different opening.
 
 These parts form an **organ system**, which is a group of organs working together on a larger job. Here the job is digestion.
 

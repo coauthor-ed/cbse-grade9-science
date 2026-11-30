@@ -65,6 +65,19 @@ export class FenceScene extends SimScene {
     }
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. On the time-line beat the
+  // two arrivals sit above the axis, the 0.1 s least gap just below it, and the 0.932 s gap below
+  // that, so the four windows stack in bands and never overlap. All from the TL / tx() constants.
+  narrParts() {
+    if (this.stage < 1) return {};
+    return {
+      'steel': [60, 254, 126, 124],      // the steel arrival: its 0.068 s tick and two pills
+      'air': [500, 254, 80, 124],        // the air arrival: its 1 s tick and two pills
+      'least-gap': [58, 380, 168, 42],   // the 0.1 s least-gap bracket and its pill
+      'gap': [90, 430, 460, 66],         // the real 0.932 s gap bracket and its pill
+    };
+  }
+
   /** The whole fence picture at full size (b1 draws it scaled down, without tags). */
   fence(ctx, c, tl, tags) {
     const dt = tl - TK;

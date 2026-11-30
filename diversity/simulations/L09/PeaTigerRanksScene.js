@@ -28,7 +28,7 @@ export class PeaTigerRanksScene extends BioStage {
       g += `<rect x="8" y="${y + 2}" width="${W - 16}" height="${rh - 4}" rx="10" ${fill(bg, `stroke:${INK};stroke-width:${step === 1 && i === 5 ? 3 : 1.5}`)}/>`;
       const base = y + rh / 2 + 7, sz = P ? 15 : 21, cell = (t, cx) => (ital ? it(cx, base, t, { size: sz }) : words(cx, base, t, { size: t.length > 11 ? sz - 0.5 : sz, display: true, ink: INK }));
       if (step === 1 && i === 4) return;
-      g += `<g style="opacity:${o}">` + words(8 + c0 / 2, base, r, { size: P ? 15 : 19, ink: INK }) + cell(a, 8 + c0 + cw / 2) + (b ? cell(b, 8 + c0 + cw * 1.5) : words(8 + c0 + cw * 1.5, base, 'not listed', { size: 14, ink: mx(INK, lc('white'), 0.3) })) + '</g>';
+      g += `<g${i === 2 ? ' data-narr="subphylum-row"' : ''} style="opacity:${o}">` + words(8 + c0 / 2, base, r, { size: P ? 15 : 19, ink: INK }) + cell(a, 8 + c0 + cw / 2) + (b ? cell(b, 8 + c0 + cw * 1.5) : words(8 + c0 + cw * 1.5, base, 'not listed', { size: 14, ink: mx(INK, lc('white'), 0.3) })) + '</g>';
     });
     if (step === 1) {
       const y = top + 5 * rh;

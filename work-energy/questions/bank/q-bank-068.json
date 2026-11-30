@@ -1,0 +1,47 @@
+{
+  "id": "q-bank-068",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "energy-dissipation-and-synthesis",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "In a hill village, a gharat (water mill) grinds wheat. Water from high up runs down a pipe and turns a wheel. The wheel turns the grinding stone. Which chain of energy changes is right?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Kinetic of water, then potential of wheel, then grinding" },
+      "feedback": { "en": "The water starts high up and still, so it begins with potential energy. The wheel turns; it does not rise." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Potential of water, then heat, then grinding" },
+      "feedback": { "en": "Some heat is made, but the main path is through the moving water and the turning wheel." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Chemical of wheat, then kinetic of wheel" },
+      "feedback": { "en": "The wheat is ground; it does not drive the wheel. The water does." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Potential of water, kinetic of water, then wheel and stone" },
+      "feedback": { "en": "Right. Height gives potential energy, which becomes kinetic energy in the pipe. The water turns the wheel and stone. Friction turns some into heat and sound." }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The water starts high up with potential energy. Running down the pipe, this becomes kinetic energy. The moving water turns the wheel, which turns the grinding stone and does the work of grinding. At every step friction turns some energy into heat and sound."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-068.json" } ]
+  },
+  "hints": [
+    { "en": "What energy does still water high up have?" },
+    { "en": "Follow it down the pipe, into the wheel and to the stone." }
+  ],
+  "tags": ["energy-chain", "gharat", "friction"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

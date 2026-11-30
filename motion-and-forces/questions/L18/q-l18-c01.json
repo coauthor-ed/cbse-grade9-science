@@ -1,0 +1,123 @@
+{
+  "id": "q-l18-c01",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "board": "CBSE",
+  "type": "mcq-single@2",
+  "topicId": "TODO-science-mechanical-advantage-g9",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A box that weighs 60 N hangs from a light movable pulley, rigged as in this lesson: one end of the string is tied to the ceiling, and you pull the other end. You lift the box steadily by 0.5 m. How hard do you pull, in newtons, and how much string passes through your hand, in metres?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "60 N and 0.5 m"
+      },
+      "isCorrect": false,
+      "misconception": "movable-pulley-full-weight",
+      "feedback": {
+        "en": "This treats the movable pulley as if it gives no help at all. The box hangs on two pieces of string, so each pulls up with half the weight: $60 \\div 2 = 30$ N. When the box rises 0.5 m, both pieces get 0.5 m shorter, so $2 \\times 0.5 = 1$ m of string passes through your hand."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "30 N and 0.5 m"
+      },
+      "isCorrect": false,
+      "misconception": "string-pulled-equals-lift-height",
+      "feedback": {
+        "en": "The force is right: two pieces of string share the 60 N, so you pull with $60 \\div 2 = 30$ N. But your hand does not move only as far as the box. When the box rises 0.5 m, the piece on each side of the pulley gets 0.5 m shorter, and both lengths come out through your hand: $2 \\times 0.5 = 1$ m."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "30 N and 1 m"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. You pull with 30 N and take in 1 m of string."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "60 N and 1 m"
+      },
+      "isCorrect": false,
+      "misconception": "movable-pulley-full-weight",
+      "feedback": {
+        "en": "The string length is right: both pieces get 0.5 m shorter, so $2 \\times 0.5 = 1$ m passes through your hand. But your string does not hold the whole box. The tied piece pulls the pulley up too, so the two pieces share the weight: $60 \\div 2 = 30$ N each."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A pulley only turns the string round, so the force and the distance stay the same as lifting the box by hand."
+      },
+      "feedback": {
+        "en": "That is true of a fixed pulley. This pulley moves up with the box and hangs on two pieces of string, so the weight and the change in length are both shared between two pieces."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The pulley halves the force, but your hand still moves exactly as far as the box does."
+      },
+      "feedback": {
+        "en": "The force part is right. But when the box rises 0.5 m, both pieces under the pulley get 0.5 m shorter, and your hand has to take in both: $2 \\times 0.5 = 1$ m."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Two pieces of string hold the pulley up, so they share the weight, and both get shorter by the height the box rises."
+      },
+      "feedback": {
+        "en": "Right. Sharing the weight: $60 \\div 2 = 30$ N in your piece. Both pieces shortening: $2 \\times 0.5 = 1$ m through your hand."
+      }
+    },
+    {
+      "id": "r4",
+      "text": {
+        "en": "The string you pull carries the whole weight; the movable pulley only makes you pull in more string."
+      },
+      "feedback": {
+        "en": "The tied end is not just holding the string in place. It pulls up on the pulley as hard as your hand does, so your piece carries only half of the 60 N."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Two pieces of string hold up the movable pulley and pull with the same force, so each carries half the weight: $60 \\div 2 = 30$ N. When the box rises 0.5 m, each piece gets 0.5 m shorter, and both lengths pass through your hand: $2 \\times 0.5 = 1$ m. So you pull with 30 N and take in 1 m of string."
+  },
+  "hints": [
+    {
+      "en": "Count the pieces of string that hold the movable pulley up."
+    },
+    {
+      "en": "When the box rises, how much shorter does each of those pieces get?"
+    }
+  ],
+  "tags": [
+    "movable-pulley",
+    "mechanical-advantage"
+  ],
+  "estTimeSec": 60,
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

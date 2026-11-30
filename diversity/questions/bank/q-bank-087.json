@@ -1,0 +1,26 @@
+{
+  "id": "q-bank-087",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "mixed-review",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "These statements mix kingdoms, plant groups and animal groups. Is each one true or false?"
+  },
+  "statements": [
+    { "id": "1", "text": { "en": "A fern has xylem and phloem but makes no seeds." }, "isTrue": true },
+    { "id": "2", "text": { "en": "Every organism with a cell wall is a plant." }, "isTrue": false },
+    { "id": "3", "text": { "en": "A pine keeps its seeds inside fruits." }, "isTrue": false },
+    { "id": "4", "text": { "en": "A bat is a mammal, as it feeds its young on milk." }, "isTrue": true },
+    { "id": "5", "text": { "en": "Bacteria and cyanobacteria have no true nucleus." }, "isTrue": true }
+  ],
+  "explanation": {
+    "en": "A fern has xylem and phloem, but it does not produce seeds. Fungi and bacteria also have cell walls, so a wall alone does not make a plant. A pine is a gymnosperm: its seeds are not enclosed in fruits and often sit on cones. A bat flies, but it feeds its young on milk, so it is a mammal. Bacteria and cyanobacteria are Monera, with no true nucleus."
+  },
+  "hints": [
+    { "en": "Which other kingdoms have cells with a wall?" }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": ["mixed-review", "plant-groups", "vertebrates", "monera"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

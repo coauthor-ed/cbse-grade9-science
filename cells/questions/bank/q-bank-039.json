@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-039",
+  "type": "sequence-order@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "nucleus-and-protein-path",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Put these in order, from the smallest to the largest."
+  },
+  "items": [
+    {
+      "id": "gene",
+      "text": {
+        "en": "A gene"
+      }
+    },
+    {
+      "id": "dna",
+      "text": {
+        "en": "A DNA molecule"
+      }
+    },
+    {
+      "id": "chromosome",
+      "text": {
+        "en": "A chromosome"
+      }
+    },
+    {
+      "id": "nucleus",
+      "text": {
+        "en": "The nucleus"
+      }
+    }
+  ],
+  "correctOrder": [
+    "gene",
+    "dna",
+    "chromosome",
+    "nucleus"
+  ],
+  "explanation": {
+    "en": "A gene is a functional segment of a DNA molecule. A chromosome is made of DNA and specific proteins. The nucleus contains the chromosomes."
+  },
+  "hints": [
+    {
+      "en": "Each one is a part of the next one. Start with the part that is a segment of DNA."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19T12:37:27.888Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

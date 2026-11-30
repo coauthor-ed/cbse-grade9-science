@@ -24,15 +24,19 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Having a membrane and a wall does not decide this. Prokaryotic cells have both."
-      }
+        "en": "A membrane and a wall do not decide this on their own. What does the stem tell you about the genetic material?"
+      },
+      "misconception": "wall-means-nucleus"
     },
     {
       "id": "b",
       "text": {
-        "en": "Prokaryotic, because its genetic material is not enclosed."
+        "en": "Prokaryotic, because its genetic material is in a region with no membrane around it."
       },
-      "isCorrect": true
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes, that is right."
+      }
     },
     {
       "id": "c",
@@ -42,6 +46,9 @@
       "isCorrect": false,
       "feedback": {
         "en": "It has a membrane and cytoplasm and it is a cell. Bacteria have no well-defined nucleus."
+      },
+      "probe": {
+        "en": "Does this cell have a membrane and cytoplasm? What does that make it?"
       }
     },
     {
@@ -51,7 +58,7 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Prokaryotic cells are typically 1 to 10 µm across, so 2 µm fits them well."
+        "en": "Size does not rule this out. Many bacteria are only 1 to 10 µm across."
       }
     }
   ],
@@ -63,5 +70,32 @@
     {
       "en": "Is the genetic material enclosed by a membrane?"
     }
-  ]
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A cell wall comes only with a nucleus, so a cell with a wall must be a true cell."
+      },
+      "feedback": {
+        "en": "A wall does not tell you about the nucleus. In the table, one of the cells with a wall had only a nucleoid."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Its genetic material has no membrane around it, so it has no well-defined nucleus."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A true cell must have a nucleus, so without one this is not a cell at all."
+      },
+      "feedback": {
+        "en": "It has a membrane and cytoplasm, so it is a living cell even without a well-defined nucleus."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-014",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "asexual-spores-budding-mitosis",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Suppose a yeast cell has 32 chromosomes. It grows a bud, and the bud gets its chromosomes by mitosis. How many chromosomes does the bud cell have?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "16, half of the parent's number"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Halving the number is not what mitosis does. Mitosis keeps the number the same."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "32, the same as the parent cell"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Mitosis gives two cells, each with the same number of chromosomes as the parent cell."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "64, double the parent's number"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The chromosomes are copied, but the copies are shared between the two cells. Each cell ends with 32."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "8, as a bud is much smaller"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A small bud still gets a full set. Its size does not change its chromosome number."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Asexual reproduction depends on mitosis. Mitosis gives two daughter cells, each with the same number of chromosomes as the parent cell. So the bud has 32, the same as its parent, and it is a copy of it."
+  },
+  "hints": [
+    {
+      "en": "Think about what mitosis does to the number of chromosomes."
+    },
+    {
+      "en": "The chromosomes are copied before the cell divides."
+    }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: thin percent-of-N numeric replaced by an mcq on mitosis keeping the chromosome number (32 stated as a supposition); distractors are the halving and doubling slips"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

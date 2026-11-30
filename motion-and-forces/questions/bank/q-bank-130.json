@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-130",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "movable-pulleys",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "You pull with 147 N on a movable pulley rig. The box and its pulley rise with an acceleration of 0.2 $\\text{m/s}^2$. The fixed pulley is smooth and light. Find their total mass, in kilograms. Use g = 9.8 N/kg."
+  },
+  "expectedValue": 29.4,
+  "tolerance": 0.05,
+  "unit": "kg",
+  "wrongValues": [
+    {
+      "value": 14.7,
+      "tol": 0.05,
+      "feedback": {
+        "en": "You used one segment. Two segments pull up, so the upward force is $2T$."
+      }
+    },
+    {
+      "value": 30,
+      "tol": 0.05,
+      "feedback": {
+        "en": "You left out the acceleration. The system is speeding up, so $2T$ is more than the weight."
+      }
+    },
+    {
+      "value": 30.625,
+      "tol": 0.05,
+      "feedback": {
+        "en": "You subtracted $a$ from $g$. The box speeds up upward, so use $g + a$."
+      }
+    },
+    {
+      "value": 15,
+      "tol": 0.05,
+      "feedback": {
+        "en": "You took the pull as the weight and ignored the acceleration. Use $2T - W = Ma$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Two segments pull up, so $2T - Mg = Ma$. Then $M = \\frac{2T}{g + a} = \\frac{2 \\times 147}{9.8 + 0.2} = \\frac{294}{10} = 29.4\\ \\text{kg}$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-130.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Treat the box and pulley as one system. How many segments pull it up?"
+    },
+    {
+      "en": "Write $2T - Mg = Ma$ and solve for $M$."
+    }
+  ],
+  "tags": [
+    "movable-pulley",
+    "newtons-second-law",
+    "numeric"
+  ],
+  "estimatedTimeSec": 150,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:21.823Z"
+  }
+}

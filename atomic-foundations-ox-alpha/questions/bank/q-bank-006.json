@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-006",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch9",
+  "topicId": "two-grains-elements",
+  "bloomLevel": "analyze",
+  "stem": { "en": "Riya stirs a spoon of another white solid into pure water. The bulb glows, but only dimly. What can she conclude?" },
+  "options": [
+    { "id": "a", "text": { "en": "The solid must be salt" }, "feedback": { "en": "Salt is not the only solid whose water lights the bulb. The test does not name the solid." } },
+    { "id": "b", "text": { "en": "The solid must be a metal" }, "feedback": { "en": "Salt water lights the bulb too, and salt is not a metal. A glow does not mean a metal." } },
+    { "id": "c", "text": { "en": "Less solid dissolved than salt" }, "feedback": { "en": "A dim glow alone cannot tell how much dissolved. The solid itself may simply give less charge that can move." } },
+    { "id": "d", "text": { "en": "Something in it carries charge" } }
+  ],
+  "correctOptionId": "d",
+  "explanation": { "en": "Pure water leaves the bulb dark. Any glow means charge is flowing through the liquid. So the solid gave the water something that can move and carry charge. The test does not tell which solid it is, or why the glow is dim." },
+  "hints": [
+    { "en": "What is a glowing bulb direct evidence for? What does it not tell you?" }
+  ],
+  "tags": ["bulb-test", "evidence"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

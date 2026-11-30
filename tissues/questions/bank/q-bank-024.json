@@ -1,0 +1,102 @@
+{
+  "id": "q-bank-024",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "meristems-and-growth",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Sort each place or job into the meristem it belongs to."
+  },
+  "categories": [
+    {
+      "id": "apical",
+      "label": {
+        "en": "Apical meristem"
+      }
+    },
+    {
+      "id": "lateral",
+      "label": {
+        "en": "Lateral meristem"
+      }
+    },
+    {
+      "id": "intercalary",
+      "label": {
+        "en": "Intercalary meristem"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Makes a shoot grow taller"
+      },
+      "correctCategoryId": "apical"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "Lies at the tip of a root"
+      },
+      "correctCategoryId": "apical"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "A ring of cells along the stem"
+      },
+      "correctCategoryId": "lateral"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "Makes a trunk wider each year"
+      },
+      "correctCategoryId": "lateral"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "Lies just above a node"
+      },
+      "correctCategoryId": "intercalary"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "Lets mowed grass grow again"
+      },
+      "correctCategoryId": "intercalary"
+    },
+    {
+      "id": "c7",
+      "text": {
+        "en": "Pushes a root deeper into soil"
+      },
+      "correctCategoryId": "apical"
+    }
+  ],
+  "explanation": {
+    "en": "The apical meristem is at the tips of roots and shoots and makes them longer. The lateral meristem is a ring along the stem and makes it thicker. The intercalary meristem is at the base of an internode or just above a node, and helps grass grow again after cutting."
+  },
+  "hints": [
+    {
+      "en": "Match the word to the place: apical is at the tip, lateral is at the side, intercalary is in between."
+    }
+  ],
+  "tags": [
+    "three-meristems"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:20.853Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

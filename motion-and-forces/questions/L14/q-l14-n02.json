@@ -20,6 +20,10 @@
       "isCorrect": false,
       "feedback": {
         "en": "It does not need air. It pushes on the gas from its own engine."
+      },
+      "misconception": "rocket-needs-air",
+      "probe": {
+        "en": "Remember the balloon on the thread. What did the air coming out of the balloon do to the balloon?"
       }
     },
     {
@@ -35,11 +39,11 @@
     {
       "id": "c",
       "text": {
-        "en": "It can fire its engine. The engine pushes gas out one way, and the gas pushes the spacecraft the other way."
+        "en": "It can fire its engine."
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Right. The gas pushes the spacecraft with an equal and opposite force. This net force changes its velocity."
+        "en": "Right. Firing the engine changes its velocity."
       }
     }
   ],
@@ -56,11 +60,42 @@
     "third-law-of-motion"
   ],
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The engine flame pushes against the empty space behind the spacecraft."
+      },
+      "feedback": {
+        "en": "Empty space has nothing in it to push against. The push comes from the gas the engine throws out."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Burning fuel makes the spacecraft lighter, and a lighter craft speeds up by itself."
+      },
+      "feedback": {
+        "en": "Losing mass does not give a force. With no net force, the velocity stays the same."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The engine pushes gas out one way, and the gas pushes the spacecraft the other way."
+      },
+      "feedback": {
+        "en": "Right. This is a third-law pair between the engine and its gas. No air is needed."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-014",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "chapterId": "iesc1-ch2",
+  "topicId": "microscopes-and-cell-size",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A microscope has a 10X eyepiece and a 10X objective. With this lens, its round field is 3 mm wide, and 30 cells of an onion peel lie across it. A student changes only the objective. Now 6 cells lie across the whole round view. Find the power of the new objective in X."
+  },
+  "expectedValue": 50,
+  "tolerance": 0,
+  "unit": "X",
+  "wrongValues": [
+    {
+      "value": 5,
+      "feedback": {
+        "en": "This is the factor of change, 30 / 6. The first objective power was not multiplied in."
+      }
+    },
+    {
+      "value": 500,
+      "feedback": {
+        "en": "This is the new total magnification. The 10X eyepiece was not divided out."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "One cell is 3000 $\\mu\\text{m}$ / 30 = 100 $\\mu\\text{m}$ wide. Six cells cover 600 $\\mu\\text{m}$. The view shows 5 times less of the peel, so the image is 5 times larger. The new total is 100 x 5 = 500X, and 500 / 10 gives a 50X objective."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-014.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Find the width of one cell first. Then find how much of the peel lies across the view now."
+    },
+    {
+      "en": "If the view shows 5 times less of the peel, the image is 5 times larger."
+    }
+  ],
+  "tags": [
+    "field-of-view",
+    "total-magnification",
+    "reverse-reasoning"
+  ],
+  "estimatedTimeSec": 150,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:24.525Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

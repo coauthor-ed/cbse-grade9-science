@@ -4,6 +4,9 @@
 //   b2  whatif    the book's What if: a slider of ratios. In the imagined world any value, in ours only two
 //   b3  takeaway  the two laws from one picture
 // Boiling points in b2 are invented on purpose, for a world that does not exist; the scene says so.
+// WORLDS: imagine / real, presets of b2's own world + o controls (no new art). A world always lands on b2
+// (the only stage that draws the ratio slider) and is held there across re-entry, so the lever and the
+// scene agree when the learner steps away and back.
 import { SimScene } from 'simulations/base/kit/SimScene.js';
 import { drawBackdrop, drawFloor, drawBench, drawCard, drawShadow, mix, lerp, luma, clamp01 } from 'simulations/base/kit/SimLook.js';
 import { glassBox, drawGlass, drawGlassLiquid, drawGlassFront } from 'simulations/base/kit/SimGlass.js';
@@ -24,6 +27,10 @@ export class RecipeChangeScene extends SimScene {
     { type: 'segmented', id: 'world', label: 'World', options: [{ value: 'imagine', label: 'Imagined' }, { value: 'real', label: 'Real' }], value: 'imagine' },
     { type: 'slider', id: 'o', label: 'Oxygen for 1 g of hydrogen', min: 5, max: 20, step: 1, value: 8, suffix: ' g' },
   ];
+  static WORLDS = {
+    imagine: { label: { en: 'Atoms join in any ratio' }, params: { world: 'imagine' } },
+    real: { label: { en: 'Our world: fixed ratios' }, params: { world: 'real', o: 8 } },
+  };
   static ARIA_LABEL = 'A water molecule has a mass ratio of 1 to 8. When one oxygen atom is added it becomes hydrogen peroxide, H2O2, '
     + 'with a ratio of 1 to 16. A drop of each on a cut: water does nothing and hydrogen peroxide fizzes, giving off oxygen. Then a slider '
     + 'tries other ratios. In an imagined world every ratio gives a different liquid with a different boiling point. In the real world only '
@@ -35,10 +42,28 @@ export class RecipeChangeScene extends SimScene {
     this._testAt = null;
     this._world = 'imagine';
     this._o = 8;
-    
+    this._rcwHold = null;   // the world's b2 values while a world is held (kept across re-entry)
   }
 
-  enter() { this._addAt = null; this._testAt = null; this._world = 'imagine'; this._o = 8;  }
+  enter() {
+    this._addAt = null; this._testAt = null; this._world = 'imagine'; this._o = 8;
+    if (this._rcwHold) { this._world = this._rcwHold.world; this._o = this._rcwHold.o; }
+  }
+
+  // Own setWorld: the host's control sends are guarded (world and o are hidden off b2), so a world
+  // sets b2 directly and moves there if the scene is elsewhere.
+  setWorld(id, opts = {}) {
+    const w = RecipeChangeScene.WORLDS[id];
+    if (!w) return false;
+    const o = w.params.o ?? this._o;
+    this._rcwHold = { world: w.params.world, o: w.params.world === 'real' ? (o > 12 ? 16 : 8) : o };
+    if (this.stage !== S_WHAT) this.onBeatChange(S_WHAT, this.beatCount);
+    this._world = this._rcwHold.world;
+    this._o = this._rcwHold.o;
+    this.worldChanged(id, w.params, opts.source ?? null);
+    this.requestUiUpdate?.();
+    return true;
+  }
 
   busy() {
     if (reducedMotion()) return false;
@@ -65,6 +90,7 @@ export class RecipeChangeScene extends SimScene {
       const n = Number(v);
       this._o = this._world === 'real' ? (n > 12 ? 16 : 8) : n;
     }
+    if (this._rcwHold && (id === 'world' || id === 'o')) this._rcwHold = { world: this._world, o: this._o };
     this.requestUiUpdate?.();
   }
 

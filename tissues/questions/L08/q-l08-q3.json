@@ -30,6 +30,12 @@
       "isCorrect": false,
       "feedback": {
         "en": "No. A pivot joint turns from side to side. The arm would twist instead of bending."
+      },
+      "misconception": "tis-pivot-bends-like-hinge",
+      "whatIf": {
+        "text": {
+          "en": "Suppose the robot's middle joint were a pivot. The lower part of the arm would turn from side to side. Could the robot raise a cup to its mouth?"
+        }
       }
     },
     {
@@ -76,5 +82,33 @@
     "importBatchId": "sprint-duolingo-kurzgesagt",
     "convertedFrom": "semantic-descriptive@1",
     "reviewedAt": "2026-08-31T00:00:00.000Z"
-  }
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The arm must not twist, so the joint that moves the least is the safest choice."
+      },
+      "feedback": {
+        "en": "Stopping all movement also stops the bending the arm needs."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The arm needs bending in one direction and nothing else, and that is the only movement a hinge allows."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A joint that turns from side to side can also bend, so any joint that moves would do."
+      },
+      "feedback": {
+        "en": "Turning and bending are different movements. A pivot turns one part on another; it does not bend like a door."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

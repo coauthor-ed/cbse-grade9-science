@@ -18,7 +18,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Yes. Making food and releasing its energy are two separate jobs."
+        "en": "Yes, that is right."
       }
     },
     {
@@ -48,8 +48,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Leaf cells have both. Their mitochondria work beside their chloroplasts."
-      }
+        "en": "A leaf cell works at night too. What gives it energy then?"
+      },
+      "misconception": "cells-chloroplast-not-mitochondria"
     }
   ],
   "correctOptionId": "a",
@@ -71,5 +72,32 @@
     "flags": [],
     "reviewedAt": "2026-08-01T05:13:28.743Z"
   },
-  "topicId": "cell-lifespan"
+  "topicId": "cell-lifespan",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Chloroplasts make food and also release the energy in it."
+      },
+      "feedback": {
+        "en": "Chloroplasts make food in sunlight. Releasing the energy in food is a different job."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Making food and releasing its energy are two separate jobs, done by two different organelles."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Mitochondria are needed only at night, when there is no sunlight."
+      },
+      "feedback": {
+        "en": "Mitochondria release energy by day as well as by night."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

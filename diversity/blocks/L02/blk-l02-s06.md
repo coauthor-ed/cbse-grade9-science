@@ -1,7 +1,7 @@
 <!-- STEP -->
 ## First Test: Cell Type
 
-Here is the five kingdom system as a tree, one test at a time. Prokaryotes go to **Monera**. Eukaryotes go up the trunk for more tests.
+<!-- CUE:focus.tree -->Here is the five kingdom system as a tree, one test at a time. Prokaryotes go to **Monera**. Eukaryotes go up the trunk for more tests.
 
 <!-- STEP -->
 ## Second Test: Level of Organisation

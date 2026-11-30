@@ -1,0 +1,103 @@
+{
+  "id": "q-bank-024",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "membrane-and-cell-wall",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Sort each feature by where it belongs: the cell membrane only, the cell wall only, or both."
+  },
+  "categories": [
+    {
+      "id": "cat-membrane",
+      "label": {
+        "en": "Cell membrane only"
+      }
+    },
+    {
+      "id": "cat-wall",
+      "label": {
+        "en": "Cell wall only"
+      }
+    },
+    {
+      "id": "cat-both",
+      "label": {
+        "en": "Both"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Rigid"
+      },
+      "correctCategoryId": "cat-wall"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "Selectively permeable"
+      },
+      "correctCategoryId": "cat-membrane"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "Lets water pass through"
+      },
+      "correctCategoryId": "cat-both"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "Made mainly of cellulose in plants"
+      },
+      "correctCategoryId": "cat-wall"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "Found in every cell"
+      },
+      "correctCategoryId": "cat-membrane"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "Thin and fluid"
+      },
+      "correctCategoryId": "cat-membrane"
+    },
+    {
+      "id": "c7",
+      "text": {
+        "en": "Helps protect the cell"
+      },
+      "correctCategoryId": "cat-both"
+    }
+  ],
+  "explanation": {
+    "en": "Every cell has a membrane, which is thin, fluid and selectively permeable. A wall is rigid and is made mainly of cellulose in plants. Water passes through both layers, and both help protect the cell."
+  },
+  "hints": [
+    {
+      "en": "The wall gives firmness. The membrane controls what passes."
+    }
+  ],
+  "tags": [
+    "cell-membrane",
+    "cell-wall"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T12:37:25.812Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

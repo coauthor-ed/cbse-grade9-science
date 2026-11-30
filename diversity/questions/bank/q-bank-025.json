@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-025",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "plant-groups-water-to-land",
+  "bloomLevel": "understand",
+  "stem": { "en": "Sort each plant into its class." },
+  "categories": [
+    { "id": "thallophyta", "label": { "en": "Thallophyta" } },
+    { "id": "bryophyta", "label": { "en": "Bryophyta" } },
+    { "id": "pteridophyta", "label": { "en": "Pteridophyta" } }
+  ],
+  "chips": [
+    { "id": "chip-pond-threads", "text": { "en": "Green threads floating in a pond" }, "correctCategoryId": "thallophyta" },
+    { "id": "chip-thallus", "text": { "en": "A thallus that takes in water all over" }, "correctCategoryId": "thallophyta" },
+    { "id": "chip-liverwort", "text": { "en": "Liverworts on a damp rock" }, "correctCategoryId": "bryophyta" },
+    { "id": "chip-rhizoid-mat", "text": { "en": "A green mat held down by rhizoids" }, "correctCategoryId": "bryophyta" },
+    { "id": "chip-fern", "text": { "en": "A fern under a shady tree" }, "correctCategoryId": "pteridophyta" },
+    { "id": "chip-roots-xylem", "text": { "en": "True roots and xylem, but no seeds" }, "correctCategoryId": "pteridophyta" }
+  ],
+  "explanation": { "en": "Algae are Thallophyta. Their thallus takes in water, nutrients and gases straight from the water around it. Mosses and liverworts are Bryophyta. Rhizoids hold them down, but they are not true roots. Ferns are Pteridophyta. They have true roots, stems and leaves with xylem and phloem, and they make no seeds." },
+  "hints": [
+    { "en": "Ask two questions: does it have true roots? Does it have xylem and phloem?" }
+  ],
+  "tags": ["thallophyta", "bryophyta", "pteridophyta", "sorting"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

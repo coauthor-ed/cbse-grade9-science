@@ -1,0 +1,120 @@
+{
+  "id": "les-10",
+  "lessonId": "les-10",
+  "type": "lesson",
+  "title": {
+    "en": "How does oxygen go round, and how are people changing the cycles?"
+  },
+  "chapterId": "iesc1-ch13",
+  "blocks": [
+    {
+      "blockRef": "blocks/L09/blk-l09-s09.json"
+    },
+    {
+      "blockRef": "blocks/L10/blk-l10-s04.json"
+    },
+    {
+      "blockRef": "questions/L10/q-l10-s02.json"
+    },
+    {
+      "blockRef": "questions/L10/q-l10-s02b.json"
+    },
+    {
+      "blockRef": "blocks/L10/blk-l10-s04b.json"
+    },
+    {
+      "blockRef": "blocks/L10/blk-l10-s01.json"
+    },
+    {
+      "blockRef": "blocks/L10/blk-l10-s02.json"
+    },
+    {
+      "blockRef": "blocks/L10/blk-l10-s03.json"
+    },
+    {
+      "blockRef": "questions/L10/q-l10-s01.json"
+    },
+    {
+      "blockRef": "questions/L10/q-l10-s09.json"
+    },
+    {
+      "blockRef": "blocks/L10/blk-l10-s05.json"
+    },
+    {
+      "blockRef": "questions/L10/q-l10-s03.json",
+      "fork": {
+        "on": "misconception",
+        "paths": {
+          "more-algae-more-oxygen": "detours/L10-d-bloom-oxygen.json",
+          "default": null
+        },
+        "unless": "retired",
+        "rejoin": "next"
+      }
+    },
+    {
+      "blockRef": "questions/L10/q-l10-s08.json"
+    },
+    {
+      "blockRef": "blocks/L10/blk-l10-s06.json"
+    },
+    {
+      "blockRef": "questions/L10/q-l10-s04.json"
+    },
+    {
+      "blockRef": "questions/L10/q-l10-s07.json"
+    },
+    {
+      "blockRef": "blocks/L10/blk-l10-s06b.json"
+    },
+    {
+      "blockRef": "blocks/L10/blk-l10-s07.json"
+    },
+    {
+      "blockRef": "questions/L10/q-l10-s05.json"
+    },
+    {
+      "blockRef": "blocks/L10/blk-l10-s07b.json"
+    },
+    {
+      "blockRef": "blocks/L10/blk-l10-s08.json"
+    },
+    {
+      "blockRef": "questions/L10/q-l10-s06.json"
+    },
+    {
+      "blockRef": "blocks/L10/blk-l10-a01.json"
+    },
+    {
+      "blockRef": "blocks/L10/blk-l10-s10.json"
+    },
+    {
+      "blockRef": "questions/end/q-end-01.json"
+    },
+    {
+      "blockRef": "questions/end/q-end-02.json"
+    },
+    {
+      "blockRef": "questions/end/q-end-03.json"
+    },
+    {
+      "blockRef": "questions/end/q-end-04.json"
+    },
+    {
+      "blockRef": "questions/end/q-end-05.json"
+    },
+    {
+      "blockRef": "questions/end/q-end-06.json"
+    },
+    {
+      "blockRef": "blocks/L10/blk-l10-s12.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:23.060Z",
+    "reviewedBy": "review-bar"
+  }
+}

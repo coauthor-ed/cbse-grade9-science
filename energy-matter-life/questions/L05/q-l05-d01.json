@@ -1,0 +1,72 @@
+{
+  "id": "q-l05-d01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A balloon rises through the stratosphere and its thermometer shows the temperature going up with height. What explains this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Ozone takes in UV rays, and this warms the air"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The energy of the UV that ozone absorbs heats the stratosphere."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Ozone sends the Sun's rays back, so the air gets more light"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ozone does not send the rays back. It absorbs UV, and this heats the air."
+      },
+      "misconception": "ozone-reflects-sunlight"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The balloon is getting nearer to the Sun"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The Sun is about 15 crore km away, so a few kilometres of height make no real difference."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The warm air from the ground keeps rising into the stratosphere"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Rising warm air stops near 12 km, because the air above it is warmer. That is why the weather stays low."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "In the stratosphere, from 12 km to 50 km, ozone absorbs UV rays and heats the air. So the temperature rises with height there."
+  },
+  "hints": [
+    {
+      "en": "Ask what the ozone does with the UV it meets."
+    }
+  ],
+  "tags": [
+    "ozone",
+    "stratosphere",
+    "detour"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "blk-l03-d02",
+  "type": "content-block@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "average-speed-and-velocity",
+  "board": "CBSE",
+  "markdown": {
+    "en": "# When do they match?\n\n<!-- STEP id=\"one\" -->\nNow Sarang swims only one length: 25 m, from the start wall to the far wall, in 25 s. He does not turn back.\n\nDistance travelled: 25 m. Displacement: 25 m, the same, because every metre he swims takes him a metre further from the start.\n\nAverage speed $= 25 \\div 25 = 1$ m/s. Average velocity $= 25 \\div 25 = 1$ m/s.\n\n**The two averages divide by the same time, so they have the same size only when the distance equals the size of the displacement.**\n"
+  },
+  "simulation": {
+    "src": "simulations/L03/PoolLapScene.js",
+    "position": "right",
+    "world": "oneLength"
+  },
+  "mediaStep": 0,
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

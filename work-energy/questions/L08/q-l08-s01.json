@@ -4,48 +4,58 @@
  "difficulty": "medium",
  "bloomLevel": "apply",
  "stem": {
-  "en": "A beam balance hangs level with one coin in each cup, both cups at the same distance from the middle. A second coin is added to the right cup, and the beam tips. Without adding or removing coins, how can it balance again?"
+  "en": "A beam balance hangs level with one coin in each cup, both cups at the same distance from the middle. Two more coins are added to the right cup, so it holds three, and the beam tips. Without adding or removing coins, how can it balance again?"
  },
  "options": [
   {
    "id": "a",
    "text": {
-    "en": "Move the right cup to half its distance from the middle."
+    "en": "Move the right cup to a third of its distance from the middle."
    },
    "isCorrect": true
   },
   {
    "id": "b",
    "text": {
-    "en": "Move the right cup to twice its distance from the middle."
+    "en": "Move the right cup to three times its distance from the middle."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "misconception": "heavier-sits-further",
+   "feedback": {
+    "en": "Moving the heavier side further out makes it tip more. Three coins at three times the distance give $3 \\times 3d = 9d$ on the right, against $1 \\times d$ on the left."
+   }
   },
   {
    "id": "c",
    "text": {
-    "en": "Move the left cup to half its distance from the middle."
+    "en": "Move the left cup to a third of its distance from the middle."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "Moving the left cup in makes the left side's coins $\\times$ distance smaller still, so the beam tips further to the right."
+   }
   },
   {
    "id": "d",
    "text": {
     "en": "Move both cups further out by the same amount."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "Check with numbers. Move both cups out by $d$: the left gives $1 \\times 2d = 2d$, the right gives $3 \\times 2d = 6d$. The right side still goes down."
+   }
   }
  ],
  "correctOptionId": "a",
  "explanation": {
-  "en": "Coins x distance must be equal on both sides. On the left: 1 coin x d. On the right: 2 coins. So the right cup must be at d/2: 2 x d/2 = 1 x d. Moving the right cup further out, or the left cup in, makes the tip worse."
+  "en": "Coins $\\times$ distance must be equal on both sides. On the left: $1 \\times d$. On the right there are 3 coins, so the right cup must be at $\\tfrac{d}{3}$: $3 \\times \\tfrac{d}{3} = 1 \\times d$. Moving the right cup further out, or the left cup in, makes the tip worse."
  },
  "hints": [
   {
-   "en": "Number of coins x distance must match on both sides."
+   "en": "Number of coins $\\times$ distance must match on both sides."
   },
   {
-   "en": "Two coins need how much distance to match one coin at distance d?"
+   "en": "Three coins need how much distance to match one coin at distance d?"
   }
  ],
  "tags": [
@@ -56,5 +66,32 @@
   "status": "human-approved",
   "flags": [],
   "reviewedAt": "2026-10-03T04:16:03.003Z"
- }
+ },
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "The heavier side must sit further out to balance."
+   },
+   "feedback": {
+    "en": "Further out makes the heavier side's coins $\\times$ distance larger, so it tips more. The heavier side must sit closer in."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "$3 \\times \\tfrac{d}{3} = 1 \\times d$, so coins $\\times$ distance match."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "Moving both cups the same amount keeps the beam fair."
+   },
+   "feedback": {
+    "en": "Moving both cups out by the same amount does not keep coins $\\times$ distance equal when the coins differ."
+   }
+  }
+ ],
+ "correctReasonId": "r2"
 }

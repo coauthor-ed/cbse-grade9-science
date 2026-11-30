@@ -12,7 +12,11 @@
    "text": {
     "en": "Each makes the work done smaller, so it saves energy."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "misconception": "machine-saves-work",
+   "feedback": {
+    "en": "Each machine needs less force, but less force is not less work. Ignoring friction, effort $\\times$ effort distance = load $\\times$ load distance, so the work is the same as lifting straight up."
+   }
   },
   {
    "id": "b",
@@ -26,19 +30,26 @@
    "text": {
     "en": "Each works only while the load is moving."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "A lever can hold a load still, like a crowbar resting under a rock. What the three machines share is how the effort and its distance compare with the load and its distance."
+   }
   },
   {
    "id": "d",
    "text": {
     "en": "Each makes extra energy from the effort."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "misconception": "machine-makes-energy",
+   "feedback": {
+    "en": "No machine makes energy. Ignoring friction, the work it does on the load equals the work you put in, never more."
+   }
   }
  ],
  "correctOptionId": "b",
  "explanation": {
-  "en": "In each machine the effort is smaller than the load, but it acts over a longer distance. Ignoring friction, effort x effort distance = load x load distance, so the work is the same as lifting directly. No machine makes energy or reduces the work. A lever can also hold a load at rest."
+  "en": "In each machine the effort is smaller than the load, but it acts over a longer distance. Ignoring friction, effort $\\times$ effort distance = load $\\times$ load distance, so the work is the same as lifting directly. No machine makes energy or reduces the work. A lever can also hold a load at rest."
  },
  "hints": [
   {
@@ -56,5 +67,32 @@
   "status": "human-approved",
   "flags": [],
   "reviewedAt": "2026-10-03T04:16:03.005Z"
- }
+ },
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "The effort is smaller, but it moves further than the load, so the work is the same."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "A smaller effort always means less work."
+   },
+   "feedback": {
+    "en": "Work is force times distance. The smaller effort moves a longer distance, so the work is not smaller."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "A machine adds some energy of its own to the effort."
+   },
+   "feedback": {
+    "en": "A lever, pulley or ramp has no fuel. Ignoring friction, the work out equals the work in."
+   }
+  }
+ ],
+ "correctReasonId": "r1"
 }

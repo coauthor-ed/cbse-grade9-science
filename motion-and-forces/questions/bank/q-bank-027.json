@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-027",
+  "type": "statement-judgment@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "acceleration",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "shuffle": true,
+  "statements": [
+    {
+      "id": "s-steady",
+      "text": {
+        "en": "A car at a steady 80 km/h on a straight road has zero acceleration."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s-fast",
+      "text": {
+        "en": "The faster an object moves, the larger its acceleration is."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Acceleration depends on how quickly the velocity changes, not on how fast the object moves."
+      }
+    },
+    {
+      "id": "s-minus",
+      "text": {
+        "en": "A minus sign in the acceleration of a slowing car shows it is opposite to the velocity."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s-fall",
+      "text": {
+        "en": "A dropped object gains 9.8 m/s of velocity every second."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Acceleration is the change in velocity divided by the time interval. A steady velocity gives zero acceleration, however large it is. For a slowing object, the acceleration is opposite to the velocity."
+  },
+  "hints": [
+    {
+      "en": "Acceleration is about the change in velocity, not about the speed."
+    }
+  ],
+  "tags": [
+    "acceleration",
+    "direction"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T16:47:08.758Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -12,13 +12,75 @@
   },
   "simulation": {
     "src": "simulations/L01/WhichSideScene.js",
-    "position": "right"
+    "position": "right",
+    "whatIf": {
+      "id": "g-l01-whichside",
+      "ask": {
+        "en": "She stands 30 m to the left of O, and right of O is positive, so her position is -30 m. Pick one change. Before you see it, say whether her position (in m, with its sign) goes up, goes down or stays the same. Then check the sign with the working."
+      },
+      "pick": "learner",
+      "params": {
+        "x": -30,
+        "o": 0,
+        "dir": 1
+      },
+      "levers": [
+        {
+          "id": "oleft",
+          "label": {
+            "en": "O moves 50 m to the left"
+          },
+          "world": "oleft",
+          "why": {
+            "en": "She does not move. The new O is 50 m to the left of the old O, and she is 30 m to the left of the old O. So she is now $50 - 30 = 20$ m to the right of the new O. Right of O is still positive, so her position is +20 m. Moving O changes her position even though she stands still."
+          }
+        },
+        {
+          "id": "flip",
+          "label": {
+            "en": "Left of O becomes positive"
+          },
+          "world": "flip",
+          "why": {
+            "en": "She does not move and O does not move: she is still 30 m to the left of O. Now the left side is positive, so her position is +30 m. The distance stays 30 m. Only the sign changes, because we changed which side is positive."
+          }
+        },
+        {
+          "id": "oright",
+          "label": {
+            "en": "O moves 50 m to the right"
+          },
+          "world": "oright",
+          "why": {
+            "en": "She does not move. The new O is 50 m to the right of the old O, and she is 30 m to the left of the old O. So she is now $30 + 50 = 80$ m to the left of the new O. Right of O is still positive, so her position is -80 m. Written as just 80 m, it could be either side of O."
+          },
+          "misconceptions": [
+            {
+              "output": "pos",
+              "misconception": "position-needs-no-sign"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "pos",
+          "label": {
+            "en": "Her position"
+          },
+          "kind": "number",
+          "tol": 0.5,
+          "unit": "m"
+        }
+      ]
+    }
   },
   "mediaStep": 0,
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null

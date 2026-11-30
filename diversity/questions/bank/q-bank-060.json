@@ -1,0 +1,53 @@
+{
+  "id": "q-bank-060",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "vertebrate-classes",
+  "bloomLevel": "analyze",
+  "prompt": {
+    "en": "A bat flies, as a crow does. Explain in three points why a bat is a mammal and not a bird.\n\n1. Why flying cannot decide the group.\n2. Which body covering a bat lacks.\n3. Which feature places it with the mammals."
+  },
+  "rubric": [
+    {
+      "id": "flying-not-test",
+      "label": { "en": "States that flying cannot decide the class, since an ostrich is a bird that cannot fly" },
+      "level1": { "en": "Is there a bird that cannot fly?" },
+      "clue": { "en": "An ostrich cannot fly, yet it is a bird. So flying is not the test for a bird." },
+      "level2Template": { "en": "Flying cannot decide the class, because an ___ is a bird that cannot fly." },
+      "accepted": ["ostrich", "flightless bird", "flying is not the test", "some birds cannot fly"]
+    },
+    {
+      "id": "no-feathers",
+      "label": { "en": "States that a bat has no feathers, and feathers mark a bird" },
+      "level1": { "en": "Which body covering do all birds have?" },
+      "clue": { "en": "Birds have feathers. A bat's wings and body have no feathers." },
+      "level2Template": { "en": "A bat has no ___, which mark every bird." },
+      "accepted": ["feathers", "no feathers", "feather"]
+    },
+    {
+      "id": "milk",
+      "label": { "en": "States that a bat mother has mammary glands and feeds her young on milk, so it is a mammal" },
+      "level1": { "en": "How does a bat mother feed her young?" },
+      "clue": { "en": "A bat mother makes milk in her mammary glands and feeds her young on it, as a tigress does." },
+      "level2Template": { "en": "A bat mother has mammary glands and feeds her young on ___, so the bat is a mammal." },
+      "accepted": ["milk", "mammary glands", "feeds young on milk"]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "Point 1: Flying" }, "text": { "en": "Flying cannot decide the class, because an ___ is a bird that cannot fly." }, "rubricId": "flying-not-test" },
+    { "eyebrow": { "en": "Point 2: Covering" }, "text": { "en": "A bat has no ___, which mark every bird." }, "rubricId": "no-feathers" },
+    { "eyebrow": { "en": "Point 3: The young" }, "text": { "en": "A bat mother has mammary glands and feeds her young on ___, so the bat is a mammal." }, "rubricId": "milk" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "mode": "full-answer",
+  "explanation": {
+    "en": "Flying is not the test for a bird: an ostrich cannot fly, yet it is a bird. Feathers mark a bird, and a bat has no feathers. A bat mother has mammary glands and feeds her young on milk. So the bat is placed in Mammalia, with tigers and dolphins."
+  },
+  "hints": [
+    { "en": "Think of a bird that cannot fly." },
+    { "en": "What does a bat mother give her young?" }
+  ],
+  "estimatedTimeSec": 180,
+  "tags": ["vertebrates", "mammals", "birds"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

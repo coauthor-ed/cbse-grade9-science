@@ -1,0 +1,103 @@
+{
+  "id": "q-bank-016",
+  "type": "match-categorize@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "plant-and-animal-tissues",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each feature into plants or animals."
+  },
+  "categories": [
+    {
+      "id": "plants",
+      "label": {
+        "en": "Plants"
+      }
+    },
+    {
+      "id": "animals",
+      "label": {
+        "en": "Animals"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "c1",
+      "text": {
+        "en": "Cells with stiff walls"
+      },
+      "correctCategoryId": "plants"
+    },
+    {
+      "id": "c2",
+      "text": {
+        "en": "Makes food using sunlight"
+      },
+      "correctCategoryId": "plants"
+    },
+    {
+      "id": "c3",
+      "text": {
+        "en": "Keeps growing all its life"
+      },
+      "correctCategoryId": "plants"
+    },
+    {
+      "id": "c4",
+      "text": {
+        "en": "Xylem and phloem carry materials"
+      },
+      "correctCategoryId": "plants"
+    },
+    {
+      "id": "c5",
+      "text": {
+        "en": "Cells change shape easily"
+      },
+      "correctCategoryId": "animals"
+    },
+    {
+      "id": "c6",
+      "text": {
+        "en": "Digests the food it eats"
+      },
+      "correctCategoryId": "animals"
+    },
+    {
+      "id": "c7",
+      "text": {
+        "en": "Blood carries materials"
+      },
+      "correctCategoryId": "animals"
+    },
+    {
+      "id": "c8",
+      "text": {
+        "en": "Most stop growing as adults"
+      },
+      "correctCategoryId": "animals"
+    }
+  ],
+  "explanation": {
+    "en": "Plants are fixed in one place. Their cells have stiff walls, their leaves make food, xylem and phloem carry materials, and they grow all their life. Animals can move. Their cells have no wall, they digest food, blood carries materials, and most stop growing once adult."
+  },
+  "hints": [
+    {
+      "en": "Ask: does a tree do this, or does a rabbit?"
+    }
+  ],
+  "tags": [
+    "plant-animal-differences"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:19.868Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

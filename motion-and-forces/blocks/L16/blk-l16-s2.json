@@ -6,19 +6,21 @@
   "chapterId": "iesc1-ch6",
   "topicId": "system-of-objects",
   "board": "CBSE",
-  "prompt": "## Two boxes on a string\n\nTwo boxes of masses m1 and m2 sit on a floor with no friction. A string ties them together. A force F pulls Box 1, and both boxes move together.\n\n**Predict:** what is the acceleration of the boxes?",
+  "prompt": "## Two boxes on a string\n\nTwo boxes of masses $m_1$ and $m_2$ sit on a floor with no friction. A string ties them together. A force $F$ pulls Box 1, and both boxes move together.\n\n**Predict:** what is the acceleration of the boxes?",
   "options": [
     {
       "id": "a",
-      "text": "a = F / m1"
+      "text": "$a = \\dfrac{F}{m_1}$",
+      "misconception": "system-acceleration-uses-one-mass"
     },
     {
       "id": "b",
-      "text": "a = F / (m1 + m2)"
+      "text": "$a = \\dfrac{F}{m_1 + m_2}$"
     },
     {
       "id": "c",
-      "text": "a = F / m2"
+      "text": "$a = \\dfrac{F}{m_2}$",
+      "misconception": "system-acceleration-uses-one-mass"
     }
   ],
   "correctOptionId": "b",
@@ -29,11 +31,43 @@
     "role": "setup"
   },
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "$F$ acts only on Box 1, so only the mass of Box 1 counts."
+      },
+      "feedback": {
+        "en": "$F$ is applied to Box 1, but the string drags Box 2 along at the same speed. So $F$ has to speed up Box 2 as well, and the mass to divide by is $m_1 + m_2$, not $m_1$ alone."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The string makes the two boxes move as one, so $F$ has to speed up all the mass it moves."
+      },
+      "feedback": {
+        "en": "Right. Both boxes gain speed at the same rate, so $F$ moves a total mass of $m_1 + m_2$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Box 2 is dragged at the back, so its mass decides how fast the pair can go."
+      },
+      "feedback": {
+        "en": "Box 2 does hold the pair back, but Box 1 has mass too and must also speed up. $F$ moves both boxes, so the mass to divide by is $m_1 + m_2$, not $m_2$ alone."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

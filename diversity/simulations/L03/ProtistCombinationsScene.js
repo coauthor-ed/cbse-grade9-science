@@ -7,6 +7,8 @@ import { svgFish } from '../shared/LifeArt.js';
 import { svgSun } from '../shared/SeaArt.js';
 import { words, leader } from '../shared/SeaBits.js';
 
+const PID = { Amoeba: 'amoeba', Paramecium: 'paramecium', Euglena: 'euglena' };
+
 export class ProtistCombinationsScene extends BioStage {
   static BEAT_STEP_MAP = beats(4);
   static ARIA_LABEL = 'Amoeba, Paramecium and Euglena. Euglena makes food in light and absorbs food in the dark. Protists produce oxygen, feed small animals and recycle nutrients. One Amoeba cell moves, feeds and grows.';
@@ -23,7 +25,7 @@ export class ProtistCombinationsScene extends BioStage {
       ? [['Amoeba', W * 0.5, 92, 1.02, 'Pushes out its body', 22], ['Paramecium', W * 0.5, 220, 0.98, 'Beats tiny cilia', 158], ['Euglena', W * 0.42, 340, 0.92, 'Beats a flagellum', 282]]
       : [['Amoeba', W * 0.16, 150, 1.14, 'Pushes out its body', 276], ['Paramecium', W * 0.47, 150, 1.02, 'Beats tiny cilia', 276], ['Euglena', W * 0.77, 150, 0.82, 'Beats a flagellum', 276]];
     place.forEach(([n, x, y, k, t, ty], i) => {
-      s += `<g class="bs-wig" style="--r:${i % 2 ? -2 : 3}deg">${svgBio(n, x, y, k)}</g>`;
+      s += `<g class="bs-wig" data-narr="${PID[n]}" style="--r:${i % 2 ? -2 : 3}deg">${svgBio(n, x, y, k)}</g>`;
       s += words(P ? 12 : x, P ? ty + 6 : 40, n, { size: P ? 19 : 22, display: true, ink: INK, anchor: P ? 'start' : 'middle', halo: lc('white') });
       s += P ? pill(W - 10, ty, t, { anchor: 'end', size: 14 }) : pill(x, ty, t, { size: 14 });
     });
@@ -35,7 +37,7 @@ export class ProtistCombinationsScene extends BioStage {
     let s = waterBack(W, H);
     if (d) s += `<rect width="${W}" height="${H}" ${fill(lc('waterDeep'), 'opacity:0.74')}/>`;
     else s += svgSun(W * 0.82, 50, 0.32);
-    s += svgBio('Euglena', cx, cy, k);
+    s += `<g data-narr="euglena">${svgBio('Euglena', cx, cy, k)}</g>`;
     if (d) {
       [[0.12, 0.2], [0.3, 0.9], [0.62, 0.88]].forEach(([u, v]) => { const x = W * u, y = H * v, x1 = cx - 10, y1 = cy; s += `<circle cx="${x}" cy="${y}" r="7" ${fill(lc('bloomLit'))}/>` + flow(`M${x} ${y}L${x + (x1 - x) * 0.7} ${y + (y1 - y) * 0.7}`, lc('white'), 4); });
       s += pill(12, 28, 'In the dark: absorbs food', { anchor: 'start', on: true });
@@ -61,7 +63,7 @@ export class ProtistCombinationsScene extends BioStage {
 
   _one(st) {
     const W = st.W, H = st.H, P = st.portrait, b = BOX.Amoeba, k = (P ? 200 : 260) / b[3], cx = W * 0.5, cy = H * 0.5;
-    let s = waterBack(W, H) + `<g class="bs-wig">${svgBio('Amoeba', cx, cy, k)}</g>`;
+    let s = waterBack(W, H) + `<g class="bs-wig" data-narr="amoeba">${svgBio('Amoeba', cx, cy, k)}</g>`;
     const t = (x, y, x1, y1, tt) => leader(x1, y1, x, y) + pill(x, y, tt, { on: true });
     s += t(W * 0.2, 36, cx - 40 * k, cy - 34 * k, 'Moves');
     s += t(W * 0.8, 36, cx + 26 * k, cy - 22 * k, 'Feeds');

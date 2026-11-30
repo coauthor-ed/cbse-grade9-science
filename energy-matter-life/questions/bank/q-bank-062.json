@@ -1,0 +1,286 @@
+{
+  "id": "q-bank-062",
+  "type": "comprehension-set@1",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "chapterId": "iesc1-ch13",
+  "topicId": "water-carbon-cycles",
+  "estimatedTimeSec": 360,
+  "passageTitle": {
+    "en": "The Keeling curve"
+  },
+  "passage": {
+    "en": "Since 1960, the $\\text{CO}_2$ in the air has been measured again and again. The readings are drawn as a graph called the Keeling curve. The line climbs year after year, because people burn fossil fuels and clear forests. Inside each year the line also makes a small zig-zag, called a sawtooth pattern. It comes from the yearly growth of plants in the Northern Hemisphere, which take in $\\text{CO}_2$.\n\n$\\text{CO}_2$ is measured in ppm, which means parts per million. The two readings below are the figures given in the chapter.\n\n| Reading | $\\text{CO}_2$ in the air (ppm) |\n|---|---|\n| 1960 | 315 |\n| A later reading | 420 |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-062-i1",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "A reading of 420 ppm means 420 parts of $\\text{CO}_2$ in every how many parts of air?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "100 parts"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "100 parts is a per cent. ppm means parts per million."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1,000 parts"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "1,000 is not a million. ppm means parts per million."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1,000,000 parts"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Yes. ppm means parts per million."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "420 parts"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "420 is the number of parts of $\\text{CO}_2$, not the total."
+            }
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": {
+          "en": "ppm means parts per million, so 420 ppm is 420 parts of $\\text{CO}_2$ in every 1,000,000 parts of air."
+        }
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-062-i2",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "A student sees one yearly dip and says that $\\text{CO}_2$ is falling. What is the best reply?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Yes, plants are taking all the $\\text{CO}_2$ out."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Plant growth only causes a small dip each year. It does not remove all the $\\text{CO}_2$."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Each dip is small, and the line still rises."
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Yes. The dip is a yearly pattern, and the line rises over the years."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "No, the dips are mistakes in the graph."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The dips are real. They come from yearly plant growth in the Northern Hemisphere."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Yes, the oceans take in more every year."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The graph shows the amount in the air going up over the years, not down."
+            }
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": {
+          "en": "The dips come from yearly plant growth, and they are small. Over the years the line still climbs, so the amount of $\\text{CO}_2$ in the air is rising."
+        }
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-062-i3",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "Why is the long rise in $\\text{CO}_2$ a problem?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It pushes the oxygen out of the air."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The problem is the greenhouse effect, not a loss of oxygen."
+            },
+            "misconception": "co2-pushes-out-oxygen"
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It stops plants from taking in $\\text{CO}_2$."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Plants still take in $\\text{CO}_2$. The graph shows them doing it every year."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It makes the oceans give out their carbon."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Excess $\\text{CO}_2$ makes the oceans absorb more, which makes sea water more acidic."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It intensifies the greenhouse effect."
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Yes. Excess $\\text{CO}_2$ leads to global warming and extreme weather."
+            }
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": {
+          "en": "Some $\\text{CO}_2$ is needed to keep the Earth warm, but too much intensifies the greenhouse effect. This leads to global warming, melting glaciers and extreme weather."
+        }
+      }
+    },
+    {
+      "id": "i4",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-062-i4",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "By how many ppm did the $\\text{CO}_2$ in the air rise between the two readings in the table?"
+        },
+        "expectedValue": 105,
+        "tolerance": 0.5,
+        "unit": "ppm",
+        "explanation": {
+          "en": "$420 - 315 = 105$ ppm."
+        },
+        "wrongValues": [
+          {
+            "value": 735,
+            "tol": 0.5,
+            "feedback": {
+              "en": "735 adds the two readings. A rise is the later reading minus the earlier one."
+            }
+          },
+          {
+            "value": 315,
+            "tol": 0.5,
+            "feedback": {
+              "en": "315 is the 1960 reading. Subtract it from the later reading."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "i5",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-062-i5",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Suppose this rise happened at an even rate over the 65 years from 1960 to 2025. By how many ppm did $\\text{CO}_2$ rise each year? Give the answer correct to 2 decimal places."
+        },
+        "expectedValue": 1.6153846153846154,
+        "tolerance": 0,
+        "dp": 2,
+        "unit": "ppm per year",
+        "explanation": {
+          "en": "$105 \\div 65 = 1.615...$, which is 1.62 ppm per year to 2 decimal places."
+        },
+        "wrongValues": [
+          {
+            "value": 105,
+            "tol": 0.5,
+            "feedback": {
+              "en": "105 ppm is the whole rise. Divide it by the 65 years to get the rise per year."
+            }
+          },
+          {
+            "value": 6.46,
+            "tol": 0.01,
+            "feedback": {
+              "en": "6.46 divides the later reading by 65. Divide only the rise."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The Keeling curve rises over the years because of fossil fuels and deforestation, with a small yearly dip from plant growth. The rise from 315 to 420 ppm is 105 ppm, which is about 1.62 ppm per year if spread evenly over the 65 years from 1960 to 2025."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-062-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-062-02.json"
+      }
+    ]
+  },
+  "tags": [
+    "carbon-cycle",
+    "keeling-curve",
+    "data-interpretation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "hints": [
+    {
+      "en": "Use the passage and the table. Read each question carefully and take the numbers from the table."
+    }
+  ]
+}

@@ -19,7 +19,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Right. Its velocity does not change, so by the first law the net force is zero."
+        "en": "Right. The net force on it is zero."
       }
     },
     {
@@ -29,8 +29,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "No force is needed to keep an object moving at a constant velocity. A net force would change its velocity."
-      }
+        "en": "Think back to the ball rolling on the floor with no friction. Did anything push it while it kept moving?"
+      },
+      "misconception": "force-needed-to-keep-moving"
     },
     {
       "id": "c",
@@ -39,7 +40,7 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "The weight is balanced by the push of the floor. The net force on the object is zero."
+        "en": "The weight of the object is balanced by the upward push of the floor. These two forces cancel each other."
       }
     }
   ],
@@ -57,11 +58,42 @@
     "net-force"
   ],
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "An object that is moving must have a force pushing it along."
+      },
+      "feedback": {
+        "en": "The ball on the floor with no friction kept its velocity with no push at all. A force is needed only to change a velocity."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Its weight pulls on it all the time, so some net force always acts."
+      },
+      "feedback": {
+        "en": "The weight is balanced by the upward push of the floor. Balanced forces add up to a net force of zero."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Its velocity is not changing, and only a net force can change a velocity."
+      },
+      "feedback": {
+        "en": "Right. A constant velocity means zero acceleration, so by the first law the net force is zero."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

@@ -26,8 +26,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Only meristem cells divide continuously and rapidly. Permanent cells have lost the ability to divide in the normal plant body."
-      }
+        "en": "Think back to the root you zoomed into. Where were the cells dividing: among the large food-storing cells, or among the small cells at the tip?"
+      },
+      "misconception": "tis-permanent-cells-keep-dividing"
     },
     {
       "id": "c",
@@ -47,7 +48,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "Moving a cell does not undo differentiation. Its structure and function stay the same in its new place."
-      }
+      },
+      "misconception": "tis-position-makes-type"
     }
   ],
   "explanation": {
@@ -70,5 +72,33 @@
     "aiConversionHash": "f43b7739",
     "reviewedAt": "2026-08-30T00:00:00.000Z"
   },
-  "correctOptionId": "a"
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Permanent means fixed for ever, so a permanent cell can never divide again."
+      },
+      "feedback": {
+        "en": "Permanent cells normally do not divide. But, as you read, some living permanent cells can start dividing again under special conditions."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Permanent cells normally stop dividing, but some living ones can restart."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Every living cell in a plant goes on dividing for as long as it stays alive."
+      },
+      "feedback": {
+        "en": "Only meristem cells divide again and again. A permanent cell has lost that ability in the normal plant body, even while it stays alive."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

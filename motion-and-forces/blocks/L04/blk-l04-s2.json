@@ -10,7 +10,8 @@
   "options": [
     {
       "id": "a",
-      "text": "Large, because the bus is moving fast."
+      "text": "Large, because the bus is moving fast.",
+      "misconception": "fast-means-accelerating"
     },
     {
       "id": "b",
@@ -18,7 +19,8 @@
     },
     {
       "id": "c",
-      "text": "54 km/h in every second."
+      "text": "54 km/h in every second.",
+      "misconception": "fast-means-accelerating"
     }
   ],
   "correctOptionId": "b",
@@ -31,9 +33,41 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A bus at 54 km/h covers a lot of road every second, so its acceleration is large."
+      },
+      "feedback": {
+        "en": "Covering a lot of road each second means a large velocity, not a large acceleration. Acceleration is the change in velocity divided by the time. The speedometer stays at 54 km/h, so in any 10 s the change is $54 - 54 = 0$ km/h, and $a = 0 \\div 10 = 0$."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Its velocity does not change, so the change in velocity is zero in any time interval."
+      },
+      "feedback": {
+        "en": "Right. In any 10 s the change in velocity is $54 - 54 = 0$ km/h, and $0 \\div 10 = 0$. A fast bus can have zero acceleration."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The bus goes on at 54 km/h, so 54 km/h is added to its speed every second."
+      },
+      "feedback": {
+        "en": "If 54 km/h were added every second, the speedometer would read $54 + 54 = 108$ km/h after 1 s and $108 + 54 = 162$ km/h after 2 s. It stays at 54 km/h, so nothing is added: the change in velocity is 0 and so is the acceleration."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

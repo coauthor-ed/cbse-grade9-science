@@ -196,6 +196,16 @@ export class InkDropScene extends SimScene {
     this._chips(ctx, c);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. S_LINE: the pen line
+  // (64..478, y ~238..290) with its "one black line" chip at (144,214). S_SPREAD: the wet patch
+  // (SPOT 268,262 rx 150 ry 124). S_CLEAN: the clean patch (CLEAN 550,180 rx 66 ry 58) with its
+  // "no colour" pill at y 264, and the original patch. +12 -> below.
+  narrParts() {
+    if (this.stage === S_LINE) return { 'line': [52, 191, 438, 111] };
+    if (this.stage === S_SPREAD) return { 'patch': [106, 126, 324, 272] };
+    return { 'clean': [472, 110, 156, 177], 'patch': [106, 126, 324, 272] };
+  }
+
   // The bench top from above: planks under a soft light from the top left.
   _bench(ctx, c) {
     const light = isLight(c);

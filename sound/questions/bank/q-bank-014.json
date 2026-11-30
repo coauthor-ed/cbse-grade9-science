@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-014",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "topicId": "sound-propagation-and-media",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sita is swimming under the water in a pool. Her coach, standing at the edge, blows a whistle. Sita hears it faintly. Put the path of the sound in order, from first to last."
+  },
+  "items": [
+    {
+      "id": "step-whistle",
+      "text": {
+        "en": "The air inside the whistle vibrates."
+      }
+    },
+    {
+      "id": "step-air",
+      "text": {
+        "en": "The sound travels through the air above the pool."
+      }
+    },
+    {
+      "id": "step-water",
+      "text": {
+        "en": "The sound passes into the water."
+      }
+    },
+    {
+      "id": "step-ear",
+      "text": {
+        "en": "The sound reaches Sita's ear under the water."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-whistle",
+    "step-air",
+    "step-water",
+    "step-ear"
+  ],
+  "explanation": {
+    "en": "The sound starts where something vibrates: the air inside the whistle. The coach is in the air, so the air carries the sound first. Then the sound passes into the water, which is a medium too. The water carries it to Sita's ear."
+  },
+  "hints": [
+    {
+      "en": "Every sound starts with something vibrating."
+    },
+    {
+      "en": "Which medium is next to the coach, and which is next to Sita?"
+    }
+  ],
+  "tags": [
+    "medium",
+    "liquids",
+    "gases"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: compressions/rarefactions (L03) and eardrum (L05) were too early for les-02; now an L02 path through two media"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

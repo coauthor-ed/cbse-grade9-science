@@ -1,0 +1,36 @@
+{
+  "id": "blk-l01-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L01/blk-l01-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Lake higher, grass thicker"
+    },
+    {
+      "id": "b",
+      "text": "Lake and grass stay the same"
+    },
+    {
+      "id": "c",
+      "text": "Lake lower, grass thinner"
+    },
+    {
+      "id": "d",
+      "text": "Lake higher, grass thinner"
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L01/SnowToLakeScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:36.081Z",
+    "reviewedBy": "review-bar"
+  }
+}

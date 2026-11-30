@@ -11,7 +11,7 @@ Make a slit on a twig of Plant A. Then insert the stem piece of Plant B and fit 
 <!-- STEP -->
 ## Wrap it, then cut
 
-Wrap the join with cotton cloth or film to keep pests out until it heals. Then cut the other branches of Plant A, water the plant regularly and watch Plant B grow.
+Wrap the join with cotton cloth or film to keep pests out until it heals. Then cut the other branches of Plant A, water the plant regularly and watch <!-- CUE:focus.plant-b -->Plant B grow.
 
 <!-- STEP -->
 ## Not a mix

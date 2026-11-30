@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-037",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "seed-plants-and-flowers",
+  "bloomLevel": "understand",
+  "stem": { "en": "Pines grow on cold, dry hills where a fern cannot reproduce. Which feature of the pine helps here?" },
+  "options": [
+    { "id": "a", "text": { "en": "Fertilises without outside water" }, "isCorrect": true, "feedback": { "en": "Yes. A fern's male cells need a film of water to swim. A pine does not need that." } },
+    { "id": "b", "text": { "en": "Its seeds are inside a fruit" }, "isCorrect": false, "feedback": { "en": "A pine is a gymnosperm. Its seeds sit on cones, not inside fruits." } },
+    { "id": "c", "text": { "en": "It has rhizoids, not roots" }, "isCorrect": false, "feedback": { "en": "Rhizoids belong to mosses. A pine has true roots with xylem." } },
+    { "id": "d", "text": { "en": "It needs no water at all" }, "isCorrect": false, "feedback": { "en": "A pine still needs water to live. It carries that water in its xylem." } }
+  ],
+  "correctOptionId": "a",
+  "explanation": { "en": "A fern needs a film of water outside its body, so that its male cells can swim. On a dry hill this water is often missing. Gymnosperms such as pines do not need water for fertilisation. A pine still needs water to live." },
+  "hints": [
+    { "en": "What does a fern need water for, apart from living?" }
+  ],
+  "tags": ["gymnosperm", "pine", "dry-places"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

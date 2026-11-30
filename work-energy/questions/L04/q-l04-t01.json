@@ -1,0 +1,101 @@
+{
+  "id": "q-l04-t01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "_comment": "P-144 04A. Path independence on two ramps; trap pe-depends-on-path (b).",
+  "stem": {
+    "en": "A box is pushed slowly up a short, steep ramp onto a shelf 1 m high. Then the same box is pushed up a long, gentle ramp onto the same shelf. How does the potential energy the box gains compare?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "More by the steep ramp, because the push must be harder."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The steep ramp does need a harder push, over a shorter path. Does $U = mgh$ have a term for how hard you push?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "More by the long ramp, because the box moves further."
+      },
+      "isCorrect": false,
+      "misconception": "pe-depends-on-path",
+      "feedback": {
+        "en": "This answer lets the length of the path decide the gain. Write $U = mgh$. Which of $m$, $g$ and $h$ is different for the long ramp?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The same for both, because the shelf is equally high."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. $U = mgh$: the box, $g$ and the 1 m height are the same both times."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "None yet: it is stored only when the box falls off."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The box gains potential energy as it rises, not as it falls. When it falls, that stored energy turns into kinetic energy."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "$U = mgh$ has the mass, $g$ and the height in it, and nothing for the path. The box ends 1 m up both times, so it gains the same potential energy. The steep ramp needs a harder push over a shorter distance; the gentle ramp needs a smaller push over a longer distance."
+  },
+  "hints": [
+    {
+      "en": "Which quantities go into $U = mgh$?"
+    },
+    {
+      "en": "Is the shelf higher at the end of one ramp than the other?"
+    }
+  ],
+  "tags": [
+    "potential-energy",
+    "mgh",
+    "path-independence"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": []
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A longer path means more work, so more energy is stored."
+      },
+      "feedback": {
+        "en": "On a smooth ramp a longer path needs a smaller push. $U = mgh$ depends only on the height, and both ramps end 1 m up."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "$m$, $g$ and $h$ are the same for both ramps, and $U = mgh$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A harder push stores more energy in the box."
+      },
+      "feedback": {
+        "en": "How hard you push is not in $U = mgh$. The box rises by the same 1 m either way."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
+}

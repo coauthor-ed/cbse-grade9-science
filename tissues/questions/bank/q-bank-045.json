@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-045",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "animal-tissues",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "estimatedTimeSec": 45,
+  "stem": {
+    "en": "A sheet of tightly packed cells covers the skin and also lines the intestine. Which tissue is it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Connective tissue"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Connective tissue joins and supports other tissues. Its cells are not packed into a covering sheet."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Nervous tissue"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nervous tissue is made of neurons that pass on messages. It does not cover or line the body."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Epithelial tissue"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Muscular tissue"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Muscular tissue contracts to make movement. It is not a covering or lining sheet."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Epithelial tissue forms the outer covering of the body and lines organs such as the mouth, lungs, blood vessels and intestine. Its cells are packed closely with very little space between them."
+  },
+  "hints": [
+    {
+      "en": "Think of the tissue that covers the outside of the body and lines the inside of organs."
+    }
+  ],
+  "tags": [
+    "epithelial tissue"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer D 2026-11-19: key c; source chapter lines 409-415"
+    ],
+    "reviewedAt": "2026-11-19T13:44:23.374Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-005",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "earth-spheres-linked",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Mark each statement about the spheres of the Earth as true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Snow in Ladakh belongs to the cryosphere."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Glaciers and polar ice caps belong to the hydrosphere, because they are water."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Glaciers and polar ice caps belong to the cryosphere. The hydrosphere is liquid water."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "A rise in air temperature can speed up the melting of glaciers and polar ice."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Melting polar ice cannot change anything outside the cryosphere."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Melting ice can raise sea levels and flood low-lying regions, which can cause habitat loss in the biosphere."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Frozen water is the cryosphere, and liquid water is the hydrosphere. A change in one sphere, such as melting ice, can reach other spheres."
+  },
+  "hints": [
+    {
+      "en": "Ask whether the water in each statement is frozen or liquid, and where the melted ice goes."
+    }
+  ],
+  "estimatedTimeSec": 90,
+  "tags": [
+    "spheres",
+    "disturbance"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

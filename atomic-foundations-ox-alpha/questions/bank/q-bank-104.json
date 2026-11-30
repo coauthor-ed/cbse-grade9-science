@@ -1,0 +1,26 @@
+{
+  "id": "q-bank-104",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "chapterId": "iesc1-ch8",
+  "topicId": "isotopes-atomic-mass",
+  "bloomLevel": "evaluate",
+  "stem": { "en": "An element X has two isotopes, X-69 with mass 69 u and X-71 with mass 71 u. Its chloride, $\\text{XCl}_3$, has an average formula unit mass of 176.3 u. Take Cl = 35.5 u. What percentage of X atoms are X-71? Give a whole number." },
+  "expectedValue": 40,
+  "tolerance": 0,
+  "unit": "%",
+  "wrongValues": [
+    { "value": 60, "feedback": { "en": "That is the percentage of X-69. The question asks for the heavier isotope, X-71." } },
+    { "value": 50, "feedback": { "en": "Equal amounts would give an average of 70 u for X. Find the real average of X first." } },
+    { "value": 80, "feedback": { "en": "The average is 0.8 u above 69 u, but the gap between the isotopes is 2 u, not 1 u. Divide 0.8 by 2." } }
+  ],
+  "explanation": { "en": "First find the average mass of X. Three chlorine weigh $35.5 \\times 3 = 106.5$ u. So X is $176.3 - 106.5 = 69.8$ u. The two isotopes are 2 u apart. Each 1% of X-71 raises the average by $2 \\div 100 = 0.02$ u. The average is 0.8 u above 69 u, and $0.8 \\div 0.02 = 40$. So 40% of X atoms are X-71. Check: $(69 \\times 60/100) + (71 \\times 40/100) = 41.4 + 28.4 = 69.8$ u." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-104.json" } ] },
+  "hints": [
+    { "en": "Take the chlorine away from the formula unit mass. What is left is the average mass of X." },
+    { "en": "If all X atoms were X-69, the average would be 69 u. Each 1% of X-71 raises it by how much?" }
+  ],
+  "tags": ["weighted-average", "isotopes", "formula-unit-mass", "olympiad"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19 olympiad tier"], "reviewedAt": "2026-11-19" }
+}

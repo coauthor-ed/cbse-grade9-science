@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-037",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "plant-permanent-tissues",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "A guava leaf feels smooth and waxy on top. What does this waxy layer, the cuticle, mainly do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It carries water to the leaf"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Water is carried by xylem, not by the cuticle."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It reduces loss of water"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The cuticle covers the epidermis and reduces water loss. It also protects against injury."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It makes food for the leaf"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Food is made in the green cells inside the leaf. The cuticle is a waxy covering."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It stores food for the plant"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Storing food is the main job of parenchyma. The cuticle is a waxy covering."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The epidermis is the outer layer of a plant, and it is covered with a waxy layer called the cuticle. The cuticle reduces the loss of water. It also protects the plant from injury and from parasites."
+  },
+  "estimatedTimeSec": 45,
+  "hints": [
+    {
+      "en": "The cuticle is a thin covering on the outside of the leaf. Think about what a covering can do for the cells under it."
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer C 2026-11-19: key b; source chapter lines 241-255"
+    ],
+    "reviewedAt": "2026-11-19T13:44:22.410Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

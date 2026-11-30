@@ -30,6 +30,10 @@
       "isCorrect": false,
       "feedback": {
         "en": "No. Branched fibres with faint bands are cardiac muscle, and cardiac muscle is found only in the heart."
+      },
+      "misconception": "tis-involuntary-muscle-all-same",
+      "probe": {
+        "en": "Where in the body did the lesson say branched, faintly banded fibres are found?"
       }
     },
     {
@@ -72,5 +76,33 @@
   "correctOptionId": "c",
   "explanation": {
     "en": "Spindle-shaped cells with a single nucleus and no striations are smooth muscle. Smooth muscle is found in organs such as the stomach and intestines, and it makes slow, continuous movements like digestion. Long striated fibres are skeletal muscle, attached to bones, and branched fibres with faint striations are cardiac muscle, found only in the heart."
-  }
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Every muscle that works without your control is the same kind, so any involuntary muscle fits."
+      },
+      "feedback": {
+        "en": "Two kinds of muscle work without your control, and each has its own cells and its own place."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Banded fibres are found in the organs that move food along."
+      },
+      "feedback": {
+        "en": "Clear bands belong to skeletal muscle, which is attached to bones."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Digestion needs slow, continuous squeezes, and spindle-shaped cells with no bands make them."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

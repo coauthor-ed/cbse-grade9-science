@@ -1,0 +1,42 @@
+{
+  "id": "q-bank-063",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "energy-dissipation-and-synthesis",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Why is the useful work from a real machine always less than the work put into it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Its MA can never be more than $1$" },
+      "feedback": { "en": "Many machines have an MA above $1$, like a ramp. MA compares forces, not work." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Friction turns some into heat and sound" },
+      "feedback": { "en": "Right. Friction and air resistance change part of the input into heat and sound, which do no useful work." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Some energy is destroyed as it runs" },
+      "feedback": { "en": "Energy is never destroyed. It only changes form, here into heat and sound." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The load always gains kinetic energy" },
+      "feedback": { "en": "A load raised at a steady speed gains no kinetic energy. The loss is to friction." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Energy is never created or destroyed. In a real machine, friction between moving parts and air resistance turn some of the input into heat and sound. So the useful work out is less than the work in."
+  },
+  "hints": [
+    { "en": "Energy is not destroyed. So where does the missing part go?" }
+  ],
+  "tags": ["conservation-of-energy", "friction", "real-machines"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

@@ -15,32 +15,34 @@
     {
       "id": "a",
       "text": {
-        "en": "The needle is light and free to turn, while the magnet is much heavier and is held in your hand."
+        "en": "The needle is light and free to turn; the magnet is heavy and held."
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Right. The same force gives the light, free needle a large effect and the heavy, held magnet almost none."
+        "en": "Right. The needle turns, and the magnet stays where it is."
       }
     },
     {
       "id": "b",
       "text": {
-        "en": "The magnet exerts a larger force on the needle."
+        "en": "The magnet is bigger, so it pulls the needle harder than the needle pulls it."
       },
       "isCorrect": false,
       "feedback": {
-        "en": "By the third law, the two forces are equal."
-      }
+        "en": "By the third law, the two forces are equal. A bigger object does not pull harder."
+      },
+      "misconception": "bigger-object-bigger-force"
     },
     {
       "id": "c",
       "text": {
-        "en": "The needle exerts no force on the magnet."
+        "en": "The needle is too small to pull back, so the magnet feels no force at all."
       },
       "isCorrect": false,
       "feedback": {
         "en": "Forces come in pairs. The needle pulls on the magnet too."
-      }
+      },
+      "misconception": "smaller-partner-exerts-no-force"
     }
   ],
   "correctOptionId": "a",
@@ -56,11 +58,42 @@
     "third-law-of-motion"
   ],
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The same force gives a much larger acceleration to a smaller mass, and your grip stops the magnet."
+      },
+      "feedback": {
+        "en": "Right. As $a = \\frac{F}{m}$, the same force moves the light needle easily."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Only the needle is made of iron, so only the needle feels a magnetic force."
+      },
+      "feedback": {
+        "en": "The magnet feels the pull of the needle as well. The two forces are equal; what differs is the mass and the grip."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The needle is closer to the pole, so the force on the needle is larger."
+      },
+      "feedback": {
+        "en": "The two forces of a pair have the same size at any distance. Only their effects differ."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

@@ -1,0 +1,98 @@
+{
+  "id": "q-l05-t02",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "position-time-graph",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A bus is 100 m ahead of a car on a straight road. The bus moves at 10 m/s and the car at 15 m/s, the same way. How long does the car take to catch up with the bus?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "4 s"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Adding the speeds, $100 \\div (15 + 10) = 4$ s, would be right only if the two came towards each other. Here both go the same way. In 4 s the car is at $15 \\times 4 = 60$ m and the bus at $100 + 10 \\times 4 = 140$ m."
+      },
+      "misconception": "catch-up-adds-speeds"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "6.7 s"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$100 \\div 15 \\approx 6.7$ s is the time for the car to reach where the bus was. By then the bus has moved on, $10 \\times 6.7 \\approx 67$ m further."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "20 s"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Each second the car gains $15 - 10 = 5$ m on the bus, so the 100 m gap closes in $100 \\div 5 = 20$ s. Check: the car is at $15 \\times 20 = 300$ m and the bus at $100 + 10 \\times 20 = 300$ m."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The gap starts at 100 m. Each second the car moves 15 m and the bus moves 10 m the same way, so the gap closes by $15 - 10 = 5$ m each second: 95 m after 1 s, 90 m after 2 s, and so on. A 100 m gap closing 5 m each second is gone after $100 \\div 5 = 20$ s. Check: the car is at $15 \\times 20 = 300$ m and the bus at $100 + 10 \\times 20 = 300$ m."
+  },
+  "hints": [
+    {
+      "en": "Find the car's position and the bus's position after the same time, starting with the bus 100 m ahead."
+    }
+  ],
+  "tags": [
+    "position-time-graph",
+    "catch-up"
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Both are moving, so the gap closes at the sum of their speeds, 25 m/s."
+      },
+      "feedback": {
+        "en": "The speeds add only when the two move towards each other. Here the bus moves away from the car as the car moves towards it, so after 1 s the car is at 15 m and the bus at $100 + 10 = 110$ m: the gap is 95 m, not 75 m."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "They go the same way, so each second the gap shrinks by the difference of their speeds."
+      },
+      "feedback": {
+        "en": "Right. After 1 s the car is at 15 m and the bus at 110 m: the gap falls from 100 m to 95 m, $15 - 10 = 5$ m each second, so it takes $100 \\div 5 = 20$ s."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The car has to cover the 100 m gap at its own 15 m/s."
+      },
+      "feedback": {
+        "en": "The bus does not wait. While the car covers 100 m in about 6.7 s, the bus moves about 67 m further on, so there is still a gap."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

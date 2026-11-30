@@ -15,21 +15,28 @@
     {
       "id": "a",
       "text": {
-        "en": "The displacement, 200 m"
+        "en": "The displacement, 200 m in 20 s"
       },
       "isCorrect": false,
       "feedback": {
         "en": "The displacement comes from the area under the line, not from its slope."
-      }
+      },
+      "misconception": "vt-slope-is-displacement"
     },
     {
       "id": "b",
       "text": {
-        "en": "The velocity, 10 m/s"
+        "en": "The velocity, 10 m/s at 10 s"
       },
       "isCorrect": false,
       "feedback": {
         "en": "The velocity is read off the line at each instant. The slope tells how fast it changes."
+      },
+      "misconception": "vt-slope-is-velocity",
+      "whatIf": {
+        "text": {
+          "en": "Suppose the slope gave the velocity. Picture a line flat at 10 m/s for 20 s: the cyclist goes at 10 m/s the whole time, yet the line does not rise at all, so its slope is $0 \\div 20 = 0$. The slope cannot be the velocity."
+        }
       }
     },
     {
@@ -59,9 +66,40 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Rise over run on any graph gives a velocity, as it did on the position-time graph."
+      },
+      "feedback": {
+        "en": "On a position-time graph the rise is a change in position, in m. Here the rise is read on the velocity axis, so it is a change in velocity, in m/s, and the run is a time, in s."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The rise is a change in velocity, so rise over run is how much the velocity changes in each second."
+      },
+      "feedback": {
+        "en": "Right. The rise is read on the velocity axis, in m/s, and the run on the time axis, in s."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The line covers 20 s of the trip, so its slope tells how far the cyclist goes."
+      },
+      "feedback": {
+        "en": "How far the cyclist goes is the area under the line: $\\frac{1}{2} \\times (15 + 5) \\times 20 = 200$ m. The slope only compares the rise, in m/s, with the run, in s."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

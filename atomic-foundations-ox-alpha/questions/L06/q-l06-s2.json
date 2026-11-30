@@ -19,14 +19,20 @@
       "text": {
         "en": "Any object held in a circle by a force slowly loses energy, and the electron feels a much stronger force than the Earth."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "A pull that only turns a moving object takes no energy from it, however strong the pull is. The Earth keeps its energy under a steady pull, so the strength of the force is not the difference."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Something like friction inside the atom slows the electron down on each trip around the nucleus."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "There is no friction in the empty space of an atom, and nothing inside an atom rubs against the electron. The difference is the charge: an accelerating charge gives out light, and the light carries energy away."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -47,6 +53,8 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true
 }

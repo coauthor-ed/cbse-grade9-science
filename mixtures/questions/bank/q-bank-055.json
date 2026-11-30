@@ -1,0 +1,22 @@
+{
+  "id": "q-bank-055",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "mixture-tests",
+  "bloomLevel": "understand",
+  "stem": { "en": "Apart from safety, why do you watch the laser beam from the side of the beaker?" },
+  "options": [
+    { "id": "a", "text": { "en": "The beam glows brighter sideways" }, "feedback": { "en": "The beam goes straight ahead. From the side you see only light that is spread out." } },
+    { "id": "b", "text": { "en": "Light bends round the beaker" }, "feedback": { "en": "The beam goes straight through. Nothing bends it round towards you." } },
+    { "id": "c", "text": { "en": "Only scattered light reaches you" } },
+    { "id": "d", "text": { "en": "It shows the mixture's colour" }, "feedback": { "en": "The test is about whether a path is seen, not about colour." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "A laser beam goes straight ahead, so from the side none of it reaches your eye. You see the path only if particles scatter some light towards you. So a path seen from the side means separate particles are there." },
+  "hints": [
+    { "en": "Which way does a laser beam travel, and where is your eye?" }
+  ],
+  "tags": ["scattering", "three-tests"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: new item for L01"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

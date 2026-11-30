@@ -16,4 +16,4 @@ Inside Mammalia the address narrows: order Carnivora, family Felidae, genus *Pan
 <!-- STEP -->
 ## Fewer Members, More in Common
 
-The seven main levels are kingdom, phylum, class, order, family, genus and species. Press a level below the picture to see who is in it. **At each lower level there are fewer members, and they share more common features.**
+The seven main levels are kingdom, phylum, class, order, family, genus and species. <!-- CUE:focus.all -->Press a level below the picture to see who is in it. **At each lower level there are fewer members, and they share more common features.**

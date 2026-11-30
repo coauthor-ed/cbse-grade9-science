@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-044",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "kinematic-equations",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A trolley rolls down a slope. You know its starting velocity, its acceleration and the time. You want the distance. Which equation do you use?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$v = u + at$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This gives the final velocity, not the distance. It has no $s$ in it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$v^2 = u^2 + 2as$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This needs the final velocity $v$, which you do not know. The time is not in it either."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$s = ut + \\frac{1}{2}at^2$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. It links $s$ with $u$, $a$ and $t$, which are the three quantities you know."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$s = \\frac{1}{2}(u + v)t$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This needs the final velocity $v$. You are not given it, so you cannot use this equation yet."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "List what is known and what is wanted. Known: $u$, $a$ and $t$. Wanted: $s$. The equation $s = ut + \\frac{1}{2}at^2$ has exactly these four quantities and no others."
+  },
+  "hints": [
+    {
+      "en": "Write down the quantities you know and the one you want. Which equation has just those four?"
+    }
+  ],
+  "tags": [
+    "kinematic-equations",
+    "choosing-equation"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:10.925Z"
+  }
+}

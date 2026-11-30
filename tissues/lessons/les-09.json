@@ -40,7 +40,15 @@
       "blockRef": "blocks/L09/blk-l09-s6.json"
     },
     {
-      "blockRef": "questions/L09/q-l09-q1.json"
+      "blockRef": "questions/L09/q-l09-q1.json",
+      "fork": {
+        "on": "option",
+        "paths": {
+          "a": "detours/L09-d-dead-vessel.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L09/blk-l09-n01.json"
@@ -49,7 +57,17 @@
       "blockRef": "questions/L09/q-l09-n01.json"
     },
     {
-      "blockRef": "questions/L09/q-l09-n02.json"
+      "blockRef": "questions/L09/q-l09-n02.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "tis-permanent-never-divides-again": "detours/L09-d-steward-divides.json",
+          "tis-mass-makes-only-own-kind": "detours/L09-d-mass-makes-all.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "questions/L09/q-l09-q4.json"

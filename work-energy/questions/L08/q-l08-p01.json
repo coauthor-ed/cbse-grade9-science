@@ -1,0 +1,457 @@
+{
+  "id": "q-l08-p01",
+  "type": "decision-problem@1",
+  "chapterId": "iesc1-ch7",
+  "hero": {
+    "en": "crowbar"
+  },
+  "title": {
+    "en": "Crowbar under a rock"
+  },
+  "stem": {
+    "en": "A straight crowbar rests on a small stone, which is the fulcrum. One end is under a rock, which pushes down on it. You push down on the other end to raise the rock.\n\n- Length of the crowbar: {{p.bar}} m\n- Distance from the fulcrum to the end under the rock: {{p.a}} m\n- Force of the rock on that end: {{p.load}} N\n- Height the rock must rise: {{p.rise}} cm\n\nIgnore the weight of the bar and friction.\n\n> **Symbols:** $L$ length of the bar, $a$ load arm, $b$ effort arm, $E$ effort, $MA$ mechanical advantage, $d$ distance your hand pushes its end down."
+  },
+  "params": {
+    "bar": 1.2,
+    "a": 0.2,
+    "load": 600,
+    "rise": 2
+  },
+  "simulation": {
+    "src": "simulations/L08/CrowbarProblemScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The bar is {{p.bar}} m long. The fulcrum is {{p.a}} m from the rock end, and your hand pushes on the other end."
+      },
+      "ask": {
+        "en": "How do you find the effort arm, in m?"
+      },
+      "options": [
+        {
+          "id": "whole",
+          "method": "whole",
+          "kind": "trap",
+          "misconception": "lever-arm-whole-length",
+          "label": {
+            "en": "Take the whole length of the bar: $b = L$"
+          },
+          "work": [
+            {
+              "en": "The effort acts on the bar, so take the length of the bar as the effort arm."
+            },
+            {
+              "en": "$b = L$"
+            },
+            {
+              "en": "$b = {{claim.arm}}\\,\\text{m}$"
+            }
+          ],
+          "result": {
+            "en": "It says the effort arm is {{claim.arm}} m."
+          },
+          "contradiction": {
+            "en": "The bar turns about the fulcrum, so each arm is measured from the fulcrum. The {{p.a}} m on the rock's side of the fulcrum is the load arm; it is not part of the effort arm. The effort arm runs from the fulcrum to your hand: ${{p.bar}} - {{p.a}} = {{truth.arm}}$ m. In the scene your bracket starts at the rock end, on the other side of the fulcrum; the dashed bracket starts at the fulcrum."
+          }
+        },
+        {
+          "id": "fulc",
+          "method": "fulc",
+          "kind": "right",
+          "label": {
+            "en": "Measure from the fulcrum to your hand: $b = L - a$"
+          },
+          "work": [
+            {
+              "en": "The bar turns about the fulcrum, so measure the effort arm from the fulcrum to the end your hand pushes."
+            },
+            {
+              "en": "The part on the rock's side of the fulcrum, $a = {{p.a}}\\,\\text{m}$, is the load arm."
+            },
+            {
+              "en": "$b = L - a$ $= {{p.bar}} - {{p.a}}$ $= {{truth.arm}}\\,\\text{m}$"
+            }
+          ],
+          "result": {
+            "en": "The effort arm is {{truth.arm}} m and the load arm is {{p.a}} m."
+          }
+        },
+        {
+          "id": "ropes",
+          "method": "ropes",
+          "kind": "dead",
+          "label": {
+            "en": "Count the ropes that hold the load"
+          },
+          "work": [
+            {
+              "en": "Counting the ropes works for a pulley."
+            },
+            {
+              "en": "A crowbar has no ropes."
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: there are no ropes on a crowbar. The problem gives the length of the bar and where the fulcrum is."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "The effort arm runs from the fulcrum to your hand, and the load arm is {{p.a}} m. The effort that just lifts the rock is the one that balances the rock's {{p.load}} N on the bar."
+      },
+      "ask": {
+        "en": "How do you find the effort that just lifts the rock, in N?"
+      },
+      "options": [
+        {
+          "id": "workd",
+          "method": "workd",
+          "kind": "dead",
+          "label": {
+            "en": "Effort = work $\\div$ distance: $E = \\dfrac{W}{d}$"
+          },
+          "work": [
+            {
+              "en": "$E = \\dfrac{W}{d}$ needs the work done and the distance your hand moves."
+            },
+            {
+              "en": "The problem gives neither of them."
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: no work and no distance for your hand are given, so $E = \\dfrac{W}{d}$ cannot start. The problem gives the two arms of the lever and the rock's push."
+          }
+        },
+        {
+          "id": "ma",
+          "method": "ma",
+          "kind": "right",
+          "label": {
+            "en": "Use $MA = \\dfrac{b}{a}$, then $E = \\dfrac{\\text{load}}{MA}$"
+          },
+          "work": [
+            {
+              "en": "From effort $\\times$ effort arm = load $\\times$ load arm: $MA = \\dfrac{\\text{load}}{E} = \\dfrac{b}{a}$"
+            },
+            {
+              "en": "$MA = \\dfrac{ {{truth.arm}} }{ {{p.a}} } = {{truth.MA}}$"
+            },
+            {
+              "en": "$E = \\dfrac{\\text{load}}{MA}$ $= \\dfrac{ {{p.load}} }{ {{truth.MA}} }$ $= {{truth.E}}\\,\\text{N}$"
+            },
+            {
+              "en": "Check: ${{truth.E}} \\times {{truth.arm}} = {{truth.turnE}}$ and ${{p.load}} \\times {{p.a}} = {{truth.turnL}}$, so the bar balances."
+            }
+          ],
+          "result": {
+            "en": "The effort that just lifts the rock is {{truth.E}} N."
+          }
+        },
+        {
+          "id": "mainv",
+          "method": "mainv",
+          "kind": "trap",
+          "misconception": "ma-ratio-inverted",
+          "label": {
+            "en": "Use $MA = \\dfrac{a}{b}$, then $E = \\dfrac{\\text{load}}{MA}$"
+          },
+          "work": [
+            {
+              "en": "Mechanical advantage compares the two arms: take the load arm over the effort arm."
+            },
+            {
+              "en": "$MA = \\dfrac{a}{b}$ $= \\dfrac{ {{p.a}} }{ {{truth.arm}} }$ $= {{claim.MA}}$"
+            },
+            {
+              "en": "$E = \\dfrac{\\text{load}}{MA}$ $= {{p.load}} \\times \\dfrac{ {{truth.arm}} }{ {{p.a}} }$ $= {{claim.E}}\\,\\text{N}$"
+            }
+          ],
+          "result": {
+            "en": "It says you must push with {{claim.E}} N."
+          },
+          "contradiction": {
+            "en": "Check it with the balance rule. Your effort gives effort $\\times$ effort arm $= {{claim.E}} \\times {{truth.arm}} = {{claim.turnE}}$, but load $\\times$ load arm is only ${{p.load}} \\times {{p.a}} = {{claim.turnL}}$. The two sides are not equal, so the bar does not balance: in the scene your bar tips down hard at your end. A crowbar that needs more push than the rock's own {{p.load}} N would make the job harder. The mechanical advantage is the effort arm over the load arm, $\\dfrac{ {{truth.arm}} }{ {{p.a}} } = {{truth.MA}}$, and the dashed bar balances at {{truth.E}} N."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "You push the end down with the effort you found, to raise the rock by {{p.rise}} cm. Ignore friction."
+      },
+      "ask": {
+        "en": "How do you find how far your hand must push its end down, in cm?"
+      },
+      "options": [
+        {
+          "id": "same",
+          "method": "same",
+          "kind": "trap",
+          "label": {
+            "en": "Take your hand's distance as the rock's rise: $d = \\text{rise}$"
+          },
+          "work": [
+            {
+              "en": "The bar is one solid piece, so take your end to move as far as the rock end."
+            },
+            {
+              "en": "$d = \\text{rise} = {{claim.hand}}\\,\\text{cm}$"
+            },
+            {
+              "en": "That is ${{claim.handM}}\\,\\text{m}$ of push with ${{truth.E}}\\,\\text{N}$."
+            }
+          ],
+          "result": {
+            "en": "It says your hand pushes its end down {{claim.hand}} cm."
+          },
+          "contradiction": {
+            "en": "Then the work you put in is ${{truth.E}} \\times {{claim.handM}} = {{claim.Win}}$ J, but raising the rock by {{p.rise}} cm needs ${{p.load}} \\times {{truth.riseM}} = {{truth.Wneed}}$ J. A lever cannot give out more work than you put in: it makes no energy. Your {{claim.Win}} J lifts the rock only $\\dfrac{ {{claim.Win}} }{ {{p.load}} }$ m, that is {{claim.rockUp}} cm. In the scene your rock rises {{claim.rockUp}} cm, and the dashed bar shows how far the end really has to go for the full {{p.rise}} cm."
+          }
+        },
+        {
+          "id": "inv",
+          "method": "inv",
+          "kind": "trap",
+          "misconception": "ma-ratio-inverted",
+          "label": {
+            "en": "Scale the rise by load arm over effort arm: $d = \\text{rise} \\times \\dfrac{a}{b}$"
+          },
+          "work": [
+            {
+              "en": "Take the ratio of the distances as load arm over effort arm."
+            },
+            {
+              "en": "The load arm is $a = {{p.a}}\\,\\text{m}$ and the effort arm is $b = {{truth.arm}}\\,\\text{m}$."
+            },
+            {
+              "en": "$d = \\text{rise} \\times \\dfrac{a}{b}$ $= {{p.rise}} \\times \\dfrac{ {{p.a}} }{ {{truth.arm}} }$ $= {{claim.hand}}\\,\\text{cm}$"
+            }
+          ],
+          "result": {
+            "en": "It says your hand pushes its end down only {{claim.hand}} cm."
+          },
+          "contradiction": {
+            "en": "Your end is {{truth.arm}} m from the fulcrum and the rock end only {{p.a}} m, so when the bar turns, your end moves further than the rock, not less. Check with work: ${{truth.E}} \\times \\dfrac{ {{claim.hand}} }{ {{truth.cmPerM}} } = {{claim.Win}}$ J goes in (the {{claim.hand}} cm in m), but raising the rock by {{p.rise}} cm needs ${{p.load}} \\times {{truth.riseM}} = {{truth.Wneed}}$ J. Your push lifts the rock only {{claim.rockUp}} cm: that is what the scene shows, beside the dashed bar."
+          }
+        },
+        {
+          "id": "work",
+          "method": "work",
+          "kind": "right",
+          "label": {
+            "en": "Work in = work out: $E \\times d = \\text{load} \\times \\text{rise}$"
+          },
+          "work": [
+            {
+              "en": "Ignoring friction, the work you put in equals the work done on the rock: $E \\times d = \\text{load} \\times \\text{rise}$"
+            },
+            {
+              "en": "The rise is {{p.rise}} cm, that is {{truth.riseM}} m. Work on the rock: ${{p.load}} \\times {{truth.riseM}} = {{truth.Wneed}}\\,\\text{J}$"
+            },
+            {
+              "en": "$d = \\dfrac{ {{truth.Wneed}} }{ {{truth.E}} }$ $= {{truth.handM}}\\,\\text{m}$ $= {{truth.hand}}\\,\\text{cm}$"
+            },
+            {
+              "en": "Check: ${{truth.E}} \\times {{truth.handM}} = {{truth.Win}}$ J in, and ${{p.load}} \\times {{truth.riseM}} = {{truth.Wneed}}$ J out."
+            }
+          ],
+          "result": {
+            "en": "Your hand pushes its end down {{truth.hand}} cm: less force, over a longer distance, for the same work."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "bar": 1.6,
+      "a": 0.2,
+      "load": 700,
+      "rise": 3
+    },
+    "stem": {
+      "en": "A longer crowbar and a heavier rock, raised higher.\n\n- Length of the crowbar: {{p.bar}} m\n- Distance from the fulcrum to the end under the rock: {{p.a}} m\n- Force of the rock on that end: {{p.load}} N\n- Height the rock must rise: {{p.rise}} cm\n\nIgnore the weight of the bar and friction."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "arm",
+        "unit": "m",
+        "units": [
+          "m",
+          "cm"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) effort arm, in m"
+        },
+        "hints": [
+          {
+            "en": "About which point does the bar turn?"
+          },
+          {
+            "en": "Measure from the fulcrum to the end your hand pushes."
+          }
+        ],
+        "work": [
+          {
+            "en": "The effort arm runs from the fulcrum to your hand."
+          },
+          {
+            "en": "The load arm is $a = {{p.a}}\\,\\text{m}$."
+          },
+          {
+            "en": "$b = L - a$ $= {{p.bar}} - {{p.a}}$ $= {{truth.arm}}\\,\\text{m}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "E",
+        "unit": "N",
+        "units": [
+          "N",
+          "kN"
+        ],
+        "tol": 1,
+        "label": {
+          "en": "(b) effort that just lifts the rock, in N"
+        },
+        "hints": [
+          {
+            "en": "Which arm goes on top in the mechanical advantage of a lever?"
+          },
+          {
+            "en": "$MA = \\dfrac{b}{a}$, then divide the load by $MA$."
+          }
+        ],
+        "work": [
+          {
+            "en": "$MA = \\dfrac{b}{a}$ $= \\dfrac{ {{truth.arm}} }{ {{p.a}} }$ $= {{truth.MA}}$"
+          },
+          {
+            "en": "$E = \\dfrac{\\text{load}}{MA}$ $= \\dfrac{ {{p.load}} }{ {{truth.MA}} }$ $= {{truth.E}}\\,\\text{N}$"
+          },
+          {
+            "en": "Check: ${{truth.E}} \\times {{truth.arm}} = {{truth.turnE}}$ and ${{p.load}} \\times {{p.a}} = {{truth.turnL}}$."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "hand",
+        "unit": "cm",
+        "units": [
+          "cm",
+          "m"
+        ],
+        "tol": 0.1,
+        "label": {
+          "en": "(c) how far your hand must push its end down, in cm"
+        },
+        "hints": [
+          {
+            "en": "Ignoring friction, how does the work you put in compare with the work done on the rock?"
+          },
+          {
+            "en": "Find the work on the rock with the rise in m, then divide by your effort."
+          }
+        ],
+        "work": [
+          {
+            "en": "Work on the rock: ${{p.load}} \\times {{truth.riseM}} = {{truth.Wneed}}\\,\\text{J}$"
+          },
+          {
+            "en": "Work in = work out: $E \\times d = {{truth.Wneed}}\\,\\text{J}$"
+          },
+          {
+            "en": "$d = \\dfrac{ {{truth.Wneed}} }{ {{truth.E}} }$ $= {{truth.handM}}\\,\\text{m}$ $= {{truth.hand}}\\,\\text{cm}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m",
+      "cm",
+      "N",
+      "kN"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "a",
+        "param": "a",
+        "values": [
+          0.2,
+          0.3,
+          0.4
+        ],
+        "unit": "m",
+        "label": {
+          "en": "Fulcrum to the rock end"
+        }
+      },
+      {
+        "id": "load",
+        "param": "load",
+        "values": [
+          300,
+          600,
+          900
+        ],
+        "unit": "N",
+        "label": {
+          "en": "Rock's push on the bar"
+        }
+      },
+      {
+        "id": "rise",
+        "param": "rise",
+        "values": [
+          1,
+          2,
+          4
+        ],
+        "unit": "cm",
+        "label": {
+          "en": "Height the rock rises"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "E",
+      "hand"
+    ],
+    "rows": [
+      "arm",
+      "E",
+      "hand"
+    ]
+  },
+  "method": {
+    "en": "Measure each arm from the fulcrum: the effort arm is the bar's length minus the load arm. The balance rule, effort $\\times$ effort arm = load $\\times$ load arm, gives $MA = \\dfrac{b}{a}$ and $E = \\dfrac{\\text{load}}{MA}$. Ignoring friction, the work you put in equals the work done on the rock, $E \\times d = \\text{load} \\times \\text{rise}$: a smaller effort has to move further."
+  },
+  "explanation": {
+    "en": "(a) The arms are measured from the fulcrum, so $b = L - a$. (b) $MA = \\dfrac{b}{a}$, effort arm over load arm, and $E = \\dfrac{\\text{load}}{MA}$. (c) The lever makes no energy: $E \\times d = \\text{load} \\times \\text{rise}$, so the hand end moves $MA$ times as far as the rock."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": []
+  }
+}

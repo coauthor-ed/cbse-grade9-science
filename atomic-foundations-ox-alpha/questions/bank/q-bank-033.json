@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-033",
+  "type": "numeric-value@1",
+  "chapterId": "iesc1-ch8",
+  "difficulty": "easy",
+  "topicId": "protons-neutrons",
+  "bloomLevel": "apply",
+  "stem": { "en": "A sulfur atom is written ${}^{32}_{16}\\text{S}$. The atom has no overall charge. How many electrons does it have?" },
+  "expectedValue": 16,
+  "tolerance": 0,
+  "unit": "electrons",
+  "wrongValues": [
+    { "value": 32, "feedback": { "en": "32 is the mass number, the protons and neutrons. Electrons balance the protons only." } }
+  ],
+  "explanation": { "en": "The bottom number is the atomic number, 16, so the atom has 16 protons. The atom has no overall charge, so it has as many electrons as protons: 16 electrons." },
+  "hints": [
+    { "en": "Which number gives the protons: the top one or the bottom one?" },
+    { "en": "In an atom with no overall charge, electrons and protons are equal in number." }
+  ],
+  "tags": ["atomic-number", "notation", "electrons"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "q-bank-048",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "echo-and-reverberation",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A school is changing its big hall. Sort each change by what it does to the reverberation in the hall."
+  },
+  "categories": [
+    {
+      "id": "more",
+      "label": {
+        "en": "More reverberation"
+      }
+    },
+    {
+      "id": "less",
+      "label": {
+        "en": "Less reverberation"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-curtains-up",
+      "text": {
+        "en": "Hanging thick curtains over the windows"
+      },
+      "correctCategoryId": "less"
+    },
+    {
+      "id": "chip-benches",
+      "text": {
+        "en": "Changing cushioned chairs for bare wooden benches"
+      },
+      "correctCategoryId": "more"
+    },
+    {
+      "id": "chip-carpet-off",
+      "text": {
+        "en": "Taking up the carpet to leave a bare stone floor"
+      },
+      "correctCategoryId": "more"
+    },
+    {
+      "id": "chip-panels",
+      "text": {
+        "en": "Fixing sound-absorbing panels on the walls"
+      },
+      "correctCategoryId": "less"
+    },
+    {
+      "id": "chip-tiles",
+      "text": {
+        "en": "Covering soft wall boards with hard, smooth tiles"
+      },
+      "correctCategoryId": "more"
+    },
+    {
+      "id": "chip-cushion-seats",
+      "text": {
+        "en": "Putting cushions on all the seats"
+      },
+      "correctCategoryId": "less"
+    }
+  ],
+  "explanation": {
+    "en": "Reverberation comes from many reflections off the walls, ceiling and floor. Hard, smooth surfaces reflect sound well, so bare benches, a bare stone floor and hard tiles give more reverberation. Soft things like curtains, cushions and sound-absorbing panels absorb sound, so they give less."
+  },
+  "hints": [
+    {
+      "en": "Does the change add a hard surface or a soft one?"
+    },
+    {
+      "en": "Hard surfaces reflect sound; soft ones absorb it."
+    }
+  ],
+  "tags": [
+    "reverberation",
+    "absorption",
+    "reflection"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: replaced; absorb/reflect surfaces repeated L06 q-l06-s04 wording; now sorts changes to a hall by their effect on reverberation"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

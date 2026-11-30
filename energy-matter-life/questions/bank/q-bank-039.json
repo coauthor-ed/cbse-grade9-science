@@ -1,0 +1,272 @@
+{
+  "id": "q-bank-039",
+  "type": "comprehension-set@1",
+  "difficulty": "hard",
+  "chapterId": "iesc1-ch13",
+  "topicId": "atmosphere-layers-greenhouse",
+  "estimatedTimeSec": 405,
+  "passageTitle": {
+    "en": "Two layers of the air"
+  },
+  "passage": {
+    "en": "The air around the Earth is arranged in layers. The lowest layer is the troposphere. Its top is at about 12 km on average. The top is higher above the equator and lower above the polar regions. Nearly all weather happens in this layer, and it is heated from the ground. In it, the air gets colder with height, by about 6.5 °C for every kilometre.\n\nAbove it is the stratosphere, which reaches up to 50 km. Ozone in this layer absorbs ultraviolet rays and heats the air, so the air gets warmer with height.\n\n| Layer | Height above the ground (km) | Main feature |\n|---|---|---|\n| Troposphere | 0 to 12 | Weather forms |\n| Stratosphere | 12 to 50 | Ozone layer |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-039-i1",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "A balloon is 30 km above the ground. Which layer is it in, and what does the air temperature do as it rises higher?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Troposphere; the air gets colder"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The troposphere ends at about 12 km, so 30 km is above it."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Stratosphere; the air gets colder"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The layer is right, but the air gets warmer with height in the stratosphere."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Stratosphere; the air gets warmer"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Yes. 30 km is between 12 km and 50 km, and ozone heats the air there."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Troposphere; the air gets warmer"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "30 km is above the troposphere, and the air gets colder with height in that layer."
+            }
+          }
+        ],
+        "correctOptionId": "c"
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-039-i2",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "A student says, \"The air gets colder all the way up to space.\" What is wrong with this?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Above 12 km the air gets warmer with height, because ozone absorbs ultraviolet rays."
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Yes. The fall in temperature stops at the top of the troposphere."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The air stays at the same temperature above 12 km, so it does not change."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The air above 12 km does change: it gets warmer with height."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The air gets colder only in the stratosphere, and warmer in the troposphere."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "This is the wrong way round. The troposphere gets colder with height."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The air gets warmer all the way up, because the higher air is nearer the Sun."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Distance from the Sun does not explain it. The air in the troposphere gets colder with height."
+            },
+            "misconception": "air-colder-all-the-way-up"
+          }
+        ],
+        "correctOptionId": "a"
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-039-i3",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "The passage says the top of the troposphere is at about 12 km on average. What does \"on average\" mean here?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The top is the same height above every part of the Earth."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "If it were the same everywhere, there would be no need to say \"on average\"."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The top is highest above the polar regions and lowest above the equator."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "This is the wrong way round. It is highest above the equator."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The top is where outer space begins, at about 12 km."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Outer space begins at about 100 km. At 12 km the troposphere ends."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The top is highest above the equator and lowest above the polar regions."
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Yes. 12 km is the average of different heights in different places."
+            }
+          }
+        ],
+        "correctOptionId": "d"
+      }
+    },
+    {
+      "id": "i4",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-039-i4",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Use the table. How thick is the stratosphere, in km?"
+        },
+        "expectedValue": 38,
+        "tolerance": 0.5,
+        "unit": "km",
+        "wrongValues": [
+          {
+            "value": 50,
+            "tol": 0.5,
+            "feedback": {
+              "en": "50 km is the top of the stratosphere. Thickness is the top minus the bottom."
+            }
+          },
+          {
+            "value": 12,
+            "tol": 0.5,
+            "feedback": {
+              "en": "12 km is where the stratosphere starts. Subtract it from the top, 50 km."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "i5",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-039-i5",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "On one day the air at the ground is 29 °C. At what height is the air at -10 °C, in km? Use the fall per kilometre from the passage."
+        },
+        "expectedValue": 6,
+        "tolerance": 0.1,
+        "unit": "km",
+        "wrongValues": [
+          {
+            "value": 4.46,
+            "tol": 0.05,
+            "feedback": {
+              "en": "4.46 km uses only 29 degrees. The air must fall from 29 down to -10, which is 39 degrees."
+            }
+          },
+          {
+            "value": 1.54,
+            "tol": 0.05,
+            "feedback": {
+              "en": "1.54 km uses only the fall of 10 degrees. Use the whole fall from 29 to -10."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The troposphere (0 to 12 km) gets colder with height and the stratosphere (12 to 50 km) gets warmer. The stratosphere is 50 - 12 = 38 km thick. The air must fall from 29 °C to -10 °C, a fall of 39 °C, at 6.5 °C per km, which takes 39 / 6.5 = 6 km."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-039-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-039-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-039-03.json"
+      }
+    ]
+  },
+  "tags": [
+    "troposphere",
+    "stratosphere",
+    "table"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "hints": [
+    {
+      "en": "Use the passage and the table. Read the numbers carefully before you answer."
+    }
+  ]
+}

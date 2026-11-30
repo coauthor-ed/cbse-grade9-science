@@ -1,0 +1,87 @@
+{
+  "id": "q-bank-036",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "organelles-and-cell-types",
+  "difficulty": "olympiad",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "One big cube-shaped cell has a side of 6 units. Its inside is shared equally among 27 small cube-shaped cells. How many times larger is the total surface of the small cells than the surface of the big cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$9$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nine is the number of small cells on one face of the big cube. Count the total surface of all 27 cells."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$27$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Twenty-seven is the number of small cells. Each small cell has far less surface than the big one, so the total is not 27 times larger."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$3$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The surface of one small cell is 24 square units, so 27 cells have 648. The big cell has 216."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$6$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Six is the side of the big cell, and a cube has 6 faces. Neither is the ratio of the total surfaces."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The 27 small cubes have the same total inside as the big cube, so each small cube has a side of 2 units. Each small cube has a surface of 24 square units, so all 27 have 648. The big cube has 216. The ratio is 3."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-036-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-036-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-036-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "First find the side of each small cube. The inside of the big cube is cut into 27 equal parts."
+    },
+    {
+      "en": "A cube has 6 equal faces, and each face is a square."
+    }
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19T12:37:27.464Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -196,6 +196,23 @@ export class DistillationRigScene extends SimScene {
     this._overlay(ctx, c);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. Stage S_ALL only (the one
+  // beat that names the parts): the boil station (flask 98..214, 170..346; gauze 106..206, 348..354;
+  // tripod to 432; burner to 434), the thermometer (x 153..159, bulb 150..162, 217..235, stopper
+  // 142..170, 166..184, top 78), the condenser (262,282)-(520,350) jacket 44 wide with its ports to
+  // (296,244) and (478,386), and the conical receiver (542..622, 336..434). +12 -> below.
+  narrParts() {
+    if (this.stage === S_ALL) {
+      return {
+        'boil': [86, 158, 140, 288],
+        'thermometer': [130, 66, 52, 181],
+        'condenser': [250, 232, 280, 166],
+        'receiver': [530, 324, 104, 122],
+      };
+    }
+    return {};
+  }
+
   _stands(ctx, c) {
     const col = mix(c.stroke, c.bgDeep, 0.15);
     ctx.strokeStyle = col; ctx.lineWidth = 5; ctx.lineCap = 'round';

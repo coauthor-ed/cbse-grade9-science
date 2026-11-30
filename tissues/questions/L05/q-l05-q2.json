@@ -20,6 +20,9 @@
       "isCorrect": false,
       "feedback": {
         "en": "Meristem cells have thin walls. Thick walls belong to permanent cells, such as sclerenchyma, which no longer divide."
+      },
+      "probe": {
+        "en": "In the root tip you looked at, were the walls of the dividing cells thick or thin?"
       }
     },
     {
@@ -47,7 +50,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "Specialised cells are permanent cells that have lost the ability to divide. This describes the opposite of a meristem cell."
-      }
+      },
+      "misconception": "tis-dividing-cells-specialise"
     }
   ],
   "explanation": {
@@ -70,5 +74,32 @@
     "aiConversionHash": "ce38fa3a",
     "reviewedAt": "2026-08-30T00:00:00.000Z"
   },
-  "correctOptionId": "c"
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A thick wall guards a cell while it divides, so a dividing cell needs one."
+      },
+      "feedback": {
+        "en": "The dividing cells you zoomed in on at the root tip had thin walls. Thick walls belong to older cells farther back, which no longer divide."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Thin walls, dense cytoplasm and a big nucleus suit a cell that divides."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A large vacuole stores food that feeds each new division of the cell."
+      },
+      "feedback": {
+        "en": "In the root tip cells you looked at, vacuoles were generally absent. The large vacuoles were in the bigger cells farther back."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

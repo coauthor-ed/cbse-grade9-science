@@ -1,0 +1,79 @@
+{
+  "id": "q-l01-s05b",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "The water of the Arabian Sea gets warmer. Put the chain in order, from the first change to the last. Two cards do not belong."
+  },
+  "items": [
+    {
+      "id": "step-3",
+      "text": {
+        "en": "The southwest monsoon changes."
+      }
+    },
+    {
+      "id": "step-1",
+      "text": {
+        "en": "The sea water gets warmer."
+      }
+    },
+    {
+      "id": "step-4",
+      "text": {
+        "en": "Some regions of India have floods, and others have drought."
+      }
+    },
+    {
+      "id": "step-2",
+      "text": {
+        "en": "More water evaporates from the sea."
+      }
+    }
+  ],
+  "decoys": [
+    {
+      "id": "dec-1",
+      "text": {
+        "en": "The sea cools down."
+      }
+    },
+    {
+      "id": "dec-2",
+      "text": {
+        "en": "The monsoon stops for good."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-1",
+    "step-2",
+    "step-3",
+    "step-4"
+  ],
+  "explanation": {
+    "en": "Warmer sea water leads to more evaporation. This causes changes in the southwest monsoon, and the rainfall then varies: floods in some regions of India and drought in others. A change in the hydrosphere reaches the atmosphere and then the land and its living things."
+  },
+  "hints": [
+    {
+      "en": "Start with the change that begins the chain. What happens to the sea water first?"
+    },
+    {
+      "en": "Two cards say something the chain never says. Set them aside."
+    }
+  ],
+  "tags": [
+    "cascade",
+    "disturbance",
+    "arabian-sea",
+    "hydrosphere",
+    "atmosphere"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

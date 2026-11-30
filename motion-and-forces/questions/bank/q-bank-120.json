@@ -1,0 +1,70 @@
+{
+  "id": "q-bank-120",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "free-body-diagrams-and-pulleys",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A 3 kg and a 1 kg block hang on a string over a smooth, light pulley. Find the tension, in newtons. Use g = 9.8 N/kg."
+  },
+  "expectedValue": 14.7,
+  "tolerance": 0.1,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 29.4,
+      "tol": 0.1,
+      "feedback": {
+        "en": "This is the weight of the 3 kg block. The block is accelerating, so the tension is less than its weight."
+      }
+    },
+    {
+      "value": 9.8,
+      "tol": 0.1,
+      "feedback": {
+        "en": "This is the weight of the 1 kg block. It is accelerating up, so the tension is more than its weight."
+      }
+    },
+    {
+      "value": 19.6,
+      "tol": 0.1,
+      "feedback": {
+        "en": "You took the mean of the two weights. Find the acceleration first, then use one block's equation."
+      }
+    },
+    {
+      "value": 4.9,
+      "tol": 0.05,
+      "feedback": {
+        "en": "This is the acceleration. Put it into one block's equation to get the tension."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "First $a = \\frac{(3 - 1) \\times 9.8}{3 + 1} = 4.9\\ \\text{m/s}^2$. For the 1 kg block, $T = m_2(g + a) = 1 \\times (9.8 + 4.9) = 14.7\\ \\text{N}$. Check with the 3 kg block: $T = 3 \\times (9.8 - 4.9) = 14.7\\ \\text{N}$."
+  },
+  "hints": [
+    {
+      "en": "Find the acceleration of the pair first."
+    },
+    {
+      "en": "The lighter block goes up, so $T = m_2(g + a)$."
+    }
+  ],
+  "tags": [
+    "pulley",
+    "tension",
+    "numeric"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:20.553Z"
+  }
+}

@@ -116,7 +116,7 @@ svg .ba-pop { transform-box: fill-box; transform-origin: center; animation: ba-p
 export const travel = (inner, d, o = {}) => `<g class="ba-go" style="offset-path:path('${d}');--t:${o.t ?? 1.8}s;--d:${o.d ?? 0.15}s">${inner}</g>`;
 export const pop = (inner) => `<g class="ba-pop">${inner}</g>`;
 
-const part = (o, id, body) => `<g data-part="${id}"${o.dim?.(id) ? ' style="opacity:0.4"' : ''}>${body}</g>`;
+const part = (o, id, body) => `<g data-part="${id}" data-narr="${id}"${o.dim?.(id) ? ' style="opacity:0.4"' : ''}>${body}</g>`;
 const rim = (o, id, w = 2.4) => (o.lit?.(id) ? w + 1.6 : w);
 
 // ---------------------------------------------------------------- male system

@@ -1,0 +1,99 @@
+{
+  "id": "q-l03-s07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Car A has a mass of 1000 kg and moves at 15 m/s. Car B has a mass of 2000 kg and has just driven 5 km at a steady 15 m/s. How does the kinetic energy of car B now compare with that of car A?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It is four times as large."
+      },
+      "isCorrect": false,
+      "misconception": "ke-mass-squared",
+      "feedback": {
+        "en": "This answer squares the mass. In $K=\\tfrac12 mv^2$ only the speed is squared; the mass appears once. At the same speed, twice the mass gives twice the energy, not four times."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It is a little less than twice as large, because car B has used some of it up on the 5 km."
+      },
+      "isCorrect": false,
+      "misconception": "ke-used-up-by-moving",
+      "feedback": {
+        "en": "Driving a long way does not use up kinetic energy. Car B still moves at 15 m/s, and its mass has not changed, so its kinetic energy is the same as when it started the 5 km."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is twice as large."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It is the same, because the speeds are equal."
+      },
+      "isCorrect": false,
+      "misconception": "ke-speed-only",
+      "feedback": {
+        "en": "Equal speeds do not mean equal kinetic energy. The mass counts too: at the same speed, car B with twice the mass has twice the energy."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Both cars move at 15 m/s. Car A has $K=\\tfrac12\\times1000\\times15^2 = 112500$ J and car B has $K=\\tfrac12\\times2000\\times15^2 = 225000$ J, twice as much. The 5 km does not matter: at a steady speed the kinetic energy does not change, however far the car goes."
+  },
+  "hints": [
+    {
+      "en": "Which quantities in $K=\\tfrac12 mv^2$ are the same for both cars, and which one differs?"
+    },
+    {
+      "en": "Does the 5 km change the mass or the speed of car B?"
+    }
+  ],
+  "tags": [
+    "kinetic-energy",
+    "mass"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T17:23:45.166Z"
+  },
+  "reasons": [
+    {
+      "id": "r2",
+      "text": {
+        "en": "Mass and speed are both squared in $K$."
+      },
+      "feedback": {
+        "en": "Only the speed is squared in $K=\\tfrac12 mv^2$. The mass appears once, so twice the mass gives twice the energy."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A long drive uses up some of the kinetic energy."
+      },
+      "feedback": {
+        "en": "Kinetic energy depends only on the mass and the speed. Car B still has the same mass and the same 15 m/s, so the 5 km changes nothing."
+      }
+    },
+    {
+      "id": "r1",
+      "text": {
+        "en": "The speeds are equal, the mass is doubled, and $K$ grows in step with $m$."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

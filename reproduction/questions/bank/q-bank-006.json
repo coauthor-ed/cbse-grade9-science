@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-006",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "vegetative-propagation",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st3",
+      "text": {
+        "en": "In layering, the twig is cut away from the parent plant before its middle part is buried."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st1",
+      "text": {
+        "en": "In tissue culture, the new banana plantlets grow from seeds kept on a nutrient gel."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "In grafting, the flowers and fruits above the join are those of the stem piece that was fitted in."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "Vegetative propagation uses only one parent, so the new plants are genetically identical to it."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "In layering, the twig stays joined to the parent while its buried middle part grows roots, and it is cut free only after that. Tissue culture uses a tiny piece of the shoot tip, not seeds. In grafting, the roots belong to the rooted plant and the flowers above the join belong to the stem piece. Vegetative propagation needs only one parent, so it gives genetically identical plants."
+  },
+  "hints": [
+    {
+      "en": "For each method, picture what is cut, what is joined and what stays attached."
+    },
+    {
+      "en": "Be careful with words like 'seeds' and 'before' in a statement."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: st1 (earlier flowering, off-source) replaced by a false tissue-culture statement; no clone/offspring before les-02; pattern FFTT"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

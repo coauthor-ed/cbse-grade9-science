@@ -23,7 +23,16 @@
       "blockRef": "blocks/L05/blk-l05-s11c.json"
     },
     {
-      "blockRef": "questions/L05/q-l05-n01.json"
+      "blockRef": "questions/L05/q-l05-n01.json",
+      "fork": {
+        "on": "misconception",
+        "unless": "retired",
+        "paths": {
+          "wall-means-nucleus": "detours/L05-d-wall-nucleus.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L06/blk-l06-s08b.json"
@@ -42,9 +51,6 @@
     },
     {
       "blockRef": "questions/L05/q-l05-n02.json"
-    },
-    {
-      "blockRef": "blocks/L05/blk-l05-n05.json"
     },
     {
       "blockRef": "blocks/L05/blk-l05-s12.json"

@@ -19,14 +19,20 @@
       "text": {
         "en": "It showed that the high voltage makes electrons out of nothing."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Matter is not created, so the voltage cannot make electrons out of nothing. It only pulls electrons out of the atoms of the gas and the metal, which already hold them."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "It showed that all metals are really made of the same kind of atom."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Metals are still different elements. Gold atoms and iron atoms differ, though both hold electrons. The result shows that all atoms share one kind of part, not that all atoms are the same kind."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -46,6 +52,8 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true
 }

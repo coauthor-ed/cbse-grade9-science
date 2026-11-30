@@ -1,0 +1,24 @@
+{
+  "id": "q-bank-037",
+  "type": "numeric-value@1",
+  "chapterId": "iesc1-ch8",
+  "difficulty": "medium",
+  "topicId": "protons-neutrons",
+  "bloomLevel": "apply",
+  "stem": { "en": "An atom has no overall charge. It has 18 electrons, and its nucleus holds 22 neutrons. Find its mass number." },
+  "expectedValue": 40,
+  "tolerance": 0,
+  "unit": "nucleons",
+  "wrongValues": [
+    { "value": 4, "feedback": { "en": "The mass number is a total. Add the protons and the neutrons." } },
+    { "value": 22, "feedback": { "en": "That is the neutrons alone. The mass number also counts the protons." } }
+  ],
+  "explanation": { "en": "The atom has no overall charge, so it has as many protons as electrons: 18 protons. Mass number = protons + neutrons = 18 + 22 = 40. The electrons are not counted in the mass number." },
+  "hints": [
+    { "en": "First find the number of protons from the electrons." },
+    { "en": "Then add the protons and the neutrons." }
+  ],
+  "tags": ["mass-number", "electrons", "protons"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-133",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "first-law-and-inertia",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A puck slides at 2 m/s on very smooth ice. No net force acts on it. What does it do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It slows down and stops soon"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Slowing down needs a net force. Here the net force is zero."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It keeps moving at 2 m/s"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. With no net force, velocity stays constant, so it moves straight at a steady speed."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It speeds up a little"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Speeding up also needs a net force."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It stops when its push runs out"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A moving object does not store a push. No force is needed to keep it moving."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "By the first law, an object in motion continues to move with a constant velocity unless a net force acts on it. The puck keeps its speed and its direction."
+  },
+  "hints": [
+    {
+      "en": "Galileo said less friction means a longer roll. What if there is none?"
+    }
+  ],
+  "tags": [
+    "first-law-of-motion",
+    "constant-velocity"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:22.201Z"
+  }
+}

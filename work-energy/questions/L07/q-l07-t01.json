@@ -1,0 +1,100 @@
+{
+  "id": "q-l07-t01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "_comment": "P-144 07A new item after q-l07-s04 (MA of a ramp, new numbers). Tag b ma-ratio-inverted.",
+  "stem": {
+    "en": "A ramp is 3 m long and rises to a height of 0.5 m. What is its mechanical advantage?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "6"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. $MA = \\dfrac{L}{h} = \\dfrac{3}{0.5} = 6$. The push is a sixth of the load's weight."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "about 0.17"
+      },
+      "isCorrect": false,
+      "misconception": "ma-ratio-inverted",
+      "feedback": {
+        "en": "This divides the height by the length: $0.5 \\div 3 \\approx 0.17$. An MA below 1 would mean the push is bigger than the load. Which length goes on top for a ramp?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "1.5"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This multiplies the two lengths: $3 \\times 0.5 = 1.5$. The MA of a ramp is one length divided by the other."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "2.5"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This subtracts the height from the length: $3 - 0.5 = 2.5$. The MA of a ramp is one length divided by the other."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "For a ramp, $MA = \\dfrac{L}{h} = \\dfrac{3\\ \\text{m}}{0.5\\ \\text{m}} = 6$. The metres cancel, so the MA has no unit. The push needed is a sixth of the load's weight."
+  },
+  "hints": [
+    {
+      "en": "For a ramp, MA = length / height."
+    },
+    {
+      "en": "A ramp makes the push smaller than the load, so its MA is more than 1."
+    }
+  ],
+  "tags": [
+    "inclined-plane",
+    "mechanical-advantage"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": []
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "MA is the height divided by the length."
+      },
+      "feedback": {
+        "en": "That gives about 0.17, less than 1, so the push would be bigger than the load. A ramp makes the push smaller: $MA = L/h$."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "$MA = L/h = 3 \\div 0.5 = 6$, so the push is a sixth of the load."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "MA is the length times the height."
+      },
+      "feedback": {
+        "en": "MA compares two forces, load / effort. For a ramp it equals one length divided by the other, $L/h$, not their product."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
+}

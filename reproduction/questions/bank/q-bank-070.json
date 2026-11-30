@@ -1,0 +1,144 @@
+{
+  "id": "q-bank-070",
+  "type": "semantic-descriptive@1",
+  "difficulty": "hard",
+  "topicId": "contraception-and-reproductive-health",
+  "bloomLevel": "analyse",
+  "prompt": {
+    "en": "Compare three ways to prevent pregnancy: condoms, oral pills and surgery. For each, say how it works and give one advantage or limitation."
+  },
+  "rubric": [
+    {
+      "id": "barrier-mechanism-benefit",
+      "label": {
+        "en": "Condoms stop sperm reaching the egg and also prevent the spread of STIs"
+      },
+      "level1": {
+        "en": "How do barrier methods work, and what unique protection do condoms provide?"
+      },
+      "clue": {
+        "en": "Condoms stop sperm reaching the egg. They also prevent the spread of sexually transmitted infections (STIs)."
+      },
+      "level2Template": {
+        "en": "Condoms stop sperm reaching the egg, and they also prevent the spread of ___."
+      },
+      "accepted": [
+        "sexually transmitted infections",
+        "STIs",
+        "STIs such as HIV",
+        "sexually transmitted diseases",
+        "infections like gonorrhoea and HIV"
+      ]
+    },
+    {
+      "id": "hormonal-mechanism-limitation",
+      "label": {
+        "en": "Oral pills change the release of eggs by altering hormones; they may have side effects and give no STI protection"
+      },
+      "level1": {
+        "en": "How do oral pills prevent pregnancy, and what is one limitation?"
+      },
+      "clue": {
+        "en": "Oral pills change the release of eggs by altering hormones. They may have some side effects, and they do not stop STIs."
+      },
+      "level2Template": {
+        "en": "Oral pills change the release of ___ by altering hormones, but they may have side effects."
+      },
+      "accepted": [
+        "eggs",
+        "egg",
+        "eggs from the ovary",
+        "mature eggs",
+        "ova"
+      ]
+    },
+    {
+      "id": "surgical-mechanism-permanence",
+      "label": {
+        "en": "Surgery blocks the vas deferens or the fallopian tubes so that sperm and egg cannot meet; it gives no STI protection"
+      },
+      "level1": {
+        "en": "Which tubes are blocked in surgery, and what does this stop?"
+      },
+      "clue": {
+        "en": "Surgery blocks the vas deferens in males or the fallopian tubes in females, so that the sperm and the egg cannot meet."
+      },
+      "level2Template": {
+        "en": "Surgery blocks the vas deferens or the fallopian tubes, so that the sperm and the egg cannot ___."
+      },
+      "accepted": [
+        "meet",
+        "meet each other",
+        "come together",
+        "fuse"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Condoms"
+      },
+      "text": {
+        "en": "Condoms stop sperm reaching the egg. Their extra advantage is that they also prevent the spread of ___."
+      },
+      "rubricId": "barrier-mechanism-benefit"
+    },
+    {
+      "eyebrow": {
+        "en": "Oral pills"
+      },
+      "text": {
+        "en": "Oral pills change the release of ___ by altering hormones. They may have some side effects, and they give no protection from STIs."
+      },
+      "rubricId": "hormonal-mechanism-limitation"
+    },
+    {
+      "eyebrow": {
+        "en": "Surgery"
+      },
+      "text": {
+        "en": "Surgery blocks the vas deferens in males or the fallopian tubes in females, so that the sperm and the egg cannot ___. It gives no protection from STIs."
+      },
+      "rubricId": "surgical-mechanism-permanence"
+    }
+  ],
+  "explanation": {
+    "en": "Condoms are a barrier: they stop sperm reaching the egg, and they also prevent the spread of STIs. Oral pills change the release of eggs by altering hormones; they may have some side effects and do not stop STIs. Surgery blocks the vas deferens or the fallopian tubes, so that the sperm and the egg cannot meet; it does not stop STIs either."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-070.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Say what each method blocks or changes."
+    },
+    {
+      "en": "Ask which method also stops infections."
+    },
+    {
+      "en": "Name the tubes that surgery blocks."
+    }
+  ],
+  "tags": [
+    "contraceptive-methods",
+    "barrier-methods",
+    "hormonal-pills",
+    "surgical-sterilization",
+    "stis"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: level3 rebuilt (eyebrow + ___, bank-lint FAIL); off-source claims (permanent, ovulation, diaphragm, vasectomy/tubectomy names) replaced with chapter wording"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

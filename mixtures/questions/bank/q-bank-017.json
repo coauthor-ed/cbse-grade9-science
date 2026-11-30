@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-017",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "topicId": "crystallization",
+  "bloomLevel": "remember",
+  "stem": { "en": "Put the steps for making pure copper sulfate crystals in order." },
+  "items": [
+    { "id": "1", "text": { "en": "Heat and stir until no more dissolves" } },
+    { "id": "2", "text": { "en": "Filter the solution while it is hot" } },
+    { "id": "3", "text": { "en": "Cover the beaker and let it cool slowly" } },
+    { "id": "4", "text": { "en": "Filter the crystals out of the liquid" } },
+    { "id": "5", "text": { "en": "Rinse with a little cold water and dry" } }
+  ],
+  "correctOrder": ["1", "2", "3", "4", "5"],
+  "explanation": { "en": "First make a saturated solution. Filter it while hot, so insoluble dirt stays on the paper before any crystals form. Cool it slowly for large crystals. Then filter off the crystals, rinse them with a little cold water and let them dry." },
+  "hints": [
+    { "en": "Which filtering must happen before any crystals form?" }
+  ],
+  "tags": ["crystallization", "procedure"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": ["P-018 redo 2026-11-19: salvaged id; 4 steps -> 5 (rinse and dry added), explanation added"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

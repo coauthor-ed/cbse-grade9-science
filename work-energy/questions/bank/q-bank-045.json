@@ -1,0 +1,47 @@
+{
+  "id": "q-bank-045",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "power-and-energy-rate",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "An electric van of mass $1500\\ \\mathrm{kg}$ speeds up on a level road. It goes from rest to $10\\ \\mathrm{m/s}$ in $5\\ \\mathrm{s}$. Then it goes from $10\\ \\mathrm{m/s}$ to $20\\ \\mathrm{m/s}$ in another $5\\ \\mathrm{s}$. Ignore friction. How does the motor's average power in the second part compare with the first part?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The same" },
+      "feedback": { "en": "The speed rises by $10\\ \\mathrm{m/s}$ both times, but the kinetic energy does not. It rises by $75000\\ \\mathrm{J}$ first and $225000\\ \\mathrm{J}$ next." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "$2$ times as large" },
+      "feedback": { "en": "The final speed doubles, but kinetic energy goes with speed squared. Work in each part is the change in kinetic energy." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "$3$ times as large" },
+      "feedback": { "en": "Right. The work is $75000\\ \\mathrm{J}$ in the first part and $225000\\ \\mathrm{J}$ in the second, in the same time." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "$4$ times as large" },
+      "feedback": { "en": "Kinetic energy at $20\\ \\mathrm{m/s}$ is $4$ times that at $10\\ \\mathrm{m/s}$. But the work in the second part is only the increase: $300000 - 75000 = 225000\\ \\mathrm{J}$." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The work done equals the change in kinetic energy. First part: $\\frac{1}{2} \\times 1500 \\times 10^2 = 75000\\ \\mathrm{J}$. Second part: $\\frac{1}{2} \\times 1500 \\times (20^2 - 10^2) = 225000\\ \\mathrm{J}$. Both take $5\\ \\mathrm{s}$, so the power in the second part is $225000/75000 = 3$ times as large."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-045.json" } ]
+  },
+  "hints": [
+    { "en": "The motor's work in each part equals the change in kinetic energy." },
+    { "en": "Both parts take the same time, so compare the two works." }
+  ],
+  "tags": ["power", "kinetic-energy", "work-energy-theorem"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

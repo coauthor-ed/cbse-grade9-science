@@ -19,19 +19,33 @@
       "text": {
         "en": "It would be pushed away, as an alpha particle is, because a nucleus pushes every charged particle away."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "A positive nucleus pushes away only particles with a positive charge. A negative particle is pulled towards it, because opposite charges attract."
+      },
+      "probe": {
+        "en": "In the experiment, the alpha particle was pushed away from the nucleus. Was that only because the nucleus has a charge, or because of the kind of charge each of them has?"
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "It would go straight on, because the nucleus, like the atom, is mostly empty space."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "The empty space is in the atom around the nucleus. The nucleus itself holds all the positive charge and most of the mass, so it is not empty space."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose the nucleus were mostly empty, so that a particle could pass through it. Then even a particle aimed straight at the centre of an atom would go on. But about 1 in 8000 alpha particles came almost straight back. Does that happen?"
+        }
+      }
     }
   ],
   "correctOptionId": "a",
   "explanation": {
-    "en": "Opposite charges attract, so a negative particle is pulled towards the positive nucleus, not pushed away. It is the alpha particle's positive charge that gets it pushed. The empty space is in the atom around the nucleus: the nucleus itself is dense, so it does not let a particle pass as if nothing were there."
+    "en": "Opposite charges attract, so a negative particle is pulled towards the positive nucleus, not pushed away. It is the alpha particle's positive charge that gets it pushed. The empty space is in the atom around the nucleus. The nucleus itself is dense, so a particle cannot pass through it as if nothing were there."
   },
   "hints": [
     {
@@ -46,6 +60,35 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Opposite charges attract, so the positive nucleus pulls a negative particle towards it."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Any charged particle is pushed by the nucleus, whatever its charge."
+      },
+      "feedback": {
+        "en": "Only like charges push apart. A negative particle and the positive nucleus attract, so the particle is pulled in, not pushed away."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A negative particle is lighter than an alpha particle, so it always bends more."
+      },
+      "feedback": {
+        "en": "Being lighter would change how much it bends, not which way. The pull towards the nucleus comes from opposite charges attracting."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

@@ -1,0 +1,78 @@
+{
+  "id": "q-l10-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Rain washes nitrates from farms into a lake. Some weeks later the lake is green and most of the fish are dead. Which order of events fits?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Nitrates, fish die, algae spread, algae die, oxygen falls"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "In this lake, the fish die later, after the oxygen falls."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Nitrates, algae spread, algae die, oxygen falls, fish die"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Each step causes the next one."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Nitrates, algae spread, oxygen rises, fish multiply, algae die"
+      },
+      "misconception": "more-algae-more-oxygen",
+      "isCorrect": false,
+      "feedback": {
+        "en": "Decomposers use up oxygen when algae die, so a bloom does not leave more oxygen."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Nitrates, oxygen falls, fish die, algae die, algae spread"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Algae must spread and die before decomposers use up the oxygen."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "This is eutrophication. Nitrates feed the algae, which spread in a bloom. When the algae die, decomposers break them down and use up the oxygen dissolved in the water. With too little oxygen, the fish die."
+  },
+  "hints": [
+    {
+      "en": "What do nitrates feed first?"
+    },
+    {
+      "en": "What uses up the oxygen in the water?"
+    }
+  ],
+  "tags": [
+    "eutrophication",
+    "nitrate",
+    "algal-bloom",
+    "oxygen",
+    "fertiliser",
+    "water-bodies"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:19:23.060Z",
+    "reviewedBy": "review-bar"
+  }
+}

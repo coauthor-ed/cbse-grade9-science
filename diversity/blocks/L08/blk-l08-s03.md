@@ -11,4 +11,4 @@ A dolphin breathes air with lungs, so it must come up to the surface. It has no 
 <!-- STEP -->
 ## Five Groups
 
-Vertebrates are classified into five groups: fish, amphibians, reptiles, birds and mammals. We sort them by the broad patterns of their habitat use, body covering and reproduction, so where an animal lives is only one part of the picture.
+<!-- CUE:focus.all -->Vertebrates are classified into five groups: fish, amphibians, reptiles, birds and mammals. We sort them by the broad patterns of their habitat use, body covering and reproduction, so where an animal lives is only one part of the picture.

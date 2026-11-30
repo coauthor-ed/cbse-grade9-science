@@ -1,0 +1,145 @@
+{
+  "id": "q-bank-031",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "wave-characteristics-and-speed",
+  "bloomLevel": "understand",
+  "prompt": {
+    "en": "Show how the speed of sound ($v$) is linked to the wavelength ($\\lambda$) and the frequency ($\\nu$). Do it in three steps. (1) Write the speed using the distance and the time for one full oscillation. (2) Link the time period ($T$) to the frequency ($\\nu$). (3) Write the speed using the wavelength and the frequency."
+  },
+  "answerMode": "math",
+  "rubric": [
+    {
+      "id": "speed-def-period",
+      "label": {
+        "en": "Defines wave speed as distance travelled per unit time and notes that in one time period T the wave travels one wavelength lambda, giving v = lambda / T"
+      },
+      "level1": {
+        "en": "What distance does the wave disturbance travel during one complete time period T?"
+      },
+      "clue": {
+        "en": "By definition, the wave travels a distance equal to one wavelength lambda in one time period T, so v = lambda / T."
+      },
+      "level2Template": {
+        "en": "Wave speed is distance divided by time; during one time period $T$, the wave travels one wavelength $\\lambda$, so $v = $ ___."
+      },
+      "accepted": [
+        "\\lambda / T",
+        "\\frac{\\lambda}{T}",
+        "lambda / T",
+        "distance / time = \\lambda / T",
+        "\\lambda divided by T",
+        "\\lambda/T"
+      ]
+    },
+    {
+      "id": "period-freq-rel",
+      "label": {
+        "en": "States the reciprocal relationship between time period and frequency: nu = 1 / T or T = 1 / nu"
+      },
+      "level1": {
+        "en": "How is frequency nu mathematically related to the time period T?"
+      },
+      "clue": {
+        "en": "Frequency is the number of oscillations per second, which is the reciprocal of the time period: nu = 1 / T."
+      },
+      "level2Template": {
+        "en": "Frequency $\\nu$ is the reciprocal of the time period $T$, which can be written as $\\nu = $ ___."
+      },
+      "accepted": [
+        "1 / T",
+        "\\frac{1}{T}",
+        "1/T",
+        "reciprocal of T",
+        "one divided by T"
+      ]
+    },
+    {
+      "id": "final-wave-equation",
+      "label": {
+        "en": "Substitutes nu = 1/T into the speed relation to obtain the final wave equation: v = lambda * nu (or speed = wavelength x frequency)"
+      },
+      "level1": {
+        "en": "What is the final equation when you substitute 1/T = nu into v = lambda / T?"
+      },
+      "clue": {
+        "en": "Substituting 1/T = nu yields v = lambda * nu, meaning speed equals wavelength multiplied by frequency."
+      },
+      "level2Template": {
+        "en": "Substituting $\\nu = 1/T$ into the speed relation gives the wave equation $v = $ ___."
+      },
+      "accepted": [
+        "\\lambda \\nu",
+        "\\nu \\lambda",
+        "lambda * nu",
+        "\\lambda \\times \\nu",
+        "wavelength \\times frequency",
+        "\\nu \\times \\lambda"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Definition of wave speed"
+      },
+      "text": {
+        "en": "Wave speed is defined as the distance travelled by the wave per unit time. In one complete time period $T$, the wave travels a distance of one wavelength $\\lambda$, so $v = $ ___."
+      },
+      "rubricId": "speed-def-period"
+    },
+    {
+      "eyebrow": {
+        "en": "Frequency and period relation"
+      },
+      "text": {
+        "en": "The frequency $\\nu$ of the wave represents the number of complete oscillations per second, which means $\\nu = $ ___."
+      },
+      "rubricId": "period-freq-rel"
+    },
+    {
+      "eyebrow": {
+        "en": "Final wave equation"
+      },
+      "text": {
+        "en": "Replacing $\\frac{1}{T}$ with $\\nu$ in the speed equation yields the universal wave relation $v = $ ___."
+      },
+      "rubricId": "final-wave-equation"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "Wave speed is defined as distance travelled per unit time: $v = \\frac{\\text{distance}}{\\text{time}}$. In one time period ($T$), the wave disturbance advances by a distance of one wavelength ($\\lambda$), giving $v = \\frac{\\lambda}{T} = \\lambda \\left(\\frac{1}{T}\\right)$. Since frequency is the reciprocal of the time period ($\\nu = \\frac{1}{T}$), substituting gives the wave equation: $v = \\lambda \\nu$ (Speed = Wavelength $\\times$ Frequency)."
+  },
+  "hints": [
+    {
+      "en": "Start from $\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}$."
+    },
+    {
+      "en": "Consider what happens during one full wave cycle: the distance is $\\lambda$ and the time taken is $T$."
+    },
+    {
+      "en": "Recall that frequency $\\nu$ is the reciprocal of time period $T$."
+    }
+  ],
+  "tags": [
+    "wave-equation-derivation",
+    "speed-frequency-wavelength",
+    "time-period",
+    "cbse-derivation",
+    "descriptive"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: prompt split into short sentences (register, 39 words); 'fundamental' removed from a hint; rubric unchanged"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

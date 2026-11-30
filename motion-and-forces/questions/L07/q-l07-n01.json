@@ -19,7 +19,11 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Work out both parts: the distance in the reaction time and the braking distance. Their sum is less than 30 m."
+        "en": "If you used 36 as m/s, the reaction alone covers $36 \\times 0.5 = 18$ m, and braking would need $36^2 \\div 5 = 1296 \\div 5 \\approx 259$ m. But 36 km/h is $36 \\div 3.6 = 10$ m/s. Then the reaction takes $10 \\times 0.5 = 5$ m and braking takes $10^2 \\div 5 = 20$ m, which is 25 m in all, less than 30 m."
+      },
+      "misconception": "speed-units-not-converted",
+      "probe": {
+        "en": "Before the brakes act, the bus moves for 0.5 s at 36 km/h. Is 36 km/h the same as 36 m/s? How many metres does the bus go in that 0.5 s?"
       }
     },
     {
@@ -44,6 +48,36 @@
     }
   ],
   "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "I changed 36 km/h to 10 m/s, then added the distance during the reaction time and the braking distance."
+      },
+      "feedback": {
+        "en": "Right. The units must match before any equation is used: $10 \\times 0.5 = 5$ m while the driver reacts, then $10^2 \\div 5 = 20$ m of braking, 25 m in all."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "I found only the braking distance, 20 m, and compared it with 30 m."
+      },
+      "feedback": {
+        "en": "The bus also moves during the 0.5 s reaction time, $10 \\times 0.5 = 5$ m, before the brakes act. The total is $5 + 20 = 25$ m. It is still less than 30 m, but only by 5 m."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "I used 36 as m/s, because the equations use the number as it is given."
+      },
+      "feedback": {
+        "en": "The equations need metres and seconds. 36 is in km/h, so first change it: $36 \\div 3.6 = 10$ m/s. With 36 m/s the bus would not stop in 30 m at all."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
   "explanation": {
     "en": "36 km/h = 10 m/s. In the 0.5 s reaction time, the bus moves 10 x 0.5 = 5 m. Braking: v² = u² + 2as gives 0 = 100 - 5s, so s = 20 m. Total: 25 m, so the bus stops 5 m before the obstacle."
   },
@@ -59,9 +93,11 @@
   "authoring": {
     "status": "human-approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-135"
     ],
     "model": "claude-opus-5-5",
-    "reviewedBy": null
+    "reviewedBy": null,
+    "reviewedAt": "2026-11-27T17:26:49.225Z"
   }
 }

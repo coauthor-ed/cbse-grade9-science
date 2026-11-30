@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-074",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "first-law-and-inertia",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A football lies still on a level ground. No net force acts on it. What will it do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Roll slowly, then stop"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "It has no velocity to start with. With no net force, it cannot begin to move."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Roll faster and faster"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Speeding up needs a net force. Here the net force is zero."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Stay at rest"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. An object at rest remains at rest unless a net force acts on it."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Move off in a straight line"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Only an object that is already moving keeps moving in a straight line."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "By the first law, an object at rest remains at rest unless a net force acts on it. The ball has zero net force, so it stays at rest."
+  },
+  "hints": [
+    {
+      "en": "What does the first law say about an object at rest?"
+    }
+  ],
+  "tags": [
+    "first-law-of-motion",
+    "rest"
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:14.789Z"
+  }
+}

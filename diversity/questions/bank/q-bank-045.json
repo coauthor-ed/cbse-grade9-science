@@ -1,0 +1,39 @@
+{
+  "id": "q-bank-045",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "simple-animals",
+  "bloomLevel": "understand",
+  "prompt": { "en": "A sponge stays fixed in one place, as a plant does. Explain in two points why it is still an animal:\n1. What makes any organism an animal.\n2. How a sponge gets its food without moving." },
+  "rubric": [
+    {
+      "id": "animal-features",
+      "label": { "en": "States that a sponge is multicellular and heterotrophic: it has many cells and depends on other organisms for food" },
+      "level1": { "en": "How many cells does a sponge have, and does it make its own food?" },
+      "clue": { "en": "Animals have many cells and get their food from other organisms. A sponge does not make food." },
+      "level2Template": { "en": "A sponge has many cells and is ___, so it depends on other organisms for food, as all animals do." },
+      "accepted": ["heterotrophic", "a heterotroph"]
+    },
+    {
+      "id": "water-brings-food",
+      "label": { "en": "Explains that water flows in through its pores and brings food particles to its cells, so the sponge feeds without moving" },
+      "level1": { "en": "In a sponge, what moves instead of the animal?" },
+      "clue": { "en": "Water flows through the pores all the time and carries food particles to each cell." },
+      "level2Template": { "en": "Water flows in through its ___ and brings food particles to its cells, so it does not need to move." },
+      "accepted": ["pores", "many pores", "numerous pores"]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "Point 1: An animal's features" }, "text": { "en": "A sponge has many cells and is ___, so it depends on other organisms for food, as all animals do." }, "rubricId": "animal-features" },
+    { "eyebrow": { "en": "Point 2: Feeding while fixed" }, "text": { "en": "Water flows in through its ___ and brings food particles to its cells, so it does not need to move." }, "rubricId": "water-brings-food" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "mode": "full-answer",
+  "explanation": { "en": "Animals are multicellular and heterotrophic. A sponge has many cells and does not make its own food, so it is an animal. Staying in one place does not decide the kingdom. In a sponge the water does the moving: it flows in through the pores and brings food particles and oxygen to the cells." },
+  "hints": [
+    { "en": "Does staying still decide whether an organism makes its own food?" }
+  ],
+  "tags": ["porifera", "sponge", "animalia"],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

@@ -101,6 +101,33 @@ export class PigmentRaceScene extends SimScene {
     else this._word(ctx, c);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. The strip (SB 185.5,92,63,341;
+  // dry on S_COUNT: 185.5,70,63,358 with its clip at 52..78), the two word cards (PANEL 382, 90/250,
+  // 280,130), the three results on S_TINY (dish 34..214, flask 256..416, strip 530..580, each with
+  // its method pill at y 66/282 and caption at y 480) and the oil/water line on S_NEXT (y 282).
+  // +12 -> below.
+  narrParts() {
+    const s = this.stage;
+    if (s === S_RUN || s === S_WHY) return { 'strip': [174, 80, 87, 365] };
+    if (s === S_PIECES) {
+      return {
+        'chroma': [370, 78, 304, 154],
+        'graphein': [370, 238, 304, 154],
+        'strip': [174, 80, 87, 365],
+      };
+    }
+    if (s === S_COUNT) return { 'strip': [174, 40, 87, 400] };
+    if (s === S_TINY) {
+      return {
+        'dish': [22, 259, 204, 244],
+        'flask': [244, 43, 184, 460],
+        'strip': [518, 43, 74, 460],
+      };
+    }
+    if (s === S_NEXT) return { 'line': [227, 270, 226, 24] };
+    return {};
+  }
+
   _jar(ctx, c) {
     const g = gasJarBack(ctx, c, JAR, { surface: SURFACE });
     ctx.strokeStyle = darken(c.glass, 0.25); ctx.lineWidth = 5; ctx.lineCap = 'round';

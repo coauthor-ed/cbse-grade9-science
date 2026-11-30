@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-090",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "mixed-review",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A student puts a fish, a whale and a crab in one group, as all live in the sea. Which fact shows this is wrong?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "All three live in salt water" },
+      "isCorrect": false,
+      "feedback": { "en": "This repeats the student's rule. It does not test it." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Fish and whales both swim" },
+      "isCorrect": false,
+      "feedback": { "en": "Swimming is about how they move in the sea. It does not decide a group." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A crab can walk on a beach" },
+      "isCorrect": false,
+      "feedback": { "en": "This still judges by place. The group depends on body features, not where it walks." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "A whale feeds its young on milk" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. Milk makes the whale a mammal, not a fish. Body features, not the sea, decide the group." }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Grouping by where an animal lives puts very different animals together. A whale feeds its young on milk and breathes with lungs, so it is a mammal. A fish has fins and gills. A crab has jointed legs and a hard outer skeleton, so it is an arthropod. Sharing the sea does not make them close relatives."
+  },
+  "hints": [
+    { "en": "Which fact is about the body, not the place?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["mixed-review", "habitat-not-group", "vertebrates"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

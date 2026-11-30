@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-021",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "kinetic-energy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A car speeds up from rest to a speed $v$. This needs work $W$. How much more work is needed to take the same car from $v$ to $2v$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$W$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Although the change in speed is the same ($v$), kinetic energy depends on the square of speed, so more work is needed at higher speeds."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$2W$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Kinetic energy scales with the square of speed, not in direct proportion to speed."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$3W$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "The kinetic energy at $v$ is $W$. At $2v$, the total kinetic energy is $\\frac{1}{2}m(2v)^2 = 4W$. The additional work needed is $4W - W = 3W$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$4W$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The total kinetic energy at $2v$ is $4W$, but the car already possesses energy $W$. The additional work required is $4W - W = 3W$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The initial kinetic energy from rest to speed $v$ is $W = \\frac{1}{2}mv^2$. When the car reaches speed $2v$, its total kinetic energy is $\\frac{1}{2}m(2v)^2 = 4 \\times \\left(\\frac{1}{2}mv^2\\right) = 4W$. By the work-energy theorem, the additional work needed is the change in kinetic energy: $W_{\\text{additional}} = 4W - W = 3W$."
+  },
+  "hints": [
+    {
+      "en": "Find the total kinetic energy at speed $2v$ in terms of $W$."
+    },
+    {
+      "en": "Subtract the car's existing kinetic energy ($W$) from the total kinetic energy ($4W$)."
+    }
+  ],
+  "tags": [
+    "kinetic-energy",
+    "work-energy-theorem",
+    "speed-squared"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

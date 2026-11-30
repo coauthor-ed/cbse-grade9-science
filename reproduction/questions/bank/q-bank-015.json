@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-015",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "asexual-spores-budding-mitosis",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Moulds spoil food, but fungi are also useful to people. Which is a real use of fungi?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "They make food for plants by photosynthesis."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Fungi cannot make food from sunlight. They take food from what they grow on."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "They form seeds that farmers sow as a crop."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Fungi do not form seeds. They reproduce by spores."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "They make bread go stale more slowly."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Mould makes bread spoil faster, not slower."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "They give medicines such as penicillin."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Many antibiotics, such as penicillin, come from fungi. They have saved many lives from bacterial infections."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Fungi grow fast and break down wastes and pollutants. They also help remove heavy metals from factory wastes. Many antibiotics, such as penicillin and amoxicillin, come from fungi, and these medicines have saved countless lives from bacterial infections."
+  },
+  "hints": [
+    {
+      "en": "Think about how fungi get their food."
+    },
+    {
+      "en": "Think of things people make or use that come from fungi."
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: key no longer the longest option; distractors are real mistakes; stem shortened",
+      "P-018 2026-11-19: option ids a-d, key moved to d, plain feedback"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

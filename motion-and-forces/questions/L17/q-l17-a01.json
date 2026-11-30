@@ -1,0 +1,99 @@
+{
+  "id": "q-l17-a01",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "TODO-science-pulley-problems-g9",
+  "board": "CBSE",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A 6 kg trolley on a smooth, level table is tied by a light string over a smooth pulley at the edge of the table to a 1 kg pan that hangs below. They are let go from rest. Take $g = 9.8\\,\\text{N/kg}$. What is the tension in the string?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "9.8 N"
+      },
+      "isCorrect": false,
+      "misconception": "tension-equals-weight-always",
+      "feedback": {
+        "en": "This takes the tension as the pan's weight, $1 \\times 9.8 = 9.8$ N. But then the forces on the pan would cancel and it could not speed up. The pan's weight speeds up both bodies: $a = 9.8 \\div (6 + 1) = 1.4\\,\\text{m/s}^2$, and the string pulls the trolley with $T = 6 \\times 1.4 = 8.4$ N."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "8.4 N"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The string pulls the trolley with 8.4 N."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "0 N, because the pan falls freely"
+      },
+      "isCorrect": false,
+      "misconception": "hanging-mass-falls-freely",
+      "feedback": {
+        "en": "If the string went slack, nothing would pull the trolley and it would not move. The string stays tight because the pan drags the trolley along: $a = 9.8 \\div 7 = 1.4\\,\\text{m/s}^2$, less than $g$, and $T = 6 \\times 1.4 = 8.4$ N."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The string holds the pan up, so the pull in the string is the pan's weight."
+      },
+      "feedback": {
+        "en": "That is true only when the pan hangs still. Here it speeds up, so the upward pull must be less than its 9.8 N weight."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The pan is let go, so it drops like a falling body and the string goes slack."
+      },
+      "feedback": {
+        "en": "The pan is tied to the trolley, so it can only go down as fast as the trolley moves along. Its 9.8 N weight speeds up 7 kg, at $1.4\\,\\text{m/s}^2$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Both bodies share one acceleration, and the string is the only force along the table on the trolley."
+      },
+      "feedback": {
+        "en": "Right. $a = 9.8 \\div 7 = 1.4\\,\\text{m/s}^2$, and the trolley needs $6 \\times 1.4 = 8.4$ N to speed up at that rate."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "The pan's weight, 9.8 N, speeds up both bodies, $6 + 1 = 7$ kg, so $a = \\dfrac{9.8}{7} = 1.4\\,\\text{m/s}^2$. On the trolley, $T = m a = 6 \\times 1.4 = 8.4$ N. Taking $T$ as the pan's weight gives 9.8 N; taking the pan as falling freely gives 0 N."
+  },
+  "hints": [
+    {
+      "en": "Find the acceleration of both bodies first, then look at the forces on the trolley."
+    }
+  ],
+  "tags": [
+    "pulley-problems",
+    "exam-problem"
+  ],
+  "authoring": {
+    "status": "approved",
+    "flags": [
+      "P-144"
+    ],
+    "model": "claude-opus-5-5",
+    "reviewedBy": null
+  }
+}

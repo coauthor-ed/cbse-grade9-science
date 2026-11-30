@@ -1,0 +1,115 @@
+{
+  "id": "q-bank-054",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "topicId": "ocean-currents-gulf-stream",
+  "chapterId": "iesc1-ch13",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Four samples of ocean water are described. Sample P is warm with low salinity. Sample Q is warm with high salinity. Sample R is cold with low salinity. Sample S is cold with high salinity. Which sample sinks to the deepest level, and which stays nearest the surface?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Sample R sinks deepest and sample Q stays nearest the surface"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This uses temperature alone. Sample R is cold, but its low salinity makes it less dense than sample S."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Sample Q sinks deepest and sample R stays nearest the surface"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This uses salinity alone. Sample Q has high salinity, but it is warm, so it is less dense than sample S."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Sample S sinks deepest and sample P stays nearest the surface"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Sample S is both cold and salty, so it is the densest. Sample P is warm and not salty, so it is the least dense."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Sample P sinks deepest and sample S stays nearest the surface"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is the wrong way round. Warm, low salinity water is the least dense, so it stays near the surface."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Colder water is denser, and water with higher salinity is denser. Sample S has both, so it sinks to the deepest level. Sample P has neither, so it is the least dense and stays nearest the surface."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-054-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-054-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-054-03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Decide for each sample whether temperature makes it denser, and whether salinity makes it denser."
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Cold water and salty water are both denser, and sample S has both, so it sinks the most."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Only the temperature of the water decides whether it sinks, so the coldest sample sinks."
+      },
+      "feedback": {
+        "en": "Salinity also changes density. Sample R and sample S are equally cold, but sample S is saltier, so it is denser."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Only the salt decides whether water sinks, so the saltiest sample sinks."
+      },
+      "feedback": {
+        "en": "Temperature also changes density. Sample Q and sample S are equally salty, but sample S is colder, so it is denser."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "tags": [
+    "salinity",
+    "density",
+    "ocean-layers"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

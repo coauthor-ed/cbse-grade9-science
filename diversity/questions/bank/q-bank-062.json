@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-062",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "naming-and-hierarchy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A peacock is called mor in Hindi and mayil in Tamil. Why do scientists give it one scientific name?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Because local names are wrong" },
+      "isCorrect": false,
+      "feedback": { "en": "Local names are not wrong. They differ from region to region, and that causes confusion." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "So all readers mean one species" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. One name used all over the world lets people from any region know they mean the same species." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "To show where the bird lives" },
+      "isCorrect": false,
+      "feedback": { "en": "A scientific name gives the genus and the species, not the place where the bird lives." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Because Latin names are shorter" },
+      "isCorrect": false,
+      "feedback": { "en": "Length is not the reason. The point is one name that everybody shares." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "One bird has a different name in each language. If people from different regions discuss it, confusion may arise. A scientific name in two parts is used all over the world, so every reader knows which species is meant. Local names stay in use too."
+  },
+  "hints": [
+    { "en": "What problem do many local names cause?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["binomial-nomenclature"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

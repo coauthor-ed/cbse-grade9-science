@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-101",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch8",
+  "topicId": "isotopes-atomic-mass",
+  "bloomLevel": "apply",
+  "stem": { "en": "Boron has two isotopes: boron-10 (20%) and boron-11 (80%). Find the average atomic mass of boron in u, to one decimal place." },
+  "expectedValue": 10.8,
+  "tolerance": 0.05,
+  "unit": "u",
+  "wrongValues": [
+    { "value": 10.5, "feedback": { "en": "That is the simple average. Boron-11 is far more common, so it counts more." } },
+    { "value": 10.2, "feedback": { "en": "You swapped the percentages. Boron-11 is the 80% isotope." } }
+  ],
+  "explanation": { "en": "Multiply each mass by its percentage divided by 100, then add. $(10 \\times 20/100) + (11 \\times 80/100) = 2 + 8.8 = 10.8$ u. The average is close to 11, because most boron atoms are boron-11. No boron atom has a mass of 10.8 u." },
+  "hints": [
+    { "en": "Which isotope is more common? The average must be closer to its mass." }
+  ],
+  "tags": ["weighted-average", "isotopes", "boron"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

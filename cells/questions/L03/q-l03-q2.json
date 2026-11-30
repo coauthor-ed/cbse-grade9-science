@@ -19,8 +19,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "The membrane does not let the salt in. Y shrank because it lost something."
-      }
+        "en": "If salt had moved into Cell Y, would Y have got bigger or smaller?"
+      },
+      "misconception": "solute-crosses-membrane"
     },
     {
       "id": "b",
@@ -46,8 +47,9 @@
       },
       "isCorrect": false,
       "feedback": {
-        "en": "The first half is right, but salt does not cross the membrane."
-      }
+        "en": "Check which part of the solution crosses the membrane."
+      },
+      "misconception": "solute-crosses-membrane"
     }
   ],
   "correctOptionId": "c",
@@ -71,5 +73,32 @@
     "flags": [],
     "importBatchId": "sprint-duolingo-kurzgesagt",
     "reviewedAt": "2026-08-31T00:00:00.000Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The salt outside presses on the cell from all sides and squeezes it smaller."
+      },
+      "feedback": {
+        "en": "Salt does not press on a cell. Cell Y got smaller because it lost something from inside."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "In osmosis the dissolved salt spreads out, and the water simply follows it."
+      },
+      "feedback": {
+        "en": "In osmosis the water crosses the membrane. The salt stays where it is."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The membrane lets water through but not salt, so water moves to the side with more solute."
+      }
+    }
+  ],
+  "correctReasonId": "r3"
 }

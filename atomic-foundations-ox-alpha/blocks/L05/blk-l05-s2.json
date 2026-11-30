@@ -5,11 +5,18 @@
   "options": [
     {
       "id": "a",
-      "text": "About the same, because protons decide the charge of an atom and not its mass."
+      "text": "About the same, because protons decide the charge of an atom and not its mass.",
+      "feedback": {
+        "en": "Protons do decide the charge, but they also have mass. Almost all the mass of a hydrogen atom is its one proton. So the number of protons cannot be left out when you compare how heavy two atoms are."
+      }
     },
     {
       "id": "b",
-      "text": "About twice as heavy, because two protons should have twice the mass of one."
+      "text": "About twice as heavy, because two protons should have twice the mass of one.",
+      "misconception": "mass-from-protons-only",
+      "feedback": {
+        "en": "This counts only the protons, as if the nucleus held nothing else. The observation will test whether that is true."
+      }
     },
     {
       "id": "c",
@@ -21,6 +28,35 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Nearly all the mass is in the nucleus, and the nucleus might hold something besides protons."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Helium has two protons and hydrogen has one, so helium has twice the mass."
+      },
+      "feedback": {
+        "en": "This counts only the protons. It would be right if the nucleus held nothing else, and that is exactly what the observation tests."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The electrons add the extra mass."
+      },
+      "feedback": {
+        "en": "An electron has only about 1/1836 of the mass of a hydrogen atom, so two electrons add almost nothing. The extra mass cannot come from the electrons."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

@@ -19,23 +19,29 @@
       "text": {
         "en": "So was already taken by sulfur, so sodium had to use other letters."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sulphur's symbol is S, so So was never taken. Sodium is Na because of its Latin name, natrium."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Symbols are chosen at random, so there is no reason for it."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each symbol comes from the name of its element, English or older Latin. That is why Na for natrium, K for kalium and Fe for ferrum all make sense."
+      }
     }
   ],
   "correctOptionId": "a",
   "explanation": {
-    "en": "Some symbols come from an older Latin name, and natrium gives Na. Sulfur does not use So: its symbol is S. Symbols are not random either: each one comes from a name of the element."
+    "en": "Some symbols come from an older Latin name, and natrium gives Na. Sulphur does not use So: its symbol is S. Symbols are not random either: each one comes from a name of the element, in English or in Latin."
   },
   "hints": [
     {
-      "en": "Think of the seven old names in the last slide."
+      "en": "Think of the old Latin names you have just seen."
     }
   ],
   "tags": [
@@ -46,6 +52,7 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
   }
 }

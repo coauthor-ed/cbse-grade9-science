@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-045",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "chapterId": "iesc1-ch8",
+  "topicId": "bohr-stability",
+  "bloomLevel": "understand",
+  "prompt": { "en": "Bohr said that an electron moving in a shell does not lose energy. Why is this rule called a postulate? In your answer, say what a postulate is, which older rule it goes against, and why scientists kept it." },
+  "rubric": [
+    {
+      "id": "no-proof",
+      "label": { "en": "Says a postulate is a statement taken as true without proof (Bohr could not prove it)" },
+      "level1": { "en": "Did Bohr prove his rule, or did he assume it?" },
+      "clue": { "en": "A postulate is not proved. It is accepted as true so that we can build on it." },
+      "level2Template": { "en": "A postulate is a statement that is taken as true without ___." },
+      "accepted": ["proof", "proving it", "being proved", "a proof"]
+    },
+    {
+      "id": "against-old-rule",
+      "label": { "en": "Says the rule goes against older physics: an accelerating charge gives out light and loses energy" },
+      "level1": { "en": "What did older physics say about a charged particle moving in a circle?" },
+      "clue": { "en": "An electron in a circle is accelerating, and older physics says an accelerating charge gives out light." },
+      "level2Template": { "en": "Older physics says an accelerating ___ gives out light and loses energy." },
+      "accepted": ["charge", "charged particle", "electron", "charged electron"]
+    },
+    {
+      "id": "kept-it-worked",
+      "label": { "en": "Says it was kept because it worked: it explained experiments and why atoms are stable" },
+      "level1": { "en": "If the rule could not be proved, why did scientists not throw it away?" },
+      "clue": { "en": "Bohr's model explained many experiments, and it explained why atoms last." },
+      "level2Template": { "en": "It was kept because it explained many experiments and why atoms are ___." },
+      "accepted": ["stable", "stable and do not collapse", "lasting", "not collapsing"]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "What a postulate is" }, "text": { "en": "A postulate is a statement that is taken as true without ___." }, "rubricId": "no-proof" },
+    { "eyebrow": { "en": "The older rule" }, "text": { "en": "Older physics says an accelerating ___ gives out light and loses energy, so Bohr's rule was a bold step." }, "rubricId": "against-old-rule" },
+    { "eyebrow": { "en": "Why it was kept" }, "text": { "en": "It was kept because it explained many experiments and why atoms are ___." }, "rubricId": "kept-it-worked" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "mode": "full-answer",
+  "explanation": { "en": "A postulate is taken as true without proof, and Bohr could not prove his rule. It even goes against older physics, which says an accelerating charge gives out light and loses energy. Scientists kept it because it worked: it explained many experiments, and it explained why atoms are stable." },
+  "hints": [
+    { "en": "Was the rule proved, or assumed?" },
+    { "en": "What should an electron moving in a circle do, by older physics?" },
+    { "en": "What did the rule help to explain?" }
+  ],
+  "tags": ["bohr-model", "postulate"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "approved", "flags": [], "reviewedAt": "2026-11-19" }
+}

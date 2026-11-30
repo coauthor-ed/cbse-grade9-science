@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-080",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "power-and-energy-rate",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A farm pump lifts water from a well $12\\ \\mathrm{m}$ deep. The water leaves the pipe at ground level at $4\\ \\mathrm{m/s}$. The pump moves $300\\ \\mathrm{kg}$ of water each minute. The water starts at rest. Ignore friction and other losses. Take $g = 10\\ \\mathrm{m/s^2}$. Find the least power the pump must give the water, in watts."
+  },
+  "expectedValue": 640,
+  "tolerance": 1,
+  "unit": "W",
+  "explanation": {
+    "en": "Each minute the pump gives the water two kinds of energy. Potential: $300 \\times 10 \\times 12 = 36000\\ \\mathrm{J}$. Kinetic: $\\frac{1}{2} \\times 300 \\times 4^2 = 2400\\ \\mathrm{J}$. Total work each minute: $38400\\ \\mathrm{J}$. Power $= 38400 / 60 = 640\\ \\mathrm{W}$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-080.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "The water gains height and it gains speed. Both need work."
+    },
+    {
+      "en": "Find the potential and kinetic energy given to $300\\ \\mathrm{kg}$ of water."
+    },
+    {
+      "en": "Power is work divided by time. One minute is $60\\ \\mathrm{s}$."
+    }
+  ],
+  "tags": [
+    "power",
+    "potential-energy",
+    "kinetic-energy"
+  ],
+  "estimatedTimeSec": 150,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 600,
+      "feedback": {
+        "en": "This leaves out the kinetic energy of the water. It leaves the pipe at $4\\ \\mathrm{m/s}$."
+      }
+    },
+    {
+      "value": 38400,
+      "feedback": {
+        "en": "This is the work each minute. Divide by $60\\ \\mathrm{s}$ to get power."
+      }
+    },
+    {
+      "value": 680,
+      "feedback": {
+        "en": "This leaves out the half in kinetic energy. Use $\\frac{1}{2}mv^2$."
+      }
+    }
+  ]
+}

@@ -40,6 +40,12 @@
       "isCorrect": false,
       "feedback": {
         "en": "No. Smooth muscle is involuntary, but it makes slow, continuous movements such as digestion, not the lifelong rhythm of a heartbeat."
+      },
+      "misconception": "tis-involuntary-muscle-all-same",
+      "whatIf": {
+        "text": {
+          "en": "Suppose smooth muscle drove the heart: it makes slow, continuous squeezes. What would that do to a steady beat?"
+        }
       }
     },
     {
@@ -76,5 +82,32 @@
     "importBatchId": "sprint-duolingo-kurzgesagt",
     "convertedFrom": "semantic-descriptive@1",
     "reviewedAt": "2026-08-31T00:00:00.000Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The strongest muscle is best for any job, so skeletal muscle fits."
+      },
+      "feedback": {
+        "en": "Skeletal muscle is under your control. This organ works without conscious control."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Only cardiac muscle beats in a rhythm all through life without tiring."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Any muscle that works on its own can keep up a lifelong beat."
+      },
+      "feedback": {
+        "en": "Smooth muscle works on its own too, but it makes slow, continuous movements, not a heartbeat."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

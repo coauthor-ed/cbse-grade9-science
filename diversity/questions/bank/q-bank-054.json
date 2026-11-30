@@ -1,0 +1,25 @@
+{
+  "id": "q-bank-054",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "vertebrate-classes",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Is each statement about the backbone and the skull true or false?"
+  },
+  "statements": [
+    { "id": "1", "text": { "en": "The backbone protects the spinal cord, which runs inside it." }, "isTrue": true },
+    { "id": "2", "text": { "en": "The spinal cord runs along the outside of the backbone." }, "isTrue": false },
+    { "id": "3", "text": { "en": "The skull, at the front end of the backbone, protects the brain." }, "isTrue": true },
+    { "id": "4", "text": { "en": "Every animal with hard parts inside its body has a backbone." }, "isTrue": false }
+  ],
+  "explanation": {
+    "en": "The backbone supports the body. The spinal cord runs inside it, so the backbone protects it. The skull at its front end protects the brain. Hard parts inside do not always mean a backbone: a starfish has hard plates inside and no backbone."
+  },
+  "hints": [
+    { "en": "Think of a starfish when you judge the last statement." }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["vertebrates", "backbone"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

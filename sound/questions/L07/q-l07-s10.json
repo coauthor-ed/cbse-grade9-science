@@ -26,7 +26,14 @@
       "text": {
         "en": "6000 m, because a higher frequency travels four times faster."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "sound-speed-set-by-source",
+      "probe": {
+        "en": "Think of the 1500 m/s used for seawater on the sonar slide. What set that speed: the pulse the ship sends, or the water it travels through?"
+      },
+      "feedback": {
+        "en": "The speed of sound is set by the medium, not by the source. In the same seawater every frequency travels at 1500 m/s, so the same 2.0 s echo gives the same depth. The way down takes half of 2.0 s, which is 1.0 s, so the depth is $1500 \\times 1.0 = 1500$ m."
+      }
     },
     {
       "id": "d",
@@ -40,6 +47,33 @@
   "explanation": {
     "en": "In one medium, all frequencies travel at the same speed. The echo time is the same, so the depth is the same: 1500 m."
   },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The seawater sets the speed of sound, not the pulse. The same speed and the same echo time give the same depth."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A pulse that vibrates four times as fast also moves through the water four times as fast, so in the same time it reaches four times as deep."
+      },
+      "feedback": {
+        "en": "In the same water the speed $v$ stays the same. Use $v = \\lambda \\times \\nu$: if $\\nu$ goes up four times, what must $\\lambda$ do?"
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Changing the frequency changes the sound, so the old working no longer holds and the depth cannot be found."
+      },
+      "feedback": {
+        "en": "The echo time is known and the water is the same. What else would you need to work out the depth?"
+      }
+    }
+  ],
+  "correctReasonId": "r1",
   "hints": [
     {
       "en": "Does the speed of sound in seawater depend on the frequency?"

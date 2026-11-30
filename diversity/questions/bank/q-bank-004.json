@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-004",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "biodiversity-and-grouping",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "At a lake, Meera sees a fish, a frog and a water bird. What does this sighting show about the three?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They are close relatives" },
+      "isCorrect": false,
+      "feedback": { "en": "A shared place does not show a family link. Relatives share inherited features." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "They have similar bodies" },
+      "isCorrect": false,
+      "feedback": { "en": "The sighting says nothing about their bodies. A fish, a frog and a bird have very different body coverings." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "They share a habitat" },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. Seeing them at one lake shows only that they use the same place." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They eat the same food" },
+      "isCorrect": false,
+      "feedback": { "en": "Living in one place does not tell you what each one eats." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Seeing three animals at one lake shows that they share a place to live. It does not show that they are relatives, have similar bodies or eat the same food. Shared inherited features point to relatives, and a shared place does not."
+  },
+  "hints": [
+    { "en": "What does the sighting actually tell you, and nothing more?" }
+  ],
+  "estimatedTimeSec": 60,
+  "tags": ["grouping", "habitat"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

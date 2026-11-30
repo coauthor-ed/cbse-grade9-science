@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-048",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "human-reproductive-systems",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "The testes make sperm. What else do the testes do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "They store urine until it leaves the body."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Urine is stored in the urinary bladder, not in the testes."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "They add a fluid that nourishes the sperm."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That fluid comes from glands such as the seminal vesicles and the prostate."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "They keep the sperm cooler than the body."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The scrotum, the pouch of skin around the testes, keeps them cooler."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "They make a hormone that brings the changes of puberty."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The testes make a hormone that controls sperm production and causes the body changes seen in boys at puberty."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The testes make sperm. They also make a hormone, a chemical that controls body functions. This hormone controls sperm production and causes the physical changes seen in boys during puberty. The scrotum keeps the testes cool, and glands add fluid to the sperm."
+  },
+  "hints": [
+    {
+      "en": "The testes have two jobs. One is making sperm."
+    },
+    {
+      "en": "Think about the body changes boys go through at puberty."
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 2026-11-19: replaced the seminal-vesicle fluid item (repeat of L07 s03 category) with the testes' hormone (source 11.5.2); key d"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

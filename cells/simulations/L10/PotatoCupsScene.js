@@ -1,6 +1,6 @@
 // PotatoCupsScene - blk-l10-n02. Four beakers of water, each with a peeled potato cup. Beat 0: the set-up: A empty, B sugar,
-// C salt, D boiled with sugar. Beat 1: Wait 2 hours: water gathers in B and C. Beat 2: A lit: no water, the comparison.
-// Beat 3: D lit: the cells are dead, no water gathers. Book result, drawn. Control name: Wait 2 hours.
+// C salt, D boiled with sugar. Beat 1: Wait 2 hours: water gathers in B and C. Beat 2: A lit: no water (titles ask, n04/n05 hold the why).
+// Beat 3: D lit: no water gathers. Book result, drawn. Control name: Wait 2 hours.
 import { SvgScene } from 'simulations/base/kit/SimSvg.js';
 import { PLANT_COLOR_MAP, label, ctlBar, stroke, anim } from '../shared/PlantArt.js';
 import { cwFrame, T, mx, n1, rnd, soluteDot } from '../shared/CellWorld.js';
@@ -86,7 +86,7 @@ export class PotatoCupsScene extends SvgScene {
     if (!P) s += `<g data-anim="title">${this._title()}</g>`;
     return { svg: cwFrame(st, 'pc', s) };
   }
-  _title() { return label(this.sv.W / 2, 30, ['Four potato cups', this._u > 0.5 ? 'Water gathers in B and C' : 'Start of the test', 'Cup A: the comparison', 'Cup D: boiled cells, no osmosis'][this.stepIndex], { size: 22, display: true }); }
+  _title() { return label(this.sv.W / 2, 30, ['Four potato cups', this._u > 0.5 ? 'Water gathers in B and C' : 'Start of the test', 'Cup A: nothing added', 'Cup D: boiled, with sugar'][this.stepIndex], { size: 22, display: true }); }
   animate(st, t) {
     if (this.stepIndex !== 1 || !this._go) return;
     this._u = Math.min(1, t / 2.2);

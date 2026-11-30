@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-081",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "second-law-and-weight",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "How does the acceleration of an object depend on the net force and on the mass?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Falls with F, grows with m"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "It is the other way. A larger force gives a larger acceleration, and a larger mass gives a smaller one."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Grows with F, falls with m"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The acceleration is proportional to the net force and inversely proportional to the mass."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Grows with both F and m"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A larger mass makes it harder to speed up the object, so the acceleration falls."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It depends on F only"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The mass matters too. The same force gives a heavy cart a smaller acceleration than a light one."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Newton's second law says a = F / m. So the acceleration grows with the net force and falls as the mass grows."
+  },
+  "hints": [
+    {
+      "en": "Look at a = F / m. What happens to a if F grows? What if m grows?"
+    }
+  ],
+  "tags": [
+    "second-law-of-motion"
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:15.680Z"
+  }
+}

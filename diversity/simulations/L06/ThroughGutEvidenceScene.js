@@ -60,7 +60,7 @@ export class ThroughGutEvidenceScene extends SvgScene {
       g += `<path d="M${m + 18} ${y}H${px}" ${stroke(mx(DARK, lc('red'), 0.25), P ? 36 : 46)}/><path d="M${m + 18} ${y}H${px}" ${stroke(mx(lc('sea'), lc('white'), 0.3), P ? 14 : 18)}/>`;
       g += `<g data-anim="w"></g>`;
       const ta = y - h / 2, tb = y + h / 2;
-      g += tag(P ? 54 : 80, ta - 44, m + 2, y - 2, 'Mouth') + tag(W - (P ? 50 : 80), ta - 44, W - m - 2, y - 2, 'Anus');
+      g += `<g data-narr="mouth">${tag(P ? 54 : 80, ta - 44, m + 2, y - 2, 'Mouth')}</g><g data-narr="anus">${tag(W - (P ? 50 : 80), ta - 44, W - m - 2, y - 2, 'Anus')}</g>`;
       g += tag(P ? 106 : 170, tb + 50, m + 34, y + 12, 'Pharynx') + tag(W * 0.62, tb + 50, W * 0.56, y + 9, 'Intestine');
       g += seaLabel(W / 2, ta - 46, 'Two openings', { size: P ? 17 : 19 });
     }

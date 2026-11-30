@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-073",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "tissue-culture-uses",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Sipra Guha Mukherjee and S. C. Maheshwari grew a complete plant from which part of a flower?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The petal"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. Their work used the part of the flower that makes pollen grains."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A seed"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. A seed is not needed. They grew the plant by tissue culture from a part of the flower."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The flower stalk"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. They used the part of the flower that makes pollen grains."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The anther"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The anther makes pollen grains. They grew a complete plant from it by anther culture."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The two scientists grew a complete plant by anther culture. The anther is the part of a flower that makes pollen grains. They used an artificial nutrient medium under controlled laboratory conditions."
+  },
+  "hints": [
+    {
+      "en": "Which part of a flower makes pollen grains?"
+    }
+  ],
+  "tags": [
+    "tissue culture"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer E 2026-11-19: key d; source chapter lines 366-372 (anther culture); anther makes pollen grains is from lesson block blk-l10-n01"
+    ],
+    "reviewedAt": "2026-11-19T13:44:26.790Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

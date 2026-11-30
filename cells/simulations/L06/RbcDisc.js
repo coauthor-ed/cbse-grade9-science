@@ -38,7 +38,7 @@ export class RbcDisc extends SvgScene {
     if (step === 0) {
       const q = rnd(4), L = P ? 8 : 12; for (let i = 0; i < L; i++) { const a = i / L * 6.283, x = W / 2 + Math.cos(a) * W * 0.42 * (0.8 + q() * 0.3), y = H / 2 + Math.sin(a) * H * 0.42 * (0.8 + q() * 0.3); g += `<g opacity=".82">${disc(x, y, P ? 34 : 44, 0.5 + q() * 0.4, q() * 60 - 30)}</g>`; }
       const R = P ? 118 : 150, cx = W / 2, cy = H / 2 - 4;
-      g += disc(cx, cy, R, 0.7, -8);
+      g += `<g data-narr="rbc">${disc(cx, cy, R, 0.7, -8)}</g>`;
       g += label(cx, cy + 6, 'No nucleus', { size: P ? 16 : 18 });
       g += label(W / 2, 26, 'Mature red blood cells', { size });
     }
@@ -49,7 +49,7 @@ export class RbcDisc extends SvgScene {
         const d = dumbbell(cx, cy, w, h), nu = i === 0, nr = h * 0.72;
         g += `<path d="${d}" transform="translate(4 8)" style="fill:${T('strata-6')};opacity:.18;filter:url(#cw-blur3)"/><path d="${d}" style="fill:${mx(R0, 'elev-peak', 18)};stroke:${DEEP};stroke-width:4"/>`;
         const keep = keepD(cx, cy);
-        g += dots(cx, cy, w, h * 1.2, nu ? 46 : 150, (x, y) => keep(x, y) && (!nu || Math.hypot(x - cx, y - cy) > nr + 8));
+        g += `<g data-narr="haemoglobin">${dots(cx, cy, w, h * 1.2, nu ? 46 : 150, (x, y) => keep(x, y) && (!nu || Math.hypot(x - cx, y - cy) > nr + 8))}</g>`;
         if (nu) g += nucleus(cx, cy, nr, { pores: false });
         g += label(cx, cy + (P ? -h - 22 : h + 56), nu ? 'If it kept a nucleus' : 'Mature cell: no nucleus', { size });
       });

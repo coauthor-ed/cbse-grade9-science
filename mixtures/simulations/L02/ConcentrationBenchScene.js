@@ -122,6 +122,17 @@ export class ConcentrationBenchScene extends SimScene {
     else this._cylinder(ctx, c);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. The mass bench (predict,
+  // S_ADD, S_MM): the bar with its labels and bracket (x 34, y 66, h 34; "10 g salt" at y 48,
+  // the water/whole labels at y 83, the bracket at y 110..117, the whole label to x ~640) and
+  // the reading card (READ 424,150,240,136). The flask and cylinder beats name no part.
+  narrParts() {
+    if (this._setup || this.stage <= S_MM) {
+      return { 'bar': [22, 28, 630, 101], 'reading': [412, 138, 264, 160] };
+    }
+    return {};
+  }
+
   // -- by mass -----------------------------------------------------------------------------------
 
   _massBench(ctx, c) {

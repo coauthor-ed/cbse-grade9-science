@@ -12,28 +12,44 @@
       "text": {
         "en": "The hard strike sounds higher, because its frequency is higher."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "misconception": "louder-means-higher",
+      "probe": {
+        "en": "It is the same bell, only struck harder. Did the harder strike change how many times each second the bell vibrates, or how far the density swings from the average?"
+      },
+      "feedback": {
+        "en": "A harder strike makes the bell vibrate further from its place, not more times each second. That bigger change in density is heard as loudness. The pitch of the bell stays the same."
+      }
     },
     {
       "id": "b",
       "text": {
         "en": "The hard strike sounds louder, because its amplitude is larger."
       },
-      "isCorrect": true
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The hard strike sounds louder, and the pitch stays the same."
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "Both sound the same, because you stand at the same distance."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Standing at the same distance keeps that one thing equal. But the two waves leave the bell with different changes in density. What does that change set?"
+      }
     },
     {
       "id": "d",
       "text": {
         "en": "The soft strike sounds louder, because a small wave loses less energy."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "Both waves travel the same 4 m, and the one with the larger amplitude starts with more energy. Which wave arrives with the bigger change in density?"
+      }
     }
   ],
   "correctOptionId": "b",
@@ -59,5 +75,32 @@
     "flags": [],
     "reviewedAt": "2026-10-21T17:55:53.398Z",
     "reviewedBy": "review-bar"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Hitting the bell harder makes it vibrate faster, so the frequency goes up."
+      },
+      "feedback": {
+        "en": "A harder strike makes the bell swing further, not more times each second. The same bell keeps the same frequency."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The hard strike makes the density change three times as much, a larger amplitude, and amplitude is heard as loudness."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "You stand 4 m away both times, so what you hear depends only on the distance."
+      },
+      "feedback": {
+        "en": "Distance matters, but here it is the same both times. What changed between the strikes is the change in density."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

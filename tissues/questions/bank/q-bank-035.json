@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-035",
+  "type": "sequence-order@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "meristem-to-permanent-cells",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A cell near an onion root tip becomes a permanent cell. Put these steps in order, first to last."
+  },
+  "items": [
+    {
+      "id": "step-divide",
+      "text": {
+        "en": "The small cell near the tip divides again and again."
+      }
+    },
+    {
+      "id": "step-left",
+      "text": {
+        "en": "New cells form near the tip and the cell is left farther back."
+      }
+    },
+    {
+      "id": "step-stop",
+      "text": {
+        "en": "The cell stops dividing, grows bigger and gets a large vacuole."
+      }
+    },
+    {
+      "id": "step-job",
+      "text": {
+        "en": "The cell changes in structure to suit one job, such as support."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-divide",
+    "step-left",
+    "step-stop",
+    "step-job"
+  ],
+  "explanation": {
+    "en": "A cell near the tip is a meristem cell and divides again and again. As new cells form, it is left farther from the tip. There it stops dividing, grows bigger and large vacuoles appear. It then changes in structure and function for one job, such as support, transport or storage. It is now a permanent cell."
+  },
+  "estimatedTimeSec": 75,
+  "hints": [
+    {
+      "en": "A cell must first be formed, and left behind, before it can change for a job."
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-025 writer C 2026-11-19: order divide, left behind, stops and grows (vacuole), changes for a job; source chapter lines 203-211 plus lesson L05 s1, s8"
+    ],
+    "reviewedAt": "2026-11-19T13:44:22.171Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

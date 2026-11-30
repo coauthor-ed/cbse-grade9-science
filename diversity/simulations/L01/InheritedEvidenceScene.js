@@ -68,10 +68,10 @@ export class InheritedEvidenceScene extends SvgScene {
     const rowY = 158, n = 5, cw = (W - 24) / n, sc = Math.min(1.5, cw / 94);
     for (let i = 0; i < n; i++) {
       const x = 12 + cw * i + cw / 2 - 4, bill = m + (i - 2) * 1.2;
-      s += bird(x, rowY, sc, bill);
+      s += `<g data-narr="bird">${bird(x, rowY, sc, bill)}`;
       const k = YOUNG[i];
       let dots = ''; for (let j = 0; j < k; j++) dots += `<circle cx="${(x + 3 + (j - (k - 1) / 2) * 13).toFixed(1)}" cy="${rowY + 22}" r="5" style="fill:${bc('sparrow')}"/>`;
-      s += dots;
+      s += dots + '</g>';
     }
     s += P ? words(W / 2, rowY + 46, 'Dots show young left.', { size: 14, ink: bc('ink') }) + words(W / 2, rowY + 66, 'Thicker bills crack more seeds.', { size: 14, ink: bc('ink') })
       : words(W / 2, rowY + 52, 'Dots show young left. Thicker bills crack more seeds.', { size: 15, ink: bc('ink') });
@@ -90,9 +90,9 @@ export class InheritedEvidenceScene extends SvgScene {
     const W = st.W, H = st.H, P = st.portrait;
     let s = PLATE(4, 4, W - 8, H - 12, { fill: bc({ a: 'strata1', b: 'elevPeak', t: 0.6 }) });
     const bx = W / 2, by = H - 96, lx = W * 0.25, rx = W * 0.75, ty = P ? 190 : 170;
-    s += `<path d="M${bx} ${by - 56}Q${bx} ${by - 150} ${lx} ${ty + 34}M${bx} ${by - 56}Q${bx} ${by - 150} ${rx} ${ty + 34}" style="fill:none;stroke:${bc('bark')};stroke-width:12;stroke-linecap:round"/>`;
+    s += `<path data-narr="line" d="M${bx} ${by - 56}Q${bx} ${by - 150} ${lx} ${ty + 34}M${bx} ${by - 56}Q${bx} ${by - 150} ${rx} ${ty + 34}" style="fill:none;stroke:${bc('bark')};stroke-width:12;stroke-linecap:round"/>`;
     const q = P ? 1.15 : 1.5;
-    s += bird(bx - 10, by, q * 1.05, 7);
+    s += `<g data-narr="line">${bird(bx - 10, by, q * 1.05, 7)}</g>`;
     s += bird(lx - 10, ty, q, 15) + bird(rx - 10, ty, q, 3.6);
     s += words(lx, ty - 66, 'Thick bill', { size: 16, ink: bc('ink') });
     s += words(rx, ty - 66, 'Thin bill', { size: 16, ink: bc('ink') });

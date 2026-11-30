@@ -1,0 +1,75 @@
+{
+  "id": "q-l03-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "On a hot summer night it feels hot inside a concrete house, but cool inside a nearby house with thick mud and wooden walls. What explains the difference?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Mud walls reflect the moonlight away from the room"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Moonlight brings very little heat, so reflecting it changes nothing."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Sunlight keeps reaching the concrete roof after dark"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "There is no sunlight after sunset. The heat was stored during the day."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Mud walls are paler, so they reflect the night heat"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Colour matters for sunlight arriving. At night the heat is already stored."
+      },
+      "probe": {
+        "en": "After sunset, is there any sunlight left for the walls to reflect? So what can the colour of the walls do at night?"
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Concrete gives out more of its stored heat at night"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Concrete re-radiates the heat it stored, and thick mud and wood give out less."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "All objects radiate heat. At night the concrete re-radiates the heat it stored during the day, so the room stays hot. Thick mud and wooden walls re-radiate less, so the room stays cool."
+  },
+  "hints": [
+    {
+      "en": "There is no sunlight at night, so think about heat that the walls already hold."
+    }
+  ],
+  "tags": [
+    "night-radiation",
+    "stored-heat",
+    "concrete",
+    "mud-and-wood"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:18:45.721Z",
+    "reviewedBy": "review-bar"
+  }
+}

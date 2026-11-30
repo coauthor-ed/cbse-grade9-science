@@ -2,7 +2,7 @@
   "id": "blk-l06-s1",
   "type": "content-block@1",
   "markdown": {
-    "en": "# Why Does an Atom Not Collapse?\n\n<!-- STEP id=\"orbit\" -->\n## A Picture That Looks Safe\n\nIn Rutherford's model, electrons revolve around the nucleus as planets go around the Sun. That picture seems safe, because the Earth has been going around the Sun for billions of years. But an electron has a charge, and this makes its case different.\n\n<!-- STEP id=\"physics\" -->\n## A Moving Charge Gives Out Light\n\nYou learnt in the chapter on motion that a particle moving in a circle is always changing direction, which means it is accelerating. Older physics says that an accelerating charged particle gives out light, and light carries energy away.\n\nThe Sun's pull only turns the Earth, so the Earth keeps its energy. The electron's trouble is not the pull on it: it is the light it gives out because it has a charge.\n\n<!-- STEP id=\"spiral\" -->\n## The Electron Should Spiral In\n\nAn electron that loses energy moves closer to the nucleus, so its path becomes a spiral. It should fall into the nucleus in a tiny fraction of a second, and every atom should collapse. But atoms are stable, which is why the matter around you stays as it is.\n\n**Rutherford's model cannot explain why atoms are stable, so it cannot be completely correct.**"
+    "en": "# Why Does an Atom Not Collapse?\n\n<!-- STEP id=\"orbit\" -->\n<!-- CUE:focus.all -->\n## A Picture That Looks Safe\n\nIn Rutherford's model, electrons revolve around the nucleus as planets go around the Sun. That picture seems safe, because the Earth has been going around the Sun for billions of years. But an electron has a charge, and this makes its case different.\n\n<!-- STEP id=\"physics\" -->\n<!-- CUE:focus.all -->\n## A Moving Charge Gives Out Light\n\nYou learnt in the chapter on motion that a particle moving in a circle is always changing direction, which means it is accelerating. Older physics says that an accelerating charged particle gives out light, and light carries energy away.\n\nThe Sun's pull only turns the Earth, so the Earth keeps its energy. The electron's trouble is not the pull on it: it is the light it gives out because it has a charge.\n\n<!-- STEP id=\"spiral\" -->\n## The Electron Should Spiral In\n\nAn electron that loses energy moves closer to the nucleus, so its path becomes a spiral. It should fall into the nucleus in a tiny fraction of a second, and every atom should collapse. But atoms are stable, which is why the matter around you stays as it is.\n\n**Rutherford's model cannot explain why atoms are stable, so it cannot be completely correct.**"
   },
   "simulation": {
     "src": "simulations/L06/SpiralDeathScene.js",
@@ -12,6 +12,46 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": "physics",
+      "ask": {
+        "en": "The electron keeps giving out light, and light carries energy away. What happens to its path?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "en": "It moves outwards, away from the nucleus."
+          },
+          "reply": {
+            "en": "Giving out light means giving out energy, so the electron has less energy, not more. An electron with less energy moves closer to the nucleus, not further from it."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "en": "It shrinks into a spiral towards the nucleus."
+          },
+          "reply": {
+            "en": "Yes. Each flash of light takes energy away, so the electron has less of it and moves a little closer to the nucleus. The path becomes a spiral. The next part shows what that means for the atom."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "en": "It stays the same circle."
+          },
+          "reply": {
+            "en": "If the path stayed the same, the electron would not be losing energy. But the light it gives out carries energy away, and an electron that keeps losing energy cannot keep the same circle."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ]
 }

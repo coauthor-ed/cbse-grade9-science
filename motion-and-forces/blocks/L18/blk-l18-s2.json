@@ -10,7 +10,8 @@
   "options": [
     {
       "id": "a",
-      "text": "Pull with a force equal to the box's weight."
+      "text": "Pull with a force equal to the box's weight.",
+      "misconception": "movable-pulley-full-weight"
     },
     {
       "id": "b",
@@ -22,11 +23,44 @@
     }
   ],
   "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The string you pull is one string, and the one string you pull has to hold up the whole box."
+      },
+      "feedback": {
+        "en": "Look at what holds the movable pulley up. The string passes under it, so there is a piece of string on each side, and both pieces pull up on the pulley, not only the piece that leads to your hand."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The pulley hangs on two pieces of string, one on each side, and both of them pull it up."
+      },
+      "feedback": {
+        "en": "Right. The tied piece pulls up on the pulley as well as your piece, because they are parts of one string, so your hand is not the only thing holding the box up."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Two pulleys in the string means the string has more work to do, so you must pull harder."
+      },
+      "feedback": {
+        "en": "An extra pulley does not add to the pull. The fixed pulley only turns the string round so you can pull it down. What matters is how many pieces of string hold the movable pulley up."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "model": "claude-sonnet-5",
     "reviewedBy": null,
-    "reviewedAt": "2026-08-20T04:37:11.586Z"
+    "reviewedAt": "2026-08-20T04:37:11.586Z",
+    "flags": [
+      "P-144"
+    ]
   },
   "deferVerdict": true
 }

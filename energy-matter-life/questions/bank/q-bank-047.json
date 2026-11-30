@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-047",
+  "type": "statement-judgment@1",
+  "difficulty": "olympiad",
+  "bloomLevel": "evaluate",
+  "topicId": "winds-local-planetary",
+  "chapterId": "iesc1-ch13",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Two Earth-sized planets both have an atmosphere and both rotate like the Earth. One planet is covered only by ocean and the other only by land. Mark each statement true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "On both planets the Sun heats the equator more than the poles, so a low pressure belt can form near the equator."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "The ocean planet has no planetary winds, because it has no land to heat unevenly."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Planetary winds come from the heating difference between the equator and the poles. That difference exists with or without land."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "On the land planet, winds blow straight from high pressure to low pressure, because land does not turn the wind."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "The rotation of a planet deflects its winds, whatever the surface is. Winds curve to the right in the Northern Hemisphere and to the left in the Southern Hemisphere."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Land and sea breezes could not form on the ocean planet, because they need land and water side by side."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Uneven heating between the equator and the poles makes pressure belts, and the rotation of the planet curves the winds, on both planets. Land and sea breezes come from the uneven heating of land and water, so they need both."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-047-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-047-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-047-03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Ask for each statement what causes that wind: heating between equator and poles, rotation, or land next to water."
+    }
+  ],
+  "tags": [
+    "planetary-winds",
+    "uneven-heating",
+    "deflection"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

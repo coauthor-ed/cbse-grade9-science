@@ -1,0 +1,27 @@
+{
+  "id": "q-bank-034",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "seed-plants-and-flowers",
+  "bloomLevel": "apply",
+  "stem": { "en": "Sort each clue into monocot or dicot. Veins are a usual clue; the seed is the firmer one." },
+  "categories": [
+    { "id": "monocot", "label": { "en": "Monocot: usually parallel veins" } },
+    { "id": "dicot", "label": { "en": "Dicot: usually net veins" } }
+  ],
+  "chips": [
+    { "id": "chip-grass", "text": { "en": "Grass leaf" }, "correctCategoryId": "monocot" },
+    { "id": "chip-maize", "text": { "en": "Maize leaf" }, "correctCategoryId": "monocot" },
+    { "id": "chip-one-cotyledon", "text": { "en": "A seed with one cotyledon" }, "correctCategoryId": "monocot" },
+    { "id": "chip-bean", "text": { "en": "Bean leaf" }, "correctCategoryId": "dicot" },
+    { "id": "chip-pea", "text": { "en": "Pea leaf" }, "correctCategoryId": "dicot" },
+    { "id": "chip-two-cotyledons", "text": { "en": "A seed with two cotyledons" }, "correctCategoryId": "dicot" }
+  ],
+  "explanation": { "en": "Grass and maize are monocots and usually have parallel veins. Bean and pea are dicots and usually have veins in a net. Vein pattern has exceptions. A cotyledon is a seed leaf, so the seed gives the firmer answer: one cotyledon for a monocot, two for a dicot." },
+  "hints": [
+    { "en": "Mono means one and di means two. One or two of what, inside the seed?" }
+  ],
+  "tags": ["monocot", "dicot", "venation", "cotyledon"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

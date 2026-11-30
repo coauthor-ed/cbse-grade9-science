@@ -25,6 +25,30 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "wrongValues": [
+    {
+      "value": 2,
+      "tol": 0,
+      "feedback": {
+        "en": "2 matches the number of aluminium ions, but the oxide ions are not matched one for one. 2 oxide ions carry only 4 negative charges, so 2 positive charges would be left over."
+      }
+    },
+    {
+      "value": 6,
+      "tol": 0,
+      "feedback": {
+        "en": "6 is the total positive charge of the 2 aluminium ions, not the number of oxide ions. Each oxide ion cancels 2 of those charges, so divide the 6 by 2."
+      }
+    },
+    {
+      "value": 1,
+      "tol": 0,
+      "feedback": {
+        "en": "1 is 3 − 2, the difference between the two charges. Charges are not subtracted here. Add up the positive charge of 2 aluminium ions, then find how many 2− ions cancel it."
+      }
+    }
+  ]
 }

@@ -8,7 +8,7 @@ Electron microscopes use a beam of electrons instead of light. They give highly 
 <!-- STEP -->
 ## A leaf at this scale
 
-One picture made with a scanning electron microscope shows the lower surface of a Colocasia (arbi) leaf. The small pores called stomata are easy to see, and the scale bar on the picture marks just 0.05 mm.
+Under a scanning electron microscope, the lower surface of a Colocasia (arbi) leaf shows its stomata clearly. Each of these small pores is far smaller than 0.1 mm.
 
 <!-- STEP -->
 ## Two microscopes, two jobs

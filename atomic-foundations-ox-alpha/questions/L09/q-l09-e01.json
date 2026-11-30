@@ -1,0 +1,116 @@
+{
+  "id": "q-l09-e01",
+  "type": "evidence-board@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "skin": "case",
+  "claim": {
+    "en": "Salt is a crystal of ions, not separate molecules."
+  },
+  "cards": [
+    {
+      "id": "six",
+      "text": {
+        "en": "Each Na⁺ has six Cl⁻ around it, all at the same distance, and each Cl⁻ has six Na⁺ around it."
+      },
+      "source": {
+        "en": "Crystal model"
+      }
+    },
+    {
+      "id": "ratio",
+      "text": {
+        "en": "A piece of crystal with 8, 64 or 216 ions always has as many Na⁺ as Cl⁻."
+      },
+      "source": {
+        "en": "Counting in the crystal model"
+      }
+    },
+    {
+      "id": "hard",
+      "text": {
+        "en": "Salt is hard and melts only at 801 °C. Cooking oil in a hot kadhai is at about 180 °C, and salt stays solid. Solids made of small separate molecules usually melt easily."
+      },
+      "source": {
+        "en": "Lesson measurements"
+      }
+    },
+    {
+      "id": "taste",
+      "text": {
+        "en": "Salt tastes salty."
+      },
+      "source": {
+        "en": "Kitchen"
+      }
+    },
+    {
+      "id": "formula",
+      "text": {
+        "en": "NaCl is written as one short formula, as H₂O is."
+      },
+      "source": {
+        "en": "Chemical formulas"
+      }
+    }
+  ],
+  "answers": {
+    "six": "support",
+    "ratio": "irrelevant",
+    "hard": "support",
+    "taste": "irrelevant",
+    "formula": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Each ion has several equally near ions of the opposite charge, so none of them is its one partner."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Salt is hard, and every hard solid is made of ions."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "NaCl has a formula, and every substance with a formula is made of molecules."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "pivot": {
+    "cards": [
+      "six"
+    ],
+    "feedback": {
+      "en": "Without the six equal neighbours, nothing shows that no pair stands apart. Equal numbers of Na⁺ and Cl⁻ would also be true for a heap of pairs, and a high melting point only fits a crystal. Neither of them decides it alone."
+    }
+  },
+  "confidence": true,
+  "explain": {
+    "en": "In the crystal each Na⁺ has six Cl⁻ at the same distance, and each Cl⁻ has six Na⁺, so no ion has one partner and no pair stands apart. That is the card that decides it. The high melting point fits this, because the ions hold each other all through the grain. Equal numbers of Na⁺ and Cl⁻ would also be true for a heap of pairs, so the count does not decide it, and neither does the taste or the formula. A formula only says what the particles are and in what ratio."
+  },
+  "feedback": {
+    "correct": {
+      "en": "Every card is in the right place, and the reasoning links the evidence to the claim."
+    },
+    "incorrect": {
+      "en": "Some cards are in the wrong place, or the reasoning does not fit. Ask which cards show that no ion has a single partner."
+    }
+  },
+  "tags": [
+    "lattice",
+    "formula-unit",
+    "molecules"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

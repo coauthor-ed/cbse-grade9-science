@@ -5,7 +5,7 @@
 
 $U = mgh$, and the same three numbers go in each time:
 
-$$U = 50 \times 10 \times 72.5 = 36\,250\ \mathrm{J}$$
+$$U = 60 \times 10 \times 20 = 12\,000\ \mathrm{J}$$
 
 Lift or stairs, ground floor or top floor - the expression does not notice. There is no second number to compute, and that is not a shortcut. It is the answer.
 

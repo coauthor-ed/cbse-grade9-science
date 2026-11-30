@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-013",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "solar-insolation",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "The Sun can warm the Earth even though there is no air between them."
+  },
+  "reason": {
+    "en": "Solar radiation reaches the Earth as electromagnetic waves, which can travel through a vacuum."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true. Check whether the way the waves travel explains how the Sun warms the Earth."
+    },
+    "c": {
+      "en": "The Reason is true: electromagnetic waves can travel through a vacuum."
+    },
+    "d": {
+      "en": "The Assertion is true: sunlight does warm the Earth across empty space."
+    }
+  },
+  "explanation": {
+    "en": "Solar radiation reaches the Earth as electromagnetic waves, and these need no medium. That is why the energy crosses empty space and warms the Earth."
+  },
+  "hints": [
+    {
+      "en": "Ask whether the energy needs air to travel, and what kind of wave carries it."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": [
+    "solar-radiation",
+    "electromagnetic-waves"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

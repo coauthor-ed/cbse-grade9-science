@@ -47,7 +47,16 @@
       "blockRef": "questions/L02/q-l02-s6.json"
     },
     {
-      "blockRef": "questions/L02/q-l02-s7.json"
+      "blockRef": "questions/L02/q-l02-s7.json",
+      "fork": {
+        "on": "value",
+        "paths": {
+          "18": "detours/L02-d-floors.json",
+          "12": "detours/L02-d-floors.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
     },
     {
       "blockRef": "blocks/L02/blk-l02-game.json"

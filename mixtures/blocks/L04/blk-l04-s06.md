@@ -12,7 +12,7 @@ The process is called **fractional distillation**.
 <!-- STEP -->
 ## A tower that is hot at the bottom and cool at the top
 
-A furnace at the bottom heats the crude oil, and its vapour rises up the tower. The tower gets cooler with height.
+A <!-- CUE:focus.furnace -->furnace at the bottom heats the crude oil, and its vapour rises up the <!-- CUE:focus.tower -->tower. The tower gets cooler with height.
 
 As the vapour rises, it reaches a level that is cool enough for one part of it to condense. That part turns to liquid there and is drawn off. The rest stays as vapour and keeps rising.
 

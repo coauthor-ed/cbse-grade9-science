@@ -1,0 +1,99 @@
+{
+  "id": "q-l08-d2",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "tissue-function",
+  "board": "CBSE",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Which of these movements does a pivot joint allow?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Bending the knee to sit down on a chair"
+      },
+      "isCorrect": false,
+      "misconception": "tis-pivot-bends-like-hinge",
+      "feedback": {
+        "en": "Bending the knee is a back-and-forth movement along one line, like a door. That is a hinge. A pivot turns one bone round on another."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Swinging the arm round in a full circle"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A full circle needs a ball and socket joint, like the one at the shoulder."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Holding the skull bones still to guard the brain"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Bones that are held still are joined by fixed joints, as in the skull. A pivot lets bones move."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Turning the head to look over your shoulder"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The pivot joint at the top of the neck lets the head turn from side to side."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A pivot joint lets one bone turn round on another. The pivot at the top of the backbone lets the head turn from side to side. Bending the knee is a hinge movement, a full circle needs a ball and socket joint, and the skull bones are held still by fixed joints."
+  },
+  "hints": [
+    {
+      "en": "Does a pivot bend, turn, swing in a circle, or hold still?"
+    }
+  ],
+  "tags": [],
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A pivot lets bones bend and straighten, so it fits any bending movement."
+      },
+      "feedback": {
+        "en": "Bending and straightening is what a hinge does. A pivot turns."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A pivot lets bones move in every direction, so it fits a full swing of a limb."
+      },
+      "feedback": {
+        "en": "Movement in every direction belongs to the ball and socket joint of the shoulder and hip."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A pivot lets one part turn round on another, and turning the head is exactly that movement."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "authoring": {
+    "status": "human-approved",
+    "importBatchId": "P-144-21-build-08",
+    "flags": []
+  }
+}

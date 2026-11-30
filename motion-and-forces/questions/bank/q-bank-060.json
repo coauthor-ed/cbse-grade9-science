@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-060",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "force-and-net-force",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "A shopkeeper hangs a bag of rice from a spring balance. What does the balance measure, and in which SI unit?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The size of the bag, in newtons"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A spring balance does not measure size. It measures a force."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The Earth's pull on the bag, in metres"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The quantity is right, but metres measure length. Force is measured in newtons."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The Earth's pull on the bag, in newtons"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The weight of the bag is the pull of the Earth on it. A force is measured in newtons."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The speed of the bag, in newtons"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A spring balance does not measure speed. Newton is the unit of force."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The weight of an object is the force with which the Earth pulls it. A spring balance measures this force. The SI unit of force is the newton, with the symbol N."
+  },
+  "hints": [
+    {
+      "en": "A spring balance measures a force. What is the SI unit of force?"
+    }
+  ],
+  "tags": [
+    "force",
+    "newton",
+    "spring-balance"
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:12.985Z"
+  }
+}

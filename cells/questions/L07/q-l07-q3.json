@@ -25,12 +25,13 @@
     {
       "id": "b",
       "text": {
-        "en": "The cell must check every copy for errors before it splits."
+        "en": "With no copy, each new cell could still work with half the DNA."
       },
       "isCorrect": false,
       "feedback": {
-        "en": "Checking does not explain the order. Think what each new cell would have."
-      }
+        "en": "A new cell with half the DNA is missing instructions it needs."
+      },
+      "misconception": "cells-mitosis-halves"
     },
     {
       "id": "c",
@@ -49,7 +50,7 @@
       },
       "isCorrect": true,
       "feedback": {
-        "en": "Yes. Division only shares out what is already there."
+        "en": "Yes, that is right."
       }
     }
   ],
@@ -71,5 +72,32 @@
     "flags": [],
     "importBatchId": "sprint-duolingo-kurzgesagt",
     "reviewedAt": "2026-08-31T00:00:00.000Z"
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Division only shares out what the cell already holds, so two full sets must be there first."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A new cell can manage with half of the DNA, so the copy is only a spare."
+      },
+      "feedback": {
+        "en": "A new cell with half the DNA is missing instructions it needs."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Splitting the cell breaks the DNA, so a spare must be made in advance."
+      },
+      "feedback": {
+        "en": "Division shares out the DNA. It does not break it."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

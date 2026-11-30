@@ -10,7 +10,7 @@
     {
       "id": "a",
       "text": {
-        "en": "All three stay the same, because atomic number counts protons, mass number counts only the particles in the nucleus, and the new particles still balance the protons."
+        "en": "All three stay the same."
       },
       "isCorrect": true
     },
@@ -19,14 +19,25 @@
       "text": {
         "en": "The atomic number rises, because atomic number depends on the negative particles."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "The atomic number counts protons, and the swap does not touch the protons. The atomic number does not depend on the negative particles, so it stays the same."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose the atomic number really counted the negative particles. The swap replaces each electron by one new particle, so the number of negative particles stays the same, and the atomic number would stay the same too. So even on this idea it would not rise."
+        }
+      }
     },
     {
       "id": "c",
       "text": {
         "en": "The mass number rises, because mass number counts every heavy particle in the atom."
       },
-      "isCorrect": false
+      "isCorrect": false,
+      "feedback": {
+        "en": "The mass number counts only the protons and neutrons in the nucleus. Particles outside the nucleus are not counted, however heavy they are. The real mass of the atom would rise, but the mass number is a count and not a weighing."
+      }
     }
   ],
   "correctOptionId": "a",
@@ -46,6 +57,34 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-30"
-  }
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The atomic number counts protons and the mass number counts the particles in the nucleus, and the swap changes neither count."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The new particles have the same charge, so nothing about the atom can change."
+      },
+      "feedback": {
+        "en": "The charge stays the same, but the mass does change: each new particle is 500 times as heavy as an electron, so the atom becomes heavier. What stays fixed are the two counts, because the swap touches neither the protons nor the nucleus."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Heavy particles outside the nucleus cannot be counted at all, so the mass of the atom does not change."
+      },
+      "feedback": {
+        "en": "The real mass of the atom does increase, because each new particle is much heavier than an electron. Only the mass number, which is a count of the particles in the nucleus, stays the same."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
 }

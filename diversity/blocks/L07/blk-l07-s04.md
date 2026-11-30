@@ -13,6 +13,6 @@ A nerve cord controls and coordinates the muscles. Because the body is divided i
 <!-- STEP -->
 ## Inside the Wall
 
-Inside the body wall is a **body cavity**, with the gut running through it. Earthworms have the organ system level of organisation.
+Inside the body wall is a **<!-- CUE:focus.body-cavity+gut -->body cavity**, with the gut running through it. Earthworms have the organ system level of organisation.
 
 Nothing hard supports this body. Next we look at muscles that pull on a hard covering.

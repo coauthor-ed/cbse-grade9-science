@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-019",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "plant-and-animal-tissues",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A rabbit eats grass, but a neem tree makes its own food. Which tissues does only the tree need for food?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Tissues that digest food"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. Digesting food is what animals do with the food they eat. A tree does not eat."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Tissues that carry blood"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. Blood is an animal tissue. A tree carries materials in xylem and phloem."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Tissues that move the body"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No. A tree stays in one place. Moving the body is not how it gets food."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Tissues that use sunlight"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The green leaves of a tree have tissues that use sunlight to make food by photosynthesis."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "An animal eats food and has tissues to digest it. A plant does not eat. Its green leaves have tissues that use the energy of sunlight to make food from water and carbon dioxide. Different ways of getting food need different tissues."
+  },
+  "hints": [
+    {
+      "en": "A tree does not eat. Where does its food come from?"
+    }
+  ],
+  "tags": [
+    "nutrition",
+    "photosynthesis"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19T13:44:20.234Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

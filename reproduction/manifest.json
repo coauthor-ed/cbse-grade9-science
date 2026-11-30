@@ -20,7 +20,9 @@
     "lessons/les-09.json"
   ],
   "tests": [],
-  "banks": [],
+  "banks": [
+    "banks/bank-reproduction.json"
+  ],
   "generatedAt": "2026-10-24T13:36:45.240Z",
   "glossary": "glossary.json",
   "blurb": {
@@ -78,7 +80,7 @@
   },
   "cover": "showcase/cover.jpg",
   "estHours": 4.5,
-  "sizeMB": 1,
+  "sizeMB": 1.3,
   "schemaVersion": 1,
   "audience": "school",
   "board": "CBSE",
@@ -94,7 +96,7 @@
   },
   "license": "CC-BY-4.0",
   "version": "1.0.0",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-11-30",
   "features": {
     "story": false,
     "games": true,
@@ -149,8 +151,7 @@
     "lessonCount": 9,
     "narrated": false,
     "chapterIds": [
-      "iesc1-ch11",
-      "jesc1-ch7"
+      "iesc1-ch11"
     ]
   }
 }

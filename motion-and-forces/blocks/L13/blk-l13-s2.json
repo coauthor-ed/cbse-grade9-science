@@ -6,11 +6,12 @@
   "chapterId": "iesc1-ch6",
   "topicId": "first-law-of-motion",
   "board": "CBSE",
-  "prompt": "## No net force\n\nA block slides across a level floor that has no friction at all. No net force acts on it.\n\n**Predict:** what happens to its motion?",
+  "prompt": "## No net force\n\nThe last lesson ended with a thought experiment: a coin stack sliding on a floor with no friction at all. Here is the same question.\n\nA block slides across a level floor that has no friction at all. No net force acts on it.\n\n**Predict:** what happens to its motion?",
   "options": [
     {
       "id": "a",
-      "text": "It slows down, because nothing pushes it."
+      "text": "It slows down, because nothing pushes it.",
+      "misconception": "force-needed-to-keep-moving"
     },
     {
       "id": "b",
@@ -29,11 +30,42 @@
     "role": "setup"
   },
   "authoring": {
-    "status": "human-approved",
+    "status": "approved",
     "flags": [
-      "polish-2026-11-09"
+      "polish-2026-11-09",
+      "P-144"
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
-  }
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Without a push, a moving object runs out of force and slows down."
+      },
+      "feedback": {
+        "en": "A moving object does not carry a store of force that runs out. Only a force, such as friction, can slow it down, and this floor has no friction."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "With no net force acting, nothing can change its velocity."
+      },
+      "feedback": {
+        "en": "Right. A change in velocity needs a net force. With none, the block keeps the speed and direction it had."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "With nothing holding it back, a moving object keeps gaining speed."
+      },
+      "feedback": {
+        "en": "Gaining speed is a change in velocity, and any change in velocity needs a net force. Here no net force acts."
+      }
+    }
+  ],
+  "correctReasonId": "r2"
 }

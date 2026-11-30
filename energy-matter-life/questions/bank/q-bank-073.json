@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-073",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "chapterId": "iesc1-ch13",
+  "topicId": "oxygen-cycle-human-impact",
+  "stem": {
+    "en": "Which pair of processes both use up oxygen from the air?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Combustion and photosynthesis"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Combustion uses oxygen, but photosynthesis releases it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Respiration and photosynthesis"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Respiration uses oxygen, but photosynthesis releases it."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Respiration and combustion"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Both use oxygen and release CO$_2$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Making oxides and photosynthesis"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Forming oxides uses oxygen, but photosynthesis releases it."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Respiration, combustion and the formation of oxides all use up oxygen. Photosynthesis is the process that releases it."
+  },
+  "hints": [
+    {
+      "en": "Photosynthesis is the one that gives oxygen back."
+    }
+  ],
+  "tags": [
+    "oxygen-cycle",
+    "respiration",
+    "combustion"
+  ],
+  "confidence": true,
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

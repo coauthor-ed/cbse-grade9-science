@@ -10,11 +10,11 @@ It is made by a traditional distillation method passed down through generations,
 <!-- STEP -->
 ## The same jobs in copper and bamboo
 
-There is no thermometer here. The other parts of your set-up all have a match.
+<!-- CUE:focus.all -->There is no thermometer here. The other parts of your set-up all have a match.
 
-- **Deg:** a large copper vessel holding water with flowers or other fragrant material, sealed with clay over a fire. This is the distillation flask.
-- **Chonga:** a bamboo pipe that carries the vapour away. This is the side arm.
-- **Bhapka:** a copper receiver standing in a trough of cold water. This is the condenser and the collecting flask together.
+- <!-- CUE:focus.deg -->**Deg:** a large copper vessel holding water with flowers or other fragrant material, sealed with clay over a fire. This is the distillation flask.
+- <!-- CUE:focus.chonga -->**Chonga:** a bamboo pipe that carries the vapour away. This is the side arm.
+- <!-- CUE:focus.bhapka -->**Bhapka:** a copper receiver standing in a trough of cold water. This is the condenser and the collecting flask together.
 
 Fragrant oils leave the deg with the steam, and they condense in the cool bhapka.
 

@@ -1,0 +1,97 @@
+{
+  "id": "blk-l04-s10w",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s10w.md",
+  "simulation": {
+    "src": "simulations/L04/MoonGravityScene.js",
+    "position": "right",
+    "whatIf": {
+      "id": "wi-l04-moon",
+      "ask": {
+        "en": "The same ball, thrown straight up. Pick one change."
+      },
+      "pick": "learner",
+      "params": {
+        "hE": 8,
+        "pull": 0.16666666666666666
+      },
+      "levers": [
+        {
+          "id": "throw-gentler",
+          "label": {
+            "en": "A gentler throw: on the Earth it rises 2 m"
+          },
+          "set": {
+            "hE": 2
+          },
+          "why": {
+            "en": "A gentler throw gives the ball less kinetic energy, so on the Earth it rises 2 m. On the Moon $g$ is still one sixth, and $g \\times h$ must come out the same, so $h = 6 \\times 2$ m $= 12$ m. Lower than 48 m."
+          }
+        },
+        {
+          "id": "throw-harder",
+          "label": {
+            "en": "A harder throw: on the Earth it rises 12 m"
+          },
+          "set": {
+            "hE": 12
+          },
+          "why": {
+            "en": "A harder throw gives the ball more kinetic energy, so on the Earth it rises 12 m. On the Moon $g$ is still one sixth, so $h = 6 \\times 12$ m $= 72$ m. Higher than 48 m."
+          }
+        },
+        {
+          "id": "pull-half",
+          "label": {
+            "en": "Same throw; the pull on the right is half of the Earth's"
+          },
+          "set": {
+            "pull": 0.5
+          },
+          "why": {
+            "en": "The throw is the same, so the energy is the same and the ball still rises 8 m on the Earth. With $g$ half as strong, $h$ must be twice as large to keep $g \\times h$ the same: $h = 2 \\times 8$ m $= 16$ m. A stronger pull than the Moon's, so lower than 48 m."
+          }
+        },
+        {
+          "id": "pull-earth",
+          "label": {
+            "en": "Same throw; the pull on the right is the same as the Earth's"
+          },
+          "set": {
+            "pull": 1
+          },
+          "why": {
+            "en": "With the same $g$ on both sides and the same energy, $g \\times h$ is the same only if $h$ is the same: $h = 8$ m, as on the Earth. Lower than 48 m."
+          }
+        },
+        {
+          "id": "both",
+          "label": {
+            "en": "A harder throw (12 m on the Earth) and a pull on the right half of the Earth's"
+          },
+          "set": {
+            "hE": 12,
+            "pull": 0.5
+          },
+          "why": {
+            "en": "Each change acts on its own. The harder throw makes the Earth height 12 m. Half the pull makes $h$ twice the Earth height: $h = 2 \\times 12$ m $= 24$ m. Lower than 48 m, because the pull grew from one sixth to one half."
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "id": "rise",
+          "label": {
+            "en": "Height reached on the right, in m"
+          },
+          "kind": "number",
+          "unit": "m"
+        }
+      ]
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": []
+  }
+}

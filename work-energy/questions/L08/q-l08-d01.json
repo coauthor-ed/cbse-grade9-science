@@ -1,0 +1,100 @@
+{
+  "id": "q-l08-d01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "_comment": "P-144 check inside the refute detour L08-d-lever-work-out (misconception machine-makes-energy).",
+  "stem": {
+    "en": "A worker pushes the long end of a lever down by 40 cm with a force of 150 N. The short end lifts a 600 N load. Ignore friction and the lever's weight. How far does the load rise, in cm?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "10 cm"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Work in is $150 \\times 0.40 = 60$ J, so the load gets 60 J: $600 \\times d_2 = 60$, $d_2 = 0.10$ m $= 10$ cm."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "40 cm"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Then the load would get $600 \\times 0.40 = 240$ J from only $150 \\times 0.40 = 60$ J put in. The lever would make 180 J from nothing. Work out must equal work in: $600 \\times d_2 = 60$ J."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "160 cm"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This has the heavy load moving further than your hand. It would get $600 \\times 1.60 = 960$ J from 60 J put in. Use $F_1 \\times d_1 = F_2 \\times d_2$: $150 \\times 0.40 = 600 \\times d_2$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It cannot be found without the lengths of the two arms."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The forces and your hand's distance are enough. Work in equals work out: $150 \\times 0.40 = 600 \\times d_2$, which gives $d_2$."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Ignoring friction, work in equals work out: $F_1 \\times d_1 = F_2 \\times d_2$. Work in is $150 \\times 0.40 = 60$ J. So $600 \\times d_2 = 60$, and $d_2 = 0.10$ m $= 10$ cm. The load gets a force 4 times as large, over a quarter of the distance."
+  },
+  "hints": [
+    {
+      "en": "How much work does the worker put in, in joules?"
+    },
+    {
+      "en": "The load gets the same work. What distance gives that work with a 600 N force?"
+    }
+  ],
+  "tags": [
+    "lever",
+    "work",
+    "detour"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": []
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Work in is 60 J, and $600 \\times 0.10 = 60$ J out."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Both ends of a lever always move the same distance."
+      },
+      "feedback": {
+        "en": "The two ends move different distances. The end nearer the fulcrum moves less, and the work at the two ends is equal."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A larger force at the load gives more work out than in."
+      },
+      "feedback": {
+        "en": "A lever has no fuel. Ignoring friction the work out equals the 60 J put in, so the larger force moves a shorter distance."
+      }
+    }
+  ],
+  "correctReasonId": "r1"
+}

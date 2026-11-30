@@ -1,6 +1,6 @@
 {
   "id": "q-l04-q3",
-  "type": "semantic-descriptive@1",
+  "type": "semantic-descriptive@2",
   "subject": "science",
   "grade": 9,
   "chapterId": "iesc1-ch3",
@@ -13,6 +13,7 @@
   },
   "diagnosticFor": [],
   "poolable": true,
+  "selfMark": true,
   "rubric": [
     {
       "id": "stretch-no-new-cells",
@@ -26,12 +27,38 @@
         "en": "A cell can stretch only a little, and stretching does not make any new cells."
       },
       "level2Template": {
-        "en": "Stretching cannot make a trunk much thicker, because stretching does not add any new ___."
+        "en": "Stretching cannot make a trunk much thicker, because ___."
       },
       "accepted": [
-        "cells",
-        "cell",
-        "new cells"
+        "stretching adds no new cells",
+        "stretching does not add new cells",
+        "stretching does not add any new cells",
+        "stretching does not make new cells",
+        "stretching does not make any new cells",
+        "stretching makes no new cells",
+        "stretching cannot add new cells",
+        "stretching cannot make new cells",
+        "stretching adds no extra cells",
+        "stretching doesn't add new cells",
+        "stretching doesn't make new cells",
+        "stretching does not increase the number of cells"
+      ],
+      "wrongIdeas": [
+        {
+          "id": "wi-stretch",
+          "anchors": [
+            "the trunk gets thicker because the old cells stretch wider",
+            "the cells swell up and fill a wider trunk",
+            "the same cells just grow bigger every year"
+          ],
+          "probe": {
+            "kind": "ask",
+            "text": {
+              "en": "If cells only stretch, does the number of cells in the trunk change?"
+            }
+          },
+          "tag": "tis-trunk-cells-stretch"
+        }
       ]
     },
     {
@@ -46,13 +73,24 @@
         "en": "A ring of dividing cells in the stem adds new cells on its inside and its outside."
       },
       "level2Template": {
-        "en": "A ring of dividing cells in the stem, called the ___, adds new cells and makes the trunk thicker."
+        "en": "The trunk gets thicker because ___ in a ring along the stem."
       },
       "accepted": [
-        "lateral meristem",
-        "lateral meristem tissue",
-        "meristem",
-        "lateral"
+        "the lateral meristem adds new cells",
+        "lateral meristem adds new cells",
+        "lateral meristem makes new cells",
+        "lateral meristem forms new cells",
+        "lateral meristem produces new cells",
+        "lateral meristem divides",
+        "lateral meristem keeps dividing",
+        "lateral meristem cells divide",
+        "lateral meristem, a ring of dividing cells",
+        "new cells from the lateral meristem",
+        "new cells made by the lateral meristem",
+        "cambium adds new cells",
+        "cambium makes new cells",
+        "cambium divides",
+        "cambium keeps dividing"
       ]
     }
   ],
@@ -77,7 +115,7 @@
     }
   ],
   "thresholds": {
-    "high": 0.6,
+    "high": 0.85,
     "low": 0.4,
     "blank": 0.78
   },
@@ -87,5 +125,17 @@
     "reviewedAt": "2026-08-31T00:00:00.000Z",
     "importBatchId": "sprint-duolingo-kurzgesagt"
   },
-  "answerMode": "text"
+  "answerMode": "text",
+  "formatChecks": [
+    {
+      "id": "no-stretch-belief",
+      "pattern": "\\barjun is (right|correct)\\b|\\bsame cells (just |simply )?(fill|make|grow)|\\b(old|same) cells\\b(?:(?!\\b(not|never|cannot|only)\\b|n't)[^.]){0,40}\\b(swell|swells|swelled|get bigger|grow bigger)\\b",
+      "flags": "i",
+      "mustNot": true,
+      "point": "stretch-no-new-cells",
+      "label": {
+        "en": "Does not say the old cells stretch to fill the trunk"
+      }
+    }
+  ]
 }

@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-055",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "ultrasound-infrasound-and-sonar",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "Infrasonic waves are used to detect earthquakes and volcanic eruptions."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "Ultrasound refers to acoustic waves with frequencies strictly greater than $20\\text{ kHz}$ ($20{,}000\\text{ Hz}$)."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "Bats can hunt flying insects in complete darkness by emitting ultrasonic clicks and detecting the returning echoes."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "Ultrasonic waves cannot travel through liquids or solids because their extremely high frequency causes them to stop immediately."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "Infrasonic waves are used to detect earthquakes and volcanic eruptions. Ultrasound means sound above $20$ kHz, beyond human hearing. Bats find prey in the dark by sending ultrasonic waves and hearing the echoes. Ultrasonic waves travel well through liquids and solids: sonar uses them in seawater, and they are used to find defects inside metal blocks."
+  },
+  "hints": [
+    {
+      "en": "Recall how SONAR operates in seawater and how industrial crack detectors work in solid metal blocks."
+    },
+    {
+      "en": "Consider what types of waves are produced by earthquakes and used by bats for nocturnal navigation."
+    }
+  ],
+  "tags": [
+    "infrasound",
+    "ultrasound",
+    "echolocation",
+    "media-propagation",
+    "statement-judgment"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: earthquake statement claimed infrasound arrives before the main shock (not in chapter); now the chapter use of infrasound"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "q-bank-021",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "monera-protista-fungi",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A scientist records an unknown organism. It is one cell. Its genetic material has no membrane around it. It makes its own food by photosynthesis. Which choice places it correctly and judges a shortcut correctly?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Monera. The shortcut \"makes food, so Plantae\" would misplace it." },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. With no membrane around its genetic material it is a prokaryote, so it is Monera, like a cyanobacterium. Making food does not make it a plant." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Plantae. It makes its own food, so it must be a plant." },
+      "isCorrect": false,
+      "feedback": { "en": "Plants are multicellular eukaryotes. This is one cell with no true nucleus, so making food is not enough." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Protista. It is one cell that makes food, like Euglena." },
+      "isCorrect": false,
+      "feedback": { "en": "Euglena has a true nucleus. Protista holds only single-celled eukaryotes, and this cell is a prokaryote." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Monera. The shortcut \"one cell, so Protista\" would place it right." },
+      "isCorrect": false,
+      "feedback": { "en": "The kingdom is right, but that shortcut would send it to Protista, which is wrong. It needs a true nucleus to be a protist." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Start with cell type. Its genetic material has no membrane around it, so it is a prokaryote and goes to Monera, like a cyanobacterium. The shortcut \"makes food, so Plantae\" would put it with plants, and \"one cell, so Protista\" would put it with protists. Both are wrong, because the first test settles it."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      { "blockRef": "explanations/bank/exp-q-bank-021-s01.json" },
+      { "blockRef": "explanations/bank/exp-q-bank-021-s02.json" }
+    ]
+  },
+  "hints": [
+    { "en": "Which test comes first in the five kingdom tree?" }
+  ],
+  "estimatedTimeSec": 90,
+  "tags": ["monera", "five-kingdom", "shortcut"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

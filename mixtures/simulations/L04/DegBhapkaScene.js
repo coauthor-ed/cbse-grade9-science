@@ -201,6 +201,19 @@ export class DegBhapkaScene extends SimScene {
     this._drawLabels(ctx, c);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. The three degs (29..245,
+  // 198..300) on the hearth (24,300,228,52), the three chongas ((86/161/236,208) to
+  // (470,300)/(500,292)/(530,300), dipping to y ~270) and the bhapka (448..552, 296..402) in its
+  // trough (380,352,272,76). +12 -> below. The parts meet at the joints, so the windows overlap
+  // there; they are never lit together (one cue per part per beat).
+  narrParts() {
+    return {
+      'deg': [12, 186, 240, 178],
+      'chonga': [74, 196, 468, 132],
+      'bhapka': [368, 284, 296, 156],
+    };
+  }
+
   _drawTitle(ctx, c) {
     chipRow(ctx, c, PHONE ? [{ text: 'Deg-Bhapka method', bg: c.accent }] : [
       { text: 'Kannauj, Uttar Pradesh', bg: c.raised },

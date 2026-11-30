@@ -1,0 +1,26 @@
+{
+  "id": "q-bank-082",
+  "type": "sequence-order@1",
+  "difficulty": "olympiad",
+  "topicId": "choosing-methods",
+  "bloomLevel": "create",
+  "stem": { "en": "A beaker holds a dilute blue solution of copper sulfate, with sand at the bottom. You need clean water and large, pure blue crystals. Put the steps in order." },
+  "items": [
+    { "id": "1", "text": { "en": "Filter, so the sand stays on the paper" } },
+    { "id": "2", "text": { "en": "Distil the blue liquid, collecting the clean water, until the hot solution left is saturated" } },
+    { "id": "3", "text": { "en": "Let the hot saturated solution cool slowly" } },
+    { "id": "4", "text": { "en": "Filter out the crystals that have formed" } },
+    { "id": "5", "text": { "en": "Rinse the crystals with a little cold water and dry them" } }
+  ],
+  "correctOrder": ["1", "2", "3", "4", "5"],
+  "explanation": { "en": "Take out the sand first, or it ends up among the crystals. Distillation boils off water and collects it clean, which also makes the blue solution stronger. Stop when it is saturated. Slow cooling gives large, pure crystals. Filter them out, then rinse with a little cold water, which washes off the solution on their surface without dissolving much of them." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-082.json" } ] },
+  "hints": [
+    { "en": "Which method gives you the water back, not just removes it?" },
+    { "en": "Large, pure crystals need what kind of cooling?" },
+    { "en": "Why must the rinse water be cold?" }
+  ],
+  "tags": ["choosing-methods", "distillation", "crystallization", "olympiad"],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "human-approved", "flags": ["P-018 olympiad tier 2026-11-19"], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

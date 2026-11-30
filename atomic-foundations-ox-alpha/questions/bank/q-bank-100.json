@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-100",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "chapterId": "iesc1-ch8",
+  "topicId": "isotopes-atomic-mass",
+  "bloomLevel": "understand",
+  "stem": { "en": "Is each statement about the uses of isotopes true or false?" },
+  "statements": [
+    { "id": "1", "text": { "en": "Cobalt-60 is used to find the age of old bones." }, "isTrue": false },
+    { "id": "2", "text": { "en": "Uranium-235 is used as fuel to make electricity." }, "isTrue": true },
+    { "id": "3", "text": { "en": "Isotopes of an element react differently, because their neutrons differ." }, "isTrue": false },
+    { "id": "4", "text": { "en": "The thyroid takes in iodine-131 just as it takes in ordinary iodine." }, "isTrue": true },
+    { "id": "5", "text": { "en": "Living plants take in carbon-14 along with ordinary carbon." }, "isTrue": true }
+  ],
+  "explanation": { "en": "Cobalt-60 is used to treat cancer. Carbon-14 tells the age of old bones and wood. Uranium-235 is fuel in nuclear power plants. Isotopes have the same electrons, so they react in the same way. That is why the thyroid takes in iodine-131, and plants take in carbon-14, like the ordinary atoms." },
+  "hints": [
+    { "en": "Isotopes differ only in neutrons. Do neutrons take part in a reaction?" }
+  ],
+  "tags": ["isotopes", "uses", "chemical-properties"],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

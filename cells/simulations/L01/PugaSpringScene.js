@@ -28,7 +28,7 @@ export class PugaSpringScene extends SvgScene {
 
   paint(st) {
     const W = st.W, H = st.H, P = st.portrait, step = this._step(), p = POOL(W, H);
-    let s = `<defs>${cwDefs()}</defs>` + valley(W, H, { crust: step >= 3 ? 1 : 0 });
+    let s = `<defs>${cwDefs()}</defs>` + valley(W, H, { crust: step >= 3 ? 1 : 0, spring: 'spring', crustTag: step >= 3 ? 'crust' : undefined });
     const size = P ? 16 : 18;
     if (step === 0) {
       s += label(W * 0.2, H * 0.1, 'cold air', { size, display: true }) + label(p.x, p.y + p.ry + 34, 'water nearly boiling', { size, display: true });
@@ -38,7 +38,7 @@ export class PugaSpringScene extends SvgScene {
       const q = rnd(4); let body = '';
       for (let i = 0; i < 9; i++) body += bacterium(cx - R * 0.8 + q() * R * 1.5, cy - R * 0.8 + q() * R * 1.5, (P ? 0.32 : 0.36) * (0.86 + q() * 0.3), { rot: q() * 170, seed: i + 3 });
       s += `<path d="M${n1(cx - R * 0.5)} ${n1(cy + R * 0.8)}L${n1(p.x)} ${n1(p.y)}" ${stroke(T('elev-peak'), 4)} opacity=".8"/>`;
-      s += `<g class="sv-pop">${lens(cx, cy, R, body)}</g>`;
+      s += `<g class="sv-pop">${lens(cx, cy, R, body, 'thermophiles')}</g>`;
       s += label(cx, cy + R + 24, 'thermophiles: one cell each', { size, display: true });
     }
     if (step === 2) {
@@ -60,7 +60,7 @@ export class PugaSpringScene extends SvgScene {
     return { svg: frame(st, 'pg', s) };
   }
 }
-function lens(cx, cy, R, body) {
+function lens(cx, cy, R, body, tag) {
   const id = `pl${Math.round(cx)}`;
-  return `<circle cx="${n1(cx)}" cy="${n1(cy)}" r="${R + 8}" ${fill(mx('strata-6', 'sea-deep', 70))}/><clipPath id="${id}"><circle cx="${n1(cx)}" cy="${n1(cy)}" r="${R}"/></clipPath><g clip-path="url(#${id})"><circle cx="${n1(cx)}" cy="${n1(cy)}" r="${R}" style="fill:${mx('sea-shallow', 'elev-peak', 34)}"/>${body}</g><circle cx="${n1(cx)}" cy="${n1(cy)}" r="${R}" style="fill:url(#cw-vign) transparent"/>`;
+  return `<circle cx="${n1(cx)}" cy="${n1(cy)}" r="${R + 8}" ${fill(mx('strata-6', 'sea-deep', 70))}/><clipPath id="${id}"><circle cx="${n1(cx)}" cy="${n1(cy)}" r="${R}"/></clipPath><g clip-path="url(#${id})"><circle cx="${n1(cx)}" cy="${n1(cy)}" r="${R}" style="fill:${mx('sea-shallow', 'elev-peak', 34)}"/><g${tag ? ` data-narr="${tag}"` : ''}>${body}</g></g><circle cx="${n1(cx)}" cy="${n1(cy)}" r="${R}" style="fill:url(#cw-vign) transparent"/>`;
 }

@@ -31,7 +31,10 @@ export class BilayerBuild extends SvgScene {
   static BEAT_STEP_MAP = [one(0), one(1), one(2), one(3)];
   static BEAT_MAPS = { 1: [one(4)] };
   static WIDTH = 680; static HEIGHT = 540; static PORTRAIT_WIDTH = 322; static PORTRAIT_HEIGHT = 500;
-  static ARIA_LABEL = 'A cell membrane in section with water above and below. Lipids have round heads and two tails. They settle into two layers with heads outwards and tails inwards, and proteins sit embedded in the layers.';
+  // Setup-only name (predict, step 4): no arrangement. LOOSE before settle, FULL after (P4: root and svg set together).
+  static ARIA_LABEL = 'Water outside the cell above and water inside the cell below. One lipid sits between them: its round head is attracted to water and its two tails repel water.';
+  static LOOSE_LABEL = 'A cell membrane in section with water above and below. Lipids have round heads and two tails. They float loose in the water, not yet arranged.';
+  static FULL_LABEL = 'A cell membrane in section with water above and below. Lipids have round heads and two tails. They settle into two layers with heads outwards and tails inwards, and proteins sit embedded in the layers.';
   static CONTROLS = [];
   _s = 0; _k = 0; _a = null; _found = false; _swap = false;
 
@@ -45,6 +48,13 @@ export class BilayerBuild extends SvgScene {
     ], (id) => this._press(id));
     this.enter(this.stepIndex);
     this.repaint();
+  }
+  repaint() {
+    super.repaint();
+    const C = BilayerBuild, step = this.stepIndex;
+    const label = this.hostRole === 'setup' || step === 4 ? C.ARIA_LABEL : step === 0 && !this._s ? C.LOOSE_LABEL : C.FULL_LABEL;
+    this.sv?.wrap?.querySelector?.('.sv-main')?.setAttribute('aria-label', label);
+    this.root?.setAttribute('aria-label', label);
   }
   destroy() { this.bar?.destroy(); super.destroy(); }
   onBeatChange(beat, count) {

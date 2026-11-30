@@ -1,0 +1,445 @@
+{
+  "id": "q-l07-p01",
+  "type": "decision-problem@1",
+  "chapterId": "iesc1-ch7",
+  "hero": {
+    "en": "drum"
+  },
+  "title": {
+    "en": "Drum up a ramp"
+  },
+  "stem": {
+    "en": "A drum must go onto a platform. You push it slowly up a smooth ramp, with your push along the ramp.\n\n- Mass of the drum: {{p.m}} kg\n- Length of the ramp: {{p.L}} m\n- Height of the platform: {{p.h}} m\n\nTake $g = {{p.g}}\\,\\text{N/kg}$.\n\n> **Symbols:** $m$ mass, $mg$ weight of the drum, $L$ length of the ramp, $h$ height of the platform, $W$ work needed to raise the drum, $E$ your push along the ramp, $W_p$ work done by your push."
+  },
+  "params": {
+    "m": 80,
+    "L": 4.8,
+    "h": 1.2,
+    "g": 10
+  },
+  "simulation": {
+    "src": "simulations/L07/RampProblemScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The drum starts on the ground and must end up on the platform, {{p.h}} m higher. The ramp to the platform is {{p.L}} m long."
+      },
+      "ask": {
+        "en": "How do you find the work needed to raise the drum onto the platform, in J?"
+      },
+      "options": [
+        {
+          "id": "pt",
+          "method": "pt",
+          "kind": "dead",
+          "label": {
+            "en": "Power times time: $W = P \\times t$"
+          },
+          "work": [
+            {
+              "en": "$W = P \\times t$ needs the power of the person pushing and the time the push takes."
+            },
+            {
+              "en": "The problem gives neither: the drum is pushed slowly, and no time is given."
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: no power and no time are given, so $W = P \\times t$ cannot start. The problem gives the mass of the drum and the height and length of the ramp."
+          }
+        },
+        {
+          "id": "mgh",
+          "method": "mgh",
+          "kind": "right",
+          "label": {
+            "en": "Weight times the height it rises: $W = mg \\times h$"
+          },
+          "work": [
+            {
+              "en": "The weight of the drum: $mg = {{p.m}} \\times {{p.g}}$ $= {{truth.mg}}\\,\\text{N}$"
+            },
+            {
+              "en": "The drum ends $h = {{p.h}}\\,\\text{m}$ higher than it started, on the platform."
+            },
+            {
+              "en": "$W = mg \\times h$ $= {{truth.mg}} \\times {{p.h}}$ $= {{truth.W}}\\,\\text{J}$. This is the potential energy the drum gains, $U = mgh$."
+            }
+          ],
+          "result": {
+            "en": "The work needed to raise the drum is {{truth.W}} J: the energy it gains by rising {{p.h}} m."
+          }
+        },
+        {
+          "id": "mgl",
+          "method": "mgl",
+          "kind": "trap",
+          "misconception": "ramp-more-work",
+          "label": {
+            "en": "Weight times the length of the ramp: $W = mg \\times L$"
+          },
+          "work": [
+            {
+              "en": "The weight of the drum: $mg = {{p.m}} \\times {{p.g}}$ $= {{claim.mg}}\\,\\text{N}$"
+            },
+            {
+              "en": "The drum travels the whole ramp, $L = {{p.L}}\\,\\text{m}$, so use that distance."
+            },
+            {
+              "en": "$W = mg \\times L$ $= {{claim.mg}} \\times {{p.L}}$ $= {{claim.W}}\\,\\text{J}$"
+            }
+          ],
+          "result": {
+            "en": "It says the work needed is {{claim.W}} J."
+          },
+          "contradiction": {
+            "en": "The work needed to raise the drum is the energy it gains, and that depends only on how high it ends up, not on the path. Lifting {{claim.mg}} N through a height takes {{claim.mg}} J for each metre. So {{claim.W}} J would raise the drum $\\dfrac{ {{claim.W}} }{ {{claim.mg}} } = {{claim.hRise}}$ m, but the platform is only {{p.h}} m high. In the scene your drum is lifted {{claim.hRise}} m, and the outlined drum stops level with the platform at {{truth.hRise}} m."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Half way up, the drum is held still by your push along the ramp. The ramp is {{p.L}} m long and rises {{p.h}} m. The ramp is smooth."
+      },
+      "ask": {
+        "en": "How do you find the push along the ramp, in N?"
+      },
+      "options": [
+        {
+          "id": "inv",
+          "method": "inv",
+          "kind": "trap",
+          "misconception": "ma-ratio-inverted",
+          "label": {
+            "en": "Use $MA = \\dfrac{h}{L}$, then $E = \\dfrac{mg}{MA}$"
+          },
+          "work": [
+            {
+              "en": "$MA = \\dfrac{h}{L}$ $= \\dfrac{ {{p.h}} }{ {{p.L}} }$ $= {{claim.MA}}$"
+            },
+            {
+              "en": "The load is the weight, $mg = {{claim.mg}}\\,\\text{N}$, and the load is $MA$ times the effort, so $E = \\dfrac{mg}{MA}$."
+            },
+            {
+              "en": "$E = \\dfrac{ {{claim.mg}} }{ {{claim.MA}} } = {{claim.E}}\\,\\text{N}$"
+            }
+          ],
+          "result": {
+            "en": "It says the push along the ramp is {{claim.E}} N."
+          },
+          "contradiction": {
+            "en": "A push of {{claim.E}} N is more than the drum's whole weight, {{claim.mg}} N. You could lift the drum straight up with a pull of just {{claim.mg}} N, so a ramp would make the job harder, not easier. A ramp's mechanical advantage is the long length over the short height. In the scene your push arrow is far longer than the weight arrow, and the outlined arrow is the push that really holds the drum: {{truth.E}} N."
+          }
+        },
+        {
+          "id": "lever",
+          "method": "lever",
+          "kind": "dead",
+          "label": {
+            "en": "Lever rule: effort $\\times$ effort arm = load $\\times$ load arm"
+          },
+          "work": [
+            {
+              "en": "The lever rule needs a fulcrum and the two arms measured from it."
+            },
+            {
+              "en": "A ramp has no fulcrum and no arms."
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: a ramp does not turn about a fulcrum, so there are no arms to put into the lever rule. The problem gives the length of the ramp and the height it rises."
+          }
+        },
+        {
+          "id": "ma",
+          "method": "ma",
+          "kind": "right",
+          "label": {
+            "en": "Use $MA = \\dfrac{L}{h}$, then $E = \\dfrac{mg}{MA}$"
+          },
+          "work": [
+            {
+              "en": "$MA = \\dfrac{L}{h}$ $= \\dfrac{ {{p.L}} }{ {{p.h}} }$ $= {{truth.MA}}$"
+            },
+            {
+              "en": "The load is the weight, $mg = {{truth.mg}}\\,\\text{N}$, and the load is $MA$ times the effort, so $E = \\dfrac{mg}{MA}$."
+            },
+            {
+              "en": "$E = \\dfrac{ {{truth.mg}} }{ {{truth.MA}} } = {{truth.E}}\\,\\text{N}$"
+            }
+          ],
+          "result": {
+            "en": "The push along the ramp is {{truth.E}} N, less than the weight of {{truth.mg}} N."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "You push the drum from the foot of the ramp to the top, with the steady push along the ramp that you found in part (b). The ramp is {{p.L}} m long and the platform is {{p.h}} m high."
+      },
+      "ask": {
+        "en": "How do you find the work done by your push, in J?"
+      },
+      "options": [
+        {
+          "id": "eh",
+          "method": "eh",
+          "kind": "trap",
+          "misconception": "machine-saves-work",
+          "label": {
+            "en": "Push times the height the drum rises: $W_p = E \\times h$"
+          },
+          "work": [
+            {
+              "en": "The push is $E = {{claim.E}}\\,\\text{N}$."
+            },
+            {
+              "en": "The drum ends $h = {{p.h}}\\,\\text{m}$ higher, so use the height."
+            },
+            {
+              "en": "$W_p = E \\times h$ $= {{claim.E}} \\times {{p.h}}$ $= {{claim.Wp}}\\,\\text{J}$"
+            }
+          ],
+          "result": {
+            "en": "It says your push does {{claim.Wp}} J of work."
+          },
+          "contradiction": {
+            "en": "Work is the force times the distance moved in the direction of the force. Your push acts along the ramp, and the drum moves {{p.L}} m along it, not {{p.h}} m. Also, {{claim.Wp}} J is less than the {{truth.W}} J needed to raise the drum in part (a). With only {{claim.Wp}} J the drum could rise just $\\dfrac{ {{claim.Wp}} }{ {{claim.mg}} } = {{claim.hUp}}$ m, which is {{claim.dRamp}} m up the ramp. In the scene your drum stops there, and the outlined drum reaches the platform."
+          }
+        },
+        {
+          "id": "el",
+          "method": "el",
+          "kind": "right",
+          "label": {
+            "en": "Push times the length of the ramp: $W_p = E \\times L$"
+          },
+          "work": [
+            {
+              "en": "The push is $E = {{truth.E}}\\,\\text{N}$, along the ramp."
+            },
+            {
+              "en": "The drum moves the whole length of the ramp in the direction of the push: $L = {{p.L}}\\,\\text{m}$."
+            },
+            {
+              "en": "$W_p = E \\times L$ $= {{truth.E}} \\times {{p.L}}$ $= {{truth.Wp}}\\,\\text{J}$"
+            }
+          ],
+          "result": {
+            "en": "Your push does {{truth.Wp}} J of work, the same as the {{truth.W}} J needed to raise the drum: a smaller push, over a longer distance."
+          }
+        },
+        {
+          "id": "ropes",
+          "method": "ropes",
+          "kind": "dead",
+          "label": {
+            "en": "Count the ropes holding the drum"
+          },
+          "work": [
+            {
+              "en": "Counting the ropes gives the mechanical advantage of a pulley system."
+            },
+            {
+              "en": "A ramp has no ropes and no pulleys."
+            }
+          ],
+          "contradiction": {
+            "en": "Dead end: there are no ropes to count on a ramp. The problem gives your push and the length of the ramp."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "m": 90,
+      "L": 6,
+      "h": 1.2,
+      "g": 10
+    },
+    "stem": {
+      "en": "A new drum: heavier, on a longer ramp to the same platform.\n\n- Mass of the drum: {{p.m}} kg\n- Length of the ramp: {{p.L}} m\n- Height of the platform: {{p.h}} m\n\nTake $g = {{p.g}}\\,\\text{N/kg}$."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "W",
+        "unit": "J",
+        "units": [
+          "J",
+          "kJ"
+        ],
+        "tol": 1,
+        "label": {
+          "en": "(a) work needed to raise the drum onto the platform, in J"
+        },
+        "hints": [
+          {
+            "en": "How much higher does the drum end up? Does the length of the ramp change the energy it gains?"
+          },
+          {
+            "en": "Find the weight $mg$, then multiply it by the height of the platform."
+          }
+        ],
+        "work": [
+          {
+            "en": "The weight of the drum: $mg = {{p.m}} \\times {{p.g}}$ $= {{truth.mg}}\\,\\text{N}$"
+          },
+          {
+            "en": "It rises $h = {{p.h}}\\,\\text{m}$."
+          },
+          {
+            "en": "$W = mg \\times h$ $= {{truth.mg}} \\times {{p.h}}$ $= {{truth.W}}\\,\\text{J}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "E",
+        "unit": "N",
+        "units": [
+          "N",
+          "kN"
+        ],
+        "tol": 1,
+        "label": {
+          "en": "(b) push along the ramp, in N"
+        },
+        "hints": [
+          {
+            "en": "Which is longer, the ramp or the height? Mechanical advantage is the load over the effort."
+          },
+          {
+            "en": "Find $MA = \\dfrac{L}{h}$, then divide the weight by it."
+          }
+        ],
+        "work": [
+          {
+            "en": "$MA = \\dfrac{L}{h}$ $= \\dfrac{ {{p.L}} }{ {{p.h}} }$ $= {{truth.MA}}$"
+          },
+          {
+            "en": "The weight is $mg = {{truth.mg}}\\,\\text{N}$, and $E = \\dfrac{mg}{MA}$."
+          },
+          {
+            "en": "$E = \\dfrac{ {{truth.mg}} }{ {{truth.MA}} } = {{truth.E}}\\,\\text{N}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "Wp",
+        "unit": "J",
+        "units": [
+          "J",
+          "kJ"
+        ],
+        "tol": 1,
+        "label": {
+          "en": "(c) work done by your push, in J"
+        },
+        "hints": [
+          {
+            "en": "Which way does the push act, and how far does the drum move that way?"
+          },
+          {
+            "en": "Multiply the push by the distance the drum moves along the ramp."
+          }
+        ],
+        "work": [
+          {
+            "en": "The push is $E = {{truth.E}}\\,\\text{N}$, along the ramp."
+          },
+          {
+            "en": "The drum moves $L = {{p.L}}\\,\\text{m}$ along the ramp."
+          },
+          {
+            "en": "$W_p = E \\times L$ $= {{truth.E}} \\times {{p.L}}$ $= {{truth.Wp}}\\,\\text{J}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "J",
+      "kJ",
+      "N",
+      "kN"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "L",
+        "param": "L",
+        "values": [
+          2.4,
+          4.8,
+          9.6
+        ],
+        "unit": "m",
+        "label": {
+          "en": "Length of the ramp"
+        }
+      },
+      {
+        "id": "h",
+        "param": "h",
+        "values": [
+          0.6,
+          1.2,
+          2.4
+        ],
+        "unit": "m",
+        "label": {
+          "en": "Height of the platform"
+        }
+      },
+      {
+        "id": "m",
+        "param": "m",
+        "values": [
+          40,
+          80,
+          120
+        ],
+        "unit": "kg",
+        "label": {
+          "en": "Mass of the drum"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "W",
+      "E"
+    ],
+    "rows": [
+      "W",
+      "E",
+      "Wp"
+    ]
+  },
+  "method": {
+    "en": "The work needed to raise a load is the energy it gains, its weight times the height it rises, $W = mgh$, whatever the path. A smooth ramp's mechanical advantage is its length over its height, $MA = \\dfrac{L}{h}$, so the push along it is the weight divided by that, $E = \\dfrac{mg}{MA}$. The push acts over the whole ramp, so its work is $E \\times L$: the same as $mgh$. The ramp needs less force, over a longer distance, but not less work."
+  },
+  "explanation": {
+    "en": "(a) $W = mg \\times h$: only the height the drum rises counts, not the length of the ramp. (b) $MA = \\dfrac{L}{h}$, the long length over the short height, and $E = \\dfrac{mg}{MA}$. (c) The push acts along the ramp over its whole length, so $W_p = E \\times L$, which equals the work in (a)."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": []
+  }
+}

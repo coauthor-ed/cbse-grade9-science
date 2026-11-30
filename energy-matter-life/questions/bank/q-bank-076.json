@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-076",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "chapterId": "iesc1-ch13",
+  "topicId": "oxygen-cycle-human-impact",
+  "assertion": {
+    "en": "Clearing a large forest raises the rainfall in the area around it."
+  },
+  "reason": {
+    "en": "Trees release water vapour into the air through transpiration."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "The Assertion is not true. Check what happens to transpiration when the trees are gone."
+    },
+    "b": {
+      "en": "The Assertion is not true. Fewer trees mean less water vapour, not more rain."
+    },
+    "c": {
+      "en": "The Reason is true. Trees really do release water vapour through transpiration."
+    }
+  },
+  "explanation": {
+    "en": "Clearing a forest reduces transpiration, which can lead to a decline in local rainfall, so the Assertion is false. The Reason is true, and it is the very cause of the fall in rainfall."
+  },
+  "hints": [
+    {
+      "en": "Judge each statement alone first. Then ask what happens to transpiration when trees are cleared."
+    }
+  ],
+  "tags": [
+    "deforestation",
+    "transpiration",
+    "rainfall"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:23:43.437Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

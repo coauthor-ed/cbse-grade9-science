@@ -1,0 +1,34 @@
+{
+  "id": "q-bank-055",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "vertebrate-classes",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Each card names a vertebrate and one or two of its features. Sort each animal into its group."
+  },
+  "categories": [
+    { "id": "pisces", "label": { "en": "Fish (Pisces)" } },
+    { "id": "amphibia", "label": { "en": "Amphibians (Amphibia)" } },
+    { "id": "reptilia", "label": { "en": "Reptiles (Reptilia)" } },
+    { "id": "aves", "label": { "en": "Birds (Aves)" } },
+    { "id": "mammalia", "label": { "en": "Mammals (Mammalia)" } }
+  ],
+  "chips": [
+    { "id": "chip-shark", "text": { "en": "Shark: fins and gills" }, "correctCategoryId": "pisces" },
+    { "id": "chip-frog", "text": { "en": "Frog: young stage has gills" }, "correctCategoryId": "amphibia" },
+    { "id": "chip-snake", "text": { "en": "Snake: dry, scaly skin" }, "correctCategoryId": "reptilia" },
+    { "id": "chip-crow", "text": { "en": "Crow: feathers, hard-shelled eggs" }, "correctCategoryId": "aves" },
+    { "id": "chip-bat", "text": { "en": "Bat: flies, feeds young on milk" }, "correctCategoryId": "mammalia" },
+    { "id": "chip-whale", "text": { "en": "Whale: lives in sea, has lungs" }, "correctCategoryId": "mammalia" }
+  ],
+  "explanation": {
+    "en": "A shark moves with fins and breathes with gills, so it is a fish. A frog's young stage lives in water with gills, so it is an amphibian. A snake has dry scales, like a lizard, so it is a reptile. A crow has feathers and lays hard-shelled eggs, so it is a bird. A bat flies, but it feeds its young on milk, so it is a mammal. A whale lives in the sea but breathes with lungs, like a dolphin, so it is a mammal too."
+  },
+  "hints": [
+    { "en": "Flying and living in water do not decide the group. Look at covering, breathing and milk." }
+  ],
+  "estimatedTimeSec": 75,
+  "tags": ["vertebrates", "classes"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

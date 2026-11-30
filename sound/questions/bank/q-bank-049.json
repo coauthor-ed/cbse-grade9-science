@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-049",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "echo-and-reverberation",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Kavita is in a valley, where sound travels at $340$ m/s. For two of the surfaces around her she knows the distance. For the other two she only knows how long after a clap the echo comes back. Put the four surfaces in order of distance from her, nearest first."
+  },
+  "items": [
+    {
+      "id": "rock-echo-0-6",
+      "text": {
+        "en": "A rock face: the echo of a clap comes back after $0.6$ s"
+      }
+    },
+    {
+      "id": "wall-85m",
+      "text": {
+        "en": "A stone wall $85$ m away"
+      }
+    },
+    {
+      "id": "cliff-echo-0-4",
+      "text": {
+        "en": "A cliff: the echo of a clap comes back after $0.4$ s"
+      }
+    },
+    {
+      "id": "hill-120m",
+      "text": {
+        "en": "A rocky hill $120$ m away"
+      }
+    }
+  ],
+  "correctOrder": [
+    "cliff-echo-0-4",
+    "wall-85m",
+    "rock-echo-0-6",
+    "hill-120m"
+  ],
+  "explanation": {
+    "en": "For an echo, the sound goes out and back, so distance = speed $\\times$ time $\\div 2$. Cliff: $340 \\times 0.4 \\div 2 = 68$ m. Rock face: $340 \\times 0.6 \\div 2 = 102$ m. So the order, nearest first, is: cliff ($68$ m), wall ($85$ m), rock face ($102$ m), hill ($120$ m)."
+  },
+  "hints": [
+    {
+      "en": "Turn each echo time into a distance first."
+    },
+    {
+      "en": "Out and back: halve the distance the sound travels."
+    }
+  ],
+  "tags": [
+    "echo",
+    "distance"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "P-018 fix 2026-11-19: was thin (distances listed in order, no working needed); now two surfaces are given by echo time, so each must be turned into a distance"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

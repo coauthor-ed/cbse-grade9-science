@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-066",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "contraception-and-reproductive-health",
+  "bloomLevel": "analyse",
+  "assertion": {
+    "en": "In India, a doctor may legally tell parents the sex of their unborn child."
+  },
+  "reason": {
+    "en": "Abortion chosen because of the baby's sex can cause an imbalance in the sex ratio."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "The Assertion is false. Finding the sex of an unborn child is banned by law in India."
+    },
+    "b": {
+      "en": "The Assertion is false. Finding the sex of an unborn child is banned by law in India."
+    },
+    "c": {
+      "en": "Check both. Finding the sex of an unborn child is banned, and the Reason is true."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is false. Finding out the sex of a child before birth is strictly banned by law in India. The Reason is true: abortion chosen because of the baby's sex can cause an imbalance in the sex ratio. This is why the law exists."
+  },
+  "hints": [
+    {
+      "en": "Why would the law stop anyone from finding out the sex of a baby before birth?"
+    }
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [
+      "Q-118 fix 2026-11-17: key spread: Assertion now false (law), key d",
+      "P-018 2026-11-19: explanation and hint in plain words (no prenatal, enacted, foetus)"
+    ],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

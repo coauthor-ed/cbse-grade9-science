@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-122",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "free-body-diagrams-and-pulleys",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A 50 kg girl stands on a scale in a lift. As the lift speeds up upward, the scale reads 560 N. The lift then speeds up downward with the same acceleration. What does the scale read, in newtons? Use g = 9.8 N/kg."
+  },
+  "expectedValue": 420,
+  "tolerance": 1,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 490,
+      "tol": 1,
+      "feedback": {
+        "en": "490 N is her true weight. The scale reads the normal force, which differs from weight while the lift accelerates."
+      }
+    },
+    {
+      "value": 560,
+      "tol": 1,
+      "feedback": {
+        "en": "This is the reading when the lift speeds up upward. Going down, the reading is less than her weight."
+      }
+    },
+    {
+      "value": 350,
+      "tol": 1,
+      "feedback": {
+        "en": "You took away the force $ma$ twice. Find $a$ first, then use $N = m(g - a)$."
+      }
+    },
+    {
+      "value": 70,
+      "tol": 1,
+      "feedback": {
+        "en": "This is $ma$, the net force. The scale reads the normal force, which is weight minus $ma$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Her weight is $mg = 50 \\times 9.8 = 490\\ \\text{N}$. Going up, $N = m(g + a)$, so $560 = 50(9.8 + a)$ and $a = 1.4\\ \\text{m/s}^2$. Going down, $N = m(g - a) = 50 \\times (9.8 - 1.4) = 420\\ \\text{N}$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-122.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Use the first reading to find the acceleration of the lift."
+    },
+    {
+      "en": "Going up, $N = m(g + a)$. Going down, $N = m(g - a)$."
+    }
+  ],
+  "tags": [
+    "apparent-weight",
+    "free-body-diagram",
+    "numeric"
+  ],
+  "estimatedTimeSec": 150,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "model": "claude-sonnet-5-5",
+    "reviewedBy": "owner auto-approve (Q-134)",
+    "reviewedAt": "2026-11-19T16:47:20.806Z"
+  }
+}

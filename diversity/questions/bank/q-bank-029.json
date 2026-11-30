@@ -1,0 +1,24 @@
+{
+  "id": "q-bank-029",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "plant-groups-water-to-land",
+  "bloomLevel": "analyze",
+  "stem": { "en": "Plant P is a green thread in a pond. Plant Q is a low green mat on a damp wall. Plant R is a fern about one metre tall in a shady forest. Only R has xylem and phloem. Which idea best explains why only R grows tall?" },
+  "options": [
+    { "id": "a", "text": { "en": "R lives on land, and land plants grow taller than water plants." }, "isCorrect": false, "feedback": { "en": "Q lives on land too, on a damp wall, and it stays low. Living on land does not decide the size." } },
+    { "id": "b", "text": { "en": "R does not need water to reproduce, so it can leave the damp ground." }, "isCorrect": false, "feedback": { "en": "A fern still needs a film of water outside its body to reproduce, as a moss does." } },
+    { "id": "c", "text": { "en": "R's xylem carries water up to leaves far from the roots." }, "isCorrect": true, "feedback": { "en": "Yes. Without transport tissue, water must reach each part directly. Xylem lets far parts get water." } },
+    { "id": "d", "text": { "en": "R has true roots, which hold it firmly in the soil." }, "isCorrect": false, "feedback": { "en": "True roots do hold a fern in place, but holding on does not bring water to a high leaf. The xylem does that." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "In P, every cell touches the water, so nothing needs to carry it. Q has no xylem or phloem, so water must reach each part straight from the damp surface. It can only grow low. R's xylem carries water up to far leaves, and phloem carries food back. Each plant suits the place it lives. R still needs water outside its body to reproduce." },
+  "explanationSlide": { "presentation": "inline", "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-029.json" } ] },
+  "hints": [
+    { "en": "Q also lives on land. What does R have that Q lacks?" },
+    { "en": "How does water reach a leaf that is far from the roots?" }
+  ],
+  "tags": ["transport-tissue", "plant-size", "comparing"],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}

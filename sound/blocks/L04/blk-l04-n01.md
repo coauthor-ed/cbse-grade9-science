@@ -10,8 +10,8 @@ The sound reaches you through the steel, and also through the air.
 <!-- STEP -->
 ## Two sounds
 
-Through the steel: 340 m ÷ 5000 m/s = 0.068 s.
+Through the <!-- CUE:focus.steel -->steel: 340 m ÷ 5000 m/s = 0.068 s.
 
-Through the air: 340 m ÷ 340 m/s = 1 s.
+Through the <!-- CUE:focus.air -->air: 340 m ÷ 340 m/s = 1 s.
 
-Two sounds must reach you at least 0.1 s apart to be heard separately. Here the gap is 1 s − 0.068 s = 0.932 s, so you hear two knocks.
+Two sounds must reach you at least <!-- CUE:focus.least-gap -->0.1 s apart to be heard separately. Here the <!-- CUE:focus.gap -->gap is 1 s − 0.068 s = 0.932 s, so you hear two knocks.

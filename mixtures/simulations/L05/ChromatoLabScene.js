@@ -58,7 +58,7 @@ const carried = (s, v) => (v.aqueous ? s.water : true);
 const reduced = () => !!globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
 /** The strip: pencil line, wet paper up to the front, and either bands or one spot. */
-function stripHtml({ s, v, phase, ok, mini = false }) {
+function stripHtml({ s, v, phase, ok, mini = false, narr = '' }) {
   const wet = v ? `<span class="cl-wet" style="--v:var(${v.tone})"></span>` : '';
   const front = v ? '<span class="cl-front"></span>' : '';
   let marks = '';
@@ -72,12 +72,12 @@ function stripHtml({ s, v, phase, ok, mini = false }) {
   if (mini) cls.push('cl-strip--mini');
   // A run is painted at its start (bands on the line) and _run() adds is-run after a reflow, so it climbs.
   if (phase === 'done' || mini) cls.push('is-run', 'is-done');
-  return `<span class="${cls.join(' ')}">${wet}<span class="cl-pencil"></span>${front}${marks}</span>`;
+  return `<span class="${cls.join(' ')}"${narr ? ` data-narr="${narr}"` : ''}>${wet}<span class="cl-pencil"></span>${front}${marks}</span>`;
 }
 
 /** A bottle on the shelf: cap, glass, the liquid, and its own printed name under it. */
 function bottleHtml(v, on) {
-  return `<button type="button" class="cl-bottle${on ? ' is-on' : ''}" data-sflow-action="solvent" data-sflow-value="${v.id}"`
+  return `<button type="button" class="cl-bottle${on ? ' is-on' : ''}" data-narr="${v.id}" data-sflow-action="solvent" data-sflow-value="${v.id}"`
     + ` aria-pressed="${on}" style="--v:var(${v.tone})">`
     + '<span class="cl-bottle__cap" aria-hidden="true"></span><span class="cl-bottle__glass" aria-hidden="true">'
     + '<span class="cl-bottle__liq"></span><span class="cl-bottle__shine"></span></span>'
@@ -222,7 +222,7 @@ export class ChromatoLabScene extends DomSimulation {
     if (!host) return;
     host.innerHTML = '<span class="cl-k">Spot a sample</span><div class="cl-chips">' + SAMPLES.map((s) => {
       const on = this._s === s.id;
-      return `<button type="button" class="cl-chip${on ? ' is-on' : ''}" data-sflow-action="sample" data-sflow-value="${s.id}"`
+      return `<button type="button" class="cl-chip${on ? ' is-on' : ''}" data-narr="${s.id}" data-sflow-action="sample" data-sflow-value="${s.id}"`
         + ` aria-pressed="${on}" style="--c:var(${s.swatch})"><span class="cl-chip__dot" aria-hidden="true"></span>`
         + `<span class="cl-chip__name">${esc(s.name)}</span></button>`;
     }).join('') + '</div>';
@@ -246,7 +246,7 @@ export class ChromatoLabScene extends DomSimulation {
     const skip = this._phase === 'run'
       ? '<button type="button" class="cl-skip" data-sflow-action="skip" aria-label="Skip to the end of the run"></button>' : '';
     host.innerHTML = '<span class="cl-rod" aria-hidden="true"></span>'
-      + `<span class="cl-glass" role="img" aria-label="${esc(label)}">${pool}${stripHtml({ s, v, phase: this._phase, ok })}`
+      + `<span class="cl-glass" role="img" aria-label="${esc(label)}">${pool}${stripHtml({ s, v, phase: this._phase, ok, narr: 'strip' })}`
       + '<span class="cl-glass__shine"></span></span>' + skip;
   }
 

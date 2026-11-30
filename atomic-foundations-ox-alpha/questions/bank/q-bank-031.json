@@ -1,0 +1,23 @@
+{
+  "id": "q-bank-031",
+  "type": "numeric-value@1",
+  "chapterId": "iesc1-ch8",
+  "difficulty": "easy",
+  "topicId": "protons-neutrons",
+  "bloomLevel": "apply",
+  "stem": { "en": "A potassium atom has 19 protons and a mass number of 39. How many neutrons are in its nucleus?" },
+  "expectedValue": 20,
+  "tolerance": 0,
+  "unit": "neutrons",
+  "wrongValues": [
+    { "value": 58, "feedback": { "en": "The mass number already includes the protons. Subtract the protons, do not add them." } },
+    { "value": 39, "feedback": { "en": "39 counts protons and neutrons together. Take away the protons." } }
+  ],
+  "explanation": { "en": "Mass number = protons + neutrons. So neutrons = mass number - protons = 39 - 19 = 20." },
+  "hints": [
+    { "en": "The mass number counts both kinds of particle in the nucleus." }
+  ],
+  "tags": ["mass-number", "neutrons"],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "approved", "flags": ["P-023 B2 2026-11-19"], "reviewedAt": "2026-11-19" }
+}

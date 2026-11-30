@@ -1,0 +1,92 @@
+{
+  "id": "q-bank-064",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "energy-dissipation-and-synthesis",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Classify each energy form as either useful energy output or dissipated energy for the device mentioned."
+  },
+  "categories": [
+    {
+      "id": "useful",
+      "label": {
+        "en": "Useful energy output (serves the intended purpose)"
+      }
+    },
+    {
+      "id": "dissipated",
+      "label": {
+        "en": "Dissipated energy (wasted as heat, sound, or vibrations)"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-fan-ke",
+      "text": {
+        "en": "Kinetic energy of rotating ceiling fan blades"
+      },
+      "correctCategoryId": "useful"
+    },
+    {
+      "id": "chip-fan-heat",
+      "text": {
+        "en": "Thermal energy warming up the ceiling fan motor"
+      },
+      "correctCategoryId": "dissipated"
+    },
+    {
+      "id": "chip-car-brakes",
+      "text": {
+        "en": "Heat generated in brake pads when slowing a vehicle"
+      },
+      "correctCategoryId": "dissipated"
+    },
+    {
+      "id": "chip-watermill-ke",
+      "text": {
+        "en": "Rotational kinetic energy of a watermill stone grinding wheat"
+      },
+      "correctCategoryId": "useful"
+    },
+    {
+      "id": "chip-blender-sound",
+      "text": {
+        "en": "Loud humming and rattling sound of a food blender"
+      },
+      "correctCategoryId": "dissipated"
+    },
+    {
+      "id": "chip-crane-pe",
+      "text": {
+        "en": "Gravitational potential energy gained by a container lifted by a crane"
+      },
+      "correctCategoryId": "useful"
+    }
+  ],
+  "explanation": {
+    "en": "The intended purpose of a ceiling fan is to circulate air (kinetic energy of blades), while motor warmth is dissipated heat. A watermill is designed to grind grain (rotational kinetic energy of the millstone), and a crane is designed to raise loads (potential energy gained). In contrast, heat generated in brake pads, motor warmth, and loud noises from motors represent energy dissipated into the surroundings that cannot do useful work."
+  },
+  "hints": [
+    {
+      "en": "Ask whether this energy form accomplishes the specific job the device was built to do."
+    },
+    {
+      "en": "Heat from friction and noise are almost always dissipated forms of energy."
+    }
+  ],
+  "tags": [
+    "energy-dissipation",
+    "useful-work",
+    "classification",
+    "efficiency"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

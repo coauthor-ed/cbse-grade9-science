@@ -1,5 +1,6 @@
 // PugaArt.js - the drawn Puga valley: cold bare mountains, pale high-altitude sky, a steaming pool with a mineral rim. Not a scene.
 //   valley(W, H, o) -> markup   o.crust 0..1 white deposit round the pool, o.seed
+//   o.spring / o.crustTag: data-narr ids for the pool and the deposit (focus reading, narration.md 8c)
 //   POOL(W, H) -> { x, y, rx, ry } the pool on the stage
 import { T, mx, n1, rnd, blobPath } from '../shared/CellWorld.js';
 import { fill, stroke } from '../shared/PlantArt.js';
@@ -49,11 +50,11 @@ export function valley(W, H, o = {}) {
   s += `<path d="${blobPath(p.x, p.y, p.rx * 1.08, p.ry * 1.14, 6, 0.04, 12)}" style="fill:${mx('strata-1', W_, 60)}"/>`;
   if (cr > 0) {
     const k = 1.1 + cr * 0.34;
-    s += `<g class="sv-pop"><path d="${blobPath(p.x, p.y + 4, p.rx * k * 1.06, p.ry * k * 1.34, 7, 0.07, 12)}" transform="translate(0 7)" style="fill:${mx('strata-5', W_, 56)}"/><path d="${blobPath(p.x, p.y + 4, p.rx * k * 1.06, p.ry * k * 1.34, 7, 0.07, 12)}" style="fill:${W_}"/>`;
+    s += `<g class="sv-pop"${o.crustTag ? ` data-narr="${o.crustTag}"` : ''}><path d="${blobPath(p.x, p.y + 4, p.rx * k * 1.06, p.ry * k * 1.34, 7, 0.07, 12)}" transform="translate(0 7)" style="fill:${mx('strata-5', W_, 56)}"/><path d="${blobPath(p.x, p.y + 4, p.rx * k * 1.06, p.ry * k * 1.34, 7, 0.07, 12)}" style="fill:${W_}"/>`;
     for (let i = 0; i < 3; i++) s += `<path d="${blobPath(p.x, p.y + 3, p.rx * (1.08 + i * 0.09 * cr), p.ry * (1.2 + i * 0.14 * cr), 9 + i, 0.05, 12)}" ${stroke(mx('strata-5', W_, 34), 1.6)}/>`;
     s += '</g>';
   }
-  s += `<path d="${blobPath(p.x, p.y, p.rx, p.ry, 5, 0.03, 12)}" style="fill:url(#pg-pool) ${T('sea-shallow')};stroke:${mx('sea-deep', 'strata-1', 60)};stroke-width:2"/>`;
+  s += `<path d="${blobPath(p.x, p.y, p.rx, p.ry, 5, 0.03, 12)}"${o.spring ? ` data-narr="${o.spring}"` : ''} style="fill:url(#pg-pool) ${T('sea-shallow')};stroke:${mx('sea-deep', 'strata-1', 60)};stroke-width:2"/>`;
   s += `<path d="M${n1(p.x - p.rx * 0.6)} ${n1(p.y - p.ry * 0.3)}Q${n1(p.x - p.rx * 0.1)} ${n1(p.y - p.ry * 0.7)} ${n1(p.x + p.rx * 0.34)} ${n1(p.y - p.ry * 0.4)}" ${stroke(W_, 3)} opacity=".6"/>`;
   s += steam(p.x, p.y - 4, H * 0.42, 3);
   return `<defs>${sky}</defs>` + s;

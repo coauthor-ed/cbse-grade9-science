@@ -146,6 +146,16 @@ export class CentrifugeScene extends SimScene {
     drawVignette(ctx, c, 0.4);
   }
 
+  // Focus parts (canvasFocus.js), design px, for the frame just drawn. Stage 0: the machine
+  // (cx 238, base 410, 410 x 268, lid open to y 56, feet to 412) with its "rotor" pill at y 36,
+  // and the big tube (BIG 544,96,76,300) with its "the tube" pill. +12 -> below.
+  narrParts() {
+    if (this.stage === 0) {
+      return { 'rotor': [21, 13, 434, 411], 'tube': [532, 13, 100, 395] };
+    }
+    return {};
+  }
+
   // ---- the side view -----------------------------------------------------------------------------
   _bench(ctx, c) { drawBenchTop(ctx, c, { x0: 20, x1: 660, y: BASE }); }
 

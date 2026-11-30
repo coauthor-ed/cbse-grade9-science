@@ -4,45 +4,57 @@
  "difficulty": "medium",
  "bloomLevel": "analyse",
  "stem": {
-  "en": "A ball is held at rest a few metres above the ground. Where is its gravitational potential energy stored?"
+  "en": "An astronaut on the Moon lifts a rock and holds it at rest 1 m above the Moon's surface. Where is this gravitational potential energy stored?"
  },
  "options": [
   {
    "id": "a",
    "text": {
-    "en": "In the ball alone, because only the ball was lifted."
+    "en": "In the rock alone, because only the rock was lifted."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "probe": {
+    "en": "Suppose there were no Moon below the rock, and nothing pulled on it. Would raising the rock store any energy then?"
+   },
+   "feedback": {
+    "en": "The rock was the one lifted, yes. But this energy comes from a pull between two objects. What does the rock pull on, and what pulls on the rock?"
+   }
   },
   {
    "id": "b",
    "text": {
-    "en": "In the ball and the Earth together, because they attract each other."
+    "en": "In the rock and the Moon together, because they attract each other."
    },
    "isCorrect": true
   },
   {
    "id": "c",
    "text": {
-    "en": "In the Earth alone, because the Earth is the one that does the pulling."
+    "en": "In the Moon alone, because the Moon is the one that does the pulling."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "The Moon pulls the rock, and the rock pulls the Moon back just as hard. Can one of a pulling pair hold the energy alone?"
+   }
   },
   {
    "id": "d",
    "text": {
-    "en": "In the person who lifted it, because that person did the work."
+    "en": "In the astronaut, because the astronaut did the work."
    },
-   "isCorrect": false
+   "isCorrect": false,
+   "feedback": {
+    "en": "The astronaut did the work, but the energy did not stay with the astronaut. If the rock is set on a ledge and the astronaut walks away, can the rock still fall?"
+   }
   }
  ],
  "correctOptionId": "b",
  "explanation": {
-  "en": "The ball and the Earth attract each other, so they form a system. Lifting the ball changed where the two are, and the system stores the energy. We call it the ball's potential energy only because the Earth is so massive that it hardly moves. The person did the work, but the work is stored in the ball-Earth system, not in the person."
+  "en": "The rock and the Moon attract each other, so they form a system. Lifting the rock changed where the two are, and the system stores the energy. We call it the rock's potential energy only because the Moon is so massive that it hardly moves. The astronaut did the work, but the work is stored in the rock-Moon system, not in the astronaut."
  },
  "hints": [
   {
-   "en": "The ball and the Earth pull on each other. Which objects make up the system?"
+   "en": "What pulls the rock down, and what does the rock pull on in return? Which objects make up the system?"
   },
   {
    "en": "Think of two magnets pulled apart. Is the energy in one magnet, or in the pair?"
@@ -57,5 +69,32 @@
   "status": "human-approved",
   "flags": [],
   "reviewedAt": "2026-10-03T04:16:02.974Z"
- }
+ },
+ "reasons": [
+  {
+   "id": "r1",
+   "text": {
+    "en": "Only the object that is moved can store the energy."
+   },
+   "feedback": {
+    "en": "Two magnets pulled apart store energy in the pair, because they pull on each other. The rock and the Moon also pull on each other."
+   }
+  },
+  {
+   "id": "r2",
+   "text": {
+    "en": "The energy stays with whoever did the work."
+   },
+   "feedback": {
+    "en": "The rock can rest on a ledge after the astronaut walks away, and it can still fall. So the energy is not in the astronaut."
+   }
+  },
+  {
+   "id": "r3",
+   "text": {
+    "en": "The rock and the Moon attract each other, and lifting the rock changed their positions."
+   }
+  }
+ ],
+ "correctReasonId": "r3"
 }

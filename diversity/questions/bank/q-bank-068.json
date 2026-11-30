@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-068",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "naming-and-hierarchy",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "A made-up record lists four species and their families:\n\n- *Rava alba*: family Moridae\n- *Rava nigra*: family Moridae\n- *Tula alba*: family Moridae\n- *Tula nigra*: family Senidae\n\nWhich statement is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The two *Tula* entries cannot both be right." },
+      "isCorrect": true,
+      "feedback": { "en": "Yes. Both are in the genus Tula, and a genus sits inside one family. One of the two families must be wrong." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "*Rava alba* and *Tula alba* cannot both exist, as they share alba." },
+      "isCorrect": false,
+      "feedback": { "en": "A species word alone is not a name. Different genera can use the same second word, as indica shows for mango, neem and tamarind." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "*Tula alba* cannot be in Moridae, as a family holds only one genus." },
+      "isCorrect": false,
+      "feedback": { "en": "A family can hold more than one genus. Rava and Tula can both sit in Moridae." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "All four can be right, since each name has two parts." },
+      "isCorrect": false,
+      "feedback": { "en": "Each name is written correctly, but the families must also fit. Check the genus Tula." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The first word of each name is the genus. Rava has two species, both in Moridae, which is fine. Tula also has two species, but the record puts one in Moridae and one in Senidae. A genus sits inside one family, so these two entries cannot both be right. A family can hold two genera, and two genera can share a species word."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-bank-068.json" } ]
+  },
+  "hints": [
+    { "en": "Group the four species by their first word." },
+    { "en": "Can one genus sit in two families?" }
+  ],
+  "estimatedTimeSec": 90,
+  "tags": ["hierarchy", "genus", "family", "binomial-nomenclature"],
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19T12:00:00.000Z" }
+}
