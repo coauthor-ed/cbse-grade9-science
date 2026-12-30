@@ -1,0 +1,477 @@
+{
+  "id": "q-l02-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch13",
+  "topicId": "solar-radiation-variability",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Rooftop solar array: from sunlight to daily electricity"
+  },
+  "stem": {
+    "en": "Meera's school installs a rooftop solar panel array to help power its science lab under a clear sky.\n\n- Sunlight insolation at the rooftop: {{p.I}} W/m²\n- Total solar panel area: {{p.A}} m²\n- Steady sunlight duration each day: {{p.h}} hours\n- Solar panel conversion efficiency: {{p.e}}%\n\n> **Definitions:** **Insolation** is the sunlight power arriving each second on every square metre of surface. One **megajoule (MJ)** is one million joules. **Efficiency** is the percentage of incoming sunlight energy that the panels convert into electricity."
+  },
+  "hero": {
+    "en": "rooftop solar panel array and energy flow diagram"
+  },
+  "params": {
+    "I": 1000,
+    "A": 5,
+    "h": 5,
+    "e": 20
+  },
+  "simulation": {
+    "src": "simulations/L02/SolarArrayProblemScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "Sunlight with an insolation of {{p.I}} W/m² falls evenly across the entire {{p.A}} m² solar panel array."
+      },
+      "ask": {
+        "en": "How do you find the total sunlight power falling on the array, in watts?"
+      },
+      "options": [
+        {
+          "id": "divByArea",
+          "method": "divByArea",
+          "kind": "trap",
+          "misconception": "intensity-divided-by-area",
+          "label": {
+            "en": "Divide the insolation {{p.I}} W/m² by the panel area {{p.A}} m²"
+          },
+          "work": [
+            {
+              "en": "Sunlight insolation: ${{p.I}}\\,\\text{W/m}^2$; panel area: ${{p.A}}\\,\\text{m}^2$"
+            },
+            {
+              "en": "Divide insolation by panel area: ${{p.I}} \\div {{p.A}}$"
+            },
+            {
+              "en": "Claimed array power $= {{claim.arrayPower}}\\,\\text{W}$"
+            }
+          ],
+          "result": {
+            "en": "It splits the per-square-metre insolation across the panels, giving ${{claim.arrayPower}}\\,\\text{W}$."
+          },
+          "contradiction": {
+            "en": "Each square metre of the array receives ${{p.I}}\\,\\text{W}$ of sunlight, so a larger area collects more power rather than less. Multiplying ${{p.I}} \\times {{p.A}}$ gives ${{truth.arrayPower}}\\,\\text{W}$, not ${{claim.arrayPower}}\\,\\text{W}$."
+          }
+        },
+        {
+          "id": "powerFromArea",
+          "method": "powerFromArea",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the insolation {{p.I}} W/m² by the panel area {{p.A}} m²"
+          },
+          "work": [
+            {
+              "en": "Sunlight power on each square metre: ${{p.I}}\\,\\text{W/m}^2$"
+            },
+            {
+              "en": "Multiply by total panel area: ${{p.I}} \\times {{p.A}}$"
+            },
+            {
+              "en": "Total sunlight power on the array $= {{truth.arrayPower}}\\,\\text{W}$"
+            }
+          ],
+          "result": {
+            "en": "The {{p.A}} m² solar array receives ${{truth.arrayPower}}\\,\\text{W}$ (or ${{truth.arrayPower}}\\,\\text{J/s}$) of sunlight power."
+          }
+        },
+        {
+          "id": "singleSqmOnly",
+          "method": "singleSqmOnly",
+          "kind": "trap",
+          "misconception": "intensity-ignores-area",
+          "label": {
+            "en": "Take the insolation {{p.I}} W/m² directly as the total power on the whole array"
+          },
+          "work": [
+            {
+              "en": "Sunlight insolation on each square metre: ${{p.I}}\\,\\text{W/m}^2$"
+            },
+            {
+              "en": "Keep ${{p.I}}\\,\\text{W}$ without scaling by the ${{p.A}}\\,\\text{m}^2$ panel area"
+            },
+            {
+              "en": "Claimed array power $= {{claim.arrayPower}}\\,\\text{W}$"
+            }
+          ],
+          "result": {
+            "en": "It counts only one square metre of panels and reports ${{claim.arrayPower}}\\,\\text{W}$."
+          },
+          "contradiction": {
+            "en": "${{p.I}}\\,\\text{W}$ is the power on just one square metre. Across ${{p.A}}\\,\\text{m}^2$ of panels, the total sunlight power is ${{p.I}} \\times {{p.A}} = {{truth.arrayPower}}\\,\\text{W}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "The array receives its total sunlight power from (a) steadily for {{p.h}} hours each day."
+      },
+      "ask": {
+        "en": "How do you find the total sunlight energy falling on the array in one day, in megajoules?"
+      },
+      "options": [
+        {
+          "id": "oneHourOnly",
+          "method": "oneHourOnly",
+          "kind": "trap",
+          "misconception": "forgetting-hours-multiplier",
+          "label": {
+            "en": "Multiply the array power from (a) by the seconds in one hour and convert joules to megajoules"
+          },
+          "work": [
+            {
+              "en": "Energy in one hour (${{truth.secPerHr}}\\,\\text{s}$): ${{truth.arrayPower}} \\times {{truth.secPerHr}}$"
+            },
+            {
+              "en": "Convert joules to megajoules by dividing by ${{truth.jPerMJ}}$"
+            },
+            {
+              "en": "Claimed daily sunlight energy $= {{claim.sunEnergy}}\\,\\text{MJ}$"
+            }
+          ],
+          "result": {
+            "en": "It finds only one hour of sunlight energy, giving ${{claim.sunEnergy}}\\,\\text{MJ}$."
+          },
+          "contradiction": {
+            "en": "${{truth.secPerHr}}\\,\\text{s}$ is just one hour of sunlight, whereas the array is sunlit for ${{p.h}}$ hours (${{truth.seconds}}\\,\\text{s}$). Multiplying by all ${{p.h}}$ hours gives ${{truth.sunEnergy}}\\,\\text{MJ}$, not ${{claim.sunEnergy}}\\,\\text{MJ}$."
+          }
+        },
+        {
+          "id": "useMinutes",
+          "method": "useMinutes",
+          "kind": "trap",
+          "misconception": "hours-to-minutes-not-seconds",
+          "label": {
+            "en": "Convert {{p.h}} hours to minutes, multiply by the array power from (a), and convert joules to megajoules"
+          },
+          "work": [
+            {
+              "en": "Convert ${{p.h}}$ hours to minutes: ${{p.h}} \\times {{truth.minPerHr}} = {{truth.minutes}}\\,\\text{min}$"
+            },
+            {
+              "en": "Multiply by power and divide by ${{truth.jPerMJ}}$: $({{truth.arrayPower}} \\times {{truth.minutes}}) \\div {{truth.jPerMJ}}$"
+            },
+            {
+              "en": "Claimed daily sunlight energy $= {{claim.sunEnergy}}\\,\\text{MJ}$"
+            }
+          ],
+          "result": {
+            "en": "It uses minutes instead of seconds, giving ${{claim.sunEnergy}}\\,\\text{MJ}$."
+          },
+          "contradiction": {
+            "en": "One watt is one joule per second, not per minute. Converting ${{p.h}}$ hours into ${{truth.seconds}}\\,\\text{s}$ gives ${{truth.sunEnergy}}\\,\\text{MJ}$, which is sixty times larger than ${{claim.sunEnergy}}\\,\\text{MJ}$."
+          }
+        },
+        {
+          "id": "powerTimesSec",
+          "method": "powerTimesSec",
+          "kind": "right",
+          "label": {
+            "en": "Convert {{p.h}} hours to seconds, multiply by the array power from (a), and convert joules to megajoules"
+          },
+          "work": [
+            {
+              "en": "Convert ${{p.h}}$ hours to seconds: ${{p.h}} \\times {{truth.secPerHr}} = {{truth.seconds}}\\,\\text{s}$"
+            },
+            {
+              "en": "Multiply array power by time: ${{truth.arrayPower}} \\times {{truth.seconds}} = {{truth.sunEnergyJ}}\\,\\text{J}$"
+            },
+            {
+              "en": "Convert to megajoules: ${{truth.sunEnergyJ}} \\div {{truth.jPerMJ}} = {{truth.sunEnergy}}\\,\\text{MJ}$"
+            }
+          ],
+          "result": {
+            "en": "Over {{p.h}} sunlit hours, ${{truth.sunEnergy}}\\,\\text{MJ}$ of sunlight energy falls on the array."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "The solar panels convert {{p.e}}% of the daily sunlight energy from (b) into electrical energy, while the rest is reflected or lost as heat."
+      },
+      "ask": {
+        "en": "How do you find the electrical energy produced by the array in one day, in megajoules?"
+      },
+      "options": [
+        {
+          "id": "applyEfficiency",
+          "method": "applyEfficiency",
+          "kind": "right",
+          "label": {
+            "en": "Find {{p.e}}% of the daily sunlight energy from (b)"
+          },
+          "work": [
+            {
+              "en": "Daily sunlight energy from (b): ${{truth.sunEnergy}}\\,\\text{MJ}$"
+            },
+            {
+              "en": "Take ${{p.e}}\\%$ converted to electricity: ${{p.e}}\\% \\times {{truth.sunEnergy}}$"
+            },
+            {
+              "en": "Daily electrical energy $= {{truth.elecEnergy}}\\,\\text{MJ}$"
+            }
+          ],
+          "result": {
+            "en": "At ${{p.e}}\\%$ efficiency, the array produces ${{truth.elecEnergy}}\\,\\text{MJ}$ of electrical energy each day."
+          }
+        },
+        {
+          "id": "complementPct",
+          "method": "complementPct",
+          "kind": "trap",
+          "misconception": "efficiency-as-lost-fraction",
+          "label": {
+            "en": "Subtract {{p.e}}% of the daily sunlight energy from the daily sunlight energy in (b)"
+          },
+          "work": [
+            {
+              "en": "Converted share at ${{p.e}}\\%$: ${{p.e}}\\% \\times {{truth.sunEnergy}} = {{truth.elecEnergy}}\\,\\text{MJ}$"
+            },
+            {
+              "en": "Subtract from incoming sunlight energy: ${{truth.sunEnergy}} - {{truth.elecEnergy}}$"
+            },
+            {
+              "en": "Claimed electrical energy $= {{claim.elecEnergy}}\\,\\text{MJ}$"
+            }
+          ],
+          "result": {
+            "en": "It reports the unconverted remainder as ${{claim.elecEnergy}}\\,\\text{MJ}$."
+          },
+          "contradiction": {
+            "en": "Subtracting ${{p.e}}\\%$ gives the energy reflected or lost as heat (${{claim.elecEnergy}}\\,\\text{MJ}$), not the electricity produced. The ${{p.e}}\\%$ efficiency share itself is the electrical output: ${{truth.elecEnergy}}\\,\\text{MJ}$."
+          }
+        },
+        {
+          "id": "addEffPct",
+          "method": "addEffPct",
+          "kind": "trap",
+          "misconception": "efficiency-adds-energy",
+          "label": {
+            "en": "Find {{p.e}}% of the daily sunlight energy and add it to the daily sunlight energy in (b)"
+          },
+          "work": [
+            {
+              "en": "Compute ${{p.e}}\\%$ of ${{truth.sunEnergy}}\\,\\text{MJ}$: ${{truth.elecEnergy}}\\,\\text{MJ}$"
+            },
+            {
+              "en": "Add onto the incoming sunlight energy: ${{truth.sunEnergy}} + {{truth.elecEnergy}}$"
+            },
+            {
+              "en": "Claimed electrical energy $= {{claim.elecEnergy}}\\,\\text{MJ}$"
+            }
+          ],
+          "result": {
+            "en": "It stacks an extra ${{truth.elecEnergy}}\\,\\text{MJ}$ on top of incoming sunlight, claiming ${{claim.elecEnergy}}\\,\\text{MJ}$."
+          },
+          "contradiction": {
+            "en": "Solar panels cannot produce more electrical energy than the ${{truth.sunEnergy}}\\,\\text{MJ}$ of sunlight that falls on them. Only ${{p.e}}\\%$ is converted into electricity, giving ${{truth.elecEnergy}}\\,\\text{MJ}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "I": 750,
+      "A": 8,
+      "h": 5,
+      "e": 25
+    },
+    "stem": {
+      "en": "A village health clinic installs a larger rooftop solar panel array under slightly hazier skies.\n\n- Sunlight insolation at the rooftop: {{p.I}} W/m²\n- Total solar panel area: {{p.A}} m²\n- Steady sunlight duration each day: {{p.h}} hours\n- Solar panel conversion efficiency: {{p.e}}%\n\n> **Definitions:** **Insolation** is the sunlight power arriving each second on every square metre of surface. One **megajoule (MJ)** is one million joules. **Efficiency** is the percentage of incoming sunlight energy that the panels convert into electricity."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "arrayPower",
+        "unit": "W",
+        "units": [
+          "W"
+        ],
+        "tol": 1,
+        "label": {
+          "en": "(a) total sunlight power falling on the solar array, in W"
+        },
+        "hints": [
+          {
+            "en": "Each square metre receives {{p.I}} W of sunlight power."
+          },
+          {
+            "en": "Multiply the insolation by the total panel area ({{p.A}} m²)."
+          }
+        ],
+        "work": [
+          {
+            "en": "Sunlight power on each square metre: ${{p.I}}\\,\\text{W/m}^2$"
+          },
+          {
+            "en": "Multiply by total panel area: ${{p.I}} \\times {{p.A}}$"
+          },
+          {
+            "en": "Total sunlight power on the array $= {{truth.arrayPower}}\\,\\text{W}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "sunEnergy",
+        "unit": "MJ",
+        "units": [
+          "MJ"
+        ],
+        "tol": 0.2,
+        "label": {
+          "en": "(b) total sunlight energy falling on the array in one day, in MJ"
+        },
+        "hints": [
+          {
+            "en": "First convert {{p.h}} hours into seconds (each hour has sixty minutes of sixty seconds)."
+          },
+          {
+            "en": "Multiply the array power from (a) by the time in seconds, then divide by one million to convert joules to MJ."
+          }
+        ],
+        "work": [
+          {
+            "en": "Convert ${{p.h}}$ hours to seconds: ${{p.h}} \\times {{truth.secPerHr}} = {{truth.seconds}}\\,\\text{s}$"
+          },
+          {
+            "en": "Multiply array power by time: ${{truth.arrayPower}} \\times {{truth.seconds}} = {{truth.sunEnergyJ}}\\,\\text{J}$"
+          },
+          {
+            "en": "Convert joules to megajoules: ${{truth.sunEnergyJ}} \\div {{truth.jPerMJ}} = {{truth.sunEnergy}}\\,\\text{MJ}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "elecEnergy",
+        "unit": "MJ",
+        "units": [
+          "MJ"
+        ],
+        "tol": 0.2,
+        "label": {
+          "en": "(c) electrical energy produced by the array in one day, in MJ"
+        },
+        "hints": [
+          {
+            "en": "The panels convert {{p.e}}% of the daily sunlight energy from (b) into electricity."
+          },
+          {
+            "en": "Find {{p.e}}% of your daily sunlight energy from (b)."
+          }
+        ],
+        "work": [
+          {
+            "en": "Daily sunlight energy from (b): ${{truth.sunEnergy}}\\,\\text{MJ}$"
+          },
+          {
+            "en": "Take ${{p.e}}\\%$ converted to electricity: ${{p.e}}\\% \\times {{truth.sunEnergy}}$"
+          },
+          {
+            "en": "Daily electrical energy $= {{truth.elecEnergy}}\\,\\text{MJ}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "W",
+      "MJ"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "I",
+        "param": "I",
+        "values": [
+          600,
+          1000,
+          1200
+        ],
+        "unit": "W/m²",
+        "label": {
+          "en": "Sunlight intensity"
+        }
+      },
+      {
+        "id": "A",
+        "param": "A",
+        "values": [
+          4,
+          5,
+          8
+        ],
+        "unit": "m²",
+        "label": {
+          "en": "Panel area"
+        }
+      },
+      {
+        "id": "e",
+        "param": "e",
+        "values": [
+          15,
+          20,
+          25
+        ],
+        "unit": "%",
+        "label": {
+          "en": "Panel efficiency"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "arrayPower",
+      "sunEnergy"
+    ],
+    "rows": [
+      "arrayPower",
+      "sunEnergy",
+      "elecEnergy"
+    ]
+  },
+  "method": {
+    "en": "Multiply insolation ($I$) by panel area ($A$) to get total sunlight power in watts. Convert the daily sunlit hours ($h$) into seconds, multiply by the array power, and divide by one million to get daily sunlight energy in megajoules. Take the efficiency percentage ($e\\%$) of that sunlight energy to find the daily electrical energy."
+  },
+  "explanation": {
+    "en": "(a) Total sunlight power is insolation multiplied by total panel area ($P = I \\times A$). (b) Daily sunlight energy is total power multiplied by sunlit time in seconds ($E_{\\text{sun}} = P \\times t$), divided by one million to convert joules to MJ. (c) Daily electrical energy is the panel efficiency percentage of the incoming sunlight energy ($E_{\\text{elec}} = e\\% \\times E_{\\text{sun}}$)."
+  },
+  "tags": [
+    "insolation",
+    "solar-energy",
+    "energy-calculation",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [
+      "dp-rollout"
+    ],
+    "model": "antigravity",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-115",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-conduction",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "skills": [
+    "ion.water-vs-molten-evidence",
+    "ion.conduction-free-ions"
+  ],
+  "stem": {
+    "en": "A student says, 'Solid salt has no ions; water creates them when salt dissolves.' Which single experiment directly disproves this claim?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Melting dry salt at 801 °C with no water and seeing the bulb glow"
+      },
+      "feedback": {
+        "en": "Right: because no water is present, molten salt conducting proves the ions were already in the dry crystal."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Dissolving more salt in water to make the bulb brighter"
+      },
+      "misconception": "water-makes-ions",
+      "feedback": {
+        "en": "Adding more salt to water still uses water, so it does not test whether water is needed to create ions."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Replacing the salt with a copper wire and seeing the bulb glow"
+      },
+      "misconception": "only-metals-conduct",
+      "feedback": {
+        "en": "A copper wire conducts using electrons in a metal; it does not test whether dry salt already holds ions."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Stirring pure water with a glass rod"
+      },
+      "misconception": "conducts-because-dissolves",
+      "feedback": {
+        "en": "Stirring pure water tests neither salt crystals nor molten salt."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Lighting the bulb with molten salt proves ions exist without any water, directly refuting the water-makes-ions idea."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

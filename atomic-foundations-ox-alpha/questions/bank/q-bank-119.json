@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-119",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ions-ionic-formulae",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "skills": [
+    "ion.element-identity-protons",
+    "ion.transfer-new-atoms"
+  ],
+  "stem": {
+    "en": "A magnesium ion (Mg²⁺), a sodium ion (Na⁺), and a neon atom (Ne) all have 10 electrons. Why are they still three different elements?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Their nuclei have different numbers of protons: 12 in Mg²⁺, 11 in Na⁺, and 10 in Ne."
+      },
+      "feedback": {
+        "en": "Right: proton number in the nucleus — not electron count — decides which element a particle is."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "They are actually all neon once they reach 10 electrons."
+      },
+      "misconception": "ion-changes-element",
+      "feedback": {
+        "en": "Only a nucleus with 10 protons is neon; Mg²⁺ (12p⁺) and Na⁺ (11p⁺) remain magnesium and sodium."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Mg²⁺ and Na⁺ are negatively charged because they lost electrons."
+      },
+      "misconception": "losing-electron-makes-negative",
+      "feedback": {
+        "en": "Losing negative electrons leaves more protons than electrons, so Mg²⁺ (+2) and Na⁺ (+1) are positive."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "All three are neutral because any particle with 10 electrons has charge 0."
+      },
+      "misconception": "atom-always-neutral",
+      "feedback": {
+        "en": "Only neon (10p⁺, 10e⁻) is neutral; Na⁺ has charge +1 and Mg²⁺ has charge +2."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The number of protons in the nucleus names the element: 12 protons is magnesium, 11 is sodium, and 10 is neon, even when all three have 10 electrons."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

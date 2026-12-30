@@ -1,0 +1,83 @@
+{
+  "id": "q-bank-069",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "longitudinal-waves",
+  "bloomLevel": "analyse",
+  "skills": [
+    "sound.energy-transport-not-matter"
+  ],
+  "stem": {
+    "en": "A drummer beats a drum beside hanging paper ribbons across a room. The ribbons flutter equally back and forth in place without blowing flat toward the far wall, and the drum stays the same mass. What does this show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Tiny pieces break off the drum skin and bounce off the ribbons while falling to the floor."
+      },
+      "isCorrect": false,
+      "misconception": "sound-carries-bits-of-source",
+      "feedback": {
+        "en": "The drum keeps its exact mass, so zero bits break off the drum skin."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Beating a drum pushes a steady one-way wind across the room every time it makes sound."
+      },
+      "isCorrect": false,
+      "misconception": "sound-is-pushed-air",
+      "feedback": {
+        "en": "A steady wind would bend the ribbons flat away from the drum rather than flickering equally both ways."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Sound carries energy through oscillating air particles rather than carrying drum matter or a steady stream of air."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Equal back-and-forth motion and unchanged drum mass prove sound transfers energy, not matter or steady wind."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Air molecules next to the drum head carry themselves all the way across to hit the ribbons."
+      },
+      "isCorrect": false,
+      "misconception": "sound-carries-the-air-along",
+      "feedback": {
+        "en": "Air particles only vibrate back and forth about their own positions, handing pushes on rather than travelling across."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Equal back-and-forth flickering rules out a steady wind, and unchanged drum mass rules out flying pieces of drum skin. Sound carries energy via back-and-forth vibrations of air particles."
+  },
+  "hints": [
+    {
+      "en": "Compare a steady breeze pushing ribbons one way against sound rocking them both ways."
+    },
+    {
+      "en": "Notice the drum keeps all its mass."
+    }
+  ],
+  "tags": [
+    "energy-transport",
+    "no-wind",
+    "no-mass-loss"
+  ],
+  "estimatedTimeSec": 60,
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

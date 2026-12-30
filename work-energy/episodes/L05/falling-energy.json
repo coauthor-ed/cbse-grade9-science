@@ -1,0 +1,769 @@
+{
+  "id": "ep-l05-falling-energy",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "Where Does a Falling Ball's Energy Go?"
+  },
+  "description": {
+    "en": "Guides learners from predicting a falling ball's midway energy split to discovering conservation of mechanical energy without air and energy transfer to heat with air drag."
+  },
+  "skills": [
+    "work-energy.mechanical-energy-conservation",
+    "work-energy.nonconservative-energy-transfer"
+  ],
+  "estimatedMinutes": 6,
+  "start": "predict-fall",
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 18,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "L05 flagship discovery episode replacing blk-l05-s02 ahead of FreeFallScene.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict-fall": {
+      "kind": "choice",
+      "storeAs": "prediction",
+      "promptRef": "episodes/L05/predict-fall.md",
+      "simulationState": "setup-drop",
+      "options": [
+        {
+          "id": "half-each",
+          "text": {
+            "en": "U is 50 J, K is 50 J, and total K + U stays 100 J."
+          }
+        },
+        {
+          "id": "less-used-up",
+          "text": {
+            "en": "Some energy gets used up falling, so total K + U shrinks below 100 J."
+          }
+        },
+        {
+          "id": "extra-created",
+          "text": {
+            "en": "Falling creates fresh kinetic energy on top of U, so K + U exceeds 100 J."
+          }
+        },
+        {
+          "id": "quarter-k",
+          "text": {
+            "en": "Only a quarter (25 J) is kinetic energy K, while U is still 75 J."
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason-fall"
+    },
+    "reason-fall": {
+      "kind": "choice",
+      "storeAs": "reason",
+      "promptRef": "episodes/L05/reason-fall.md",
+      "simulationState": "setup-drop",
+      "options": [
+        {
+          "id": "loss-equals-gain",
+          "text": {
+            "en": "Half the height leaves U = 50 J, and without air the lost 50 J turns into K = 50 J."
+          }
+        },
+        {
+          "id": "falling-drains",
+          "text": {
+            "en": "Moving downward uses up energy along the way, so part of the 100 J vanishes."
+          },
+          "misconception": "energy-used-up"
+        },
+        {
+          "id": "motion-adds-new",
+          "text": {
+            "en": "Speeding up makes new kinetic energy out of nothing instead of taking it from U."
+          },
+          "misconception": "ke-created-from-nothing"
+        },
+        {
+          "id": "slow-start-quarter",
+          "text": {
+            "en": "The ball starts slowly from rest, so halfway down it has gained only a quarter of the energy."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet — let me test the drop."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "stake-confidence"
+    },
+    "stake-confidence": {
+      "kind": "confidence",
+      "storeAs": "conf",
+      "promptRef": "episodes/L05/stake-confidence.md",
+      "simulationState": "setup-drop",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason": "falling-drains",
+            "conf": "high"
+          },
+          "next": "refute-used-up"
+        },
+        {
+          "when": {
+            "reason": "motion-adds-new",
+            "conf": "high"
+          },
+          "next": "refute-created"
+        },
+        {
+          "when": {
+            "reason": "slow-start-quarter",
+            "conf": "high"
+          },
+          "next": "refute-quarter"
+        },
+        {
+          "when": {
+            "reason": {
+              "in": [
+                "falling-drains",
+                "motion-adds-new",
+                "slow-start-quarter"
+              ]
+            }
+          },
+          "next": "narrow-probe"
+        }
+      ],
+      "default": "observe-fall"
+    },
+    "refute-used-up": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/refute-used-up.md",
+      "simulationState": "setup-drop",
+      "scaffold": "refutation",
+      "next": "observe-fall"
+    },
+    "refute-created": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/refute-created.md",
+      "simulationState": "setup-drop",
+      "scaffold": "refutation",
+      "next": "observe-fall"
+    },
+    "refute-quarter": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/refute-quarter.md",
+      "simulationState": "setup-drop",
+      "scaffold": "refutation",
+      "next": "observe-fall"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/narrow-probe.md",
+      "simulationState": "setup-drop",
+      "scaffold": "narrowing",
+      "next": "observe-fall"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/setup-minimal.md",
+      "simulationState": "setup-drop",
+      "scaffold": "direct-explanation",
+      "next": "observe-fall"
+    },
+    "observe-fall": {
+      "kind": "observe",
+      "promptRef": "episodes/L05/observe-fall.md",
+      "simulationState": "observe-fall",
+      "requiredObservations": [
+        {
+          "control": "drop",
+          "value": "Halfway down",
+          "mode": "ever"
+        },
+        {
+          "control": "drop",
+          "value": "At ground",
+          "mode": "ever"
+        }
+      ],
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@first.prediction": "half-each",
+            "@first.reason": "loss-equals-gain",
+            "@scaffoldCount": 0
+          },
+          "next": "order-fall-chain"
+        }
+      ],
+      "default": "revise-halfway"
+    },
+    "revise-halfway": {
+      "kind": "choice",
+      "storeAs": "revise-fall",
+      "promptRef": "episodes/L05/revise-halfway.md",
+      "simulationState": "halfway-locked",
+      "correctOptionId": "half-each",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "energy-used-up",
+        "ke-created-from-nothing"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on! Halfway down, U dropped to 50 J and K gained the exact 50 J, keeping K + U = 100 J."
+      },
+      "incorrectFeedback": {
+        "en": "Compare the K and U bars with the 100 J total line again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us summarize the falling-ball energy bars together before moving on."
+      },
+      "options": [
+        {
+          "id": "half-each",
+          "text": {
+            "en": "Halfway down, U = 50 J and K = 50 J, keeping total K + U = 100 J."
+          }
+        },
+        {
+          "id": "less-used-up",
+          "text": {
+            "en": "Energy gets used up during the fall, so K + U drops below 100 J."
+          },
+          "misconception": "energy-used-up",
+          "feedback": {
+            "en": "Look at the bars at B (50 + 50 = 100 J)! Test At ground next to see if any of the 100 J ever vanishes."
+          }
+        },
+        {
+          "id": "extra-created",
+          "text": {
+            "en": "Kinetic energy is created out of nothing, pushing K + U above 100 J."
+          },
+          "misconception": "ke-created-from-nothing",
+          "feedback": {
+            "en": "K did not appear from nowhere: U fell by 50 J as K rose by 50 J. Re-test Halfway down to watch U drop."
+          }
+        },
+        {
+          "id": "quarter-k",
+          "text": {
+            "en": "Only 25 J is kinetic energy halfway down while U is still 75 J."
+          },
+          "feedback": {
+            "en": "At 2.5 m (half height), U has already fallen to 50 J and the green K bar sits equal to U at 50 J — not 75 J and 25 J."
+          }
+        }
+      ],
+      "next": "route-revise-fall"
+    },
+    "route-revise-fall": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-halfway": "correct"
+          },
+          "next": "order-fall-chain"
+        },
+        {
+          "when": {
+            "revise-fall": "less-used-up"
+          },
+          "next": "coach-used-up-lab"
+        },
+        {
+          "when": {
+            "revise-fall": "extra-created"
+          },
+          "next": "coach-created-lab"
+        },
+        {
+          "when": {
+            "revise-fall": "quarter-k"
+          },
+          "next": "coach-quarter-explain"
+        }
+      ],
+      "default": "coach-used-up-lab"
+    },
+    "coach-used-up-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L05/coach-used-up-lab.md",
+      "simulationState": "coach-used-up",
+      "requiredObservation": {
+        "control": "drop",
+        "value": "At ground",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-halfway"
+    },
+    "coach-created-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L05/coach-created-lab.md",
+      "simulationState": "coach-created",
+      "requiredObservation": {
+        "control": "drop",
+        "value": "Halfway down",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-halfway"
+    },
+    "coach-quarter-explain": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-quarter-explain.md",
+      "simulationState": "halfway-locked",
+      "scaffold": "direct-explanation",
+      "next": "revise-halfway"
+    },
+    "order-fall-chain": {
+      "kind": "order",
+      "storeAs": "fall-chain",
+      "promptRef": "episodes/L05/order-fall-chain.md",
+      "simulationState": "ground-locked",
+      "items": [
+        {
+          "id": "at-top",
+          "text": {
+            "en": "At A (5 m high): the ball is still (K = 0 J) and holds U = 100 J."
+          }
+        },
+        {
+          "id": "halfway",
+          "text": {
+            "en": "At B (2.5 m high): U falls to 50 J while K grows to 50 J (K + U = 100 J)."
+          }
+        },
+        {
+          "id": "at-ground",
+          "text": {
+            "en": "At C (0 m high): U reaches 0 J and all 100 J is kinetic energy K = 100 J."
+          }
+        },
+        {
+          "id": "rule-conserved",
+          "text": {
+            "en": "Without air drag, total mechanical energy K + U stays 100 J at every height."
+          }
+        }
+      ],
+      "correctOrder": [
+        "at-top",
+        "halfway",
+        "at-ground",
+        "rule-conserved"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "energy-used-up",
+        "ke-created-from-nothing"
+      ],
+      "confirmFeedback": {
+        "en": "Exactly! From top to halfway to ground, every joule U loses becomes K, keeping K + U = 100 J."
+      },
+      "incorrectFeedback": {
+        "en": "Order from the top (A), through halfway (B), to ground (C), ending with the conservation rule."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the drop energy sequence together before continuing."
+      },
+      "next": "route-order-fall"
+    },
+    "route-order-fall": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.order-fall-chain": "correct"
+          },
+          "next": "multi-conservation-rules"
+        }
+      ],
+      "default": "coach-order-fall"
+    },
+    "coach-order-fall": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-order-fall.md",
+      "simulationState": "ground-locked",
+      "scaffold": "direct-explanation",
+      "next": "order-fall-chain"
+    },
+    "multi-conservation-rules": {
+      "kind": "multi",
+      "storeAs": "conservation-rules",
+      "promptRef": "episodes/L05/multi-conservation-rules.md",
+      "simulationState": "ground-locked",
+      "correctOptionIds": [
+        "ideal-constant",
+        "air-turns-heat"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "energy-used-up",
+        "ke-created-from-nothing"
+      ],
+      "confirmFeedback": {
+        "en": "Right! Without air drag K + U stays constant; with air drag K + U drops as energy turns into heat while total stays 100 J."
+      },
+      "incorrectFeedback": {
+        "en": "Test With air drag in the lab to check how K, U, and Heat behave when air acts."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review ideal conservation versus real air drag together."
+      },
+      "options": [
+        {
+          "id": "ideal-constant",
+          "component": "ideal-constant",
+          "text": {
+            "en": "When no air drag or friction acts, K + U stays equal to the starting energy at every height."
+          }
+        },
+        {
+          "id": "air-turns-heat",
+          "component": "air-turns-heat",
+          "text": {
+            "en": "When air drag acts, K + U drops because part becomes heat in the air, while K + U + heat stays 100 J."
+          }
+        },
+        {
+          "id": "air-keeps-ku",
+          "component": "air-keeps-ku",
+          "text": {
+            "en": "Even with strong air drag, K + U always stays 100 J because mechanical energy never changes."
+          },
+          "misconception": "mechanical-energy-always-conserved",
+          "feedback": {
+            "en": "Air drag pushes against the fall! Run With air drag in the lab to see K reach only 75 J instead of 100 J."
+          }
+        },
+        {
+          "id": "friction-destroys",
+          "component": "friction-destroys",
+          "text": {
+            "en": "Air drag destroys energy permanently, so K + U + heat drops below 100 J."
+          },
+          "misconception": "friction-destroys-energy",
+          "feedback": {
+            "en": "Energy is never destroyed! Run With air drag in the lab and add K (75 J) plus Air heat (25 J)."
+          }
+        }
+      ],
+      "next": "route-multi-fall"
+    },
+    "route-multi-fall": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.multi-conservation-rules": "correct"
+          },
+          "next": "numeric-transfer-pendulum"
+        },
+        {
+          "when": {
+            "@component.conservation-rules.air-keeps-ku": "extra"
+          },
+          "next": "coach-air-drag-lab"
+        },
+        {
+          "when": {
+            "@component.conservation-rules.friction-destroys": "extra"
+          },
+          "next": "coach-friction-heat-lab"
+        }
+      ],
+      "default": "coach-multi-missing"
+    },
+    "coach-air-drag-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L05/coach-air-drag-lab.md",
+      "simulationState": "coach-air-drag",
+      "requiredObservation": {
+        "control": "drop",
+        "value": "With air drag",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "next": "multi-conservation-rules"
+    },
+    "coach-friction-heat-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L05/coach-friction-heat-lab.md",
+      "simulationState": "coach-friction-heat",
+      "requiredObservation": {
+        "control": "drop",
+        "value": "With air drag",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "next": "multi-conservation-rules"
+    },
+    "coach-multi-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-multi-missing.md",
+      "simulationState": "air-drag-locked",
+      "scaffold": "direct-explanation",
+      "next": "multi-conservation-rules"
+    },
+    "numeric-transfer-pendulum": {
+      "kind": "numeric",
+      "storeAs": "pendulum-ke",
+      "promptRef": "episodes/L05/numeric-transfer-pendulum.md",
+      "simulationState": "ground-locked",
+      "answer": 60,
+      "tolerance": 0.5,
+      "units": [
+        "J"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "energy-used-up",
+        "ke-created-from-nothing",
+        "mechanical-energy-always-conserved",
+        "friction-destroys-energy"
+      ],
+      "confirmFeedback": {
+        "en": "Right! With K + U = 80 J conserved, U = 20 J leaves K = 80 − 20 = 60 J."
+      },
+      "incorrectFeedback": {
+        "en": "Keep total K + U equal to the starting 80 J: find K = 80 − 20."
+      },
+      "exhaustedFeedback": {
+        "en": "With no air drag, K + U stays 80 J, so K = 80 − 20 = 60 J. Let us summarize before continuing."
+      },
+      "wrongValues": [
+        {
+          "value": 20,
+          "tolerance": 0.5,
+          "misconception": "energy-used-up",
+          "feedback": {
+            "en": "20 J would leave K + U = 40 J, as if 40 J got used up! Without air drag, K + U stays 80 J."
+          }
+        },
+        {
+          "value": 80,
+          "tolerance": 0.5,
+          "misconception": "ke-created-from-nothing",
+          "feedback": {
+            "en": "80 J plus U = 20 J would total 100 J, creating 20 J from nothing! Subtract the remaining U = 20 J from 80 J."
+          }
+        },
+        {
+          "value": 100,
+          "tolerance": 0.5,
+          "feedback": {
+            "en": "100 J adds 80 + 20 instead of subtracting remaining U from the total 80 J."
+          }
+        }
+      ],
+      "next": "route-numeric-pendulum"
+    },
+    "route-numeric-pendulum": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.numeric-transfer-pendulum": "correct"
+          },
+          "next": "route-finish"
+        },
+        {
+          "when": {
+            "pendulum-ke": {
+              "gte": 19.5,
+              "lte": 20.5
+            }
+          },
+          "next": "coach-pendulum-used-up"
+        },
+        {
+          "when": {
+            "pendulum-ke": {
+              "gte": 79.5,
+              "lte": 80.5
+            }
+          },
+          "next": "coach-pendulum-created"
+        },
+        {
+          "when": {
+            "pendulum-ke": {
+              "gte": 99.5,
+              "lte": 100.5
+            }
+          },
+          "next": "coach-pendulum-add"
+        }
+      ],
+      "default": "coach-pendulum-subtract"
+    },
+    "coach-pendulum-used-up": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-pendulum-used-up.md",
+      "simulationState": "ground-locked",
+      "scaffold": "direct-explanation",
+      "next": "numeric-transfer-pendulum"
+    },
+    "coach-pendulum-created": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-pendulum-created.md",
+      "simulationState": "ground-locked",
+      "scaffold": "direct-explanation",
+      "next": "numeric-transfer-pendulum"
+    },
+    "coach-pendulum-add": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-pendulum-add.md",
+      "simulationState": "ground-locked",
+      "scaffold": "direct-explanation",
+      "next": "numeric-transfer-pendulum"
+    },
+    "coach-pendulum-subtract": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-pendulum-subtract.md",
+      "simulationState": "ground-locked",
+      "scaffold": "direct-explanation",
+      "next": "numeric-transfer-pendulum"
+    },
+    "route-finish": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/fallback-summary.md",
+      "simulationState": "air-drag-locked",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "summaryRef": "episodes/L05/exit-complete.md",
+      "simulationState": "ground-locked",
+      "outcome": "complete",
+      "evidence": [
+        {
+          "from": "numeric-transfer-pendulum",
+          "skillId": "work-energy.mechanical-energy-conservation"
+        },
+        {
+          "from": "multi-conservation-rules",
+          "skillId": "work-energy.nonconservative-energy-transfer"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "summaryRef": "episodes/L05/exit-supported.md",
+      "simulationState": "air-drag-locked",
+      "outcome": "supported",
+      "evidence": [
+        {
+          "from": "numeric-transfer-pendulum",
+          "skillId": "work-energy.mechanical-energy-conservation"
+        },
+        {
+          "from": "multi-conservation-rules",
+          "skillId": "work-energy.nonconservative-energy-transfer"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "summaryRef": "episodes/L05/exit-unresolved.md",
+      "simulationState": "air-drag-locked",
+      "outcome": "unresolved",
+      "evidence": [
+        {
+          "from": "numeric-transfer-pendulum",
+          "skillId": "work-energy.mechanical-energy-conservation"
+        },
+        {
+          "from": "multi-conservation-rules",
+          "skillId": "work-energy.nonconservative-energy-transfer"
+        }
+      ]
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "summaryRef": "episodes/L05/exit-skipped.md",
+      "simulationState": "setup-drop",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

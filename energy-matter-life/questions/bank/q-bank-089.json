@@ -1,0 +1,101 @@
+{
+  "id": "q-bank-089",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch13",
+  "topicId": "winds-local-planetary",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "skills": [
+    "energy-matter-life.mountain-valley-circulation"
+  ],
+  "stem": {
+    "en": "A valley has a grass-covered slope on one side and a bare rock slope on the other. After sunset, how do the air flows on the two slopes compare?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both slopes form a downward mountain breeze, and the two breezes can differ because grass and rock cool at different rates."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Both exposed slopes cool after sunset to form mountain breezes, but different surfaces lose heat at different rates."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Neither slope has any wind after sunset because the Sun is gone."
+      },
+      "isCorrect": false,
+      "misconception": "no-sun-no-wind",
+      "feedback": {
+        "en": "Both slopes lose heat after sunset, so both produce a downward mountain breeze."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both slopes send air upward all night because slope breezes never reverse."
+      },
+      "isCorrect": false,
+      "misconception": "breeze-direction-fixed",
+      "feedback": {
+        "en": "After sunset both slopes cool faster than the valley floor, so air moves down both slopes."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The bare rock slope stays warmer than the valley floor all night, so air rises only there."
+      },
+      "isCorrect": false,
+      "misconception": "slopes-stay-warmer-at-night",
+      "feedback": {
+        "en": "Bare rock loses heat quickly after sunset too, so cool air flows down both slopes into the valley."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Both slopes cool after sunset to drive mountain breezes, while rock and grass lose heat differently so their strengths can differ."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Without sunlight, neither rock nor grass can drive any breeze."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Rock slopes keep rising warm air all night long."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Both grass and bare rock slopes cool faster than the valley floor after sunset, so both form downward mountain breezes that can differ in strength because the two surfaces lose heat differently."
+  },
+  "hints": [
+    {
+      "en": "Think about whether both slopes cool after sunset, and whether grass and bare rock lose heat identically."
+    }
+  ],
+  "tags": [
+    "mountain-breeze",
+    "surface-cooling",
+    "local-winds"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-077",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "meiosis-and-variation",
+  "bloomLevel": "analyze",
+  "practice": "daily",
+  "skills": [
+    "reproduction.one-chromosome-per-pair"
+  ],
+  "stem": {
+    "en": "An onion root cell has 16 chromosomes arranged in 8 pairs. Why is it NOT enough for an onion gamete to receive any random 8 chromosomes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A random 8 could include both copies of some pairs and zero copies of others, leaving the new plant missing vital pairs."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes — each gamete must carry one chromosome from every one of the 8 pairs so fertilisation restores all 8 pairs."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Any random 8 chromosomes work fine because 8 + 8 still equals 16."
+      },
+      "isCorrect": false,
+      "misconception": "gamete-needs-only-half-count",
+      "feedback": {
+        "en": "Count alone is not enough — if both gametes miss Pair 8 and double Pair 1, the new cell is missing Pair 8 completely."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Each gamete actually needs all 16 chromosomes, and the fertilised cell trims the extras."
+      },
+      "isCorrect": false,
+      "misconception": "chromosomes-auto-trim-to-species-count",
+      "feedback": {
+        "en": "Fertilised cells do not trim away an extra full set; gametes must already be halved to 8."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Because the next generation of onion plants only needs 4 chromosomes."
+      },
+      "isCorrect": false,
+      "misconception": "reproduction-halves-body-count-each-gen",
+      "feedback": {
+        "en": "Every generation of onion keeps 16 chromosomes in its body cells (8 + 8 = 16)."
+      }
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

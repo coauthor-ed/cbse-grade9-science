@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-157",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "gravitational-force",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 55,
+  "skills": [
+    "motion.mutual-gravity-pair",
+    "motion.mass-effect-on-acceleration"
+  ],
+  "stem": {
+    "en": "A small iron paperclip jumps up toward a heavy bar magnet held on a table. Why do we see the paperclip accelerate rapidly while the magnet does not noticeably move?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both pull each other equally, but the paperclip has a tiny mass and accelerates much more than the heavy magnet."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right! The pulls are equal and opposite, while the paperclip's tiny mass gives it a much larger acceleration."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The magnet pulls the paperclip much harder than the paperclip pulls the magnet."
+      },
+      "isCorrect": false,
+      "misconception": "bigger-object-bigger-force",
+      "feedback": {
+        "en": "Non-contact forces still obey Newton's third law — both pulls have the exact same magnitude."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only the magnet exerts a magnetic pull; the paperclip exerts zero force on the magnet."
+      },
+      "isCorrect": false,
+      "misconception": "smaller-partner-exerts-no-force",
+      "feedback": {
+        "en": "The paperclip pulls on the magnet with an equal and opposite force."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "If the pulls were equal, the magnet would have to jump just as fast as the paperclip."
+      },
+      "isCorrect": false,
+      "misconception": "same-force-same-acceleration",
+      "feedback": {
+        "en": "Equal forces produce different accelerations whenever the two objects have different masses."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The magnet and paperclip exert equal and opposite magnetic pulls on each other. Because the paperclip's mass is tiny, that force gives it a large acceleration."
+  },
+  "hints": [
+    {
+      "en": "Think about both the force pair and the difference in mass."
+    }
+  ],
+  "tags": [
+    "third-law-of-motion",
+    "non-contact-forces"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

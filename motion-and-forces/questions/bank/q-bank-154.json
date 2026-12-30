@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-154",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "third-law",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 65,
+  "skills": [
+    "motion.third-law-equal-opposite",
+    "motion.third-law-different-objects",
+    "motion.third-law-active-passive-symmetry"
+  ],
+  "stem": {
+    "en": "Two identical spring balances A and B are hooked together. Balance A is fixed to a wall hook, and you pull balance B steadily until balance B reads 9 N. What reading (in N) does balance A show?"
+  },
+  "expectedValue": 9,
+  "tolerance": 0.1,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 0,
+      "misconception": "pair-forces-cancel",
+      "feedback": {
+        "en": "0 N assumes the opposite pulls cancel out. Because one 9 N pull acts on A and the other on B, balance A stretches and reads 9 N."
+      }
+    },
+    {
+      "value": 4.5,
+      "misconception": "puller-exerts-bigger-force",
+      "feedback": {
+        "en": "4.5 N splits the pull as if the hand-pulled balance B felt more force than A. Both balances pull each other equally and both read 9 N."
+      }
+    },
+    {
+      "value": 18,
+      "misconception": "fixed-anchor-pulls-harder",
+      "feedback": {
+        "en": "18 N doubles the pull as if the rigid wall added extra force. The wall only matches the 9 N pull, so balance A reads 9 N."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Balance B pulls balance A with 9 N and balance A simultaneously pulls balance B back with 9 N. Both scales read 9 N."
+  },
+  "hints": [
+    {
+      "en": "Apply Newton's third law to the joined hooks of balances A and B."
+    }
+  ],
+  "tags": [
+    "third-law-of-motion",
+    "spring-balance",
+    "numeric"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

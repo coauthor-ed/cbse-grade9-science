@@ -1,0 +1,234 @@
+{
+  "type": "socratic-skill-dag@1",
+  "skills": [
+    {
+      "id": "chem.c09.matter.latent-heat-phase-plateau",
+      "title": {
+        "en": "Particulate Phase Transitions and Latent-Heat Temperature Plateaus"
+      },
+      "ncertChapter": "c09-science-chapter-01",
+      "courseCrossLinks": [
+        "iter-2-courses/mixtures"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "FluidThermoBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that during a phase transition at constant pressure, supplied thermal energy (latent heat) goes entirely into overcoming intermolecular attractions rather than raising average particle kinetic energy, locking temperature on a flat plateau until conversion completes"
+        },
+        "validWhen": {
+          "en": "pure substances undergoing melting or boiling at constant external pressure"
+        },
+        "dependsOnSkills": [
+          "chem.c09.ch01.solid-liquid-gas-compressibility-rigidity",
+          "chem.c09.ch01.ice-water-273k-dual-phase-equilibrium",
+          "math.c09.lineq.two-var-linear-locus"
+        ],
+        "dependsOnSummary": {
+          "en": "Combines intermolecular force models, Kelvin phase benchmarks, and flat zero-slope segments on temperature\u2013time axes."
+        }
+      }
+    },
+    {
+      "id": "chem.c09.ch01.latent-heat-fusion-vs-vaporisation-energy",
+      "title": {
+        "en": "Comparing Particle Energy in Coexisting Ice/Water (273 K) and Water/Steam (373 K)"
+      },
+      "ncertChapter": "c09-science-chapter-01",
+      "courseCrossLinks": [
+        "iter-2-courses/mixtures"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "FluidThermoBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "chem.c09.matter.latent-heat-phase-plateau",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that steam particles at 373 K possess extra latent heat of vaporisation compared with liquid water at 373 K (and liquid water at 273 K holds extra latent heat of fusion over ice at 273 K), causing steam to inflict far severer burns than boiling water at the same temperature"
+        },
+        "validWhen": {
+          "en": "comparing equal masses of two phases of the same pure substance at their transition temperature"
+        },
+        "dependsOnSkills": [
+          "chem.c09.matter.latent-heat-phase-plateau"
+        ],
+        "dependsOnSummary": {
+          "en": "Applies latent-heat potential-energy storage across a constant-temperature phase plateau."
+        }
+      }
+    },
+    {
+      "id": "chem.c09.ch02.chemical-purity-vs-everyday-unadulterated",
+      "title": {
+        "en": "Scientific Single-Substance Purity vs Everyday Unadulterated Mixtures"
+      },
+      "ncertChapter": "c09-science-chapter-02",
+      "courseCrossLinks": [
+        "iter-2-courses/mixtures",
+        "adv-grade9-science/mixtures"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "ChemLabBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that a chemically pure substance consists of a single kind of constituent particle (one element or one compound) with invariant physical constants, whereas unadulterated milk, ghee, soil, or mineral water are mixtures of multiple distinct substances separable by physical processes"
+        },
+        "validWhen": {
+          "en": "classifying laboratory samples and consumer materials under IUPAC/NCERT chemical definitions"
+        },
+        "dependsOnSkills": [
+          "chem.c09.ch01.particulate-nature-diffusion-evidence"
+        ],
+        "dependsOnSummary": {
+          "en": "Applies constituent-particle identity to distinguish single substances from multi-component mixtures."
+        }
+      }
+    },
+    {
+      "id": "chem.c09.ch02.concentration-denominator-solute-addition-trap",
+      "title": {
+        "en": "Total Solution Mass Denominator (m_solute + m_solvent) in Mass Percentage"
+      },
+      "ncertChapter": "c09-science-chapter-02",
+      "courseCrossLinks": [
+        "iter-2-courses/mixtures",
+        "adv-grade9-science/mixtures"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "ChemLabBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that adding m_solute grams of solute to m_solvent grams of water increases the total solution mass denominator to m_solute + m_solvent, so 25 g salt in 100 g water yields 25 / 125 \u00d7 100 = 20% w/w rather than 25% w/w"
+        },
+        "validWhen": {
+          "en": "preparing solutions by weighing solute and pure solvent separately rather than topping up to a fixed final mass"
+        },
+        "dependsOnSkills": [
+          "chem.c09.ch02.mass-percentage-concentration-calculations"
+        ],
+        "dependsOnSummary": {
+          "en": "Audits the denominator of the mass-by-mass concentration ratio when solute mass is non-negligible."
+        }
+      }
+    },
+    {
+      "id": "chem.c09.ch02.colloid-dispersed-phase-tyndall-scattering",
+      "title": {
+        "en": "Colloidal Size Regime (1\u2013100 nm), Tyndall Cone Scattering & Centrifugation"
+      },
+      "ncertChapter": "c09-science-chapter-02",
+      "courseCrossLinks": [
+        "iter-2-courses/mixtures",
+        "adv-grade9-science/mixtures"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "ChemLabBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that colloids appear homogeneous to the eye yet are microscopically heterogeneous (1\u2013100 nm particles), so they scatter a visible Tyndall light beam unlike true solutions (< 1 nm), do not settle on standing, pass through ordinary filter paper, and require centrifugation to separate"
+        },
+        "validWhen": {
+          "en": "distinguishing true solutions (aqueous CuSO\u2084) from colloidal sols/emulsions (dilute milk, starch sol, forest mist)"
+        },
+        "dependsOnSkills": [
+          "chem.c09.ch02.true-solution-solute-solvent-stability",
+          "chem.c09.ch02.suspension-settling-filtration-instability"
+        ],
+        "dependsOnSummary": {
+          "en": "Contrasts intermediate 1\u2013100 nm colloidal dispersion against < 1 nm true solutions and > 100 nm suspensions."
+        }
+      }
+    },
+    {
+      "id": "chem.c11.atom.quantum-orbitals-spdf",
+      "title": {
+        "en": "Class 11 Quantum Numbers & s, p, d, f Subshell Orbitals"
+      },
+      "ncertChapter": "c11-chemistry-chapter-02",
+      "fidelityTier": 2,
+      "knowledgeType": "procedure",
+      "instructionalTreatment": "worked-fluency",
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the Class 9 Bohr-Bury shell rule (2n^2 and outer cap 8) without Class 11 orbital subshells"
+        },
+        "validWhen": {
+          "en": "solving Class 9 chemistry"
+        },
+        "dependsOnSkills": [],
+        "dependsOnSummary": {
+          "en": "Class 9 Bohr shells"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "type": "skill-catalog@1",
+  "version": "1",
+  "bundleId": "work-energy",
+  "skills": [
+    {
+      "id": "work-energy.work-requires-displacement",
+      "title": {
+        "en": "Identify when a force does scientific work"
+      },
+      "description": {
+        "en": "Distinguish physical effort, strain duration, or motion alone from scientific work, which requires both a force and displacement along that force."
+      },
+      "lessonRef": "lessons/les-01.json"
+    },
+    {
+      "id": "work-energy.force-motion-alignment",
+      "title": {
+        "en": "Check force direction against object motion"
+      },
+      "description": {
+        "en": "Explain why zero force or a force perpendicular to an object's displacement does zero scientific work."
+      },
+      "lessonRef": "lessons/les-01.json"
+    },
+    {
+      "id": "work-energy.ke-speed-squared",
+      "title": {
+        "en": "Relate kinetic energy and stopping distance to speed squared"
+      },
+      "description": {
+        "en": "Predict and explain why doubling speed quadruples stopping distance and kinetic energy under a steady braking force."
+      },
+      "lessonRef": "lessons/les-03.json"
+    },
+    {
+      "id": "work-energy.ke-mass-linear",
+      "title": {
+        "en": "Distinguish linear mass scaling from squared speed scaling"
+      },
+      "description": {
+        "en": "Compare how kinetic energy scales linearly with mass at equal speed versus with the square of speed at equal mass."
+      },
+      "lessonRef": "lessons/les-03.json"
+    },
+    {
+      "id": "work-energy.mechanical-energy-conservation",
+      "title": {
+        "en": "Track how kinetic and potential energy trade while K + U stays constant"
+      },
+      "description": {
+        "en": "Account for how gravitational potential energy converts into kinetic energy during an ideal fall or swing so total mechanical energy K + U remains unchanged."
+      },
+      "lessonRef": "lessons/les-05.json"
+    },
+    {
+      "id": "work-energy.nonconservative-energy-transfer",
+      "title": {
+        "en": "Account for mechanical energy lost to heat when friction or air drag acts"
+      },
+      "description": {
+        "en": "Distinguish ideal mechanical conservation from real motion where air drag or friction transfers mechanical energy into heat while total energy remains conserved."
+      },
+      "lessonRef": "lessons/les-05.json"
+    },
+    {
+      "id": "work-energy.work-independent-of-time",
+      "title": {
+        "en": "Recognize that lifting the same load to the same height takes equal work regardless of time"
+      },
+      "description": {
+        "en": "Explain why doing a mechanical task faster or slower does not change total gravitational work mgh when mass and vertical height stay the same."
+      },
+      "lessonRef": "lessons/les-06.json"
+    },
+    {
+      "id": "work-energy.power-rate-of-work",
+      "title": {
+        "en": "Distinguish power as work per second from total work done"
+      },
+      "description": {
+        "en": "Compare and calculate power as the rate of doing work (work divided by time) across lifts and climbs of different durations."
+      },
+      "lessonRef": "lessons/les-06.json"
+    }
+  ]
+}

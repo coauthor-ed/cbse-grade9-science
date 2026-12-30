@@ -1,0 +1,962 @@
+{
+  "id": "ep-l11-first-law",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "No Net Force: What Keeps It Moving?"
+  },
+  "description": {
+    "en": "Guides learners from predicting the motion of a block sliding on a frictionless floor through reason-priority probing, interactive floor-friction and push-vs-zero tests, vertical force balancing, causal ordering, multi-rule synthesis, and an air-hockey puck transfer."
+  },
+  "estimatedMinutes": 8,
+  "start": "predict",
+  "skills": [
+    "motion.zero-net-force-constant-velocity",
+    "motion.vertical-balance-zero-net",
+    "motion.force-changes-velocity-only"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 20,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skip"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "27 learner-facing nodes (39 total) provide dedicated interactive coaching labs (observe-impetus-coach, observe-speedup-coach, observe-vertical-coach) for every competing misconception while keeping normal paths to 8-11 turns.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "promptRef": "episodes/L11/predict.md",
+      "storeAs": "prediction",
+      "simulationState": "predict",
+      "reviewNote": "Unspoiled initial prediction for a block sliding on a frictionless floor with zero sideways push.",
+      "options": [
+        {
+          "id": "slows-stops",
+          "text": {
+            "en": "It slows down bit by bit and stops."
+          }
+        },
+        {
+          "id": "keeps-4ms",
+          "text": {
+            "en": "It keeps moving straight at a steady 4 m/s."
+          }
+        },
+        {
+          "id": "speeds-up",
+          "text": {
+            "en": "It speeds up faster and faster."
+          }
+        },
+        {
+          "id": "stops-soon",
+          "text": {
+            "en": "It drops to rest right away."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "reviewNote": "Routes uncertainty directly to setup-minimal without asking reason or confidence.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "promptRef": "episodes/L11/reason.md",
+      "storeAs": "reason",
+      "simulationState": "predict",
+      "reviewNote": "Captures causal reasoning separately from prediction.",
+      "options": [
+        {
+          "id": "runs-out-of-push",
+          "text": {
+            "en": "Without a sideways push, a moving object runs out of force and slows down."
+          },
+          "misconception": "force-needed-to-keep-moving"
+        },
+        {
+          "id": "nothing-holds-back",
+          "text": {
+            "en": "With zero friction holding it back, the sliding block keeps gaining speed."
+          },
+          "misconception": "no-friction-speeds-up"
+        },
+        {
+          "id": "weight-unbalanced",
+          "text": {
+            "en": "Earth's downward pull (weight) still acts on it, so a net force changes its motion."
+          },
+          "misconception": "weight-acts-as-net-force"
+        },
+        {
+          "id": "zero-net-force",
+          "text": {
+            "en": "Upward floor push cancels its weight and horizontal force is zero, so nothing changes its 4 m/s velocity."
+          }
+        },
+        {
+          "id": "unsure",
+          "text": {
+            "en": "I am mostly guessing and not sure why."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "reviewNote": "Skips confidence when the learner says they are guessing.",
+      "routes": [
+        {
+          "when": {
+            "reason": "unsure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "promptRef": "episodes/L11/confidence.md",
+      "storeAs": "confidence",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "simulationState": "predict",
+      "reviewNote": "Binds confidence stake to prediction and reason.",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "reviewNote": "Reason-priority dispatch into defence, refutation, or narrowing probe.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "keeps-4ms",
+            "reason": "zero-net-force"
+          },
+          "next": "defend-sound"
+        },
+        {
+          "when": {
+            "reason": "runs-out-of-push",
+            "confidence": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-runs-out"
+        },
+        {
+          "when": {
+            "reason": "nothing-holds-back"
+          },
+          "next": "refute-speeds-up"
+        },
+        {
+          "when": {
+            "reason": "weight-unbalanced"
+          },
+          "next": "narrow-vertical-forces"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "reason": "runs-out-of-push"
+              },
+              {
+                "prediction": {
+                  "in": [
+                    "slows-stops",
+                    "speeds-up",
+                    "stops-soon"
+                  ]
+                }
+              }
+            ]
+          },
+          "next": "narrow-surface-trend"
+        }
+      ],
+      "default": "setup-minimal"
+    },
+    "defend-sound": {
+      "kind": "choice",
+      "promptRef": "episodes/L11/defend-sound.md",
+      "storeAs": "sound-defence",
+      "simulationState": "predict",
+      "reviewNote": "Unspoiled space-probe check for sound entry learners.",
+      "options": [
+        {
+          "id": "keeps-steady",
+          "text": {
+            "en": "It keeps moving straight at 10 km/s because no net force acts to change its velocity."
+          }
+        },
+        {
+          "id": "loses-speed",
+          "text": {
+            "en": "It slowly loses speed once the engines stop pushing."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-defend"
+    },
+    "route-after-defend": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "sound-defence": "keeps-steady"
+          },
+          "next": "observe-floors"
+        }
+      ],
+      "default": "setup-minimal"
+    },
+    "refute-runs-out": {
+      "kind": "choice",
+      "promptRef": "episodes/L11/refute-runs-out.md",
+      "storeAs": "impetus-consequence",
+      "simulationState": "predict",
+      "scaffold": "refutation",
+      "reviewNote": "Falsifiable consequence before opening the floor lab.",
+      "options": [
+        {
+          "id": "stops-same-spot",
+          "text": {
+            "en": "With 0 N push, it must stop at the same spot on rough floor, ice, and zero friction."
+          }
+        },
+        {
+          "id": "less-friction-farther",
+          "text": {
+            "en": "Cutting friction could let it go farther and maybe never slow on zero friction."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "observe-floors"
+    },
+    "refute-speeds-up": {
+      "kind": "choice",
+      "promptRef": "episodes/L11/refute-speeds-up.md",
+      "storeAs": "speedup-consequence",
+      "simulationState": "predict",
+      "scaffold": "refutation",
+      "reviewNote": "Falsifiable consequence of no-friction-speeds-up before observing.",
+      "options": [
+        {
+          "id": "dots-spread-wider",
+          "text": {
+            "en": "The equal-time dot gaps on zero friction will spread wider even with 0 N sideways push."
+          }
+        },
+        {
+          "id": "dots-stay-equal",
+          "text": {
+            "en": "Without a forward push, the equal-time dot gaps might stay equal instead."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "observe-floors"
+    },
+    "narrow-vertical-forces": {
+      "kind": "choice",
+      "promptRef": "episodes/L11/narrow-vertical-forces.md",
+      "storeAs": "vertical-probe",
+      "simulationState": "predict",
+      "scaffold": "narrowing",
+      "reviewNote": "Draws attention to upward floor push balancing downward weight.",
+      "options": [
+        {
+          "id": "floor-pushes-up",
+          "text": {
+            "en": "The level floor pushes straight up with 20 N, cancelling the 20 N weight."
+          }
+        },
+        {
+          "id": "weight-acts-alone",
+          "text": {
+            "en": "Nothing pushes upward, so weight remains unbalanced."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe-floors"
+    },
+    "narrow-surface-trend": {
+      "kind": "choice",
+      "promptRef": "episodes/L11/narrow-surface-trend.md",
+      "storeAs": "trend-probe",
+      "simulationState": "predict",
+      "scaffold": "narrowing",
+      "reviewNote": "Focuses observation on equal-time dot spacing across Rough, Ice, and Zero friction.",
+      "options": [
+        {
+          "id": "compare-dot-gaps",
+          "text": {
+            "en": "Check whether the equal-time dot gaps still shrink or turn completely equal when friction hits zero."
+          }
+        },
+        {
+          "id": "check-block-colour",
+          "text": {
+            "en": "Check only the colour of the wooden block."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe-floors"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L11/setup-minimal.md",
+      "simulationState": "predict",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Non-spoiling setup guiding attention to strobe dots across all three floors.",
+      "next": "observe-floors"
+    },
+    "observe-floors": {
+      "kind": "observe",
+      "promptRef": "episodes/L11/observe-floors.md",
+      "simulationState": "observe-floors",
+      "requiredObservations": [
+        {
+          "control": "floor",
+          "value": "Ice",
+          "mode": "ever"
+        },
+        {
+          "control": "floor",
+          "value": "Zero friction",
+          "mode": "ever"
+        }
+      ],
+      "reviewNote": "Core live floor-friction experiment; unscaffolded for 0-scaffold sound learners.",
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0,
+            "prediction": "keeps-4ms",
+            "reason": "zero-net-force",
+            "sound-defence": "keeps-steady"
+          },
+          "next": "firstlaw-chain-order"
+        }
+      ],
+      "default": "revise-first-law"
+    },
+    "revise-first-law": {
+      "kind": "choice",
+      "promptRef": "episodes/L11/revise-first-law.md",
+      "storeAs": "law-revision",
+      "simulationState": "firstlaw-locked",
+      "scaffold": "refutation",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "force-needed-to-keep-moving",
+        "no-friction-speeds-up",
+        "weight-acts-as-net-force"
+      ],
+      "reviewNote": "Mastery-gated revision check after testing Rough floor, Ice, and Zero friction.",
+      "options": [
+        {
+          "id": "keeps-steady",
+          "text": {
+            "en": "With 0 N net force, equal dot gaps show the block keeps its exact 4 m/s velocity without slowing or speeding up."
+          }
+        },
+        {
+          "id": "still-needs-push",
+          "text": {
+            "en": "Even on Zero friction, the block slows down and stops because it has no sideways push."
+          },
+          "misconception": "force-needed-to-keep-moving",
+          "feedback": {
+            "en": "Look at the Zero friction lane: sideways push is 0 N, yet the equal dot gaps and v = 4 m/s arrow never shrink!"
+          }
+        },
+        {
+          "id": "gains-speed",
+          "text": {
+            "en": "With zero friction holding it back, the block speeds up faster and faster across the floor."
+          },
+          "misconception": "no-friction-speeds-up",
+          "feedback": {
+            "en": "Equal brackets under the dots show steady 4 m/s (a = 0) — removing friction does not push the block faster!"
+          }
+        },
+        {
+          "id": "weight-stops-it",
+          "text": {
+            "en": "Earth's downward weight is still unbalanced, so the net force on the block can never be zero."
+          },
+          "misconception": "weight-acts-as-net-force",
+          "feedback": {
+            "en": "The level floor pushes straight up with a normal force equal to weight, so vertical forces cancel to net force = 0!"
+          }
+        }
+      ],
+      "correctOptionId": "keeps-steady",
+      "confirmFeedback": {
+        "en": "Spot on! With zero friction, zero push, and balanced vertical forces, net force is 0 N so velocity stays constant (a = 0)."
+      },
+      "incorrectFeedback": {
+        "en": "Check the equal dot gaps and net force = 0 badge on the gliding row."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review what zero net force does to rest and steady motion."
+      },
+      "next": "route-after-revise"
+    },
+    "route-after-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-first-law": "correct"
+          },
+          "next": "firstlaw-chain-order"
+        },
+        {
+          "when": {
+            "law-revision": "still-needs-push"
+          },
+          "next": "observe-impetus-coach"
+        },
+        {
+          "when": {
+            "law-revision": "gains-speed"
+          },
+          "next": "observe-speedup-coach"
+        }
+      ],
+      "default": "observe-vertical-coach"
+    },
+    "observe-impetus-coach": {
+      "kind": "observe",
+      "promptRef": "episodes/L11/observe-impetus-coach.md",
+      "simulationState": "observe-impetus-coach",
+      "requiredObservation": {
+        "control": "floor",
+        "value": "Zero friction",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "reviewNote": "Interactive coaching lab specifically refuting force-needed-to-keep-moving.",
+      "next": "revise-first-law"
+    },
+    "observe-speedup-coach": {
+      "kind": "observe",
+      "promptRef": "episodes/L11/observe-speedup-coach.md",
+      "simulationState": "observe-speedup-coach",
+      "requiredObservation": {
+        "control": "push",
+        "value": "0 N (none)",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "reviewNote": "Interactive coaching lab specifically refuting no-friction-speeds-up.",
+      "next": "revise-first-law"
+    },
+    "observe-vertical-coach": {
+      "kind": "observe",
+      "promptRef": "episodes/L11/observe-vertical-coach.md",
+      "simulationState": "observe-vertical-coach",
+      "requiredObservation": {
+        "control": "vertical",
+        "value": "Weight + Floor",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "reviewNote": "Interactive coaching lab specifically refuting weight-acts-as-net-force.",
+      "next": "revise-first-law"
+    },
+    "firstlaw-chain-order": {
+      "kind": "order",
+      "promptRef": "episodes/L11/firstlaw-chain-order.md",
+      "storeAs": "firstlaw-chain",
+      "simulationState": "firstlaw-locked",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "force-needed-to-keep-moving",
+        "weight-acts-as-net-force"
+      ],
+      "reviewNote": "Causal chain explaining why net force equals zero and velocity stays constant.",
+      "items": [
+        {
+          "id": "vertical-cancel",
+          "text": {
+            "en": "Downward weight is balanced by the equal upward normal push of the level floor."
+          }
+        },
+        {
+          "id": "horizontal-zero",
+          "text": {
+            "en": "With zero friction and zero sideways push, horizontal forces are also zero."
+          }
+        },
+        {
+          "id": "net-is-zero",
+          "text": {
+            "en": "All forces cancel out, so the net force on the block is 0 N (a = 0)."
+          }
+        },
+        {
+          "id": "velocity-unchanged",
+          "text": {
+            "en": "With nothing changing speed or direction, the block keeps moving steadily at 4 m/s."
+          }
+        }
+      ],
+      "correctOrder": [
+        "vertical-cancel",
+        "horizontal-zero",
+        "net-is-zero",
+        "velocity-unchanged"
+      ],
+      "confirmFeedback": {
+        "en": "Right order! Vertical forces balance, horizontal forces are zero, so net force = 0 N and velocity stays steady at 4 m/s."
+      },
+      "incorrectFeedback": {
+        "en": "Not in order yet — first check vertical and horizontal forces before concluding net force = 0 and constant velocity."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the steps linking balanced forces to constant velocity."
+      },
+      "next": "route-after-order"
+    },
+    "route-after-order": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.firstlaw-chain-order": "correct"
+          },
+          "next": "firstlaw-rules-multi"
+        }
+      ],
+      "default": "coach-order-steps"
+    },
+    "coach-order-steps": {
+      "kind": "explain",
+      "promptRef": "episodes/L11/coach-order-steps.md",
+      "simulationState": "firstlaw-locked",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Clarifies causal sequence from balanced forces to Newton's first law.",
+      "next": "firstlaw-chain-order"
+    },
+    "firstlaw-rules-multi": {
+      "kind": "multi",
+      "promptRef": "episodes/L11/firstlaw-rules-multi.md",
+      "storeAs": "firstlaw-rules",
+      "simulationState": "observe-speedup-coach",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "force-needed-to-keep-moving",
+        "no-friction-speeds-up",
+        "weight-acts-as-net-force"
+      ],
+      "reviewNote": "Mastery-gated multi-select check of Newton's first law principles.",
+      "options": [
+        {
+          "id": "rest-stays-rest",
+          "text": {
+            "en": "An object at rest remains at rest when the net force on it is zero."
+          },
+          "component": "rest-law"
+        },
+        {
+          "id": "moving-same-vel",
+          "text": {
+            "en": "A moving object with zero net force keeps the same speed in a straight line."
+          },
+          "component": "motion-law"
+        },
+        {
+          "id": "force-only-changes",
+          "text": {
+            "en": "A net force is needed only to change velocity, not to keep steady motion going."
+          },
+          "component": "change-only"
+        },
+        {
+          "id": "needs-push-trap",
+          "text": {
+            "en": "Even without friction, a moving object slows down unless a force keeps pushing it."
+          },
+          "component": "push-trap",
+          "misconception": "force-needed-to-keep-moving",
+          "feedback": {
+            "en": "Slowing down on real floors is caused by friction — on a frictionless floor with 0 N push, speed stays steady!"
+          }
+        },
+        {
+          "id": "speeds-up-trap",
+          "text": {
+            "en": "Removing friction from a sliding object makes it gain speed even with zero forward push."
+          },
+          "component": "speedup-trap",
+          "misconception": "no-friction-speeds-up",
+          "feedback": {
+            "en": "Speeding up requires a forward net force (+10 N). Removing friction alone leaves 0 N net force and steady speed."
+          }
+        },
+        {
+          "id": "weight-net-trap",
+          "text": {
+            "en": "On a level floor, Earth's pull makes the net force non-zero and slows sliding blocks."
+          },
+          "component": "weight-trap",
+          "misconception": "weight-acts-as-net-force",
+          "feedback": {
+            "en": "The level floor pushes up just as hard as weight pulls down, so vertical forces cancel to 0 N."
+          }
+        }
+      ],
+      "correctOptionIds": [
+        "rest-stays-rest",
+        "moving-same-vel",
+        "force-only-changes"
+      ],
+      "retryFeedback": {
+        "en": "You selected true rules, though at least one true rule is still unchecked — select all three."
+      },
+      "incorrectFeedback": {
+        "en": "Check which choices confuse steady motion with needing a push, speeding up without force, or unbalanced weight."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the three core principles of Newton's first law together."
+      },
+      "confirmFeedback": {
+        "en": "Right! Zero net force leaves rest at rest and moving velocity unchanged; only a net force changes velocity."
+      },
+      "next": "route-after-multi"
+    },
+    "route-after-multi": {
+      "kind": "route",
+      "reviewNote": "Prioritizes active misconception traps ('extra') and routes each to its own coach.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.firstlaw-rules-multi": "correct"
+          },
+          "next": "transfer-puck"
+        },
+        {
+          "when": {
+            "@component.firstlaw-rules.push-trap": "extra"
+          },
+          "next": "coach-multi-push"
+        },
+        {
+          "when": {
+            "@component.firstlaw-rules.speedup-trap": "extra"
+          },
+          "next": "coach-multi-speedup"
+        },
+        {
+          "when": {
+            "@component.firstlaw-rules.weight-trap": "extra"
+          },
+          "next": "coach-multi-weight"
+        }
+      ],
+      "default": "coach-multi-missing"
+    },
+    "coach-multi-push": {
+      "kind": "explain",
+      "promptRef": "episodes/L11/coach-multi-push.md",
+      "simulationState": "observe-impetus-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Targeted refutation for force-needed-to-keep-moving on multi-select.",
+      "next": "firstlaw-rules-multi"
+    },
+    "coach-multi-speedup": {
+      "kind": "explain",
+      "promptRef": "episodes/L11/coach-multi-speedup.md",
+      "simulationState": "observe-speedup-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Targeted refutation for no-friction-speeds-up on multi-select.",
+      "next": "firstlaw-rules-multi"
+    },
+    "coach-multi-weight": {
+      "kind": "explain",
+      "promptRef": "episodes/L11/coach-multi-weight.md",
+      "simulationState": "observe-vertical-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Targeted refutation for weight-acts-as-net-force on multi-select.",
+      "next": "firstlaw-rules-multi"
+    },
+    "coach-multi-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L11/coach-multi-missing.md",
+      "simulationState": "firstlaw-locked",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Prompts learner to include all three Newton's first law rules.",
+      "next": "firstlaw-rules-multi"
+    },
+    "transfer-puck": {
+      "kind": "choice",
+      "promptRef": "episodes/L11/transfer-puck.md",
+      "storeAs": "puck-transfer",
+      "simulationState": "transfer-puck",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "force-needed-to-keep-moving",
+        "no-friction-speeds-up",
+        "weight-acts-as-net-force"
+      ],
+      "reviewNote": "Fresh transfer checking a 10 N puck on a frictionless air table 5 s after launch.",
+      "options": [
+        {
+          "id": "keeps-6ms",
+          "text": {
+            "en": "It keeps sliding straight at 6 m/s because 10 N up balances 10 N weight and horizontal force is 0 N."
+          }
+        },
+        {
+          "id": "slows-stops",
+          "text": {
+            "en": "It slows down and stops as the launch push runs out."
+          },
+          "misconception": "force-needed-to-keep-moving",
+          "feedback": {
+            "en": "A moving puck does not store a push that runs out; with 0 N horizontal force and zero friction, nothing slows it."
+          }
+        },
+        {
+          "id": "speeds-up-past-6",
+          "text": {
+            "en": "It speeds up past 6 m/s because nothing holds it back on the air table."
+          },
+          "misconception": "no-friction-speeds-up",
+          "feedback": {
+            "en": "Speeding up requires a forward net force; having zero resistance leaves 0 N net force, so speed stays 6 m/s."
+          }
+        },
+        {
+          "id": "weight-slows-puck",
+          "text": {
+            "en": "It slows down because its 10 N downward weight still exerts an unbalanced net force."
+          },
+          "misconception": "weight-acts-as-net-force",
+          "feedback": {
+            "en": "The air table pushes upward with 10 N, completely balancing the 10 N downward weight to leave zero net force."
+          }
+        }
+      ],
+      "correctOptionId": "keeps-6ms",
+      "confirmFeedback": {
+        "en": "Spot on! With 10 N up balancing 10 N down and 0 N sideways force, net force is 0 so the puck keeps 6 m/s."
+      },
+      "incorrectFeedback": {
+        "en": "Check both the vertical balance (10 N up vs 10 N down) and horizontal forces (0 N push, 0 N friction)."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review zero net force on the frictionless air-hockey puck."
+      },
+      "next": "route-after-transfer"
+    },
+    "route-after-transfer": {
+      "kind": "route",
+      "reviewNote": "Mastery gate for transfer-puck: routes each misconception to its own coach.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-puck": "correct",
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        },
+        {
+          "when": {
+            "@outcome.transfer-puck": "correct"
+          },
+          "next": "exit-supported"
+        },
+        {
+          "when": {
+            "puck-transfer": "slows-stops"
+          },
+          "next": "coach-transfer-push"
+        },
+        {
+          "when": {
+            "puck-transfer": "speeds-up-past-6"
+          },
+          "next": "coach-transfer-speedup"
+        }
+      ],
+      "default": "coach-transfer-weight"
+    },
+    "coach-transfer-push": {
+      "kind": "explain",
+      "promptRef": "episodes/L11/coach-transfer-push.md",
+      "simulationState": "transfer-puck",
+      "scaffold": "refutation",
+      "reviewNote": "Coaches force-needed-to-keep-moving error on transfer-puck.",
+      "next": "transfer-puck"
+    },
+    "coach-transfer-speedup": {
+      "kind": "explain",
+      "promptRef": "episodes/L11/coach-transfer-speedup.md",
+      "simulationState": "observe-speedup-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Coaches no-friction-speeds-up error on transfer-puck.",
+      "next": "transfer-puck"
+    },
+    "coach-transfer-weight": {
+      "kind": "explain",
+      "promptRef": "episodes/L11/coach-transfer-weight.md",
+      "simulationState": "observe-vertical-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Coaches weight-acts-as-net-force error on transfer-puck.",
+      "next": "transfer-puck"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L11/fallback-summary.md",
+      "simulationState": "summary",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Acyclic safety-fuse fallback before exit-unresolved.",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "summary",
+      "summaryRef": "episodes/L11/exit-summary.md",
+      "evidence": [
+        {
+          "from": "firstlaw-chain-order",
+          "skillId": "motion.vertical-balance-zero-net"
+        },
+        {
+          "from": "firstlaw-rules-multi",
+          "skillId": "motion.force-changes-velocity-only"
+        },
+        {
+          "from": "transfer-puck",
+          "skillId": "motion.zero-net-force-constant-velocity"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "summary",
+      "summaryRef": "episodes/L11/exit-summary.md",
+      "evidence": [
+        {
+          "from": "firstlaw-chain-order",
+          "skillId": "motion.vertical-balance-zero-net"
+        },
+        {
+          "from": "firstlaw-rules-multi",
+          "skillId": "motion.force-changes-velocity-only"
+        },
+        {
+          "from": "transfer-puck",
+          "skillId": "motion.zero-net-force-constant-velocity"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "summary",
+      "summaryRef": "episodes/L11/exit-unresolved-summary.md",
+      "evidence": [
+        {
+          "from": "firstlaw-chain-order",
+          "skillId": "motion.vertical-balance-zero-net"
+        },
+        {
+          "from": "firstlaw-rules-multi",
+          "skillId": "motion.force-changes-velocity-only"
+        },
+        {
+          "from": "transfer-puck",
+          "skillId": "motion.zero-net-force-constant-velocity"
+        }
+      ]
+    },
+    "exit-skip": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

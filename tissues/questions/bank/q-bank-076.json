@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-076",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "division-of-labour-and-tissue",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 65,
+  "skills": [
+    "tissues.identical-clump-limits"
+  ],
+  "stem": {
+    "en": "A laboratory grows a sphere of 5,000 identical amoeba-like cells stuck together. Why does the sphere still lack a protective skin layer?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Every cell still has the same unspecialised structure; sitting on the outside does not turn a cell into skin."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It needs 50,000 identical cells before the sheer number creates a protective skin."
+      },
+      "isCorrect": false,
+      "misconception": "tis-cell-count-decides",
+      "feedback": {
+        "en": "Adding more identical cells only makes a bigger clump of the same cells; numbers alone do not create a new tissue."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Its outer cells actually have already turned into skin simply because they touch the water."
+      },
+      "isCorrect": false,
+      "misconception": "tis-position-makes-type",
+      "feedback": {
+        "en": "Position alone does not change a cell's structure or job; outer cells in an identical clump stay amoeba-like."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Every cell doing all jobs is already as protective as a dedicated skin layer."
+      },
+      "isCorrect": false,
+      "misconception": "tis-every-cell-every-job",
+      "feedback": {
+        "en": "A cell switching across all jobs cannot form the tight barrier that a specialized covering tissue provides."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A protective covering requires cells specialized for protection. Increasing the count of identical cells or placing them on the outside does not change their structure."
+  },
+  "hints": [
+    {
+      "en": "Ask whether the outer cells in an identical clump have a different structure from the inner cells."
+    }
+  ],
+  "tags": [
+    "identical-clump",
+    "division-of-labour"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "type": "skill-catalog@1",
+  "version": "1",
+  "bundleId": "cells",
+  "skills": [
+    {
+      "id": "cells.membrane-selective-flow",
+      "title": {
+        "en": "Explain selective movement across a membrane"
+      },
+      "chapterId": "iesc1-ch2",
+      "lessonRef": "lessons/les-03.json",
+      "description": {
+        "en": "Distinguish small water particles that cross selectively permeable membrane pores from larger solute particles that stay on their own side."
+      }
+    },
+    {
+      "id": "cells.osmosis-direction",
+      "title": {
+        "en": "Predict net water movement by osmosis"
+      },
+      "chapterId": "iesc1-ch2",
+      "lessonRef": "lessons/les-03.json",
+      "description": {
+        "en": "Predict which side gains water when solute concentrations differ across a selectively permeable membrane."
+      }
+    },
+    {
+      "id": "cells.dynamic-equilibrium",
+      "title": {
+        "en": "Describe dynamic equilibrium across a membrane"
+      },
+      "chapterId": "iesc1-ch2",
+      "lessonRef": "lessons/les-03.json",
+      "description": {
+        "en": "Explain that when water levels stop changing at balance, water particles still cross equally in both directions."
+      }
+    },
+    {
+      "id": "cells.mitosis-chromosome-count",
+      "title": {
+        "en": "Predict daughter cell chromosome count in mitosis"
+      },
+      "chapterId": "iesc1-ch2",
+      "lessonRef": "lessons/les-08.json",
+      "description": {
+        "en": "Explain that mitosis produces two daughter cells with the same chromosome number as the parent cell, rather than halving or doubling it."
+      }
+    },
+    {
+      "id": "cells.dna-copy-before-division",
+      "title": {
+        "en": "Explain why DNA is copied before cell division"
+      },
+      "chapterId": "iesc1-ch2",
+      "lessonRef": "lessons/les-08.json",
+      "description": {
+        "en": "Sequence DNA copying before chromosome separation and explain why copying first is required so each daughter cell receives a full set of instructions."
+      }
+    },
+    {
+      "id": "cells.repeated-mitosis-growth",
+      "title": {
+        "en": "Trace chromosome count across repeated mitotic divisions"
+      },
+      "chapterId": "iesc1-ch2",
+      "lessonRef": "lessons/les-08.json",
+      "description": {
+        "en": "Determine that repeated rounds of mitosis multiply cell number while keeping the chromosome count constant in every daughter cell."
+      }
+    }
+  ]
+}

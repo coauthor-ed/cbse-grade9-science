@@ -1,0 +1,84 @@
+{
+  "id": "q-bank-070",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "longitudinal-waves",
+  "bloomLevel": "understand",
+  "skills": [
+    "sound.neighbor-handing-on",
+    "sound.disturbance-not-air-travels"
+  ],
+  "stem": {
+    "en": "A long glass tube full of air has a speaker at the left end and one tiny smoke speck floating still near the middle. When the speaker plays a steady note heard at the right end, how does the speck move?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It travels straight to the right end of the tube along with every passing compression."
+      },
+      "isCorrect": false,
+      "misconception": "sound-carries-the-air-along",
+      "feedback": {
+        "en": "Compressions and rarefactions travel along the tube, whereas each air particle and speck stays around its own spot."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It vibrates back and forth around its starting spot while handing pushes to neighbouring air."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Like the red turn on a slinky, the speck moves to and fro about its own place while the disturbance passes."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is blown smoothly to the right end by a steady stream of air pushed from the speaker."
+      },
+      "isCorrect": false,
+      "misconception": "sound-is-pushed-air",
+      "feedback": {
+        "en": "The speaker pushes forward and pulls back repeatedly, so there is no one-way breeze sweeping particles down the tube."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It rides on tiny pieces shed by the speaker cone as they fly to the right end."
+      },
+      "isCorrect": false,
+      "misconception": "sound-carries-bits-of-source",
+      "feedback": {
+        "en": "Nothing breaks off the speaker cone; only the back-and-forth disturbance passes through the air."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "In a longitudinal sound wave, air particles—and a light smoke speck suspended with them—vibrate back and forth parallel to the tube about their own positions, passing compressions and rarefactions onward."
+  },
+  "hints": [
+    {
+      "en": "Remember the marked red turn on the slinky when compressions passed by."
+    },
+    {
+      "en": "Does air travel along the tube, or only vibrate in place?"
+    }
+  ],
+  "tags": [
+    "particle-oscillation",
+    "longitudinal-waves",
+    "neighbor-relay"
+  ],
+  "estimatedTimeSec": 60,
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

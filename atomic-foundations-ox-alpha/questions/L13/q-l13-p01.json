@@ -1,0 +1,472 @@
+{
+  "id": "q-l13-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch8",
+  "topicId": "isotopes-and-weighted-atomic-mass",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Weighing a natural isotope sample"
+  },
+  "stem": {
+    "en": "A mass spectrometer analyses a natural sample of **one hundred boron atoms** made of two isotopes.\n\n- Lighter isotope mass: $A_1 = {{p.A1}}\\text{ u}$, abundance $p_1 = {{p.p1}}\\%$ of the sample.\n- Heavier isotope mass: $A_2 = {{p.A2}}\\text{ u}$, making up the rest of the sample.\n\n> **Definitions:**\n> - $M_2$: mass of the heavier atoms in the sample.\n> - $M_{\\text{tot}}$: total mass of all one hundred atoms.\n> - $\\bar{A}$: weighted average atomic mass."
+  },
+  "hero": {
+    "en": "Mass-spectrometer sample tray and weighted atomic mass balance beam"
+  },
+  "params": {
+    "A1": 10,
+    "A2": 11,
+    "p1": 20
+  },
+  "simulation": {
+    "src": "simulations/L13/IsotopeMassTrayScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The one-hundred-atom sample contains only the two isotopes: ${{p.p1}}\\%$ are the lighter isotope ($A_1 = {{p.A1}}\\text{ u}$) and the rest are the heavier isotope ($A_2 = {{p.A2}}\\text{ u}$)."
+      },
+      "ask": {
+        "en": "How do you find the combined mass $M_2$ of all the heavier-isotope atoms in this sample?"
+      },
+      "options": [
+        {
+          "id": "useLighterShare",
+          "method": "useLighterShare",
+          "kind": "trap",
+          "misconception": "isotope-abundance-not-complemented",
+          "label": {
+            "en": "Multiply the given percentage $p_1$ by the heavier isotope mass $A_2$"
+          },
+          "work": [
+            {
+              "en": "Take the given percentage $p_1 = {{p.p1}}$ and the heavier mass $A_2 = {{p.A2}}\\text{ u}$"
+            },
+            {
+              "en": "Multiply directly: ${{p.p1}} \\times {{p.A2}} = {{claim.mHeavy}}\\text{ u}$"
+            },
+            {
+              "en": "Claimed heavier-isotope mass: ${{claim.mHeavy}}\\text{ u}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the heavier atoms have a combined mass of ${{claim.mHeavy}}\\text{ u}$."
+          },
+          "contradiction": {
+            "en": "The percentage ${{p.p1}}\\%$ belongs to the lighter isotope, not the heavier one. Out of {{truth.sample}} atoms, the remaining ${{truth.p2}}$ atoms are the heavier isotope, so their combined mass is ${{truth.p2}} \\times {{p.A2}} = {{truth.mHeavy}}\\text{ u}$, not ${{claim.mHeavy}}\\text{ u}$."
+          }
+        },
+        {
+          "id": "complementTimesMass",
+          "method": "complementTimesMass",
+          "kind": "right",
+          "label": {
+            "en": "Subtract $p_1$ from one hundred to count the heavier atoms, then multiply by $A_2$"
+          },
+          "work": [
+            {
+              "en": "Find the heavier-isotope count out of {{truth.sample}} atoms: $p_2 = {{truth.sample}} - {{p.p1}} = {{truth.p2}}$ atoms"
+            },
+            {
+              "en": "Multiply by the heavier mass $A_2 = {{p.A2}}\\text{ u}$: ${{truth.p2}} \\times {{p.A2}} = {{truth.mHeavy}}\\text{ u}$"
+            },
+            {
+              "en": "Combined mass of heavier atoms: $M_2 = {{truth.mHeavy}}\\text{ u}$"
+            }
+          ],
+          "result": {
+            "en": "The ${{truth.p2}}$ heavier atoms contribute $M_2 = {{truth.mHeavy}}\\text{ u}$ to the sample."
+          }
+        },
+        {
+          "id": "assumeHalfShare",
+          "method": "assumeHalfShare",
+          "kind": "trap",
+          "misconception": "isotopes-assumed-equal-abundance",
+          "label": {
+            "en": "Treat the sample as an equal half-and-half split and multiply half the sample by $A_2$"
+          },
+          "work": [
+            {
+              "en": "Assume half of the sample ({{truth.half}} atoms) are the heavier isotope"
+            },
+            {
+              "en": "Multiply by $A_2 = {{p.A2}}\\text{ u}$: ${{truth.half}} \\times {{p.A2}} = {{claim.mHeavy}}\\text{ u}$"
+            },
+            {
+              "en": "Claimed heavier-isotope mass: ${{claim.mHeavy}}\\text{ u}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the heavier atoms have a combined mass of ${{claim.mHeavy}}\\text{ u}$."
+          },
+          "contradiction": {
+            "en": "Natural isotopes do not usually occur in an equal half-and-half mix. Because ${{p.p1}}$ atoms are the lighter isotope, the other ${{truth.p2}}$ atoms are the heavier isotope, giving ${{truth.mHeavy}}\\text{ u}$ rather than ${{claim.mHeavy}}\\text{ u}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "The sample tray holds ${{p.p1}}$ lighter atoms (each of mass $A_1 = {{p.A1}}\\text{ u}$) alongside the heavier atoms whose combined mass is $M_2$."
+      },
+      "ask": {
+        "en": "How do you find the total mass $M_{\\text{tot}}$ of all one hundred atoms in the sample?"
+      },
+      "options": [
+        {
+          "id": "swapAbundances",
+          "method": "swapAbundances",
+          "kind": "trap",
+          "misconception": "isotope-abundances-swapped",
+          "label": {
+            "en": "Multiply $A_1$ by the heavier share $p_2$ and add $A_2$ multiplied by the lighter share $p_1$"
+          },
+          "work": [
+            {
+              "en": "Pair $A_1 = {{p.A1}}\\text{ u}$ with $p_2 = {{truth.p2}}$: ${{truth.p2}} \\times {{p.A1}}$"
+            },
+            {
+              "en": "Pair $A_2 = {{p.A2}}\\text{ u}$ with $p_1 = {{p.p1}}$ and add: ${{claim.totalMass}}\\text{ u}$"
+            },
+            {
+              "en": "Claimed total sample mass: ${{claim.totalMass}}\\text{ u}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the sample has a total mass of ${{claim.totalMass}}\\text{ u}$."
+          },
+          "contradiction": {
+            "en": "That swaps which isotope is more common. Only ${{p.p1}}$ atoms have mass ${{p.A1}}\\text{ u}$ while ${{truth.p2}}$ atoms have mass ${{p.A2}}\\text{ u}$, so the true sample total is ${{truth.mLight}} + {{truth.mHeavy}} = {{truth.totalMass}}\\text{ u}$, not ${{claim.totalMass}}\\text{ u}$."
+          }
+        },
+        {
+          "id": "addSingleLighter",
+          "method": "addSingleLighter",
+          "kind": "trap",
+          "misconception": "isotope-mass-not-multiplied-by-count",
+          "label": {
+            "en": "Add one lighter atom's mass $A_1$ to the heavier-isotope mass $M_2$"
+          },
+          "work": [
+            {
+              "en": "Take one lighter atom ($A_1 = {{p.A1}}\\text{ u}$) and the heavier mass ($M_2 = {{truth.mHeavy}}\\text{ u}$)"
+            },
+            {
+              "en": "Add them directly: ${{p.A1}} + {{truth.mHeavy}} = {{claim.totalMass}}\\text{ u}$"
+            },
+            {
+              "en": "Claimed total sample mass: ${{claim.totalMass}}\\text{ u}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the sample has a total mass of ${{claim.totalMass}}\\text{ u}$."
+          },
+          "contradiction": {
+            "en": "Adding $A_1$ only once counts a single lighter atom instead of all ${{p.p1}}$ of them. Counting every lighter atom adds ${{p.p1}} \\times {{p.A1}} = {{truth.mLight}}\\text{ u}$, bringing the sample total to ${{truth.totalMass}}\\text{ u}$."
+          }
+        },
+        {
+          "id": "addBothIsotopeMasses",
+          "method": "addBothIsotopeMasses",
+          "kind": "right",
+          "label": {
+            "en": "Multiply $p_1$ by $A_1$ for the lighter atoms and add the heavier-isotope mass $M_2$"
+          },
+          "work": [
+            {
+              "en": "Find the mass of the ${{p.p1}}$ lighter atoms: ${{p.p1}} \\times {{p.A1}} = {{truth.mLight}}\\text{ u}$"
+            },
+            {
+              "en": "Add the heavier-isotope mass $M_2 = {{truth.mHeavy}}\\text{ u}$: ${{truth.mLight}} + {{truth.mHeavy}} = {{truth.totalMass}}\\text{ u}$"
+            },
+            {
+              "en": "Total mass of all {{truth.sample}} atoms: $M_{\\text{tot}} = {{truth.totalMass}}\\text{ u}$"
+            }
+          ],
+          "result": {
+            "en": "All {{truth.sample}} atoms in the sample have a combined mass of $M_{\\text{tot}} = {{truth.totalMass}}\\text{ u}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "The one-hundred-atom sample has total mass $M_{\\text{tot}}$, made of ${{p.p1}}\\%$ lighter atoms ($A_1 = {{p.A1}}\\text{ u}$) and the remaining heavier atoms ($A_2 = {{p.A2}}\\text{ u}$)."
+      },
+      "ask": {
+        "en": "How do you find the weighted average atomic mass $\\bar{A}$ of one atom from this sample?"
+      },
+      "options": [
+        {
+          "id": "divideByHundred",
+          "method": "divideByHundred",
+          "kind": "right",
+          "label": {
+            "en": "Divide the sample total mass $M_{\\text{tot}}$ by all one hundred atoms in the sample"
+          },
+          "work": [
+            {
+              "en": "Take the total mass of the sample: $M_{\\text{tot}} = {{truth.totalMass}}\\text{ u}$"
+            },
+            {
+              "en": "Divide by {{truth.sample}} atoms: ${{truth.totalMass}} \\div {{truth.sample}} = {{truth.avgMass}}\\text{ u}$"
+            },
+            {
+              "en": "Weighted average atomic mass: $\\bar{A} = {{truth.avgMass}}\\text{ u}$"
+            }
+          ],
+          "result": {
+            "en": "The weighted average atomic mass is $\\bar{A} = {{truth.avgMass}}\\text{ u}$, pulled toward the more abundant isotope."
+          }
+        },
+        {
+          "id": "simpleMean",
+          "method": "simpleMean",
+          "kind": "trap",
+          "misconception": "simple-average-for-atomic-mass",
+          "label": {
+            "en": "Add the two isotope mass numbers $A_1$ and $A_2$ and divide by two"
+          },
+          "work": [
+            {
+              "en": "Add the two isotope masses: ${{p.A1}} + {{p.A2}}$"
+            },
+            {
+              "en": "Divide by {{truth.two}} isotopes: $({{p.A1}} + {{p.A2}}) \\div {{truth.two}} = {{claim.avgMass}}\\text{ u}$"
+            },
+            {
+              "en": "Claimed average atomic mass: ${{claim.avgMass}}\\text{ u}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the average atomic mass is ${{claim.avgMass}}\\text{ u}$."
+          },
+          "contradiction": {
+            "en": "${{claim.avgMass}}\\text{ u}$ is the unweighted midpoint and would only hold for an equal half-and-half mix. Because the two isotopes occur in a ${{p.p1}}\\%$ to ${{truth.p2}}\\%$ mix, the balance fulcrum shifts to ${{truth.avgMass}}\\text{ u}$."
+          }
+        },
+        {
+          "id": "divideByTwoIsotopes",
+          "method": "divideByTwoIsotopes",
+          "kind": "trap",
+          "misconception": "divide-by-isotope-count-not-atoms",
+          "label": {
+            "en": "Divide the sample total mass $M_{\\text{tot}}$ by two because there are two isotopes"
+          },
+          "work": [
+            {
+              "en": "Take the sample total mass: $M_{\\text{tot}} = {{truth.totalMass}}\\text{ u}$"
+            },
+            {
+              "en": "Divide by {{truth.two}} isotopes: ${{truth.totalMass}} \\div {{truth.two}} = {{claim.avgMass}}\\text{ u}$"
+            },
+            {
+              "en": "Claimed average atomic mass: ${{claim.avgMass}}\\text{ u}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the average atomic mass is ${{claim.avgMass}}\\text{ u}$."
+          },
+          "contradiction": {
+            "en": "An average per atom must lie between ${{p.A1}}\\text{ u}$ and ${{p.A2}}\\text{ u}$, yet ${{claim.avgMass}}\\text{ u}$ is the mass of {{truth.half}} atoms! Because $M_{\\text{tot}}$ is the mass of {{truth.sample}} atoms, you must divide by {{truth.sample}} to get ${{truth.avgMass}}\\text{ u}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "A1": 63,
+      "A2": 65,
+      "p1": 70
+    },
+    "stem": {
+      "en": "In a second mass-spectrometer run, a natural sample of **one hundred copper atoms** consists of two isotopes.\n\n- Lighter isotope mass: $A_1 = {{p.A1}}\\text{ u}$, abundance $p_1 = {{p.p1}}\\%$ of the sample.\n- Heavier isotope mass: $A_2 = {{p.A2}}\\text{ u}$, making up the rest of the sample.\n\n> **Definitions:**\n> - $M_2$: mass of the heavier atoms in the sample.\n> - $M_{\\text{tot}}$: total mass of all one hundred atoms.\n> - $\\bar{A}$: weighted average atomic mass."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "mHeavy",
+        "unit": "u",
+        "units": [
+          "u"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) combined mass of the heavier-isotope atoms in the sample, in u"
+        },
+        "hints": [
+          {
+            "en": "First find how many of the {{truth.sample}} atoms are the heavier isotope: $p_2 = {{truth.sample}} - {{p.p1}} = {{truth.p2}}$ atoms."
+          },
+          {
+            "en": "Multiply ${{truth.p2}}$ atoms by the heavier mass $A_2 = {{p.A2}}\\text{ u}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Count the heavier atoms out of {{truth.sample}}: $p_2 = {{truth.sample}} - {{p.p1}} = {{truth.p2}}$ atoms"
+          },
+          {
+            "en": "Multiply by $A_2 = {{p.A2}}\\text{ u}$: ${{truth.p2}} \\times {{p.A2}} = {{truth.mHeavy}}\\text{ u}$"
+          },
+          {
+            "en": "Heavier-isotope mass in the sample: $M_2 = {{truth.mHeavy}}\\text{ u}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "totalMass",
+        "unit": "u",
+        "units": [
+          "u"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) total mass of all one hundred atoms in the sample, in u"
+        },
+        "hints": [
+          {
+            "en": "Find the mass of the ${{p.p1}}$ lighter atoms: ${{p.p1}} \\times {{p.A1}} = {{truth.mLight}}\\text{ u}$."
+          },
+          {
+            "en": "Add the lighter-isotope mass ${{truth.mLight}}\\text{ u}$ and the heavier-isotope mass $M_2 = {{truth.mHeavy}}\\text{ u}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Find the mass of the ${{p.p1}}$ lighter atoms: ${{p.p1}} \\times {{p.A1}} = {{truth.mLight}}\\text{ u}$"
+          },
+          {
+            "en": "Add the heavier-isotope mass: ${{truth.mLight}} + {{truth.mHeavy}} = {{truth.totalMass}}\\text{ u}$"
+          },
+          {
+            "en": "Total mass of all {{truth.sample}} atoms: $M_{\\text{tot}} = {{truth.totalMass}}\\text{ u}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "avgMass",
+        "unit": "u",
+        "units": [
+          "u"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) weighted average atomic mass of the element, in u"
+        },
+        "hints": [
+          {
+            "en": "Divide the sample total mass $M_{\\text{tot}} = {{truth.totalMass}}\\text{ u}$ by {{truth.sample}}."
+          },
+          {
+            "en": "Check that your answer lies between $A_1 = {{p.A1}}\\text{ u}$ and $A_2 = {{p.A2}}\\text{ u}$, closer to the more abundant isotope."
+          }
+        ],
+        "work": [
+          {
+            "en": "Take the sample total mass: $M_{\\text{tot}} = {{truth.totalMass}}\\text{ u}$"
+          },
+          {
+            "en": "Divide by {{truth.sample}} atoms: ${{truth.totalMass}} \\div {{truth.sample}} = {{truth.avgMass}}\\text{ u}$"
+          },
+          {
+            "en": "Weighted average atomic mass: $\\bar{A} = {{truth.avgMass}}\\text{ u}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "u"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "p1",
+        "param": "p1",
+        "values": [
+          20,
+          40,
+          80
+        ],
+        "unit": "%",
+        "label": {
+          "en": "Lighter abundance"
+        }
+      },
+      {
+        "id": "A2",
+        "param": "A2",
+        "values": [
+          11,
+          12,
+          13
+        ],
+        "unit": "u",
+        "label": {
+          "en": "Heavier isotope mass"
+        }
+      },
+      {
+        "id": "A1",
+        "param": "A1",
+        "values": [
+          8,
+          9,
+          10
+        ],
+        "unit": "u",
+        "label": {
+          "en": "Lighter isotope mass"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "p2",
+      "mLight"
+    ],
+    "rows": [
+      "mHeavy",
+      "totalMass",
+      "avgMass"
+    ]
+  },
+  "method": {
+    "en": "Subtract the lighter percentage from one hundred to find the count of heavier atoms in the sample, and multiply by the heavier isotope mass. Multiply the lighter count by the lighter isotope mass and add the heavier mass to get the sample total. Divide the sample total by one hundred to obtain the weighted average atomic mass."
+  },
+  "explanation": {
+    "en": "(a) Because percentages sum to one hundred, in a sample of $N$ atoms (one hundred atoms) the heavier isotope makes up $p_2 = N - p_1$ atoms, contributing $M_2 = p_2 A_2$. (b) All one hundred atoms together weigh $M_{\\text{tot}} = p_1 A_1 + M_2$. (c) Dividing the sample total by $N$ gives the weighted average atomic mass $\\bar{A} = \\dfrac{p_1 A_1 + p_2 A_2}{N}$, which lies between $A_1$ and $A_2$ and is pulled toward the more abundant isotope."
+  },
+  "tags": [
+    "isotopes",
+    "weighted-average",
+    "atomic-mass",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

@@ -1,101 +1,119 @@
 {
- "id": "q-l01-s01",
- "type": "mcq-single@2",
- "difficulty": "medium",
- "bloomLevel": "understand",
- "stem": {
-  "en": "A shopkeeper carries a tray of jars across a level shop floor. She holds it level at waist height the whole way. How much work does the upward force of her hands do on the tray?"
- },
- "options": [
-  {
-   "id": "a",
-   "text": {
-    "en": "Zero: the tray moves at right angles to her force."
-   },
-   "isCorrect": true
+  "id": "q-l01-s01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A shopkeeper carries a tray of jars across a level shop floor. She holds it level at waist height the whole way. How much work does the upward force of her hands do on the tray?"
   },
-  {
-   "id": "b",
-   "text": {
-    "en": "Zero, because the tray moves at a steady speed."
-   },
-   "isCorrect": false,
-   "feedback": {
-    "en": "Zero is right, but not for this reason. A steady speed does not make the work zero. What matters is the direction: her force points up, and the tray does not move up or down."
-   }
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Zero: the tray moves at right angles to her force."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Zero, because the tray moves at a steady speed."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Zero is right, but not for this reason. A steady speed does not make the work zero. What matters is the direction: her force points up, and the tray does not move up or down."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Some, because her arms hold up the tray's weight."
+      },
+      "isCorrect": false,
+      "misconception": "work-without-motion",
+      "probe": {
+        "en": "Her force points up. While she walks across the shop, how far does the tray move in that direction?"
+      },
+      "feedback": {
+        "en": "Holding the tray up takes effort, but effort is not work on the tray. Her force points up and the tray moves only sideways, so it has no displacement along her force."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Some, because the tray moves across the whole shop."
+      },
+      "isCorrect": false,
+      "misconception": "carrying-level-does-work",
+      "feedback": {
+        "en": "The tray does move across the shop, but it moves sideways. Her force points up. Work counts only the displacement along the force, and the tray has none in that direction."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Her hands push up. The tray moves sideways and does not move up or down. There is no displacement in the direction of her force, so the work done by that force is zero. Holding the weight makes her tired, but tiredness is not work on the tray. A steady speed alone does not make the work zero."
   },
-  {
-   "id": "c",
-   "text": {
-    "en": "Some, because her arms hold up the tray's weight."
-   },
-   "isCorrect": false,
-   "misconception": "work-without-motion",
-   "probe": {
-    "en": "Her force points up. While she walks across the shop, how far does the tray move in that direction?"
-   },
-   "feedback": {
-    "en": "Holding the tray up takes effort, but effort is not work on the tray. Her force points up and the tray moves only sideways, so it has no displacement along her force."
-   }
+  "hints": [
+    {
+      "en": "Which way does her force point? Which way does the tray move?"
+    },
+    {
+      "en": "Work needs a displacement in the direction of the force."
+    }
+  ],
+  "tags": [
+    "work",
+    "perpendicular"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-03T04:16:02.949Z"
   },
-  {
-   "id": "d",
-   "text": {
-    "en": "Some, because the tray moves across the whole shop."
-   },
-   "isCorrect": false,
-   "misconception": "carrying-level-does-work",
-   "feedback": {
-    "en": "The tray does move across the shop, but it moves sideways. Her force points up. Work counts only the displacement along the force, and the tray has none in that direction."
-   }
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Holding up a weight takes effort, so her force does work on the tray."
+      },
+      "feedback": {
+        "en": "Effort makes her tired, but work on the tray needs the tray to move along her force. Her force points up and the tray moves only sideways."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Her force points up, and the tray has no displacement up or down."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The tray moves at a steady speed, and a steady speed means no work."
+      },
+      "feedback": {
+        "en": "A steady speed alone does not make the work zero. A bag lifted slowly at a steady speed still has work done on it."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "skills": [
+    "work-energy.force-motion-alignment"
+  ],
+  "socraticRemediation": {
+    "packRef": "socratic-packs/work-energy/pack.json",
+    "targetSkillId": "phys.c09.ch10.perpendicular-force-zero-work-orbit-porter",
+    "optionMisconceptions": {
+      "b": "phys.mc.c09-satellite-gravity-does-positive-orbital-work",
+      "c": "phys.mc.c09-holding-load-does-mechanical-work",
+      "d": "phys.mc.c09-satellite-gravity-does-positive-orbital-work"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-satellite-gravity-does-positive-orbital-work",
+    "returnCheckCellId": "phys.c09.ch10.perp-work.check.v1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js"
+    }
   }
- ],
- "correctOptionId": "a",
- "explanation": {
-  "en": "Her hands push up. The tray moves sideways and does not move up or down. There is no displacement in the direction of her force, so the work done by that force is zero. Holding the weight makes her tired, but tiredness is not work on the tray. A steady speed alone does not make the work zero."
- },
- "hints": [
-  {
-   "en": "Which way does her force point? Which way does the tray move?"
-  },
-  {
-   "en": "Work needs a displacement in the direction of the force."
-  }
- ],
- "tags": [
-  "work",
-  "perpendicular"
- ],
- "authoring": {
-  "status": "human-approved",
-  "flags": [],
-  "reviewedAt": "2026-10-03T04:16:02.949Z"
- },
- "reasons": [
-  {
-   "id": "r1",
-   "text": {
-    "en": "Holding up a weight takes effort, so her force does work on the tray."
-   },
-   "feedback": {
-    "en": "Effort makes her tired, but work on the tray needs the tray to move along her force. Her force points up and the tray moves only sideways."
-   }
-  },
-  {
-   "id": "r2",
-   "text": {
-    "en": "Her force points up, and the tray has no displacement up or down."
-   }
-  },
-  {
-   "id": "r3",
-   "text": {
-    "en": "The tray moves at a steady speed, and a steady speed means no work."
-   },
-   "feedback": {
-    "en": "A steady speed alone does not make the work zero. A bag lifted slowly at a steady speed still has work done on it."
-   }
-  }
- ],
- "correctReasonId": "r2"
 }

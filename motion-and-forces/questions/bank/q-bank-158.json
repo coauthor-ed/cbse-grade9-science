@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-158",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "third-law-of-motion",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 65,
+  "skills": [
+    "motion.equal-force-unequal-accel",
+    "motion.mutual-gravity-pair",
+    "motion.mass-effect-on-acceleration"
+  ],
+  "stem": {
+    "en": "A 100 kg adult and a 25 kg child stand on smooth ice and push off each other with a 50 N force. What is the acceleration of the 25 kg child (in m/s²)?"
+  },
+  "expectedValue": 2,
+  "tolerance": 0.05,
+  "unit": "m/s²",
+  "wrongValues": [
+    {
+      "value": 0.5,
+      "misconception": "same-force-same-acceleration",
+      "feedback": {
+        "en": "0.5 m/s² is the 100 kg adult's acceleration (50 / 100). Divide 50 N by the child's 25 kg mass to get 2 m/s²."
+      }
+    },
+    {
+      "value": 0,
+      "misconception": "smaller-partner-exerts-no-force",
+      "feedback": {
+        "en": "Both skaters feel a 50 N push, so neither has zero acceleration — the 25 kg child gets 50 / 25 = 2 m/s²."
+      }
+    },
+    {
+      "value": 8,
+      "misconception": "bigger-object-bigger-force",
+      "feedback": {
+        "en": "The adult's larger mass does not multiply the 50 N push by 4. The force on the child is 50 N, giving 50 / 25 = 2 m/s²."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Both skaters feel an equal 50 N force. For the 25 kg child, a = F / m = 50 N / 25 kg = 2 m/s²."
+  },
+  "hints": [
+    {
+      "en": "Divide the 50 N force acting on the child by the child's mass (25 kg)."
+    }
+  ],
+  "tags": [
+    "third-law-of-motion",
+    "numeric"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

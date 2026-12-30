@@ -105,5 +105,21 @@
     "importBatchId": "sprint-duolingo-kurzgesagt",
     "convertedFrom": "semantic-descriptive@1",
     "reviewedAt": "2026-08-31T00:00:00.000Z"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/tissues/pack.json",
+    "targetSkillId": "bio.c09.ch06.apical-lateral-intercalary-meristem-zones",
+    "optionMisconceptions": {
+      "a": "bio.mc.c09-tree-trunk-nail-rises-with-apical-growth",
+      "b": "bio.mc.c09-tree-trunk-nail-rises-with-apical-growth",
+      "c": "bio.mc.c09-tree-trunk-nail-rises-with-apical-growth"
+    },
+    "defaultMisconceptionId": "bio.mc.c09-tree-trunk-nail-rises-with-apical-growth",
+    "returnCheckCellId": "bio.c09.ch06.meristem.check.ti1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "CellDivisionBench": "simulations/workbenches/CellDivisionBench.js",
+      "PathwayMetabolismBench": "simulations/workbenches/PathwayMetabolismBench.js"
+    }
   }
 }

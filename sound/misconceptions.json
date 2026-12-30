@@ -155,6 +155,38 @@
       }
     },
     {
+      "id": "higher-frequency-is-louder",
+      "topic": "pitch-loudness",
+      "en": "A higher-frequency (faster-vibrating) sound is always louder",
+      "example": "Thinking the thin band or a high mosquito whine must sound louder than a thick band or thunder simply because it vibrates more times each second.",
+      "card": {
+        "title": "Faster is not louder",
+        "killedBy": "A thin band plucked softly vibrates three times as fast as a thick band plucked hard, yet its swing and loudness stay small. Faster vibrations raise pitch, while a bigger swing raises loudness."
+      },
+      "authoring": {
+        "status": "human-approved",
+        "flags": [],
+        "reviewedAt": "2026-12-17T08:56:45.000Z",
+        "reviewedBy": "owner"
+      }
+    },
+    {
+      "id": "same-pluck-same-pitch",
+      "topic": "pitch-loudness",
+      "en": "Plucking two bands the same way always makes the same note",
+      "example": "Saying a thin band and a thick band plucked with the same pull must produce the same pitch because the pluck is identical.",
+      "card": {
+        "title": "Same pluck, different rate",
+        "killedBy": "Pulled by the same 15 mm, the thin band completes 3 swings in 1 second while the thick band completes 1. The pluck sets how far each band swings (loudness), while the band itself sets how fast it swings (pitch)."
+      },
+      "authoring": {
+        "status": "human-approved",
+        "flags": [],
+        "reviewedAt": "2026-12-17T08:56:45.000Z",
+        "reviewedBy": "owner"
+      }
+    },
+    {
       "id": "sound-is-pushed-air",
       "topic": "sound-propagation",
       "en": "Sound is a puff or stream of air pushed out by the source",
@@ -202,6 +234,54 @@
       "card": {
         "title": "Sound-in-space idea",
         "killedBy": "A bell in a jar stops being heard as the air is pumped out, so sound needs a medium."
+      }
+    },
+    {
+      "id": "loud-sound-crosses-vacuum",
+      "topic": "sound",
+      "en": "A louder sound can force its way across a vacuum",
+      "example": "Thinking striking a fork harder makes it heard inside an empty bell jar",
+      "card": {
+        "title": "Loudness still needs matter",
+        "killedBy": "With the air pumped out, striking the fork harder still leaves it silent outside. Loudness cannot cross where there are no particles to pass on the push."
+      },
+      "authoring": {
+        "status": "human-approved",
+        "flags": [],
+        "reviewedAt": "2026-12-17T08:56:45.000Z",
+        "reviewedBy": "owner"
+      }
+    },
+    {
+      "id": "vacuum-stops-source",
+      "topic": "sound",
+      "en": "Pumping out the air stops the source from vibrating",
+      "example": "Thinking a bell or tuning fork goes silent in a vacuum because empty space freezes its prongs",
+      "card": {
+        "title": "The fork still vibrates",
+        "killedBy": "Even in the pumped-out jar the tuning fork's prongs keep blurring to and fro, and touching them with a solid rod carries the sound out at once."
+      },
+      "authoring": {
+        "status": "human-approved",
+        "flags": [],
+        "reviewedAt": "2026-12-17T08:56:45.000Z",
+        "reviewedBy": "owner"
+      }
+    },
+    {
+      "id": "sound-only-travels-in-air",
+      "topic": "sound",
+      "en": "Sound can travel only through air, not through solids or liquids",
+      "example": "Saying sound fails whenever air is missing, even if a solid rod or water connects source and ear",
+      "card": {
+        "title": "Solids and liquids carry sound too",
+        "killedBy": "A scratch on a wooden desk, a click underwater, and a metal rod touching a fork in a vacuum jar are all heard clearly. Sound needs a medium—solid, liquid, or gas—not just air."
+      },
+      "authoring": {
+        "status": "human-approved",
+        "flags": [],
+        "reviewedAt": "2026-12-17T08:56:45.000Z",
+        "reviewedBy": "owner"
       }
     },
     {

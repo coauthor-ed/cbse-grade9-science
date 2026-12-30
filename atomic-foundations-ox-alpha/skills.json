@@ -1,0 +1,106 @@
+{
+  "type": "skill-catalog@1",
+  "version": "1",
+  "bundleId": "atomic-foundations-ox-alpha",
+  "skills": [
+    {
+      "id": "atom.gold-foil-evidence",
+      "title": {
+        "en": "Infer atomic structure from alpha-scattering evidence"
+      },
+      "chapterId": "iesc1-ch8",
+      "lessonRef": "lessons/les-04.json",
+      "description": {
+        "en": "Connect straight-through alpha tracks to mostly empty space and rare sharp rebounds to a tiny, dense positive nucleus."
+      }
+    },
+    {
+      "id": "atom.nuclear-vs-plum-model",
+      "title": {
+        "en": "Compare Dalton, Thomson, and Rutherford atomic models"
+      },
+      "chapterId": "iesc1-ch8",
+      "lessonRef": "lessons/les-04.json",
+      "description": {
+        "en": "Predict how solid balls, spread-out positive charge, a large core, and a tiny nuclear core scatter fast positive alpha particles differently."
+      }
+    },
+    {
+      "id": "atom.nucleus-scale-and-hits",
+      "title": {
+        "en": "Apply nuclear target size to rebound rates"
+      },
+      "chapterId": "iesc1-ch8",
+      "lessonRef": "lessons/les-04.json",
+      "description": {
+        "en": "Use the rare rebound rate (about 1 in 8000) to estimate how many alpha particles bounce back and explain why the nucleus is tiny."
+      }
+    },
+    {
+      "id": "ion.conduction-free-ions",
+      "title": {
+        "en": "Explain ionic conduction using free-to-move ions"
+      },
+      "chapterId": "iesc1-ch9",
+      "lessonRef": "lessons/les-10.json",
+      "description": {
+        "en": "Connect bulb lighting to charged ions being present and free to move in water or when molten, rather than locked in a crystal."
+      }
+    },
+    {
+      "id": "ion.water-vs-molten-evidence",
+      "title": {
+        "en": "Distinguish dissolving and melting from making ions"
+      },
+      "chapterId": "iesc1-ch9",
+      "lessonRef": "lessons/les-10.json",
+      "description": {
+        "en": "Use molten salt, solid salt, and sugar water tests to show that water does not create ions and dissolving alone does not cause conduction."
+      }
+    },
+    {
+      "id": "ion.charge-carriers-transfer",
+      "title": {
+        "en": "Predict conductivity across new ionic and covalent samples"
+      },
+      "chapterId": "iesc1-ch9",
+      "lessonRef": "lessons/les-10.json",
+      "description": {
+        "en": "Apply the free-ion rule to new substances such as potassium chloride and identify moving ions versus electrons as charge carriers."
+      }
+    },
+    {
+      "id": "ion.charge-from-protons-electrons",
+      "title": {
+        "en": "Calculate ion charge from proton and electron counts"
+      },
+      "chapterId": "iesc1-ch9",
+      "lessonRef": "lessons/les-08.json",
+      "description": {
+        "en": "Compare unchanged protons (+1) against electrons (-1) after electron transfer to explain why losing an electron makes a cation (+) and gaining makes an anion (-)."
+      }
+    },
+    {
+      "id": "ion.element-identity-protons",
+      "title": {
+        "en": "Explain why ions keep their element identity"
+      },
+      "chapterId": "iesc1-ch9",
+      "lessonRef": "lessons/les-08.json",
+      "description": {
+        "en": "Distinguish ions like Na+ or F- from noble-gas atoms like Ne with the same electron count by comparing the number of protons in the nucleus."
+      }
+    },
+    {
+      "id": "ion.transfer-new-atoms",
+      "title": {
+        "en": "Predict ion charge and identity for new atoms"
+      },
+      "chapterId": "iesc1-ch9",
+      "lessonRef": "lessons/les-08.json",
+      "description": {
+        "en": "Apply proton-electron counting to new atoms such as magnesium, fluorine, potassium, and oxygen when they lose or gain electrons."
+      }
+    }
+  ]
+}

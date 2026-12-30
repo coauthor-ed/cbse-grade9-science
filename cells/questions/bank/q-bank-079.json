@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-079",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "growth-and-cell-division",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "skills": [
+    "cells.repeated-mitosis-growth",
+    "cells.mitosis-chromosome-count"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  },
+  "stem": {
+    "en": "A fruit-fly body cell with 8 chromosomes undergoes three rounds of mitosis (1 cell -> 2 -> 4 -> 8 cells). How many chromosomes are inside each of the 8 new cells?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "8 chromosomes in every one of the 8 cells."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — every round of mitosis copies DNA first and keeps the chromosome count at 8."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "1 chromosome in each cell, because 8 chromosomes are split among 8 cells."
+      },
+      "isCorrect": false,
+      "misconception": "cells-mitosis-halves",
+      "feedback": {
+        "en": "Mitosis does not divide the chromosomes without copying; every daughter cell keeps all 8."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "64 chromosomes in each cell, because DNA doubles every round."
+      },
+      "isCorrect": false,
+      "misconception": "mitosis-doubles-daughter",
+      "feedback": {
+        "en": "Each round separates the copies into two cells, so the count per cell stays 8."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "4 chromosomes in each cell until they finish regrowing the missing half."
+      },
+      "isCorrect": false,
+      "misconception": "mitosis-copy-after-works",
+      "feedback": {
+        "en": "DNA is copied before each division, so new cells start with the full set of 8 immediately."
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "type": "socratic-misconception-net@1",
+  "misconceptions": [
+    {
+      "id": "chem.mc.c09-boiling-keeps-raising-temp",
+      "disruptsSkill": "chem.c09.matter.latent-heat-phase-plateau",
+      "claim": {
+        "en": "Supplying heat to boiling water continuously raises its temperature above 100 deg C while liquid remains."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "chem.mc.c09-steam-and-boiling-water-equal-burn",
+      "disruptsSkill": "chem.c09.ch01.latent-heat-fusion-vs-vaporisation-energy",
+      "claim": {
+        "en": "Steam at 100 \u00b0C and liquid water at 100 \u00b0C deliver identical thermal energy per gram because their thermometer readings are equal."
+      },
+      "rootedIn": {
+        "misconceptionId": "chem.mc.c09-boiling-keeps-raising-temp",
+        "edgeKind": "conceptual",
+        "callerContext": {
+          "systemName": "mixtures",
+          "contextNote": "Detour prerequisite"
+        }
+      }
+    },
+    {
+      "id": "chem.mc.c09-unadulterated-milk-is-chemically-pure",
+      "disruptsSkill": "chem.c09.ch02.chemical-purity-vs-everyday-unadulterated",
+      "claim": {
+        "en": "Fresh unadulterated cow's milk is a chemically pure substance because no artificial contaminant was added."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "chem.mc.c09-mass-percent-divides-by-solvent-only",
+      "disruptsSkill": "chem.c09.ch02.concentration-denominator-solute-addition-trap",
+      "claim": {
+        "en": "Dissolving 25 g of salt in 100 g of water produces a 25% mass-by-mass solution because percentage concentration divides solute mass by solvent mass."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "chem.mc.c09-true-solution-scatters-tyndall-beam",
+      "disruptsSkill": "chem.c09.ch02.colloid-dispersed-phase-tyndall-scattering",
+      "claim": {
+        "en": "Every coloured transparent liquid such as aqueous copper sulphate scatters a visible Tyndall light path across the beaker."
+      },
+      "rootedIn": null
+    }
+  ]
+}

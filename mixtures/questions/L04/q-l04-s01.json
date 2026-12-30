@@ -4,41 +4,41 @@
   "difficulty": "medium",
   "bloomLevel": "analyze",
   "stem": {
-    "en": "A flask holds two liquids that mix completely. One boils at 60 °C and the other at 90 °C. The flask is heated slowly. What does the thermometer show?"
+    "en": "A flask holds two liquids that mix completely. One boils at 60 \u00b0C and the other at 90 \u00b0C. The flask is heated slowly. What does the thermometer show?"
   },
   "options": [
     {
       "id": "a",
       "text": {
-        "en": "A steady rise to 90 °C, because the whole mixture must reach the higher boiling point before anything boils."
+        "en": "A steady rise to 90 \u00b0C, because the whole mixture must reach the higher boiling point before anything boils."
       },
       "isCorrect": false
     },
     {
       "id": "b",
       "text": {
-        "en": "The reading stays near 60 °C while the first liquid boils away, then climbs towards 90 °C."
+        "en": "The reading stays near 60 \u00b0C while the first liquid boils away, then climbs towards 90 \u00b0C."
       },
       "isCorrect": true
     },
     {
       "id": "c",
       "text": {
-        "en": "A rise to 75 °C, midway between the two, and then a flat reading until the flask is empty."
+        "en": "A rise to 75 \u00b0C, midway between the two, and then a flat reading until the flask is empty."
       },
       "isCorrect": false
     },
     {
       "id": "d",
       "text": {
-        "en": "A jump to 60 °C, and then a slow fall as the liquid in the flask gets less."
+        "en": "A jump to 60 \u00b0C, and then a slow fall as the liquid in the flask gets less."
       },
       "isCorrect": false
     }
   ],
   "correctOptionId": "b",
   "explanation": {
-    "en": "While the liquid with the lower boiling point is boiling, the heat goes into making vapour, so the reading stays near 60 °C. When nearly all of it has gone, the reading climbs towards 90 °C. Option a is wrong because the first liquid boils long before the mixture reaches 90 °C. A mixture like this has no single midway boiling point, as option c claims."
+    "en": "While the liquid with the lower boiling point is boiling, the heat goes into making vapour, so the reading stays near 60 \u00b0C. When nearly all of it has gone, the reading climbs towards 90 \u00b0C. Option a is wrong because the first liquid boils long before the mixture reaches 90 \u00b0C. A mixture like this has no single midway boiling point, as option c claims."
   },
   "hints": [
     {
@@ -59,5 +59,21 @@
     "flags": [],
     "reviewedAt": "2026-10-31",
     "reviewedBy": "owner"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/mixtures/pack.json",
+    "targetSkillId": "chem.c09.matter.latent-heat-phase-plateau",
+    "optionMisconceptions": {
+      "a": "chem.mc.c09-boiling-keeps-raising-temp",
+      "c": "chem.mc.c09-boiling-keeps-raising-temp",
+      "d": "chem.mc.c09-boiling-keeps-raising-temp"
+    },
+    "defaultMisconceptionId": "chem.mc.c09-boiling-keeps-raising-temp",
+    "returnCheckCellId": "chem.c09.ch01.phase-plateau.check.mx1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "FluidThermoBench": "simulations/workbenches/FluidThermoBench.js",
+      "ChemLabBench": "simulations/workbenches/ChemLabBench.js"
+    }
   }
 }

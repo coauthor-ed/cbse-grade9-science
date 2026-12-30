@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-151",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "third-law",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "motion.third-law-equal-opposite",
+    "motion.third-law-active-passive-symmetry"
+  ],
+  "stem": {
+    "en": "Two identical spring balances X and Y are hooked together on a table. Balance X is attached to a fixed steel post, and you pull balance Y with a force of 5 N while both remain at rest. What do balances X and Y read?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "X reads 5 N and Y reads 5 N"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. X and Y pull on each other through the joined hooks with equal 5 N forces in opposite directions."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Y reads 5 N and X reads 2 N"
+      },
+      "isCorrect": false,
+      "misconception": "puller-exerts-bigger-force",
+      "feedback": {
+        "en": "Pulling actively on Y does not make Y's reading larger than X's; the mutual forces at the hooks are always equal."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "X reads 7 N and Y reads 5 N"
+      },
+      "isCorrect": false,
+      "misconception": "fixed-anchor-pulls-harder",
+      "feedback": {
+        "en": "The fixed post only matches the 5 N pull applied to X; it does not make X read more than 5 N."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Both X and Y read 0 N"
+      },
+      "isCorrect": false,
+      "misconception": "pair-forces-cancel",
+      "feedback": {
+        "en": "The two 5 N pulls act on different balances (one on X, one on Y), so both springs stretch to 5 N instead of cancelling."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "By Newton's third law, Y pulls X with 5 N and X simultaneously pulls Y back with 5 N. Both scales show 5 N."
+  },
+  "hints": [
+    {
+      "en": "Compare the force Y exerts on X with the force X exerts on Y."
+    }
+  ],
+  "tags": [
+    "third-law-of-motion",
+    "spring-balance"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

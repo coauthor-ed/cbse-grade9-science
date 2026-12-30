@@ -150,7 +150,11 @@
       "difficulty": "easy",
       "weight": 1,
       "estimatedTimeSec": 75,
-      "afterLesson": "lessons/les-03.json"
+      "afterLesson": "lessons/les-03.json",
+      "skills": [
+        "reproduction.gamete-halving-prevents-doubling"
+      ],
+      "practice": "daily"
     },
     {
       "ref": "questions/bank/q-bank-017.json",
@@ -159,7 +163,11 @@
       "difficulty": "easy",
       "weight": 1,
       "estimatedTimeSec": 60,
-      "afterLesson": "lessons/les-03.json"
+      "afterLesson": "lessons/les-03.json",
+      "skills": [
+        "reproduction.one-chromosome-per-pair"
+      ],
+      "practice": "daily"
     },
     {
       "ref": "questions/bank/q-bank-018.json",
@@ -186,7 +194,11 @@
       "difficulty": "medium",
       "weight": 1,
       "estimatedTimeSec": 90,
-      "afterLesson": "lessons/les-03.json"
+      "afterLesson": "lessons/les-03.json",
+      "skills": [
+        "reproduction.gamete-halving-prevents-doubling"
+      ],
+      "practice": "daily"
     },
     {
       "ref": "questions/bank/q-bank-021.json",
@@ -204,7 +216,11 @@
       "difficulty": "easy",
       "weight": 1,
       "estimatedTimeSec": 60,
-      "afterLesson": "lessons/les-03.json"
+      "afterLesson": "lessons/les-03.json",
+      "skills": [
+        "reproduction.gamete-halving-prevents-doubling"
+      ],
+      "practice": "daily"
     },
     {
       "ref": "questions/bank/q-bank-023.json",
@@ -687,6 +703,59 @@
       "estimatedTimeSec": 120,
       "afterLesson": "lessons/les-08.json",
       "practice": "test"
+    },
+    {
+      "ref": "questions/bank/q-bank-076.json",
+      "type": "mcq-single@2",
+      "topicId": "meiosis-and-variation",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily",
+      "skills": [
+        "reproduction.gamete-halving-prevents-doubling"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-077.json",
+      "type": "mcq-single@2",
+      "topicId": "meiosis-and-variation",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily",
+      "skills": [
+        "reproduction.one-chromosome-per-pair"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-078.json",
+      "type": "numeric-value@1",
+      "topicId": "meiosis-and-variation",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily",
+      "skills": [
+        "reproduction.one-chromosome-per-pair"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-079.json",
+      "type": "mcq-single@2",
+      "topicId": "meiosis-and-variation",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 70,
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily",
+      "skills": [
+        "reproduction.gamete-halving-prevents-doubling",
+        "reproduction.one-chromosome-per-pair"
+      ]
     }
   ],
   "authoring": {

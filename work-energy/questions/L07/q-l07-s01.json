@@ -1,104 +1,119 @@
 {
- "id": "q-l07-s01",
- "type": "mcq-single@2",
- "difficulty": "easy",
- "bloomLevel": "understand",
- "stem": {
-  "en": "A box is pushed slowly up a smooth ramp, instead of being lifted straight up to the same height. What happens to the work done on the box?"
- },
- "options": [
-  {
-   "id": "a",
-   "text": {
-    "en": "It is less, because the push needs less force."
-   },
-   "isCorrect": false,
-   "misconception": "machine-saves-work",
-   "feedback": {
-    "en": "This answer lets the smaller force decide the work. Work is force $\\times$ distance. The push is smaller, but look at how far the box moves along the ramp compared with the straight lift. What does the box hold at the top in each case?"
-   }
+  "id": "q-l07-s01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A box is pushed slowly up a smooth ramp, instead of being lifted straight up to the same height. What happens to the work done on the box?"
   },
-  {
-   "id": "b",
-   "text": {
-    "en": "It is the same: the force is smaller but the distance is longer."
-   },
-   "isCorrect": true
-  },
-  {
-   "id": "c",
-   "text": {
-    "en": "It is more, because the box moves a longer distance along the ramp."
-   },
-   "isCorrect": false,
-   "misconception": "ramp-more-work",
-   "whatIf": {
-    "text": {
-     "en": "Suppose the longer path did put more work into the box. Then the box on the platform would hold more potential energy, $mgh$, than a box lifted straight up. But its mass and the height of the platform are the same both times, so $mgh$ at the top is the same. Where would the extra energy have gone?"
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It is less, because the push needs less force."
+      },
+      "isCorrect": false,
+      "misconception": "machine-saves-work",
+      "feedback": {
+        "en": "This answer lets the smaller force decide the work. Work is force $\\times$ distance. The push is smaller, but look at how far the box moves along the ramp compared with the straight lift. What does the box hold at the top in each case?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It is the same: the force is smaller but the distance is longer."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is more, because the box moves a longer distance along the ramp."
+      },
+      "isCorrect": false,
+      "misconception": "ramp-more-work",
+      "whatIf": {
+        "text": {
+          "en": "Suppose the longer path did put more work into the box. Then the box on the platform would hold more potential energy, $mgh$, than a box lifted straight up. But its mass and the height of the platform are the same both times, so $mgh$ at the top is the same. Where would the extra energy have gone?"
+        }
+      },
+      "feedback": {
+        "en": "This answer counts the longer distance but keeps the force as large as a straight lift. On the ramp the push is smaller. Work is force $\\times$ distance: what happens to each one?"
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It is zero, because the box moves along the ramp."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The box does rise: it ends up on the platform. Your push moves it along the ramp, in the direction of the push, so the push does work. How much energy does the box gain on the way up?"
+      }
     }
-   },
-   "feedback": {
-    "en": "This answer counts the longer distance but keeps the force as large as a straight lift. On the ramp the push is smaller. Work is force $\\times$ distance: what happens to each one?"
-   }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "On a smooth ramp, the work done is F' x L, and this equals the potential energy gained, mgh. Lifting straight up also does mgh of work. The force is smaller on the ramp, but the distance is longer by the same factor, so the work is the same."
   },
-  {
-   "id": "d",
-   "text": {
-    "en": "It is zero, because the box moves along the ramp."
-   },
-   "isCorrect": false,
-   "feedback": {
-    "en": "The box does rise: it ends up on the platform. Your push moves it along the ramp, in the direction of the push, so the push does work. How much energy does the box gain on the way up?"
-   }
+  "hints": [
+    {
+      "en": "What energy does the box gain in both cases?"
+    },
+    {
+      "en": "Work = force x distance. What happens to each one on the ramp?"
+    }
+  ],
+  "tags": [
+    "inclined-plane",
+    "work"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-03T04:16:02.996Z"
+  },
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A smaller push always means less work is done."
+      },
+      "feedback": {
+        "en": "Work is force $\\times$ distance. On the ramp the push is smaller, but it acts over a longer distance, and the box still gains $mgh$ at the top."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The box travels further on the ramp, so more work goes into it."
+      },
+      "feedback": {
+        "en": "The push on the ramp is smaller by the same factor that the path is longer, $F' \\times L = mgh$. The box gains the same $mgh$ either way."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "$F' \\times L = mgh$: the box gains the same $mgh$ at the top either way."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "socraticRemediation": {
+    "packRef": "socratic-packs/work-energy/pack.json",
+    "targetSkillId": "phys.c09.ch10.gravitational-potential-energy-path-independence",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-zig-zag-stair-path-increases-mgh",
+      "c": "phys.mc.c09-zig-zag-stair-path-increases-mgh",
+      "d": "phys.mc.c09-zig-zag-stair-path-increases-mgh"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-zig-zag-stair-path-increases-mgh",
+    "returnCheckCellId": "phys.c09.ch10.potential-path.check.v3",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js"
+    }
   }
- ],
- "correctOptionId": "b",
- "explanation": {
-  "en": "On a smooth ramp, the work done is F' x L, and this equals the potential energy gained, mgh. Lifting straight up also does mgh of work. The force is smaller on the ramp, but the distance is longer by the same factor, so the work is the same."
- },
- "hints": [
-  {
-   "en": "What energy does the box gain in both cases?"
-  },
-  {
-   "en": "Work = force x distance. What happens to each one on the ramp?"
-  }
- ],
- "tags": [
-  "inclined-plane",
-  "work"
- ],
- "authoring": {
-  "status": "human-approved",
-  "flags": [],
-  "reviewedAt": "2026-10-03T04:16:02.996Z"
- },
- "confidence": true,
- "reasons": [
-  {
-   "id": "r1",
-   "text": {
-    "en": "A smaller push always means less work is done."
-   },
-   "feedback": {
-    "en": "Work is force $\\times$ distance. On the ramp the push is smaller, but it acts over a longer distance, and the box still gains $mgh$ at the top."
-   }
-  },
-  {
-   "id": "r2",
-   "text": {
-    "en": "The box travels further on the ramp, so more work goes into it."
-   },
-   "feedback": {
-    "en": "The push on the ramp is smaller by the same factor that the path is longer, $F' \\times L = mgh$. The box gains the same $mgh$ either way."
-   }
-  },
-  {
-   "id": "r3",
-   "text": {
-    "en": "$F' \\times L = mgh$: the box gains the same $mgh$ at the top either way."
-   }
-  }
- ],
- "correctReasonId": "r3"
 }

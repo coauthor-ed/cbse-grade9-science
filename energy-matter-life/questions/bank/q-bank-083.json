@@ -1,0 +1,99 @@
+{
+  "id": "q-bank-083",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch13",
+  "topicId": "latitude-earth-shape",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "skills": [
+    "energy-matter-life.sunlight-area-energy-share"
+  ],
+  "stem": {
+    "en": "At latitude 60° on an equinox, 1 m² of sunlight spreads over 2 m² of ground. At latitude 80°, the same beam spreads over about 6 m². How does the sunlight per square metre at 80° compare with 60°?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "About one third as much per square metre"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Spreading over 6 m² instead of 2 m² triples the area, so each square metre gets one third as much."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The same per square metre, because it is the same Sun"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The beam carries the same total energy, but sharing it over 3 times more area gives 3 times less per square metre."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Three times as much per square metre, because it covers three times more ground"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Covering more ground spreads the same energy thinner, reducing the share on each square metre."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Zero, because polar ice cancels out the arriving sunlight"
+      },
+      "isCorrect": false,
+      "misconception": "ice-makes-polar-cold",
+      "feedback": {
+        "en": "Sunlight still reaches 80° and ice does not create cold; each square metre simply gets a smaller share."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "6 m² is three times larger than 2 m², so the same beam energy is shared over three times as much ground."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Covering a bigger area gives each square metre more energy."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Polar ice creates cold that cancels all sunlight energy."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Because the beam spreads over 6 m² at 80° versus 2 m² at 60° (3 times the area), each square metre at 80° receives about one third as much sunlight energy as at 60°."
+  },
+  "hints": [
+    {
+      "en": "Compare 6 m² with 2 m². When the same beam spreads over 3 times the area, what happens to the energy per square metre?"
+    }
+  ],
+  "tags": [
+    "latitude",
+    "energy-per-area",
+    "footprint"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

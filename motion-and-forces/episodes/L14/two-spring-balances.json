@@ -1,0 +1,962 @@
+{
+  "id": "ep-l14-balance-pair",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "Two Spring Balances: Who Pulls Harder?"
+  },
+  "description": {
+    "en": "Guides learners from predicting two hooked spring-balance readings through reason-priority probing, interactive pull-strength, anchor-swap, and object-isolation tests, causal ordering, multi-rule synthesis, and a tug-of-war transfer."
+  },
+  "estimatedMinutes": 8,
+  "start": "predict",
+  "skills": [
+    "motion.third-law-equal-opposite",
+    "motion.third-law-different-objects",
+    "motion.third-law-active-passive-symmetry"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 20,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skip"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "27 learner-facing nodes (39 total) provide dedicated interactive coaching labs (observe-puller-coach, observe-wall-coach, observe-pair-coach) for every competing misconception while keeping normal paths to 8-11 turns.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "promptRef": "episodes/L14/predict.md",
+      "storeAs": "prediction",
+      "simulationState": "predict",
+      "reviewNote": "Unspoiled initial prediction for two hooked spring balances (A fixed to wall, B pulled by hand).",
+      "options": [
+        {
+          "id": "b-reads-more",
+          "text": {
+            "en": "Balance B (the one you pull) reads more than balance A."
+          }
+        },
+        {
+          "id": "a-reads-more",
+          "text": {
+            "en": "Balance A (hooked to the wall) reads more than balance B."
+          }
+        },
+        {
+          "id": "both-same",
+          "text": {
+            "en": "Both balances read the exact same force."
+          }
+        },
+        {
+          "id": "both-zero",
+          "text": {
+            "en": "Both balances read 0 N because the opposite pulls cancel."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "reviewNote": "Routes uncertainty directly to setup-minimal without asking reason or confidence.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "promptRef": "episodes/L14/reason.md",
+      "storeAs": "reason",
+      "simulationState": "predict",
+      "reviewNote": "Captures causal reasoning separately from prediction.",
+      "options": [
+        {
+          "id": "active-hand-stronger",
+          "text": {
+            "en": "Your hand actively pulls balance B, so the force is largest at the pulling end."
+          },
+          "misconception": "puller-exerts-bigger-force"
+        },
+        {
+          "id": "wall-pulls-harder",
+          "text": {
+            "en": "The rigid wall holds balance A completely still, so A has to pull harder than B."
+          },
+          "misconception": "fixed-anchor-pulls-harder"
+        },
+        {
+          "id": "forces-cancel-zero",
+          "text": {
+            "en": "Equal and opposite pulls at the joined hooks cancel each other out to zero."
+          },
+          "misconception": "pair-forces-cancel"
+        },
+        {
+          "id": "equal-mutual-pull",
+          "text": {
+            "en": "Balances A and B pull on each other through the same joined hooks with equal, opposite forces."
+          }
+        },
+        {
+          "id": "unsure",
+          "text": {
+            "en": "I am mostly guessing and not sure why."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "reviewNote": "Skips confidence when the learner says they are guessing.",
+      "routes": [
+        {
+          "when": {
+            "reason": "unsure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "promptRef": "episodes/L14/confidence.md",
+      "storeAs": "confidence",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "simulationState": "predict",
+      "reviewNote": "Binds confidence to prediction and reason.",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "reviewNote": "Reason-priority dispatch into defence, refutation, or narrowing probe.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "both-same",
+            "reason": "equal-mutual-pull"
+          },
+          "next": "defend-sound"
+        },
+        {
+          "when": {
+            "reason": "active-hand-stronger",
+            "confidence": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-puller-bigger"
+        },
+        {
+          "when": {
+            "reason": "wall-pulls-harder"
+          },
+          "next": "refute-wall-harder"
+        },
+        {
+          "when": {
+            "reason": "forces-cancel-zero"
+          },
+          "next": "narrow-cancel-check"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "reason": "active-hand-stronger"
+              },
+              {
+                "prediction": {
+                  "in": [
+                    "b-reads-more",
+                    "a-reads-more",
+                    "both-zero"
+                  ]
+                }
+              }
+            ]
+          },
+          "next": "narrow-pointer-compare"
+        }
+      ],
+      "default": "setup-minimal"
+    },
+    "defend-sound": {
+      "kind": "choice",
+      "promptRef": "episodes/L14/defend-sound.md",
+      "storeAs": "sound-defence",
+      "simulationState": "predict",
+      "reviewNote": "Unspoiled check for sound entry learners.",
+      "options": [
+        {
+          "id": "same-pull",
+          "text": {
+            "en": "Both A and B will climb together to 6 N because they pull equally on each other."
+          }
+        },
+        {
+          "id": "b-pulls-ahead",
+          "text": {
+            "en": "At a stronger 6 N pull, B will start reading more than A."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-defend"
+    },
+    "route-after-defend": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "sound-defence": "same-pull"
+          },
+          "next": "observe-pull"
+        }
+      ],
+      "default": "setup-minimal"
+    },
+    "refute-puller-bigger": {
+      "kind": "choice",
+      "promptRef": "episodes/L14/refute-puller-bigger.md",
+      "storeAs": "puller-consequence",
+      "simulationState": "predict",
+      "scaffold": "refutation",
+      "reviewNote": "Falsifiable consequence before opening the pull lab.",
+      "options": [
+        {
+          "id": "b-ahead-of-a",
+          "text": {
+            "en": "Balance B's pointer will read higher than balance A's pointer at 2 N and 6 N."
+          }
+        },
+        {
+          "id": "pointers-might-match",
+          "text": {
+            "en": "Both pointers might actually move together and show the same reading."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "observe-pull"
+    },
+    "refute-wall-harder": {
+      "kind": "choice",
+      "promptRef": "episodes/L14/refute-wall-harder.md",
+      "storeAs": "wall-consequence",
+      "simulationState": "predict",
+      "scaffold": "refutation",
+      "reviewNote": "Falsifiable consequence of fixed-anchor-pulls-harder before observing.",
+      "options": [
+        {
+          "id": "a-ahead-of-b",
+          "text": {
+            "en": "Balance A will read higher than balance B when I pull B to 2 N and 6 N."
+          }
+        },
+        {
+          "id": "pointers-might-match",
+          "text": {
+            "en": "Balance A might only match whatever pull I apply to B."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "observe-pull"
+    },
+    "narrow-cancel-check": {
+      "kind": "choice",
+      "promptRef": "episodes/L14/narrow-cancel-check.md",
+      "storeAs": "cancel-probe",
+      "simulationState": "predict",
+      "scaffold": "narrowing",
+      "reviewNote": "Focuses attention on whether the springs stretch or stay at 0 N.",
+      "options": [
+        {
+          "id": "both-stretch",
+          "text": {
+            "en": "Both springs will stretch and show a reading above 0 N."
+          }
+        },
+        {
+          "id": "stay-zero",
+          "text": {
+            "en": "Both pointers will stay stuck at 0 N even when I pull."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe-pull"
+    },
+    "narrow-pointer-compare": {
+      "kind": "choice",
+      "promptRef": "episodes/L14/narrow-pointer-compare.md",
+      "storeAs": "compare-probe",
+      "simulationState": "predict",
+      "scaffold": "narrowing",
+      "reviewNote": "Guides observation to compare A and B readings side by side.",
+      "options": [
+        {
+          "id": "compare-both-scales",
+          "text": {
+            "en": "Compare balance A's reading and balance B's reading side by side at 2 N and 6 N."
+          }
+        },
+        {
+          "id": "check-wall-bricks",
+          "text": {
+            "en": "Count the bricks on the wall behind balance A."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe-pull"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L14/setup-minimal.md",
+      "simulationState": "predict",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Non-spoiling setup guiding attention to both scale readings at 2 N and 6 N.",
+      "next": "observe-pull"
+    },
+    "observe-pull": {
+      "kind": "observe",
+      "promptRef": "episodes/L14/observe-pull.md",
+      "simulationState": "observe-pull",
+      "requiredObservations": [
+        {
+          "control": "pull",
+          "value": "2 N",
+          "mode": "ever"
+        },
+        {
+          "control": "pull",
+          "value": "6 N",
+          "mode": "ever"
+        }
+      ],
+      "reviewNote": "Core live spring-balance experiment; unscaffolded for 0-scaffold sound learners.",
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0,
+            "prediction": "both-same",
+            "reason": "equal-mutual-pull",
+            "sound-defence": "same-pull"
+          },
+          "next": "pair-chain-order"
+        }
+      ],
+      "default": "revise-balance-pair"
+    },
+    "revise-balance-pair": {
+      "kind": "choice",
+      "promptRef": "episodes/L14/revise-balance-pair.md",
+      "storeAs": "pair-revision",
+      "simulationState": "pair-locked",
+      "scaffold": "refutation",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "puller-exerts-bigger-force",
+        "fixed-anchor-pulls-harder",
+        "pair-forces-cancel"
+      ],
+      "reviewNote": "Mastery-gated check after testing 2 N and 6 N pulls.",
+      "options": [
+        {
+          "id": "equal-diff-objects",
+          "text": {
+            "en": "Both balances always show the exact same reading because B pulls A and A pulls B equally in opposite directions."
+          }
+        },
+        {
+          "id": "puller-more",
+          "text": {
+            "en": "Balance B reads slightly more than A because your hand actively pulls B."
+          },
+          "misconception": "puller-exerts-bigger-force",
+          "feedback": {
+            "en": "Look at both scale chips at 6 N: balance B reads 6 N and balance A also reads 6 N — the difference is 0 N!"
+          }
+        },
+        {
+          "id": "wall-more",
+          "text": {
+            "en": "Balance A reads more than B because the rigid wall holds A still."
+          },
+          "misconception": "fixed-anchor-pulls-harder",
+          "feedback": {
+            "en": "Balance A reads 6 N, the exact same as B — the wall only matches the pull rather than pulling extra hard!"
+          }
+        },
+        {
+          "id": "cancel-zero",
+          "text": {
+            "en": "The opposite pulls at the joined hooks cancel out, so both scales drop back to 0 N."
+          },
+          "misconception": "pair-forces-cancel",
+          "feedback": {
+            "en": "Both springs stretched clearly to 6 N! One 6 N pull acts on A and the other acts on B, so they do not cancel."
+          }
+        }
+      ],
+      "correctOptionId": "equal-diff-objects",
+      "confirmFeedback": {
+        "en": "Spot on! Both balances always read the same because each pulls the other with an equal, opposite force."
+      },
+      "incorrectFeedback": {
+        "en": "Compare the two reading chips under A and B and notice which balance each arrow acts on."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review how the two spring balances pull on each other."
+      },
+      "next": "route-after-revise"
+    },
+    "route-after-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-balance-pair": "correct"
+          },
+          "next": "pair-chain-order"
+        },
+        {
+          "when": {
+            "pair-revision": "puller-more"
+          },
+          "next": "observe-puller-coach"
+        },
+        {
+          "when": {
+            "pair-revision": "wall-more"
+          },
+          "next": "observe-wall-coach"
+        }
+      ],
+      "default": "observe-pair-coach"
+    },
+    "observe-puller-coach": {
+      "kind": "observe",
+      "promptRef": "episodes/L14/observe-puller-coach.md",
+      "simulationState": "observe-puller-coach",
+      "requiredObservation": {
+        "control": "pull",
+        "value": "6 N",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "reviewNote": "Interactive coaching lab specifically refuting puller-exerts-bigger-force.",
+      "next": "revise-balance-pair"
+    },
+    "observe-wall-coach": {
+      "kind": "observe",
+      "promptRef": "episodes/L14/observe-wall-coach.md",
+      "simulationState": "observe-wall-coach",
+      "requiredObservation": {
+        "control": "anchor",
+        "value": "Second hand",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "reviewNote": "Interactive coaching lab specifically refuting fixed-anchor-pulls-harder.",
+      "next": "revise-balance-pair"
+    },
+    "observe-pair-coach": {
+      "kind": "observe",
+      "promptRef": "episodes/L14/observe-pair-coach.md",
+      "simulationState": "observe-pair-coach",
+      "requiredObservation": {
+        "control": "focus",
+        "value": "Only on A",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "reviewNote": "Interactive coaching lab specifically refuting pair-forces-cancel.",
+      "next": "revise-balance-pair"
+    },
+    "pair-chain-order": {
+      "kind": "order",
+      "promptRef": "episodes/L14/pair-chain-order.md",
+      "storeAs": "pair-chain",
+      "simulationState": "pair-locked",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "puller-exerts-bigger-force",
+        "pair-forces-cancel"
+      ],
+      "reviewNote": "Causal chain explaining equal readings without cancellation.",
+      "items": [
+        {
+          "id": "hand-pulls-b",
+          "text": {
+            "en": "Your hand pulls balance B to the right with 6 N."
+          }
+        },
+        {
+          "id": "b-pulls-a",
+          "text": {
+            "en": "At the joined hooks, balance B pulls balance A to the right with 6 N."
+          }
+        },
+        {
+          "id": "a-pulls-b",
+          "text": {
+            "en": "Simultaneously, balance A pulls balance B to the left with an equal 6 N force."
+          }
+        },
+        {
+          "id": "two-objects",
+          "text": {
+            "en": "Each 6 N force acts on a different balance, so neither cancels and both read 6 N."
+          }
+        }
+      ],
+      "correctOrder": [
+        "hand-pulls-b",
+        "b-pulls-a",
+        "a-pulls-b",
+        "two-objects"
+      ],
+      "confirmFeedback": {
+        "en": "Right order! B pulls A right, A pulls B left with the same 6 N, and each acts on a different balance."
+      },
+      "incorrectFeedback": {
+        "en": "Start with your hand pulling B, then trace the equal, opposite pulls at the joined hooks."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the steps linking the hand pull to both equal readings."
+      },
+      "next": "route-after-order"
+    },
+    "route-after-order": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.pair-chain-order": "correct"
+          },
+          "next": "thirdlaw-rules-multi"
+        }
+      ],
+      "default": "coach-order-steps"
+    },
+    "coach-order-steps": {
+      "kind": "explain",
+      "promptRef": "episodes/L14/coach-order-steps.md",
+      "simulationState": "pair-locked",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Clarifies causal sequence from hand pull to equal readings on different objects.",
+      "next": "pair-chain-order"
+    },
+    "thirdlaw-rules-multi": {
+      "kind": "multi",
+      "promptRef": "episodes/L14/thirdlaw-rules-multi.md",
+      "storeAs": "thirdlaw-rules",
+      "simulationState": "pair-locked",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "puller-exerts-bigger-force",
+        "fixed-anchor-pulls-harder",
+        "pair-forces-cancel"
+      ],
+      "reviewNote": "Mastery-gated multi-select check of Newton's third law principles.",
+      "options": [
+        {
+          "id": "equal-size",
+          "text": {
+            "en": "The two interacting objects exert forces of equal magnitude on each other."
+          },
+          "component": "equal-size"
+        },
+        {
+          "id": "opposite-dir",
+          "text": {
+            "en": "The two forces point in exactly opposite directions."
+          },
+          "component": "opposite-dir"
+        },
+        {
+          "id": "different-objects",
+          "text": {
+            "en": "The two forces act on two different objects, so they never cancel each other."
+          },
+          "component": "different-objects"
+        },
+        {
+          "id": "puller-trap",
+          "text": {
+            "en": "Whichever object pulls or pushes actively always exerts the larger force."
+          },
+          "component": "puller-trap",
+          "misconception": "puller-exerts-bigger-force",
+          "feedback": {
+            "en": "Even when your hand actively pulls B while A hangs on a wall, both scales show the exact same 6 N."
+          }
+        },
+        {
+          "id": "wall-trap",
+          "text": {
+            "en": "A fixed wall or heavier anchor exerts a larger force than the partner pulling it."
+          },
+          "component": "wall-trap",
+          "misconception": "fixed-anchor-pulls-harder",
+          "feedback": {
+            "en": "A fixed wall only matches the pull applied to it — swapping the wall for a second hand gave the exact same 6 N."
+          }
+        },
+        {
+          "id": "cancel-trap",
+          "text": {
+            "en": "Because the two forces are equal and opposite, they cancel each other out."
+          },
+          "component": "cancel-trap",
+          "misconception": "pair-forces-cancel",
+          "feedback": {
+            "en": "Forces cancel only when they act on the same object; here one force acts on A and the other acts on B."
+          }
+        }
+      ],
+      "correctOptionIds": [
+        "equal-size",
+        "opposite-dir",
+        "different-objects"
+      ],
+      "retryFeedback": {
+        "en": "All your selected rules are true, but at least one true rule is still unchecked — select all three."
+      },
+      "incorrectFeedback": {
+        "en": "Check which choices confuse active pullers, rigid anchors, or cancelling forces on different objects."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the three core properties of a third-law force pair."
+      },
+      "confirmFeedback": {
+        "en": "Right! Force pairs are always equal in size, opposite in direction, and act on two different objects."
+      },
+      "next": "route-after-multi"
+    },
+    "route-after-multi": {
+      "kind": "route",
+      "reviewNote": "Prioritizes active misconception traps ('extra') and routes each to its own coach.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.thirdlaw-rules-multi": "correct"
+          },
+          "next": "transfer-tug"
+        },
+        {
+          "when": {
+            "@component.thirdlaw-rules.puller-trap": "extra"
+          },
+          "next": "coach-multi-puller"
+        },
+        {
+          "when": {
+            "@component.thirdlaw-rules.wall-trap": "extra"
+          },
+          "next": "coach-multi-wall"
+        },
+        {
+          "when": {
+            "@component.thirdlaw-rules.cancel-trap": "extra"
+          },
+          "next": "coach-multi-cancel"
+        }
+      ],
+      "default": "coach-multi-missing"
+    },
+    "coach-multi-puller": {
+      "kind": "explain",
+      "promptRef": "episodes/L14/coach-multi-puller.md",
+      "simulationState": "pair-locked",
+      "scaffold": "refutation",
+      "reviewNote": "Targeted refutation for puller-exerts-bigger-force on multi-select.",
+      "next": "thirdlaw-rules-multi"
+    },
+    "coach-multi-wall": {
+      "kind": "explain",
+      "promptRef": "episodes/L14/coach-multi-wall.md",
+      "simulationState": "observe-wall-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Targeted refutation for fixed-anchor-pulls-harder on multi-select.",
+      "next": "thirdlaw-rules-multi"
+    },
+    "coach-multi-cancel": {
+      "kind": "explain",
+      "promptRef": "episodes/L14/coach-multi-cancel.md",
+      "simulationState": "observe-pair-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Targeted refutation for pair-forces-cancel on multi-select.",
+      "next": "thirdlaw-rules-multi"
+    },
+    "coach-multi-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L14/coach-multi-missing.md",
+      "simulationState": "pair-locked",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Prompts learner to include all three third-law rules.",
+      "next": "thirdlaw-rules-multi"
+    },
+    "transfer-tug": {
+      "kind": "choice",
+      "promptRef": "episodes/L14/transfer-tug.md",
+      "storeAs": "tug-transfer",
+      "simulationState": "transfer-tug",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "puller-exerts-bigger-force",
+        "fixed-anchor-pulls-harder",
+        "pair-forces-cancel"
+      ],
+      "reviewNote": "Fresh transfer checking a stationary tug-of-war between a heavy adult and a lighter child.",
+      "options": [
+        {
+          "id": "same-8n-diff-objects",
+          "text": {
+            "en": "Scale P also reads 8 N, and the two 8 N pulls act on different scales so they do not cancel."
+          }
+        },
+        {
+          "id": "child-reads-more",
+          "text": {
+            "en": "Scale P reads less than 8 N because the child is actively pulling on scale Q."
+          },
+          "misconception": "puller-exerts-bigger-force",
+          "feedback": {
+            "en": "Neither side exerts a larger force at the joined hooks — P and Q pull each other equally, so P reads 8 N too."
+          }
+        },
+        {
+          "id": "adult-reads-more",
+          "text": {
+            "en": "Scale P reads more than 8 N because the heavier adult holds back harder than the child pulls."
+          },
+          "misconception": "fixed-anchor-pulls-harder",
+          "feedback": {
+            "en": "Being heavier does not increase the pull in the joined hooks — P matches Q at 8 N."
+          }
+        },
+        {
+          "id": "scales-cancel-zero",
+          "text": {
+            "en": "Scale P reads 0 N because the equal and opposite 8 N pulls cancel each other at the middle."
+          },
+          "misconception": "pair-forces-cancel",
+          "feedback": {
+            "en": "Each 8 N force acts on a different scale (one on P, one on Q), so both springs stay stretched at 8 N."
+          }
+        }
+      ],
+      "correctOptionId": "same-8n-diff-objects",
+      "confirmFeedback": {
+        "en": "Spot on! Scale P also reads 8 N, and the two forces act on different scales so they never cancel."
+      },
+      "incorrectFeedback": {
+        "en": "Remember: the two hooked scales pull on each other with equal, opposite forces on two different objects."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review how third-law force pairs work in any tug-of-war."
+      },
+      "next": "route-after-transfer"
+    },
+    "route-after-transfer": {
+      "kind": "route",
+      "reviewNote": "Mastery gate for transfer-tug: routes each misconception to its own coach.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-tug": "correct",
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        },
+        {
+          "when": {
+            "@outcome.transfer-tug": "correct"
+          },
+          "next": "exit-supported"
+        },
+        {
+          "when": {
+            "tug-transfer": "child-reads-more"
+          },
+          "next": "coach-transfer-puller"
+        },
+        {
+          "when": {
+            "tug-transfer": "adult-reads-more"
+          },
+          "next": "coach-transfer-wall"
+        }
+      ],
+      "default": "coach-transfer-cancel"
+    },
+    "coach-transfer-puller": {
+      "kind": "explain",
+      "promptRef": "episodes/L14/coach-transfer-puller.md",
+      "simulationState": "transfer-tug",
+      "scaffold": "refutation",
+      "reviewNote": "Coaches puller-exerts-bigger-force error on transfer-tug.",
+      "next": "transfer-tug"
+    },
+    "coach-transfer-wall": {
+      "kind": "explain",
+      "promptRef": "episodes/L14/coach-transfer-wall.md",
+      "simulationState": "observe-wall-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Coaches fixed-anchor-pulls-harder error on transfer-tug.",
+      "next": "transfer-tug"
+    },
+    "coach-transfer-cancel": {
+      "kind": "explain",
+      "promptRef": "episodes/L14/coach-transfer-cancel.md",
+      "simulationState": "observe-pair-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Coaches pair-forces-cancel error on transfer-tug.",
+      "next": "transfer-tug"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L14/fallback-summary.md",
+      "simulationState": "summary",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Acyclic safety-fuse fallback before exit-unresolved.",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "summary",
+      "summaryRef": "episodes/L14/exit-summary.md",
+      "evidence": [
+        {
+          "from": "pair-chain-order",
+          "skillId": "motion.third-law-equal-opposite"
+        },
+        {
+          "from": "thirdlaw-rules-multi",
+          "skillId": "motion.third-law-different-objects"
+        },
+        {
+          "from": "transfer-tug",
+          "skillId": "motion.third-law-active-passive-symmetry"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "summary",
+      "summaryRef": "episodes/L14/exit-summary.md",
+      "evidence": [
+        {
+          "from": "pair-chain-order",
+          "skillId": "motion.third-law-equal-opposite"
+        },
+        {
+          "from": "thirdlaw-rules-multi",
+          "skillId": "motion.third-law-different-objects"
+        },
+        {
+          "from": "transfer-tug",
+          "skillId": "motion.third-law-active-passive-symmetry"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "summary",
+      "summaryRef": "episodes/L14/exit-unresolved-summary.md",
+      "evidence": [
+        {
+          "from": "pair-chain-order",
+          "skillId": "motion.third-law-equal-opposite"
+        },
+        {
+          "from": "thirdlaw-rules-multi",
+          "skillId": "motion.third-law-different-objects"
+        },
+        {
+          "from": "transfer-tug",
+          "skillId": "motion.third-law-active-passive-symmetry"
+        }
+      ]
+    },
+    "exit-skip": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

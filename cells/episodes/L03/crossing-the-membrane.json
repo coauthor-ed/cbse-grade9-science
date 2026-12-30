@@ -1,0 +1,710 @@
+{
+  "id": "ep-l03-crossing-the-membrane",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "Crossing the Membrane"
+  },
+  "description": {
+    "en": "Guides learners from predicting what crosses a selectively permeable membrane through an interactive two-chamber osmosis tank, dynamic equilibrium check, and potato-in-salt-water transfer."
+  },
+  "estimatedMinutes": 6,
+  "start": "predict",
+  "skills": [
+    "cells.membrane-selective-flow",
+    "cells.osmosis-direction",
+    "cells.dynamic-equilibrium"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 20,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skip"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "27 learner-facing nodes (35 total) give dedicated misconception coaching for solute-crosses-membrane, membrane-sealed, strong-solution-gives-water, and equilibrium-means-stopped while keeping normal paths to 5-8 turns.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "promptRef": "episodes/L03/predict.md",
+      "storeAs": "prediction",
+      "simulationState": "setup",
+      "reviewNote": "Unspoiled initial prediction before running the osmosis tank.",
+      "options": [
+        {
+          "id": "right-rises",
+          "text": {
+            "en": "The right side rises as net water moves left to right; solute stays 4 and 12."
+          }
+        },
+        {
+          "id": "solute-crosses",
+          "text": {
+            "en": "Solute crosses left until both sides have 8; water levels stay equal."
+          }
+        },
+        {
+          "id": "nothing-moves",
+          "text": {
+            "en": "Nothing crosses the sealed membrane; both levels and counts stay unchanged."
+          }
+        },
+        {
+          "id": "left-rises",
+          "text": {
+            "en": "The left side rises as the saltier right side pushes water to the left."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "promptRef": "episodes/L03/reason.md",
+      "storeAs": "reason",
+      "simulationState": "setup",
+      "reviewNote": "Captures learner mental model without spoiling.",
+      "options": [
+        {
+          "id": "reason-water-net",
+          "text": {
+            "en": "Only water fits through the pores, so more water crosses from the purer left to the saltier right."
+          }
+        },
+        {
+          "id": "reason-solute",
+          "text": {
+            "en": "Solute particles cross the membrane to even out on both sides."
+          },
+          "misconception": "solute-crosses-membrane"
+        },
+        {
+          "id": "reason-sealed",
+          "text": {
+            "en": "A membrane is a closed barrier that blocks both water and solute."
+          },
+          "misconception": "membrane-sealed"
+        },
+        {
+          "id": "reason-strong-pushes",
+          "text": {
+            "en": "A stronger salt solution pushes water toward the purer side."
+          },
+          "misconception": "strong-solution-gives-water"
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am not sure why."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "promptRef": "episodes/L03/confidence.md",
+      "storeAs": "confidence",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "simulationState": "setup",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason": "reason-solute",
+            "confidence": "high"
+          },
+          "next": "refute-solute"
+        },
+        {
+          "when": {
+            "reason": "reason-sealed",
+            "confidence": "high"
+          },
+          "next": "refute-sealed"
+        },
+        {
+          "when": {
+            "reason": "reason-strong-pushes",
+            "confidence": "high"
+          },
+          "next": "refute-strong"
+        },
+        {
+          "when": {
+            "reason": {
+              "in": [
+                "reason-solute",
+                "reason-sealed",
+                "reason-strong-pushes"
+              ]
+            }
+          },
+          "next": "narrow-probe"
+        },
+        {
+          "when": {
+            "prediction": {
+              "not": "right-rises"
+            }
+          },
+          "next": "narrow-probe"
+        }
+      ],
+      "default": "observe-osmosis"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/setup-minimal.md",
+      "simulationState": "setup",
+      "scaffold": "orienting-prompt",
+      "next": "observe-osmosis"
+    },
+    "refute-solute": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/refute-solute.md",
+      "simulationState": "setup",
+      "scaffold": "refutation",
+      "next": "observe-osmosis"
+    },
+    "refute-sealed": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/refute-sealed.md",
+      "simulationState": "setup",
+      "scaffold": "refutation",
+      "next": "observe-osmosis"
+    },
+    "refute-strong": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/refute-strong.md",
+      "simulationState": "setup",
+      "scaffold": "refutation",
+      "next": "observe-osmosis"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/narrow-probe.md",
+      "simulationState": "setup",
+      "scaffold": "narrowing-probe",
+      "next": "observe-osmosis"
+    },
+    "observe-osmosis": {
+      "kind": "observe",
+      "promptRef": "episodes/L03/observe-osmosis.md",
+      "simulationState": "observe-run",
+      "requiredObservation": {
+        "control": "stage",
+        "value": "Run osmosis"
+      },
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "right-rises",
+            "reason": "reason-water-net"
+          },
+          "next": "check-equilibrium"
+        }
+      ],
+      "default": "revise-flow"
+    },
+    "revise-flow": {
+      "kind": "choice",
+      "promptRef": "episodes/L03/revise-flow.md",
+      "storeAs": "flow-revision",
+      "simulationState": "coach-run",
+      "correctOptionId": "opt-water-only",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "confirmFeedback": {
+        "en": "Exactly right: only water crosses the pores, with more moving left to right while solute stays 4 and 12."
+      },
+      "incorrectFeedback": {
+        "en": "Check the solute counts and water levels in the tank and try again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review what crossed the membrane together."
+      },
+      "options": [
+        {
+          "id": "opt-water-only",
+          "text": {
+            "en": "Only water crossed the pores, with net movement from the purer left to the saltier right."
+          },
+          "feedback": {
+            "en": "Correct — solute stayed 4 and 12 while net water moved into the right side."
+          }
+        },
+        {
+          "id": "opt-solute-crossed",
+          "text": {
+            "en": "Solute hexagons crossed from right to left to even out the tank."
+          },
+          "misconception": "solute-crosses-membrane",
+          "feedback": {
+            "en": "Look at the top pills: left stayed 4 solute and right stayed 12 solute."
+          }
+        },
+        {
+          "id": "opt-sealed",
+          "text": {
+            "en": "The membrane stayed sealed and blocked both water and solute."
+          },
+          "misconception": "membrane-sealed",
+          "feedback": {
+            "en": "Water dots visibly flashed through the pores and raised the right level."
+          }
+        },
+        {
+          "id": "opt-strong-pushed",
+          "text": {
+            "en": "The stronger right side pushed water into the purer left side."
+          },
+          "misconception": "strong-solution-gives-water",
+          "feedback": {
+            "en": "That would raise the left side, not the right side."
+          }
+        }
+      ],
+      "next": "route-revise-flow"
+    },
+    "route-revise-flow": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-flow": "correct"
+          },
+          "next": "check-equilibrium"
+        },
+        {
+          "when": {
+            "flow-revision": "opt-solute-crossed"
+          },
+          "next": "coach-solute"
+        },
+        {
+          "when": {
+            "flow-revision": "opt-sealed"
+          },
+          "next": "coach-sealed"
+        },
+        {
+          "when": {
+            "flow-revision": "opt-strong-pushed"
+          },
+          "next": "coach-strong"
+        }
+      ],
+      "default": "coach-solute"
+    },
+    "coach-solute": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-solute.md",
+      "simulationState": "coach-run",
+      "scaffold": "misconception-coach",
+      "next": "revise-flow"
+    },
+    "coach-sealed": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-sealed.md",
+      "simulationState": "coach-run",
+      "scaffold": "misconception-coach",
+      "next": "revise-flow"
+    },
+    "coach-strong": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-strong.md",
+      "simulationState": "coach-swap",
+      "scaffold": "misconception-coach",
+      "next": "revise-flow"
+    },
+    "check-equilibrium": {
+      "kind": "multi",
+      "promptRef": "episodes/L03/check-equilibrium.md",
+      "storeAs": "eq-check",
+      "simulationState": "observe-balance",
+      "correctOptionIds": [
+        "m-both-ways",
+        "m-equal-rates",
+        "m-solute-stays"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "confirmFeedback": {
+        "en": "Spot on: solute stays put while water keeps crossing at equal rates in both directions."
+      },
+      "incorrectFeedback": {
+        "en": "Compare each statement with the live tank at balance and try again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review what happens at balance together."
+      },
+      "options": [
+        {
+          "id": "m-both-ways",
+          "component": "both-ways",
+          "text": {
+            "en": "Water particles still cross the membrane in both directions."
+          },
+          "isCorrect": true,
+          "feedback": {
+            "en": "Yes — water dots keep flashing through the pores both ways."
+          }
+        },
+        {
+          "id": "m-equal-rates",
+          "component": "equal-rates",
+          "text": {
+            "en": "Equal numbers of water particles cross right and left each second."
+          },
+          "isCorrect": true,
+          "feedback": {
+            "en": "Yes — matching rates keep the water levels steady."
+          }
+        },
+        {
+          "id": "m-solute-stays",
+          "component": "solute-stays",
+          "text": {
+            "en": "Solute counts stay at 4 on the left and 12 on the right."
+          },
+          "isCorrect": true,
+          "feedback": {
+            "en": "Yes — solute cannot pass through the narrow membrane pores."
+          }
+        },
+        {
+          "id": "m-stopped",
+          "component": "stopped-trap",
+          "text": {
+            "en": "Water particles have stopped crossing the membrane completely."
+          },
+          "isCorrect": false,
+          "misconception": "equilibrium-means-stopped",
+          "feedback": {
+            "en": "The counter still shows 12 right and 12 left each second — motion has not stopped."
+          }
+        },
+        {
+          "id": "m-solute-even",
+          "component": "solute-trap",
+          "text": {
+            "en": "Solute crossed until both sides reached 8 solute."
+          },
+          "isCorrect": false,
+          "misconception": "solute-crosses-membrane",
+          "feedback": {
+            "en": "Solute stays 4 left and 12 right because the hexagons are too big for the pores."
+          }
+        }
+      ],
+      "next": "route-check-equilibrium"
+    },
+    "route-check-equilibrium": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.check-equilibrium": "correct"
+          },
+          "next": "transfer-potato"
+        },
+        {
+          "when": {
+            "@component.eq-check.stopped-trap": "extra"
+          },
+          "next": "coach-eq-stopped"
+        },
+        {
+          "when": {
+            "@component.eq-check.solute-trap": "extra"
+          },
+          "next": "coach-eq-solute"
+        }
+      ],
+      "default": "coach-eq-missing"
+    },
+    "coach-eq-stopped": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-eq-stopped.md",
+      "simulationState": "observe-balance",
+      "scaffold": "misconception-coach",
+      "next": "check-equilibrium"
+    },
+    "coach-eq-solute": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-eq-solute.md",
+      "simulationState": "observe-balance",
+      "scaffold": "misconception-coach",
+      "next": "check-equilibrium"
+    },
+    "coach-eq-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-eq-missing.md",
+      "simulationState": "observe-balance",
+      "scaffold": "misconception-coach",
+      "next": "check-equilibrium"
+    },
+    "transfer-potato": {
+      "kind": "choice",
+      "promptRef": "episodes/L03/transfer-potato.md",
+      "storeAs": "potato-transfer",
+      "simulationState": "summary-all",
+      "correctOptionId": "tp-loses-water",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "solute-crosses-membrane",
+        "membrane-sealed",
+        "strong-solution-gives-water",
+        "equilibrium-means-stopped"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on! Net water leaves the potato cells into the saltier solution while salt stays outside."
+      },
+      "incorrectFeedback": {
+        "en": "Match the potato cell membrane to the tank membrane and try again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the osmosis rule together."
+      },
+      "options": [
+        {
+          "id": "tp-loses-water",
+          "text": {
+            "en": "It loses weight as net water leaves its cells into the saltier liquid while salt stays outside."
+          },
+          "feedback": {
+            "en": "Correct — net water always moves toward the higher-solute side."
+          }
+        },
+        {
+          "id": "tp-salt-enters",
+          "text": {
+            "en": "It gains weight because salt crosses into the potato cells."
+          },
+          "feedback": {
+            "en": "Salt is blocked by the selectively permeable cell membrane."
+          }
+        },
+        {
+          "id": "tp-gains-water",
+          "text": {
+            "en": "It gains weight because the stronger salt solution pushes water into the cells."
+          },
+          "feedback": {
+            "en": "A saltier solution draws net water out of cells rather than pushing water in."
+          }
+        },
+        {
+          "id": "tp-no-change",
+          "text": {
+            "en": "Its weight stays unchanged because cell membranes block water."
+          },
+          "feedback": {
+            "en": "Cell membranes let water cross in both directions."
+          }
+        },
+        {
+          "id": "tp-water-stops",
+          "text": {
+            "en": "It loses water briefly, then water stops crossing the membrane completely."
+          },
+          "feedback": {
+            "en": "Even at balance, water keeps crossing equally in and out of the cells."
+          }
+        }
+      ],
+      "next": "route-transfer-potato"
+    },
+    "route-transfer-potato": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-potato": "correct"
+          },
+          "next": "route-exit"
+        },
+        {
+          "when": {
+            "potato-transfer": "tp-salt-enters"
+          },
+          "next": "coach-tp-salt"
+        },
+        {
+          "when": {
+            "potato-transfer": "tp-gains-water"
+          },
+          "next": "coach-tp-strong"
+        },
+        {
+          "when": {
+            "potato-transfer": "tp-no-change"
+          },
+          "next": "coach-tp-sealed"
+        },
+        {
+          "when": {
+            "potato-transfer": "tp-water-stops"
+          },
+          "next": "coach-tp-stopped"
+        }
+      ],
+      "default": "coach-tp-salt"
+    },
+    "coach-tp-salt": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-tp-salt.md",
+      "simulationState": "coach-run",
+      "scaffold": "misconception-coach",
+      "next": "transfer-potato"
+    },
+    "coach-tp-strong": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-tp-strong.md",
+      "simulationState": "coach-swap",
+      "scaffold": "misconception-coach",
+      "next": "transfer-potato"
+    },
+    "coach-tp-sealed": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-tp-sealed.md",
+      "simulationState": "coach-run",
+      "scaffold": "misconception-coach",
+      "next": "transfer-potato"
+    },
+    "coach-tp-stopped": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-tp-stopped.md",
+      "simulationState": "observe-balance",
+      "scaffold": "misconception-coach",
+      "next": "transfer-potato"
+    },
+    "route-exit": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "right-rises",
+            "reason": "reason-water-net",
+            "@outcome.check-equilibrium": "correct",
+            "@outcome.transfer-potato": "correct"
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "summary-all",
+      "evidence": [
+        {
+          "from": "check-equilibrium",
+          "skillId": "cells.dynamic-equilibrium"
+        },
+        {
+          "from": "check-equilibrium",
+          "skillId": "cells.membrane-selective-flow"
+        },
+        {
+          "from": "transfer-potato",
+          "skillId": "cells.osmosis-direction"
+        }
+      ],
+      "summaryRef": "episodes/L03/exit-complete.md"
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "summary-all",
+      "evidence": [
+        {
+          "from": "revise-flow",
+          "skillId": "cells.membrane-selective-flow"
+        },
+        {
+          "from": "check-equilibrium",
+          "skillId": "cells.dynamic-equilibrium"
+        },
+        {
+          "from": "transfer-potato",
+          "skillId": "cells.osmosis-direction"
+        }
+      ],
+      "summaryRef": "episodes/L03/exit-supported.md"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/fallback-summary.md",
+      "simulationState": "summary-all",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "summary-all",
+      "evidence": [],
+      "summaryRef": "episodes/L03/exit-unresolved.md"
+    },
+    "exit-skip": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "simulationState": "summary-all",
+      "evidence": [],
+      "summaryRef": "episodes/L03/exit-skip.md"
+    }
+  }
+}

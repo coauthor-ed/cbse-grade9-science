@@ -26,7 +26,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "A steady stream would bend the flame one way only. A flame that moves both towards and away shows air moving to and fro."
-      }
+      },
+      "misconception": "sound-is-pushed-air"
     },
     {
       "id": "c",
@@ -46,7 +47,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "Compressions travel on, but the particles in them do not travel with them. Each particle stays near its own place."
-      }
+      },
+      "misconception": "sound-carries-the-air-along"
     }
   ],
   "correctOptionId": "a",
@@ -73,5 +75,10 @@
     ],
     "reviewedAt": "2026-11-19",
     "reviewedBy": "owner"
-  }
+  },
+  "practice": "daily",
+  "skills": [
+    "sound.disturbance-not-air-travels",
+    "sound.energy-transport-not-matter"
+  ]
 }

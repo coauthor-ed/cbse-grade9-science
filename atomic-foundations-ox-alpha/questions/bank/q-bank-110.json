@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-110",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch8",
+  "topicId": "gold-foil-nucleus",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "skills": [
+    "atom.nuclear-vs-plum-model",
+    "atom.nucleus-scale-and-hits"
+  ],
+  "stem": {
+    "en": "Why did Rutherford say a bouncing alpha particle was as surprising as a shell bouncing back from tissue paper?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Because Thomson's spread-out atom was thought to be far too weak to reverse a fast, heavy alpha particle"
+      },
+      "feedback": {
+        "en": "Right: spread-out charge could only give a tiny nudge, so a full rebound revealed a tiny, super-dense positive nucleus."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Because he expected solid gold atoms to stop every single alpha particle"
+      },
+      "misconception": "atoms-are-tiny-solids",
+      "feedback": {
+        "en": "He was testing Thomson's spread-charge model, which predicted particles would pass right through like a shell through tissue paper."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Because the nucleus was thought to fill the entire atom"
+      },
+      "misconception": "nucleus-is-large",
+      "feedback": {
+        "en": "Before the gold foil experiment, no nucleus was known yet; Thomson's model had charge spread across the whole atom."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Because electrons are heavier than alpha particles"
+      },
+      "feedback": {
+        "en": "An alpha particle is thousands of times heavier than an electron, so electrons barely deflect it."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Under Thomson's model, diffuse positive charge could not reverse a fast alpha particle. Seeing rebounds proved the positive charge and mass are concentrated in a tiny dense nucleus."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

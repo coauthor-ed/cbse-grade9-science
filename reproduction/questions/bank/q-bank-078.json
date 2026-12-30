@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-078",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "meiosis-and-variation",
+  "bloomLevel": "apply",
+  "practice": "daily",
+  "skills": [
+    "reproduction.one-chromosome-per-pair"
+  ],
+  "stem": {
+    "en": "A maize plant's leaf cell has 20 chromosomes arranged in 10 pairs. How many chromosomes does one maize pollen gamete carry?"
+  },
+  "answer": 10,
+  "tolerance": 0,
+  "unit": "chromosomes",
+  "wrongValues": [
+    {
+      "value": 20,
+      "tolerance": 0,
+      "misconception": "chromosomes-auto-trim-to-species-count",
+      "feedback": {
+        "en": "20 is the full body-cell count. A gamete carries half (one from each of the 10 pairs) so 10 + 10 restores 20."
+      }
+    },
+    {
+      "value": 40,
+      "tolerance": 0,
+      "misconception": "chromosomes-reset-after-one-generation",
+      "feedback": {
+        "en": "Gametes halve the body-cell count rather than doubling it. Half of 20 is 10."
+      }
+    },
+    {
+      "value": 5,
+      "tolerance": 0,
+      "misconception": "reproduction-halves-body-count-each-gen",
+      "feedback": {
+        "en": "5 is a quarter of 20. Take one chromosome from each of the 10 pairs: 10 chromosomes."
+      }
+    }
+  ],
+  "feedback": {
+    "correct": {
+      "en": "Yes — 10 chromosomes, one from each of the 10 pairs, so fertilisation restores 10 + 10 = 20."
+    },
+    "incorrect": {
+      "en": "A gamete carries half the body-cell count — one chromosome from each of the 10 pairs."
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

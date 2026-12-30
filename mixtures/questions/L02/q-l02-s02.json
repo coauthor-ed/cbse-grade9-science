@@ -10,35 +10,35 @@
     {
       "id": "a",
       "text": {
-        "en": "(10 g / 100 g) × 100, because the salt did not change"
+        "en": "(10 g / 100 g) \u00d7 100, because the salt did not change"
       },
       "isCorrect": false
     },
     {
       "id": "b",
       "text": {
-        "en": "(10 g / 100 g of water) × 100, because there is now 100 g of water"
+        "en": "(10 g / 100 g of water) \u00d7 100, because there is now 100 g of water"
       },
       "isCorrect": false
     },
     {
       "id": "c",
       "text": {
-        "en": "(10 g / 110 g) × 100, which is 9.1 %"
+        "en": "(10 g / 110 g) \u00d7 100, which is 9.1 %"
       },
       "isCorrect": true
     },
     {
       "id": "d",
       "text": {
-        "en": "(10 g / 90 g) × 100, because 90 g was the first amount of water"
+        "en": "(10 g / 90 g) \u00d7 100, because 90 g was the first amount of water"
       },
       "isCorrect": false
     }
   ],
   "correctOptionId": "c",
   "explanation": {
-    "en": "The solution is now 10 g of salt plus 100 g of water, which is 110 g. So the working is (10 g / 110 g) × 100 = 9.1 %. Option b is the common mistake: it does not use the whole solution, only the water. Option d does the same with the old amount of water. Option a uses the solution as it was before you added water."
+    "en": "The solution is now 10 g of salt plus 100 g of water, which is 110 g. So the working is (10 g / 110 g) \u00d7 100 = 9.1 %. Option b is the common mistake: it does not use the whole solution, only the water. Option d does the same with the old amount of water. Option a uses the solution as it was before you added water."
   },
   "hints": [
     {
@@ -58,5 +58,21 @@
     "flags": [],
     "reviewedAt": "2026-10-31",
     "reviewedBy": "owner"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/mixtures/pack.json",
+    "targetSkillId": "chem.c09.ch02.concentration-denominator-solute-addition-trap",
+    "optionMisconceptions": {
+      "a": "chem.mc.c09-mass-percent-divides-by-solvent-only",
+      "b": "chem.mc.c09-mass-percent-divides-by-solvent-only",
+      "d": "chem.mc.c09-mass-percent-divides-by-solvent-only"
+    },
+    "defaultMisconceptionId": "chem.mc.c09-mass-percent-divides-by-solvent-only",
+    "returnCheckCellId": "chem.c09.ch02.mass-percent.check.mx1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "FluidThermoBench": "simulations/workbenches/FluidThermoBench.js",
+      "ChemLabBench": "simulations/workbenches/ChemLabBench.js"
+    }
   }
 }

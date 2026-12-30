@@ -1,0 +1,765 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "phys.c09.ch11.pitch-loudness.check.v1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling.check",
+      "variantId": "v1",
+      "skills": [
+        "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In the same room air, Source A vibrates at 200 Hz and Source B vibrates at 400 Hz. How do their waves compare?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "B has twice the frequency and half the wavelength of A, and BOTH travel at the same speed"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "B travels twice as fast through the air because it vibrates twice as fast"
+                },
+                "misconceptionId": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "B has twice the wavelength and higher speed"
+                },
+                "misconceptionId": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "In the same air, wave speed v is fixed. Use v = wavelength x frequency."
+            },
+            "concreteScaffold": {
+              "en": "Same medium -> same speed v = 344 m/s. Doubling frequency from 200 to 400 Hz halves wavelength."
+            },
+            "conciseExplanation": {
+              "en": "Medium controls wave speed v; raising frequency raises pitch and shortens wavelength without changing v."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If frequency doubles in the same room air, what happens to sound speed v?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "It stays the same (344 m/s)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "It doubles"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "WaveOscillationBench",
+        "presetId": "pitch-loudness",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Source A (200 Hz) vs Source B (400 Hz) in Same Air",
+          "freqHz": 200,
+          "ampLevel": 3,
+          "compareFreqHz": 400,
+          "compareAmpLevel": 3,
+          "compareLabelA": "Source A",
+          "compareLabelB": "Source B"
+        },
+        "revealAction": "propagate-wave"
+      }
+    },
+    {
+      "id": "phys.c09.ch11.pitch-loudness.check.v2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling.check",
+      "variantId": "v2",
+      "skills": [
+        "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A sound source in air vibrates faster so its frequency increases. What happens to the wave?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "More compressions pass a fixed point each second (shorter wavelength, same speed)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "The sound wave travels faster through the air"
+                },
+                "misconceptionId": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "The wavelength gets longer"
+                },
+                "misconceptionId": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Recall what frequency counts: number of complete waves (compressions) passing per second."
+            },
+            "concreteScaffold": {
+              "en": "Higher frequency = more compressions per second = crests packed closer together, at the same air speed."
+            },
+            "conciseExplanation": {
+              "en": "Faster vibration increases frequency (pitch) and shrinks wavelength while speed in air stays constant."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does vibrating faster pack wave crests closer together or farther apart?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Closer together (shorter wavelength)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Farther apart"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "WaveOscillationBench",
+        "presetId": "pitch-loudness",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Increasing Source Frequency in Air",
+          "freqHz": 500,
+          "ampLevel": 3
+        },
+        "revealAction": "propagate-wave"
+      }
+    },
+    {
+      "id": "phys.c09.ch11.pitch-loudness.check.v3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling.check",
+      "variantId": "v3",
+      "skills": [
+        "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Waves P and Q have the same frequency and wavelength, but in Wave P the air density swings much further from average than in Wave Q. Which statement is true?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Wave P has larger amplitude, so it is louder and carries more energy (at the same speed)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Wave P travels faster because its density swings more"
+                },
+                "misconceptionId": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Both carry the same energy because their frequency is equal"
+                },
+                "misconceptionId": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Identify what the height of the density curve above the average line represents."
+            },
+            "concreteScaffold": {
+              "en": "Crest height = amplitude. Larger amplitude means louder sound and more energy, with no change in speed or wavelength."
+            },
+            "conciseExplanation": {
+              "en": "Amplitude controls loudness and energy; it is independent of frequency and wave speed."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What wave property is shown by the maximum height from the average density line?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Amplitude (controls loudness)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Wave speed"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "WaveOscillationBench",
+        "presetId": "pitch-loudness",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Wave P (Large Amplitude) vs Wave Q (Small Amplitude)",
+          "freqHz": 300,
+          "ampLevel": 4.5,
+          "compareFreqHz": 300,
+          "compareAmpLevel": 1.5,
+          "compareLabelA": "Wave P",
+          "compareLabelB": "Wave Q"
+        },
+        "revealAction": "propagate-wave"
+      }
+    },
+    {
+      "id": "phys.c09.ch11.pitch-loudness.check.v4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling.check",
+      "variantId": "v4",
+      "skills": [
+        "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Wave A (300 Hz) has a much larger density swing than Wave B (900 Hz) in the same air. Which wave is louder, and which has the higher pitch?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Wave A is louder (larger amplitude), and Wave B has higher pitch (900 Hz > 300 Hz)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Wave B is both louder and higher pitched because 900 Hz is larger"
+                },
+                "misconceptionId": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Wave A is both louder and higher pitched because its crests are taller"
+                },
+                "misconceptionId": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Separate loudness (crest height / amplitude) from pitch (crest packing / frequency)."
+            },
+            "concreteScaffold": {
+              "en": "Wave A has taller crests -> louder. Wave B has 900 Hz vs 300 Hz -> higher pitch."
+            },
+            "conciseExplanation": {
+              "en": "Loudness depends on amplitude while pitch depends on frequency; a low-pitched sound can be louder than a high-pitched one."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which quantity decides pitch: frequency or amplitude?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Frequency (Hz)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Amplitude"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "WaveOscillationBench",
+        "presetId": "pitch-loudness",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Wave A (300 Hz, Loud) vs Wave B (900 Hz, Soft)",
+          "freqHz": 300,
+          "ampLevel": 4.5,
+          "compareFreqHz": 900,
+          "compareAmpLevel": 1.5,
+          "compareLabelA": "Wave A",
+          "compareLabelB": "Wave B"
+        },
+        "revealAction": "propagate-wave"
+      }
+    },
+    {
+      "id": "phys.c09.ch11.pitch-loudness.check.v5",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling.check",
+      "variantId": "v5",
+      "skills": [
+        "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A bell is struck once hard and once softly while you stand 4 m away. The hard strike causes 3x larger density swing. What do you hear?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "The hard strike sounds louder because its amplitude is 3x larger (same pitch & speed)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "The hard strike sounds higher in pitch because hitting harder raises frequency"
+                },
+                "misconceptionId": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Both sound the same because your distance is still 4 m"
+                },
+                "misconceptionId": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check what hitting the same bell harder changes: its natural frequency or its vibration amplitude?"
+            },
+            "concreteScaffold": {
+              "en": "The bell vibrates with 3x larger amplitude -> louder sound, while its natural pitch (frequency) stays the same."
+            },
+            "conciseExplanation": {
+              "en": "Striking harder transfers more energy into larger amplitude (loudness) without changing frequency or air speed."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does striking a drum or bell harder change its amplitude or its speed in air?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Its amplitude (making it louder)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Its speed in air"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "WaveOscillationBench",
+        "presetId": "pitch-loudness",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Bell Struck Hard (3x Amplitude) vs Softly at 4 m",
+          "freqHz": 350,
+          "ampLevel": 4.5,
+          "compareFreqHz": 350,
+          "compareAmpLevel": 1.5,
+          "compareLabelA": "Hard strike",
+          "compareLabelB": "Soft strike"
+        },
+        "revealAction": "propagate-wave"
+      }
+    },
+    {
+      "id": "phys.c09.ch11.pitch-loudness.check.v6",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling.check",
+      "variantId": "v6",
+      "skills": [
+        "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A ship's sonar pulse returns in 2.0 s from a 1500 m deep seabed. Next, the ship sends a pulse with 4x the frequency into the same seawater and the echo again returns in 2.0 s. What is the depth?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Still 1500 m — in the same seawater, all frequencies travel at the same speed"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "6000 m — because 4x frequency travels 4x faster"
+                },
+                "misconceptionId": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "375 m — because 4x frequency travels 4x slower"
+                },
+                "misconceptionId": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Ask whether changing sonar frequency changes the speed of sound in seawater."
+            },
+            "concreteScaffold": {
+              "en": "Seawater speed v = 1500 m/s stays unchanged; same 2.0 s round trip means the same 1500 m depth."
+            },
+            "conciseExplanation": {
+              "en": "Wave speed depends on the medium (seawater), not on the pulse's frequency."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does quadrupling frequency change the speed of sound in the same seawater?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — wave speed stays fixed by the medium"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes — speed quadruples"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "WaveOscillationBench",
+        "presetId": "pitch-loudness",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Ship Sonar in Seawater (v = 1500 m/s): 1x vs 4x Frequency",
+          "freqHz": 200,
+          "ampLevel": 3,
+          "compareFreqHz": 800,
+          "compareAmpLevel": 3,
+          "compareLabelA": "1x freq",
+          "compareLabelB": "4x freq",
+          "mediumSpeed": 1500,
+          "mediumName": "Seawater"
+        },
+        "revealAction": "propagate-wave"
+      }
+    },
+    {
+      "id": "phys.c09.ch11.pitch-loudness.fork",
+      "cellKind": "fork",
+      "forSkill": "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling",
+      "forMisconception": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed",
+      "skills": [
+        "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Let us check which wave properties got mixed together:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know amplitude controls loudness, frequency controls pitch, and the medium fixes speed v."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "I thought a louder or higher-frequency sound travels faster (or that louder means higher frequency)."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch11.pitch-loudness.refute",
+      "cellKind": "refute",
+      "forSkill": "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling",
+      "forMisconception": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed",
+      "skills": [
+        "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply frequency-amplitude-speed independence back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "In the wave lab, when you increase the Amplitude slider from 2 to 5 units in room air, predict what happens to wave speed v = 344 m/s and crest spacing:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "p-fast",
+                "label": {
+                  "en": "The wave gets faster and crests pack closer together"
+                }
+              },
+              {
+                "id": "p-same",
+                "label": {
+                  "en": "Crests grow taller (louder), while frequency, crest spacing, and v = 344 m/s stay unchanged"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag BOTH the Amplitude slider and the Frequency slider separately in the wave lab and watch speed v."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "WaveOscillationBench",
+            "presetId": "pitch-loudness",
+            "requiredObservations": [
+              {
+                "controlId": "waveAction",
+                "value": "propagate-wave"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "State how loudness, pitch, and sound speed depend on amplitude, frequency, and the medium."
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Amplitude controls loudness, frequency controls pitch (and wavelength via v = lambda * nu), and the medium alone fixes sound speed v."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Louder sounds have higher frequency and travel faster through the same air."
+                },
+                "misconceptionId": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Move the Amplitude slider while keeping Frequency fixed — does v = 344 m/s change?"
+            },
+            "concreteScaffold": {
+              "en": "Amplitude only changes crest height; Frequency only changes crest spacing; v stays 344 m/s in air."
+            },
+            "conciseExplanation": {
+              "en": "Loudness (amplitude), pitch (frequency), and wave speed (medium) are decoupled."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What determines the speed of sound in a room?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The medium (air and its temperature)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "How hard you hit the drum"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

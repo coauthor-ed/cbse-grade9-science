@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-082",
+  "type": "numeric-value@1",
+  "chapterId": "iesc1-ch13",
+  "topicId": "latitude-earth-shape",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "skills": [
+    "energy-matter-life.sunlight-area-energy-share"
+  ],
+  "stem": {
+    "en": "At noon on an equinox, 1 m² of sunlight beam carries 1000 W. Near a pole, Earth's curvature spreads that beam over 4 m² of ground. Ignoring air loss, how many W/m² does the ground receive?"
+  },
+  "expectedValue": 250,
+  "tolerance": 2,
+  "unit": "W/m²",
+  "wrongValues": [
+    {
+      "value": 1000,
+      "feedback": {
+        "en": "1000 W is the power of the whole beam. Divide it across the 4 m² of ground it covers."
+      }
+    },
+    {
+      "value": 4000,
+      "feedback": {
+        "en": "Spreading a beam over a larger area reduces the power on each square metre; divide 1000 by 4."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The total power in the beam stays 1000 W, shared evenly across 4 m² of ground: 1000 ÷ 4 = 250 W/m²."
+  },
+  "hints": [
+    {
+      "en": "Share the 1000 W beam evenly across 4 m² of ground."
+    }
+  ],
+  "tags": [
+    "latitude",
+    "energy-per-area",
+    "insolation"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

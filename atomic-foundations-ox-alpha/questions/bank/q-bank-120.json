@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-120",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ions-ionic-formulae",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "skills": [
+    "ion.charge-from-protons-electrons",
+    "ion.element-identity-protons",
+    "ion.transfer-new-atoms"
+  ],
+  "stem": {
+    "en": "A neutral bromine atom has 35 protons and 35 electrons. After it gains 1 electron from sodium, what is its charge and element?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Charge −1 (Br⁻), still bromine"
+      },
+      "feedback": {
+        "en": "Right: 35 protons and 36 electrons give charge −1, and 35 protons keep it bromine."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Charge +1 (Br⁺), because gaining 1 electron adds +1"
+      },
+      "misconception": "gaining-electron-makes-positive",
+      "feedback": {
+        "en": "An electron is negatively charged, so gaining 1 gives 35p⁺ and 36e⁻ = −1."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Charge 0 (Kr), because 36 electrons turn it into krypton"
+      },
+      "misconception": "ion-changes-element",
+      "feedback": {
+        "en": "Krypton has 36 protons; this ion still has 35 protons, so it is bromide (Br⁻)."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Charge 0 (Br), because an atom stays neutral even after gaining an electron"
+      },
+      "misconception": "atom-always-neutral",
+      "feedback": {
+        "en": "With 35 protons and 36 electrons, there is 1 extra negative charge, so it is not neutral."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "With 35 protons and 36 electrons, the particle has 1 extra negative charge (−1) and stays bromine (Br⁻)."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

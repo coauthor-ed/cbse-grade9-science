@@ -1,0 +1,85 @@
+{
+  "id": "q-bank-073",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "pitch-loudness-and-hearing",
+  "bloomLevel": "analyse",
+  "skills": [
+    "sound.independent-pitch-loudness",
+    "sound.pitch-vs-frequency"
+  ],
+  "stem": {
+    "en": "Sound X has large density swings repeating 80 times per second. Sound Y has small density swings repeating 640 times per second. Which comparison is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Sound X is louder and has the higher pitch, because larger swings always sound higher."
+      },
+      "isCorrect": false,
+      "misconception": "louder-means-higher",
+      "feedback": {
+        "en": "Sound X's large swing makes it louder, but 80 vibrations per second is much lower in pitch than 640."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Sound Y is louder and has the higher pitch, because 640 vibrations per second forces it to be louder."
+      },
+      "isCorrect": false,
+      "misconception": "higher-frequency-is-louder",
+      "feedback": {
+        "en": "640 vibrations per second gives Sound Y a higher pitch, while its small density swing keeps it softer than Sound X."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Sound X is louder, while Sound Y has the higher pitch."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Sound X has the larger amplitude (louder), and Sound Y has the higher frequency of 640/s (higher pitch)."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Both have the same pitch, because both travel through the same room air."
+      },
+      "isCorrect": false,
+      "misconception": "same-pluck-same-pitch",
+      "feedback": {
+        "en": "The same air carries many different frequencies; 80/s sounds low while 640/s sounds much higher."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Amplitude sets loudness (so Sound X, with large density swings, is louder), whereas frequency sets pitch (so Sound Y, at 640 vibrations per second, has the higher pitch)."
+  },
+  "hints": [
+    {
+      "en": "Separate how tall the density swing is from how many times per second it repeats."
+    },
+    {
+      "en": "Think of thunder (loud, low) vs a mosquito whine (soft, high)."
+    }
+  ],
+  "tags": [
+    "pitch",
+    "loudness",
+    "frequency",
+    "amplitude"
+  ],
+  "estimatedTimeSec": 60,
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

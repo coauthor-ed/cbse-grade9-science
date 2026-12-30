@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-148",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "first-law-and-inertia",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "motion.zero-net-force-constant-velocity",
+    "motion.force-changes-velocity-only"
+  ],
+  "stem": {
+    "en": "In deep space far from stars and air, a probe coasts straight at 8 km/s with engines off. A teammate says its speed changes because no force holds it back or pushes it. Who is right?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Speed stays 8 km/s (net force = 0)"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. A net force is needed only to change velocity; with 0 N net force, it keeps moving straight at 8 km/s."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Slows down with engines switched off"
+      },
+      "isCorrect": false,
+      "misconception": "force-needed-to-keep-moving",
+      "feedback": {
+        "en": "Nothing in empty space opposes its motion; engines are needed only to change velocity, not to keep 8 km/s."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Speeds up because nothing resists it"
+      },
+      "isCorrect": false,
+      "misconception": "no-friction-speeds-up",
+      "feedback": {
+        "en": "Without engines firing, there is no forward net force either — zero resistance keeps speed constant, not rising."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Wanders randomly with zero force"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Changing direction is also a change in velocity and needs a net force; with zero net force, the path stays straight."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "By Newton's first law, a force is required only to change speed or direction. With zero net force, the probe continues straight at a constant 8 km/s."
+  },
+  "hints": [
+    {
+      "en": "Does zero net force change speed, change direction, or change neither?"
+    }
+  ],
+  "tags": [
+    "first-law-of-motion",
+    "inertia",
+    "zero-net-force"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

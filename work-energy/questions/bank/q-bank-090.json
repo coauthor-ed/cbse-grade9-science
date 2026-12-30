@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-090",
+  "type": "mcq-single@2",
+  "skills": [
+    "work-energy.force-motion-alignment"
+  ],
+  "difficulty": "easy",
+  "topicId": "work-constant-force",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A worker holds a $40\\ \\mathrm{N}$ bag steady at waist height and walks $6\\ \\mathrm{m}$ across a flat yard. What work does his upward force do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$240\\ \\mathrm{J}$ across yard"
+      },
+      "isCorrect": false,
+      "misconception": "carrying-level-does-work",
+      "feedback": {
+        "en": "His hands push straight up, while the bag moves sideways at $90^\\circ$. There is zero displacement along the upward force."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$40\\ \\mathrm{J}$ holding weight"
+      },
+      "isCorrect": false,
+      "misconception": "work-without-motion",
+      "feedback": {
+        "en": "Holding the weight steady uses effort inside his arms, yet the bag moves $0\\ \\mathrm{m}$ upward, so upward work is $0\\ \\mathrm{J}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$6\\ \\mathrm{J}$ on each metre"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sideways distance cannot pair with a force pointing straight up at $90^\\circ$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$0\\ \\mathrm{J}$"
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The worker's upward force points vertically, while the bag moves horizontally across the flat yard at $90^\\circ$. With zero displacement in the upward direction of his force, upward work on the bag is $0\\ \\mathrm{J}$."
+  },
+  "hints": [
+    {
+      "en": "Compare the angle between the upward support force and the sideways walk."
+    }
+  ],
+  "tags": [
+    "perpendicular-force",
+    "zero-work"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

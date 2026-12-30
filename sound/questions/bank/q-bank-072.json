@@ -1,0 +1,84 @@
+{
+  "id": "q-bank-072",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "pitch-loudness-and-hearing",
+  "bloomLevel": "understand",
+  "skills": [
+    "sound.loudness-vs-amplitude",
+    "sound.independent-pitch-loudness"
+  ],
+  "stem": {
+    "en": "A student strikes a drumskin softly first, then strikes the exact same spot harder. On the harder hit, the drumskin swings twice as far from rest while keeping the same number of swings each second. How does the sound change?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It gets both louder and higher in pitch, because harder hits always raise pitch."
+      },
+      "isCorrect": false,
+      "misconception": "louder-means-higher",
+      "feedback": {
+        "en": "A wider swing increases amplitude (loudness), whereas the swings per second stayed the same, so the pitch does not rise."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It gets louder while staying at the same pitch, because only the amplitude grew."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Doubling how far the drumskin swings doubles the amplitude (louder sound), while unchanged vibrations per second keep the pitch the same."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Its vibrations per second must double too, because louder sounds always vibrate faster."
+      },
+      "isCorrect": false,
+      "misconception": "higher-frequency-is-louder",
+      "feedback": {
+        "en": "Loudness comes from amplitude, not frequency; the problem states the swings per second stay unchanged."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neither loudness nor pitch changes, because only striking force sets the sound on the same drum."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Striking harder makes the drumskin swing twice as far, which directly produces a louder sound even though the pitch stays steady."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Striking the drum harder makes the drumskin swing further from its rest position, increasing amplitude and loudness. Because the number of vibrations per second (frequency) stays constant, the pitch remains unchanged."
+  },
+  "hints": [
+    {
+      "en": "Match swing width to loudness, and swings per second to pitch."
+    },
+    {
+      "en": "Did the swings per second change on the harder hit?"
+    }
+  ],
+  "tags": [
+    "loudness",
+    "amplitude",
+    "pitch",
+    "drum"
+  ],
+  "estimatedTimeSec": 60,
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -95,5 +95,20 @@
       }
     }
   ],
-  "correctReasonId": "r3"
+  "correctReasonId": "r3",
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sound/pack.json",
+    "targetSkillId": "phys.c09.ch11.echo-persistence-minimum-distance-17m",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-small-classroom-produces-distinct-echo",
+      "c": "phys.mc.c09-small-classroom-produces-distinct-echo",
+      "d": "phys.mc.c09-small-classroom-produces-distinct-echo"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-small-classroom-produces-distinct-echo",
+    "returnCheckCellId": "phys.c09.ch11.echo-17m.check.v1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "WaveOscillationBench": "simulations/workbenches/WaveOscillationBench.js"
+    }
+  }
 }

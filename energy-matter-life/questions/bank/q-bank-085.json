@@ -1,0 +1,101 @@
+{
+  "id": "q-bank-085",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch13",
+  "topicId": "winds-local-planetary",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "skills": [
+    "energy-matter-life.uneven-heating-breezes"
+  ],
+  "stem": {
+    "en": "Along a coastline, land heats up faster than the sea by day and also loses heat faster than the sea at night. Which way does the local breeze blow at night?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "From the sea onto the land, just as it did during the day."
+      },
+      "isCorrect": false,
+      "misconception": "breeze-direction-fixed",
+      "feedback": {
+        "en": "Local breezes reverse when the warmer and cooler surfaces swap at night."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "From the land toward the sea, as a land breeze."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Because land cools faster than the sea at night, cool dense air over the land flows toward the warmer sea."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "No breeze blows at all once the Sun sets."
+      },
+      "isCorrect": false,
+      "misconception": "no-sun-no-wind",
+      "feedback": {
+        "en": "Uneven cooling between land and sea still creates a pressure difference that drives a nighttime land breeze."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "From the sea onto the land because land stays warmer than water all night."
+      },
+      "isCorrect": false,
+      "misconception": "slopes-stay-warmer-at-night",
+      "feedback": {
+        "en": "Land loses heat faster than water after sunset, so the sea stays warmer at night."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "At night the land cools faster than the sea, so cool dense air over the land flows toward the warmer sea."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Coastal breezes never change direction between day and night."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Without sunlight, air over land and sea has the exact same temperature."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Land cools faster than water after sunset. Air over the warmer sea rises, and cooler air from the land flows toward the sea as a land breeze."
+  },
+  "hints": [
+    {
+      "en": "Ask which surface is warmer at night — land or sea — and where the cooler air flows."
+    }
+  ],
+  "tags": [
+    "land-breeze",
+    "sea-breeze",
+    "uneven-heating"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

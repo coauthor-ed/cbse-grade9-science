@@ -1,0 +1,717 @@
+{
+  "id": "ep-l03-gamete-half-set",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "Why Do Gametes Carry Half the Chromosomes?"
+  },
+  "description": {
+    "en": "Guides learners from competing everyday predictions about passing all 46 chromosomes to discovering that gametes must carry half the count — one chromosome from every pair — to keep each species steady."
+  },
+  "skills": [
+    "reproduction.gamete-halving-prevents-doubling",
+    "reproduction.one-chromosome-per-pair"
+  ],
+  "estimatedMinutes": 6,
+  "start": "predict-doubling",
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 16,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "L03 pre-rule discovery episode replacing legacy poe-predict blk-l03-s02 and explain blk-l03-s03 ahead of formal meiosis/diploid/haploid instruction in blk-l03-s04.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict-doubling": {
+      "kind": "choice",
+      "storeAs": "prediction",
+      "promptRef": "episodes/L03/predict-doubling.md",
+      "simulationState": "setup-parents",
+      "options": [
+        {
+          "id": "double",
+          "text": {
+            "en": "92 in the child, and 184 in the grandchild"
+          }
+        },
+        {
+          "id": "stay-46",
+          "text": {
+            "en": "46 in the child, and 46 in the grandchild too"
+          }
+        },
+        {
+          "id": "halve-each",
+          "text": {
+            "en": "23 in the child, and about 12 in the grandchild"
+          }
+        },
+        {
+          "id": "spike-reset",
+          "text": {
+            "en": "92 in the child, then back to 46 in the grandchild"
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason-doubling"
+    },
+    "reason-doubling": {
+      "kind": "choice",
+      "storeAs": "reason",
+      "promptRef": "episodes/L03/reason-doubling.md",
+      "simulationState": "setup-parents",
+      "options": [
+        {
+          "id": "adds-every-gen",
+          "text": {
+            "en": "Each parent adds its full set, so the total doubles every time two cells join."
+          }
+        },
+        {
+          "id": "auto-trim",
+          "text": {
+            "en": "The two sets of 46 merge or trim themselves so every generation keeps 46."
+          },
+          "misconception": "chromosomes-auto-trim-to-species-count"
+        },
+        {
+          "id": "keeps-halving",
+          "text": {
+            "en": "Sharing chromosomes between parents cuts the number in half each generation."
+          },
+          "misconception": "reproduction-halves-body-count-each-gen"
+        },
+        {
+          "id": "one-spike-reset",
+          "text": {
+            "en": "It jumps to 92 once, then resets back to 46 in the grandchild."
+          },
+          "misconception": "chromosomes-reset-after-one-generation"
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am not sure how to explain it yet."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence-doubling"
+    },
+    "confidence-doubling": {
+      "kind": "confidence",
+      "storeAs": "confidence",
+      "promptRef": "episodes/L03/confidence-doubling.md",
+      "simulationState": "setup-parents",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "reason": "auto-trim"
+              },
+              {
+                "confidence": "high"
+              }
+            ]
+          },
+          "next": "refute-auto-trim"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "reason": "keeps-halving"
+              },
+              {
+                "confidence": "high"
+              }
+            ]
+          },
+          "next": "refute-keeps-halving"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "reason": "one-spike-reset"
+              },
+              {
+                "confidence": "high"
+              }
+            ]
+          },
+          "next": "refute-spike-reset"
+        },
+        {
+          "when": {
+            "reason": {
+              "in": [
+                "auto-trim",
+                "keeps-halving",
+                "one-spike-reset"
+              ]
+            }
+          },
+          "next": "narrow-probe"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "prediction": "double"
+              },
+              {
+                "reason": "adds-every-gen"
+              }
+            ]
+          },
+          "next": "observe-gametes"
+        }
+      ],
+      "default": "setup-minimal"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/setup-minimal.md",
+      "simulationState": "setup-parents",
+      "scaffold": "hint",
+      "next": "observe-gametes"
+    },
+    "refute-auto-trim": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/refute-auto-trim.md",
+      "simulationState": "setup-parents",
+      "scaffold": "refutation",
+      "next": "observe-gametes"
+    },
+    "refute-keeps-halving": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/refute-keeps-halving.md",
+      "simulationState": "setup-parents",
+      "scaffold": "refutation",
+      "next": "observe-gametes"
+    },
+    "refute-spike-reset": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/refute-spike-reset.md",
+      "simulationState": "setup-parents",
+      "scaffold": "refutation",
+      "next": "observe-gametes"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/narrow-probe.md",
+      "simulationState": "setup-parents",
+      "scaffold": "hint",
+      "next": "observe-gametes"
+    },
+    "observe-gametes": {
+      "kind": "observe",
+      "storeAs": "observed",
+      "promptRef": "episodes/L03/observe-gametes.md",
+      "simulationState": "observe-generations",
+      "requiredObservations": [
+        {
+          "control": "mode",
+          "value": "Full 46"
+        },
+        {
+          "control": "mode",
+          "value": "1 per pair (23)"
+        }
+      ],
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "prediction": "double"
+              },
+              {
+                "reason": "adds-every-gen"
+              }
+            ]
+          },
+          "next": "check-gamete-rules"
+        }
+      ],
+      "default": "revise-doubling"
+    },
+    "revise-doubling": {
+      "kind": "choice",
+      "storeAs": "revision",
+      "promptRef": "episodes/L03/revise-doubling.md",
+      "simulationState": "compare-full-vs-half",
+      "correctOptionId": "double-then-halve",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "chromosomes-auto-trim-to-species-count",
+        "reproduction-halves-body-count-each-gen",
+        "chromosomes-reset-after-one-generation"
+      ],
+      "options": [
+        {
+          "id": "double-then-halve",
+          "text": {
+            "en": "Full 46 sets double every generation (92, then 184), so gametes must carry half (23) to keep 46 steady."
+          },
+          "feedback": {
+            "en": "Yes — halving to 23 before fertilisation keeps 23 + 23 = 46 in every generation."
+          }
+        },
+        {
+          "id": "still-46",
+          "text": {
+            "en": "Passing all 46 chromosomes still leaves 46 in the child and 46 in the grandchild."
+          },
+          "feedback": {
+            "en": "The lab showed 46 + 46 gives 92 in the child and 184 in the grandchild — the sets do not trim back to 46."
+          }
+        },
+        {
+          "id": "still-halves",
+          "text": {
+            "en": "Sexual reproduction cuts the body-cell count to 23 in the child and 12 in the grandchild."
+          },
+          "feedback": {
+            "en": "Each gamete has 23, so two gametes join to restore 23 + 23 = 46 in the child rather than shrinking."
+          }
+        },
+        {
+          "id": "still-resets",
+          "text": {
+            "en": "Full sets jump to 92 in the child, then reset back to 46 in the grandchild."
+          },
+          "feedback": {
+            "en": "Without halving, two 92-chromosome cells give 184 in the grandchild — the doubling never resets."
+          }
+        }
+      ],
+      "confirmFeedback": {
+        "en": "Right — gametes must carry half (23) so two gametes restore 46 without runaway doubling."
+      },
+      "incorrectFeedback": {
+        "en": "Compare the two panels in the lab and check how the numbers change across both generations."
+      },
+      "exhaustedFeedback": {
+        "en": "Let's review the side-by-side comparison together."
+      },
+      "next": "route-after-revision"
+    },
+    "route-after-revision": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-doubling": "correct"
+          },
+          "next": "check-gamete-rules"
+        },
+        {
+          "when": {
+            "revision": "still-46"
+          },
+          "next": "coach-auto-trim"
+        },
+        {
+          "when": {
+            "revision": "still-halves"
+          },
+          "next": "coach-keeps-halving"
+        },
+        {
+          "when": {
+            "revision": "still-resets"
+          },
+          "next": "coach-spike-reset"
+        }
+      ],
+      "default": "coach-auto-trim"
+    },
+    "coach-auto-trim": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-auto-trim.md",
+      "simulationState": "compare-full-vs-half",
+      "scaffold": "direct-explanation",
+      "next": "revise-doubling"
+    },
+    "coach-keeps-halving": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-keeps-halving.md",
+      "simulationState": "compare-full-vs-half",
+      "scaffold": "direct-explanation",
+      "next": "revise-doubling"
+    },
+    "coach-spike-reset": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-spike-reset.md",
+      "simulationState": "compare-full-vs-half",
+      "scaffold": "direct-explanation",
+      "next": "revise-doubling"
+    },
+    "check-gamete-rules": {
+      "kind": "multi",
+      "storeAs": "rules",
+      "promptRef": "episodes/L03/check-gamete-rules.md",
+      "simulationState": "observe-pair-rule",
+      "correctOptionIds": [
+        "half-total",
+        "one-per-pair"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "options": [
+        {
+          "id": "half-total",
+          "component": "halfTotal",
+          "correct": true,
+          "text": {
+            "en": "Each gamete carries half the body-cell count (23 chromosomes), so 23 + 23 restores 46."
+          },
+          "feedback": {
+            "en": "Yes — halving the count prevents doubling across generations."
+          }
+        },
+        {
+          "id": "one-per-pair",
+          "component": "onePerPair",
+          "correct": true,
+          "text": {
+            "en": "Each gamete carries one chromosome from every pair, so the child gets 23 complete pairs."
+          },
+          "feedback": {
+            "en": "Yes — one from each pair ensures no chromosome type is missing or doubled up."
+          }
+        },
+        {
+          "id": "any-random-23",
+          "component": "random23",
+          "correct": false,
+          "misconception": "gamete-needs-only-half-count",
+          "text": {
+            "en": "Any random 23 chromosomes will work as long as the total adds up to 46."
+          },
+          "feedback": {
+            "en": "Randomly picking 23 chromosomes can leave extra copies of some pairs and zero copies of others."
+          }
+        },
+        {
+          "id": "full-46-trims",
+          "component": "fullTrims",
+          "correct": false,
+          "text": {
+            "en": "Each gamete can carry all 46 chromosomes because the child trims the extra set away."
+          },
+          "feedback": {
+            "en": "Full 46-chromosome gametes make 92 in the child; cells do not trim away an extra set."
+          }
+        }
+      ],
+      "confirmFeedback": {
+        "en": "Exactly — both half the count (23) AND one chromosome from every pair are required."
+      },
+      "incorrectFeedback": {
+        "en": "Check both the total count and whether every chromosome pair is complete."
+      },
+      "exhaustedFeedback": {
+        "en": "Let's review the two rules for a healthy gamete."
+      },
+      "next": "route-after-rules"
+    },
+    "route-after-rules": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.check-gamete-rules": "correct"
+          },
+          "next": "transfer-rice"
+        },
+        {
+          "when": {
+            "@component.rules.random23": "extra"
+          },
+          "next": "lab-random-23"
+        },
+        {
+          "when": {
+            "@component.rules.fullTrims": "extra"
+          },
+          "next": "coach-rules-full-trims"
+        },
+        {
+          "when": {
+            "@component.rules.onePerPair": "missing"
+          },
+          "next": "coach-missing-pair"
+        }
+      ],
+      "default": "coach-missing-half"
+    },
+    "lab-random-23": {
+      "kind": "observe",
+      "storeAs": "random-check",
+      "promptRef": "episodes/L03/lab-random-23.md",
+      "simulationState": "lab-random-23",
+      "scaffold": "interactive-lab",
+      "requiredObservation": {
+        "control": "mode",
+        "value": "Random 23"
+      },
+      "next": "check-gamete-rules"
+    },
+    "coach-rules-full-trims": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-rules-full-trims.md",
+      "simulationState": "compare-full-vs-half",
+      "scaffold": "direct-explanation",
+      "next": "check-gamete-rules"
+    },
+    "coach-missing-pair": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-missing-pair.md",
+      "simulationState": "observe-pair-rule",
+      "scaffold": "hint",
+      "next": "check-gamete-rules"
+    },
+    "coach-missing-half": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-missing-half.md",
+      "simulationState": "compare-full-vs-half",
+      "scaffold": "hint",
+      "next": "check-gamete-rules"
+    },
+    "transfer-rice": {
+      "kind": "numeric",
+      "storeAs": "rice-gamete",
+      "promptRef": "episodes/L03/transfer-rice.md",
+      "simulationState": "summary-halving",
+      "answer": 12,
+      "tolerance": 0,
+      "units": [
+        "chromosomes"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "gamete-needs-only-half-count",
+        "chromosomes-auto-trim-to-species-count",
+        "reproduction-halves-body-count-each-gen",
+        "chromosomes-reset-after-one-generation"
+      ],
+      "wrongValues": [
+        {
+          "value": 24,
+          "tolerance": 0,
+          "feedback": {
+            "en": "24 is the full leaf-cell count. Two 24-chromosome gametes would give 48, doubling the species count."
+          }
+        },
+        {
+          "value": 48,
+          "tolerance": 0,
+          "feedback": {
+            "en": "48 doubles the leaf-cell count instead of halving it. Take one chromosome from each of the 12 pairs."
+          }
+        },
+        {
+          "value": 6,
+          "tolerance": 0,
+          "feedback": {
+            "en": "6 is a quarter of 24. Two gametes of 6 would make 12, not 24 — each gamete needs half of 24."
+          }
+        }
+      ],
+      "confirmFeedback": {
+        "en": "Yes — 12 chromosomes (one from each of the 12 pairs), so 12 + 12 = 24."
+      },
+      "incorrectFeedback": {
+        "en": "Each gamete carries half of the 24 body-cell chromosomes — one from each of the 12 pairs."
+      },
+      "exhaustedFeedback": {
+        "en": "Let's review how halving works across species."
+      },
+      "next": "route-after-transfer"
+    },
+    "route-after-transfer": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-rice": "correct"
+          },
+          "next": "route-finish"
+        },
+        {
+          "when": {
+            "rice-gamete": 24
+          },
+          "next": "coach-transfer-24"
+        },
+        {
+          "when": {
+            "rice-gamete": 48
+          },
+          "next": "coach-transfer-48"
+        }
+      ],
+      "default": "coach-transfer-other"
+    },
+    "coach-transfer-24": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-transfer-24.md",
+      "simulationState": "summary-halving",
+      "scaffold": "direct-explanation",
+      "next": "transfer-rice"
+    },
+    "coach-transfer-48": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-transfer-48.md",
+      "simulationState": "summary-halving",
+      "scaffold": "direct-explanation",
+      "next": "transfer-rice"
+    },
+    "coach-transfer-other": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-transfer-other.md",
+      "simulationState": "summary-halving",
+      "scaffold": "hint",
+      "next": "transfer-rice"
+    },
+    "route-finish": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/fallback-summary.md",
+      "simulationState": "summary-halving",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "summaryRef": "episodes/L03/exit-complete.md",
+      "simulationState": "summary-halving",
+      "outcome": "complete",
+      "evidence": [
+        {
+          "from": "check-gamete-rules",
+          "skillId": "reproduction.gamete-halving-prevents-doubling"
+        },
+        {
+          "from": "check-gamete-rules",
+          "skillId": "reproduction.one-chromosome-per-pair"
+        },
+        {
+          "from": "transfer-rice",
+          "skillId": "reproduction.one-chromosome-per-pair"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "summaryRef": "episodes/L03/exit-supported.md",
+      "simulationState": "summary-halving",
+      "outcome": "supported",
+      "evidence": [
+        {
+          "from": "revise-doubling",
+          "skillId": "reproduction.gamete-halving-prevents-doubling"
+        },
+        {
+          "from": "check-gamete-rules",
+          "skillId": "reproduction.one-chromosome-per-pair"
+        },
+        {
+          "from": "transfer-rice",
+          "skillId": "reproduction.one-chromosome-per-pair"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "summaryRef": "episodes/L03/exit-unresolved.md",
+      "simulationState": "summary-halving",
+      "outcome": "unresolved",
+      "evidence": [
+        {
+          "from": "check-gamete-rules",
+          "skillId": "reproduction.gamete-halving-prevents-doubling"
+        },
+        {
+          "from": "transfer-rice",
+          "skillId": "reproduction.one-chromosome-per-pair"
+        }
+      ]
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "summaryRef": "episodes/L03/exit-skipped.md",
+      "simulationState": "setup-parents",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

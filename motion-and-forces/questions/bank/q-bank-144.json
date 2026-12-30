@@ -1,0 +1,83 @@
+{
+  "id": "q-bank-144",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "friction",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "motion.friction-opposes-coasting",
+    "motion.balanced-push-steady-speed"
+  ],
+  "stem": {
+    "en": "A wooden crate slides right at 3 m/s across a floor where friction pulls left with 25 N. A worker pushes right with 25 N. What happens?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Slows down; push must exceed 25 N"
+      },
+      "isCorrect": false,
+      "misconception": "push-must-beat-friction",
+      "feedback": {
+        "en": "Pushing harder than 25 N would leave a forward net force and speed the crate up. A 25 N push balances friction so speed stays 3 m/s."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Stops at once when forces match"
+      },
+      "isCorrect": false,
+      "misconception": "force-needed-to-keep-moving",
+      "feedback": {
+        "en": "Equal opposite forces give zero net force, which keeps the sliding crate at 3 m/s instead of stopping it."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Speeds up because 25 N pushes it"
+      },
+      "isCorrect": false,
+      "misconception": "no-friction-while-coasting",
+      "feedback": {
+        "en": "The 25 N backward friction cancels the 25 N forward push, leaving zero net force so the crate cannot speed up."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Keeps sliding steadily at 3 m/s"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. 25 N forward balances 25 N backward (net force = 0), so the crate keeps its steady 3 m/s."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The forward 25 N push balances the backward 25 N friction, making the net force 0 N. With zero net force, the moving crate continues at a steady 3 m/s."
+  },
+  "hints": [
+    {
+      "en": "Subtract the 25 N backward friction from the 25 N forward push."
+    }
+  ],
+  "tags": [
+    "friction",
+    "balanced-forces",
+    "steady-speed"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

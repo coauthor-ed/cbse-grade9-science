@@ -1,0 +1,52 @@
+{
+  "type": "socratic-misconception-net@1",
+  "misconceptions": [
+    {
+      "id": "chem.mc.c09-gas-escape-violates-mass-conservation",
+      "disruptsSkill": "chem.c09.ch03.closed-system-mass-conservation-precipitation",
+      "claim": {
+        "en": "When sodium carbonate and ethanoic acid fizz in an open beaker and the scale reading drops, mass is destroyed during the reaction."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "chem.mc.c09-omitting-polyatomic-brackets-preserves-count",
+      "disruptsSkill": "chem.c09.ch03.polyatomic-bracket-subscript-rule",
+      "claim": {
+        "en": "Writing CaOH\u2082 instead of Ca(OH)\u2082 represents one calcium ion bonded to two hydroxide ions."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "chem.mc.c09-circular-orbit-has-zero-acceleration",
+      "disruptsSkill": "chem.c09.ch04.classical-accelerating-electron-radiative-collapse",
+      "claim": {
+        "en": "An electron revolving around the nucleus at constant speed has zero acceleration and would remain stable without Bohr's discrete-orbit postulate."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "chem.mc.c09-potassium-puts-nine-electrons-in-m-shell",
+      "disruptsSkill": "chem.c09.ch04.outer-shell-octet-cap-potassium-calcium",
+      "claim": {
+        "en": "Potassium (Z = 19) has electronic configuration 2, 8, 9 because the M shell can hold up to 2(3)\u00b2 = 18 electrons before the N shell starts filling."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "chem.mc.c09-isotopes-differ-in-chemical-valency",
+      "disruptsSkill": "chem.c09.atom.bohr-shells-isotopes",
+      "claim": {
+        "en": "Isotopes of an element have different chemical valencies because their neutron counts differ."
+      },
+      "rootedIn": {
+        "misconceptionId": "chem.mc.c09-potassium-puts-nine-electrons-in-m-shell",
+        "edgeKind": "conceptual",
+        "callerContext": {
+          "systemName": "atomic-foundations-ox-alpha",
+          "contextNote": "Detour prerequisite"
+        }
+      }
+    }
+  ]
+}

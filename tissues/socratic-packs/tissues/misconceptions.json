@@ -1,0 +1,36 @@
+{
+  "type": "socratic-misconception-net@1",
+  "misconceptions": [
+    {
+      "id": "bio.mc.c09-tree-trunk-nail-rises-with-apical-growth",
+      "disruptsSkill": "bio.c09.ch06.apical-lateral-intercalary-meristem-zones",
+      "claim": {
+        "en": "A nail driven into a young tree trunk at 1 m height rises steadily higher above the ground each year as the tree grows taller."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "bio.mc.c09-xylem-and-phloem-all-cells-must-be-living",
+      "disruptsSkill": "bio.c09.ch06.xylem-phloem-living-dead-vascular-elements",
+      "claim": {
+        "en": "Because transport is an active life process, tracheids and vessels in xylem must remain living nucleated cells to conduct water up a tree."
+      },
+      "rootedIn": {
+        "misconceptionId": "bio.mc.c09-tree-trunk-nail-rises-with-apical-growth",
+        "edgeKind": "conceptual",
+        "callerContext": {
+          "systemName": "tissues",
+          "contextNote": "Detour prerequisite"
+        }
+      }
+    },
+    {
+      "id": "bio.mc.c09-tendons-join-bone-to-bone-at-joints",
+      "disruptsSkill": "bio.c09.ch06.tendon-vs-ligament-areolar-adipose",
+      "claim": {
+        "en": "Tendons are highly elastic cords joining bone to bone across a joint, whereas ligaments attach skeletal muscles to bones."
+      },
+      "rootedIn": null
+    }
+  ]
+}

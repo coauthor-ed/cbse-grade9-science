@@ -1,0 +1,60 @@
+{
+  "id": "q-bank-099",
+  "type": "numeric-value@1",
+  "skills": [
+    "work-energy.power-rate-of-work"
+  ],
+  "difficulty": "medium",
+  "topicId": "power-and-energy-rate",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "An electric hoist does $3000\\ \\mathrm{J}$ of work lifting a crate smoothly in $12\\ \\mathrm{s}$. What is its power, in watts?"
+  },
+  "expectedValue": 250,
+  "tolerance": 1,
+  "unit": "W",
+  "explanation": {
+    "en": "Power is work divided by time: $P = \\dfrac{W}{t} = \\dfrac{3000}{12} = 250\\ \\mathrm{W}$."
+  },
+  "hints": [
+    {
+      "en": "Divide the total work ($3000\\ \\mathrm{J}$) by the time ($12\\ \\mathrm{s}$)."
+    }
+  ],
+  "tags": [
+    "power",
+    "watts"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 3000,
+      "tolerance": 2,
+      "misconception": "power-same-as-work",
+      "feedback": {
+        "en": "$3000$ is the total work in joules, not the power in watts. Divide $3000\\ \\mathrm{J}$ by $12\\ \\mathrm{s}$."
+      }
+    },
+    {
+      "value": 36000,
+      "tolerance": 10,
+      "misconception": "longer-means-more-work",
+      "feedback": {
+        "en": "$36\\,000$ multiplies work by time instead of dividing $W \\div t$."
+      }
+    },
+    {
+      "value": 500,
+      "tolerance": 2,
+      "feedback": {
+        "en": "$500\\ \\mathrm{W}$ over $12\\ \\mathrm{s}$ would do $6000\\ \\mathrm{J}$ of work, twice $3000\\ \\mathrm{J}$."
+      }
+    }
+  ]
+}

@@ -1,0 +1,594 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "phys.c09.kin.motion-graphs.check.v1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.kin.motion-graphs-slope-area",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.kin.motion-graphs-slope-area.check",
+      "variantId": "v1",
+      "skills": [
+        "phys.c09.kin.motion-graphs-slope-area"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "On a position-time (s-t) graph, Bus P is a flat horizontal line at s = 90 m and Bus Q is a flat horizontal line at s = 30 m. Which bus is moving faster?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "Bus P moves faster because its line sits higher on the graph."
+                },
+                "misconceptionId": "phys.mc.c09-high-position-means-high-speed"
+              },
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "Both buses are at rest (velocity = 0), parked at different positions (90 m and 30 m)."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-q",
+                "label": {
+                  "en": "Bus Q moves faster because it is closer to the origin."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "On an s-t graph, height tells you POSITION, whereas SLOPE tells you VELOCITY."
+            },
+            "concreteScaffold": {
+              "en": "A flat horizontal line has slope = Δs / Δt = 0, so position is not changing."
+            },
+            "conciseExplanation": {
+              "en": "Both lines are horizontal (zero slope), meaning both buses are stationary — just parked at different spots (90 m and 30 m)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What does a horizontal line on a position-time graph mean?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The object is at rest (zero velocity)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The object is moving at a high steady speed"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "FuncPlotBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "curveProbe": "baseline-curve",
+          "hideObsText": true,
+          "hideActions": true,
+          "mode": "st",
+          "scenarioTitle": "Two Flat Lines: Bus P (90 m) vs Bus Q (30 m)",
+          "a0": 90,
+          "a1": 90,
+          "b0": 30,
+          "b1": 30,
+          "labelA": "Bus P",
+          "labelB": "Bus Q",
+          "tMax": 10,
+          "sMax": 100,
+          "vehicleKind": "bus"
+        },
+        "revealAction": "secant-tangent"
+      }
+    },
+    {
+      "id": "phys.c09.kin.motion-graphs.check.v2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.kin.motion-graphs-slope-area",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.kin.motion-graphs-slope-area.check",
+      "variantId": "v2",
+      "skills": [
+        "phys.c09.kin.motion-graphs-slope-area"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Car A goes from s = 60 m to s = 100 m in 10 s; Car B goes from s = 0 m to s = 80 m in the same 10 s. Even though A's line stays higher, which car is faster?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "Car A, because its s-t line is higher at every instant."
+                },
+                "misconceptionId": "phys.mc.c09-high-position-means-high-speed"
+              },
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "Car B, because its s-t line is steeper (8 m/s vs 4 m/s)."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-same",
+                "label": {
+                  "en": "Both have the same speed because both lines are straight."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compute the slope Δs / Δt for each car instead of comparing starting heights."
+            },
+            "concreteScaffold": {
+              "en": "Car A: (100 - 60)/10 = 4 m/s. Car B: (80 - 0)/10 = 8 m/s."
+            },
+            "conciseExplanation": {
+              "en": "Speed on an s-t graph is the slope (rate of rise), not vertical height; Car B rises 80 m vs 40 m in 10 s."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "On an s-t graph, what feature shows which object is faster?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The steeper slope (larger Δs/Δt)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The higher vertical position s"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "FuncPlotBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "curveProbe": "baseline-curve",
+          "hideObsText": true,
+          "hideActions": true,
+          "mode": "st",
+          "scenarioTitle": "Car A (60->100 m) vs Car B (0->80 m) in 10 s",
+          "a0": 60,
+          "a1": 100,
+          "b0": 0,
+          "b1": 80,
+          "labelA": "Car A",
+          "labelB": "Car B",
+          "tMax": 10,
+          "sMax": 100
+        },
+        "revealAction": "secant-tangent"
+      }
+    },
+    {
+      "id": "phys.c09.kin.motion-graphs.check.v3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.kin.motion-graphs-slope-area",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.kin.motion-graphs-slope-area.check",
+      "variantId": "v3",
+      "skills": [
+        "phys.c09.kin.motion-graphs-slope-area"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Two runners' s-t graphs cross at (t = 6 s, s = 30 m), with Runner P's line steeper than Runner Q's. What is equal at t = 6 s?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "Their position (both are at 30 m), NOT their speed (P is faster because P's line is steeper)."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "Their instantaneous speed, because their lines intersect at that point."
+                },
+                "misconceptionId": "phys.mc.c09-high-position-means-high-speed"
+              },
+              {
+                "id": "opt-acc",
+                "label": {
+                  "en": "Their acceleration only."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "What do the coordinates (t, s) of an intersection point tell you?"
+            },
+            "concreteScaffold": {
+              "en": "Shared (t = 6 s, s = 30 m) means same place at the same time (overtaking), while different slopes mean different speeds."
+            },
+            "conciseExplanation": {
+              "en": "An intersection on an s-t graph means equal position at that instant (overtaking); speed is the slope, so the steeper line is moving faster."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "When two s-t lines cross, what is definitely the same for both objects?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Their position at that instant"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Their speed"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "FuncPlotBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "curveProbe": "baseline-curve",
+          "hideObsText": true,
+          "hideActions": true,
+          "mode": "st",
+          "scenarioTitle": "Runners P & Q Crossing at (6 s, 30 m)",
+          "a0": 0,
+          "a1": 50,
+          "b0": 18,
+          "b1": 38,
+          "labelA": "Runner P",
+          "labelB": "Runner Q",
+          "tMax": 10,
+          "sMax": 60
+        },
+        "revealAction": "secant-tangent"
+      }
+    },
+    {
+      "id": "phys.c09.kin.motion-graphs.check.v4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.kin.motion-graphs-slope-area",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.kin.motion-graphs-slope-area.check",
+      "variantId": "v4",
+      "skills": [
+        "phys.c09.kin.motion-graphs-slope-area"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A cyclist's velocity-time (v-t) graph is a straight line falling from 15 m/s to 5 m/s in 20 s. What physical quantity does the SLOPE of this v-t line represent?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "Acceleration: (5 - 15) / 20 = -0.5 m/s²."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "Displacement: 200 m in 20 s."
+                },
+                "misconceptionId": "phys.mc.c09-high-position-means-high-speed"
+              },
+              {
+                "id": "opt-vel",
+                "label": {
+                  "en": "Velocity: 10 m/s at 10 s."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check the units of slope on a v-t graph: rise (m/s) divided by run (s)."
+            },
+            "concreteScaffold": {
+              "en": "Δv / Δt = (5 - 15 m/s) / 20 s = -0.5 m/s² (acceleration); displacement is the AREA under the v-t line."
+            },
+            "conciseExplanation": {
+              "en": "On a v-t graph, slope = Δv/Δt gives acceleration (-0.5 m/s²), whereas area under the curve gives displacement."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "On a velocity-time graph, how do you find displacement?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Area under the v-t graph"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Slope of the v-t graph"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "FuncPlotBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "curveProbe": "baseline-curve",
+          "hideObsText": true,
+          "hideActions": true,
+          "mode": "vt",
+          "scenarioTitle": "Cyclist v-t Graph: 15 m/s to 5 m/s in 20 s",
+          "v0": 15,
+          "v1": 5,
+          "tMax": 20,
+          "vMax": 20,
+          "labelA": "Cyclist"
+        },
+        "revealAction": "secant-tangent"
+      }
+    },
+    {
+      "id": "phys.c09.kin.motion-graphs.fork",
+      "cellKind": "fork",
+      "forSkill": "phys.c09.kin.motion-graphs-slope-area",
+      "forMisconception": "phys.mc.c09-high-position-means-high-speed",
+      "skills": [
+        "phys.c09.kin.motion-graphs-slope-area"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Let us check: did you read height instead of slope on the motion graph, or are you unsure how a linear graph's coordinates and slope work in Maths?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know s-t slope is velocity and v-t slope is acceleration."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "local-mc",
+                "label": {
+                  "en": "I thought a higher line or crossing point on an s-t graph means higher/equal speed."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "phys.mc.c09-high-position-means-high-speed"
+                }
+              },
+              {
+                "id": "esc-math-locus",
+                "label": {
+                  "en": "I am unsure how points and constant slope work on a straight-line graph in general."
+                },
+                "route": {
+                  "action": "ESCALATE_ROOT",
+                  "targetMisconceptionId": "math.mc.c09-two-var-has-unique-solution",
+                  "targetSkillId": "math.c09.lineq.two-var-linear-locus",
+                  "edgeKind": "notation",
+                  "cost": 0.5,
+                  "callerContext": {
+                    "systemName": "Intersecting position-time (s-t) graphs of two runners",
+                    "contextNote": "separating shared (t, s) point coordinates from line slope Δs/Δt"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.kin.motion-graphs.refute",
+      "cellKind": "refute",
+      "forSkill": "phys.c09.kin.motion-graphs-slope-area",
+      "forMisconception": "phys.mc.c09-high-position-means-high-speed",
+      "skills": [
+        "phys.c09.kin.motion-graphs-slope-area"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply slope-vs-height back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "On the motion graph, a horizontal line sits at s = 90 m while a tilted line rises from 0 to 80 m. Predict which has larger slope (speed):"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "pred-flat",
+                "label": {
+                  "en": "The higher flat line at 90 m"
+                }
+              },
+              {
+                "id": "pred-tilted",
+                "label": {
+                  "en": "The rising tilted line (larger Δs/Δt)"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Compare the slope (steepness) on the motion graph to compare vertical value against rate of change (slope)."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "FuncPlotBench",
+            "presetId": "motion-graphs",
+            "requiredObservations": [
+              {
+                "controlId": "curveProbe",
+                "value": "secant-tangent"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "State how to read position and velocity from an s-t graph."
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Vertical coordinate gives position s; slope Δs/Δt gives velocity. Intersecting lines share position, not speed."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Higher vertical position always means higher speed."
+                },
+                "misconceptionId": "phys.mc.c09-high-position-means-high-speed"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Height = where the object is; steepness = how fast its position changes."
+            },
+            "concreteScaffold": {
+              "en": "Flat line -> Δs = 0 -> speed = 0, even at s = 90 m."
+            },
+            "conciseExplanation": {
+              "en": "On an s-t graph, height is position and slope Δs/Δt is velocity."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If two s-t lines intersect, what do they share at that instant?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The same position"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The same speed"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-109",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch8",
+  "topicId": "gold-foil-nucleus",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "skills": [
+    "atom.gold-foil-evidence"
+  ],
+  "stem": {
+    "en": "A classmate claims gold foil only let alpha particles through because the foil had tiny pinholes between solid atoms. Which evidence best counters this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Even a continuous sheet 1,000 gold atoms thick let nearly all alpha particles go straight through"
+      },
+      "feedback": {
+        "en": "Right: 1,000 layers of packed solid balls would leave no straight-through path; the empty space is inside the atoms themselves."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Gold atoms are solid balls that shrink when alpha particles approach"
+      },
+      "misconception": "atoms-are-tiny-solids",
+      "feedback": {
+        "en": "Atoms are not solid balls that shrink; they are mostly empty space all the time."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Alpha particles have no electric charge so they ignore gold atoms"
+      },
+      "feedback": {
+        "en": "Alpha particles carry a positive charge, which is why a rare few are strongly repelled by the positive nucleus."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Thomson's jelly atoms absorb alpha particles without flashing"
+      },
+      "misconception": "plum-pudding-atom",
+      "feedback": {
+        "en": "The detector screen flashed brightly straight behind the foil, showing the particles passed through."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A continuous sheet 1,000 atoms thick cannot have straight-through pinholes everywhere; the open space is inside each atom."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

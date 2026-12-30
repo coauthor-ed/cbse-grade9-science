@@ -58,5 +58,21 @@
     "flags": [],
     "reviewedAt": "2026-10-31",
     "reviewedBy": "owner"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/mixtures/pack.json",
+    "targetSkillId": "chem.c09.ch02.colloid-dispersed-phase-tyndall-scattering",
+    "optionMisconceptions": {
+      "b": "chem.mc.c09-true-solution-scatters-tyndall-beam",
+      "c": "chem.mc.c09-true-solution-scatters-tyndall-beam",
+      "d": "chem.mc.c09-true-solution-scatters-tyndall-beam"
+    },
+    "defaultMisconceptionId": "chem.mc.c09-true-solution-scatters-tyndall-beam",
+    "returnCheckCellId": "chem.c09.ch02.tyndall.check.mx2",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "FluidThermoBench": "simulations/workbenches/FluidThermoBench.js",
+      "ChemLabBench": "simulations/workbenches/ChemLabBench.js"
+    }
   }
 }

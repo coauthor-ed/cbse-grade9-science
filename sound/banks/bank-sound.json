@@ -87,7 +87,12 @@
       "difficulty": "easy",
       "weight": 1,
       "estimatedTimeSec": 60,
-      "afterLesson": "lessons/les-02.json"
+      "afterLesson": "lessons/les-02.json",
+      "practice": "daily",
+      "skills": [
+        "sound.media-solids-liquids-gases",
+        "sound.medium-required"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-010.json",
@@ -105,7 +110,11 @@
       "difficulty": "medium",
       "weight": 1,
       "estimatedTimeSec": 75,
-      "afterLesson": "lessons/les-02.json"
+      "afterLesson": "lessons/les-02.json",
+      "practice": "daily",
+      "skills": [
+        "sound.medium-required"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-012.json",
@@ -114,7 +123,12 @@
       "difficulty": "easy",
       "weight": 1,
       "estimatedTimeSec": 75,
-      "afterLesson": "lessons/les-02.json"
+      "afterLesson": "lessons/les-02.json",
+      "practice": "daily",
+      "skills": [
+        "sound.loudness-vs-vacuum",
+        "sound.media-solids-liquids-gases"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-013.json",
@@ -123,7 +137,11 @@
       "difficulty": "easy",
       "weight": 1,
       "estimatedTimeSec": 75,
-      "afterLesson": "lessons/les-02.json"
+      "afterLesson": "lessons/les-02.json",
+      "practice": "daily",
+      "skills": [
+        "sound.medium-required"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-014.json",
@@ -132,7 +150,11 @@
       "difficulty": "easy",
       "weight": 1,
       "estimatedTimeSec": 75,
-      "afterLesson": "lessons/les-02.json"
+      "afterLesson": "lessons/les-02.json",
+      "practice": "daily",
+      "skills": [
+        "sound.media-solids-liquids-gases"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-015.json",
@@ -159,7 +181,11 @@
       "difficulty": "easy",
       "weight": 1,
       "estimatedTimeSec": 60,
-      "afterLesson": "lessons/les-03.json"
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily",
+      "skills": [
+        "sound.disturbance-not-air-travels"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-018.json",
@@ -186,7 +212,12 @@
       "difficulty": "easy",
       "weight": 1,
       "estimatedTimeSec": 90,
-      "afterLesson": "lessons/les-03.json"
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily",
+      "skills": [
+        "sound.disturbance-not-air-travels",
+        "sound.neighbor-handing-on"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-021.json",
@@ -204,7 +235,11 @@
       "difficulty": "medium",
       "weight": 1,
       "estimatedTimeSec": 90,
-      "afterLesson": "lessons/les-03.json"
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily",
+      "skills": [
+        "sound.neighbor-handing-on"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-023.json",
@@ -213,7 +248,12 @@
       "difficulty": "easy",
       "weight": 1,
       "estimatedTimeSec": 60,
-      "afterLesson": "lessons/les-03.json"
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily",
+      "skills": [
+        "sound.disturbance-not-air-travels",
+        "sound.energy-transport-not-matter"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-024.json",
@@ -597,12 +637,152 @@
       "estimatedTimeSec": 210,
       "afterLesson": "lessons/les-07.json",
       "practice": "test"
+    },
+    {
+      "ref": "questions/bank/q-bank-066.json",
+      "type": "mcq-single@2",
+      "topicId": "sound-propagation-and-media",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-02.json",
+      "practice": "daily",
+      "skills": [
+        "sound.medium-required",
+        "sound.loudness-vs-vacuum"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-067.json",
+      "type": "mcq-single@2",
+      "topicId": "sound-propagation-and-media",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-02.json",
+      "practice": "daily",
+      "skills": [
+        "sound.loudness-vs-vacuum",
+        "sound.media-solids-liquids-gases"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-068.json",
+      "type": "mcq-single@2",
+      "topicId": "longitudinal-waves",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily",
+      "skills": [
+        "sound.energy-transport-not-matter",
+        "sound.neighbor-handing-on"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-069.json",
+      "type": "mcq-single@2",
+      "topicId": "longitudinal-waves",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily",
+      "skills": [
+        "sound.energy-transport-not-matter"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-070.json",
+      "type": "mcq-single@2",
+      "topicId": "longitudinal-waves",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily",
+      "skills": [
+        "sound.neighbor-handing-on",
+        "sound.disturbance-not-air-travels"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-071.json",
+      "type": "mcq-single@2",
+      "topicId": "pitch-loudness-and-hearing",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-05.json",
+      "practice": "daily",
+      "skills": [
+        "sound.pitch-vs-frequency",
+        "sound.independent-pitch-loudness"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-072.json",
+      "type": "mcq-single@2",
+      "topicId": "pitch-loudness-and-hearing",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-05.json",
+      "practice": "daily",
+      "skills": [
+        "sound.loudness-vs-amplitude",
+        "sound.independent-pitch-loudness"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-073.json",
+      "type": "mcq-single@2",
+      "topicId": "pitch-loudness-and-hearing",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-05.json",
+      "practice": "daily",
+      "skills": [
+        "sound.independent-pitch-loudness",
+        "sound.pitch-vs-frequency"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-074.json",
+      "type": "mcq-single@2",
+      "topicId": "pitch-loudness-and-hearing",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-05.json",
+      "practice": "daily",
+      "skills": [
+        "sound.loudness-vs-amplitude",
+        "sound.pitch-vs-frequency"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-075.json",
+      "type": "mcq-single@2",
+      "topicId": "pitch-loudness-and-hearing",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-05.json",
+      "practice": "daily",
+      "skills": [
+        "sound.loudness-vs-amplitude",
+        "sound.independent-pitch-loudness",
+        "sound.pitch-vs-frequency"
+      ]
     }
   ],
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-11-19",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
     "reviewedBy": "owner"
   }
 }

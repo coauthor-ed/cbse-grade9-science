@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-112",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-conduction",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "skills": [
+    "ion.water-vs-molten-evidence",
+    "ion.charge-carriers-transfer"
+  ],
+  "stem": {
+    "en": "Sugar dissolves completely in water just like salt, yet sugar water leaves the bulb dark. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Sugar dissolves into neutral molecules with no charged ions to carry current"
+      },
+      "feedback": {
+        "en": "Right: dissolving frees neutral sugar molecules, and neutral particles cannot carry electric charge."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Dissolving any solid in water always lights the bulb"
+      },
+      "misconception": "conducts-because-dissolves",
+      "feedback": {
+        "en": "Sugar water disproves that idea: dissolving alone is not enough without charged ions."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Sugar stops electrons from swimming through the water"
+      },
+      "misconception": "electrons-carry-current-in-salt-water",
+      "feedback": {
+        "en": "Electrons do not swim through water in either solution; salt water conducts because of moving Na⁺ and Cl⁻ ions."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Water can only make ions when mixed with metals"
+      },
+      "misconception": "water-makes-ions",
+      "feedback": {
+        "en": "Water does not make ions at all; it only separates ions that already exist in an ionic crystal."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Sugar is a covalent compound made of neutral molecules, so dissolving it produces no ions and no current."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

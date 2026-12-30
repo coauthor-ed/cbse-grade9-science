@@ -58,5 +58,20 @@
     "reviewedAt": "2026-11-30",
     "reviewedBy": "owner (auto-approve)"
   },
-  "confidence": true
+  "confidence": true,
+  "socraticRemediation": {
+    "packRef": "socratic-packs/atomic-foundations-ox-alpha/pack.json",
+    "targetSkillId": "chem.c09.atom.bohr-shells-isotopes",
+    "optionMisconceptions": {
+      "b": "chem.mc.c09-isotopes-differ-in-chemical-valency",
+      "c": "chem.mc.c09-isotopes-differ-in-chemical-valency"
+    },
+    "defaultMisconceptionId": "chem.mc.c09-isotopes-differ-in-chemical-valency",
+    "returnCheckCellId": "chem.c09.ch04.isotopes.check.at1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "ChemLabBench": "simulations/workbenches/ChemLabBench.js",
+      "AtomNuclearBench": "simulations/workbenches/AtomNuclearBench.js"
+    }
+  }
 }

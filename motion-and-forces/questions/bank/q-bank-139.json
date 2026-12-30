@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-139",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "uniform-circular-motion",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 50,
+  "skills": [
+    "motion.circular-path-release",
+    "motion.tangent-velocity-direction"
+  ],
+  "stem": {
+    "en": "A puck slides in a circle inside a hoop on smooth ice. You lift the hoop up. Where does it go next?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Curves round the old circle"
+      },
+      "isCorrect": false,
+      "misconception": "curved-impetus-continues",
+      "feedback": {
+        "en": "Only the hoop's wall was pushing the puck inward to turn it. With the hoop gone, nothing curves its path."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Straight along the tangent"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. With the hoop removed, nothing changes the puck's direction, so it continues straight along the tangent."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Straight out from the centre"
+      },
+      "isCorrect": false,
+      "misconception": "radial-outward-escape",
+      "feedback": {
+        "en": "Nothing pushes the puck straight out from the centre. It keeps the forward edge direction it had at release."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Curves out in a wide arc"
+      },
+      "isCorrect": false,
+      "misconception": "curved-impetus-continues",
+      "feedback": {
+        "en": "Once no sideways push acts on smooth ice, the path becomes straight immediately along the tangent."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Inside the hoop, the wall constantly turns the puck's velocity. Once lifted, nothing turns it, so the puck slides straight along the tangent."
+  },
+  "hints": [
+    {
+      "en": "Once the hoop is lifted, is anything still pushing the puck sideways?"
+    }
+  ],
+  "tags": [
+    "uniform-circular-motion",
+    "tangent"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

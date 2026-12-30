@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-146",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "friction",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 65,
+  "skills": [
+    "motion.friction-opposes-coasting",
+    "motion.surface-friction-stopping",
+    "motion.balanced-push-steady-speed"
+  ],
+  "stem": {
+    "en": "A cart already slides forward at 2 m/s on tarmac where road friction pulls backward with 28 N and air drag pulls backward with 4 N. What forward push (in N) keeps it moving at a steady 2 m/s?"
+  },
+  "expectedValue": 32,
+  "tolerance": 0.2,
+  "unit": "N",
+  "wrongValues": [
+    {
+      "value": 0,
+      "misconception": "no-friction-while-coasting",
+      "feedback": {
+        "en": "0 N leaves 28 N road friction plus 4 N air drag unbalanced, so the cart slows down and stops instead of keeping 2 m/s."
+      }
+    },
+    {
+      "value": 24,
+      "feedback": {
+        "en": "24 N subtracts air drag from road friction, even though both 28 N and 4 N pull backward against the motion."
+      }
+    },
+    {
+      "value": 28,
+      "feedback": {
+        "en": "28 N balances only the road friction and leaves the 4 N air drag unbalanced — add both backward forces (28 + 4 = 32 N)."
+      }
+    },
+    {
+      "value": 64,
+      "misconception": "push-must-beat-friction",
+      "feedback": {
+        "en": "64 N is twice the 32 N total drag and would speed the cart up instead of holding a steady 2 m/s."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Total backward friction = 28 N + 4 N = 32 N. To keep net force equal to 0 N for steady 2 m/s motion, the forward push must equal 32 N."
+  },
+  "hints": [
+    {
+      "en": "Add both backward forces first, then match that total forward to make net force zero."
+    }
+  ],
+  "tags": [
+    "friction",
+    "balanced-forces",
+    "numeric"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

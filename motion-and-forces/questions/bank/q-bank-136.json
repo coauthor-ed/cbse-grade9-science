@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-136",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "acceleration",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "motion.speed-unit-conversion",
+    "motion.accel-from-readings"
+  ],
+  "stem": {
+    "en": "A van starts from rest and reaches 36 km/h in 5 s on a straight road. What is its average acceleration, in m/s²?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "2 m/s²"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. 36 km/h = 36 × 1000 ÷ 3600 = 10 m/s, so a = (10 - 0) ÷ 5 = 2 m/s²."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "7.2 m/s²"
+      },
+      "isCorrect": false,
+      "misconception": "speed-units-not-converted",
+      "feedback": {
+        "en": "36 ÷ 5 = 7.2 mixes km/h with seconds! Convert 36 km/h to 10 m/s first, then divide by 5 s."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "10 m/s²"
+      },
+      "isCorrect": false,
+      "misconception": "velocity-is-acceleration",
+      "feedback": {
+        "en": "10 m/s is the final velocity after 5 s, not the acceleration. Divide the change (10 - 0) by 5 s."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "0 m/s²"
+      },
+      "isCorrect": false,
+      "misconception": "moving-means-accelerating",
+      "feedback": {
+        "en": "The van's velocity increases from 0 to 10 m/s in 5 s, so its acceleration cannot be zero."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Convert 36 km/h to m/s: 36 × 1000 / 3600 = 10 m/s. Then a = (10 - 0) / 5 = 2 m/s²."
+  },
+  "hints": [
+    {
+      "en": "Convert 36 km/h into m/s before dividing by 5 s."
+    }
+  ],
+  "tags": [
+    "acceleration",
+    "unit-conversion"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

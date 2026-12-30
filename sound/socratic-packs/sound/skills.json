@@ -1,0 +1,159 @@
+{
+  "type": "socratic-skill-dag@1",
+  "skills": [
+    {
+      "id": "phys.c09.sound.longitudinal-wave-relation",
+      "title": {
+        "en": "Longitudinal Compression-Rarefaction Wave Speed v = lambda * nu"
+      },
+      "ncertChapter": "c09-science-chapter-11",
+      "courseCrossLinks": [
+        "iter-2-courses/sound"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "WaveOscillationBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that in a longitudinal sound wave individual medium particles oscillate back and forth locally parallel to propagation without net transport while the compression\u2013rarefaction disturbance advances one wavelength \u03bb per period T = 1/\u03bd at wave speed v = \u03bb / T = \u03bb\u03bd"
+        },
+        "validWhen": {
+          "en": "longitudinal mechanical waves propagating through homogeneous elastic media"
+        },
+        "dependsOnSkills": [
+          "phys.c09.ch11.compression-rarefaction-density-pressure-profile",
+          "math.c09.real.rational-exponent-laws"
+        ],
+        "dependsOnSummary": {
+          "en": "Separates local back-and-forth particle oscillation from wave-pattern propagation speed v = \u03bb\u03bd."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling",
+      "title": {
+        "en": "Decoupling Frequency \u2192 Pitch from Amplitude \u2192 Loudness at Fixed Medium Wave Speed"
+      },
+      "ncertChapter": "c09-science-chapter-11",
+      "courseCrossLinks": [
+        "iter-2-courses/sound"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "WaveOscillationBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "phys.c09.sound.longitudinal-wave-relation",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that vibration frequency \u03bd governs perceived pitch while oscillation amplitude A governs loudness/intensity, and in the same air at fixed temperature both a loud shout and a soft high-pitched whistle travel at the same acoustic speed v (higher \u03bd simply shortens \u03bb = v/\u03bd)"
+        },
+        "validWhen": {
+          "en": "comparing waveforms of musical instruments or voices in a uniform medium"
+        },
+        "dependsOnSkills": [
+          "phys.c09.sound.longitudinal-wave-relation"
+        ],
+        "dependsOnSummary": {
+          "en": "Separates horizontal cycle rate (\u03bd \u2192 pitch) and vertical peak height (A \u2192 loudness) from medium-set speed v."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.ch11.echo-persistence-minimum-distance-17m",
+      "title": {
+        "en": "0.1 s Auditory Persistence and Minimum Obstacle Distance d = v t / 2 \u2248 17.2 m for a Distinct Echo"
+      },
+      "ncertChapter": "c09-science-chapter-11",
+      "courseCrossLinks": [
+        "iter-2-courses/sound"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "WaveOscillationBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that because human sensation of sound persists for ~0.1 s, hearing a distinct echo requires round-trip travel 2d \u2265 v \u00d7 0.1 s, setting minimum obstacle distance d_min = 0.05 v (\u2248 17.2 m in air at 22 \u00b0C where v = 344 m s\u207b\u00b9, and larger on hotter summer days where v is higher)"
+        },
+        "validWhen": {
+          "en": "detecting a separate reflected pulse in air or water"
+        },
+        "dependsOnSkills": [
+          "phys.c09.ch11.medium-state-temperature-sound-speed-dependence",
+          "phys.c09.ch11.acoustic-reflection-equal-angle-law"
+        ],
+        "dependsOnSummary": {
+          "en": "Accounts for round-trip distance 2d against the 0.1 s persistence threshold and temperature-dependent v."
+        }
+      }
+    },
+    {
+      "id": "phys.c11.waves.progressive-wave-phase",
+      "title": {
+        "en": "Progressive Wave Phase and Harmonic Displacement (Class 11 Extension)"
+      },
+      "ncertChapter": "c09-science-chapter-11",
+      "fidelityTier": 2,
+      "knowledgeType": "convention",
+      "instructionalTreatment": "exposition-retrieval",
+      "requires": [
+        {
+          "skillId": "phys.c09.sound.longitudinal-wave-relation",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the Class 9 wave speed relation v = lambda * nu with local particle oscillation"
+        },
+        "validWhen": {
+          "en": "uniform-medium Class 9 sound propagation problems"
+        },
+        "dependsOnSkills": [
+          "phys.c09.sound.longitudinal-wave-relation"
+        ],
+        "dependsOnSummary": {
+          "en": "Uses longitudinal compression-rarefaction propagation before Class 11 phase equations."
+        }
+      }
+    }
+  ]
+}

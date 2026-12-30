@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-076",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "meiosis-and-variation",
+  "bloomLevel": "understand",
+  "practice": "daily",
+  "skills": [
+    "reproduction.gamete-halving-prevents-doubling"
+  ],
+  "stem": {
+    "en": "A dog's body cell has 78 chromosomes. If each dog gamete carried all 78 chromosomes instead of half, how many chromosomes would a puppy and a grand-puppy have?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "156 in the puppy and 312 in the grand-puppy"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes — without halving, 78 + 78 = 156 in the puppy and 156 + 156 = 312 in the grand-puppy."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "78 in the puppy and 78 in the grand-puppy"
+      },
+      "isCorrect": false,
+      "misconception": "chromosomes-auto-trim-to-species-count",
+      "feedback": {
+        "en": "Two 78-chromosome cells do not trim back to 78 when they fuse; their chromosomes add up to 156."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "39 in the puppy and about 20 in the grand-puppy"
+      },
+      "isCorrect": false,
+      "misconception": "reproduction-halves-body-count-each-gen",
+      "feedback": {
+        "en": "Passing full sets adds the counts together rather than halving the body-cell count each generation."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "156 in the puppy, then back to 78 in the grand-puppy"
+      },
+      "isCorrect": false,
+      "misconception": "chromosomes-reset-after-one-generation",
+      "feedback": {
+        "en": "Without halving, two 156-chromosome parents would give 312 in the grand-puppy — it does not reset."
+      }
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-089",
+  "type": "mcq-single@2",
+  "skills": [
+    "work-energy.work-requires-displacement",
+    "work-energy.force-motion-alignment"
+  ],
+  "difficulty": "easy",
+  "topicId": "work-constant-force",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A puck slides $5\\ \\mathrm{m}$ on smooth ice with zero forward push after leaving a stick. What work does a forward push do during that glide?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$0\\ \\mathrm{J}$ (no push acts)"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$5\\ \\mathrm{J}$ from moving"
+      },
+      "isCorrect": false,
+      "misconception": "motion-without-force-is-work",
+      "feedback": {
+        "en": "Motion alone is not enough when $F = 0\\ \\mathrm{N}$. With zero forward force, $W = 0 \\times 5 = 0\\ \\mathrm{J}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Positive work from speed"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Speed keeps the puck moving, yet without an active force pushing it forward, $W = 0\\ \\mathrm{J}$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$1\\ \\mathrm{J}$ on each metre"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "One joule needs a $1\\ \\mathrm{N}$ force over $1\\ \\mathrm{m}$. Here the forward push during the glide is $0\\ \\mathrm{N}$."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "During the smooth glide, the forward push on the puck is $F = 0\\ \\mathrm{N}$. By $W = Fs = 0 \\times 5 = 0\\ \\mathrm{J}$, zero work is done by a forward push while the puck coasts."
+  },
+  "hints": [
+    {
+      "en": "How large is the forward push while the puck slides freely on ice?"
+    }
+  ],
+  "tags": [
+    "zero-work",
+    "ice-puck"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

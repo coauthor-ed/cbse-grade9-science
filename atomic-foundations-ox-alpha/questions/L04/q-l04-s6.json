@@ -4,13 +4,13 @@
   "difficulty": "easy",
   "bloomLevel": "apply",
   "stem": {
-    "en": "An atom is about 10⁻¹⁰ m across and its nucleus is about 10⁻¹⁵ m across. How many times smaller than the atom is the nucleus?"
+    "en": "An atom is about 10\u207b\u00b9\u2070 m across and its nucleus is about 10\u207b\u00b9\u2075 m across. How many times smaller than the atom is the nucleus?"
   },
   "expectedValue": 100000,
   "tolerance": 0,
   "unit": "times",
   "explanation": {
-    "en": "10⁻¹⁰ ÷ 10⁻¹⁵ = 10⁵ = 100,000, which is one lakh. If the atom were a cricket ground 100 m across, the nucleus would be a speck about a millimetre wide at the centre."
+    "en": "10\u207b\u00b9\u2070 \u00f7 10\u207b\u00b9\u2075 = 10\u2075 = 100,000, which is one lakh. If the atom were a cricket ground 100 m across, the nucleus would be a speck about a millimetre wide at the centre."
   },
   "hints": [
     {
@@ -33,22 +33,25 @@
       "value": 5,
       "tol": 0,
       "feedback": {
-        "en": "5 is the power of ten, not the number of times. 10⁵ means 1 followed by five zeros, which is 100,000."
+        "en": "5 is the power of ten, not the number of times. 10\u2075 means 1 followed by five zeros, which is 100,000."
       }
     },
     {
       "value": 25,
       "tol": 0,
       "feedback": {
-        "en": "25 comes from adding the numbers 10 and 15. To divide powers of ten, subtract the powers: 10⁻¹⁰ ÷ 10⁻¹⁵ = 10⁵."
+        "en": "25 comes from adding the numbers 10 and 15. To divide powers of ten, subtract the powers: 10\u207b\u00b9\u2070 \u00f7 10\u207b\u00b9\u2075 = 10\u2075."
       }
     },
     {
       "value": 1e-05,
       "tol": 1e-09,
       "feedback": {
-        "en": "0.00001 is 10⁻⁵, which is what you get when you divide the nucleus by the atom. The question asks how many times smaller the nucleus is, so divide the atom by the nucleus."
+        "en": "0.00001 is 10\u207b\u2075, which is what you get when you divide the nucleus by the atom. The question asks how many times smaller the nucleus is, so divide the atom by the nucleus."
       }
     }
+  ],
+  "skills": [
+    "atom.nucleus-scale-and-hits"
   ]
 }

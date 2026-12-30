@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-116",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-conduction",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "skills": [
+    "ion.charge-carriers-transfer",
+    "ion.water-vs-molten-evidence"
+  ],
+  "stem": {
+    "en": "A white solid melts at 770 °C. It stays dark in the bulb test as a solid, but lights the bulb both when dissolved in water and when melted. What best describes it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "An ionic compound whose ions are locked in the solid and free in both liquids"
+      },
+      "feedback": {
+        "en": "Right: high melting point, dark solid, and conducting solution and melt all match an ionic crystal."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A metal, because only metals can light a bulb"
+      },
+      "misconception": "only-metals-conduct",
+      "feedback": {
+        "en": "Metals conduct as solids too, whereas this solid left the bulb dark."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "A covalent compound like sugar, because anything dissolved in water conducts"
+      },
+      "misconception": "conducts-because-dissolves",
+      "feedback": {
+        "en": "Covalent compounds like sugar melt at low temperatures and do not conduct in water or when melted."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A solid with no ions until water or electrons swim through it"
+      },
+      "misconception": "electrons-carry-current-in-salt-water",
+      "feedback": {
+        "en": "The ions were already in the solid crystal, and moving ions — not swimming electrons — carry charge in the liquid."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "High melting point plus conduction only when dissolved or melted is the signature of an ionic compound whose ions are locked in the solid and free in liquid states."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

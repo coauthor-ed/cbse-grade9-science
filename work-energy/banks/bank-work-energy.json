@@ -15,7 +15,11 @@
       "difficulty": "easy",
       "weight": 1,
       "estimatedTimeSec": 60,
-      "afterLesson": "lessons/les-01.json"
+      "afterLesson": "lessons/les-01.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.work-requires-displacement"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-002.json",
@@ -42,7 +46,12 @@
       "difficulty": "easy",
       "weight": 1,
       "estimatedTimeSec": 90,
-      "afterLesson": "lessons/les-01.json"
+      "afterLesson": "lessons/les-01.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.work-requires-displacement",
+        "work-energy.force-motion-alignment"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-005.json",
@@ -51,7 +60,12 @@
       "difficulty": "medium",
       "weight": 1,
       "estimatedTimeSec": 90,
-      "afterLesson": "lessons/les-01.json"
+      "afterLesson": "lessons/les-01.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.work-requires-displacement",
+        "work-energy.force-motion-alignment"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-006.json",
@@ -60,7 +74,11 @@
       "difficulty": "easy",
       "weight": 1,
       "estimatedTimeSec": 60,
-      "afterLesson": "lessons/les-01.json"
+      "afterLesson": "lessons/les-01.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.force-motion-alignment"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-007.json",
@@ -152,7 +170,11 @@
       "difficulty": "easy",
       "weight": 1,
       "estimatedTimeSec": 60,
-      "afterLesson": "lessons/les-03.json"
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.ke-speed-squared"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-017.json",
@@ -161,7 +183,12 @@
       "difficulty": "easy",
       "weight": 1,
       "estimatedTimeSec": 60,
-      "afterLesson": "lessons/les-03.json"
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.ke-speed-squared",
+        "work-energy.ke-mass-linear"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-018.json",
@@ -197,7 +224,11 @@
       "difficulty": "medium",
       "weight": 1,
       "estimatedTimeSec": 75,
-      "afterLesson": "lessons/les-03.json"
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.ke-speed-squared"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-022.json",
@@ -215,7 +246,11 @@
       "difficulty": "easy",
       "weight": 1,
       "estimatedTimeSec": 60,
-      "afterLesson": "lessons/les-03.json"
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.ke-mass-linear"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-024.json",
@@ -815,12 +850,198 @@
       "estimatedTimeSec": 150,
       "afterLesson": "lessons/les-09.json",
       "practice": "test"
+    },
+    {
+      "ref": "questions/bank/q-bank-088.json",
+      "type": "mcq-single@2",
+      "topicId": "work-constant-force",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-01.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.work-requires-displacement"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-089.json",
+      "type": "mcq-single@2",
+      "topicId": "work-constant-force",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-01.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.work-requires-displacement",
+        "work-energy.force-motion-alignment"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-090.json",
+      "type": "mcq-single@2",
+      "topicId": "work-constant-force",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-01.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.force-motion-alignment"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-091.json",
+      "type": "mcq-single@2",
+      "topicId": "kinetic-energy",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.ke-speed-squared"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-092.json",
+      "type": "numeric-value@1",
+      "topicId": "kinetic-energy",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.ke-speed-squared"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-093.json",
+      "type": "mcq-single@2",
+      "topicId": "kinetic-energy",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.ke-mass-linear"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-094.json",
+      "type": "mcq-single@2",
+      "topicId": "conservation-mechanical-energy",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-05.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.mechanical-energy-conservation"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-095.json",
+      "type": "numeric-value@1",
+      "topicId": "conservation-mechanical-energy",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "afterLesson": "lessons/les-05.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.mechanical-energy-conservation"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-096.json",
+      "type": "mcq-single@2",
+      "topicId": "conservation-mechanical-energy",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-05.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.nonconservative-energy-transfer",
+        "work-energy.mechanical-energy-conservation"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-097.json",
+      "type": "mcq-single@2",
+      "topicId": "conservation-mechanical-energy",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-05.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.nonconservative-energy-transfer"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-098.json",
+      "type": "mcq-single@2",
+      "topicId": "power-and-energy-rate",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-06.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.work-independent-of-time"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-099.json",
+      "type": "numeric-value@1",
+      "topicId": "power-and-energy-rate",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "afterLesson": "lessons/les-06.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.power-rate-of-work"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-100.json",
+      "type": "mcq-single@2",
+      "topicId": "power-and-energy-rate",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-06.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.work-independent-of-time",
+        "work-energy.power-rate-of-work"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-101.json",
+      "type": "mcq-single@2",
+      "topicId": "power-and-energy-rate",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-06.json",
+      "practice": "daily",
+      "skills": [
+        "work-energy.power-rate-of-work",
+        "work-energy.work-independent-of-time"
+      ]
     }
   ],
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-11-19",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
     "reviewedBy": "owner"
   }
 }

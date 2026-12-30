@@ -97,5 +97,20 @@
       }
     }
   ],
-  "correctReasonId": "r2"
+  "correctReasonId": "r2",
+  "socraticRemediation": {
+    "packRef": "socratic-packs/work-energy/pack.json",
+    "targetSkillId": "phys.c09.ch10.gravitational-potential-energy-path-independence",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-zig-zag-stair-path-increases-mgh",
+      "b": "phys.mc.c09-zig-zag-stair-path-increases-mgh",
+      "d": "phys.mc.c09-zig-zag-stair-path-increases-mgh"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-zig-zag-stair-path-increases-mgh",
+    "returnCheckCellId": "phys.c09.ch10.potential-path.check.v2",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js"
+    }
+  }
 }

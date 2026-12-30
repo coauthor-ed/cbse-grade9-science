@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-074",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "diffusion-and-osmosis",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "cells.membrane-selective-flow",
+    "cells.osmosis-direction"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  },
+  "stem": {
+    "en": "A thin membrane separates plain water on the left from strong sugar water on the right. After 30 minutes, the right level is higher. What crossed the membrane?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Only water crossed, with net movement from the plain water to the sugar water."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — sugar stays on the right while net water moves toward the higher-solute side."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Sugar crossed to the left until both sides matched."
+      },
+      "isCorrect": false,
+      "misconception": "solute-crosses-membrane",
+      "feedback": {
+        "en": "Sugar molecules are too large for the pores; only water crosses."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Nothing crossed because the membrane is sealed to liquids."
+      },
+      "isCorrect": false,
+      "misconception": "membrane-sealed",
+      "feedback": {
+        "en": "If nothing crossed, the right level could not have risen."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Water moved from the sugar water to the plain water."
+      },
+      "isCorrect": false,
+      "misconception": "strong-solution-gives-water",
+      "feedback": {
+        "en": "Net water movement into the plain side would raise the left level, not the right."
+      }
+    }
+  ]
+}

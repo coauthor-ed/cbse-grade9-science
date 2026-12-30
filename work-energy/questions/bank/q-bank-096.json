@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-096",
+  "type": "mcq-single@2",
+  "skills": [
+    "work-energy.nonconservative-energy-transfer",
+    "work-energy.mechanical-energy-conservation"
+  ],
+  "difficulty": "medium",
+  "topicId": "conservation-mechanical-energy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A block starts atop a rough slide with $U = 90\\ \\mathrm{J}$ ($K = 0$). Friction turns $25\\ \\mathrm{J}$ into heat. Find $K$ at bottom."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$65\\ \\mathrm{J}$ ($90 - 25$)"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$90\\ \\mathrm{J}$ (none lost)"
+      },
+      "isCorrect": false,
+      "misconception": "mechanical-energy-always-conserved",
+      "feedback": {
+        "en": "Mechanical energy $K + U$ is conserved only when no friction acts. Here $25\\ \\mathrm{J}$ went into heat, leaving $65\\ \\mathrm{J}$ of $K$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$0\\ \\mathrm{J}$ (all destroyed)"
+      },
+      "isCorrect": false,
+      "misconception": "friction-destroys-energy",
+      "feedback": {
+        "en": "Friction transfers $25\\ \\mathrm{J}$ into heat rather than destroying energy; the remaining $90 - 25 = 65\\ \\mathrm{J}$ stays as $K$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$115\\ \\mathrm{J}$ ($90 + 25$)"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Heat comes out of the starting $90\\ \\mathrm{J}$, so subtract $25\\ \\mathrm{J}$ rather than adding it."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Total energy stays $90\\ \\mathrm{J}$: $25\\ \\mathrm{J}$ warms the slide as heat, leaving $K = 90 - 25 = 65\\ \\mathrm{J}$ at the bottom ($U = 0\\ \\mathrm{J}$)."
+  },
+  "hints": [
+    {
+      "en": "Set $K + \\text{heat}$ equal to the starting $90\\ \\mathrm{J}$."
+    }
+  ],
+  "tags": [
+    "friction",
+    "heat",
+    "conservation"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

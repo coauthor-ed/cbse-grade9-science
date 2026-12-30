@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-098",
+  "type": "mcq-single@2",
+  "skills": [
+    "work-energy.work-independent-of-time"
+  ],
+  "difficulty": "easy",
+  "topicId": "power-and-energy-rate",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Two workers lift identical $20\\ \\mathrm{kg}$ sacks up $4\\ \\mathrm{m}$ stairs: A takes $15\\ \\mathrm{s}$, B takes $45\\ \\mathrm{s}$. Compare their work."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A does $3\\times$ work (faster)"
+      },
+      "isCorrect": false,
+      "misconception": "faster-does-more-work",
+      "feedback": {
+        "en": "Climbing faster raises power, not work. Work on the sack depends only on weight and height ($mgh$)."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "B does $3\\times$ work (longer)"
+      },
+      "isCorrect": false,
+      "misconception": "longer-means-more-work",
+      "feedback": {
+        "en": "Taking longer lowers the rate (power), without changing $mgh = 800\\ \\mathrm{J}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both do equal work ($800\\ \\mathrm{J}$)"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Both do zero work"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each sack rose $4\\ \\mathrm{m}$ against gravity, gaining $800\\ \\mathrm{J}$ of gravitational work."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Gravitational work depends only on mass, $g$, and vertical height: $mgh = 800\\ \\mathrm{J}$ for both climbs, regardless of time."
+  },
+  "hints": [
+    {
+      "en": "Does time appear in $W = mgh$?"
+    }
+  ],
+  "tags": [
+    "power",
+    "work-independent-of-time"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

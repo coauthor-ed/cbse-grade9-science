@@ -1,0 +1,733 @@
+{
+  "id": "ep-tissues-l01-division-of-labour",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "Why doesn't adding more identical cells solve every problem?"
+  },
+  "description": {
+    "en": "Predict, test, and compare one cell, an identical clump, a random mix, and grouped tissues to discover why large bodies need division of labour."
+  },
+  "estimatedMinutes": 5,
+  "start": "predict",
+  "skills": [
+    "tissues.identical-clump-limits",
+    "tissues.division-of-labour-tissues"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 16,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skip"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "Includes dedicated targeted coaching explainers for all four competing misconceptions (cell count, every-cell-every-job, outer-position, and random-mix) across revision, multi-select, and transfer.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "promptRef": "episodes/L01/predict.md",
+      "storeAs": "pred",
+      "simulationState": "setup-puzzle",
+      "options": [
+        {
+          "id": "need-groups",
+          "text": {
+            "en": "It will only repeat the same work; new abilities need specialized groups of similar cells."
+          }
+        },
+        {
+          "id": "same-works",
+          "text": {
+            "en": "It will do every job much better because 1,000 cells are stronger than one."
+          }
+        },
+        {
+          "id": "outer-changes",
+          "text": {
+            "en": "Its outer cells will turn into a tough skin on their own to protect the inside."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "pred": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "promptRef": "episodes/L01/reason.md",
+      "storeAs": "why",
+      "simulationState": "setup-puzzle",
+      "options": [
+        {
+          "id": "groups-share-jobs",
+          "text": {
+            "en": "Similar cells grouped for one job work well without switching tasks."
+          }
+        },
+        {
+          "id": "more-is-stronger",
+          "text": {
+            "en": "More cells automatically add up to new abilities and stronger pulls."
+          },
+          "misconception": "tis-cell-count-decides"
+        },
+        {
+          "id": "every-cell-all-jobs",
+          "text": {
+            "en": "Every cell doing every job is best so no job has to wait for another group."
+          },
+          "misconception": "tis-every-cell-every-job"
+        },
+        {
+          "id": "place-changes-cell",
+          "text": {
+            "en": "Sitting on the outside automatically turns a cell into a protective guard."
+          },
+          "misconception": "tis-position-makes-type"
+        },
+        {
+          "id": "any-mix-works",
+          "text": {
+            "en": "Mixing different cell types randomly in one heap gives new abilities."
+          },
+          "misconception": "tis-tissue-any-cell-mix"
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am not sure why."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "why": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "promptRef": "episodes/L01/confidence.md",
+      "storeAs": "conf",
+      "appliesTo": [
+        "pred",
+        "why"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "simulationState": "setup-puzzle",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "pred": "need-groups"
+              },
+              {
+                "why": "groups-share-jobs"
+              }
+            ]
+          },
+          "next": "observe-bodies"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "conf": "high"
+              },
+              {
+                "why": "more-is-stronger"
+              }
+            ]
+          },
+          "next": "refute-count"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "conf": "high"
+              },
+              {
+                "why": "every-cell-all-jobs"
+              }
+            ]
+          },
+          "next": "refute-all-jobs"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "conf": "high"
+              },
+              {
+                "why": "place-changes-cell"
+              }
+            ]
+          },
+          "next": "refute-position"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "conf": "high"
+              },
+              {
+                "why": "any-mix-works"
+              }
+            ]
+          },
+          "next": "refute-mix"
+        }
+      ],
+      "default": "narrow-probe"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/setup-minimal.md",
+      "simulationState": "setup-puzzle",
+      "scaffold": "narrowing",
+      "next": "observe-bodies"
+    },
+    "refute-count": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/refute-count.md",
+      "simulationState": "setup-puzzle",
+      "scaffold": "refutation",
+      "next": "observe-bodies"
+    },
+    "refute-all-jobs": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/refute-all-jobs.md",
+      "simulationState": "setup-puzzle",
+      "scaffold": "refutation",
+      "next": "observe-bodies"
+    },
+    "refute-position": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/refute-position.md",
+      "simulationState": "setup-puzzle",
+      "scaffold": "refutation",
+      "next": "observe-bodies"
+    },
+    "refute-mix": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/refute-mix.md",
+      "simulationState": "setup-puzzle",
+      "scaffold": "refutation",
+      "next": "observe-bodies"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/narrow-probe.md",
+      "simulationState": "setup-puzzle",
+      "scaffold": "narrowing",
+      "next": "observe-bodies"
+    },
+    "observe-bodies": {
+      "kind": "observe",
+      "promptRef": "episodes/L01/observe-bodies.md",
+      "simulationState": "observe-bodies",
+      "requiredObservations": [
+        {
+          "control": "setup",
+          "value": "Identical clump"
+        },
+        {
+          "control": "setup",
+          "value": "Grouped tissues"
+        }
+      ],
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "pred": "need-groups"
+              },
+              {
+                "why": "groups-share-jobs"
+              }
+            ]
+          },
+          "next": "check-requirements"
+        }
+      ],
+      "default": "revise-clump"
+    },
+    "revise-clump": {
+      "kind": "choice",
+      "promptRef": "episodes/L01/revise-clump.md",
+      "storeAs": "clump-rev",
+      "simulationState": "observe-bodies",
+      "correctOptionId": "opt-groups",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "tis-cell-count-decides",
+        "tis-every-cell-every-job",
+        "tis-position-makes-type"
+      ],
+      "confirmFeedback": {
+        "en": "Exactly: more identical cells only repeat the same jobs; specialized groups are needed for new abilities."
+      },
+      "incorrectFeedback": {
+        "en": "Compare the job bars for Identical clump and Grouped tissues and try again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review why identical cells hit a limit in large bodies."
+      },
+      "options": [
+        {
+          "id": "opt-groups",
+          "text": {
+            "en": "Identical cells only repeat the same work; a large body needs specialized groups of similar cells."
+          },
+          "feedback": {
+            "en": "Spot on — only Grouped tissues achieved tight cover, steady food, strong pull, and fast signals."
+          }
+        },
+        {
+          "id": "opt-count",
+          "text": {
+            "en": "A bigger clump of identical cells solves food delivery and movement by sheer numbers."
+          },
+          "misconception": "tis-cell-count-decides",
+          "feedback": {
+            "en": "Adding more identical cells left inner cells starved and pulls cancelling out."
+          }
+        },
+        {
+          "id": "opt-every-job",
+          "text": {
+            "en": "Every cell doing all four jobs works faster because no cell has to wait."
+          },
+          "misconception": "tis-every-cell-every-job",
+          "feedback": {
+            "en": "When every cell tries to do every job, inner food is blocked and movement cancels out."
+          }
+        },
+        {
+          "id": "opt-outer-skin",
+          "text": {
+            "en": "Outer cells in the clump automatically turn into a tough protective skin."
+          },
+          "misconception": "tis-position-makes-type",
+          "feedback": {
+            "en": "Sitting on the outside did not change the outer cells; they stayed amoeba-like."
+          }
+        }
+      ],
+      "next": "route-after-revise"
+    },
+    "route-after-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-clump": "correct"
+          },
+          "next": "check-requirements"
+        },
+        {
+          "when": {
+            "clump-rev": "opt-count"
+          },
+          "next": "coach-count"
+        },
+        {
+          "when": {
+            "clump-rev": "opt-every-job"
+          },
+          "next": "coach-all-jobs"
+        },
+        {
+          "when": {
+            "clump-rev": "opt-outer-skin"
+          },
+          "next": "coach-position"
+        }
+      ],
+      "default": "coach-count"
+    },
+    "coach-count": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-count.md",
+      "simulationState": "coach-clump-fail",
+      "scaffold": "refutation",
+      "next": "revise-clump"
+    },
+    "coach-all-jobs": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-all-jobs.md",
+      "simulationState": "coach-clump-fail",
+      "scaffold": "refutation",
+      "next": "revise-clump"
+    },
+    "coach-position": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-position.md",
+      "simulationState": "coach-outer-same",
+      "scaffold": "refutation",
+      "next": "revise-clump"
+    },
+    "check-requirements": {
+      "kind": "multi",
+      "promptRef": "episodes/L01/check-requirements.md",
+      "storeAs": "req-check",
+      "simulationState": "observe-bodies",
+      "correctOptionIds": [
+        "m-similar",
+        "m-one-job"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "tis-tissue-any-cell-mix",
+        "tis-every-cell-every-job"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on: working tissues group similar cells together so each group focuses on one main job."
+      },
+      "incorrectFeedback": {
+        "en": "Compare Random mix and Grouped tissues in the lab and check your selections."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the two features of a working tissue."
+      },
+      "options": [
+        {
+          "id": "m-similar",
+          "component": "similar",
+          "text": {
+            "en": "Similar cells are grouped together to work as one unit."
+          },
+          "isCorrect": true,
+          "feedback": {
+            "en": "Yes — grouping similar cells closes surface gaps and aligns pulls and signals."
+          }
+        },
+        {
+          "id": "m-one-job",
+          "component": "one-job",
+          "text": {
+            "en": "Each group focuses on one main job instead of switching across all jobs."
+          },
+          "isCorrect": true,
+          "feedback": {
+            "en": "Yes — sharing out jobs lets each group carry out its task well."
+          }
+        },
+        {
+          "id": "m-random-mix",
+          "component": "random-mix",
+          "text": {
+            "en": "Different kinds of cells are mixed randomly so every spot has a bit of everything."
+          },
+          "isCorrect": false,
+          "misconception": "tis-tissue-any-cell-mix",
+          "feedback": {
+            "en": "Randomly mixing unlike cells leaves gaps in the cover and breaks signal chains."
+          }
+        },
+        {
+          "id": "m-all-jobs",
+          "component": "all-jobs",
+          "text": {
+            "en": "Every cell keeps doing protection, movement, and transport on its own."
+          },
+          "isCorrect": false,
+          "misconception": "tis-every-cell-every-job",
+          "feedback": {
+            "en": "If every cell does every job, there is no division of labour and body jobs stall."
+          }
+        }
+      ],
+      "next": "route-after-req"
+    },
+    "route-after-req": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.check-requirements": "correct"
+          },
+          "next": "transfer-tree"
+        },
+        {
+          "when": {
+            "@component.req-check.random-mix": "extra"
+          },
+          "next": "coach-mix"
+        },
+        {
+          "when": {
+            "@component.req-check.all-jobs": "extra"
+          },
+          "next": "coach-req-all-jobs"
+        },
+        {
+          "when": {
+            "@component.req-check.similar": "missing"
+          },
+          "next": "coach-req-missing"
+        },
+        {
+          "when": {
+            "@component.req-check.one-job": "missing"
+          },
+          "next": "coach-req-missing"
+        }
+      ],
+      "default": "coach-req-missing"
+    },
+    "coach-mix": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-mix.md",
+      "simulationState": "coach-mix-fail",
+      "scaffold": "refutation",
+      "next": "check-requirements"
+    },
+    "coach-req-all-jobs": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-req-all-jobs.md",
+      "simulationState": "coach-clump-fail",
+      "scaffold": "refutation",
+      "next": "check-requirements"
+    },
+    "coach-req-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-req-missing.md",
+      "simulationState": "summary-tissues",
+      "scaffold": "narrowing",
+      "next": "check-requirements"
+    },
+    "transfer-tree": {
+      "kind": "choice",
+      "promptRef": "episodes/L01/transfer-tree.md",
+      "storeAs": "tree-xfer",
+      "simulationState": "summary-tissues",
+      "correctOptionId": "t-two-tissues",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "tis-cell-count-decides",
+        "tis-every-cell-every-job",
+        "tis-tissue-any-cell-mix",
+        "tis-position-makes-type"
+      ],
+      "confirmFeedback": {
+        "en": "Right! Separate specialized groups of similar cells carry water up and food across the tree."
+      },
+      "incorrectFeedback": {
+        "en": "Think about which arrangement gave continuous, reliable paths in the body-plan lab."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us summarize how tissues share transport jobs in a plant."
+      },
+      "options": [
+        {
+          "id": "t-two-tissues",
+          "text": {
+            "en": "Separate groups of similar tube-like cells: one tissue for water and another for food."
+          },
+          "feedback": {
+            "en": "Correct — dividing water and food transport into separate tissues lets both run efficiently."
+          }
+        },
+        {
+          "id": "t-more-plain",
+          "text": {
+            "en": "Ten times as many ordinary identical cells packed tightly into the stem."
+          },
+          "misconception": "tis-cell-count-decides",
+          "feedback": {
+            "en": "More ordinary cells still have no specialized transport tubes to carry water to the top."
+          }
+        },
+        {
+          "id": "t-every-cell",
+          "text": {
+            "en": "Every stem cell carrying water, making food, and protecting the bark at once."
+          },
+          "misconception": "tis-every-cell-every-job",
+          "feedback": {
+            "en": "A cell trying to do every job cannot transport water and food efficiently up a tall tree."
+          }
+        },
+        {
+          "id": "t-random-mix",
+          "text": {
+            "en": "Unrelated cell types scattered randomly across the stem without joining into groups."
+          },
+          "misconception": "tis-tissue-any-cell-mix",
+          "feedback": {
+            "en": "Scattered cells cannot form continuous pipes from roots to leaves."
+          }
+        }
+      ],
+      "next": "route-after-transfer"
+    },
+    "route-after-transfer": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-tree": "correct"
+          },
+          "next": "route-exit"
+        },
+        {
+          "when": {
+            "tree-xfer": "t-more-plain"
+          },
+          "next": "coach-xfer-count"
+        },
+        {
+          "when": {
+            "tree-xfer": "t-every-cell"
+          },
+          "next": "coach-xfer-all-jobs"
+        },
+        {
+          "when": {
+            "tree-xfer": "t-random-mix"
+          },
+          "next": "coach-xfer-mix"
+        }
+      ],
+      "default": "coach-xfer-count"
+    },
+    "coach-xfer-count": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-xfer-count.md",
+      "simulationState": "coach-clump-fail",
+      "scaffold": "refutation",
+      "next": "transfer-tree"
+    },
+    "coach-xfer-all-jobs": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-xfer-all-jobs.md",
+      "simulationState": "coach-clump-fail",
+      "scaffold": "refutation",
+      "next": "transfer-tree"
+    },
+    "coach-xfer-mix": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-xfer-mix.md",
+      "simulationState": "coach-mix-fail",
+      "scaffold": "refutation",
+      "next": "transfer-tree"
+    },
+    "route-exit": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "summary-tissues",
+      "evidence": [
+        {
+          "from": "check-requirements",
+          "skillId": "tissues.identical-clump-limits"
+        },
+        {
+          "from": "transfer-tree",
+          "skillId": "tissues.division-of-labour-tissues"
+        }
+      ],
+      "summaryRef": "episodes/L01/exit-complete.md"
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "summary-tissues",
+      "evidence": [
+        {
+          "from": "revise-clump",
+          "skillId": "tissues.identical-clump-limits"
+        },
+        {
+          "from": "check-requirements",
+          "skillId": "tissues.division-of-labour-tissues"
+        },
+        {
+          "from": "transfer-tree",
+          "skillId": "tissues.division-of-labour-tissues"
+        }
+      ],
+      "summaryRef": "episodes/L01/exit-supported.md"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/fallback-summary.md",
+      "simulationState": "summary-tissues",
+      "next": "exit-unresolved"
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "summary-tissues",
+      "evidence": [],
+      "summaryRef": "episodes/L01/exit-unresolved.md"
+    },
+    "exit-skip": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "simulationState": "setup-puzzle",
+      "evidence": [],
+      "summaryRef": "episodes/L01/exit-skip.md"
+    }
+  }
+}

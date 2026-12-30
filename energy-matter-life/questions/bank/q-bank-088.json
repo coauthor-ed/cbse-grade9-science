@@ -1,0 +1,101 @@
+{
+  "id": "q-bank-088",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch13",
+  "topicId": "winds-local-planetary",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "skills": [
+    "energy-matter-life.mountain-valley-circulation"
+  ],
+  "stem": {
+    "en": "In a mountain breeze at night, cool dense air flows down both slopes into the valley. What happens to the relatively warmer air over the valley floor?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It rises gently as cooler, denser air slides underneath it."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Warm air still rises — at night the relatively warmer air sits over the valley floor and rises as cool slope air flows down."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It stops moving completely because there is no sunlight."
+      },
+      "isCorrect": false,
+      "misconception": "no-sun-no-wind",
+      "feedback": {
+        "en": "Even without sunlight, the temperature difference between cool slopes and warmer floor drives a complete circulation loop."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It rushes straight up the slopes as a daytime valley breeze."
+      },
+      "isCorrect": false,
+      "misconception": "breeze-direction-fixed",
+      "feedback": {
+        "en": "At night cool air is moving down the slopes, while warmer air rises above the valley floor."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It sinks into the ground because the slopes are warmer than the floor."
+      },
+      "isCorrect": false,
+      "misconception": "slopes-stay-warmer-at-night",
+      "feedback": {
+        "en": "At night the valley floor is relatively warmer than the cooling slopes, so air over the floor rises."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Cool dense air flowing down the slopes pushes under the relatively warmer valley-floor air, which rises gently."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Warm air rises only during the day when the Sun is out."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The valley floor is always colder than the slopes at night."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The rule that warm air rises still holds at night: as cool, dense air flows down the slopes into the valley, the relatively warmer air over the valley floor rises gently."
+  },
+  "hints": [
+    {
+      "en": "Remember that cool, dense air sinks along the slopes into the valley — what must the warmer air already there do?"
+    }
+  ],
+  "tags": [
+    "mountain-breeze",
+    "convection",
+    "circulation"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

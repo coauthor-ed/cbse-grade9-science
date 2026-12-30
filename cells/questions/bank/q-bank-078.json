@@ -1,0 +1,68 @@
+{
+  "id": "q-bank-078",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "growth-and-cell-division",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "estimatedTimeSec": 75,
+  "skills": [
+    "cells.dna-copy-before-division"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  },
+  "stem": {
+    "en": "Why must a body cell copy its DNA before dividing rather than splitting first and copying afterwards?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "If it split first, each daughter would miss half the chromosomes and lack the template to rebuild them."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — copying first ensures each daughter receives one complete set of instructions."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Splitting first actually works fine; cells only copy first to save time."
+      },
+      "isCorrect": false,
+      "misconception": "mitosis-copy-after-works",
+      "feedback": {
+        "en": "Splitting first leaves each daughter without the missing chromosomes needed as a template."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Copying first is meant to double the chromosome count inside every new body cell."
+      },
+      "isCorrect": false,
+      "misconception": "mitosis-doubles-daughter",
+      "feedback": {
+        "en": "Copying first keeps the count constant after the joined copies separate into two cells."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Body cells only need half the parent's chromosomes to function normally."
+      },
+      "isCorrect": false,
+      "misconception": "cells-mitosis-halves",
+      "feedback": {
+        "en": "Every new body cell needs the full set of chromosomes to carry out its jobs."
+      }
+    }
+  ]
+}

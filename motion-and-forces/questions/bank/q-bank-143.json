@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-143",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "friction",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 50,
+  "skills": [
+    "motion.friction-opposes-coasting",
+    "motion.surface-friction-stopping"
+  ],
+  "stem": {
+    "en": "A girl coasts on a kick scooter at 5 m/s without pushing off. She tries a gravel path and then a smooth marble hall. What happens?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Stops at once on both paths"
+      },
+      "isCorrect": false,
+      "misconception": "force-needed-to-keep-moving",
+      "feedback": {
+        "en": "A coasting scooter does not stop at once when pushing stops; it loses speed bit by bit as friction acts backward."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Glides forever on both paths"
+      },
+      "isCorrect": false,
+      "misconception": "no-friction-while-coasting",
+      "feedback": {
+        "en": "Both gravel and marble exert backward friction on the wheels, so the scooter slows down on both real surfaces."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Slows down on both; rolls farther on marble"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Backward friction slows the scooter on both surfaces, and smoother marble has smaller friction so it coasts farther."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Slows faster on marble than gravel"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Smoother marble exerts less friction than rough gravel, so the scooter loses speed more slowly on marble."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Once pushing stops, backward friction slows the scooter bit by bit on both surfaces. Because marble is smoother than gravel, its friction is smaller and the scooter rolls farther."
+  },
+  "hints": [
+    {
+      "en": "Which surface exerts smaller backward friction on the wheels?"
+    }
+  ],
+  "tags": [
+    "friction",
+    "surfaces",
+    "coasting"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -18,7 +18,10 @@
       "weight": 1,
       "estimatedTimeSec": 60,
       "practice": "daily",
-      "afterLesson": "lessons/les-01.json"
+      "afterLesson": "lessons/les-01.json",
+      "skills": [
+        "tissues.division-of-labour-tissues"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-002.json",
@@ -58,7 +61,10 @@
       "weight": 1,
       "estimatedTimeSec": 75,
       "practice": "daily",
-      "afterLesson": "lessons/les-01.json"
+      "afterLesson": "lessons/les-01.json",
+      "skills": [
+        "tissues.identical-clump-limits"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-006.json",
@@ -78,7 +84,10 @@
       "weight": 1,
       "estimatedTimeSec": 75,
       "practice": "daily",
-      "afterLesson": "lessons/les-01.json"
+      "afterLesson": "lessons/les-01.json",
+      "skills": [
+        "tissues.division-of-labour-tissues"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-008.json",
@@ -759,6 +768,46 @@
       "estimatedTimeSec": 90,
       "practice": "daily",
       "afterLesson": "lessons/les-10.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-076.json",
+      "type": "mcq-single@2",
+      "topicId": "division-of-labour-and-tissue",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 65,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json",
+      "skills": [
+        "tissues.identical-clump-limits"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-077.json",
+      "type": "mcq-single@2",
+      "topicId": "division-of-labour-and-tissue",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 65,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json",
+      "skills": [
+        "tissues.division-of-labour-tissues"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-078.json",
+      "type": "mcq-single@2",
+      "topicId": "division-of-labour-and-tissue",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 65,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json",
+      "skills": [
+        "tissues.identical-clump-limits",
+        "tissues.division-of-labour-tissues"
+      ]
     }
   ],
   "authoring": {

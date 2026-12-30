@@ -1,0 +1,29 @@
+{
+  "type": "skill-catalog@1",
+  "version": "1",
+  "bundleId": "tissues",
+  "skills": [
+    {
+      "id": "tissues.identical-clump-limits",
+      "title": {
+        "en": "Explain why more identical cells do not add new abilities"
+      },
+      "chapterId": "iesc1-ch3",
+      "lessonRef": "lessons/les-01.json",
+      "description": {
+        "en": "Explain why enlarging a clump of identical cells only repeats the same jobs, leaves inner cells starved, and does not automatically specialize outer cells."
+      }
+    },
+    {
+      "id": "tissues.division-of-labour-tissues",
+      "title": {
+        "en": "Explain how grouped similar cells enable division of labour"
+      },
+      "chapterId": "iesc1-ch3",
+      "lessonRef": "lessons/les-01.json",
+      "description": {
+        "en": "Distinguish a working tissue (similar cells grouped for one shared job) from a random mix of unlike cells or generalists doing every job."
+      }
+    }
+  ]
+}

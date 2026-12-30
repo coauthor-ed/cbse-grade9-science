@@ -1,0 +1,644 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "chem.c09.ch01.steam-latent.fork",
+      "cellKind": "fork",
+      "forSkill": "chem.c09.ch01.latent-heat-fusion-vs-vaporisation-energy",
+      "forMisconception": "chem.mc.c09-steam-and-boiling-water-equal-burn",
+      "skills": [
+        "chem.c09.ch01.latent-heat-fusion-vs-vaporisation-energy"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "How did you compare the heat stored in 100 C steam versus 100 C water?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "I slipped on comparing temperature vs stored energy."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "Both are at 100 C, so steam and boiling water carry the exact same heat energy."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "chem.mc.c09-steam-and-boiling-water-equal-burn"
+                }
+              },
+              {
+                "id": "detour",
+                "label": {
+                  "en": "I am also unsure why boiling water stays at 100 C."
+                },
+                "route": {
+                  "action": "ESCALATE_ROOT",
+                  "targetMisconceptionId": "chem.mc.c09-boiling-keeps-raising-temp",
+                  "targetSkillId": "chem.c09.matter.latent-heat-phase-plateau",
+                  "edgeKind": "conceptual",
+                  "cost": 1.0,
+                  "callerContext": {
+                    "systemName": "Latent heat during phase change",
+                    "contextNote": "Connecting constant-T plateau to stored latent heat"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem.c09.ch01.steam-latent.refute",
+      "cellKind": "refute",
+      "forSkill": "chem.c09.ch01.latent-heat-fusion-vs-vaporisation-energy",
+      "forMisconception": "chem.mc.c09-steam-and-boiling-water-equal-burn",
+      "skills": [
+        "chem.c09.ch01.latent-heat-fusion-vs-vaporisation-energy"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Returning to {{systemName}}: apply Steam holds extra latent heat of vaporisation per kg, which it releases upon condensing on skin."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "Which causes a more severe burn on skin: 100 C boiling water or 100 C steam?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "c1",
+                "label": {
+                  "en": "Both cause identical burns because both are 100 C."
+                }
+              },
+              {
+                "id": "c2",
+                "label": {
+                  "en": "100 C steam, because it releases extra latent heat of vaporisation when condensing."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the steam energy bar to compare stored heat in 100 C water versus 100 C steam."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "FluidThermoBench",
+            "presetId": "steam-latent-heat",
+            "requiredObservations": [
+              {
+                "controlId": "processMode",
+                "value": "isothermal-vs-adiabatic"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "Why does 100 C steam burn more severely than 100 C water?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Steam holds extra latent heat of vaporisation per kg, which it releases upon condensing on skin."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Steam has a higher temperature than 100 C."
+                },
+                "misconceptionId": "chem.mc.c09-steam-and-boiling-water-equal-burn"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the orange latent-heat block on top of the water bar."
+            },
+            "concreteScaffold": {
+              "en": "Condensing 1 kg of steam releases ~2260 kJ before cooling even starts."
+            },
+            "conciseExplanation": {
+              "en": "100 C steam stores extra latent heat of vaporisation compared to 100 C water."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does 100 C steam contain more energy per kg than 100 C water?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes — extra latent heat of vaporisation."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No — same temperature means same energy."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem.c09.ch01.steam-latent.check.extra1",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch01.latent-heat-fusion-vs-vaporisation-energy",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch01.steam-latent",
+      "variantId": "extra1",
+      "skills": [
+        "chem.c09.ch01.latent-heat-fusion-vs-vaporisation-energy"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Does 100 C steam contain more energy per kg than 100 C water?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Yes — extra latent heat of vaporisation."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "No — same temperature means same energy."
+                },
+                "misconceptionId": "chem.mc.c09-steam-and-boiling-water-equal-burn"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the orange latent-heat block on top of the water bar."
+            },
+            "concreteScaffold": {
+              "en": "Condensing 1 kg of steam releases ~2260 kJ before cooling even starts."
+            },
+            "conciseExplanation": {
+              "en": "100 C steam stores extra latent heat of vaporisation compared to 100 C water."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does 100 C steam contain more energy per kg than 100 C water?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes — extra latent heat of vaporisation."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No — same temperature means same energy."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "FluidThermoBench",
+        "presetId": "steam-latent-heat",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "isothermal-vs-adiabatic"
+      }
+    },
+    {
+      "id": "chem.c09.ch01.steam-latent.check.extra2",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch01.latent-heat-fusion-vs-vaporisation-energy",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch01.steam-latent",
+      "variantId": "extra2",
+      "skills": [
+        "chem.c09.ch01.latent-heat-fusion-vs-vaporisation-energy"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Quick check: Does 100 C steam contain more energy per kg than 100 C water?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Yes — extra latent heat of vaporisation."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "No — same temperature means same energy."
+                },
+                "misconceptionId": "chem.mc.c09-steam-and-boiling-water-equal-burn"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the orange latent-heat block on top of the water bar."
+            },
+            "concreteScaffold": {
+              "en": "Condensing 1 kg of steam releases ~2260 kJ before cooling even starts."
+            },
+            "conciseExplanation": {
+              "en": "100 C steam stores extra latent heat of vaporisation compared to 100 C water."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does 100 C steam contain more energy per kg than 100 C water?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes — extra latent heat of vaporisation."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No — same temperature means same energy."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "FluidThermoBench",
+        "presetId": "steam-latent-heat",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "isothermal-vs-adiabatic"
+      }
+    },
+    {
+      "id": "chem.c09.ch01.steam-latent.check.extra3",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch01.latent-heat-fusion-vs-vaporisation-energy",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch01.steam-latent",
+      "variantId": "extra3",
+      "skills": [
+        "chem.c09.ch01.latent-heat-fusion-vs-vaporisation-energy"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Apply the same idea: Does 100 C steam contain more energy per kg than 100 C water?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Yes — extra latent heat of vaporisation."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "No — same temperature means same energy."
+                },
+                "misconceptionId": "chem.mc.c09-steam-and-boiling-water-equal-burn"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the orange latent-heat block on top of the water bar."
+            },
+            "concreteScaffold": {
+              "en": "Condensing 1 kg of steam releases ~2260 kJ before cooling even starts."
+            },
+            "conciseExplanation": {
+              "en": "100 C steam stores extra latent heat of vaporisation compared to 100 C water."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does 100 C steam contain more energy per kg than 100 C water?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes — extra latent heat of vaporisation."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No — same temperature means same energy."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "FluidThermoBench",
+        "presetId": "steam-latent-heat",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "isothermal-vs-adiabatic"
+      }
+    },
+    {
+      "id": "chem.c09.ch01.steam-latent.check.sem",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch01.latent-heat-fusion-vs-vaporisation-energy",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch01.steam-latent",
+      "variantId": "sem",
+      "skills": [
+        "chem.c09.ch01.latent-heat-fusion-vs-vaporisation-energy"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In your own words, explain the key principle behind Comparing Particle Energy in Coexisting Ice/Water (273 K) and Water/Steam (373 K)."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "spec-chem-c09-ch01-steam-latent",
+              "prompt": "State the key Class 9 chemistry principle for this concept in one clear sentence.",
+              "rubric": [
+                {
+                  "id": "r1",
+                  "description": {
+                    "en": "Explains Comparing Particle Energy in Coexisting Ice/Water (273 K) and Water/Steam (373 K)"
+                  },
+                  "keywords": [
+                    "constant",
+                    "latent",
+                    "surface",
+                    "mixture",
+                    "solution",
+                    "colloid",
+                    "conserved",
+                    "ratio",
+                    "bracket",
+                    "shell",
+                    "8",
+                    "neutron",
+                    "proton",
+                    "valency"
+                  ],
+                  "label": {
+                    "en": "Comparing Particle Energy in Coexisting Ice/Water (273 K) and Water/Steam (373 K)"
+                  },
+                  "accepted": [
+                    "100 C steam stores extra latent heat of vaporisation compared to 100 C water.",
+                    "constant latent surface mixture solution colloid"
+                  ],
+                  "probe": {
+                    "en": "Compare the orange latent-heat block on top of the water bar."
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "100 C steam stores extra latent heat of vaporisation compared to 100 C water."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-mc",
+                "label": {
+                  "en": "Both are at 100 C, so steam and boiling water carry the exact same heat energy."
+                },
+                "misconceptionId": "chem.mc.c09-steam-and-boiling-water-equal-burn"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I am not sure yet — walk me through it."
+                }
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the orange latent-heat block on top of the water bar."
+            },
+            "concreteScaffold": {
+              "en": "Condensing 1 kg of steam releases ~2260 kJ before cooling even starts."
+            },
+            "conciseExplanation": {
+              "en": "100 C steam stores extra latent heat of vaporisation compared to 100 C water."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does 100 C steam contain more energy per kg than 100 C water?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes — extra latent heat of vaporisation."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No — same temperature means same energy."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "FluidThermoBench",
+        "presetId": "steam-latent-heat",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "isothermal-vs-adiabatic"
+      }
+    },
+    {
+      "id": "chem.c09.ch01.steam-latent.edge",
+      "cellKind": "edge-case",
+      "forSkill": "chem.c09.ch01.latent-heat-fusion-vs-vaporisation-energy",
+      "forMisconception": null,
+      "skills": [
+        "chem.c09.ch01.latent-heat-fusion-vs-vaporisation-energy"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "Why does ice at 0 C cool a drink better than water at 0 C?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Ice absorbs extra latent heat of fusion to melt while staying at 0 C."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Ice is colder than 0 C."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the orange latent-heat block on top of the water bar."
+            },
+            "concreteScaffold": {
+              "en": "Condensing 1 kg of steam releases ~2260 kJ before cooling even starts."
+            },
+            "conciseExplanation": {
+              "en": "100 C steam stores extra latent heat of vaporisation compared to 100 C water."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does 100 C steam contain more energy per kg than 100 C water?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes — extra latent heat of vaporisation."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No — same temperature means same energy."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

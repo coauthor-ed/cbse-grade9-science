@@ -1,0 +1,86 @@
+{
+  "id": "q-bank-074",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "pitch-loudness-and-hearing",
+  "bloomLevel": "analyse",
+  "skills": [
+    "sound.loudness-vs-amplitude",
+    "sound.pitch-vs-frequency"
+  ],
+  "stem": {
+    "en": "A musician plays a thin sitar string gently (440 vibrations per second, tiny swing) and a thick bass string strongly (110 vibrations per second, wide swing). Which statement is true?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The thin string sounds louder because 440 vibrations per second is faster than 110."
+      },
+      "isCorrect": false,
+      "misconception": "higher-frequency-is-louder",
+      "feedback": {
+        "en": "440 vibrations per second sets a higher pitch, not greater loudness; the bass string's wide swing carries more loudness."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The bass string has the higher pitch because its wide swing makes a stronger, louder sound."
+      },
+      "isCorrect": false,
+      "misconception": "louder-means-higher",
+      "feedback": {
+        "en": "A wider swing raises loudness, not pitch; 110 vibrations per second is much lower in pitch than 440."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both strings make the same note because plucking determines loudness and pitch together."
+      },
+      "isCorrect": false,
+      "misconception": "same-pluck-same-pitch",
+      "feedback": {
+        "en": "The thin string vibrates four times as fast (440/s vs 110/s), giving a much higher note, while the strong pluck makes the bass string louder."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The thin string has the higher pitch, while the bass string is louder."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Faster vibration (440/s) gives the thin string higher pitch, while the wider swing gives the bass string greater loudness."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Pitch follows frequency (440 vibrations per second is higher than 110), while loudness follows amplitude (a wide swing is louder than a tiny swing)."
+  },
+  "hints": [
+    {
+      "en": "Compare the vibration rates (440/s vs 110/s) to find the higher pitch."
+    },
+    {
+      "en": "Compare the swing widths (tiny vs wide) to find the louder sound."
+    }
+  ],
+  "tags": [
+    "strings",
+    "pitch",
+    "loudness",
+    "amplitude",
+    "frequency"
+  ],
+  "estimatedTimeSec": 60,
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

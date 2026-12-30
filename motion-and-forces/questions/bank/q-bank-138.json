@@ -1,0 +1,83 @@
+{
+  "id": "q-bank-138",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "acceleration",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "motion.speed-unit-conversion",
+    "motion.velocity-vs-acceleration"
+  ],
+  "stem": {
+    "en": "Bike A cruises at a steady 72 km/h; Bike B climbs from rest to 18 km/h in 2 s. Which has greater acceleration?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Bike A (72 km/h is faster)"
+      },
+      "isCorrect": false,
+      "misconception": "fast-means-accelerating",
+      "feedback": {
+        "en": "Bike A is faster, but its speed stays fixed at 72 km/h (20 m/s), so its change in velocity is zero."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Bike A, a = 20 m/s²"
+      },
+      "isCorrect": false,
+      "misconception": "velocity-is-acceleration",
+      "feedback": {
+        "en": "72 km/h is 20 m/s, which is Bike A's steady velocity — not its acceleration."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Same a, since both move"
+      },
+      "isCorrect": false,
+      "misconception": "moving-means-accelerating",
+      "feedback": {
+        "en": "Bike A's velocity stays constant (a = 0), while Bike B gains 5 m/s in 2 s (a = 2.5 m/s²)."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Bike B (2.5 vs 0 m/s²)"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Bike A cruises steadily (a = 0), while Bike B gains 18 km/h = 5 m/s in 2 s so a = 2.5 m/s²."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Bike A's velocity never changes (a = 0 m/s²). Bike B reaches 18 km/h = 5 m/s from rest in 2 s, giving a = 5 / 2 = 2.5 m/s²."
+  },
+  "hints": [
+    {
+      "en": "Check whose speedometer reading changes, and convert 18 km/h to m/s."
+    }
+  ],
+  "tags": [
+    "acceleration",
+    "steady-speed",
+    "unit-conversion"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

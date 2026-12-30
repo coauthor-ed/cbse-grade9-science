@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-145",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "friction",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "motion.surface-friction-stopping",
+    "motion.balanced-push-steady-speed"
+  ],
+  "stem": {
+    "en": "A spring balance pulls the same block at a steady 2 m/s across wood (reads 6 N) and then across marble (reads 1.5 N). Which statement is right?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Marble friction is 1.5 N (smallest)"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. At steady speed the pull balances friction, so friction is 6 N on wood and 1.5 N on marble."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Friction is under 1.5 N on marble"
+      },
+      "isCorrect": false,
+      "misconception": "push-must-beat-friction",
+      "feedback": {
+        "en": "If friction were smaller than the 1.5 N pull, a forward net force would make the block speed up instead of moving at a steady 2 m/s."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Zero friction acts once sliding"
+      },
+      "isCorrect": false,
+      "misconception": "no-friction-while-coasting",
+      "feedback": {
+        "en": "If friction were zero once moving, any pull would speed the block up; the steady pull equals the sliding friction."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Wood has smaller friction than marble"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Wood needed a 6 N pull to balance friction, whereas marble needed only 1.5 N, so wood has much larger friction."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "When the block moves at a steady 2 m/s, the net force is zero, so the spring balance pull equals the friction on each surface: 6 N on wood and 1.5 N on marble."
+  },
+  "hints": [
+    {
+      "en": "At steady velocity, how does the pull compare with friction?"
+    }
+  ],
+  "tags": [
+    "friction",
+    "spring-balance",
+    "surfaces"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-149",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "first-law-and-inertia",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "motion.vertical-balance-zero-net",
+    "motion.force-changes-velocity-only"
+  ],
+  "stem": {
+    "en": "A 30 N sled glides horizontally across frictionless level ice with no sideways push. Why does its 30 N weight NOT slow the sled down?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Moving objects have no weight"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Earth still pulls the sled down with 30 N whether it sits still or glides — another force cancels it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Weight does slow it down slightly"
+      },
+      "isCorrect": false,
+      "misconception": "weight-acts-as-net-force",
+      "feedback": {
+        "en": "Because the level ice pushes straight up with 30 N, the vertical net force is 0 N and cannot slow the sled."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Ice pushes up 30 N, cancelling weight"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The 30 N upward normal force from the ice cancels the 30 N downward weight, leaving net force = 0 N."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Only a forward push cancels weight"
+      },
+      "isCorrect": false,
+      "misconception": "force-needed-to-keep-moving",
+      "feedback": {
+        "en": "Weight acts straight down, so it is cancelled by the upward push of the ice, not by a sideways forward push."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "On level ice, Earth's 30 N downward pull is balanced by the 30 N upward normal push of the ice. With zero friction and zero sideways push, the total net force is 0 N."
+  },
+  "hints": [
+    {
+      "en": "Which upward force acts on the bottom of the sled?"
+    }
+  ],
+  "tags": [
+    "first-law-of-motion",
+    "balanced-forces",
+    "normal-force"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

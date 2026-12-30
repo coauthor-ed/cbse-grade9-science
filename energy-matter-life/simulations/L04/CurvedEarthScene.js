@@ -44,11 +44,70 @@ const leader = (x0, y0, x1, y1) => `<path d="M${r1(x0)} ${r1(y0)}L${r1(x1)} ${r1
 export class CurvedEarthScene extends SvgScene {
   static WIDTH = 580;
   static HEIGHT = 348;
-  static PORTRAIT_HEIGHT = 444;
+  static PORTRAIT_BREAKPOINT_PX = 420;
+  static PORTRAIT_HEIGHT = 400;
   static BEAT_STEP_MAP = M4;
   static BEAT_MAPS = { 2: M2, 0: SETUP, 1: SETUP, [Number.MAX_SAFE_INTEGER]: SETUP, 4: M4 };
   static ARIA_LABEL = 'Parallel rays from the Sun reach the round Earth. A beam at the equator lights a short patch; the same beam near the pole spreads over a much longer strip of ground.';
-  static CONTROLS = [];
+  static CONTROLS = [
+    {
+      id: 'latitude',
+      type: 'segmented',
+      label: 'Latitude',
+      options: [
+        { value: '0°', label: '0°' },
+        { value: '30°', label: '30°' },
+        { value: '60°', label: '60°' },
+        { value: '80°', label: '80°' },
+      ],
+      value: '0°',
+    },
+  ];
+  static EPISODE_STATES = {
+    'setup-equator': {
+      params: { step: 2, shape: 'round', latitude: '0°' },
+      interactiveControls: [],
+      ariaLabel: 'The Sun shines on the round Earth, showing the equator and cold polar caps with no beam measured yet.',
+    },
+    'observe-latitude': {
+      params: { step: 4, shape: 'round', latitude: '0°' },
+      interactiveControls: ['latitude'],
+      ariaLabel: 'Interactive Earth globe: switch latitude between 0, 30, 60, and 80 degrees to see how much ground one square metre of sunlight covers.',
+      observations: {
+        latitude: {
+          '0°': { en: 'At 0° (the equator), 1 m² of sunlight covers 1 m² of ground — the full share.' },
+          '30°': { en: 'At 30° latitude, 1 m² of sunlight spreads over about 1.15 m² — a little less per square metre.' },
+          '60°': { en: 'At 60° latitude, 1 m² of sunlight spreads over 2 m² — each square metre gets half as much.' },
+          '80°': { en: 'At 80° near the pole, 1 m² of sunlight spreads over about 6 m² — each square metre gets about one sixth.' },
+        },
+      },
+    },
+    'lab-compare-0-60': {
+      params: { step: 3, shape: 'round', latitude: '60°' },
+      interactiveControls: [],
+      ariaLabel: 'Side-by-side comparison of one square metre of sunlight at 0 degrees covering 1 square metre and at 60 degrees spreading over 2 square metres.',
+    },
+    'lab-pole-80': {
+      params: { step: 4, shape: 'round', latitude: '80°' },
+      interactiveControls: [],
+      ariaLabel: 'At 80 degrees latitude near the pole, one square metre of sunlight spreads over about 6 square metres so each square metre gets about one sixth.',
+    },
+    'lab-flat-disc': {
+      params: { step: 4, shape: 'flat', latitude: '60°' },
+      interactiveControls: [],
+      ariaLabel: 'A flat disc facing the Sun squarely receives parallel rays at the same angle everywhere, so 1 square metre of beam covers 1 square metre of ground.',
+    },
+    'lab-distance': {
+      params: { step: 5, shape: 'round', latitude: '60°' },
+      interactiveControls: [],
+      ariaLabel: 'The Sun is about 15 crore km from Earth, while the poles are only a few thousand km farther than the equator.',
+    },
+    'lab-air-path': {
+      params: { step: 6, shape: 'round', latitude: '60°' },
+      interactiveControls: [],
+      ariaLabel: 'A uniform shell of air surrounds Earth; a slanted ray at 60 degrees crosses a longer path through that shell than a direct ray at the equator.',
+    },
+  };
   static WORLDS = {
     round: { label: { en: 'Round Earth' }, params: { shape: 'round', lat: 60 } },
     flat: { label: { en: 'Flat disc facing the Sun' }, params: { shape: 'flat', lat: 60 } },
@@ -62,7 +121,37 @@ export class CurvedEarthScene extends SvgScene {
   }
 
   css() { return CSS; }
-  stageHeight(st) { return st.portrait ? 420 : 324; }
+  stageHeight(st) { return st.portrait ? 380 : 300; }
+
+  _guard(id) {
+    if (Array.isArray(this._episodeInteractiveControls)) {
+      return this._episodeInteractiveControls.includes(id);
+    }
+    return true;
+  }
+
+  getControlValue(id) {
+    if (id === 'latitude') return `${this._lat}°`;
+    if (id === 'shape') return this._shape;
+    if (id === 'step') return this.stepIndex;
+    return undefined;
+  }
+
+  onControlChange(id, value) {
+    if (!this._applyingEpisodeState && !this._guard(id)) return;
+    if (id === 'step') {
+      const s = Number(value);
+      if (Number.isFinite(s)) this.stepIndex = s;
+    } else if (id === 'shape') {
+      if (value === 'round' || value === 'flat') this._shape = value;
+    } else if (id === 'latitude') {
+      const m = String(value).match(/\d+/);
+      if (m) this._lat = Math.max(0, Math.min(89, Number(m[0])));
+    }
+    this.clockReset?.();
+    this.play?.(RUN);
+    this.repaint();
+  }
 
   async setup() {
     this._shape = 'round'; this._lat = 60; this.geo = null;
@@ -70,8 +159,10 @@ export class CurvedEarthScene extends SvgScene {
     this._onClick = (e) => {
       const b = e.target.closest?.('[data-lat]');
       if (!b || !this.root.contains(b)) return;
+      if (!this._guard('latitude')) return;
       this._lat = Number(b.dataset.lat);
       this.clockReset?.(); this.play(RUN); this.repaint();
+      this.recordObservation?.('latitude', `${this._lat}°`);
     };
     this.root.addEventListener('click', this._onClick);
     this.geo = await loadGlobe().catch(() => null);
@@ -86,9 +177,17 @@ export class CurvedEarthScene extends SvgScene {
   busy() { return false; }
 
   applyWorldParams(p = {}) {
+    if (p.step != null && Number.isFinite(Number(p.step))) {
+      this.stepIndex = Number(p.step);
+      if (this.root) this.root.dataset.step = String(this.stepIndex);
+    }
     if (p.shape === 'round' || p.shape === 'flat') this._shape = p.shape;
     if (p.lat != null && Number.isFinite(Number(p.lat))) this._lat = Math.max(0, Math.min(89, Number(p.lat)));
-    this.clockReset?.(); this.play(RUN); this.repaint();
+    if (p.latitude != null) {
+      const m = String(p.latitude).match(/\d+/);
+      if (m) this._lat = Math.max(0, Math.min(89, Number(m[0])));
+    }
+    this.clockReset?.(); this.play?.(RUN); this.repaint();
   }
   worldValues() {
     const o = CurvedEarthScene.outcome({ shape: this._shape, lat: this._lat });
@@ -98,17 +197,17 @@ export class CurvedEarthScene extends SvgScene {
   // ------------------------------------------------------------ layout
   _lay(st) {
     const W = st.W, H = st.H, P = st.portrait, step = this.stepIndex;
-    const g = P ? { cx: step === 6 ? 252 : 228, cy: step === 4 || step === 3 ? 176 : 172, R: step === 6 ? 96 : step === 4 || step === 3 ? 108 : 114, sun: { x: 30, r: 28 }, fs: 26 }
-      : step === 3 || step === 4 ? { cx: 384, cy: 172, R: 112, sun: { x: 50, r: 38 }, fs: 24 }
-        : step === 6 ? { cx: 400, cy: 162, R: 110, sun: { x: 50, r: 38 }, fs: 24 }
-          : { cx: 420, cy: 154, R: 122, sun: { x: 50, r: 38 }, fs: 24 };
-    if (P && step === 0) { g.cy = 138; g.R = 110; }
+    const g = P ? { cx: step === 6 ? 244 : 216, cy: step === 4 || step === 3 ? 156 : 156, R: step === 6 ? 88 : step === 4 || step === 3 ? 96 : 102, sun: { x: 28, r: 26 }, fs: 22 }
+      : step === 3 || step === 4 ? { cx: 384, cy: 152, R: 104, sun: { x: 48, r: 34 }, fs: 22 }
+        : step === 6 ? { cx: 400, cy: 150, R: 98, sun: { x: 48, r: 34 }, fs: 22 }
+          : { cx: 420, cy: 146, R: 112, sun: { x: 48, r: 34 }, fs: 22 };
+    if (P && step === 0) { g.cy = 126; g.R = 96; }
     g.W = W; g.H = H; g.P = P; g.sun.y = g.cy;
     // the whole globe (and the air shell on step 6) stays inside the stage, rim and limb light included
-    g.shell = step === 6 ? (P ? 30 : 34) : 0;
+    g.shell = step === 6 ? (P ? 26 : 30) : 0;
     g.cx = Math.min(g.cx, W - g.R - g.shell - (P ? 14 : 20));
-    g.cy = Math.max(g.cy, g.R + g.shell + 16);
-    g.panel = P ? { x: 10, y: 298, w: W - 20, h: 114 } : { x: 10, y: 202, w: 258, h: 114 };
+    g.cy = Math.max(g.cy, g.R + g.shell + 14);
+    g.panel = P ? { x: 10, y: 266, w: W - 20, h: 104 } : { x: 10, y: 184, w: 258, h: 106 };
     g.flat = step === 4 && this._shape === 'flat';
     return g;
   }
@@ -126,7 +225,7 @@ export class CurvedEarthScene extends SvgScene {
     this._g = g;
     let s = `<defs><clipPath id="ce-stage"><rect width="${W}" height="${H}" rx="18"/></clipPath><clipPath id="ce-disc"><circle cx="${cx}" cy="${cy}" r="${R}"/></clipPath>`
       + `<linearGradient id="ce-space" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:${COL.night}"/><stop offset="1" style="stop-color:${shade(COL.night, 70)}"/></linearGradient></defs>`;
-    s += `<rect width="${W}" height="${H}" rx="18" style="fill:url(#ce-space)"/>`;
+    s += `<rect x="-2" y="-2" width="${W + 4}" height="${H + 4}" style="fill:url(#ce-space)"/>`;
     for (let i = 0; i < 30; i++) s += `<circle cx="${r1(W * (((i * 37) % 97) / 97))}" cy="${r1(H * (((i * 61) % 89) / 89))}" r="${i % 4 ? 1.3 : 2.2}" ${fillS('var(--sim-set-star)', 'opacity:0.8')}/>`;
     // the Sun
     // one Sun, the same small disc with its halo on every step (EmlFlow sun())
@@ -155,13 +254,14 @@ export class CurvedEarthScene extends SvgScene {
     if (step === 0) {
       if (P) {
         // two-line plates below the globe, off it, each with a leader to its place
-        s += `<g data-narr="poles">${leader(84, cy + R + 22, cx - R * 0.45, cy + R * 0.86)}${plate2(118, cy + R + 56, 'Poles:', 'cold all year', fs)}</g>`;
-        s += `<g data-narr="equator">${leader(W - 40, H - 76, cx + R - 6, cy + 6)}${plate2(W - 120, H - 42, 'Equator:', 'warm all year', fs)}</g>`;
+        const pfs = 19;
+        s += `<g data-narr="poles">${leader(82, H - 72, cx - R * 0.45, cy + R * 0.84)}${plate2(86, H - 42, 'Poles:', 'cold all year', pfs)}</g>`;
+        s += `<g data-narr="equator">${leader(W - 44, H - 72, cx + R - 6, cy + 6)}${plate2(W - 92, H - 42, 'Equator:', 'warm all year', pfs)}</g>`;
       } else {
-        const ex = cx - R, pw = 13 * fs * 0.56 + 26, tx = Math.max(pw / 2 + 10, ex - 110), ty = cy + 96;
-        s += `<g data-narr="equator">${leader(tx + 60, ty - 32, ex + 12, cy + 4)}${plate2(tx, ty, 'Equator:', 'warm all year', fs)}</g>`;
+        const ex = cx - R, pw = 13 * fs * 0.56 + 26, tx = Math.max(pw / 2 + 10, ex - 110), ty = Math.min(H - 38, cy + 88);
+        s += `<g data-narr="equator">${leader(tx + 60, ty - 28, ex + 12, cy + 4)}${plate2(tx, ty, 'Equator:', 'warm all year', fs)}</g>`;
         const qw = 20 * fs * 0.56 + 24, qx = Math.max(10, cx - 160 - qw);
-        s += `<g data-narr="poles">${leader(qx + qw - 10, 36, cx - 50, cy - R + 14)}${tag(qx, 34, 'Poles: cold all year', { size: fs, align: 'left' })}</g>`;
+        s += `<g data-narr="poles">${leader(qx + qw - 10, 34, cx - 50, cy - R + 14)}${tag(qx, 32, 'Poles: cold all year', { size: fs, align: 'left' })}</g>`;
       }
     }
     if (step === 1) s += P ? plate2(W / 2, H - 42, 'Sun and Earth', 'not drawn to scale', 24) : tag(W / 2 + 10, H - 24, 'Sun and Earth not drawn to scale', { size: fs - 2 });
@@ -178,11 +278,13 @@ export class CurvedEarthScene extends SvgScene {
       s += this._patch(g, this._lat, 'patch');
       if (!g.flat && this._lat > 0) { const y = this._latY(g, this._lat), xx = R * Math.cos(rad(this._lat)); s += `<path d="M${r1(cx - xx)} ${r1(y)}H${r1(cx + xx)}" style="stroke:var(--sim-ice);stroke-width:2.5;stroke-dasharray:9 8;opacity:0.85"/>`; }
       s += this._panel(g, [this._lat]);
-      over = LATS.map((l, i) => {
-        // landscape: a column at the right edge, 80 at the top and 0 at the bottom, clear of every beam
-        const x = P ? W / 2 + (i - 1.5) * 86 : W - 31, y = P ? 28 : H - 62 - i * 70;
-        return `<button type="button" class="tap btn ce-chip" data-lat="${l}" aria-pressed="${this._lat === l}" style="left:${x}px;top:${y}px${P ? '' : ';min-width:54px;padding:4px 8px;font-size:22px'}">${l}&#176;</button>`;
-      }).join('');
+      if (this._guard('latitude')) {
+        over = LATS.map((l, i) => {
+          // landscape: a column at the right edge, 80 at the top and 0 at the bottom, clear of every beam
+          const x = P ? W / 2 + (i - 1.5) * 82 : W - 31, y = P ? 26 : H - 44 - i * 64;
+          return `<button type="button" class="tap btn ce-chip" data-lat="${l}" aria-pressed="${this._lat === l}" style="left:${x}px;top:${y}px${P ? ';min-height:44px;min-width:66px;font-size:20px' : ';min-height:46px;min-width:54px;padding:4px 8px;font-size:20px'}">${l}\u00b0</button>`;
+        }).join('');
+      }
     }
     if (step === 6) {
       const y60 = this._latY(g, 60), xo = this._limbX(g, y60, R + shell), xi = this._limbX(g, y60);
@@ -242,9 +344,9 @@ export class CurvedEarthScene extends SvgScene {
         + `<path d="M${r1(x0 + 12)} ${gy + 1.5}H${r1(x0 + cellW - 12)}" style="stroke:${glossOf(COL.land, 40)};stroke-width:3;stroke-linecap:round"/>`;
       // the footprint, glowing
       s += `<rect data-narr="footprint" x="${r1(gx)}" y="${gy - 4}" width="${r1(fw)}" height="9" rx="4" ${fillS(glossOf(COL.heat, 25), `stroke:${COL.heat};stroke-width:2`)}/>`;
-      const label = n === 1 && g.flat ? `${areaText(o.area)} m&#178; at ${la}&#176;` : `${la}&#176;: ${areaText(o.area)} m&#178;`;
+      const label = n === 1 && g.flat ? `${areaText(o.area)} m\u00b2 at ${la}\u00b0` : `${la}\u00b0: ${areaText(o.area)} m\u00b2`;
       s += `<text x="${r1(x0 + cellW / 2)}" y="${gy + (P ? 28 : 29)}" text-anchor="middle" style="font:700 ${fs}px var(--sim-font-display, var(--sim-font));fill:${COL.ink}">${label}</text>`;
-      if (n === 1) s += `<text x="${p.x + 14}" y="${p.y + (P ? 24 : 28)}" style="font:700 ${fs}px var(--sim-font-display, var(--sim-font));fill:${COL.ink}${P ? '' : ';font-size:20px'}">${P ? 'each m&#178; gets' : 'each m&#178;:'} ${shareText(o.area)}</text>`;
+      if (n === 1) s += `<text x="${p.x + 14}" y="${p.y + (P ? 24 : 28)}" style="font:700 ${fs}px var(--sim-font-display, var(--sim-font));fill:${COL.ink}${P ? '' : ';font-size:20px'}">${P ? 'each m\u00b2 gets' : 'each m\u00b2:'} ${shareText(o.area)}</text>`;
       const e = rad(90 - (n === 1 && g.flat ? 0 : la)), dx = Math.cos(e), dy = Math.sin(e);
       const room = Math.max(10, gy - p.y - (n === 1 ? (P ? 34 : 40) : 12)), L = Math.min(room / Math.max(0.15, dy), (gx - x0 - 14) / Math.max(0.05, dx), 140);
       this._strips.push({ gx, gy: gy - 4, fw, dx, dy, L, b });

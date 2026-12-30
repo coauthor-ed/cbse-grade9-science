@@ -29,7 +29,8 @@
       "isCorrect": false,
       "feedback": {
         "en": "She does not move away from the centre. The velocity is along the tangent."
-      }
+      },
+      "misconception": "radial-outward-escape"
     },
     {
       "id": "c",
@@ -73,5 +74,8 @@
     "model": "claude-sonnet-5-5",
     "reviewedBy": "owner auto-approve (Q-134)",
     "reviewedAt": "2026-11-19T16:47:12.859Z"
-  }
+  },
+  "skills": [
+    "motion.tangent-velocity-direction"
+  ]
 }

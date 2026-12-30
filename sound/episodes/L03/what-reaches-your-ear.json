@@ -1,0 +1,892 @@
+{
+  "id": "ep-l03-what-reaches-ear",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "What Reaches Your Ear?"
+  },
+  "description": {
+    "en": "Guides learners from predicting what reaches the ear from a vibrating tuning fork, through the marked red air particle, flickering candle, and digital scale tests, to transferring particle-relay energy transport to a drum across a hall."
+  },
+  "estimatedMinutes": 8,
+  "start": "predict",
+  "skills": [
+    "sound.disturbance-not-air-travels",
+    "sound.energy-transport-not-matter",
+    "sound.neighbor-handing-on"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 20,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "rationale": "24 learner-facing nodes cover four pre-observation probes tailored to each particle-flow/wind/mass commitment plus dedicated misconception coaches across revise, evidence-check, and transfer without exceeding 7-10 turns on any path.",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "promptRef": "episodes/L03/predict.md",
+      "storeAs": "prediction",
+      "simulationState": "setup-room",
+      "options": [
+        {
+          "id": "air-beside-fork",
+          "text": {
+            "en": "Air particles from right beside the fork travel all the way across the room to your ear."
+          }
+        },
+        {
+          "id": "steady-wind",
+          "text": {
+            "en": "A steady puff or stream of air blown out by the vibrating prongs."
+          }
+        },
+        {
+          "id": "fork-bits",
+          "text": {
+            "en": "Tiny pieces from the metal of the fork travel across the room to your ear."
+          }
+        },
+        {
+          "id": "energy-only",
+          "text": {
+            "en": "Only energy handed on from neighbour to neighbour through the air."
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet"
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "promptRef": "episodes/L03/reason.md",
+      "storeAs": "reason",
+      "simulationState": "setup-room",
+      "options": [
+        {
+          "id": "same-air-travels",
+          "text": {
+            "en": "For you to hear the fork, the air nudged by the prongs must ride all the way to your eardrum."
+          },
+          "misconception": "sound-carries-the-air-along"
+        },
+        {
+          "id": "prongs-fan-wind",
+          "text": {
+            "en": "Each swing of the prongs pushes out a continuous stream of air across the room like a tiny fan."
+          },
+          "misconception": "sound-is-pushed-air"
+        },
+        {
+          "id": "metal-flakes-carry",
+          "text": {
+            "en": "The vibrating metal slowly sheds invisible specks that travel through air to hit your ear."
+          },
+          "misconception": "sound-carries-bits-of-source"
+        },
+        {
+          "id": "hand-on-like-slinky",
+          "text": {
+            "en": "Each air particle only rocks back and forth in place, passing the push and energy to its neighbours."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am mostly guessing and not sure why."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "promptRef": "episodes/L03/confidence.md",
+      "storeAs": "conf",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "simulationState": "setup-room",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "energy-only",
+            "reason": "hand-on-like-slinky"
+          },
+          "next": "observe"
+        },
+        {
+          "when": {
+            "reason": "same-air-travels",
+            "conf": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-air-trip"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "reason": "same-air-travels"
+              },
+              {
+                "prediction": "air-beside-fork"
+              }
+            ]
+          },
+          "next": "probe-red-air"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "reason": "prongs-fan-wind"
+              },
+              {
+                "prediction": "steady-wind"
+              }
+            ]
+          },
+          "next": "probe-candle-wind"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "reason": "metal-flakes-carry"
+              },
+              {
+                "prediction": "fork-bits"
+              }
+            ]
+          },
+          "next": "probe-weigh-fork"
+        }
+      ],
+      "default": "observe"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/setup-minimal.md",
+      "simulationState": "setup-room",
+      "scaffold": "direct-explanation",
+      "next": "observe"
+    },
+    "refute-air-trip": {
+      "kind": "choice",
+      "promptRef": "episodes/L03/refute-air-trip.md",
+      "storeAs": "air-trip-consequence",
+      "simulationState": "setup-room",
+      "scaffold": "refutation",
+      "options": [
+        {
+          "id": "red-dot-travels",
+          "text": {
+            "en": "The red air dot should travel all the way across the room to the listener."
+          }
+        },
+        {
+          "id": "red-dot-stays",
+          "text": {
+            "en": "The red air dot should rock back and forth around its own spot without travelling across."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "observe"
+    },
+    "probe-red-air": {
+      "kind": "choice",
+      "promptRef": "episodes/L03/probe-red-air.md",
+      "storeAs": "red-air-probe",
+      "simulationState": "setup-room",
+      "scaffold": "narrowing-probe",
+      "options": [
+        {
+          "id": "rocked-in-place",
+          "text": {
+            "en": "It moves only back and forth about its own spot while the pulse goes past."
+          }
+        },
+        {
+          "id": "slid-to-friend",
+          "text": {
+            "en": "The red particle travels all the way across the room to your ear."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe"
+    },
+    "probe-candle-wind": {
+      "kind": "choice",
+      "promptRef": "episodes/L03/probe-candle-wind.md",
+      "storeAs": "candle-probe",
+      "simulationState": "setup-room",
+      "scaffold": "narrowing-probe",
+      "options": [
+        {
+          "id": "lean-steadily-away",
+          "text": {
+            "en": "It should bend steadily away from the fork in a one-way stream."
+          }
+        },
+        {
+          "id": "quiver-both-ways",
+          "text": {
+            "en": "If air only rocks back and forth, the flame should flicker both ways instead."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe"
+    },
+    "probe-weigh-fork": {
+      "kind": "choice",
+      "promptRef": "episodes/L03/probe-weigh-fork.md",
+      "storeAs": "scale-probe",
+      "simulationState": "setup-room",
+      "scaffold": "narrowing-probe",
+      "options": [
+        {
+          "id": "mass-should-drop",
+          "text": {
+            "en": "The scale reading should drop steadily as bits fly off to the ear."
+          }
+        },
+        {
+          "id": "mass-stays-same",
+          "text": {
+            "en": "The reading should stay steady because nothing of the fork breaks off."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe"
+    },
+    "observe": {
+      "kind": "observe",
+      "promptRef": "episodes/L03/observe.md",
+      "simulationState": "observe-room",
+      "requiredObservation": {
+        "control": "test",
+        "value": "Red air",
+        "mode": "ever"
+      },
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "energy-only",
+            "reason": "hand-on-like-slinky"
+          },
+          "next": "causal-relay"
+        }
+      ],
+      "default": "revise-travel-rule"
+    },
+    "revise-travel-rule": {
+      "kind": "choice",
+      "promptRef": "episodes/L03/revise-travel-rule.md",
+      "storeAs": "travel-rule",
+      "simulationState": "summary-red-air",
+      "scaffold": "refutation",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "options": [
+        {
+          "id": "energy-and-push",
+          "text": {
+            "en": "A push and energy hand on from particle to particle to the ear while each particle rocks about its own spot."
+          }
+        },
+        {
+          "id": "red-air-moves",
+          "text": {
+            "en": "The red air particle actually shoots out of its bracket all the way to the ear."
+          },
+          "misconception": "sound-carries-the-air-along",
+          "feedback": {
+            "en": "Look at the red bracket in the picture: the red particle moves slightly left and right inside it and never travels rightward across the room."
+          }
+        },
+        {
+          "id": "fork-fans-wind",
+          "text": {
+            "en": "The vibrating prongs blow a steady stream of air across the room to the listener."
+          },
+          "misconception": "sound-is-pushed-air",
+          "feedback": {
+            "en": "Switch to Candle above: a steady breeze would bend the flame toward the listener, whereas the candle flickers both ways in place."
+          }
+        },
+        {
+          "id": "tiny-fork-dust",
+          "text": {
+            "en": "Invisible pieces break off the metal fork and cross the air to reach your ear."
+          },
+          "misconception": "sound-carries-bits-of-source",
+          "feedback": {
+            "en": "Run Weigh fork above: the digital scale stays locked at 420.0 g (0.0 g lost) while you hear the sound, so no metal travels."
+          }
+        }
+      ],
+      "correctOptionId": "energy-and-push",
+      "confirmFeedback": {
+        "en": "Right—the disturbance and energy travel across from neighbour to neighbour while each air particle rocks in place."
+      },
+      "incorrectFeedback": {
+        "en": "Check the red air bracket, the candle flame, or the scale reading above before picking again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review what all three room tests establish before moving on."
+      },
+      "next": "route-after-revise"
+    },
+    "route-after-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-travel-rule": "correct"
+          },
+          "next": "causal-relay"
+        },
+        {
+          "when": {
+            "travel-rule": "red-air-moves"
+          },
+          "next": "coach-red-air"
+        },
+        {
+          "when": {
+            "travel-rule": "fork-fans-wind"
+          },
+          "next": "coach-candle"
+        },
+        {
+          "when": {
+            "travel-rule": "tiny-fork-dust"
+          },
+          "next": "coach-weigh"
+        }
+      ],
+      "default": "coach-red-air"
+    },
+    "coach-red-air": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-red-air.md",
+      "simulationState": "summary-red-air",
+      "scaffold": "refutation",
+      "next": "revise-travel-rule"
+    },
+    "coach-candle": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-candle.md",
+      "simulationState": "coach-candle",
+      "scaffold": "refutation",
+      "next": "revise-travel-rule"
+    },
+    "coach-weigh": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-weigh.md",
+      "simulationState": "coach-weigh",
+      "scaffold": "refutation",
+      "next": "revise-travel-rule"
+    },
+    "causal-relay": {
+      "kind": "order",
+      "promptRef": "episodes/L03/causal-relay.md",
+      "storeAs": "relay-order",
+      "simulationState": "summary-red-air",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "sound-carries-the-air-along",
+        "sound-is-pushed-air",
+        "sound-carries-bits-of-source"
+      ],
+      "items": [
+        {
+          "id": "prongs-rock",
+          "text": {
+            "en": "The fork prongs vibrate back and forth, nudging the air particles right next to them."
+          }
+        },
+        {
+          "id": "push-neighbours",
+          "text": {
+            "en": "Each air particle rocks to and fro around its own spot, pushing and pulling its neighbour."
+          }
+        },
+        {
+          "id": "chain-passes",
+          "text": {
+            "en": "A travelling disturbance of crowded and spread-out bands moves forward across the room."
+          }
+        },
+        {
+          "id": "eardrum-receives",
+          "text": {
+            "en": "The handed-on push and energy reach the air beside your ear, while the fork keeps all its mass."
+          }
+        }
+      ],
+      "correctOrder": [
+        "prongs-rock",
+        "push-neighbours",
+        "chain-passes",
+        "eardrum-receives"
+      ],
+      "confirmFeedback": {
+        "en": "Exact chain—particles rock locally at each place while the disturbance carries energy smoothly to your ear."
+      },
+      "incorrectFeedback": {
+        "en": "Not quite in causal order yet—let us trace each step from fork to ear."
+      },
+      "exhaustedFeedback": {
+        "en": "Here is the sequence: fork nudges nearby air -> each particle rocks in place passing the push -> disturbance travels across -> energy reaches the ear."
+      },
+      "next": "route-after-relay"
+    },
+    "route-after-relay": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.causal-relay": "correct"
+          },
+          "next": "check-evidence"
+        }
+      ],
+      "default": "coach-relay"
+    },
+    "coach-relay": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-relay.md",
+      "simulationState": "summary-red-air",
+      "scaffold": "direct-explanation",
+      "next": "causal-relay"
+    },
+    "check-evidence": {
+      "kind": "multi",
+      "promptRef": "episodes/L03/check-evidence.md",
+      "storeAs": "evidence-checks",
+      "simulationState": "coach-candle",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "options": [
+        {
+          "id": "flame-symmetric",
+          "component": "candle",
+          "text": {
+            "en": "The candle flame flickers equally both ways, showing no steady stream of air blows to the ear."
+          }
+        },
+        {
+          "id": "scale-unchanged",
+          "component": "scale",
+          "text": {
+            "en": "The vibrating fork keeps the same 420.0 g scale reading, showing no metal leaves the fork."
+          }
+        },
+        {
+          "id": "energy-reaches",
+          "component": "energy",
+          "text": {
+            "en": "Energy travels from neighbour to neighbour while each air particle stays near its spot."
+          }
+        },
+        {
+          "id": "flame-bends-away",
+          "component": "wind-trap",
+          "text": {
+            "en": "The candle flame bends flat rightward because sound is a stream of air blowing across."
+          },
+          "misconception": "sound-is-pushed-air",
+          "feedback": {
+            "en": "Look closely at the flame in Candle: it flickers evenly back and forth around upright rather than blowing rightward."
+          }
+        },
+        {
+          "id": "scale-drops",
+          "component": "mass-trap",
+          "text": {
+            "en": "The digital scale loses mass while ringing because specks break off the fork."
+          },
+          "misconception": "sound-carries-bits-of-source",
+          "feedback": {
+            "en": "Check Weigh fork above: before and after ringing, the scale stays fixed at 420.0 g."
+          }
+        },
+        {
+          "id": "air-travels-across",
+          "component": "air-trap",
+          "text": {
+            "en": "The marked red air particle travels out of its bracket all the way to the ear."
+          },
+          "misconception": "sound-carries-the-air-along",
+          "feedback": {
+            "en": "Look at Red air: the red particle stays inside its bracket the whole time."
+          }
+        }
+      ],
+      "correctOptionIds": [
+        "flame-symmetric",
+        "scale-unchanged",
+        "energy-reaches"
+      ],
+      "confirmFeedback": {
+        "en": "Every test matches up—no wind, no lost fork mass, only energy handed along by air rocking in place."
+      },
+      "incorrectFeedback": {
+        "en": "Compare your selections with Candle, Weigh fork, and Red air above."
+      },
+      "exhaustedFeedback": {
+        "en": "The room tests rule out wind and flying metal, showing only energy travels from neighbour to neighbour."
+      },
+      "next": "route-after-evidence"
+    },
+    "route-after-evidence": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.check-evidence": "correct"
+          },
+          "next": "transfer-drum"
+        },
+        {
+          "when": {
+            "@component.evidence-checks.wind-trap": "extra"
+          },
+          "next": "coach-evidence-candle"
+        },
+        {
+          "when": {
+            "@component.evidence-checks.mass-trap": "extra"
+          },
+          "next": "coach-evidence-weigh"
+        },
+        {
+          "when": {
+            "@component.evidence-checks.air-trap": "extra"
+          },
+          "next": "coach-evidence-red-air"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "@component.evidence-checks.candle": "missing"
+              },
+              {
+                "@component.evidence-checks.scale": "missing"
+              },
+              {
+                "@component.evidence-checks.energy": "missing"
+              }
+            ]
+          },
+          "next": "coach-evidence-missing"
+        }
+      ],
+      "default": "coach-evidence-missing"
+    },
+    "coach-evidence-candle": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-evidence-candle.md",
+      "simulationState": "summary-candle",
+      "scaffold": "refutation",
+      "next": "check-evidence"
+    },
+    "coach-evidence-weigh": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-evidence-weigh.md",
+      "simulationState": "summary-weigh",
+      "scaffold": "refutation",
+      "next": "check-evidence"
+    },
+    "coach-evidence-red-air": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-evidence-red-air.md",
+      "simulationState": "summary-red-air",
+      "scaffold": "refutation",
+      "next": "check-evidence"
+    },
+    "coach-evidence-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-evidence-missing.md",
+      "simulationState": "coach-weigh",
+      "scaffold": "direct-explanation",
+      "next": "check-evidence"
+    },
+    "transfer-drum": {
+      "kind": "choice",
+      "promptRef": "episodes/L03/transfer-drum.md",
+      "storeAs": "drum-transfer",
+      "simulationState": "observe-room",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "sound-carries-the-air-along",
+        "sound-is-pushed-air",
+        "sound-carries-bits-of-source"
+      ],
+      "options": [
+        {
+          "id": "neighbour-energy-chain",
+          "text": {
+            "en": "The drumhead nudges nearby air layers back and forth; each layer stays near its place while handing the push and energy across the hall."
+          }
+        },
+        {
+          "id": "stage-air-travels",
+          "text": {
+            "en": "The air molecules beside the drumhead fly all the way across the hall to the audience's ears."
+          },
+          "misconception": "sound-carries-the-air-along",
+          "feedback": {
+            "en": "Just like the marked red air particle in the room test, air near the stage stays near its place and never travels across the hall."
+          }
+        },
+        {
+          "id": "drum-wind",
+          "text": {
+            "en": "Beating the drum blows a steady stream of air across the hall like a fan."
+          },
+          "misconception": "sound-is-pushed-air",
+          "feedback": {
+            "en": "A nearby candle flickers both ways rather than bending flat down the hall, so no steady wind travels from the drum."
+          }
+        },
+        {
+          "id": "drum-skin-specks",
+          "text": {
+            "en": "Tiny specks flake off the drumskin and carry the beat through the hall to your ears."
+          },
+          "misconception": "sound-carries-bits-of-source",
+          "feedback": {
+            "en": "Like the 420.0 g fork on the bench scale, the drum keeps all its mass—nothing breaks off the source to travel."
+          }
+        }
+      ],
+      "correctOptionId": "neighbour-energy-chain",
+      "confirmFeedback": {
+        "en": "Exactly right—neighbouring air layers rock back and forth in place while handing energy across the hall."
+      },
+      "incorrectFeedback": {
+        "en": "Check which clue from the red particle, candle, and scale rules out matter travelling across the hall."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the core summary on what reaches your ear before moving on."
+      },
+      "next": "route-exit"
+    },
+    "route-exit": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-drum": "correct",
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        },
+        {
+          "when": {
+            "@outcome.transfer-drum": "correct"
+          },
+          "next": "exit-supported"
+        },
+        {
+          "when": {
+            "drum-transfer": "stage-air-travels"
+          },
+          "next": "coach-drum-air"
+        },
+        {
+          "when": {
+            "drum-transfer": "drum-wind"
+          },
+          "next": "coach-drum-wind"
+        },
+        {
+          "when": {
+            "drum-transfer": "drum-skin-specks"
+          },
+          "next": "coach-drum-mass"
+        }
+      ],
+      "default": "coach-drum-air"
+    },
+    "coach-drum-air": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-drum-air.md",
+      "simulationState": "summary-red-air",
+      "scaffold": "refutation",
+      "next": "transfer-drum"
+    },
+    "coach-drum-wind": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-drum-wind.md",
+      "simulationState": "summary-candle",
+      "scaffold": "refutation",
+      "next": "transfer-drum"
+    },
+    "coach-drum-mass": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-drum-mass.md",
+      "simulationState": "summary-weigh",
+      "scaffold": "refutation",
+      "next": "transfer-drum"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/fallback-summary.md",
+      "simulationState": "summary-red-air",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "summary-red-air",
+      "summaryRef": "episodes/L03/exit-summary.md",
+      "evidence": [
+        {
+          "from": "causal-relay",
+          "skillId": "sound.neighbor-handing-on"
+        },
+        {
+          "from": "check-evidence",
+          "skillId": "sound.energy-transport-not-matter"
+        },
+        {
+          "from": "transfer-drum",
+          "skillId": "sound.disturbance-not-air-travels"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "summary-red-air",
+      "summaryRef": "episodes/L03/exit-summary.md",
+      "evidence": [
+        {
+          "from": "causal-relay",
+          "skillId": "sound.neighbor-handing-on"
+        },
+        {
+          "from": "check-evidence",
+          "skillId": "sound.energy-transport-not-matter"
+        },
+        {
+          "from": "transfer-drum",
+          "skillId": "sound.disturbance-not-air-travels"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "summary-red-air",
+      "summaryRef": "episodes/L03/exit-unresolved-summary.md",
+      "evidence": [
+        {
+          "from": "causal-relay",
+          "skillId": "sound.neighbor-handing-on"
+        },
+        {
+          "from": "check-evidence",
+          "skillId": "sound.energy-transport-not-matter"
+        },
+        {
+          "from": "transfer-drum",
+          "skillId": "sound.disturbance-not-air-travels"
+        }
+      ]
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

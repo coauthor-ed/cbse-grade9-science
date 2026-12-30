@@ -1,0 +1,96 @@
+{
+  "version": "2026-12-14",
+  "note": "reproduction L03 Socratic episode misconceptions (synced with docs/misconceptions-science.json).",
+  "ids": [
+    {
+      "id": "gamete-needs-only-half-count",
+      "topic": "genetics",
+      "en": "Any half of a cell's chromosomes makes a working gamete, without needing one from each pair",
+      "example": "any twenty-three chromosomes per gamete",
+      "card": {
+        "title": "Half-by-count gametes",
+        "killedBy": "When gametes take half the chromosomes by count alone, pairs double up or go missing, and almost no fertilised seeds sprout."
+      }
+    },
+    {
+      "id": "chromosomes-auto-trim-to-species-count",
+      "topic": "genetics",
+      "en": "Full-set gametes automatically trim or average back to 46 chromosomes in the child",
+      "example": "46 + 46 staying 46 in child and grandchild",
+      "card": {
+        "title": "Auto-trimming chromosome idea",
+        "killedBy": "When two full 46-chromosome cells fuse, the child gets 92 and the grandchild 184; only halving before fusion keeps 46 steady."
+      }
+    },
+    {
+      "id": "reproduction-halves-body-count-each-gen",
+      "topic": "genetics",
+      "en": "Sexual reproduction cuts the body-cell chromosome count in half every generation",
+      "example": "46 in parents, 23 in child, 12 in grandchild",
+      "card": {
+        "title": "Shrinking-count idea",
+        "killedBy": "Each parent gives half (23), and two halves join to restore the full 46 in the child every generation."
+      }
+    },
+    {
+      "id": "chromosomes-reset-after-one-generation",
+      "topic": "genetics",
+      "en": "Passing full sets doubles the count once to 92, then resets to 46 in the grandchild",
+      "example": "92 in child, then back to 46 in grandchild",
+      "card": {
+        "title": "One-generation-spike idea",
+        "killedBy": "Without halving, two 92-chromosome parents pass 92 each, giving 184 in the grandchild \u2014 the doubling never resets on its own."
+      }
+    },
+    {
+      "id": "gamete-carries-full-body-set",
+      "topic": "genetics",
+      "en": "Gametes carry the full diploid body-cell chromosome count instead of half",
+      "example": "14 chromosomes in a pea gamete when a body cell has 14",
+      "card": {
+        "title": "Full-set gamete idea",
+        "killedBy": "Meiosis separates each chromosome pair so every gamete carries half the diploid count, letting fertilisation restore the species number."
+      }
+    },
+    {
+      "id": "meiosis-doubles-gamete-count",
+      "topic": "genetics",
+      "en": "Gametes end up with double the body-cell chromosome count because chromosomes are copied before meiosis",
+      "example": "28 chromosomes in a pea gamete from a 14-chromosome body cell",
+      "card": {
+        "title": "Doubled-gamete idea",
+        "killedBy": "Although chromosomes are copied once before meiosis, two successive divisions distribute them into four haploid gametes, each with half the original count."
+      }
+    },
+    {
+      "id": "unhalved-growth-is-linear",
+      "topic": "genetics",
+      "en": "Without meiosis, each generation adds one starting body-cell set rather than doubling the previous generation's count",
+      "example": "14, 28, 42, 56 instead of 14, 28, 56, 112",
+      "card": {
+        "title": "Linear chromosome growth",
+        "killedBy": "Each generation fuses two parents that already carry the enlarged count, so the total doubles every generation instead of rising by a fixed step."
+      }
+    },
+    {
+      "id": "chromosomes-double-once-then-hold",
+      "topic": "genetics",
+      "en": "Without meiosis, the chromosome count doubles in the first generation and then stays steady in later generations",
+      "example": "14 to 28 in generation 1, then staying at 28 in generations 2 and 3",
+      "card": {
+        "title": "Single-doubling plateau",
+        "killedBy": "Without halving, each new generation inherits full sets from two parents of the previous generation, so doubling continues every generation."
+      }
+    },
+    {
+      "id": "only-last-generation-is-extra",
+      "topic": "genetics",
+      "en": "Only the jump in the final generation counts as the extra chromosomes compared to a normal diploid cell",
+      "example": "112 - 56 = 56 extra chromosomes instead of 112 - 14 = 98",
+      "card": {
+        "title": "Last-generation-only excess",
+        "killedBy": "The total excess above a normal diploid cell includes the doubling accumulated across all generations, not only the last generation's jump."
+      }
+    }
+  ]
+}

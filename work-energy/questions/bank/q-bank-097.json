@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-097",
+  "type": "mcq-single@2",
+  "skills": [
+    "work-energy.nonconservative-energy-transfer"
+  ],
+  "difficulty": "easy",
+  "topicId": "conservation-mechanical-energy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A pendulum swings in air and slowly stops at its lowest point. What happened to its mechanical energy?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Used up and vanished"
+      },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": {
+        "en": "Energy never vanishes into nothing: air resistance and support friction turned it into heat in the air and pivot."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Stayed equal to start"
+      },
+      "isCorrect": false,
+      "misconception": "mechanical-energy-always-conserved",
+      "feedback": {
+        "en": "At rest at the bottom both $K$ and $U$ are zero, so mechanical energy $K + U$ dropped because friction acted."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Destroyed by friction"
+      },
+      "isCorrect": false,
+      "misconception": "friction-destroys-energy",
+      "feedback": {
+        "en": "Friction cannot destroy energy — it converts mechanical energy into thermal energy (heat)."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Turned into heat"
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Air resistance and friction at the support convert the pendulum's mechanical energy into heat, leaving total energy conserved even though $K + U$ drops to zero."
+  },
+  "hints": [
+    {
+      "en": "Where does energy go when friction slows a moving object?"
+    }
+  ],
+  "tags": [
+    "pendulum",
+    "air-resistance",
+    "heat"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

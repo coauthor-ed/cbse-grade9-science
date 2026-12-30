@@ -48,11 +48,11 @@
   ],
   "correctOptionId": "c",
   "explanation": {
-    "en": "B's wave has a frequency of 400 Hz and A's has 200 Hz. In the same air, both travel at the same speed. Since v = λ × ν, doubling the frequency halves the wavelength."
+    "en": "B's wave has a frequency of 400 Hz and A's has 200 Hz. In the same air, both travel at the same speed. Since v = \u03bb \u00d7 \u03bd, doubling the frequency halves the wavelength."
   },
   "hints": [
     {
-      "en": "Use v = λ × ν. Which of the three stays the same in the same air?"
+      "en": "Use v = \u03bb \u00d7 \u03bd. Which of the three stays the same in the same air?"
     },
     {
       "en": "If the speed stays the same and the frequency doubles, what happens to the wavelength?"
@@ -97,5 +97,20 @@
       }
     }
   ],
-  "correctReasonId": "r1"
+  "correctReasonId": "r1",
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sound/pack.json",
+    "targetSkillId": "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed",
+      "b": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed",
+      "d": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed",
+    "returnCheckCellId": "phys.c09.ch11.pitch-loudness.check.v1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "WaveOscillationBench": "simulations/workbenches/WaveOscillationBench.js"
+    }
+  }
 }

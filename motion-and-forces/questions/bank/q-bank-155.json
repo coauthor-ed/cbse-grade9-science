@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-155",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "gravitational-force",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 50,
+  "skills": [
+    "motion.mutual-gravity-pair",
+    "motion.equal-force-unequal-accel"
+  ],
+  "stem": {
+    "en": "A 0.3 kg apple falls from a branch toward the Earth. If the Earth pulls the apple downward with 3 N, what force does the apple exert on the Earth?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "3 N upward"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right! By Newton's third law, the apple pulls the Earth upward with an equal 3 N force."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Much less than 3 N upward, because the apple is tiny"
+      },
+      "isCorrect": false,
+      "misconception": "bigger-object-bigger-force",
+      "feedback": {
+        "en": "Mass changes acceleration, not the size of the force pair — both pulls are 3 N."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "0 N, because only planets exert gravity"
+      },
+      "isCorrect": false,
+      "misconception": "smaller-partner-exerts-no-force",
+      "feedback": {
+        "en": "Every mass pulls back on its partner; the apple pulls the Earth with 3 N."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Almost 0 N upward, because equal 3 N pulls would give Earth and apple the same acceleration"
+      },
+      "isCorrect": false,
+      "misconception": "same-force-same-acceleration",
+      "feedback": {
+        "en": "Equal 3 N forces do not produce equal accelerations — Earth's huge mass makes its acceleration tiny even under a 3 N pull."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The Earth and the apple form a third-law force pair: Earth pulls the apple down with 3 N, and the apple pulls the Earth up with 3 N."
+  },
+  "hints": [
+    {
+      "en": "Think of Newton's third law for non-contact gravitational pairs."
+    }
+  ],
+  "tags": [
+    "third-law-of-motion",
+    "gravitational-force"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

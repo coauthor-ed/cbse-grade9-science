@@ -1,0 +1,30 @@
+{
+  "type": "socratic-pack@1",
+  "packId": "mixtures-c09",
+  "title": {
+    "en": "Class 9 Chemistry: Matter, Mixtures & Solutions"
+  },
+  "fidelityTierLabels": {
+    "1": "Class 9\u201310 Secondary Intuition & Macroscopic Model",
+    "2": "Class 11\u201312 Core NCERT Operational & Mechanistic Model",
+    "3": "Class 11\u201312 Formal Calculus, Quantum & Thermodynamic Model"
+  },
+  "detourBudgetDefaults": {
+    "maxEdgeCost": 2.5,
+    "maxElapsedMs": 210000,
+    "maxFailedRepairAttempts": 2,
+    "enforceFidelityCeiling": true
+  },
+  "refs": {
+    "skills": "skills.json",
+    "misconceptions": "misconceptions.json",
+    "workbenches": "workbenches.json",
+    "cells": [
+      "cells/chem-c09-ch01-phase-plateau.json",
+      "cells/chem-c09-ch01-steam-latent.json",
+      "cells/chem-c09-ch02-mass-percent.json",
+      "cells/chem-c09-ch02-purity.json",
+      "cells/chem-c09-ch02-tyndall.json"
+    ]
+  }
+}

@@ -1,0 +1,487 @@
+{
+  "id": "q-l03-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch5",
+  "topicId": "crystallization-yield",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Cooling crystallization yield"
+  },
+  "stem": {
+    "en": "In a purification lab, a student prepares a hot saturated solution of copper sulfate in a beaker of hot water, filters it hot to remove insoluble grit, and then cools the clear filtrate in an ice bath so pure blue crystals grow while trace soluble impurities stay dissolved.\n\n- Mass of hot water used: {{p.mWater}} g\n- Solubility at ${{p.tHot}}\\,^\\circ\\text{C}$ (hot): {{p.sHot}} g per {{p.ref}} g of water\n- Solubility at ${{p.tCold}}\\,^\\circ\\text{C}$ (cooled): {{p.sCold}} g per {{p.ref}} g of water\n\n> **Definitions:** A saturated solution holds the maximum solute given by its solubility at that temperature: $m = \\dfrac{S}{{{p.ref}}} \\times m_{\\text{water}}$. When cooled from ${{p.tHot}}\\,^\\circ\\text{C}$ to ${{p.tCold}}\\,^\\circ\\text{C}$, the cooled liquid stays saturated at ${{p.tCold}}\\,^\\circ\\text{C}$ and any excess solute forms pure crystals."
+  },
+  "hero": {
+    "en": "cooling dish and solubility curve"
+  },
+  "params": {
+    "mWater": 250,
+    "tHot": 80,
+    "sHot": 60,
+    "tCold": 20,
+    "sCold": 20,
+    "ref": 100
+  },
+  "simulation": {
+    "src": "simulations/L03/CoolingYieldScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The student makes a saturated copper sulfate solution in ${{p.mWater}}\\text{ g}$ of hot water at ${{p.tHot}}\\,^\\circ\\text{C}$, where the solubility is ${{p.sHot}}\\text{ g}$ per ${{p.ref}}\\text{ g}$ of water."
+      },
+      "ask": {
+        "en": "How do you find the mass of copper sulfate dissolved initially in the hot water?"
+      },
+      "options": [
+        {
+          "id": "useHotPer100Directly",
+          "method": "useHotPer100Directly",
+          "kind": "trap",
+          "misconception": "solubility-unscaled-per-100g",
+          "label": {
+            "en": "Take the hot solubility (${{p.sHot}}\\text{ g}$ per ${{p.ref}}\\text{ g}$ water) directly as the mass dissolved"
+          },
+          "work": [
+            {
+              "en": "Read the hot solubility table value: $S_{\\text{hot}} = {{p.sHot}}\\text{ g}$"
+            },
+            {
+              "en": "Use ${{p.sHot}}\\text{ g}$ directly for the ${{p.mWater}}\\text{ g}$ beaker"
+            },
+            {
+              "en": "Claimed hot dissolved mass $= {{claim.mHot}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "It says ${{claim.mHot}}\\text{ g}$ of copper sulfate is dissolved in the hot water."
+          },
+          "contradiction": {
+            "en": "The solubility ${{p.sHot}}\\text{ g}$ is the limit for ${{p.ref}}\\text{ g}$ of water, not for ${{p.mWater}}\\text{ g}$ of water. Scaling to ${{p.mWater}}\\text{ g}$ of water gives $({{p.sHot}} \\div {{p.ref}}) \\times {{p.mWater}} = {{truth.mHot}}\\text{ g}$, not ${{claim.mHot}}\\text{ g}$."
+          }
+        },
+        {
+          "id": "scaleHotSolubility",
+          "method": "scaleHotSolubility",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the hot solubility (${{p.sHot}}\\text{ g}$ per ${{p.ref}}\\text{ g}$ water) by the water factor $({{p.mWater}} \\div {{p.ref}})$"
+          },
+          "work": [
+            {
+              "en": "Use $m_{\\text{hot}} = \\dfrac{S_{\\text{hot}}}{{{p.ref}}} \\times m_{\\text{water}}$"
+            },
+            {
+              "en": "Substitute values: $\\dfrac{{{p.sHot}}}{{{p.ref}}} \\times {{p.mWater}}$"
+            },
+            {
+              "en": "Mass dissolved initially $= {{truth.mHot}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "Scaling ${{p.sHot}}\\text{ g}$ per ${{p.ref}}\\text{ g}$ water to ${{p.mWater}}\\text{ g}$ of hot water gives ${{truth.mHot}}\\text{ g}$ of dissolved copper sulfate."
+          }
+        },
+        {
+          "id": "addWaterAndHotS",
+          "method": "addWaterAndHotS",
+          "kind": "trap",
+          "misconception": "cryst-add-water-and-solubility",
+          "label": {
+            "en": "Add the mass of hot water (${{p.mWater}}\\text{ g}$) and the hot solubility (${{p.sHot}}\\text{ g}$)"
+          },
+          "work": [
+            {
+              "en": "Write $m_{\\text{hot}} = m_{\\text{water}} + S_{\\text{hot}}$"
+            },
+            {
+              "en": "Substitute values: ${{p.mWater}} + {{p.sHot}}$"
+            },
+            {
+              "en": "Claimed hot dissolved mass $= {{claim.mHot}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "It says ${{claim.mHot}}\\text{ g}$ of copper sulfate is dissolved in the hot water."
+          },
+          "contradiction": {
+            "en": "Solubility is a ratio (grams of solute per ${{p.ref}}\\text{ g}$ of water), so dissolved mass scales proportionally by multiplying, not by adding the water mass. Multiplying $({{p.sHot}} \\div {{p.ref}}) \\times {{p.mWater}}$ gives ${{truth.mHot}}\\text{ g}$, not ${{claim.mHot}}\\text{ g}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "The hot saturated solution containing ${{p.mWater}}\\text{ g}$ of water is cooled to ${{p.tCold}}\\,^\\circ\\text{C}$, where the solubility drops to ${{p.sCold}}\\text{ g}$ per ${{p.ref}}\\text{ g}$ of water."
+      },
+      "ask": {
+        "en": "How do you find the mass of copper sulfate that stays dissolved in the cooled liquid?"
+      },
+      "options": [
+        {
+          "id": "scaleColdSolubility",
+          "method": "scaleColdSolubility",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the cold solubility (${{p.sCold}}\\text{ g}$ per ${{p.ref}}\\text{ g}$ water) by the water factor $({{p.mWater}} \\div {{p.ref}})$"
+          },
+          "work": [
+            {
+              "en": "The liquid above the crystals remains saturated at ${{p.tCold}}\\,^\\circ\\text{C}$"
+            },
+            {
+              "en": "Scale cold solubility to ${{p.mWater}}\\text{ g}$ of water: $m_{\\text{cold}} = \\dfrac{{{p.sCold}}}{{{p.ref}}} \\times {{p.mWater}}$"
+            },
+            {
+              "en": "Mass staying dissolved $= {{truth.mCold}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "At ${{p.tCold}}\\,^\\circ\\text{C}$, the ${{p.mWater}}\\text{ g}$ of water still keeps ${{truth.mCold}}\\text{ g}$ of copper sulfate dissolved."
+          }
+        },
+        {
+          "id": "useColdPer100Directly",
+          "method": "useColdPer100Directly",
+          "kind": "trap",
+          "misconception": "cryst-cold-unscaled-per-100g",
+          "label": {
+            "en": "Take the cold solubility (${{p.sCold}}\\text{ g}$ per ${{p.ref}}\\text{ g}$ water) directly as the mass staying dissolved"
+          },
+          "work": [
+            {
+              "en": "Read the cold solubility table value: $S_{\\text{cold}} = {{p.sCold}}\\text{ g}$"
+            },
+            {
+              "en": "Use ${{p.sCold}}\\text{ g}$ directly for the ${{p.mWater}}\\text{ g}$ beaker"
+            },
+            {
+              "en": "Claimed cold dissolved mass $= {{claim.mCold}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "It says ${{claim.mCold}}\\text{ g}$ of copper sulfate stays dissolved after cooling."
+          },
+          "contradiction": {
+            "en": "The cold solubility ${{p.sCold}}\\text{ g}$ applies to ${{p.ref}}\\text{ g}$ of water, whereas this beaker holds ${{p.mWater}}\\text{ g}$ of water. Scaling gives $({{p.sCold}} \\div {{p.ref}}) \\times {{p.mWater}} = {{truth.mCold}}\\text{ g}$, not ${{claim.mCold}}\\text{ g}$."
+          }
+        },
+        {
+          "id": "zeroStaysDissolved",
+          "method": "zeroStaysDissolved",
+          "kind": "trap",
+          "misconception": "cryst-all-solute-crystallizes",
+          "label": {
+            "en": "Set the mass remaining dissolved to zero, treating the cooled liquid as pure water"
+          },
+          "work": [
+            {
+              "en": "Assume cooling removes all dissolved copper sulfate from the water"
+            },
+            {
+              "en": "Set $m_{\\text{cold}} = {{claim.mCold}}\\text{ g}$"
+            },
+            {
+              "en": "Claimed cold dissolved mass $= {{claim.mCold}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "It says ${{claim.mCold}}\\text{ g}$ of copper sulfate stays dissolved in the cooled liquid."
+          },
+          "contradiction": {
+            "en": "Cooling does not turn the liquid into pure water: the liquid sitting above the crystals is still saturated at ${{p.tCold}}\\,^\\circ\\text{C}$. With solubility ${{p.sCold}}\\text{ g}$ per ${{p.ref}}\\text{ g}$ water, ${{p.mWater}}\\text{ g}$ of water still holds ${{truth.mCold}}\\text{ g}$ dissolved, not ${{claim.mCold}}\\text{ g}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "You now know how much copper sulfate was dissolved in the ${{p.mWater}}\\text{ g}$ of hot water at ${{p.tHot}}\\,^\\circ\\text{C}$ and how much stays dissolved after cooling to ${{p.tCold}}\\,^\\circ\\text{C}$."
+      },
+      "ask": {
+        "en": "How do you find the mass of pure copper sulfate crystals formed on cooling?"
+      },
+      "options": [
+        {
+          "id": "unscaledDiff",
+          "method": "unscaledDiff",
+          "kind": "trap",
+          "misconception": "cryst-yield-unscaled-diff",
+          "label": {
+            "en": "Subtract the cold solubility (${{p.sCold}}\\text{ g}$) directly from the hot solubility (${{p.sHot}}\\text{ g}$)"
+          },
+          "work": [
+            {
+              "en": "Take the per-${{p.ref}}\\text{ g}$ solubility difference: $S_{\\text{hot}} - S_{\\text{cold}}$"
+            },
+            {
+              "en": "Substitute values: ${{p.sHot}} - {{p.sCold}}$"
+            },
+            {
+              "en": "Claimed crystal yield $= {{claim.mCryst}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "It says ${{claim.mCryst}}\\text{ g}$ of pure crystals form."
+          },
+          "contradiction": {
+            "en": "Subtracting ${{p.sHot}} - {{p.sCold}} = {{claim.mCryst}}\\text{ g}$ only gives the crystal yield per ${{p.ref}}\\text{ g}$ of water; for ${{p.mWater}}\\text{ g}$ of water, the scaled drop from ${{truth.mHot}}\\text{ g}$ to ${{truth.mCold}}\\text{ g}$ yields ${{truth.mCryst}}\\text{ g}$ of crystals."
+          }
+        },
+        {
+          "id": "addHotAndCold",
+          "method": "addHotAndCold",
+          "kind": "trap",
+          "misconception": "cryst-yield-add-instead-of-sub",
+          "label": {
+            "en": "Add the mass dissolved when hot and the mass staying dissolved when cold"
+          },
+          "work": [
+            {
+              "en": "Write $m_{\\text{cryst}} = m_{\\text{hot}} + m_{\\text{cold}}$"
+            },
+            {
+              "en": "Substitute values: ${{truth.mHot}} + {{truth.mCold}}$"
+            },
+            {
+              "en": "Claimed crystal yield $= {{claim.mCryst}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "It says ${{claim.mCryst}}\\text{ g}$ of pure crystals form."
+          },
+          "contradiction": {
+            "en": "The crystals come out of the ${{truth.mHot}}\\text{ g}$ originally dissolved, so the yield cannot exceed ${{truth.mHot}}\\text{ g}$. Subtracting the ${{truth.mCold}}\\text{ g}$ that stays dissolved leaves ${{truth.mCryst}}\\text{ g}$ of crystals, not ${{claim.mCryst}}\\text{ g}$."
+          }
+        },
+        {
+          "id": "subtractColdFromHot",
+          "method": "subtractColdFromHot",
+          "kind": "right",
+          "label": {
+            "en": "Subtract the mass staying dissolved when cold from the mass dissolved initially when hot"
+          },
+          "work": [
+            {
+              "en": "Use $m_{\\text{cryst}} = m_{\\text{hot}} - m_{\\text{cold}}$"
+            },
+            {
+              "en": "Substitute hot dissolved $= {{truth.mHot}}\\text{ g}$ and cold dissolved $= {{truth.mCold}}\\text{ g}$"
+            },
+            {
+              "when": "crystalsForm",
+              "en": "Subtract: ${{truth.mHot}} - {{truth.mCold}} = {{truth.mCryst}}\\text{ g}$ of pure crystals form"
+            },
+            {
+              "when": "noCrystals",
+              "en": "Since cold capacity (${{truth.mCold}}\\text{ g}$) is at least hot dissolved mass (${{truth.mHot}}\\text{ g}$), ${{truth.mCryst}}\\text{ g}$ of crystals form"
+            }
+          ],
+          "result": {
+            "en": "Cooling from ${{truth.mHot}}\\text{ g}$ to ${{truth.mCold}}\\text{ g}$ dissolved produces ${{truth.mCryst}}\\text{ g}$ of pure copper sulfate crystals."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "mWater": 150,
+      "tHot": 70,
+      "sHot": 56,
+      "tCold": 10,
+      "sCold": 16,
+      "ref": 100
+    },
+    "stem": {
+      "en": "In a second crystallization trial with potassium nitrate, a hot saturated solution is prepared in hot water, filtered hot, and cooled in an ice bath.\n\n- Mass of hot water used: {{p.mWater}} g\n- Solubility at ${{p.tHot}}\\,^\\circ\\text{C}$ (hot): {{p.sHot}} g per {{p.ref}} g of water\n- Solubility at ${{p.tCold}}\\,^\\circ\\text{C}$ (cooled): {{p.sCold}} g per {{p.ref}} g of water\n\n> **Definitions:** $m = \\dfrac{S}{{{p.ref}}} \\times m_{\\text{water}}$ and $m_{\\text{cryst}} = m_{\\text{hot}} - m_{\\text{cold}}$."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "mHot",
+        "unit": "g",
+        "units": [
+          "g"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) mass of solute dissolved initially in the hot water, in g"
+        },
+        "hints": [
+          {
+            "en": "Scale the hot solubility (${{p.sHot}}\\text{ g}$ per ${{p.ref}}\\text{ g}$ water) to ${{p.mWater}}\\text{ g}$ of water."
+          },
+          {
+            "en": "Compute $({{p.sHot}} \\div {{p.ref}}) \\times {{p.mWater}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Use $m_{\\text{hot}} = \\dfrac{S_{\\text{hot}}}{{{p.ref}}} \\times m_{\\text{water}}$"
+          },
+          {
+            "en": "Substitute values: $\\dfrac{{{p.sHot}}}{{{p.ref}}} \\times {{p.mWater}}$"
+          },
+          {
+            "en": "Mass dissolved initially $= {{truth.mHot}}\\text{ g}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "mCold",
+        "unit": "g",
+        "units": [
+          "g"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) mass of solute staying dissolved after cooling, in g"
+        },
+        "hints": [
+          {
+            "en": "Scale the cold solubility (${{p.sCold}}\\text{ g}$ per ${{p.ref}}\\text{ g}$ water) to ${{p.mWater}}\\text{ g}$ of water."
+          },
+          {
+            "en": "Compute $({{p.sCold}} \\div {{p.ref}}) \\times {{p.mWater}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Use $m_{\\text{cold}} = \\dfrac{S_{\\text{cold}}}{{{p.ref}}} \\times m_{\\text{water}}$"
+          },
+          {
+            "en": "Substitute values: $\\dfrac{{{p.sCold}}}{{{p.ref}}} \\times {{p.mWater}}$"
+          },
+          {
+            "en": "Mass staying dissolved $= {{truth.mCold}}\\text{ g}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "mCryst",
+        "unit": "g",
+        "units": [
+          "g"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) mass of pure crystals formed on cooling, in g"
+        },
+        "hints": [
+          {
+            "en": "Subtract the mass staying dissolved in part (b) from the mass dissolved initially in part (a)."
+          },
+          {
+            "en": "Compute ${{truth.mHot}} - {{truth.mCold}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Use $m_{\\text{cryst}} = m_{\\text{hot}} - m_{\\text{cold}}$"
+          },
+          {
+            "en": "Subtract: ${{truth.mHot}} - {{truth.mCold}}$"
+          },
+          {
+            "en": "Pure crystals formed $= {{truth.mCryst}}\\text{ g}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "g"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "mWater",
+        "param": "mWater",
+        "values": [
+          150,
+          200,
+          250,
+          300
+        ],
+        "unit": "g",
+        "label": {
+          "en": "Hot water mass"
+        }
+      },
+      {
+        "id": "sCold",
+        "param": "sCold",
+        "values": [
+          10,
+          20,
+          40,
+          60
+        ],
+        "unit": "g/100g",
+        "label": {
+          "en": "Cold solubility"
+        }
+      },
+      {
+        "id": "sHot",
+        "param": "sHot",
+        "values": [
+          20,
+          40,
+          60,
+          80
+        ],
+        "unit": "g/100g",
+        "label": {
+          "en": "Hot solubility"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "mHot",
+      "mCold",
+      "sDiff"
+    ],
+    "rows": [
+      "mHot",
+      "mCold",
+      "mCryst"
+    ]
+  },
+  "method": {
+    "en": "Scale the hot per-{{p.ref}} g solubility to the actual mass of hot water to find how much solute dissolves initially, scale the cold per-{{p.ref}} g solubility to the same mass of water to find how much stays dissolved after cooling, and subtract the cold dissolved mass from the hot dissolved mass (clamped at zero if solubility does not drop) to get the mass of pure crystals formed."
+  },
+  "explanation": {
+    "en": "(a) Multiply ${{p.sHot}} \\div {{p.ref}}$ by ${{p.mWater}}\\text{ g}$ to get the hot dissolved mass. (b) Multiply ${{p.sCold}} \\div {{p.ref}}$ by ${{p.mWater}}\\text{ g}$ to get the mass staying dissolved in the cooled saturated liquid. (c) Subtract the cold dissolved mass from the hot dissolved mass to find the pure crystals formed."
+  },
+  "tags": [
+    "crystallization",
+    "solubility",
+    "cooling-curve",
+    "purification",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

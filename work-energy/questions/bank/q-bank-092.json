@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-092",
+  "type": "numeric-value@1",
+  "skills": [
+    "work-energy.ke-speed-squared"
+  ],
+  "difficulty": "medium",
+  "topicId": "kinetic-energy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "At $10\\ \\mathrm{m/s}$, a cart stops in $6\\ \\mathrm{m}$ under steady brakes. How many metres does it need to stop from $30\\ \\mathrm{m/s}$ under the same brakes?"
+  },
+  "expectedValue": 54,
+  "tolerance": 0.5,
+  "unit": "m",
+  "explanation": {
+    "en": "Speed is multiplied by $3$ from $10\\ \\mathrm{m/s}$ to $30\\ \\mathrm{m/s}$, so kinetic energy becomes $3^2 = 9$ times as large. With the same braking force ($W = Fs$), stopping distance also grows $9$ times: $9 \\times 6\\ \\mathrm{m} = 54\\ \\mathrm{m}$."
+  },
+  "hints": [
+    {
+      "en": "By what factor did speed increase? Square that factor for stopping distance."
+    }
+  ],
+  "tags": [
+    "kinetic-energy",
+    "braking-distance",
+    "speed-squared"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 18,
+      "tolerance": 0.5,
+      "misconception": "ke-linear-in-speed",
+      "feedback": {
+        "en": "$18\\ \\mathrm{m}$ uses $3 \\times 6\\ \\mathrm{m}$. Since $K$ grows as $v^2$, $3$ times the speed needs $3^2 = 9$ times the distance."
+      }
+    },
+    {
+      "value": 6,
+      "tolerance": 0.5,
+      "misconception": "ke-independent-of-speed",
+      "feedback": {
+        "en": "$6\\ \\mathrm{m}$ ignores speed completely. Moving $3$ times as fast holds $9$ times the kinetic energy."
+      }
+    },
+    {
+      "value": 36,
+      "tolerance": 0.5,
+      "feedback": {
+        "en": "Check the factor carefully: $3$ times the speed multiplies $6\\ \\mathrm{m}$ by $3^2 = 9$, giving $54\\ \\mathrm{m}$."
+      }
+    }
+  ]
+}

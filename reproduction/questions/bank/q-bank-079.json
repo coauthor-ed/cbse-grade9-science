@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-079",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "meiosis-and-variation",
+  "bloomLevel": "understand",
+  "practice": "daily",
+  "skills": [
+    "reproduction.gamete-halving-prevents-doubling",
+    "reproduction.one-chromosome-per-pair"
+  ],
+  "stem": {
+    "en": "A fruit fly body cell has 8 chromosomes (4 pairs). Which pair of statements correctly describes a fruit fly sperm cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It carries 4 chromosomes — one from each of the 4 pairs."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes — 4 chromosomes (one from each pair) ensures 4 + 4 = 8 with all 4 pairs complete."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It carries any 4 chromosomes, even if two are from the same pair."
+      },
+      "isCorrect": false,
+      "misconception": "gamete-needs-only-half-count",
+      "feedback": {
+        "en": "Taking two from one pair leaves another pair missing; the gamete needs one from every pair."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It carries all 8 chromosomes, and fertilisation trims the total back to 8."
+      },
+      "isCorrect": false,
+      "misconception": "chromosomes-auto-trim-to-species-count",
+      "feedback": {
+        "en": "Two 8-chromosome gametes would produce 16 chromosomes, not 8."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It carries 2 chromosomes so the next generation has 4."
+      },
+      "isCorrect": false,
+      "misconception": "reproduction-halves-body-count-each-gen",
+      "feedback": {
+        "en": "The next generation keeps 8 chromosomes in its body cells, so each gamete must carry 4."
+      }
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

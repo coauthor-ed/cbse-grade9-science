@@ -1,0 +1,36 @@
+{
+  "type": "socratic-misconception-net@1",
+  "misconceptions": [
+    {
+      "id": "phys.mc.c09-sound-carries-air-molecules-to-listener",
+      "disruptsSkill": "phys.c09.sound.longitudinal-wave-relation",
+      "claim": {
+        "en": "Sound travels from speaker to ear by carrying the same air molecules all the way across the room."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed",
+      "disruptsSkill": "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling",
+      "claim": {
+        "en": "Striking a drum harder to produce a louder sound increases the sound's frequency and makes it travel faster through the room air."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "phys.mc.c09-small-classroom-produces-distinct-echo",
+      "disruptsSkill": "phys.c09.ch11.echo-persistence-minimum-distance-17m",
+      "claim": {
+        "en": "Clapping inside a bare 6 m long room produces a distinct separate echo because hard walls reflect sound waves strongly."
+      },
+      "rootedIn": {
+        "prerequisiteSkillId": "phys.c09.sound.longitudinal-wave-relation",
+        "edgeKind": "conceptual",
+        "callerContext": {
+          "systemName": "6 m room reflection arrival time vs 0.1 s auditory persistence",
+          "contextNote": "Ignoring fast 344 m s\u207b\u00b9 acoustic wave propagation misses that a 12 m round trip returns in 0.035 s (< 0.1 s) and merges with the original clap."
+        }
+      }
+    }
+  ]
+}

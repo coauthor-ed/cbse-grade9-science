@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-091",
+  "type": "mcq-single@2",
+  "skills": [
+    "work-energy.ke-speed-squared"
+  ],
+  "difficulty": "easy",
+  "topicId": "kinetic-energy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A bicycle speeds up from $4\\ \\mathrm{m/s}$ to $8\\ \\mathrm{m/s}$ on a level path. How does its kinetic energy change?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Twice as large"
+      },
+      "isCorrect": false,
+      "misconception": "ke-linear-in-speed",
+      "feedback": {
+        "en": "Kinetic energy grows as $v^2$, not $v$. Doubling speed multiplies $v^2$ by $2^2 = 4$, not $2$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Four times as large"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Same at both speeds"
+      },
+      "isCorrect": false,
+      "misconception": "ke-independent-of-speed",
+      "feedback": {
+        "en": "Kinetic energy rises sharply with speed through $\\frac{1}{2}mv^2$, so going twice as fast never keeps energy the same."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Half as large"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Speeding up adds kinetic energy instead of taking energy away."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "From $K = \\frac{1}{2}mv^2$, doubling the speed from $4\\ \\mathrm{m/s}$ to $8\\ \\mathrm{m/s}$ doubles $v$, so $v^2$ becomes $2^2 = 4$ times as large. Thus kinetic energy becomes four times as large."
+  },
+  "hints": [
+    {
+      "en": "Check how doubling speed changes $v^2$ in $K = \\frac{1}{2}mv^2$."
+    }
+  ],
+  "tags": [
+    "kinetic-energy",
+    "speed-squared"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

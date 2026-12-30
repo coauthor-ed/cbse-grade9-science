@@ -1,0 +1,84 @@
+{
+  "id": "q-bank-066",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "sound-propagation-and-media",
+  "bloomLevel": "understand",
+  "skills": [
+    "sound.medium-required",
+    "sound.loudness-vs-vacuum"
+  ],
+  "stem": {
+    "en": "An electric buzzer rings inside a sealed glass dome on a lab bench. A pump removes almost all the air from the dome, and you can still see the clapper hitting the bell. What happens to the sound outside, even if the buzzer rings harder?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "You hear nothing outside because empty space has no matter to carry the sound, however hard the clapper strikes."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Even when the buzzer vibrates harder, sound cannot cross a vacuum without a medium."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "You hear it outside once the clapper strikes harder and pushes sound straight across the empty dome."
+      },
+      "isCorrect": false,
+      "misconception": "loud-sound-crosses-vacuum",
+      "feedback": {
+        "en": "Striking harder makes a stronger vibration at the bell, yet without particles in the dome nothing carries it out."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The sound stops because removing the air freezes the clapper and keeps it from hitting the bell."
+      },
+      "isCorrect": false,
+      "misconception": "vacuum-stops-source",
+      "feedback": {
+        "en": "You can still see the clapper striking inside; only the air that carried the sound has been pumped away."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "You still hear a quiet hum because sound waves travel through airless space on their own."
+      },
+      "isCorrect": false,
+      "misconception": "sound-needs-no-medium",
+      "feedback": {
+        "en": "Sound cannot travel across empty space by itself; it always needs a solid, liquid, or gas medium."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The clapper keeps vibrating inside the pumped-out dome, so the source has not stopped. Sound cannot travel through a vacuum, and hitting the bell harder cannot bridge empty space without a medium."
+  },
+  "hints": [
+    {
+      "en": "Notice you can still see the clapper striking inside the dome."
+    },
+    {
+      "en": "Does making a louder sound add any matter inside the vacuum dome?"
+    }
+  ],
+  "tags": [
+    "medium",
+    "vacuum",
+    "bell-jar"
+  ],
+  "estimatedTimeSec": 60,
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -99,5 +99,20 @@
       }
     }
   ],
-  "correctReasonId": "r3"
+  "correctReasonId": "r3",
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sound/pack.json",
+    "targetSkillId": "phys.c09.ch11.pitch-frequency-vs-loudness-amplitude-decoupling",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed",
+      "c": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed",
+      "d": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-louder-sound-has-higher-frequency-and-speed",
+    "returnCheckCellId": "phys.c09.ch11.pitch-loudness.check.v3",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "WaveOscillationBench": "simulations/workbenches/WaveOscillationBench.js"
+    }
+  }
 }

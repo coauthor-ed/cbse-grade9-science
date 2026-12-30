@@ -1,0 +1,80 @@
+{
+  "id": "q-bank-078",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "division-of-labour-and-tissue",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 65,
+  "skills": [
+    "tissues.identical-clump-limits",
+    "tissues.division-of-labour-tissues"
+  ],
+  "stem": {
+    "en": "A tiny pond organism has just one cell, while a frog has millions of cells. Why can the frog jump and catch insects whereas a giant clump of identical amoebae cannot?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The frog's cells are organized into specialized tissues such as muscle and nervous tissue that share jobs."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The frog simply has more cells, and any body with millions of cells can jump."
+      },
+      "isCorrect": false,
+      "misconception": "tis-cell-count-decides",
+      "feedback": {
+        "en": "Millions of identical cells pulling in different directions still cannot produce a coordinated jump."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Every cell in the frog's leg digests food, carries messages, and contracts at the same time."
+      },
+      "isCorrect": false,
+      "misconception": "tis-every-cell-every-job",
+      "feedback": {
+        "en": "In a frog, jobs are divided: muscle tissue contracts, nervous tissue carries signals, and gut lining absorbs food."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Any cell that happens to sit in the frog's leg automatically turns into a muscle cell just by being there."
+      },
+      "isCorrect": false,
+      "misconception": "tis-position-makes-type",
+      "feedback": {
+        "en": "A cell's specialized structure and function define its tissue, not simply where it sits."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Coordinated movement requires division of labour among specialized tissues — such as nervous tissue for fast signals and muscle tissue for strong pulls — not merely a large count of identical cells."
+  },
+  "hints": [
+    {
+      "en": "Compare a clump of identical cells with a body that has muscle and nervous tissues."
+    }
+  ],
+  "tags": [
+    "identical-clump",
+    "division-of-labour",
+    "tissues"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-114",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-conduction",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "skills": [
+    "ion.conduction-free-ions",
+    "ion.charge-carriers-transfer"
+  ],
+  "stem": {
+    "en": "Magnesium chloride is an ionic crystal made of Mg²⁺ and Cl⁻ ions. Which test will leave the bulb dark?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Testing dry solid magnesium chloride crystals"
+      },
+      "feedback": {
+        "en": "Right: in the dry solid, Mg²⁺ and Cl⁻ ions are locked in the crystal and cannot move."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Testing magnesium chloride dissolved in water"
+      },
+      "misconception": "only-metals-conduct",
+      "feedback": {
+        "en": "Dissolving frees Mg²⁺ and Cl⁻ ions so the solution conducts and lights the bulb."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Testing molten magnesium chloride with no water"
+      },
+      "misconception": "water-makes-ions",
+      "feedback": {
+        "en": "Melting also frees the Mg²⁺ and Cl⁻ ions already in the crystal, so molten magnesium chloride lights the bulb."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Both dry solid and molten magnesium chloride"
+      },
+      "misconception": "conducts-because-dissolves",
+      "feedback": {
+        "en": "The dry solid stays dark, but molten magnesium chloride conducts because heat frees its ions."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Solid magnesium chloride has its ions locked in place, so only the dry solid leaves the bulb dark."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

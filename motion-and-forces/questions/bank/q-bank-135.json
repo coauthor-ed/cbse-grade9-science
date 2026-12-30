@@ -1,0 +1,81 @@
+{
+  "id": "q-bank-135",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "acceleration",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 50,
+  "skills": [
+    "motion.velocity-vs-acceleration"
+  ],
+  "stem": {
+    "en": "A train glides along a straight track at a steady 20 m/s for 3 minutes. What is its acceleration?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "20 m/s²"
+      },
+      "isCorrect": false,
+      "misconception": "velocity-is-acceleration",
+      "feedback": {
+        "en": "20 m/s is its velocity, not its acceleration. Since the speedometer stays on 20 m/s, the change per second is 0."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "More than zero, it moves"
+      },
+      "isCorrect": false,
+      "misconception": "moving-means-accelerating",
+      "feedback": {
+        "en": "A steady moving train covers equal metres every second, so its velocity never changes and its acceleration is zero."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Zero, velocity is constant"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Velocity stays at 20 m/s in the same direction, so v - u = 0 and a = 0."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Large, 20 m/s is fast"
+      },
+      "isCorrect": false,
+      "misconception": "fast-means-accelerating",
+      "feedback": {
+        "en": "High steady speed means large velocity, not acceleration. Acceleration only measures how quickly velocity changes."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Acceleration equals the change in velocity divided by time. At a steady 20 m/s along a straight track, v - u = 0, so a = 0 m/s²."
+  },
+  "hints": [
+    {
+      "en": "Check whether the train's velocity changes from one second to the next."
+    }
+  ],
+  "tags": [
+    "acceleration",
+    "steady-speed"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

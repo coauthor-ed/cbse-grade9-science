@@ -1,0 +1,969 @@
+{
+  "id": "ep-l10-stop-pedalling",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "Stop Pedalling: What Slows the Bicycle?"
+  },
+  "description": {
+    "en": "Guides learners from predicting what happens when a cyclist stops pedalling through reason-priority probing, interactive road-surface coasting tests, pedal-vs-friction balance labs, causal ordering, multi-rule synthesis, and a balanced-push trolley transfer."
+  },
+  "estimatedMinutes": 8,
+  "start": "predict",
+  "skills": [
+    "motion.friction-opposes-coasting",
+    "motion.surface-friction-stopping",
+    "motion.balanced-push-steady-speed"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 20,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skip"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "27 learner-facing nodes (39 total) include three dedicated interactive coaching labs (observe-coast-coach, observe-friction-coach, observe-balance-coach) and tailored per-misconception checks while keeping normal paths to 8-11 turns.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "promptRef": "episodes/L10/predict.md",
+      "storeAs": "prediction",
+      "simulationState": "predict",
+      "reviewNote": "Unspoiled initial prediction when the girl stops pedalling at 6 m/s.",
+      "options": [
+        {
+          "id": "keeps-going",
+          "text": {
+            "en": "It keeps going at the same 6 m/s speed."
+          }
+        },
+        {
+          "id": "slows-stops",
+          "text": {
+            "en": "It slows down bit by bit, then stops."
+          }
+        },
+        {
+          "id": "stops-at-once",
+          "text": {
+            "en": "It stops right away as soon as her feet stop."
+          }
+        },
+        {
+          "id": "speeds-up",
+          "text": {
+            "en": "It speeds up slightly before slowing down."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "reviewNote": "Routes uncertainty directly to setup-minimal without asking reason or confidence.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "promptRef": "episodes/L10/reason.md",
+      "storeAs": "reason",
+      "simulationState": "predict",
+      "reviewNote": "Captures causal model separately from prediction.",
+      "options": [
+        {
+          "id": "push-runs-out",
+          "text": {
+            "en": "Pedalling is what keeps a bicycle moving, so once pedalling stops it cannot roll on."
+          },
+          "misconception": "force-needed-to-keep-moving"
+        },
+        {
+          "id": "no-road-force",
+          "text": {
+            "en": "With her feet still, nothing pushes forward or backward along the road, so no force acts."
+          },
+          "misconception": "no-friction-while-coasting"
+        },
+        {
+          "id": "must-beat-friction",
+          "text": {
+            "en": "To keep a steady speed on any road, pedal push must always beat friction; even equal forces stop it."
+          },
+          "misconception": "push-must-beat-friction"
+        },
+        {
+          "id": "friction-slows",
+          "text": {
+            "en": "Road and air friction still push backward against the motion with nothing balancing them now."
+          }
+        },
+        {
+          "id": "unsure",
+          "text": {
+            "en": "I am mostly guessing and not sure why."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "reviewNote": "Skips confidence when the learner says they are guessing.",
+      "routes": [
+        {
+          "when": {
+            "reason": "unsure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "promptRef": "episodes/L10/confidence.md",
+      "storeAs": "confidence",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "simulationState": "predict",
+      "reviewNote": "Binds confidence stake to initial prediction and reason.",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "reviewNote": "Reason-priority dispatch into defence, refutation, or narrowing probe.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "slows-stops",
+            "reason": "friction-slows"
+          },
+          "next": "defend-sound"
+        },
+        {
+          "when": {
+            "reason": "push-runs-out",
+            "confidence": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-push-runs-out"
+        },
+        {
+          "when": {
+            "reason": "no-road-force"
+          },
+          "next": "refute-no-road-force"
+        },
+        {
+          "when": {
+            "reason": "must-beat-friction"
+          },
+          "next": "narrow-equal-balance"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "reason": "push-runs-out"
+              },
+              {
+                "prediction": {
+                  "in": [
+                    "keeps-going",
+                    "stops-at-once",
+                    "speeds-up"
+                  ]
+                }
+              }
+            ]
+          },
+          "next": "narrow-road-contact"
+        }
+      ],
+      "default": "setup-minimal"
+    },
+    "defend-sound": {
+      "kind": "choice",
+      "promptRef": "episodes/L10/defend-sound.md",
+      "storeAs": "sound-defence",
+      "simulationState": "predict",
+      "reviewNote": "Unspoiled comparison check for sound entry learners.",
+      "options": [
+        {
+          "id": "ice-farther",
+          "text": {
+            "en": "Wet ice lets her coast farther, because smoother surfaces exert smaller backward friction."
+          }
+        },
+        {
+          "id": "same-distance",
+          "text": {
+            "en": "Both surfaces stop her at the exact same distance since pedalling stopped."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-defend"
+    },
+    "route-after-defend": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "sound-defence": "ice-farther"
+          },
+          "next": "observe-coast"
+        }
+      ],
+      "default": "setup-minimal"
+    },
+    "refute-push-runs-out": {
+      "kind": "choice",
+      "promptRef": "episodes/L10/refute-push-runs-out.md",
+      "storeAs": "push-consequence",
+      "simulationState": "predict",
+      "scaffold": "refutation",
+      "reviewNote": "Falsifiable consequence before opening surface test.",
+      "options": [
+        {
+          "id": "ice-same-stop",
+          "text": {
+            "en": "Without pedalling, it must stop immediately on wet ice just like on tarmac."
+          }
+        },
+        {
+          "id": "ice-could-glide",
+          "text": {
+            "en": "Lowering road friction on wet ice might let it roll much farther even with zero pedalling."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "observe-coast"
+    },
+    "refute-no-road-force": {
+      "kind": "choice",
+      "promptRef": "episodes/L10/refute-no-road-force.md",
+      "storeAs": "nofric-consequence",
+      "simulationState": "predict",
+      "scaffold": "refutation",
+      "reviewNote": "Falsifiable consequence before opening road test.",
+      "options": [
+        {
+          "id": "both-stay-6",
+          "text": {
+            "en": "It stays at 6 m/s on both rough road and wet ice because nothing touches it sideways."
+          }
+        },
+        {
+          "id": "rough-slows-faster",
+          "text": {
+            "en": "The rough road could pull back harder than wet ice and slow the bicycle down."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "observe-coast"
+    },
+    "narrow-equal-balance": {
+      "kind": "choice",
+      "promptRef": "episodes/L10/narrow-equal-balance.md",
+      "storeAs": "balance-probe",
+      "simulationState": "predict",
+      "scaffold": "narrowing",
+      "reviewNote": "Focuses on net force when forward push matches backward friction.",
+      "options": [
+        {
+          "id": "net-zero-keeps",
+          "text": {
+            "en": "No extra push is needed: 40 N forward minus 40 N backward leaves 0 N net force."
+          }
+        },
+        {
+          "id": "must-exceed",
+          "text": {
+            "en": "Forward push must stay bigger than 40 N just to keep moving."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe-coast"
+    },
+    "narrow-road-contact": {
+      "kind": "choice",
+      "promptRef": "episodes/L10/narrow-road-contact.md",
+      "storeAs": "contact-probe",
+      "simulationState": "predict",
+      "scaffold": "narrowing",
+      "reviewNote": "Directs attention to tyre-road friction arrow and 1-second dot gaps.",
+      "options": [
+        {
+          "id": "watch-arrow-dots",
+          "text": {
+            "en": "Watch whether backward friction appears at the tyres and how strobe gaps change across surfaces."
+          }
+        },
+        {
+          "id": "watch-feet-only",
+          "text": {
+            "en": "Watch only whether her feet stop turning on the pedals."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe-coast"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/setup-minimal.md",
+      "simulationState": "predict",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Non-spoiling entry setup inviting the learner to test all three surfaces.",
+      "next": "observe-coast"
+    },
+    "observe-coast": {
+      "kind": "observe",
+      "promptRef": "episodes/L10/observe-coast.md",
+      "simulationState": "observe-coast",
+      "requiredObservations": [
+        {
+          "control": "surface",
+          "value": "Rough road",
+          "mode": "ever"
+        },
+        {
+          "control": "surface",
+          "value": "Wet ice",
+          "mode": "ever"
+        }
+      ],
+      "reviewNote": "Core interactive road surface lab; unscaffolded for 0-scaffold sound learners.",
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0,
+            "prediction": "slows-stops",
+            "reason": "friction-slows",
+            "sound-defence": "ice-farther"
+          },
+          "next": "coasting-order"
+        }
+      ],
+      "default": "revise-coasting"
+    },
+    "revise-coasting": {
+      "kind": "choice",
+      "promptRef": "episodes/L10/revise-coasting.md",
+      "storeAs": "coast-revision",
+      "simulationState": "coast-locked",
+      "scaffold": "refutation",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "force-needed-to-keep-moving",
+        "no-friction-while-coasting",
+        "push-must-beat-friction"
+      ],
+      "reviewNote": "Mastery-gated revision check after comparing Rough road, Tarmac, and Wet ice.",
+      "options": [
+        {
+          "id": "friction-slows-bike",
+          "text": {
+            "en": "With 0 N pedal push, backward friction slows the bike bit by bit; smoother ice cuts friction so it rolls farther."
+          }
+        },
+        {
+          "id": "stopped-instantly",
+          "text": {
+            "en": "Without pedalling, a bicycle cannot roll forward and stops immediately because motion needs a push."
+          },
+          "misconception": "force-needed-to-keep-moving",
+          "feedback": {
+            "en": "Pedal push stayed 0 N on all three roads, yet the bike rolled 9 m on rough road, 18 m on tarmac, and 36 m on wet ice!"
+          }
+        },
+        {
+          "id": "no-force-glides",
+          "text": {
+            "en": "When her feet stay still, no horizontal force acts on the bike on level ground, so speed stays 6 m/s."
+          },
+          "misconception": "no-friction-while-coasting",
+          "feedback": {
+            "en": "Look at the tyres: a backward friction force (80 N on rough road, 40 N on tarmac, 20 N on wet ice) slows the bike down to v = 0!"
+          }
+        },
+        {
+          "id": "must-push-harder",
+          "text": {
+            "en": "Cutting friction makes no difference to cruising because a steady ride always needs push bigger than friction."
+          },
+          "misconception": "push-must-beat-friction",
+          "feedback": {
+            "en": "On a steady ride, pushing harder than friction speeds the bike up — matching friction (net = 0 N) holds steady speed!"
+          }
+        }
+      ],
+      "correctOptionId": "friction-slows-bike",
+      "confirmFeedback": {
+        "en": "Exactly right! Backward friction slows the coasting bike bit by bit, and smaller friction on wet ice lets it travel much farther."
+      },
+      "incorrectFeedback": {
+        "en": "Check the friction arrows and stopping distances on Rough road vs Wet ice while Push = 0 N."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review how road friction slows a coasting bicycle."
+      },
+      "next": "route-after-revise"
+    },
+    "route-after-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-coasting": "correct"
+          },
+          "next": "coasting-order"
+        },
+        {
+          "when": {
+            "coast-revision": "stopped-instantly"
+          },
+          "next": "observe-coast-coach"
+        },
+        {
+          "when": {
+            "coast-revision": "no-force-glides"
+          },
+          "next": "observe-friction-coach"
+        }
+      ],
+      "default": "observe-balance-coach"
+    },
+    "observe-coast-coach": {
+      "kind": "observe",
+      "promptRef": "episodes/L10/observe-coast-coach.md",
+      "simulationState": "observe-coast-coach",
+      "requiredObservation": {
+        "control": "surface",
+        "value": "Wet ice",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "reviewNote": "Interactive coaching lab specifically refuting force-needed-to-keep-moving.",
+      "next": "revise-coasting"
+    },
+    "observe-friction-coach": {
+      "kind": "observe",
+      "promptRef": "episodes/L10/observe-friction-coach.md",
+      "simulationState": "observe-friction-coach",
+      "requiredObservation": {
+        "control": "surface",
+        "value": "Rough road",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "reviewNote": "Interactive coaching lab specifically refuting no-friction-while-coasting.",
+      "next": "revise-coasting"
+    },
+    "observe-balance-coach": {
+      "kind": "observe",
+      "promptRef": "episodes/L10/observe-balance-coach.md",
+      "simulationState": "observe-balance",
+      "requiredObservations": [
+        {
+          "control": "pedal",
+          "value": "Equal (40 N)",
+          "mode": "ever"
+        },
+        {
+          "control": "pedal",
+          "value": "Extra (70 N)",
+          "mode": "ever"
+        }
+      ],
+      "scaffold": "simulation-observation",
+      "reviewNote": "Interactive coaching lab specifically refuting push-must-beat-friction.",
+      "next": "revise-coasting"
+    },
+    "coasting-order": {
+      "kind": "order",
+      "promptRef": "episodes/L10/coasting-order.md",
+      "storeAs": "coasting-chain",
+      "simulationState": "coast-locked",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "force-needed-to-keep-moving",
+        "no-friction-while-coasting"
+      ],
+      "reviewNote": "Causal chain from stopping pedalling to backward friction slowing the bicycle.",
+      "items": [
+        {
+          "id": "stop-pedals",
+          "text": {
+            "en": "The girl stops pedalling, so the forward push on the bicycle drops to zero."
+          }
+        },
+        {
+          "id": "friction-remains",
+          "text": {
+            "en": "Between tyres and road, friction still pulls backward against the motion."
+          }
+        },
+        {
+          "id": "net-backward",
+          "text": {
+            "en": "With no forward push to cancel it, a net backward force acts on the bicycle."
+          }
+        },
+        {
+          "id": "slows-to-rest",
+          "text": {
+            "en": "Its speed falls bit by bit (faster on rough road, slower on ice) until it stops."
+          }
+        }
+      ],
+      "correctOrder": [
+        "stop-pedals",
+        "friction-remains",
+        "net-backward",
+        "slows-to-rest"
+      ],
+      "confirmFeedback": {
+        "en": "Right order! Forward push drops to zero, leaving backward friction unbalanced so speed decreases bit by bit."
+      },
+      "incorrectFeedback": {
+        "en": "Check the sequence: start with pedalling stopping, then name the force left at the tyres and how speed changes."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the cause-and-effect chain when coasting."
+      },
+      "next": "route-after-order"
+    },
+    "route-after-order": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.coasting-order": "correct"
+          },
+          "next": "friction-rules-multi"
+        }
+      ],
+      "default": "coach-order-steps"
+    },
+    "coach-order-steps": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-order-steps.md",
+      "simulationState": "coast-locked",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Clarifies causal ordering of coasting slowdown and loops back.",
+      "next": "coasting-order"
+    },
+    "friction-rules-multi": {
+      "kind": "multi",
+      "promptRef": "episodes/L10/friction-rules-multi.md",
+      "storeAs": "friction-rules",
+      "simulationState": "observe-balance",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "force-needed-to-keep-moving",
+        "no-friction-while-coasting",
+        "push-must-beat-friction"
+      ],
+      "reviewNote": "Mastery-gated multi-select check separating friction, coasting, and steady balance.",
+      "options": [
+        {
+          "id": "friction-opposes",
+          "text": {
+            "en": "When pedalling stops, backward friction slows the bicycle bit by bit."
+          },
+          "component": "coast-opposes"
+        },
+        {
+          "id": "smoother-farther",
+          "text": {
+            "en": "A smoother surface exerts smaller friction, so a coasting bike rolls farther."
+          },
+          "component": "surface-distance"
+        },
+        {
+          "id": "equal-push-steady",
+          "text": {
+            "en": "When forward push equals backward friction, net force is zero and speed stays steady."
+          },
+          "component": "balanced-steady"
+        },
+        {
+          "id": "stops-instant-trap",
+          "text": {
+            "en": "Without a forward push, a moving bicycle must stop right away on every surface."
+          },
+          "component": "push-trap",
+          "misconception": "force-needed-to-keep-moving",
+          "feedback": {
+            "en": "On wet ice with 0 N push, the bicycle still rolled 36 m! Motion continues until backward friction removes its speed."
+          }
+        },
+        {
+          "id": "no-fric-trap",
+          "text": {
+            "en": "Once pedalling stops on a real road, no horizontal force acts on the bicycle."
+          },
+          "component": "nofric-trap",
+          "misconception": "no-friction-while-coasting",
+          "feedback": {
+            "en": "The tyres still touch the tarmac and air pushes back — friction acts against the motion even when your feet are still."
+          }
+        },
+        {
+          "id": "beat-fric-trap",
+          "text": {
+            "en": "To keep a steady speed on tarmac, pedal push must always be bigger than friction."
+          },
+          "component": "beat-trap",
+          "misconception": "push-must-beat-friction",
+          "feedback": {
+            "en": "When push (70 N) beats friction (40 N), net force is 30 N forward and the bike speeds up; equal forces (40 N = 40 N) keep it steady."
+          }
+        }
+      ],
+      "correctOptionIds": [
+        "friction-opposes",
+        "smoother-farther",
+        "equal-push-steady"
+      ],
+      "retryFeedback": {
+        "en": "You chose true rules, though at least one true rule is still unchecked — select all three."
+      },
+      "incorrectFeedback": {
+        "en": "Watch out for statements that claim zero push stops motion instantly, ignore road friction, or require push > friction for steady speed."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the three core friction and steady-motion rules together."
+      },
+      "confirmFeedback": {
+        "en": "Spot on! Backward friction slows a coasting object, smoother surfaces cut friction, and push = friction keeps steady speed."
+      },
+      "next": "route-after-multi"
+    },
+    "route-after-multi": {
+      "kind": "route",
+      "reviewNote": "Prioritizes active misconception traps ('extra') and routes each to its own coach.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.friction-rules-multi": "correct"
+          },
+          "next": "transfer-trolley"
+        },
+        {
+          "when": {
+            "@component.friction-rules.push-trap": "extra"
+          },
+          "next": "coach-multi-push"
+        },
+        {
+          "when": {
+            "@component.friction-rules.nofric-trap": "extra"
+          },
+          "next": "coach-multi-nofric"
+        },
+        {
+          "when": {
+            "@component.friction-rules.beat-trap": "extra"
+          },
+          "next": "coach-multi-beat"
+        }
+      ],
+      "default": "coach-multi-missing"
+    },
+    "coach-multi-push": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-multi-push.md",
+      "simulationState": "observe-coast-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Targeted refutation for force-needed-to-keep-moving on multi-select.",
+      "next": "friction-rules-multi"
+    },
+    "coach-multi-nofric": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-multi-nofric.md",
+      "simulationState": "observe-friction-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Targeted refutation for no-friction-while-coasting on multi-select.",
+      "next": "friction-rules-multi"
+    },
+    "coach-multi-beat": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-multi-beat.md",
+      "simulationState": "observe-balance",
+      "scaffold": "refutation",
+      "reviewNote": "Targeted refutation for push-must-beat-friction on multi-select.",
+      "next": "friction-rules-multi"
+    },
+    "coach-multi-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-multi-missing.md",
+      "simulationState": "coast-locked",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Prompts learner to include all three true friction and steady-motion rules.",
+      "next": "friction-rules-multi"
+    },
+    "transfer-trolley": {
+      "kind": "choice",
+      "promptRef": "episodes/L10/transfer-trolley.md",
+      "storeAs": "trolley-transfer",
+      "simulationState": "transfer-crate",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "force-needed-to-keep-moving",
+        "no-friction-while-coasting",
+        "push-must-beat-friction"
+      ],
+      "reviewNote": "Fresh transfer checking steady velocity when forward push equals backward floor friction.",
+      "options": [
+        {
+          "id": "steady-4ms",
+          "text": {
+            "en": "The 35 N push balances 35 N friction (net force = 0), so the trolley keeps sliding at a steady 4 m/s."
+          }
+        },
+        {
+          "id": "lets-go-stops",
+          "text": {
+            "en": "Equal 35 N forces stop the trolley immediately because nothing stays ahead to drive it."
+          },
+          "misconception": "force-needed-to-keep-moving",
+          "feedback": {
+            "en": "Zero net force does not stop a sliding trolley — only an unbalanced backward force slows it down."
+          }
+        },
+        {
+          "id": "no-fric-speeds-up",
+          "text": {
+            "en": "The 35 N push makes it speed up because friction stops acting once the trolley is already sliding."
+          },
+          "misconception": "no-friction-while-coasting",
+          "feedback": {
+            "en": "Floor friction still pulls backward with 35 N while the trolley slides, cancelling the 35 N forward push."
+          }
+        },
+        {
+          "id": "needs-over-35",
+          "text": {
+            "en": "It slows down and stops because holding a steady 4 m/s needs a push larger than 35 N."
+          },
+          "misconception": "push-must-beat-friction",
+          "feedback": {
+            "en": "A push bigger than 35 N would leave a forward net force and speed the trolley up — 35 N exactly holds 4 m/s steady."
+          }
+        }
+      ],
+      "correctOptionId": "steady-4ms",
+      "confirmFeedback": {
+        "en": "Right! 35 N forward minus 35 N backward equals 0 N net force, so the trolley keeps sliding steadily at 4 m/s."
+      },
+      "incorrectFeedback": {
+        "en": "Compare the 35 N forward push against the 35 N backward friction: what is the net force on the trolley?"
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review balanced forces and steady motion on the workshop trolley."
+      },
+      "next": "route-after-transfer"
+    },
+    "route-after-transfer": {
+      "kind": "route",
+      "reviewNote": "Mastery gate for transfer-trolley: routes each misconception to its own coach.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-trolley": "correct",
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        },
+        {
+          "when": {
+            "@outcome.transfer-trolley": "correct"
+          },
+          "next": "exit-supported"
+        },
+        {
+          "when": {
+            "trolley-transfer": "lets-go-stops"
+          },
+          "next": "coach-transfer-push"
+        },
+        {
+          "when": {
+            "trolley-transfer": "no-fric-speeds-up"
+          },
+          "next": "coach-transfer-nofric"
+        }
+      ],
+      "default": "coach-transfer-beat"
+    },
+    "coach-transfer-push": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-transfer-push.md",
+      "simulationState": "transfer-crate",
+      "scaffold": "refutation",
+      "reviewNote": "Coaches force-needed-to-keep-moving error on transfer-trolley.",
+      "next": "transfer-trolley"
+    },
+    "coach-transfer-nofric": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-transfer-nofric.md",
+      "simulationState": "transfer-crate",
+      "scaffold": "refutation",
+      "reviewNote": "Coaches no-friction-while-coasting error on transfer-trolley.",
+      "next": "transfer-trolley"
+    },
+    "coach-transfer-beat": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-transfer-beat.md",
+      "simulationState": "observe-balance",
+      "scaffold": "refutation",
+      "reviewNote": "Coaches push-must-beat-friction error on transfer-trolley.",
+      "next": "transfer-trolley"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/fallback-summary.md",
+      "simulationState": "summary",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Acyclic safety-fuse fallback before exit-unresolved.",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "summary",
+      "summaryRef": "episodes/L10/exit-summary.md",
+      "evidence": [
+        {
+          "from": "coasting-order",
+          "skillId": "motion.friction-opposes-coasting"
+        },
+        {
+          "from": "friction-rules-multi",
+          "skillId": "motion.surface-friction-stopping"
+        },
+        {
+          "from": "transfer-trolley",
+          "skillId": "motion.balanced-push-steady-speed"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "summary",
+      "summaryRef": "episodes/L10/exit-summary.md",
+      "evidence": [
+        {
+          "from": "coasting-order",
+          "skillId": "motion.friction-opposes-coasting"
+        },
+        {
+          "from": "friction-rules-multi",
+          "skillId": "motion.surface-friction-stopping"
+        },
+        {
+          "from": "transfer-trolley",
+          "skillId": "motion.balanced-push-steady-speed"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "summary",
+      "summaryRef": "episodes/L10/exit-unresolved-summary.md",
+      "evidence": [
+        {
+          "from": "coasting-order",
+          "skillId": "motion.friction-opposes-coasting"
+        },
+        {
+          "from": "friction-rules-multi",
+          "skillId": "motion.surface-friction-stopping"
+        },
+        {
+          "from": "transfer-trolley",
+          "skillId": "motion.balanced-push-steady-speed"
+        }
+      ]
+    },
+    "exit-skip": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

@@ -1,0 +1,763 @@
+{
+  "id": "ep-l01-pushing-wall",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "When Does a Push Do Work?"
+  },
+  "description": {
+    "en": "Guides learners from pushing a motionless wall to discovering through interactive comparison that scientific work requires both force and displacement in the direction of the force."
+  },
+  "skills": [
+    "work-energy.work-requires-displacement",
+    "work-energy.force-motion-alignment"
+  ],
+  "estimatedMinutes": 6,
+  "start": "predict-wall",
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 16,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "L01 flagship discovery episode replacing blk-l01-s02 ahead of WorkDefinitionScene.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict-wall": {
+      "kind": "choice",
+      "storeAs": "prediction",
+      "promptRef": "episodes/L01/predict-wall.md",
+      "simulationState": "setup-wall",
+      "options": [
+        {
+          "id": "none",
+          "text": {
+            "en": "None — zero work on the wall."
+          }
+        },
+        {
+          "id": "little",
+          "text": {
+            "en": "A small amount — you pressed hard even if nothing moved."
+          }
+        },
+        {
+          "id": "lots",
+          "text": {
+            "en": "A lot — ten minutes of hard pushing adds up."
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason-wall"
+    },
+    "reason-wall": {
+      "kind": "choice",
+      "storeAs": "reason",
+      "promptRef": "episodes/L01/reason-wall.md",
+      "simulationState": "setup-wall",
+      "options": [
+        {
+          "id": "needs-motion",
+          "text": {
+            "en": "A push only does work on an object when the object moves in the direction of the push."
+          }
+        },
+        {
+          "id": "effort-counts",
+          "text": {
+            "en": "Strong muscle effort pressing on an object counts as work, even if nothing moves."
+          },
+          "misconception": "work-without-motion"
+        },
+        {
+          "id": "time-adds-work",
+          "text": {
+            "en": "Pushing for ten minutes instead of one minute multiplies the work done on the wall."
+          },
+          "misconception": "longer-means-more-work"
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet — let me test it in the lab."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "stake-confidence"
+    },
+    "stake-confidence": {
+      "kind": "confidence",
+      "storeAs": "conf",
+      "promptRef": "episodes/L01/stake-confidence.md",
+      "simulationState": "setup-wall",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason": "effort-counts",
+            "conf": "high"
+          },
+          "next": "refute-effort"
+        },
+        {
+          "when": {
+            "reason": "time-adds-work",
+            "conf": "high"
+          },
+          "next": "refute-time"
+        },
+        {
+          "when": {
+            "reason": {
+              "in": [
+                "effort-counts",
+                "time-adds-work"
+              ]
+            }
+          },
+          "next": "narrow-probe"
+        }
+      ],
+      "default": "observe-bench"
+    },
+    "refute-effort": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/refute-effort.md",
+      "simulationState": "setup-wall",
+      "scaffold": "refutation",
+      "next": "observe-bench"
+    },
+    "refute-time": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/refute-time.md",
+      "simulationState": "setup-wall",
+      "scaffold": "refutation",
+      "next": "observe-bench"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/narrow-probe.md",
+      "simulationState": "setup-wall",
+      "scaffold": "narrowing",
+      "next": "observe-bench"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/setup-minimal.md",
+      "simulationState": "setup-wall",
+      "scaffold": "direct-explanation",
+      "next": "observe-bench"
+    },
+    "observe-bench": {
+      "kind": "observe",
+      "promptRef": "episodes/L01/observe-bench.md",
+      "simulationState": "observe-wall-and-crate",
+      "requiredObservations": [
+        {
+          "control": "scenario",
+          "value": "Wall",
+          "mode": "ever"
+        },
+        {
+          "control": "scenario",
+          "value": "Crate",
+          "mode": "ever"
+        }
+      ],
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@first.prediction": "none",
+            "@first.reason": "needs-motion",
+            "@scaffoldCount": 0
+          },
+          "next": "order-work-conditions"
+        }
+      ],
+      "default": "revise-wall-work"
+    },
+    "revise-wall-work": {
+      "kind": "choice",
+      "storeAs": "revise-wall",
+      "promptRef": "episodes/L01/revise-wall-work.md",
+      "simulationState": "wall-locked",
+      "correctOptionId": "zero-displacement",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "work-without-motion",
+        "longer-means-more-work"
+      ],
+      "confirmFeedback": {
+        "en": "Exactly! Your muscles used body energy inside your arms, yet the wall moved 0 m, so work done on the wall is zero."
+      },
+      "incorrectFeedback": {
+        "en": "Check the wall's movement and the work counter in the lab."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the key rule from the wall and crate tests together."
+      },
+      "options": [
+        {
+          "id": "zero-displacement",
+          "text": {
+            "en": "Zero work on the wall — the wall moved 0 m, even though your arms burned body energy."
+          }
+        },
+        {
+          "id": "tired-means-work",
+          "text": {
+            "en": "Positive work on the wall — feeling tired proves the push did work on the wall."
+          },
+          "misconception": "work-without-motion",
+          "feedback": {
+            "en": "Your warm arms show energy used inside your muscles, not work on the wall — compare Wall with Crate."
+          }
+        },
+        {
+          "id": "ten-min-more",
+          "text": {
+            "en": "More work at 10 minutes than at 1 minute, because you pushed for ten times as long."
+          },
+          "misconception": "longer-means-more-work",
+          "feedback": {
+            "en": "Time made your arms tire more, yet the wall moved 0 m at both 1 min and 10 min. Check Push time in the lab."
+          }
+        },
+        {
+          "id": "push-too-weak",
+          "text": {
+            "en": "A small amount of work, because 200 N is too weak to count as big work."
+          },
+          "feedback": {
+            "en": "Both tests used 200 N! Only the object that moved 2 m had work done on it."
+          }
+        }
+      ],
+      "next": "route-revise-wall"
+    },
+    "route-revise-wall": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-wall-work": "correct"
+          },
+          "next": "order-work-conditions"
+        },
+        {
+          "when": {
+            "revise-wall": "tired-means-work"
+          },
+          "next": "coach-wall-motion"
+        },
+        {
+          "when": {
+            "revise-wall": "ten-min-more"
+          },
+          "next": "coach-wall-time"
+        },
+        {
+          "when": {
+            "revise-wall": "push-too-weak"
+          },
+          "next": "coach-wall-strength"
+        }
+      ],
+      "default": "coach-wall-motion"
+    },
+    "coach-wall-motion": {
+      "kind": "observe",
+      "promptRef": "episodes/L01/coach-wall-motion.md",
+      "simulationState": "coach-wall-motion",
+      "requiredObservation": {
+        "control": "scenario",
+        "value": "Crate",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-wall-work"
+    },
+    "coach-wall-time": {
+      "kind": "observe",
+      "promptRef": "episodes/L01/coach-wall-time.md",
+      "simulationState": "coach-wall-time",
+      "requiredObservation": {
+        "control": "duration",
+        "value": "10 min",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-wall-work"
+    },
+    "coach-wall-strength": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-wall-strength.md",
+      "simulationState": "crate-locked",
+      "scaffold": "direct-explanation",
+      "next": "revise-wall-work"
+    },
+    "order-work-conditions": {
+      "kind": "order",
+      "storeAs": "work-chain",
+      "promptRef": "episodes/L01/order-work-conditions.md",
+      "simulationState": "bench-overview",
+      "items": [
+        {
+          "id": "force-acts",
+          "text": {
+            "en": "A push or pull acts on an object."
+          }
+        },
+        {
+          "id": "object-moves",
+          "text": {
+            "en": "The object shifts from its starting spot (displacement is not zero)."
+          }
+        },
+        {
+          "id": "along-force",
+          "text": {
+            "en": "At least part of that motion points along the force, not at right angles."
+          }
+        },
+        {
+          "id": "work-done",
+          "text": {
+            "en": "The force does positive work on the object."
+          }
+        }
+      ],
+      "correctOrder": [
+        "force-acts",
+        "object-moves",
+        "along-force",
+        "work-done"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "work-without-motion",
+        "longer-means-more-work"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on — force acts, the object moves along that force, so positive work is done."
+      },
+      "incorrectFeedback": {
+        "en": "Not in order yet. Trace from applying the force to seeing aligned displacement before work is done."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the steps together before moving on."
+      },
+      "next": "route-order-work"
+    },
+    "route-order-work": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.order-work-conditions": "correct"
+          },
+          "next": "multi-zero-work"
+        }
+      ],
+      "default": "coach-work-chain"
+    },
+    "coach-work-chain": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-work-chain.md",
+      "simulationState": "bench-overview",
+      "scaffold": "direct-explanation",
+      "next": "order-work-conditions"
+    },
+    "multi-zero-work": {
+      "kind": "multi",
+      "storeAs": "work-cases",
+      "promptRef": "episodes/L01/multi-zero-work.md",
+      "simulationState": "bench-overview",
+      "correctOptionIds": [
+        "crate-pushed",
+        "sack-lifted"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "work-without-motion"
+      ],
+      "confirmFeedback": {
+        "en": "Yes! The crate and lifted sack move along the force; the wall, gliding puck, and level carry all do zero work."
+      },
+      "incorrectFeedback": {
+        "en": "Test the doubtful case in the lab to check force and displacement direction."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review which situations do positive work and which do zero work."
+      },
+      "options": [
+        {
+          "id": "crate-pushed",
+          "component": "crate-pushed",
+          "text": {
+            "en": "Pushing a wooden crate 2 m forward across a floor"
+          }
+        },
+        {
+          "id": "sack-lifted",
+          "component": "sack-lifted",
+          "text": {
+            "en": "Lifting a 5 kg grain sack 1 m straight upward"
+          }
+        },
+        {
+          "id": "hold-wall",
+          "component": "hold-wall",
+          "text": {
+            "en": "Pressing with 200 N against a brick wall that stays put"
+          },
+          "misconception": "work-without-motion",
+          "feedback": {
+            "en": "The brick wall never leaves the chalk mark (0 m moved), so work on the wall is zero."
+          }
+        },
+        {
+          "id": "ice-puck",
+          "component": "ice-puck",
+          "text": {
+            "en": "A puck gliding 4 m over smooth ice with zero push"
+          },
+          "misconception": "motion-without-force-is-work",
+          "feedback": {
+            "en": "Look closely at the ice test: F = 0 N during the glide! Motion with zero push does zero work."
+          }
+        },
+        {
+          "id": "carry-level",
+          "component": "carry-level",
+          "text": {
+            "en": "Upward hand force while carrying a box 3 m across a level room"
+          },
+          "misconception": "carrying-level-does-work",
+          "feedback": {
+            "en": "Compare force and motion in Carry: upward force is at 90 degrees to sideways walking, so upward work is zero."
+          }
+        }
+      ],
+      "next": "route-multi-work"
+    },
+    "route-multi-work": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.multi-zero-work": "correct"
+          },
+          "next": "transfer-porter"
+        },
+        {
+          "when": {
+            "@component.work-cases.hold-wall": "extra"
+          },
+          "next": "coach-hold-wall"
+        },
+        {
+          "when": {
+            "@component.work-cases.ice-puck": "extra"
+          },
+          "next": "coach-ice-puck"
+        },
+        {
+          "when": {
+            "@component.work-cases.carry-level": "extra"
+          },
+          "next": "coach-carry-box"
+        }
+      ],
+      "default": "coach-multi-missing"
+    },
+    "coach-hold-wall": {
+      "kind": "observe",
+      "promptRef": "episodes/L01/coach-hold-wall.md",
+      "simulationState": "coach-hold-wall-lab",
+      "requiredObservation": {
+        "control": "scenario",
+        "value": "Wall",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "next": "multi-zero-work"
+    },
+    "coach-ice-puck": {
+      "kind": "observe",
+      "promptRef": "episodes/L01/coach-ice-puck.md",
+      "simulationState": "coach-ice-puck",
+      "requiredObservation": {
+        "control": "scenario",
+        "value": "Ice puck",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "next": "multi-zero-work"
+    },
+    "coach-carry-box": {
+      "kind": "observe",
+      "promptRef": "episodes/L01/coach-carry-box.md",
+      "simulationState": "coach-carry-box",
+      "requiredObservation": {
+        "control": "scenario",
+        "value": "Carry",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "next": "multi-zero-work"
+    },
+    "coach-multi-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-multi-missing.md",
+      "simulationState": "bench-overview",
+      "scaffold": "direct-explanation",
+      "next": "multi-zero-work"
+    },
+    "transfer-porter": {
+      "kind": "choice",
+      "storeAs": "transfer-case",
+      "promptRef": "episodes/L01/transfer-porter.md",
+      "simulationState": "carry-locked",
+      "correctOptionId": "haul-ramp",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "work-without-motion",
+        "carrying-level-does-work",
+        "motion-without-force-is-work",
+        "longer-means-more-work"
+      ],
+      "confirmFeedback": {
+        "en": "Right! Pulling the toolbox 3 m forward along the rope has both a force and displacement in the same direction."
+      },
+      "incorrectFeedback": {
+        "en": "Check whether BOTH a force AND displacement in the force direction are present."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review what makes a force do work before finishing."
+      },
+      "options": [
+        {
+          "id": "haul-ramp",
+          "text": {
+            "en": "A worker pulls a toolbox 3 m forward along a rope toward a loading bay."
+          }
+        },
+        {
+          "id": "holds-parcel-hard",
+          "text": {
+            "en": "A worker presses a parcel against a locked van door that never shifts."
+          },
+          "misconception": "work-without-motion",
+          "feedback": {
+            "en": "Pressing against a locked door moves the parcel 0 m, so zero work is done on it."
+          }
+        },
+        {
+          "id": "carries-level",
+          "text": {
+            "en": "Upward hand force while carrying a tray 10 m across a flat corridor."
+          },
+          "misconception": "carrying-level-does-work",
+          "feedback": {
+            "en": "Upward hand force points straight up while walking is sideways (90 degrees), so upward work is zero."
+          }
+        },
+        {
+          "id": "gliding-parcel",
+          "text": {
+            "en": "A parcel coasting across frictionless rollers with zero forward push."
+          },
+          "misconception": "motion-without-force-is-work",
+          "feedback": {
+            "en": "Coasting with F = 0 N has motion without any push doing work."
+          }
+        }
+      ],
+      "next": "route-transfer"
+    },
+    "route-transfer": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-porter": "correct"
+          },
+          "next": "route-finish"
+        },
+        {
+          "when": {
+            "transfer-case": "holds-parcel-hard"
+          },
+          "next": "coach-transfer-still"
+        },
+        {
+          "when": {
+            "transfer-case": "carries-level"
+          },
+          "next": "coach-transfer-carry"
+        },
+        {
+          "when": {
+            "transfer-case": "gliding-parcel"
+          },
+          "next": "coach-transfer-glide"
+        }
+      ],
+      "default": "coach-transfer-still"
+    },
+    "coach-transfer-still": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-transfer-still.md",
+      "simulationState": "wall-locked",
+      "scaffold": "direct-explanation",
+      "next": "transfer-porter"
+    },
+    "coach-transfer-carry": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-transfer-carry.md",
+      "simulationState": "carry-locked",
+      "scaffold": "direct-explanation",
+      "next": "transfer-porter"
+    },
+    "coach-transfer-glide": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-transfer-glide.md",
+      "simulationState": "ice-locked",
+      "scaffold": "direct-explanation",
+      "next": "transfer-porter"
+    },
+    "route-finish": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/fallback-summary.md",
+      "simulationState": "bench-overview",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "summaryRef": "episodes/L01/exit-complete.md",
+      "simulationState": "bench-overview",
+      "outcome": "complete",
+      "evidence": [
+        {
+          "from": "order-work-conditions",
+          "skillId": "work-energy.work-requires-displacement"
+        },
+        {
+          "from": "transfer-porter",
+          "skillId": "work-energy.force-motion-alignment"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "summaryRef": "episodes/L01/exit-supported.md",
+      "simulationState": "bench-overview",
+      "outcome": "supported",
+      "evidence": [
+        {
+          "from": "order-work-conditions",
+          "skillId": "work-energy.work-requires-displacement"
+        },
+        {
+          "from": "transfer-porter",
+          "skillId": "work-energy.force-motion-alignment"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "summaryRef": "episodes/L01/exit-unresolved.md",
+      "simulationState": "bench-overview",
+      "outcome": "unresolved",
+      "evidence": [
+        {
+          "from": "order-work-conditions",
+          "skillId": "work-energy.work-requires-displacement"
+        },
+        {
+          "from": "transfer-porter",
+          "skillId": "work-energy.force-motion-alignment"
+        }
+      ]
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "summaryRef": "episodes/L01/exit-skipped.md",
+      "simulationState": "setup-wall",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

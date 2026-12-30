@@ -1,0 +1,86 @@
+{
+  "id": "q-bank-075",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "pitch-loudness-and-hearing",
+  "bloomLevel": "understand",
+  "skills": [
+    "sound.loudness-vs-amplitude",
+    "sound.independent-pitch-loudness",
+    "sound.pitch-vs-frequency"
+  ],
+  "stem": {
+    "en": "A speaker plays a steady 250 Hz flute note softly, and then the volume knob is turned up so the air swings four times as far at the exact same 250 Hz. What do listeners hear?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A louder sound at the same pitch, because the swing width grew while the frequency stayed 250 Hz."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Larger air swings give a louder sound, and keeping the frequency at 250 Hz keeps the pitch unchanged."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A higher-pitched note as well as a louder one, because louder sounds always climb in pitch."
+      },
+      "isCorrect": false,
+      "misconception": "louder-means-higher",
+      "feedback": {
+        "en": "Turning up a volume dial increases wave amplitude without changing the note's frequency of 250 Hz."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The frequency must jump above 250 Hz, because a louder sound requires faster vibrations per second."
+      },
+      "isCorrect": false,
+      "misconception": "higher-frequency-is-louder",
+      "feedback": {
+        "en": "Loudness is controlled by amplitude (swing size), not frequency; the same 250 Hz note can be played softly or loudly."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neither pitch nor loudness changes, because only changing the speaker or pluck changes what you hear."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Increasing the air swing fourfold directly increases wave amplitude, making the sound much louder at the same pitch."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Turning up the volume increases the amplitude of the air vibrations without changing their 250 Hz frequency. Listeners hear the exact same musical pitch, just louder."
+  },
+  "hints": [
+    {
+      "en": "When you turn up the volume on a song, does the tune rise to higher notes?"
+    },
+    {
+      "en": "Match 250 Hz to pitch and 4x swing width to loudness."
+    }
+  ],
+  "tags": [
+    "volume",
+    "amplitude",
+    "frequency",
+    "loudness",
+    "pitch"
+  ],
+  "estimatedTimeSec": 60,
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

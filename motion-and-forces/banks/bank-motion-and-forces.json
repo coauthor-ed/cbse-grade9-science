@@ -229,7 +229,10 @@
       "weight": 1,
       "estimatedTimeSec": 40,
       "practice": "daily",
-      "afterLesson": "lessons/les-04.json"
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "motion.velocity-vs-acceleration"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-023.json",
@@ -239,7 +242,10 @@
       "weight": 1,
       "estimatedTimeSec": 60,
       "practice": "daily",
-      "afterLesson": "lessons/les-04.json"
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "motion.accel-from-readings"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-024.json",
@@ -249,7 +255,10 @@
       "weight": 1,
       "estimatedTimeSec": 60,
       "practice": "daily",
-      "afterLesson": "lessons/les-04.json"
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "motion.velocity-vs-acceleration"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-025.json",
@@ -259,7 +268,10 @@
       "weight": 1,
       "estimatedTimeSec": 75,
       "practice": "daily",
-      "afterLesson": "lessons/les-04.json"
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "motion.accel-from-readings"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-026.json",
@@ -269,7 +281,10 @@
       "weight": 1,
       "estimatedTimeSec": 60,
       "practice": "daily",
-      "afterLesson": "lessons/les-04.json"
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "motion.velocity-vs-acceleration"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-027.json",
@@ -279,7 +294,10 @@
       "weight": 1,
       "estimatedTimeSec": 60,
       "practice": "daily",
-      "afterLesson": "lessons/les-04.json"
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "motion.velocity-vs-acceleration"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-028.json",
@@ -289,7 +307,10 @@
       "weight": 1,
       "estimatedTimeSec": 75,
       "practice": "daily",
-      "afterLesson": "lessons/les-04.json"
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "motion.accel-from-readings"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-029.json",
@@ -539,7 +560,10 @@
       "weight": 1,
       "estimatedTimeSec": 60,
       "practice": "daily",
-      "afterLesson": "lessons/les-08.json"
+      "afterLesson": "lessons/les-08.json",
+      "skills": [
+        "motion.circular-motion-acceleration"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-054.json",
@@ -569,7 +593,10 @@
       "weight": 1,
       "estimatedTimeSec": 90,
       "practice": "daily",
-      "afterLesson": "lessons/les-08.json"
+      "afterLesson": "lessons/les-08.json",
+      "skills": [
+        "motion.circular-motion-acceleration"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-057.json",
@@ -579,7 +606,11 @@
       "weight": 1,
       "estimatedTimeSec": 90,
       "practice": "daily",
-      "afterLesson": "lessons/les-08.json"
+      "afterLesson": "lessons/les-08.json",
+      "skills": [
+        "motion.tangent-velocity-direction",
+        "motion.circular-motion-acceleration"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-058.json",
@@ -589,7 +620,10 @@
       "weight": 1,
       "estimatedTimeSec": 75,
       "practice": "daily",
-      "afterLesson": "lessons/les-08.json"
+      "afterLesson": "lessons/les-08.json",
+      "skills": [
+        "motion.circular-motion-acceleration"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-059.json",
@@ -599,7 +633,10 @@
       "weight": 1,
       "estimatedTimeSec": 75,
       "practice": "daily",
-      "afterLesson": "lessons/les-08.json"
+      "afterLesson": "lessons/les-08.json",
+      "skills": [
+        "motion.tangent-velocity-direction"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-060.json",
@@ -1350,6 +1387,345 @@
       "estimatedTimeSec": 75,
       "practice": "daily",
       "afterLesson": "lessons/les-11.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-135.json",
+      "type": "mcq-single@2",
+      "topicId": "acceleration",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 50,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "motion.velocity-vs-acceleration"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-136.json",
+      "type": "mcq-single@2",
+      "topicId": "acceleration",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "motion.speed-unit-conversion",
+        "motion.accel-from-readings"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-137.json",
+      "type": "numeric-value@1",
+      "topicId": "acceleration",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "motion.speed-unit-conversion",
+        "motion.accel-from-readings"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-138.json",
+      "type": "mcq-single@2",
+      "topicId": "acceleration",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json",
+      "skills": [
+        "motion.speed-unit-conversion",
+        "motion.velocity-vs-acceleration"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-139.json",
+      "type": "mcq-single@2",
+      "topicId": "uniform-circular-motion",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 50,
+      "practice": "daily",
+      "afterLesson": "lessons/les-08.json",
+      "skills": [
+        "motion.circular-path-release",
+        "motion.tangent-velocity-direction"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-140.json",
+      "type": "mcq-single@2",
+      "topicId": "uniform-circular-motion",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-08.json",
+      "skills": [
+        "motion.circular-path-release",
+        "motion.tangent-velocity-direction"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-141.json",
+      "type": "mcq-single@2",
+      "topicId": "uniform-circular-motion",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-08.json",
+      "skills": [
+        "motion.circular-path-release",
+        "motion.circular-motion-acceleration"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-142.json",
+      "type": "mcq-single@2",
+      "topicId": "uniform-circular-motion",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-08.json",
+      "skills": [
+        "motion.tangent-velocity-direction",
+        "motion.circular-motion-acceleration"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-143.json",
+      "type": "mcq-single@2",
+      "topicId": "friction",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 50,
+      "practice": "daily",
+      "afterLesson": "lessons/les-10.json",
+      "skills": [
+        "motion.friction-opposes-coasting",
+        "motion.surface-friction-stopping"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-144.json",
+      "type": "mcq-single@2",
+      "topicId": "friction",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-10.json",
+      "skills": [
+        "motion.friction-opposes-coasting",
+        "motion.balanced-push-steady-speed"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-145.json",
+      "type": "mcq-single@2",
+      "topicId": "friction",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-10.json",
+      "skills": [
+        "motion.surface-friction-stopping",
+        "motion.balanced-push-steady-speed"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-146.json",
+      "type": "numeric-value@1",
+      "topicId": "friction",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 65,
+      "practice": "daily",
+      "afterLesson": "lessons/les-10.json",
+      "skills": [
+        "motion.friction-opposes-coasting",
+        "motion.surface-friction-stopping",
+        "motion.balanced-push-steady-speed"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-147.json",
+      "type": "mcq-single@2",
+      "topicId": "first-law-and-inertia",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 50,
+      "practice": "daily",
+      "afterLesson": "lessons/les-11.json",
+      "skills": [
+        "motion.zero-net-force-constant-velocity",
+        "motion.vertical-balance-zero-net"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-148.json",
+      "type": "mcq-single@2",
+      "topicId": "first-law-and-inertia",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-11.json",
+      "skills": [
+        "motion.zero-net-force-constant-velocity",
+        "motion.force-changes-velocity-only"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-149.json",
+      "type": "mcq-single@2",
+      "topicId": "first-law-and-inertia",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-11.json",
+      "skills": [
+        "motion.vertical-balance-zero-net",
+        "motion.force-changes-velocity-only"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-150.json",
+      "type": "numeric-value@1",
+      "topicId": "first-law-and-inertia",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 65,
+      "practice": "daily",
+      "afterLesson": "lessons/les-11.json",
+      "skills": [
+        "motion.zero-net-force-constant-velocity",
+        "motion.vertical-balance-zero-net",
+        "motion.force-changes-velocity-only"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-151.json",
+      "type": "mcq-single@2",
+      "topicId": "third-law",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-14.json",
+      "skills": [
+        "motion.third-law-equal-opposite",
+        "motion.third-law-active-passive-symmetry"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-152.json",
+      "type": "mcq-single@2",
+      "topicId": "third-law",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-14.json",
+      "skills": [
+        "motion.third-law-different-objects",
+        "motion.third-law-equal-opposite"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-153.json",
+      "type": "mcq-single@2",
+      "topicId": "third-law",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-14.json",
+      "skills": [
+        "motion.third-law-active-passive-symmetry",
+        "motion.third-law-different-objects"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-154.json",
+      "type": "numeric-value@1",
+      "topicId": "third-law",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 65,
+      "practice": "daily",
+      "afterLesson": "lessons/les-14.json",
+      "skills": [
+        "motion.third-law-equal-opposite",
+        "motion.third-law-different-objects",
+        "motion.third-law-active-passive-symmetry"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-155.json",
+      "type": "mcq-single@2",
+      "topicId": "gravitational-force",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 50,
+      "practice": "daily",
+      "afterLesson": "lessons/les-15.json",
+      "skills": [
+        "motion.mutual-gravity-pair",
+        "motion.equal-force-unequal-accel"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-156.json",
+      "type": "mcq-single@2",
+      "topicId": "third-law-of-motion",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-15.json",
+      "skills": [
+        "motion.equal-force-unequal-accel",
+        "motion.mass-effect-on-acceleration"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-157.json",
+      "type": "mcq-single@2",
+      "topicId": "gravitational-force",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 55,
+      "practice": "daily",
+      "afterLesson": "lessons/les-15.json",
+      "skills": [
+        "motion.mutual-gravity-pair",
+        "motion.mass-effect-on-acceleration"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-158.json",
+      "type": "numeric-value@1",
+      "topicId": "third-law-of-motion",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 65,
+      "practice": "daily",
+      "afterLesson": "lessons/les-15.json",
+      "skills": [
+        "motion.equal-force-unequal-accel",
+        "motion.mutual-gravity-pair",
+        "motion.mass-effect-on-acceleration"
+      ]
     }
   ],
   "authoring": {

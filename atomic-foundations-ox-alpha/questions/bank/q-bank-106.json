@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-106",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch8",
+  "topicId": "gold-foil-nucleus",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "skills": [
+    "atom.nuclear-vs-plum-model"
+  ],
+  "stem": {
+    "en": "Which observation from the gold foil experiment directly ruled out Thomson's spread-out positive-charge model?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Most alpha particles passed straight through the foil"
+      },
+      "misconception": "plum-pudding-atom",
+      "feedback": {
+        "en": "Thomson's model actually predicted straight-through paths; it was the rare sharp rebounds it could not explain."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "About 1 in 8,000 alpha particles bounced almost straight back"
+      },
+      "feedback": {
+        "en": "Right: spread-out charge gives only a weak push, so bouncing back required a tiny, concentrated positive centre."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The gold foil was hammered to about 1000 atoms thick"
+      },
+      "feedback": {
+        "en": "The thinness of the foil was part of the setup, not the surprising scattering result."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Almost all alpha particles were stopped by the foil"
+      },
+      "misconception": "atoms-are-tiny-solids",
+      "feedback": {
+        "en": "Almost all alpha particles went straight through; very few turned back."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Spread-out positive charge is too weak to reverse a fast alpha particle. Only a concentrated positive nucleus can cause sharp rebounds."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

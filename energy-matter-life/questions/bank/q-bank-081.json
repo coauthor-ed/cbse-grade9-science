@@ -1,0 +1,101 @@
+{
+  "id": "q-bank-081",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch13",
+  "topicId": "latitude-earth-shape",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "skills": [
+    "energy-matter-life.curvature-beam-spreading"
+  ],
+  "stem": {
+    "en": "Why does a beam of sunlight lose slightly more energy passing through air near 60° latitude than at the equator?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The slanted ray travels a longer diagonal path through the same shell of air"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The air shell has the same thickness, so a slanted ray crosses a longer stretch of it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The layer of air over 60° latitude is several times thicker than over the equator"
+      },
+      "isCorrect": false,
+      "misconception": "polar-air-thicker",
+      "feedback": {
+        "en": "The shell of air is about the same thickness all around Earth; it is the slant of the ray that makes the path longer."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Ice at high latitudes sends cold upward to chill the sunlight before it lands"
+      },
+      "isCorrect": false,
+      "misconception": "ice-makes-polar-cold",
+      "feedback": {
+        "en": "Ice does not create or send out cold. Polar regions stay cold mainly because slanted rays spread over a larger area."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "High latitudes are millions of kilometres farther from the Sun than the equator"
+      },
+      "isCorrect": false,
+      "misconception": "seasons-from-distance",
+      "feedback": {
+        "en": "The extra distance is only a few thousand km, tiny compared with 15 crore km to the Sun."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A slanted ray cuts across the air shell at an angle, so it passes through more air on the way to the ground."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Polar regions have a much thicker atmosphere stacked above them than the equator."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Cold ice cools down the sunlight beam before it hits the surface."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Earth's shell of air is roughly uniform in thickness, so a slanted ray at 60° crosses a longer path through air than a direct ray at the equator. Combined with beam spreading over a larger area, this leaves less energy per square metre."
+  },
+  "hints": [
+    {
+      "en": "Compare the straight path across a shell at 0° with a slanted path across the same shell at 60°."
+    }
+  ],
+  "tags": [
+    "latitude",
+    "air-path",
+    "insolation"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

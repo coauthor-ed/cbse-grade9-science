@@ -183,6 +183,122 @@
         "title": "Green-lake idea",
         "killedBy": "Too much fertiliser causes an algal bloom that depletes the oxygen in the water and kills fish."
       }
+    },
+    {
+      "id": "polar-air-thicker",
+      "topic": "earth-science",
+      "en": "The layer of air over the poles is much thicker than at the equator and blocks most sunlight",
+      "example": "Poles have a thicker atmosphere blanket that stops sunlight",
+      "card": {
+        "title": "Thicker-polar-air idea",
+        "killedBy": "Earth's shell of air is about the same thickness all around; slanted rays cross a longer path through that same shell, and spreading over more ground is the main reason poles stay cold."
+      }
+    },
+    {
+      "id": "ice-makes-polar-cold",
+      "topic": "earth-science",
+      "en": "Polar ice makes its own cold and chills the arriving sunlight before it can warm the ground",
+      "example": "Ice creates coldness at the poles",
+      "card": {
+        "title": "Ice-makes-cold idea",
+        "killedBy": "Ice does not create cold. The poles stay cold mainly because parallel rays spread over a huge area there, so each square metre receives far less sunlight energy."
+      }
+    },
+    {
+      "id": "no-sun-no-wind",
+      "topic": "earth-science",
+      "en": "Without sunlight shining, local winds stop completely until sunrise",
+      "example": "The mountain wind stops after sunset because the Sun is gone",
+      "card": {
+        "title": "No-sun-no-wind idea",
+        "killedBy": "After sunset, uneven cooling keeps creating temperature and pressure differences: the slopes cool faster than the valley floor, driving a cool mountain breeze down into the valley."
+      }
+    },
+    {
+      "id": "breeze-direction-fixed",
+      "topic": "earth-science",
+      "en": "Warm air always rises uphill, so slope winds blow up the mountain even at night",
+      "example": "Air keeps moving up the hills after dark because warm air rises",
+      "card": {
+        "title": "Always-uphill-wind idea",
+        "killedBy": "Warm air rises, but after sunset the slopes cool faster than the valley floor, so the air over the slopes is the cool, dense air and sinks down them."
+      }
+    },
+    {
+      "id": "slopes-stay-warmer-at-night",
+      "topic": "earth-science",
+      "en": "Slopes that heated up more by day stay warmer than the valley floor after sunset",
+      "example": "The slopes got hotter in the sun, so they remain warmer at night too",
+      "card": {
+        "title": "Slopes-stay-warm idea",
+        "killedBy": "Exposed mountain slopes lose heat to the night sky faster than the sheltered valley floor, so at night the slopes become cooler than the valley floor."
+      }
+    },
+    {
+      "id": "intensity-divided-by-area",
+      "topic": "earth-science",
+      "en": "Dividing sunlight intensity by surface area instead of multiplying when finding total power on a larger surface",
+      "example": "1000 W/m² on 5 m² gives 1000 / 5 = 200 W",
+      "local": true,
+      "card": {
+        "title": "Split-sunlight-across-area idea",
+        "killedBy": "Insolation is the power falling on every single square metre, so a larger area collects more sunlight: multiply intensity by area."
+      }
+    },
+    {
+      "id": "intensity-ignores-area",
+      "topic": "earth-science",
+      "en": "Treating the per-square-metre insolation as the total power on the entire surface regardless of area",
+      "example": "A 5 m² array at 1000 W/m² receives 1000 W in total",
+      "local": true,
+      "card": {
+        "title": "One-square-metre-only idea",
+        "killedBy": "Each square metre receives the full insolation, so total power scales up with the total area of the panels."
+      }
+    },
+    {
+      "id": "forgetting-hours-multiplier",
+      "topic": "earth-science",
+      "en": "Computing solar energy for one hour and forgetting to multiply by the total number of hours of sunlight",
+      "example": "Multiplying array power by 3600 s and reporting that as the full day's energy",
+      "local": true,
+      "card": {
+        "title": "One-hour-day idea",
+        "killedBy": "3600 seconds is only one hour of sunlight; multiply by the number of sunlit hours to get the full day's energy."
+      }
+    },
+    {
+      "id": "hours-to-minutes-not-seconds",
+      "topic": "earth-science",
+      "en": "Converting hours to minutes instead of seconds when multiplying power in watts by time",
+      "example": "Multiplying watts by 5 × 60 = 300 instead of 5 × 3600 = 18000 s",
+      "local": true,
+      "card": {
+        "title": "Watts-times-minutes idea",
+        "killedBy": "One watt is one joule per second, so time must be in seconds (hours × 3600) to find energy in joules."
+      }
+    },
+    {
+      "id": "efficiency-as-lost-fraction",
+      "topic": "earth-science",
+      "en": "Subtracting the efficiency percentage from 100% and reporting the unconverted energy as the useful electrical output",
+      "example": "At 20% efficiency, taking 80% of the sunlight energy as electricity",
+      "local": true,
+      "card": {
+        "title": "Lost-share-as-output idea",
+        "killedBy": "Efficiency states the fraction converted into electricity; the remaining percentage is reflected or lost as heat."
+      }
+    },
+    {
+      "id": "efficiency-adds-energy",
+      "topic": "earth-science",
+      "en": "Adding the efficiency percentage onto the incoming sunlight energy, claiming more electrical energy than the sunlight arriving",
+      "example": "Adding 20% to 90 MJ to get 108 MJ of electricity",
+      "local": true,
+      "card": {
+        "title": "Extra-energy-from-panels idea",
+        "killedBy": "Solar panels only convert a fraction of incoming sunlight into electricity; they can never produce more energy than arrives."
+      }
     }
   ]
 }

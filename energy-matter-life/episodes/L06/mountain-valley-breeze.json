@@ -1,0 +1,814 @@
+{
+  "id": "ep-l06-mountain-valley-breeze",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "What Happens to Valley Winds After Sunset?"
+  },
+  "description": {
+    "en": "Guides learners from competing everyday ideas about nighttime valley winds to discovering through Day/Night testing that faster cooling of slopes reverses the breeze into a mountain breeze."
+  },
+  "skills": [
+    "energy-matter-life.uneven-heating-breezes",
+    "energy-matter-life.mountain-valley-circulation"
+  ],
+  "estimatedMinutes": 6,
+  "start": "predict-sunset",
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 16,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "L06 pre-explanation discovery episode replacing legacy poe-predict blk-l06-s02 and explain blk-l06-s03 using HillValleyScene Day/Night observation, causal chain ordering, multi-check, and coastal land-breeze transfer.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict-sunset": {
+      "kind": "choice",
+      "storeAs": "prediction",
+      "promptRef": "episodes/L06/predict-sunset.md",
+      "simulationState": "setup-sunset",
+      "options": [
+        {
+          "id": "down",
+          "text": {
+            "en": "Down the slopes into the valley"
+          }
+        },
+        {
+          "id": "up",
+          "text": {
+            "en": "Up the slopes, as it did by day"
+          }
+        },
+        {
+          "id": "still",
+          "text": {
+            "en": "It stops until the Sun rises"
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet"
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason-sunset"
+    },
+    "reason-sunset": {
+      "kind": "choice",
+      "storeAs": "reason",
+      "promptRef": "episodes/L06/reason-sunset.md",
+      "simulationState": "setup-sunset",
+      "options": [
+        {
+          "id": "cool-slopes-sink",
+          "text": {
+            "en": "The slopes lose heat faster after sunset, so cool, dense air sinks down them into the valley."
+          }
+        },
+        {
+          "id": "no-sun-stops",
+          "text": {
+            "en": "Without sunlight shining on the slopes, nothing can push the air until morning."
+          },
+          "misconception": "no-sun-no-wind"
+        },
+        {
+          "id": "always-uphill",
+          "text": {
+            "en": "Warm air rises, so air along mountain slopes keeps moving uphill day and night."
+          },
+          "misconception": "breeze-direction-fixed"
+        },
+        {
+          "id": "slopes-stay-warm",
+          "text": {
+            "en": "The slopes warmed up more by day, so they stay warmer than the valley floor at night."
+          },
+          "misconception": "slopes-stay-warmer-at-night"
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet — let me test it in the valley."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "stake-confidence"
+    },
+    "stake-confidence": {
+      "kind": "confidence",
+      "storeAs": "confidence",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "promptRef": "episodes/L06/stake-confidence.md",
+      "simulationState": "setup-sunset",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "reason": "no-sun-stops"
+              },
+              {
+                "confidence": "high"
+              }
+            ]
+          },
+          "next": "refute-no-sun"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "reason": "always-uphill"
+              },
+              {
+                "confidence": "high"
+              }
+            ]
+          },
+          "next": "refute-always-uphill"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "reason": "slopes-stay-warm"
+              },
+              {
+                "confidence": "high"
+              }
+            ]
+          },
+          "next": "refute-slopes-warm"
+        },
+        {
+          "when": {
+            "reason": {
+              "in": [
+                "no-sun-stops",
+                "always-uphill",
+                "slopes-stay-warm"
+              ]
+            }
+          },
+          "next": "narrow-probe"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "prediction": "down"
+              },
+              {
+                "reason": "cool-slopes-sink"
+              }
+            ]
+          },
+          "next": "observe-night-breeze"
+        }
+      ],
+      "default": "narrow-probe"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/setup-minimal.md",
+      "simulationState": "setup-sunset",
+      "next": "observe-night-breeze",
+      "scaffold": "hint"
+    },
+    "refute-no-sun": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/refute-no-sun.md",
+      "simulationState": "setup-sunset",
+      "next": "observe-night-breeze",
+      "scaffold": "refutation"
+    },
+    "refute-always-uphill": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/refute-always-uphill.md",
+      "simulationState": "setup-sunset",
+      "next": "observe-night-breeze",
+      "scaffold": "refutation"
+    },
+    "refute-slopes-warm": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/refute-slopes-warm.md",
+      "simulationState": "setup-sunset",
+      "next": "observe-night-breeze",
+      "scaffold": "refutation"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/narrow-probe.md",
+      "simulationState": "setup-sunset",
+      "next": "observe-night-breeze",
+      "scaffold": "narrowing"
+    },
+    "observe-night-breeze": {
+      "kind": "observe",
+      "storeAs": "observed-night",
+      "promptRef": "episodes/L06/observe-night-breeze.md",
+      "simulationState": "observe-day-night",
+      "requiredObservation": {
+        "control": "time",
+        "value": "Night"
+      },
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "prediction": "down"
+              },
+              {
+                "reason": "cool-slopes-sink"
+              }
+            ]
+          },
+          "next": "order-night-chain"
+        }
+      ],
+      "default": "revise-breeze"
+    },
+    "revise-breeze": {
+      "kind": "choice",
+      "storeAs": "revised",
+      "promptRef": "episodes/L06/revise-breeze.md",
+      "simulationState": "lab-night-breeze",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "correctOptionId": "down-cool",
+      "resolvesMisconceptions": [
+        "no-sun-no-wind",
+        "breeze-direction-fixed",
+        "slopes-stay-warmer-at-night"
+      ],
+      "options": [
+        {
+          "id": "down-cool",
+          "text": {
+            "en": "Cool, dense air flows down the cooling slopes into the valley as a mountain breeze."
+          },
+          "feedback": {
+            "en": "Yes! After sunset the slopes lose heat faster, so cool, dense air sinks down them into the valley."
+          }
+        },
+        {
+          "id": "still-night",
+          "text": {
+            "en": "The air stops moving because there is no sunlight to push it."
+          },
+          "misconception": "no-sun-no-wind",
+          "feedback": {
+            "en": "Look at the night arrows: air keeps moving because uneven cooling still creates a temperature difference."
+          }
+        },
+        {
+          "id": "up-always",
+          "text": {
+            "en": "Air still moves up the slopes because slope winds always rise uphill."
+          },
+          "misconception": "breeze-direction-fixed",
+          "feedback": {
+            "en": "Warm air rises, but at night the air over the slopes is the cooler air, so it flows downward."
+          }
+        },
+        {
+          "id": "up-warm-slopes",
+          "text": {
+            "en": "Air moves up because the slopes stay warmer than the valley floor all night."
+          },
+          "misconception": "slopes-stay-warmer-at-night",
+          "feedback": {
+            "en": "The wavy lines show heat leaving the slopes quickly, making them cooler than the valley floor."
+          }
+        }
+      ],
+      "confirmFeedback": {
+        "en": "Spot on! Faster cooling on the slopes creates cool, dense air that flows down into the valley as a mountain breeze."
+      },
+      "incorrectFeedback": {
+        "en": "Check the arrows and labels on the night valley scene, then try again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the full day-and-night valley summary together."
+      },
+      "next": "route-after-revise"
+    },
+    "route-after-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-breeze": "correct"
+          },
+          "next": "order-night-chain"
+        },
+        {
+          "when": {
+            "revised": "still-night"
+          },
+          "next": "coach-no-sun"
+        },
+        {
+          "when": {
+            "revised": "up-always"
+          },
+          "next": "coach-always-uphill"
+        },
+        {
+          "when": {
+            "revised": "up-warm-slopes"
+          },
+          "next": "coach-slopes-warm"
+        }
+      ],
+      "default": "coach-no-sun"
+    },
+    "coach-no-sun": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-no-sun.md",
+      "simulationState": "lab-night-breeze",
+      "next": "revise-breeze",
+      "scaffold": "direct-explanation"
+    },
+    "coach-always-uphill": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-always-uphill.md",
+      "simulationState": "lab-night-breeze",
+      "next": "revise-breeze",
+      "scaffold": "direct-explanation"
+    },
+    "coach-slopes-warm": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-slopes-warm.md",
+      "simulationState": "lab-night-breeze",
+      "next": "revise-breeze",
+      "scaffold": "direct-explanation"
+    },
+    "order-night-chain": {
+      "kind": "order",
+      "storeAs": "night-order",
+      "promptRef": "episodes/L06/order-night-chain.md",
+      "simulationState": "lab-night-breeze",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "items": [
+        {
+          "id": "slopes-cool",
+          "text": {
+            "en": "After sunset, the slopes lose heat faster than the valley floor."
+          }
+        },
+        {
+          "id": "air-dense",
+          "text": {
+            "en": "Air over the slopes turns cooler and denser than air over the floor."
+          }
+        },
+        {
+          "id": "breeze-down",
+          "text": {
+            "en": "Cool, dense air flows down both slopes into the valley as a mountain breeze."
+          }
+        },
+        {
+          "id": "floor-rises",
+          "text": {
+            "en": "Relatively warmer air over the valley floor rises gently."
+          }
+        }
+      ],
+      "correctOrder": [
+        "slopes-cool",
+        "air-dense",
+        "breeze-down",
+        "floor-rises"
+      ],
+      "confirmFeedback": {
+        "en": "Right order! Faster slope cooling makes the slope air denser, driving the mountain breeze down while warmer floor air rises."
+      },
+      "incorrectFeedback": {
+        "en": "Not quite in causal order yet — let us trace which step triggers the next."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the full day-and-night valley summary together."
+      },
+      "next": "route-after-order"
+    },
+    "route-after-order": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.order-night-chain": "correct"
+          },
+          "next": "multi-mountain-breeze"
+        }
+      ],
+      "default": "coach-order"
+    },
+    "coach-order": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-order.md",
+      "simulationState": "lab-night-breeze",
+      "next": "order-night-chain",
+      "scaffold": "direct-explanation"
+    },
+    "multi-mountain-breeze": {
+      "kind": "multi",
+      "storeAs": "breeze-facts",
+      "promptRef": "episodes/L06/multi-mountain-breeze.md",
+      "simulationState": "lab-crops-night",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "no-sun-no-wind",
+        "breeze-direction-fixed",
+        "slopes-stay-warmer-at-night"
+      ],
+      "options": [
+        {
+          "id": "reverses-daily",
+          "component": "reverses-daily",
+          "isCorrect": true,
+          "text": {
+            "en": "Slope winds reverse between day and night because slopes warm faster by day and cool faster at night."
+          },
+          "feedback": {
+            "en": "Yes! That daily swap between valley breeze and mountain breeze happens in Himalayan valleys every day."
+          }
+        },
+        {
+          "id": "cool-crops",
+          "component": "cool-crops",
+          "isCorrect": true,
+          "text": {
+            "en": "A cool mountain breeze at night can slow water loss and help keep valley crops and soil moist."
+          },
+          "feedback": {
+            "en": "Yes! Cooler night air over the terraces slows evaporation from leaves and soil."
+          }
+        },
+        {
+          "id": "stops-at-night",
+          "component": "stops-at-night",
+          "isCorrect": false,
+          "misconception": "no-sun-no-wind",
+          "text": {
+            "en": "Slope winds stop completely after sunset because sunlight is gone."
+          },
+          "feedback": {
+            "en": "No — uneven cooling after sunset keeps driving air down the slopes as a mountain breeze."
+          }
+        },
+        {
+          "id": "always-up",
+          "component": "always-up",
+          "isCorrect": false,
+          "misconception": "breeze-direction-fixed",
+          "text": {
+            "en": "Warm air rises, so the breeze over mountain slopes always blows uphill even at night."
+          },
+          "feedback": {
+            "en": "No — at night the slope air is the cool air, so the flow reverses and moves downhill."
+          }
+        },
+        {
+          "id": "slopes-warmer-night",
+          "component": "slopes-warmer-night",
+          "isCorrect": false,
+          "misconception": "slopes-stay-warmer-at-night",
+          "text": {
+            "en": "Slopes stay warmer than the valley floor all night because they absorbed more sunlight by day."
+          },
+          "feedback": {
+            "en": "No — exposed slopes radiate heat away faster after sunset and become cooler than the valley floor."
+          }
+        }
+      ],
+      "confirmFeedback": {
+        "en": "Exactly right! Valley and mountain breezes reverse each day, and cool night breezes help valley crops stay moist."
+      },
+      "incorrectFeedback": {
+        "en": "Almost there — let us check one detail and try again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the full day-and-night valley summary together."
+      },
+      "next": "route-after-multi",
+      "correctOptionIds": [
+        "reverses-daily",
+        "cool-crops"
+      ]
+    },
+    "route-after-multi": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.multi-mountain-breeze": "correct"
+          },
+          "next": "transfer-sea-land"
+        },
+        {
+          "when": {
+            "@component.breeze-facts.stops-at-night": "extra"
+          },
+          "next": "coach-multi-no-sun"
+        },
+        {
+          "when": {
+            "@component.breeze-facts.always-up": "extra"
+          },
+          "next": "coach-multi-uphill"
+        },
+        {
+          "when": {
+            "@component.breeze-facts.slopes-warmer-night": "extra"
+          },
+          "next": "coach-multi-slopes"
+        }
+      ],
+      "default": "coach-multi-missing"
+    },
+    "coach-multi-no-sun": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-multi-no-sun.md",
+      "simulationState": "lab-night-breeze",
+      "next": "multi-mountain-breeze",
+      "scaffold": "direct-explanation"
+    },
+    "coach-multi-uphill": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-multi-uphill.md",
+      "simulationState": "lab-day-breeze",
+      "next": "multi-mountain-breeze",
+      "scaffold": "direct-explanation"
+    },
+    "coach-multi-slopes": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-multi-slopes.md",
+      "simulationState": "lab-mixed-slopes",
+      "next": "multi-mountain-breeze",
+      "scaffold": "direct-explanation"
+    },
+    "coach-multi-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-multi-missing.md",
+      "simulationState": "lab-crops-night",
+      "next": "multi-mountain-breeze",
+      "scaffold": "direct-explanation"
+    },
+    "transfer-sea-land": {
+      "kind": "choice",
+      "storeAs": "transfer",
+      "promptRef": "episodes/L06/transfer-sea-land.md",
+      "simulationState": "lab-mixed-slopes",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "correctOptionId": "land-to-sea",
+      "resolvesMisconceptions": [
+        "no-sun-no-wind",
+        "breeze-direction-fixed",
+        "slopes-stay-warmer-at-night"
+      ],
+      "options": [
+        {
+          "id": "land-to-sea",
+          "text": {
+            "en": "From land toward the sea, because cool dense air over the faster-cooling land flows toward the warmer sea."
+          },
+          "feedback": {
+            "en": "Yes! That nighttime reversal is a land breeze — the exact same uneven-cooling principle as a mountain breeze."
+          }
+        },
+        {
+          "id": "still-coast",
+          "text": {
+            "en": "The coastal wind stops completely after sunset because sunlight is gone."
+          },
+          "misconception": "no-sun-no-wind",
+          "feedback": {
+            "en": "Uneven cooling between land and sea still creates a temperature difference that moves the air at night."
+          }
+        },
+        {
+          "id": "sea-to-land-always",
+          "text": {
+            "en": "Still from the sea onto the land, because local breezes keep one direction day and night."
+          },
+          "misconception": "breeze-direction-fixed",
+          "feedback": {
+            "en": "When the warmer and cooler surfaces swap after sunset, the breeze reverses direction too."
+          }
+        },
+        {
+          "id": "sea-to-land-warm",
+          "text": {
+            "en": "From the sea onto the land, because land heated up more by day and stays warmer all night."
+          },
+          "misconception": "slopes-stay-warmer-at-night",
+          "feedback": {
+            "en": "Land loses heat much faster than water after sunset, so the sea stays warmer at night."
+          }
+        }
+      ],
+      "confirmFeedback": {
+        "en": "Great transfer! Because land cools faster than water at night, cool air flows from land toward the warmer sea as a land breeze."
+      },
+      "incorrectFeedback": {
+        "en": "Think about which surface cools faster after sunset, then try again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the full day-and-night wind summary together."
+      },
+      "next": "route-after-transfer"
+    },
+    "route-after-transfer": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-sea-land": "correct"
+          },
+          "next": "route-finish"
+        },
+        {
+          "when": {
+            "transfer": "still-coast"
+          },
+          "next": "coach-transfer-no-sun"
+        },
+        {
+          "when": {
+            "transfer": "sea-to-land-always"
+          },
+          "next": "coach-transfer-fixed"
+        },
+        {
+          "when": {
+            "transfer": "sea-to-land-warm"
+          },
+          "next": "coach-transfer-warm"
+        }
+      ],
+      "default": "coach-transfer-no-sun"
+    },
+    "coach-transfer-no-sun": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-transfer-no-sun.md",
+      "simulationState": "lab-night-breeze",
+      "next": "transfer-sea-land",
+      "scaffold": "direct-explanation"
+    },
+    "coach-transfer-fixed": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-transfer-fixed.md",
+      "simulationState": "lab-day-breeze",
+      "next": "transfer-sea-land",
+      "scaffold": "direct-explanation"
+    },
+    "coach-transfer-warm": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-transfer-warm.md",
+      "simulationState": "lab-mixed-slopes",
+      "next": "transfer-sea-land",
+      "scaffold": "direct-explanation"
+    },
+    "route-finish": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "prediction": "down"
+              },
+              {
+                "reason": "cool-slopes-sink"
+              },
+              {
+                "@scaffoldCount": 0
+              }
+            ]
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/fallback-summary.md",
+      "simulationState": "lab-night-breeze",
+      "next": "exit-unresolved",
+      "scaffold": "direct-explanation"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "lab-night-breeze",
+      "evidence": [
+        {
+          "from": "order-night-chain",
+          "skillId": "energy-matter-life.mountain-valley-circulation"
+        },
+        {
+          "from": "multi-mountain-breeze",
+          "skillId": "energy-matter-life.uneven-heating-breezes"
+        },
+        {
+          "from": "transfer-sea-land",
+          "skillId": "energy-matter-life.uneven-heating-breezes"
+        }
+      ],
+      "summaryRef": "episodes/L06/exit-complete.md"
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "lab-night-breeze",
+      "evidence": [
+        {
+          "from": "order-night-chain",
+          "skillId": "energy-matter-life.mountain-valley-circulation"
+        },
+        {
+          "from": "multi-mountain-breeze",
+          "skillId": "energy-matter-life.uneven-heating-breezes"
+        },
+        {
+          "from": "transfer-sea-land",
+          "skillId": "energy-matter-life.uneven-heating-breezes"
+        }
+      ],
+      "summaryRef": "episodes/L06/exit-supported.md"
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "lab-night-breeze",
+      "evidence": [],
+      "summaryRef": "episodes/L06/exit-unresolved.md"
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "simulationState": "setup-sunset",
+      "evidence": [],
+      "summaryRef": "episodes/L06/exit-skipped.md"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "q-bank-071",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "pitch-loudness-and-hearing",
+  "bloomLevel": "understand",
+  "skills": [
+    "sound.pitch-vs-frequency",
+    "sound.independent-pitch-loudness"
+  ],
+  "stem": {
+    "en": "Two plastic strips are clamped at a desk edge: a thin strip and a thick strip. You pull both back by the exact same 10 mm and let go. The thin strip vibrates 120 times per second while the thick strip vibrates 40 times per second. Which strip makes the higher pitch?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The thin strip, because 120 vibrations per second is a higher frequency than 40."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Higher frequency (more vibrations each second) gives a higher, shriller pitch even when both strips are pulled the same distance."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Both make the exact same pitch, because both were pulled back by the same 10 mm."
+      },
+      "isCorrect": false,
+      "misconception": "same-pluck-same-pitch",
+      "feedback": {
+        "en": "Pulling both by 10 mm gives equal swing width (amplitude), not equal vibration rate. The thin strip still vibrates three times as fast."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The thick strip, because a thicker strip pushes heavier air swings and makes a higher note."
+      },
+      "isCorrect": false,
+      "misconception": "louder-means-higher",
+      "feedback": {
+        "en": "A bigger or heavier swing does not raise pitch; pitch depends on vibrations per second, and 40/s is lower than 120/s."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The thin strip, because vibrating 120 times per second automatically makes its 10 mm swing louder and higher."
+      },
+      "isCorrect": false,
+      "misconception": "higher-frequency-is-louder",
+      "feedback": {
+        "en": "120 vibrations per second makes the thin strip higher in pitch, but equal 10 mm pulls set equal swing width rather than making it louder."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Pitch depends on frequency (vibrations per second). Because the thin strip vibrates 120 times each second compared with 40 times each second, it has the higher frequency and the higher pitch, even though both started from the same 10 mm pull."
+  },
+  "hints": [
+    {
+      "en": "Which quantity sets pitch: how far the strip is pulled, or how many times it swings each second?"
+    },
+    {
+      "en": "Compare 120 vibrations per second with 40 vibrations per second."
+    }
+  ],
+  "tags": [
+    "pitch",
+    "frequency",
+    "two-bands",
+    "amplitude"
+  ],
+  "estimatedTimeSec": 60,
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

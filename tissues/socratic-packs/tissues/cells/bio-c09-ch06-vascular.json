@@ -1,0 +1,646 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "bio.c09.ch06.vascular.fork",
+      "cellKind": "fork",
+      "forSkill": "bio.c09.ch06.xylem-phloem-living-dead-vascular-elements",
+      "forMisconception": "bio.mc.c09-xylem-and-phloem-all-cells-must-be-living",
+      "skills": [
+        "bio.c09.ch06.xylem-phloem-living-dead-vascular-elements"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Which vascular tissue cells are living versus dead at maturity?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "I slipped mixing up xylem vessels and phloem sieve tubes."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "Both xylem and phloem must be made entirely of living cells to transport water and food."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "bio.mc.c09-xylem-and-phloem-all-cells-must-be-living"
+                }
+              },
+              {
+                "id": "detour",
+                "label": {
+                  "en": "I am also unsure where new plant tissues form from meristems."
+                },
+                "route": {
+                  "action": "ESCALATE_ROOT",
+                  "targetMisconceptionId": "bio.mc.c09-tree-trunk-nail-rises-with-apical-growth",
+                  "targetSkillId": "bio.c09.ch06.apical-lateral-intercalary-meristem-zones",
+                  "edgeKind": "conceptual",
+                  "cost": 1.0,
+                  "callerContext": {
+                    "systemName": "tissues",
+                    "contextNote": "Meristem differentiation into vascular tissues"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bio.c09.ch06.vascular.refute",
+      "cellKind": "refute",
+      "forSkill": "bio.c09.ch06.xylem-phloem-living-dead-vascular-elements",
+      "forMisconception": "bio.mc.c09-xylem-and-phloem-all-cells-must-be-living",
+      "skills": [
+        "bio.c09.ch06.xylem-phloem-living-dead-vascular-elements"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Returning to {{systemName}}: apply Most mature xylem elements (tracheids, vessels, fibres) are DEAD hollow lignified cells for water; phloem sieve tubes, companion cells, and parenchyma are LIVING for food transport."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "A mature neem xylem vessel has thick lignified walls and no living protoplasm. Can it still conduct water upward?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "c1",
+                "label": {
+                  "en": "No — only living cells can conduct water."
+                }
+              },
+              {
+                "id": "c2",
+                "label": {
+                  "en": "Yes — dead hollow lignified xylem vessels act as sturdy water-conducting pipes."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the probe between Xylem and Phloem to compare dead lignified pipes with living sieve tubes."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "PathwayMetabolismBench",
+            "presetId": "xylem-phloem",
+            "requiredObservations": [
+              {
+                "controlId": "pathwayAction",
+                "value": "couple-or-perturb"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "How do xylem and phloem differ in living vs dead cells?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Most mature xylem elements (tracheids, vessels, fibres) are DEAD hollow lignified cells for water; phloem sieve tubes, companion cells, and parenchyma are LIVING for food transport."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "All xylem and phloem cells are living."
+                },
+                "misconceptionId": "bio.mc.c09-xylem-and-phloem-all-cells-must-be-living"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Xylem vessels lose their protoplasm to form open, low-resistance water pipes."
+            },
+            "concreteScaffold": {
+              "en": "Phloem actively transports sugars in both directions using living sieve tubes and companion cells."
+            },
+            "conciseExplanation": {
+              "en": "Only xylem parenchyma is living in xylem; only phloem fibres are dead in phloem."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Are mature xylem vessels living or dead?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Dead hollow lignified tubes."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Living cells."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bio.c09.ch06.vascular.check.ti1",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch06.xylem-phloem-living-dead-vascular-elements",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch06.vascular",
+      "variantId": "ti1",
+      "skills": [
+        "bio.c09.ch06.xylem-phloem-living-dead-vascular-elements"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A mature lignified xylem vessel from a neem stem is placed in a nutrient tissue-culture medium. Why can it NOT divide into a new plant?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Mature xylem vessels are dead hollow cells with no nucleus or living protoplasm."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Because lignin speeds up cell division."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Xylem vessels lose their protoplasm to form open, low-resistance water pipes."
+            },
+            "concreteScaffold": {
+              "en": "Phloem actively transports sugars in both directions using living sieve tubes and companion cells."
+            },
+            "conciseExplanation": {
+              "en": "Only xylem parenchyma is living in xylem; only phloem fibres are dead in phloem."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Are mature xylem vessels living or dead?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Dead hollow lignified tubes."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Living cells."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "PathwayMetabolismBench",
+        "presetId": "xylem-phloem",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "probeFrac": 0.2,
+          "scenarioTitle": "Mature Xylem Vessel: Dead Lignified Pipe"
+        },
+        "revealAction": "steady-balance"
+      }
+    },
+    {
+      "id": "bio.c09.ch06.vascular.check.extra1",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch06.xylem-phloem-living-dead-vascular-elements",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch06.vascular",
+      "variantId": "extra1",
+      "skills": [
+        "bio.c09.ch06.xylem-phloem-living-dead-vascular-elements"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Are mature xylem vessels living or dead?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Dead hollow lignified tubes."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Living cells."
+                },
+                "misconceptionId": "bio.mc.c09-xylem-and-phloem-all-cells-must-be-living"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Xylem vessels lose their protoplasm to form open, low-resistance water pipes."
+            },
+            "concreteScaffold": {
+              "en": "Phloem actively transports sugars in both directions using living sieve tubes and companion cells."
+            },
+            "conciseExplanation": {
+              "en": "Only xylem parenchyma is living in xylem; only phloem fibres are dead in phloem."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Are mature xylem vessels living or dead?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Dead hollow lignified tubes."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Living cells."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "PathwayMetabolismBench",
+        "presetId": "xylem-phloem",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "steady-balance"
+      }
+    },
+    {
+      "id": "bio.c09.ch06.vascular.check.extra2",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch06.xylem-phloem-living-dead-vascular-elements",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch06.vascular",
+      "variantId": "extra2",
+      "skills": [
+        "bio.c09.ch06.xylem-phloem-living-dead-vascular-elements"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Quick check: Are mature xylem vessels living or dead?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Dead hollow lignified tubes."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Living cells."
+                },
+                "misconceptionId": "bio.mc.c09-xylem-and-phloem-all-cells-must-be-living"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Xylem vessels lose their protoplasm to form open, low-resistance water pipes."
+            },
+            "concreteScaffold": {
+              "en": "Phloem actively transports sugars in both directions using living sieve tubes and companion cells."
+            },
+            "conciseExplanation": {
+              "en": "Only xylem parenchyma is living in xylem; only phloem fibres are dead in phloem."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Are mature xylem vessels living or dead?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Dead hollow lignified tubes."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Living cells."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "PathwayMetabolismBench",
+        "presetId": "xylem-phloem",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "steady-balance"
+      }
+    },
+    {
+      "id": "bio.c09.ch06.vascular.check.sem",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch06.xylem-phloem-living-dead-vascular-elements",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch06.vascular",
+      "variantId": "sem",
+      "skills": [
+        "bio.c09.ch06.xylem-phloem-living-dead-vascular-elements"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In your own words, explain the key principle behind Complex Vascular Bundles: Four Xylem Elements vs Four Phloem Elements Viability & Flow."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "spec-bio-c09-ch06-vascular",
+              "prompt": "State the key Class 9 biology principle for this concept in one clear sentence.",
+              "rubric": [
+                {
+                  "id": "r1",
+                  "description": {
+                    "en": "Explains Complex Vascular Bundles: Four Xylem Elements vs Four Phloem Elements Viability & Flow"
+                  },
+                  "keywords": [
+                    "water",
+                    "solute",
+                    "wall",
+                    "turgor",
+                    "mitochondria",
+                    "ATP",
+                    "apical",
+                    "tip",
+                    "xylem",
+                    "phloem",
+                    "tendon",
+                    "ligament",
+                    "humus",
+                    "zone",
+                    "pollinat"
+                  ],
+                  "label": {
+                    "en": "Complex Vascular Bundles: Four Xylem Elements vs Four Phloem Elements Viability & Flow"
+                  },
+                  "accepted": [
+                    "Only xylem parenchyma is living in xylem; only phloem fibres are dead in phloem.",
+                    "water solute wall turgor mitochondria ATP"
+                  ],
+                  "probe": {
+                    "en": "Xylem vessels lose their protoplasm to form open, low-resistance water pipes."
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "Only xylem parenchyma is living in xylem; only phloem fibres are dead in phloem."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-mc",
+                "label": {
+                  "en": "Both xylem and phloem must be made entirely of living cells to transport water and food."
+                },
+                "misconceptionId": "bio.mc.c09-xylem-and-phloem-all-cells-must-be-living"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I am not sure yet — walk me through it."
+                }
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Xylem vessels lose their protoplasm to form open, low-resistance water pipes."
+            },
+            "concreteScaffold": {
+              "en": "Phloem actively transports sugars in both directions using living sieve tubes and companion cells."
+            },
+            "conciseExplanation": {
+              "en": "Only xylem parenchyma is living in xylem; only phloem fibres are dead in phloem."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Are mature xylem vessels living or dead?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Dead hollow lignified tubes."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Living cells."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "PathwayMetabolismBench",
+        "presetId": "xylem-phloem",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "steady-balance"
+      }
+    },
+    {
+      "id": "bio.c09.ch06.vascular.edge",
+      "cellKind": "edge-case",
+      "forSkill": "bio.c09.ch06.xylem-phloem-living-dead-vascular-elements",
+      "forMisconception": null,
+      "skills": [
+        "bio.c09.ch06.xylem-phloem-living-dead-vascular-elements"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "Which single element of phloem is dead at maturity?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Phloem fibres (sclerenchyma)."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Phloem sieve tubes."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Xylem vessels lose their protoplasm to form open, low-resistance water pipes."
+            },
+            "concreteScaffold": {
+              "en": "Phloem actively transports sugars in both directions using living sieve tubes and companion cells."
+            },
+            "conciseExplanation": {
+              "en": "Only xylem parenchyma is living in xylem; only phloem fibres are dead in phloem."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Are mature xylem vessels living or dead?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Dead hollow lignified tubes."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Living cells."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

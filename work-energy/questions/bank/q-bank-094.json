@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-094",
+  "type": "mcq-single@2",
+  "skills": [
+    "work-energy.mechanical-energy-conservation"
+  ],
+  "difficulty": "easy",
+  "topicId": "conservation-mechanical-energy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A stone drops from rest with $U = 60\\ \\mathrm{J}$ (no air). Halfway down, $U = 30\\ \\mathrm{J}$. What is $K$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$30\\ \\mathrm{J}$"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$15\\ \\mathrm{J}$ (some used up)"
+      },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": {
+        "en": "Without air drag, no energy gets used up during the fall. Every joule lost from $U$ ($60 - 30 = 30\\ \\mathrm{J}$) becomes $K$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$60\\ \\mathrm{J}$ (new $K$ created)"
+      },
+      "isCorrect": false,
+      "misconception": "ke-created-from-nothing",
+      "feedback": {
+        "en": "If $K = 60\\ \\mathrm{J}$ while $U = 30\\ \\mathrm{J}$, total $K + U$ would jump to $90\\ \\mathrm{J}$, creating energy from nothing."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$0\\ \\mathrm{J}$ until impact"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The stone is already moving halfway down, so it already has $K = 60 - 30 = 30\\ \\mathrm{J}$."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "With no air drag, mechanical energy $K + U$ stays equal to the starting $60\\ \\mathrm{J}$. When $U = 30\\ \\mathrm{J}$ halfway down, $K = 60 - 30 = 30\\ \\mathrm{J}$."
+  },
+  "hints": [
+    {
+      "en": "Keep total $K + U$ equal to the starting $60\\ \\mathrm{J}$."
+    }
+  ],
+  "tags": [
+    "conservation-mechanical-energy",
+    "free-fall"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,728 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "phys.c09.ch10.work-sign.check.v1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.energy.work-sign-and-mechanical-conservation.check",
+      "variantId": "v1",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A 4 kg box is lifted straight up by 2 m (g = 10 m/s^2, so lifting force F = 40 N upward). How much work does the lifting force do?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "80 J (W = F x s = 40 N x 2 m, force and displacement both upward)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "8 J (multiplying mass 4 kg by 2 m without weight)"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "0 J (because the box is lifted slowly)"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "First find the upward lifting force F = m g, then multiply by the upward displacement s."
+            },
+            "concreteScaffold": {
+              "en": "Weight = 4 kg x 10 m/s^2 = 40 N. Moving 2 m along that force gives W = 40 x 2 = 80 J."
+            },
+            "conciseExplanation": {
+              "en": "Positive work equals force times displacement in the direction of the force: 40 N x 2 m = 80 J."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What is the lifting force needed to raise a 4 kg box steadily?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "40 N (since mg = 4 x 10)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "4 N"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "work-sign",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Lifting a 4 kg Box by 2 m",
+          "workCase": "lift-box",
+          "dispM": 2,
+          "forceN": 40
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.check.v2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.energy.work-sign-and-mechanical-conservation.check",
+      "variantId": "v2",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A weightlifter holds a heavy barbell still above her head for 5 seconds, and coins slide to a stop across a rough table. What work is done on the barbell and by friction on the coins?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Zero on the barbell (s = 0), negative by friction on the sliding coins"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Positive on the barbell because her arms get tired, and negative on the coins"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Positive on both because a force acts on both"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check whether the barbell moves at all while held still, and which way friction pushes the sliding coins."
+            },
+            "concreteScaffold": {
+              "en": "Barbell has s = 0 m -> W = 0 J. Friction points opposite to the coins' slide -> negative work."
+            },
+            "conciseExplanation": {
+              "en": "Mechanical work requires displacement along the force line: zero displacement gives 0 J, and opposing force gives negative work."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If a heavy barbell stays completely stationary for 5 s, what is its displacement s?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "0 m (so mechanical work = 0 J)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "5 m"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "work-sign",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Holding a Barbell Still (s = 0 m)",
+          "workCase": "hold-barbell",
+          "dispM": 0,
+          "forceN": 80
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.check.v3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.energy.work-sign-and-mechanical-conservation.check",
+      "variantId": "v3",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A fast football strikes a goalkeeper's gloves. During contact, the ball moves forward while the gloves push backward on the ball to stop it. What is the sign of work done by the gloves on the ball?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Negative work on the ball (force backward opposes forward displacement)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Positive work because the goalkeeper exerts a strong force"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Zero work because the contact is very brief"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the direction of the gloves' push on the ball with the direction the ball moves during contact."
+            },
+            "concreteScaffold": {
+              "en": "The ball moves forward while the gloves push backward — opposite directions mean negative work."
+            },
+            "conciseExplanation": {
+              "en": "When force opposes displacement, mechanical work is negative and removes kinetic energy from the ball."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "When a force points opposite to an object's motion, is its work positive or negative?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Negative work"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Positive work"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "work-sign",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Stopping a Moving Ball: Opposing Force",
+          "workCase": "slide-friction",
+          "dispM": 1,
+          "forceN": 50,
+          "initKE": 50
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.check.v4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.energy.work-sign-and-mechanical-conservation.check",
+      "variantId": "v4",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A trolley with 60 J of kinetic energy crosses a 2 m rough patch where friction pushes back with 10 N. How much kinetic energy remains after the patch?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "40 J (friction does -10 N x 2 m = -20 J of work, leaving 60 - 20 = 40 J)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "50 J (subtracting the 10 N force directly from 60 J)"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "60 J (friction does no work on a level floor)"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compute the work done by backward friction over 2 m: W = -F x s."
+            },
+            "concreteScaffold": {
+              "en": "W_friction = -10 N x 2 m = -20 J. Adding -20 J to 60 J leaves 40 J."
+            },
+            "conciseExplanation": {
+              "en": "Negative work by friction (-20 J) converts 20 J of kinetic energy into heat, leaving 40 J."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "How much work does a 10 N backward friction force do over 2 m?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "-20 J"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "-10 J"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "work-sign",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Trolley (60 J) Crossing 2 m Rough Patch (10 N)",
+          "workCase": "slide-friction",
+          "dispM": 2,
+          "forceN": 10,
+          "initKE": 60
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.check.v5",
+      "cellKind": "check",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.energy.work-sign-and-mechanical-conservation.check",
+      "variantId": "v5",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Compare holding a bucket still versus lifting that bucket straight up from the ground. In which case does your upward pull do positive mechanical work?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Only while lifting the bucket straight up (force and displacement both upward)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Both cases, because a force is applied even when nothing moves"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Neither case, because gravity pulls downward"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check which case has non-zero displacement in the direction of your upward pull."
+            },
+            "concreteScaffold": {
+              "en": "Holding still has s = 0 -> W = 0 J. Lifting upward has F up and s up -> positive work."
+            },
+            "conciseExplanation": {
+              "en": "Positive mechanical work is done only when the bucket actually moves upward along the upward force."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does pushing on an immovable wall do mechanical work?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No (s = 0, so W = 0 J)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes, because you push hard"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "work-sign",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Lifting a Bucket Straight Up vs Holding Still",
+          "workCase": "lift-box",
+          "dispM": 1.5,
+          "forceN": 50
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.edge-case",
+      "cellKind": "edge-case",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": null,
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "Edge case: You push a heavy crate 3 m forward with 20 N, then push it 3 m back to the start against 20 N of friction. Is the total work done by friction zero?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "No — friction opposes motion on BOTH legs, so total friction work is -120 J"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Yes — because net displacement is zero, friction work cancels to 0 J"
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check the direction of friction on the outward leg AND on the return leg."
+            },
+            "concreteScaffold": {
+              "en": "Friction reverses to oppose motion on both legs: (-60 J) + (-60 J) = -120 J."
+            },
+            "conciseExplanation": {
+              "en": "Friction always opposes instantaneous motion, so negative work accumulates along the full path."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does friction do positive work on the return trip?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — it still opposes motion (negative work)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.fork",
+      "cellKind": "fork",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": "phys.mc.c09-holding-load-does-mechanical-work",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Let us check what tripped you up on mechanical work:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know mechanical work needs displacement along the force line (s = 0 gives W = 0 J)."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "I thought holding a heavy load still or pushing hard always counts as positive mechanical work."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch10.work-sign.refute",
+      "cellKind": "refute",
+      "forSkill": "phys.c09.energy.work-sign-and-mechanical-conservation",
+      "forMisconception": "phys.mc.c09-holding-load-does-mechanical-work",
+      "skills": [
+        "phys.c09.energy.work-sign-and-mechanical-conservation"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply W = F x s back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "On the mechanics sandbox, if the weightlifter applies 40 N upward while holding the barbell stationary (s = 0 m), predict the mechanical work counter reading:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "p-pos",
+                "label": {
+                  "en": "Positive work because 40 N is applied"
+                }
+              },
+              {
+                "id": "p-zero",
+                "label": {
+                  "en": "Exactly 0 J because displacement s = 0 m"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the Displacement slider in the mechanics sandbox from 0 m to 2 m and watch how the work readout changes."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "MechanicsApparatusBench",
+            "presetId": "work-sign",
+            "requiredObservations": [
+              {
+                "controlId": "experimentAction",
+                "value": "isolate-fbd"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "State the scientific rule for when a force does positive, zero, or negative mechanical work."
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Work W = F x s is 0 J when s = 0, positive when displacement is along F, and negative when F opposes motion."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Any force that makes muscles tired performs positive mechanical work even at zero displacement."
+                },
+                "misconceptionId": "phys.mc.c09-holding-load-does-mechanical-work"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Look at the work counter when s = 0 m vs s = 2 m."
+            },
+            "concreteScaffold": {
+              "en": "W = 40 N x 0 m = 0 J; lifting 2 m gives +80 J; friction opposing motion gives negative work."
+            },
+            "conciseExplanation": {
+              "en": "Biological fatigue is not mechanical work on the object; mechanical work requires displacement along the force."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If F = 50 N and s = 0 m, what is W?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "0 J"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "50 J"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

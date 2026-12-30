@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-108",
+  "type": "numeric-value@1",
+  "chapterId": "iesc1-ch8",
+  "topicId": "gold-foil-nucleus",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "skills": [
+    "atom.nucleus-scale-and-hits"
+  ],
+  "stem": {
+    "en": "About 1 in 8,000 alpha particles bounces sharply back from a thin gold foil. If 40,000 alpha particles hit the foil, about how many bounce sharply back?"
+  },
+  "expectedValue": 5,
+  "tolerance": 0,
+  "unit": "particles",
+  "wrongValues": [
+    {
+      "value": 40000,
+      "misconception": "atoms-are-tiny-solids",
+      "feedback": {
+        "en": "40,000 would mean every particle bounced back like solid balls. Divide 40,000 by 8,000."
+      }
+    },
+    {
+      "value": 0,
+      "misconception": "plum-pudding-atom",
+      "feedback": {
+        "en": "Zero matches spread-out charge. In real gold foil, 1 in 8,000 rebounds."
+      }
+    },
+    {
+      "value": 20000,
+      "misconception": "nucleus-is-large",
+      "feedback": {
+        "en": "20,000 is half the beam. Because the nucleus is tiny, only 1 in 8,000 rebounds."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "At a rate of 1 in 8,000, firing 40,000 alpha particles gives 40,000 / 8,000 = 5 sharp rebounds."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

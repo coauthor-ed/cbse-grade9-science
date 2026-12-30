@@ -1,0 +1,962 @@
+{
+  "id": "ep-l08-lift-ring",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "Lift the Ring: Which Way Does the Marble Go?"
+  },
+  "description": {
+    "en": "Guides learners from predicting the marble's path when the ring is lifted through reason-priority probing, live ring-lift observation, interactive curve/outward/turning coaching labs, ordering the release chain, multi-rule synthesis, and an anticlockwise stone-snap transfer."
+  },
+  "estimatedMinutes": 8,
+  "start": "predict",
+  "skills": [
+    "motion.circular-path-release",
+    "motion.tangent-velocity-direction",
+    "motion.circular-motion-acceleration"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 20,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skip"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "26 learner-facing nodes (39 total) provide dedicated interactive simulation labs (observe-curve-vs-tangent, observe-outward-vs-tangent, observe-turning-velocity) and targeted transfer coaching while keeping normal paths to 8-11 turns.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "promptRef": "episodes/L08/predict.md",
+      "storeAs": "prediction",
+      "simulationState": "predict",
+      "reviewNote": "Initial unspoiled prediction before lifting the ring.",
+      "options": [
+        {
+          "id": "same-circle",
+          "text": {
+            "en": "It keeps going round in the same circle."
+          }
+        },
+        {
+          "id": "gentle-curve",
+          "text": {
+            "en": "It curves outward in a wider arc before straightening."
+          }
+        },
+        {
+          "id": "straight-outward",
+          "text": {
+            "en": "It shoots straight outward, directly away from the centre of the ring."
+          }
+        },
+        {
+          "id": "straight-tangent",
+          "text": {
+            "en": "It goes straight ahead along the edge direction it had at release."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "reviewNote": "Skips reason and confidence when the learner picks I don't know yet.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "promptRef": "episodes/L08/reason.md",
+      "storeAs": "reason",
+      "simulationState": "predict",
+      "reviewNote": "Captures the learner's causal model separately from path choice.",
+      "options": [
+        {
+          "id": "circular-habit",
+          "text": {
+            "en": "The marble is already moving round, so its circular motion keeps bending it along a curve."
+          },
+          "misconception": "curved-impetus-continues"
+        },
+        {
+          "id": "outward-pull",
+          "text": {
+            "en": "Going round pulls or flings the marble straight outward away from the centre."
+          },
+          "misconception": "radial-outward-escape"
+        },
+        {
+          "id": "steady-so-unchanged",
+          "text": {
+            "en": "Its speed is steady inside the ring, so its velocity never changes and nothing accelerates it."
+          },
+          "misconception": "steady-speed-no-acceleration"
+        },
+        {
+          "id": "nothing-turns-it",
+          "text": {
+            "en": "Only the ring's inner wall was turning the marble; once lifted, nothing changes its direction."
+          }
+        },
+        {
+          "id": "unsure",
+          "text": {
+            "en": "I am mostly guessing and not sure why."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "reviewNote": "Skips confidence when the learner says they are guessing.",
+      "routes": [
+        {
+          "when": {
+            "reason": "unsure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "promptRef": "episodes/L08/confidence.md",
+      "storeAs": "confidence",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "simulationState": "predict",
+      "reviewNote": "Binds confidence stake to prediction and reason.",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "reviewNote": "Reason-priority dispatch into defence, refutation, or narrowing probe.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "straight-tangent",
+            "reason": "nothing-turns-it"
+          },
+          "next": "defend-sound"
+        },
+        {
+          "when": {
+            "reason": "circular-habit",
+            "confidence": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-curved-impetus"
+        },
+        {
+          "when": {
+            "reason": "outward-pull"
+          },
+          "next": "refute-outward-pull"
+        },
+        {
+          "when": {
+            "reason": "steady-so-unchanged"
+          },
+          "next": "narrow-steady-turning"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "reason": "circular-habit"
+              },
+              {
+                "prediction": {
+                  "in": [
+                    "same-circle",
+                    "gentle-curve",
+                    "straight-outward"
+                  ]
+                }
+              }
+            ]
+          },
+          "next": "narrow-ring-wall"
+        }
+      ],
+      "default": "setup-minimal"
+    },
+    "defend-sound": {
+      "kind": "choice",
+      "promptRef": "episodes/L08/defend-sound.md",
+      "storeAs": "sound-defence",
+      "simulationState": "predict",
+      "reviewNote": "Unspoiled transfer check for sound entry learners.",
+      "options": [
+        {
+          "id": "straight-right",
+          "text": {
+            "en": "Straight to the right along the edge direction it had at the top."
+          }
+        },
+        {
+          "id": "straight-up",
+          "text": {
+            "en": "Straight upward away from the centre of the circle."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-defend"
+    },
+    "route-after-defend": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "sound-defence": "straight-right"
+          },
+          "next": "observe-lift"
+        }
+      ],
+      "default": "setup-minimal"
+    },
+    "refute-curved-impetus": {
+      "kind": "choice",
+      "promptRef": "episodes/L08/refute-curved-impetus.md",
+      "storeAs": "curve-consequence",
+      "simulationState": "predict",
+      "scaffold": "refutation",
+      "reviewNote": "Falsifiable consequence before lifting the ring.",
+      "options": [
+        {
+          "id": "dots-must-curve",
+          "text": {
+            "en": "After lifting the ring, the dots behind the marble must curve around the old circle."
+          }
+        },
+        {
+          "id": "dots-go-straight",
+          "text": {
+            "en": "The dots after release might lie along a straight line instead."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "observe-lift"
+    },
+    "refute-outward-pull": {
+      "kind": "choice",
+      "promptRef": "episodes/L08/refute-outward-pull.md",
+      "storeAs": "outward-consequence",
+      "simulationState": "predict",
+      "scaffold": "refutation",
+      "reviewNote": "Falsifiable consequence of outward radial escape.",
+      "options": [
+        {
+          "id": "leaves-90-out",
+          "text": {
+            "en": "The marble must shoot straight away from the centre, 90 degrees to the ring edge."
+          }
+        },
+        {
+          "id": "leaves-along-edge",
+          "text": {
+            "en": "The marble could instead continue along the edge direction it was moving."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "observe-lift"
+    },
+    "narrow-steady-turning": {
+      "kind": "choice",
+      "promptRef": "episodes/L08/narrow-steady-turning.md",
+      "storeAs": "turning-probe",
+      "simulationState": "predict",
+      "scaffold": "narrowing",
+      "reviewNote": "Highlights that velocity includes direction while spinning inside the ring.",
+      "options": [
+        {
+          "id": "direction-changes",
+          "text": {
+            "en": "Its speed stays the same, while its direction changes at every point around the ring."
+          }
+        },
+        {
+          "id": "neither-changes",
+          "text": {
+            "en": "Neither its speed nor its velocity changes inside the ring."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe-lift"
+    },
+    "narrow-ring-wall": {
+      "kind": "choice",
+      "promptRef": "episodes/L08/narrow-ring-wall.md",
+      "storeAs": "wall-probe",
+      "simulationState": "predict",
+      "scaffold": "narrowing",
+      "reviewNote": "Focuses on what touches the marble from the side inside the ring.",
+      "options": [
+        {
+          "id": "ring-wall-only",
+          "text": {
+            "en": "Only the inner wall of the ring pushes the marble inward to keep it turning."
+          }
+        },
+        {
+          "id": "table-bends-it",
+          "text": {
+            "en": "The flat table itself bends the marble in a circle even without the ring."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe-lift"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/setup-minimal.md",
+      "simulationState": "predict",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Non-spoiling entry explanation guiding attention to the marble path when the ring lifts.",
+      "next": "observe-lift"
+    },
+    "observe-lift": {
+      "kind": "observe",
+      "promptRef": "episodes/L08/observe-lift.md",
+      "simulationState": "observe-lift",
+      "requiredObservation": {
+        "control": "ring",
+        "value": "Ring lifted",
+        "mode": "ever"
+      },
+      "reviewNote": "Core live discovery observation; unscaffolded for 0-scaffold sound learners.",
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0,
+            "prediction": "straight-tangent",
+            "reason": "nothing-turns-it",
+            "sound-defence": "straight-right"
+          },
+          "next": "release-chain-order"
+        }
+      ],
+      "default": "revise-marble-path"
+    },
+    "revise-marble-path": {
+      "kind": "choice",
+      "promptRef": "episodes/L08/revise-marble-path.md",
+      "storeAs": "marble-revision",
+      "simulationState": "release-locked",
+      "scaffold": "refutation",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "curved-impetus-continues",
+        "radial-outward-escape",
+        "steady-speed-no-acceleration"
+      ],
+      "reviewNote": "Mastery-gated revision check after lifting the ring.",
+      "options": [
+        {
+          "id": "went-straight-tangent",
+          "text": {
+            "en": "It travelled straight ahead along the tangent at steady speed, because nothing turned it after the ring lifted."
+          }
+        },
+        {
+          "id": "kept-curving",
+          "text": {
+            "en": "It still bent along a curved path after leaving the ring because it kept circular motion."
+          },
+          "misconception": "curved-impetus-continues",
+          "feedback": {
+            "en": "Look at the released dots: they form a straight tangent line with zero bending."
+          }
+        },
+        {
+          "id": "went-outward",
+          "text": {
+            "en": "It shot straight outward away from the centre of the ring along the radius."
+          },
+          "misconception": "radial-outward-escape",
+          "feedback": {
+            "en": "Outward goes 90 degrees across the edge; the marble kept moving along the tangent."
+          }
+        },
+        {
+          "id": "no-accel-inside",
+          "text": {
+            "en": "It went straight because inside the ring its velocity never changed and it had zero acceleration."
+          },
+          "misconception": "steady-speed-no-acceleration",
+          "feedback": {
+            "en": "Inside the ring its direction turned at every point, so its velocity kept changing!"
+          }
+        }
+      ],
+      "correctOptionId": "went-straight-tangent",
+      "confirmFeedback": {
+        "en": "Right! Inside the ring its velocity changed direction constantly; once the ring lifted, nothing turned it so it kept going straight along the tangent."
+      },
+      "incorrectFeedback": {
+        "en": "Check the dots and the arrow on the table: which path did the marble take after the ring lifted?"
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review how the marble moves after the ring lifts."
+      },
+      "next": "route-after-revise"
+    },
+    "route-after-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-marble-path": "correct"
+          },
+          "next": "release-chain-order"
+        },
+        {
+          "when": {
+            "marble-revision": "kept-curving"
+          },
+          "next": "observe-curve-vs-tangent"
+        },
+        {
+          "when": {
+            "marble-revision": "went-outward"
+          },
+          "next": "observe-outward-vs-tangent"
+        }
+      ],
+      "default": "observe-turning-velocity"
+    },
+    "observe-curve-vs-tangent": {
+      "kind": "observe",
+      "promptRef": "episodes/L08/observe-curve-vs-tangent.md",
+      "simulationState": "observe-curve-coach",
+      "requiredObservation": {
+        "control": "compare",
+        "value": "Actual",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "reviewNote": "Interactive coaching lab refuting curved-impetus-continues.",
+      "next": "revise-marble-path"
+    },
+    "observe-outward-vs-tangent": {
+      "kind": "observe",
+      "promptRef": "episodes/L08/observe-outward-vs-tangent.md",
+      "simulationState": "observe-outward-coach",
+      "requiredObservation": {
+        "control": "compare",
+        "value": "Actual",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "reviewNote": "Interactive coaching lab refuting radial-outward-escape.",
+      "next": "revise-marble-path"
+    },
+    "observe-turning-velocity": {
+      "kind": "observe",
+      "promptRef": "episodes/L08/observe-turning-velocity.md",
+      "simulationState": "observe-turning-coach",
+      "requiredObservations": [
+        {
+          "control": "point",
+          "value": "Right",
+          "mode": "ever"
+        },
+        {
+          "control": "point",
+          "value": "Tail-to-tail",
+          "mode": "ever"
+        }
+      ],
+      "scaffold": "simulation-observation",
+      "reviewNote": "Interactive coaching lab refuting steady-speed-no-acceleration.",
+      "next": "revise-marble-path"
+    },
+    "release-chain-order": {
+      "kind": "order",
+      "promptRef": "episodes/L08/release-chain-order.md",
+      "storeAs": "release-chain",
+      "simulationState": "release-locked",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "curved-impetus-continues",
+        "radial-outward-escape"
+      ],
+      "reviewNote": "Causal sequence from circular turning inside ring to tangential release.",
+      "items": [
+        {
+          "id": "wall-pushes",
+          "text": {
+            "en": "Inside the ring, the wall keeps pushing inward so the marble's direction turns at every instant."
+          }
+        },
+        {
+          "id": "ring-lifts",
+          "text": {
+            "en": "At the moment you lift the ring, that sideways turning push disappears."
+          }
+        },
+        {
+          "id": "no-turn",
+          "text": {
+            "en": "With nothing changing its direction, the marble keeps the velocity it had at that instant."
+          }
+        },
+        {
+          "id": "tangent-path",
+          "text": {
+            "en": "It moves straight ahead at steady speed along the tangent to the circle."
+          }
+        }
+      ],
+      "correctOrder": [
+        "wall-pushes",
+        "ring-lifts",
+        "no-turn",
+        "tangent-path"
+      ],
+      "confirmFeedback": {
+        "en": "Right order! Once the inward push of the ring vanishes, nothing turns the marble, so it goes straight along the tangent."
+      },
+      "incorrectFeedback": {
+        "en": "Not in order yet — start with what the ring wall does before it is lifted, then trace what happens after release."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the causal steps from circular motion to tangential release."
+      },
+      "next": "route-after-order"
+    },
+    "route-after-order": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.release-chain-order": "correct"
+          },
+          "next": "ucm-rules-multi"
+        }
+      ],
+      "default": "coach-release-order"
+    },
+    "coach-release-order": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-release-order.md",
+      "simulationState": "release-locked",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Clarifies the four-step causal order and loops back.",
+      "next": "release-chain-order"
+    },
+    "ucm-rules-multi": {
+      "kind": "multi",
+      "promptRef": "episodes/L08/ucm-rules-multi.md",
+      "storeAs": "ucm-rules",
+      "simulationState": "observe-turning-coach",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "curved-impetus-continues",
+        "radial-outward-escape",
+        "steady-speed-no-acceleration"
+      ],
+      "reviewNote": "Mastery-gated multi-select check over tangent direction, turning acceleration, and release.",
+      "options": [
+        {
+          "id": "tangent-dir",
+          "text": {
+            "en": "At every point on the circle, the instantaneous velocity points along the tangent."
+          },
+          "component": "tangent-velocity"
+        },
+        {
+          "id": "is-accelerated",
+          "text": {
+            "en": "Even at steady speed, uniform circular motion is accelerated because direction changes continuously."
+          },
+          "component": "changing-velocity"
+        },
+        {
+          "id": "straight-on-release",
+          "text": {
+            "en": "If the turning constraint is removed, the object travels straight along the tangent."
+          },
+          "component": "no-constraint-straight"
+        },
+        {
+          "id": "curves-after-release",
+          "text": {
+            "en": "After leaving the ring or string, the object keeps bending in a circular arc on its own."
+          },
+          "component": "curve-trap",
+          "misconception": "curved-impetus-continues",
+          "feedback": {
+            "en": "Without a wall or string pushing sideways, nothing can bend the path — the equal-time dots are straight."
+          }
+        },
+        {
+          "id": "flies-radially-out",
+          "text": {
+            "en": "When released from a circle, an object flies straight outward from the centre along the radius."
+          },
+          "component": "outward-trap",
+          "misconception": "radial-outward-escape",
+          "feedback": {
+            "en": "It moves straight forward along the tangent (touching the circle), not 90 degrees outward from the centre."
+          }
+        },
+        {
+          "id": "steady-zero-accel",
+          "text": {
+            "en": "Because the speed stays constant around the circle, velocity stays constant and acceleration is zero."
+          },
+          "component": "accel-trap",
+          "misconception": "steady-speed-no-acceleration",
+          "feedback": {
+            "en": "Velocity has both speed and direction! Turning from right to down changes velocity, so circular motion is accelerated."
+          }
+        }
+      ],
+      "correctOptionIds": [
+        "tangent-dir",
+        "is-accelerated",
+        "straight-on-release"
+      ],
+      "retryFeedback": {
+        "en": "You selected true rules, though at least one true statement is still missing — check all three."
+      },
+      "incorrectFeedback": {
+        "en": "Check which choices confuse circular motion after release or ignore changing direction."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the three core principles of uniform circular motion together."
+      },
+      "confirmFeedback": {
+        "en": "Spot on! Velocity points along the tangent, direction turns every instant (accelerated!), and removing the constraint gives straight tangential motion."
+      },
+      "next": "route-after-multi"
+    },
+    "route-after-multi": {
+      "kind": "route",
+      "reviewNote": "Prioritizes active misconception traps ('extra') and routes each to its own coach.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.ucm-rules-multi": "correct"
+          },
+          "next": "transfer-stone-release"
+        },
+        {
+          "when": {
+            "@component.ucm-rules.curve-trap": "extra"
+          },
+          "next": "coach-ucm-curve"
+        },
+        {
+          "when": {
+            "@component.ucm-rules.outward-trap": "extra"
+          },
+          "next": "coach-ucm-outward"
+        },
+        {
+          "when": {
+            "@component.ucm-rules.accel-trap": "extra"
+          },
+          "next": "coach-ucm-accel"
+        }
+      ],
+      "default": "coach-ucm-missing"
+    },
+    "coach-ucm-curve": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-ucm-curve.md",
+      "simulationState": "observe-curve-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Targeted refutation for curved-impetus-continues on multi-select.",
+      "next": "ucm-rules-multi"
+    },
+    "coach-ucm-outward": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-ucm-outward.md",
+      "simulationState": "observe-outward-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Targeted refutation for radial-outward-escape on multi-select.",
+      "next": "ucm-rules-multi"
+    },
+    "coach-ucm-accel": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-ucm-accel.md",
+      "simulationState": "observe-turning-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Targeted refutation for steady-speed-no-acceleration on multi-select.",
+      "next": "ucm-rules-multi"
+    },
+    "coach-ucm-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-ucm-missing.md",
+      "simulationState": "summary",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Prompts learner to include all three valid uniform circular motion statements.",
+      "next": "ucm-rules-multi"
+    },
+    "transfer-stone-release": {
+      "kind": "choice",
+      "promptRef": "episodes/L08/transfer-stone-release.md",
+      "storeAs": "stone-transfer",
+      "simulationState": "transfer-stone",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "curved-impetus-continues",
+        "radial-outward-escape",
+        "steady-speed-no-acceleration"
+      ],
+      "reviewNote": "Fresh transfer: anticlockwise stone on string snapping at the bottom (6 o'clock -> moving right).",
+      "options": [
+        {
+          "id": "right-tangent-was-accel",
+          "text": {
+            "en": "Inside the circle the stone was accelerating as its direction changed; after the snap it goes straight to the right along the tangent."
+          }
+        },
+        {
+          "id": "down-outward",
+          "text": {
+            "en": "After the snap it flies straight downward away from the centre, pulled outward by the spin."
+          },
+          "misconception": "radial-outward-escape",
+          "feedback": {
+            "en": "Downward is straight out along the radius, 90 degrees off! At the bottom moving anticlockwise, the stone's velocity points to the right along the tangent."
+          }
+        },
+        {
+          "id": "curved-arc-right",
+          "text": {
+            "en": "After the snap it keeps curving upward to the right in an arc until its spin fades."
+          },
+          "misconception": "curved-impetus-continues",
+          "feedback": {
+            "en": "Once the string snaps, nothing pulls the stone inward anymore — so it cannot bend upward and instead flies straight to the right."
+          }
+        },
+        {
+          "id": "right-zero-accel",
+          "text": {
+            "en": "It flies straight to the right, and inside the circle its acceleration was zero because its speed stayed at 4 m/s."
+          },
+          "misconception": "steady-speed-no-acceleration",
+          "feedback": {
+            "en": "Tangent direction is right! Inside the circle, though, its direction kept turning — changing direction means it was accelerating."
+          }
+        }
+      ],
+      "correctOptionId": "right-tangent-was-accel",
+      "confirmFeedback": {
+        "en": "Right! Going anticlockwise at the bottom, the stone is moving right along the tangent — and turning around the circle meant it was accelerating the whole time."
+      },
+      "incorrectFeedback": {
+        "en": "Trace both which way the stone is moving at the bottom of an anticlockwise turn and whether turning counts as acceleration."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the anticlockwise stone release and uniform circular motion summary."
+      },
+      "next": "route-after-transfer"
+    },
+    "route-after-transfer": {
+      "kind": "route",
+      "reviewNote": "Mastery gate for transfer-stone-release: each distinct misconception gets its own coach.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-stone-release": "correct",
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        },
+        {
+          "when": {
+            "@outcome.transfer-stone-release": "correct"
+          },
+          "next": "exit-supported"
+        },
+        {
+          "when": {
+            "stone-transfer": "down-outward"
+          },
+          "next": "coach-transfer-outward"
+        },
+        {
+          "when": {
+            "stone-transfer": "curved-arc-right"
+          },
+          "next": "coach-transfer-curve"
+        }
+      ],
+      "default": "coach-transfer-accel"
+    },
+    "coach-transfer-outward": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-transfer-outward.md",
+      "simulationState": "transfer-stone",
+      "scaffold": "refutation",
+      "reviewNote": "Coaches outward-escape error on transfer-stone-release.",
+      "next": "transfer-stone-release"
+    },
+    "coach-transfer-curve": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-transfer-curve.md",
+      "simulationState": "transfer-stone",
+      "scaffold": "refutation",
+      "reviewNote": "Coaches curved-impetus error on transfer-stone-release.",
+      "next": "transfer-stone-release"
+    },
+    "coach-transfer-accel": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-transfer-accel.md",
+      "simulationState": "observe-turning-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Coaches steady-speed-no-acceleration error on transfer-stone-release.",
+      "next": "transfer-stone-release"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/fallback-summary.md",
+      "simulationState": "summary",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Acyclic safety-fuse fallback before exit-unresolved.",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "summary",
+      "summaryRef": "episodes/L08/exit-summary.md",
+      "evidence": [
+        {
+          "from": "release-chain-order",
+          "skillId": "motion.circular-path-release"
+        },
+        {
+          "from": "ucm-rules-multi",
+          "skillId": "motion.circular-motion-acceleration"
+        },
+        {
+          "from": "transfer-stone-release",
+          "skillId": "motion.tangent-velocity-direction"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "summary",
+      "summaryRef": "episodes/L08/exit-summary.md",
+      "evidence": [
+        {
+          "from": "release-chain-order",
+          "skillId": "motion.circular-path-release"
+        },
+        {
+          "from": "ucm-rules-multi",
+          "skillId": "motion.circular-motion-acceleration"
+        },
+        {
+          "from": "transfer-stone-release",
+          "skillId": "motion.tangent-velocity-direction"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "summary",
+      "summaryRef": "episodes/L08/exit-unresolved-summary.md",
+      "evidence": [
+        {
+          "from": "release-chain-order",
+          "skillId": "motion.circular-path-release"
+        },
+        {
+          "from": "ucm-rules-multi",
+          "skillId": "motion.circular-motion-acceleration"
+        },
+        {
+          "from": "transfer-stone-release",
+          "skillId": "motion.tangent-velocity-direction"
+        }
+      ]
+    },
+    "exit-skip": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

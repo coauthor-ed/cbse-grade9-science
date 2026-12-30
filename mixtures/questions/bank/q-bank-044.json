@@ -1,13 +1,14 @@
 {
   "id": "q-bank-044",
   "type": "mcq-single@2",
+  "skills": ["mixtures.beam-scattering"],
   "difficulty": "easy",
   "topicId": "colloids",
   "bloomLevel": "understand",
   "stem": { "en": "Sunlight enters a dark room through a small hole in the roof. You can see the path of the beam. Why?" },
   "options": [
     { "id": "a", "text": { "en": "Dust in the air scatters light" } },
-    { "id": "b", "text": { "en": "Air itself glows in sunlight" }, "feedback": { "en": "Air does not glow. Without particles in it, the path stays invisible." } },
+    { "id": "b", "text": { "en": "Air itself glows in sunlight" }, "misconception": "light-transmission-means-side-beam-visible", "feedback": { "en": "Air does not glow. Without particles in it, the path stays invisible." } },
     { "id": "c", "text": { "en": "The hole bends the light" }, "feedback": { "en": "The hole only makes the beam narrow. Something in the room makes its path show." } },
     { "id": "d", "text": { "en": "The dark walls reflect it" }, "feedback": { "en": "Dark walls take in light. The light reaching your eye comes from the beam's path." } }
   ],

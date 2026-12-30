@@ -1,0 +1,32 @@
+{
+  "type": "socratic-pack@1",
+  "packId": "motion-and-forces-c09-pilot",
+  "title": {
+    "en": "Class 9 Physics Pilot: Motion, Graphs & Newton's Laws"
+  },
+  "fidelityTierLabels": {
+    "1": "Class 9\u201310 Secondary Intuition & Macroscopic Model",
+    "2": "Class 11\u201312 Core NCERT Operational & Mechanistic Model",
+    "3": "Class 11\u201312 Formal Calculus, Quantum & Thermodynamic Model"
+  },
+  "detourBudgetDefaults": {
+    "maxEdgeCost": 2.5,
+    "maxElapsedMs": 210000,
+    "maxFailedRepairAttempts": 2,
+    "enforceFidelityCeiling": true
+  },
+  "refs": {
+    "skills": "skills.json",
+    "misconceptions": "misconceptions.json",
+    "workbenches": "workbenches.json",
+    "cells": [
+      "cells/phys-c09-ch07-distance-displacement.json",
+      "cells/phys-c09-ch07-avg-speed.json",
+      "cells/phys-c09-kin-motion-graphs.json",
+      "cells/phys-c09-laws-net-force.json",
+      "cells/phys-c09-ch08-action-reaction.json",
+      "cells/phys-c09-ch08-unequal-mass-collision.json",
+      "cells/math-c09-lineq-two-var-locus.json"
+    ]
+  }
+}

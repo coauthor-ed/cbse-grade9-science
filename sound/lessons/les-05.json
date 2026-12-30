@@ -8,19 +8,7 @@
   "chapterId": "iesc1-ch10",
   "blocks": [
     {
-      "blockRef": "blocks/L05/blk-l05-s05.json"
-    },
-    {
-      "blockRef": "questions/L04/q-l04-s06.json"
-    },
-    {
-      "blockRef": "blocks/L05/blk-l05-s08.json"
-    },
-    {
-      "blockRef": "questions/L04/q-l04-s07.json"
-    },
-    {
-      "blockRef": "blocks/L05/blk-l05-s01.json"
+      "blockRef": "blocks/L05/blk-l05-s01-socratic.json"
     },
     {
       "blockRef": "blocks/L05/blk-l05-s02.json"
@@ -36,6 +24,18 @@
     },
     {
       "blockRef": "questions/L05/q-l05-s04.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s05.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-s06.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s08.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-s07.json"
     },
     {
       "blockRef": "blocks/L05/blk-l05-s04.json"
@@ -95,8 +95,9 @@
   "flow": {},
   "authoring": {
     "status": "human-approved",
-    "reviewedBy": "review-bar",
     "flags": [],
-    "reviewedAt": "2026-10-21T17:55:53.398Z"
-  }
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  },
+  "socraticRepairMode": "socratic"
 }

@@ -1,0 +1,993 @@
+{
+  "id": "ep-l04-steady-vs-accel",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "Fast and Steady vs Accelerating"
+  },
+  "description": {
+    "en": "Guides learners from predicting the acceleration of a steady 54 km/h bus through reason-priority probing, interactive highway testing against a slower starting scooter, ordering the velocity-change steps, multi-rule synthesis, and a metro train acceleration calculation."
+  },
+  "estimatedMinutes": 8,
+  "start": "predict",
+  "skills": [
+    "motion.velocity-vs-acceleration",
+    "motion.accel-from-readings",
+    "motion.speed-unit-conversion"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 20,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skip"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "25 learner-facing nodes (38 total) provide dedicated interactive coaching labs (observe-fast-bus-coach, observe-speed-vs-add, observe-parked-vs-steady) for every competing misconception while keeping normal paths to 8-11 turns.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "promptRef": "episodes/L04/predict.md",
+      "storeAs": "prediction",
+      "simulationState": "predict",
+      "reviewNote": "Initial prediction on a steady 54 km/h bus before opening the interactive road lab.",
+      "options": [
+        {
+          "id": "large",
+          "text": {
+            "en": "Large, because 54 km/h is a fast highway speed."
+          }
+        },
+        {
+          "id": "matches-speed",
+          "text": {
+            "en": "15 m/s², matching its steady 15 m/s speed."
+          }
+        },
+        {
+          "id": "small-nonzero",
+          "text": {
+            "en": "Small, but not zero, because the bus is still moving forward."
+          }
+        },
+        {
+          "id": "zero",
+          "text": {
+            "en": "Zero."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "reviewNote": "Routes uncertainty directly to setup-minimal without asking reason or confidence.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "promptRef": "episodes/L04/reason.md",
+      "storeAs": "reason",
+      "simulationState": "predict",
+      "reviewNote": "Captures the learner's reasoning separately from their numerical guess.",
+      "options": [
+        {
+          "id": "fast-covers-road",
+          "text": {
+            "en": "A fast bus covers a lot of road every second, so it has a large acceleration."
+          },
+          "misconception": "fast-means-accelerating"
+        },
+        {
+          "id": "speed-value-is-a",
+          "text": {
+            "en": "Its speedometer reads 15 m/s, so 15 m/s is added or read directly as 15 m/s²."
+          },
+          "misconception": "velocity-is-acceleration"
+        },
+        {
+          "id": "motion-requires-a",
+          "text": {
+            "en": "As long as a vehicle is moving forward, it must have some acceleration; only a parked bus has zero."
+          },
+          "misconception": "moving-means-accelerating"
+        },
+        {
+          "id": "steady-no-change",
+          "text": {
+            "en": "Acceleration depends only on how much velocity changes each second, and a steady speedometer means zero change."
+          }
+        },
+        {
+          "id": "unsure",
+          "text": {
+            "en": "I am mostly guessing and not sure why."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "reviewNote": "Skips confidence when the learner says they are guessing.",
+      "routes": [
+        {
+          "when": {
+            "reason": "unsure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "promptRef": "episodes/L04/confidence.md",
+      "storeAs": "confidence",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "simulationState": "predict",
+      "reviewNote": "Binds confidence to initial prediction and reason.",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "reviewNote": "Reason-priority dispatch into defence, refutation, or narrowing probe.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "zero",
+            "reason": "steady-no-change"
+          },
+          "next": "defend-sound"
+        },
+        {
+          "when": {
+            "reason": "fast-covers-road",
+            "confidence": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-fast-accel"
+        },
+        {
+          "when": {
+            "reason": "speed-value-is-a"
+          },
+          "next": "refute-speed-is-a"
+        },
+        {
+          "when": {
+            "reason": "motion-requires-a"
+          },
+          "next": "narrow-moving-zero"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "reason": "fast-covers-road"
+              },
+              {
+                "prediction": {
+                  "in": [
+                    "large",
+                    "matches-speed",
+                    "small-nonzero"
+                  ]
+                }
+              }
+            ]
+          },
+          "next": "narrow-speed-vs-change"
+        }
+      ],
+      "default": "setup-minimal"
+    },
+    "defend-sound": {
+      "kind": "choice",
+      "promptRef": "episodes/L04/defend-sound.md",
+      "storeAs": "sound-defence",
+      "simulationState": "predict",
+      "reviewNote": "Unspoiled mechanistic check for sound learners before observation.",
+      "options": [
+        {
+          "id": "scooter-only",
+          "text": {
+            "en": "Only the slow scooter accelerates, because its velocity changes from 0 while the steady train keeps the same velocity."
+          }
+        },
+        {
+          "id": "train-bigger",
+          "text": {
+            "en": "The train has the larger acceleration because 100 km/h is much faster than the scooter."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-defend"
+    },
+    "route-after-defend": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "sound-defence": "scooter-only"
+          },
+          "next": "observe-cruise"
+        }
+      ],
+      "default": "setup-minimal"
+    },
+    "refute-fast-accel": {
+      "kind": "choice",
+      "promptRef": "episodes/L04/refute-fast-accel.md",
+      "storeAs": "fast-consequence",
+      "simulationState": "predict",
+      "scaffold": "refutation",
+      "reviewNote": "Elicits a falsifiable consequence before testing Steady Bus vs Slow Scooter.",
+      "options": [
+        {
+          "id": "faster-always-bigger",
+          "text": {
+            "en": "The 54 km/h bus must have a larger acceleration than any slower scooter."
+          }
+        },
+        {
+          "id": "slower-can-beat-it",
+          "text": {
+            "en": "A slower scooter whose speed is climbing could still have larger acceleration."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "observe-cruise"
+    },
+    "refute-speed-is-a": {
+      "kind": "choice",
+      "promptRef": "episodes/L04/refute-speed-is-a.md",
+      "storeAs": "speed-is-a-consequence",
+      "simulationState": "predict",
+      "scaffold": "refutation",
+      "reviewNote": "Predicts what the speedometer would read after 1 s if a = 15 m/s².",
+      "options": [
+        {
+          "id": "would-climb-30",
+          "text": {
+            "en": "The speedometer would jump to 30 m/s after 1 s, not stay on 15 m/s."
+          }
+        },
+        {
+          "id": "would-stay-15",
+          "text": {
+            "en": "The speedometer would stay on 15 m/s every second."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "observe-cruise"
+    },
+    "narrow-moving-zero": {
+      "kind": "choice",
+      "promptRef": "episodes/L04/narrow-moving-zero.md",
+      "storeAs": "moving-zero-probe",
+      "simulationState": "predict",
+      "scaffold": "narrowing",
+      "reviewNote": "Focuses on v - u when velocity stays 15 m/s.",
+      "options": [
+        {
+          "id": "diff-is-zero",
+          "text": {
+            "en": "15 - 15 = 0 m/s, even while the bus keeps moving forward."
+          }
+        },
+        {
+          "id": "diff-is-15",
+          "text": {
+            "en": "15 m/s, because the bus is still moving forward."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe-cruise"
+    },
+    "narrow-speed-vs-change": {
+      "kind": "choice",
+      "promptRef": "episodes/L04/narrow-speed-vs-change.md",
+      "storeAs": "speed-change-probe",
+      "simulationState": "predict",
+      "scaffold": "narrowing",
+      "reviewNote": "Focuses attention on comparing speedometer change across two vehicles.",
+      "options": [
+        {
+          "id": "check-change",
+          "text": {
+            "en": "Compare how much each speedometer reading changes from start to finish."
+          }
+        },
+        {
+          "id": "check-top-speed",
+          "text": {
+            "en": "Compare only which vehicle reaches the highest speed."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe-cruise"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/setup-minimal.md",
+      "simulationState": "predict",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Non-spoiling entry setup inviting the learner to test all vehicles on the road.",
+      "next": "observe-cruise"
+    },
+    "observe-cruise": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/observe-cruise.md",
+      "simulationState": "observe-cruise",
+      "requiredObservations": [
+        {
+          "control": "vehicle",
+          "value": "Scooter",
+          "mode": "ever"
+        },
+        {
+          "control": "vehicle",
+          "value": "Faster Bus",
+          "mode": "ever"
+        }
+      ],
+      "reviewNote": "Core live highway lab; unscaffolded so 0-scaffold sound learners can reach exit-complete.",
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0,
+            "prediction": "zero",
+            "reason": "steady-no-change",
+            "sound-defence": "scooter-only"
+          },
+          "next": "accel-steps-order"
+        }
+      ],
+      "default": "revise-steady-accel"
+    },
+    "revise-steady-accel": {
+      "kind": "choice",
+      "promptRef": "episodes/L04/revise-steady-accel.md",
+      "storeAs": "steady-revision",
+      "simulationState": "compare-locked",
+      "scaffold": "refutation",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "fast-means-accelerating",
+        "velocity-is-acceleration",
+        "moving-means-accelerating"
+      ],
+      "reviewNote": "Mastery-gated revision check after observing the three vehicles.",
+      "options": [
+        {
+          "id": "scooter-only",
+          "text": {
+            "en": "Only the Scooter accelerates (+2 m/s²); both steady buses have a = 0 because their velocity does not change."
+          }
+        },
+        {
+          "id": "bus-greater",
+          "text": {
+            "en": "The 72 km/h Faster Bus has the largest acceleration because it moves faster than the scooter."
+          },
+          "misconception": "fast-means-accelerating",
+          "feedback": {
+            "en": "The 72 km/h bus stays at 20 m/s (+0 each second), while the scooter gains +2 m/s every second!"
+          }
+        },
+        {
+          "id": "bus-15",
+          "text": {
+            "en": "The 54 km/h bus has a = 15 m/s² because it travels 15 m every second."
+          },
+          "misconception": "velocity-is-acceleration",
+          "feedback": {
+            "en": "15 m/s is its velocity, not acceleration — if a were 15 m/s², speed would jump 15 → 30 → 45 m/s!"
+          }
+        },
+        {
+          "id": "both-nonzero",
+          "text": {
+            "en": "All three vehicles have non-zero acceleration because all three are moving forward."
+          },
+          "misconception": "moving-means-accelerating",
+          "feedback": {
+            "en": "Moving steadily leaves equal 15 m or 20 m gaps each second: velocity change is 0, so a = 0."
+          }
+        }
+      ],
+      "correctOptionId": "scooter-only",
+      "confirmFeedback": {
+        "en": "Spot on! Even though the scooter stays slower than both buses, its velocity changes (+2 m/s each second) while the steady buses have zero change."
+      },
+      "incorrectFeedback": {
+        "en": "Compare the step bars and strobe gaps: which vehicle actually changes its velocity each second?"
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the steady-speed vs acceleration summary together."
+      },
+      "next": "route-after-revise"
+    },
+    "route-after-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-steady-accel": "correct"
+          },
+          "next": "accel-steps-order"
+        },
+        {
+          "when": {
+            "steady-revision": "bus-greater"
+          },
+          "next": "observe-fast-bus-coach"
+        },
+        {
+          "when": {
+            "steady-revision": "bus-15"
+          },
+          "next": "observe-speed-vs-add"
+        }
+      ],
+      "default": "observe-parked-vs-steady"
+    },
+    "observe-fast-bus-coach": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/observe-fast-bus-coach.md",
+      "simulationState": "observe-fast-coach",
+      "requiredObservations": [
+        {
+          "control": "vehicle",
+          "value": "Faster Bus",
+          "mode": "ever"
+        },
+        {
+          "control": "vehicle",
+          "value": "Scooter",
+          "mode": "ever"
+        }
+      ],
+      "scaffold": "simulation-observation",
+      "reviewNote": "Interactive coaching lab specifically refuting fast-means-accelerating.",
+      "next": "revise-steady-accel"
+    },
+    "observe-speed-vs-add": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/observe-speed-vs-add.md",
+      "simulationState": "observe-model-coach",
+      "requiredObservation": {
+        "control": "model",
+        "value": "If a = 15",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "reviewNote": "Interactive coaching lab specifically refuting velocity-is-acceleration.",
+      "next": "revise-steady-accel"
+    },
+    "observe-parked-vs-steady": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/observe-parked-vs-steady.md",
+      "simulationState": "observe-model-coach",
+      "requiredObservation": {
+        "control": "model",
+        "value": "Parked 0",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "reviewNote": "Interactive coaching lab specifically refuting moving-means-accelerating.",
+      "next": "revise-steady-accel"
+    },
+    "accel-steps-order": {
+      "kind": "order",
+      "promptRef": "episodes/L04/accel-steps-order.md",
+      "storeAs": "accel-steps",
+      "simulationState": "compare-locked",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "velocity-is-acceleration",
+        "moving-means-accelerating"
+      ],
+      "reviewNote": "Causal calculation chain from two velocity readings to acceleration.",
+      "items": [
+        {
+          "id": "read-start",
+          "text": {
+            "en": "Read the initial velocity u at the start time t1."
+          }
+        },
+        {
+          "id": "read-end",
+          "text": {
+            "en": "Read the final velocity v after a known time interval t2 - t1."
+          }
+        },
+        {
+          "id": "subtract",
+          "text": {
+            "en": "Find the change in velocity, v - u, between the two instants."
+          }
+        },
+        {
+          "id": "divide",
+          "text": {
+            "en": "Divide the change (v - u) by the time (t2 - t1) to get acceleration a."
+          }
+        }
+      ],
+      "correctOrder": [
+        "read-start",
+        "read-end",
+        "subtract",
+        "divide"
+      ],
+      "confirmFeedback": {
+        "en": "Right order! Read both velocities, subtract to find the change v - u, and divide by the elapsed time."
+      },
+      "incorrectFeedback": {
+        "en": "Not in order yet — start by reading u at t1 and v at t2 before subtracting and dividing."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review how to compute acceleration from two readings before moving on."
+      },
+      "next": "route-after-order"
+    },
+    "route-after-order": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.accel-steps-order": "correct"
+          },
+          "next": "steady-vs-accel-multi"
+        }
+      ],
+      "default": "coach-order-steps"
+    },
+    "coach-order-steps": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-order-steps.md",
+      "simulationState": "compare-locked",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Explains the four-step order for computing acceleration and loops back.",
+      "next": "accel-steps-order"
+    },
+    "steady-vs-accel-multi": {
+      "kind": "multi",
+      "promptRef": "episodes/L04/steady-vs-accel-multi.md",
+      "storeAs": "steady-accel-rules",
+      "simulationState": "compare-locked",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "fast-means-accelerating",
+        "velocity-is-acceleration",
+        "moving-means-accelerating"
+      ],
+      "reviewNote": "Mastery-gated multi-select check separating speed from acceleration.",
+      "options": [
+        {
+          "id": "steady-high-zero",
+          "text": {
+            "en": "A bus cruising steadily at 90 km/h on a straight highway has zero acceleration."
+          },
+          "component": "steady-zero"
+        },
+        {
+          "id": "slow-gain-nonzero",
+          "text": {
+            "en": "A scooter climbing from 0 to 10 m/s in 5 s has greater acceleration than a car steady at 30 m/s."
+          },
+          "component": "changing-nonzero"
+        },
+        {
+          "id": "equal-gaps-zero",
+          "text": {
+            "en": "Equal distances covered in every 1-second interval on a straight road mean zero acceleration."
+          },
+          "component": "road-marks"
+        },
+        {
+          "id": "fast-equals-high-a",
+          "text": {
+            "en": "The higher an object's steady speed, the larger its acceleration must be."
+          },
+          "component": "fast-trap",
+          "misconception": "fast-means-accelerating",
+          "feedback": {
+            "en": "Higher steady speed only covers more road per second; if the speedometer never changes, acceleration is still zero."
+          }
+        },
+        {
+          "id": "speed-is-accel",
+          "text": {
+            "en": "If a bus's speedometer stays on 15 m/s, its acceleration is 15 m/s²."
+          },
+          "component": "speed-trap",
+          "misconception": "velocity-is-acceleration",
+          "feedback": {
+            "en": "15 m/s is the velocity itself. Acceleration is only the change in velocity per second (15 - 15 = 0)."
+          }
+        },
+        {
+          "id": "moving-cannot-zero",
+          "text": {
+            "en": "An object has zero acceleration only when it is completely parked at 0 m/s."
+          },
+          "component": "moving-trap",
+          "misconception": "moving-means-accelerating",
+          "feedback": {
+            "en": "Both a parked bus (0 m/s) and a steady cruising bus (15 m/s) have zero velocity change and zero acceleration."
+          }
+        }
+      ],
+      "correctOptionIds": [
+        "steady-high-zero",
+        "slow-gain-nonzero",
+        "equal-gaps-zero"
+      ],
+      "retryFeedback": {
+        "en": "You selected true statements, though at least one true rule is still unchecked — let us check all three."
+      },
+      "incorrectFeedback": {
+        "en": "Check which statements confuse a large or non-zero speed with a change in speed."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the core rules for steady velocity vs acceleration together."
+      },
+      "confirmFeedback": {
+        "en": "Right! Acceleration tracks velocity change per second, never how fast the steady motion is."
+      },
+      "next": "route-after-multi"
+    },
+    "route-after-multi": {
+      "kind": "route",
+      "reviewNote": "Prioritizes active misconception traps ('extra') and routes each to its own targeted coach.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.steady-vs-accel-multi": "correct"
+          },
+          "next": "transfer-metro"
+        },
+        {
+          "when": {
+            "@component.steady-accel-rules.fast-trap": "extra"
+          },
+          "next": "coach-multi-fast"
+        },
+        {
+          "when": {
+            "@component.steady-accel-rules.speed-trap": "extra"
+          },
+          "next": "coach-multi-speed"
+        },
+        {
+          "when": {
+            "@component.steady-accel-rules.moving-trap": "extra"
+          },
+          "next": "coach-multi-moving"
+        }
+      ],
+      "default": "coach-multi-missing"
+    },
+    "coach-multi-fast": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-multi-fast.md",
+      "simulationState": "compare-locked",
+      "scaffold": "refutation",
+      "reviewNote": "Targeted refutation for fast-trap on multi-select.",
+      "next": "steady-vs-accel-multi"
+    },
+    "coach-multi-speed": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-multi-speed.md",
+      "simulationState": "observe-model-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Targeted refutation for speed-trap on multi-select.",
+      "next": "steady-vs-accel-multi"
+    },
+    "coach-multi-moving": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-multi-moving.md",
+      "simulationState": "compare-locked",
+      "scaffold": "refutation",
+      "reviewNote": "Targeted refutation for moving-trap on multi-select.",
+      "next": "steady-vs-accel-multi"
+    },
+    "coach-multi-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-multi-missing.md",
+      "simulationState": "compare-locked",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Prompts learner to include all three valid velocity-change rules.",
+      "next": "steady-vs-accel-multi"
+    },
+    "transfer-metro": {
+      "kind": "numeric",
+      "promptRef": "episodes/L04/transfer-metro.md",
+      "storeAs": "metro-accel",
+      "simulationState": "transfer-metro",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "answer": 3,
+      "tolerance": 0.05,
+      "units": [
+        "m/s²"
+      ],
+      "wrongValues": [
+        {
+          "value": 10.8,
+          "tolerance": 0.1,
+          "misconception": "speed-units-not-converted",
+          "feedback": {
+            "en": "10.8 divides 54 km/h by 5 s without converting km/h to m/s! First convert: 54 km/h = 54 × 1000 ÷ 3600 = 15 m/s, then divide by 5 s."
+          }
+        },
+        {
+          "value": 15,
+          "tolerance": 0.1,
+          "misconception": "velocity-is-acceleration",
+          "feedback": {
+            "en": "15 m/s is the train's final velocity after 5 s, not its acceleration. Divide the change (15 - 0) by the 5 s time interval."
+          }
+        },
+        {
+          "value": 18,
+          "tolerance": 0.1,
+          "misconception": "fast-means-accelerating",
+          "feedback": {
+            "en": "18 divides the steady bus's 90 km/h by 5 s. First, the steady bus has zero acceleration; second, convert the metro train's 54 km/h to 15 m/s and divide by 5 s."
+          }
+        },
+        {
+          "value": 0,
+          "tolerance": 0.05,
+          "misconception": "moving-means-accelerating",
+          "feedback": {
+            "en": "The highway bus cruising steadily at 90 km/h has zero acceleration, not the metro train — the train speeds up from 0 to 54 km/h (15 m/s) in 5 s."
+          }
+        }
+      ],
+      "resolvesMisconceptions": [
+        "fast-means-accelerating",
+        "velocity-is-acceleration",
+        "moving-means-accelerating",
+        "speed-units-not-converted"
+      ],
+      "confirmFeedback": {
+        "en": "Right! 54 km/h = 15 m/s, so the metro train accelerates at (15 - 0) / 5 = 3 m/s² while the steady 90 km/h bus has 0 m/s²."
+      },
+      "incorrectFeedback": {
+        "en": "Convert 54 km/h into m/s first, then divide the change in velocity by 5 s."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us walk through the unit conversion and acceleration calculation together."
+      },
+      "reviewNote": "Fresh numeric transfer combining steady-bus distractor, km/h-to-m/s conversion, and a = (v - u) / t.",
+      "next": "route-after-transfer"
+    },
+    "route-after-transfer": {
+      "kind": "route",
+      "reviewNote": "Mastery gate for transfer-metro: routes each distinct mistake to its own coaching card.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-metro": "correct",
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        },
+        {
+          "when": {
+            "@outcome.transfer-metro": "correct"
+          },
+          "next": "exit-supported"
+        },
+        {
+          "when": {
+            "metro-accel": {
+              "gte": 10.6,
+              "lte": 11.0
+            }
+          },
+          "next": "coach-transfer-units"
+        },
+        {
+          "when": {
+            "metro-accel": {
+              "gte": 14.8,
+              "lte": 15.2
+            }
+          },
+          "next": "coach-transfer-divide"
+        },
+        {
+          "when": {
+            "metro-accel": {
+              "gte": -0.1,
+              "lte": 0.1
+            }
+          },
+          "next": "coach-transfer-zero"
+        }
+      ],
+      "default": "coach-transfer-which"
+    },
+    "coach-transfer-units": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-transfer-units.md",
+      "simulationState": "transfer-metro",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Coaches km/h to m/s conversion before returning to transfer-metro.",
+      "next": "transfer-metro"
+    },
+    "coach-transfer-divide": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-transfer-divide.md",
+      "simulationState": "transfer-metro",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Coaches dividing velocity change by 5 s before returning to transfer-metro.",
+      "next": "transfer-metro"
+    },
+    "coach-transfer-zero": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-transfer-zero.md",
+      "simulationState": "transfer-metro",
+      "scaffold": "refutation",
+      "reviewNote": "Refutes confusing steady bus (0 m/s²) with the accelerating metro train before returning to transfer-metro.",
+      "next": "transfer-metro"
+    },
+    "coach-transfer-which": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-transfer-which.md",
+      "simulationState": "transfer-metro",
+      "scaffold": "refutation",
+      "reviewNote": "Clarifies steady 90 km/h bus (a = 0) vs speeding-up metro train before returning to transfer-metro.",
+      "next": "transfer-metro"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/fallback-summary.md",
+      "simulationState": "summary",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Acyclic safety-fuse fallback delivering core acceleration takeaways before exit-unresolved.",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "summary",
+      "summaryRef": "episodes/L04/exit-summary.md",
+      "evidence": [
+        {
+          "from": "accel-steps-order",
+          "skillId": "motion.accel-from-readings"
+        },
+        {
+          "from": "steady-vs-accel-multi",
+          "skillId": "motion.velocity-vs-acceleration"
+        },
+        {
+          "from": "transfer-metro",
+          "skillId": "motion.speed-unit-conversion"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "summary",
+      "summaryRef": "episodes/L04/exit-summary.md",
+      "evidence": [
+        {
+          "from": "accel-steps-order",
+          "skillId": "motion.accel-from-readings"
+        },
+        {
+          "from": "steady-vs-accel-multi",
+          "skillId": "motion.velocity-vs-acceleration"
+        },
+        {
+          "from": "transfer-metro",
+          "skillId": "motion.speed-unit-conversion"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "summary",
+      "summaryRef": "episodes/L04/exit-unresolved-summary.md",
+      "evidence": [
+        {
+          "from": "accel-steps-order",
+          "skillId": "motion.accel-from-readings"
+        },
+        {
+          "from": "steady-vs-accel-multi",
+          "skillId": "motion.velocity-vs-acceleration"
+        },
+        {
+          "from": "transfer-metro",
+          "skillId": "motion.speed-unit-conversion"
+        }
+      ]
+    },
+    "exit-skip": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

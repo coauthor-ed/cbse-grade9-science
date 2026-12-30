@@ -95,5 +95,24 @@
       }
     }
   ],
-  "correctReasonId": "r1"
+  "correctReasonId": "r1",
+  "skills": [
+    "work-energy.work-requires-displacement",
+    "work-energy.force-motion-alignment"
+  ],
+  "socraticRemediation": {
+    "packRef": "socratic-packs/work-energy/pack.json",
+    "targetSkillId": "phys.c09.energy.work-sign-and-mechanical-conservation",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-holding-load-does-mechanical-work",
+      "c": "phys.mc.c09-holding-load-does-mechanical-work",
+      "d": "phys.mc.c09-holding-load-does-mechanical-work"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-holding-load-does-mechanical-work",
+    "returnCheckCellId": "phys.c09.ch10.work-sign.check.v2",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js"
+    }
+  }
 }

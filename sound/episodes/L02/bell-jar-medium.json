@@ -1,0 +1,868 @@
+{
+  "id": "ep-l02-bell-jar",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "The Bell in the Airless Jar"
+  },
+  "description": {
+    "en": "Guides learners from predicting what happens when air is pumped out of a ringing bell jar, through testing the vacuum jar, metal rod, and louder-strike worlds, to transferring why touching astronauts' helmets carry sound across space."
+  },
+  "estimatedMinutes": 8,
+  "start": "predict",
+  "skills": [
+    "sound.medium-required",
+    "sound.loudness-vs-vacuum",
+    "sound.media-solids-liquids-gases"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 20,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "24 learner-facing nodes cover four pre-observation probes matched to distinct commitments, followed by mastery-gated coaching nodes tailored to each misconception while keeping individual paths to 7-10 interactions.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "promptRef": "episodes/L02/predict.md",
+      "storeAs": "prediction",
+      "simulationState": "setup-jar",
+      "options": [
+        {
+          "id": "loudness-carries",
+          "text": {
+            "en": "I will still hear the bell almost as clearly across the empty jar."
+          }
+        },
+        {
+          "id": "only-if-louder",
+          "text": {
+            "en": "It will go silent unless the hammer hits the bell much harder."
+          }
+        },
+        {
+          "id": "stops-hitting",
+          "text": {
+            "en": "It will go silent because pumping the air stops the hammer from striking."
+          }
+        },
+        {
+          "id": "silence-keeps-striking",
+          "text": {
+            "en": "The hammer will keep hitting the bell, yet it will go nearly silent outside."
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet"
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "promptRef": "episodes/L02/reason.md",
+      "storeAs": "reason",
+      "simulationState": "setup-jar",
+      "options": [
+        {
+          "id": "travels-without-matter",
+          "text": {
+            "en": "Sound crosses empty space on its own without needing particles to carry it."
+          },
+          "misconception": "sound-needs-no-medium"
+        },
+        {
+          "id": "louder-forces-across",
+          "text": {
+            "en": "A strong enough strike forces sound straight out even when almost no air is left."
+          },
+          "misconception": "loud-sound-crosses-vacuum"
+        },
+        {
+          "id": "needs-air-to-move",
+          "text": {
+            "en": "Without air inside the jar, the hammer and bell freeze and stop vibrating."
+          },
+          "misconception": "vacuum-stops-source"
+        },
+        {
+          "id": "needs-particles-to-pass",
+          "text": {
+            "en": "Sound needs particles to pass vibrations outward, so empty space cannot carry it."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am mostly guessing and not sure why."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "promptRef": "episodes/L02/confidence.md",
+      "storeAs": "conf",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "simulationState": "setup-jar",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "silence-keeps-striking",
+            "reason": "needs-particles-to-pass"
+          },
+          "next": "observe"
+        },
+        {
+          "when": {
+            "reason": "travels-without-matter",
+            "conf": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-no-medium"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "reason": "travels-without-matter"
+              },
+              {
+                "prediction": "loudness-carries"
+              }
+            ]
+          },
+          "next": "probe-pump-outcome"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "reason": "louder-forces-across"
+              },
+              {
+                "prediction": "only-if-louder"
+              }
+            ]
+          },
+          "next": "probe-strike-harder"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "reason": "needs-air-to-move"
+              },
+              {
+                "prediction": "stops-hitting"
+              }
+            ]
+          },
+          "next": "probe-hammer-still-strikes"
+        }
+      ],
+      "default": "observe"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/setup-minimal.md",
+      "simulationState": "setup-jar",
+      "scaffold": "direct-explanation",
+      "next": "observe"
+    },
+    "refute-no-medium": {
+      "kind": "choice",
+      "promptRef": "episodes/L02/refute-no-medium.md",
+      "storeAs": "no-medium-test",
+      "simulationState": "setup-jar",
+      "scaffold": "refutation",
+      "options": [
+        {
+          "id": "stays-just-as-loud",
+          "text": {
+            "en": "Outside hearing should stay just as strong even as the air drops."
+          }
+        },
+        {
+          "id": "dies-away",
+          "text": {
+            "en": "Outside sound should fade and stop as the air disappears."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "observe"
+    },
+    "probe-pump-outcome": {
+      "kind": "choice",
+      "promptRef": "episodes/L02/probe-pump-outcome.md",
+      "storeAs": "air-fade-probe",
+      "simulationState": "setup-jar",
+      "scaffold": "narrowing-probe",
+      "options": [
+        {
+          "id": "the-air-inside",
+          "text": {
+            "en": "Air inside the jar touches both the bell and the glass wall."
+          }
+        },
+        {
+          "id": "nothing-needed",
+          "text": {
+            "en": "Nothing inside the jar is needed for sound to reach the glass wall."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe"
+    },
+    "probe-strike-harder": {
+      "kind": "choice",
+      "promptRef": "episodes/L02/probe-strike-harder.md",
+      "storeAs": "harder-probe",
+      "simulationState": "setup-jar",
+      "scaffold": "narrowing-probe",
+      "options": [
+        {
+          "id": "only-harder-inside",
+          "text": {
+            "en": "It shakes the bell harder inside, but still cannot bridge empty space."
+          }
+        },
+        {
+          "id": "force-sound-out",
+          "text": {
+            "en": "A louder hit can push sound across an empty gap without air."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe"
+    },
+    "probe-hammer-still-strikes": {
+      "kind": "choice",
+      "promptRef": "episodes/L02/probe-hammer-still-strikes.md",
+      "storeAs": "hammer-probe",
+      "simulationState": "setup-jar",
+      "scaffold": "narrowing-probe",
+      "options": [
+        {
+          "id": "hammer-keeps-hitting",
+          "text": {
+            "en": "Electric wires still power the hammer so it keeps hitting the bell."
+          }
+        },
+        {
+          "id": "hammer-freezes",
+          "text": {
+            "en": "Removing the air freezes the hammer so it stops striking."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe"
+    },
+    "observe": {
+      "kind": "observe",
+      "promptRef": "episodes/L02/observe.md",
+      "simulationState": "observe-pump",
+      "requiredObservation": {
+        "control": "jar",
+        "value": "Pump out",
+        "mode": "ever"
+      },
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "silence-keeps-striking",
+            "reason": "needs-particles-to-pass"
+          },
+          "next": "explain-chain"
+        }
+      ],
+      "default": "revise-empty-jar"
+    },
+    "revise-empty-jar": {
+      "kind": "choice",
+      "promptRef": "episodes/L02/revise-empty-jar.md",
+      "storeAs": "empty-jar-rule",
+      "simulationState": "summary-empty",
+      "scaffold": "refutation",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "options": [
+        {
+          "id": "needs-air-to-cross",
+          "text": {
+            "en": "The bell still vibrates in the empty jar, so sound disappears outside only because almost no particles remain inside to carry it."
+          }
+        },
+        {
+          "id": "bell-froze",
+          "text": {
+            "en": "Outside hearing stopped because pumping the air froze the hammer and bell."
+          },
+          "misconception": "vacuum-stops-source",
+          "feedback": {
+            "en": "Watch the hammer inside the pumped-out jar: it keeps swinging and sparks on every hit, so the bell never stopped vibrating."
+          }
+        },
+        {
+          "id": "strike-too-weak",
+          "text": {
+            "en": "The bell only needs a stronger hit to push sound straight through the empty jar."
+          },
+          "misconception": "loud-sound-crosses-vacuum",
+          "feedback": {
+            "en": "Even hitting the bell much harder inside an airless jar leaves zero sound arcs outside, because empty space has no particles to carry a push."
+          }
+        },
+        {
+          "id": "jar-blocked-sound",
+          "text": {
+            "en": "Sound crossed the empty space inside, and the glass wall itself trapped it."
+          },
+          "misconception": "sound-needs-no-medium",
+          "feedback": {
+            "en": "Before pumping, the exact same glass jar carried strong sound arcs outside—only removing the air inside stopped the sound."
+          }
+        }
+      ],
+      "correctOptionId": "needs-air-to-cross",
+      "confirmFeedback": {
+        "en": "Right—the bell keeps vibrating inside, yet zero sound crosses the empty space without particles to carry it."
+      },
+      "incorrectFeedback": {
+        "en": "Check the hammer, air dots, and sound arcs in the pumped-out jar and try again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review what the bell-jar tests show before moving on."
+      },
+      "next": "route-after-revise"
+    },
+    "route-after-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-empty-jar": "correct"
+          },
+          "next": "explain-chain"
+        },
+        {
+          "when": {
+            "empty-jar-rule": "bell-froze"
+          },
+          "next": "coach-metal-rod"
+        },
+        {
+          "when": {
+            "empty-jar-rule": "strike-too-weak"
+          },
+          "next": "coach-strike-harder"
+        },
+        {
+          "when": {
+            "empty-jar-rule": "jar-blocked-sound"
+          },
+          "next": "coach-air-back"
+        }
+      ],
+      "default": "coach-air-back"
+    },
+    "coach-metal-rod": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-metal-rod.md",
+      "simulationState": "coach-metal-rod",
+      "scaffold": "direct-explanation",
+      "next": "revise-empty-jar"
+    },
+    "coach-strike-harder": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-strike-harder.md",
+      "simulationState": "coach-strike-harder",
+      "scaffold": "refutation",
+      "next": "revise-empty-jar"
+    },
+    "coach-air-back": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-air-back.md",
+      "simulationState": "coach-air-back",
+      "scaffold": "refutation",
+      "next": "revise-empty-jar"
+    },
+    "explain-chain": {
+      "kind": "order",
+      "promptRef": "episodes/L02/explain-chain.md",
+      "storeAs": "bell-jar-chain",
+      "simulationState": "summary-empty",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "sound-needs-no-medium",
+        "loud-sound-crosses-vacuum",
+        "vacuum-stops-source"
+      ],
+      "items": [
+        {
+          "id": "hammer-hits",
+          "text": {
+            "en": "The hammer keeps striking so the brass bell vibrates inside the jar."
+          }
+        },
+        {
+          "id": "vibrations-stop-at-gap",
+          "text": {
+            "en": "With the air pumped away, too few particles remain inside to pass vibrations to the glass."
+          }
+        },
+        {
+          "id": "particles-needed",
+          "text": {
+            "en": "Even a much harder hit still sends zero sound out across the empty gap."
+          }
+        },
+        {
+          "id": "air-restores",
+          "text": {
+            "en": "Letting air back in—or touching the bell with a solid rod—carries the sound out again."
+          }
+        }
+      ],
+      "correctOrder": [
+        "hammer-hits",
+        "vibrations-stop-at-gap",
+        "particles-needed",
+        "air-restores"
+      ],
+      "confirmFeedback": {
+        "en": "Exact order—vibrations keep starting at the bell, pause across empty space, and return as soon as air or a solid rod connects them."
+      },
+      "incorrectFeedback": {
+        "en": "Not in causal order yet—let us walk through the chain from source to jar."
+      },
+      "exhaustedFeedback": {
+        "en": "Here is the sequence: bell keeps vibrating -> no air inside to carry vibrations -> louder hit still fails -> air or a solid rod restores the path."
+      },
+      "next": "route-after-chain"
+    },
+    "route-after-chain": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.explain-chain": "correct"
+          },
+          "next": "media-evidence"
+        }
+      ],
+      "default": "coach-bell-chain"
+    },
+    "coach-bell-chain": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-bell-chain.md",
+      "simulationState": "coach-air-back",
+      "scaffold": "direct-explanation",
+      "next": "explain-chain"
+    },
+    "media-evidence": {
+      "kind": "multi",
+      "promptRef": "episodes/L02/media-evidence.md",
+      "storeAs": "media-tests",
+      "simulationState": "coach-metal-rod",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "options": [
+        {
+          "id": "solid-rod-carries",
+          "component": "rod",
+          "text": {
+            "en": "Touching the bell inside the empty jar with a solid metal rod carries faint sound out."
+          }
+        },
+        {
+          "id": "desk-and-water-carry",
+          "component": "wood-water",
+          "text": {
+            "en": "Solid wood and liquid water carry sound cleanly without needing air along that path."
+          }
+        },
+        {
+          "id": "harder-fails-in-empty",
+          "component": "hard-fail",
+          "text": {
+            "en": "Striking the bell harder without air or a solid link still leaves it silent outside."
+          }
+        },
+        {
+          "id": "only-air-carries",
+          "component": "air-only",
+          "text": {
+            "en": "Sound can travel only through air, never through solids or liquids."
+          },
+          "misconception": "sound-only-travels-in-air",
+          "feedback": {
+            "en": "The desk wood, the water bucket, and the metal rod all carried sound when air was absent along the path—solids and liquids carry sound too."
+          }
+        },
+        {
+          "id": "louder-jumps-gap",
+          "component": "loud-jump",
+          "text": {
+            "en": "A louder sound jumps straight across an empty jar without any material link."
+          },
+          "misconception": "loud-sound-crosses-vacuum",
+          "feedback": {
+            "en": "Hitting the bell harder made bigger sparks inside, yet still sent zero sound arcs out while the jar stayed empty."
+          }
+        }
+      ],
+      "correctOptionIds": [
+        "solid-rod-carries",
+        "desk-and-water-carry",
+        "harder-fails-in-empty"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on—solids, liquids, and gases all carry sound, while empty space blocks even loud hits."
+      },
+      "incorrectFeedback": {
+        "en": "Re-check which materials carried sound across the desk, bucket, and bell-jar tests."
+      },
+      "exhaustedFeedback": {
+        "en": "Sound travels through solids, liquids, and gases, while empty space blocks even loud vibrations."
+      },
+      "next": "route-after-media"
+    },
+    "route-after-media": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.media-evidence": "correct"
+          },
+          "next": "transfer-spacewalk"
+        },
+        {
+          "when": {
+            "@component.media-tests.air-only": "extra"
+          },
+          "next": "coach-media-solids"
+        },
+        {
+          "when": {
+            "@component.media-tests.loud-jump": "extra"
+          },
+          "next": "coach-media-loudness"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "@component.media-tests.rod": "missing"
+              },
+              {
+                "@component.media-tests.wood-water": "missing"
+              },
+              {
+                "@component.media-tests.hard-fail": "missing"
+              }
+            ]
+          },
+          "next": "coach-media-missing"
+        }
+      ],
+      "default": "coach-media-missing"
+    },
+    "coach-media-solids": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-media-solids.md",
+      "simulationState": "coach-metal-rod",
+      "scaffold": "refutation",
+      "next": "media-evidence"
+    },
+    "coach-media-loudness": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-media-loudness.md",
+      "simulationState": "coach-strike-harder",
+      "scaffold": "refutation",
+      "next": "media-evidence"
+    },
+    "coach-media-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-media-missing.md",
+      "simulationState": "coach-metal-rod",
+      "scaffold": "direct-explanation",
+      "next": "media-evidence"
+    },
+    "transfer-spacewalk": {
+      "kind": "choice",
+      "promptRef": "episodes/L02/transfer-spacewalk.md",
+      "storeAs": "spacewalk-transfer",
+      "simulationState": "setup-spacewalk",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "sound-only-travels-in-air",
+        "loud-sound-crosses-vacuum",
+        "sound-needs-no-medium"
+      ],
+      "options": [
+        {
+          "id": "helmets-act-as-medium",
+          "text": {
+            "en": "Empty space has no particles to carry shouts across the gap, whereas touching helmets pass vibrations through their solid shells."
+          }
+        },
+        {
+          "id": "shouting-crosses-space",
+          "text": {
+            "en": "Shouting loudly enough pushes sound across the empty gap without needing the helmets to touch."
+          },
+          "misconception": "loud-sound-crosses-vacuum",
+          "feedback": {
+            "en": "Just like striking the bell harder inside the pumped-out jar, shouting louder puts no particles in the gap between helmets."
+          }
+        },
+        {
+          "id": "only-air-carries-helmets",
+          "text": {
+            "en": "Touching solid helmets cannot pass sound at all, because sound only travels through air."
+          },
+          "misconception": "sound-only-travels-in-air",
+          "feedback": {
+            "en": "Solid materials—like the wooden desk and the metal rod in the empty jar—pass vibrations directly where they touch."
+          }
+        },
+        {
+          "id": "space-carries-faintly",
+          "text": {
+            "en": "Empty space carries faint sound waves naturally just as well as air on Earth."
+          },
+          "misconception": "sound-needs-no-medium",
+          "feedback": {
+            "en": "Space between the helmets has almost no matter at all, so direct sound cannot cross that gap until solid helmets touch."
+          }
+        }
+      ],
+      "correctOptionId": "helmets-act-as-medium",
+      "confirmFeedback": {
+        "en": "Exactly right—sound cannot cross empty space, and touching solid helmets give vibrations a material bridge."
+      },
+      "incorrectFeedback": {
+        "en": "Compare floating apart with touching helmets in the spacewalk test before choosing again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the complete summary on what sound needs to travel."
+      },
+      "next": "route-exit"
+    },
+    "route-exit": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-spacewalk": "correct",
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        },
+        {
+          "when": {
+            "@outcome.transfer-spacewalk": "correct"
+          },
+          "next": "exit-supported"
+        },
+        {
+          "when": {
+            "spacewalk-transfer": "shouting-crosses-space"
+          },
+          "next": "coach-space-loud"
+        },
+        {
+          "when": {
+            "spacewalk-transfer": "only-air-carries-helmets"
+          },
+          "next": "coach-space-helmets"
+        },
+        {
+          "when": {
+            "spacewalk-transfer": "space-carries-faintly"
+          },
+          "next": "coach-space-empty"
+        }
+      ],
+      "default": "coach-space-empty"
+    },
+    "coach-space-loud": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-space-loud.md",
+      "simulationState": "coach-spacewalk-gap",
+      "scaffold": "refutation",
+      "next": "transfer-spacewalk"
+    },
+    "coach-space-helmets": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-space-helmets.md",
+      "simulationState": "summary-spacewalk",
+      "scaffold": "refutation",
+      "next": "transfer-spacewalk"
+    },
+    "coach-space-empty": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-space-empty.md",
+      "simulationState": "coach-spacewalk-gap",
+      "scaffold": "refutation",
+      "next": "transfer-spacewalk"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/fallback-summary.md",
+      "simulationState": "summary-spacewalk",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "summary-spacewalk",
+      "summaryRef": "episodes/L02/exit-summary.md",
+      "evidence": [
+        {
+          "from": "explain-chain",
+          "skillId": "sound.medium-required"
+        },
+        {
+          "from": "media-evidence",
+          "skillId": "sound.media-solids-liquids-gases"
+        },
+        {
+          "from": "transfer-spacewalk",
+          "skillId": "sound.loudness-vs-vacuum"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "summary-spacewalk",
+      "summaryRef": "episodes/L02/exit-summary.md",
+      "evidence": [
+        {
+          "from": "explain-chain",
+          "skillId": "sound.medium-required"
+        },
+        {
+          "from": "media-evidence",
+          "skillId": "sound.media-solids-liquids-gases"
+        },
+        {
+          "from": "transfer-spacewalk",
+          "skillId": "sound.loudness-vs-vacuum"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "summary-spacewalk",
+      "summaryRef": "episodes/L02/exit-unresolved-summary.md",
+      "evidence": [
+        {
+          "from": "explain-chain",
+          "skillId": "sound.medium-required"
+        },
+        {
+          "from": "media-evidence",
+          "skillId": "sound.media-solids-liquids-gases"
+        },
+        {
+          "from": "transfer-spacewalk",
+          "skillId": "sound.loudness-vs-vacuum"
+        }
+      ]
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-137",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "acceleration",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "skills": [
+    "motion.speed-unit-conversion",
+    "motion.accel-from-readings"
+  ],
+  "stem": {
+    "en": "An electric scooter speeds up from 18 km/h to 54 km/h in 4 s on a straight street. Find its acceleration, in m/s²."
+  },
+  "expectedValue": 2.5,
+  "tolerance": 0.05,
+  "unit": "m/s²",
+  "wrongValues": [
+    {
+      "value": 9,
+      "misconception": "speed-units-not-converted",
+      "feedback": {
+        "en": "9 divides (54 - 18) km/h by 4 s without converting km/h to m/s first (18 km/h = 5 m/s, 54 km/h = 15 m/s)."
+      }
+    },
+    {
+      "value": 3.75,
+      "feedback": {
+        "en": "3.75 divides only the final speed 15 m/s by 4 s instead of subtracting the starting speed 5 m/s first."
+      }
+    },
+    {
+      "value": 10,
+      "misconception": "velocity-is-acceleration",
+      "feedback": {
+        "en": "10 m/s is the total change in velocity (15 - 5), not the acceleration per second. Divide 10 by 4 s."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Convert both speeds: $u = 18\\text{ km/h} = 5\\text{ m/s}$ and $v = 54\\text{ km/h} = 15\\text{ m/s}$. Then $a = (15 - 5) / 4 = 2.5\\ \\text{m/s}^2$."
+  },
+  "hints": [
+    {
+      "en": "Put both 18 km/h and 54 km/h into m/s before subtracting."
+    }
+  ],
+  "tags": [
+    "acceleration",
+    "unit-conversion",
+    "numeric"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-150",
+  "type": "numeric-value@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "first-law-and-inertia",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 65,
+  "skills": [
+    "motion.zero-net-force-constant-velocity",
+    "motion.vertical-balance-zero-net",
+    "motion.force-changes-velocity-only"
+  ],
+  "stem": {
+    "en": "A 20 N wooden block slides straight across a frictionless level floor at 7 m/s. The floor pushes up with 20 N, and a brief 5 N launch push ended 2 s ago. What is the block's speed (in m/s) 3 s later?"
+  },
+  "expectedValue": 7,
+  "tolerance": 0.1,
+  "unit": "m/s",
+  "wrongValues": [
+    {
+      "value": 0,
+      "misconception": "force-needed-to-keep-moving",
+      "feedback": {
+        "en": "0 m/s assumes the block stops once the 5 N launch push ends. With zero friction and balanced vertical forces, net force is 0 N so it keeps 7 m/s!"
+      }
+    },
+    {
+      "value": 12,
+      "misconception": "no-friction-speeds-up",
+      "feedback": {
+        "en": "12 m/s adds the ended 5 N launch push to 7 m/s as if nothing holding it back made it keep speeding up. Zero net force keeps speed steady at 7 m/s."
+      }
+    },
+    {
+      "value": 2,
+      "misconception": "weight-acts-as-net-force",
+      "feedback": {
+        "en": "2 m/s treats part of the forces as slowing the block down, forgetting that 20 N floor push cancels 20 N weight and zero friction acts."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Downward weight (20 N) is balanced by the upward floor push (20 N), and once the 5 N launch push ended, horizontal force is 0 N. With 0 N net force, the block keeps its constant 7 m/s speed."
+  },
+  "hints": [
+    {
+      "en": "Find the net force on the block now that the launch push has ended."
+    }
+  ],
+  "tags": [
+    "first-law-of-motion",
+    "zero-net-force",
+    "numeric"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

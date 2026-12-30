@@ -121,5 +121,22 @@
     ],
     "model": "claude-opus-5-5",
     "reviewedBy": null
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/motion-and-forces/pack.json",
+    "targetSkillId": "phys.c09.kin.motion-graphs-slope-area",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-high-position-means-high-speed",
+      "c": "phys.mc.c09-high-position-means-high-speed"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-high-position-means-high-speed",
+    "returnCheckCellId": "phys.c09.kin.motion-graphs.check.v2",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "FuncPlotBench": "simulations/workbenches/FuncPlotBench.js",
+      "NumberLineBench": "simulations/workbenches/NumberLineBench.js",
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js",
+      "CartesianPlaneBench": "simulations/workbenches/CartesianPlaneBench.js"
+    }
   }
 }

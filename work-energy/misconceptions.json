@@ -311,6 +311,48 @@
         "title": "Energy runs out",
         "killedBy": "With rubbing on, the missing climb shows up as warmth in the track; climb, speed and warmth always add up to exactly the fall."
       }
+    },
+    {
+      "id": "motion-without-force-is-work",
+      "topic": "motion",
+      "en": "Any moving object has scientific work being done on it, even when no force pushes or pulls it",
+      "example": "A puck gliding across smooth ice after a stick lets go is said to have work done on it",
+      "card": {
+        "title": "Motion alone is work",
+        "killedBy": "Once a puck glides freely across smooth ice, no forward push acts on it (F = 0). Work needs both a force and a displacement along it, so zero push means zero work."
+      }
+    },
+    {
+      "id": "ke-independent-of-speed",
+      "topic": "motion",
+      "en": "Identical objects carry the same kinetic energy and stop in the same distance even at different speeds",
+      "example": "An identical car moving twice as fast stops in the same distance as the slower car",
+      "card": {
+        "title": "Same car, same energy",
+        "killedBy": "With the same brakes, a car moving twice as fast takes twice as long to stop while moving twice as fast on average, so it needs four times the stopping distance and carries four times the energy."
+      }
+    },
+    {
+      "id": "ke-created-from-nothing",
+      "topic": "energy",
+      "en": "A falling or accelerating body creates fresh kinetic energy out of nothing instead of converting potential energy",
+      "example": "Claiming a falling ball gains kinetic energy while its potential energy stays full or total K + U rises above starting mgh",
+      "provisional": true,
+      "card": {
+        "title": "Kinetic energy out of nothing",
+        "killedBy": "Halfway down a fall, potential energy drops from 100 J to 50 J at the exact moment kinetic energy rises from 0 J to 50 J — total K + U never exceeds the starting mgh."
+      }
+    },
+    {
+      "id": "friction-destroys-energy",
+      "topic": "motion",
+      "en": "Friction destroys energy",
+      "example": "The total energy drops on a rough patch",
+      "provisional": true,
+      "card": {
+        "title": "Energy-eating friction",
+        "killedBy": "Add the heat to what is left: the total is the same as at the start."
+      }
     }
   ]
 }

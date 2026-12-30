@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-153",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "third-law",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "motion.third-law-active-passive-symmetry",
+    "motion.third-law-different-objects"
+  ],
+  "stem": {
+    "en": "In a tug-of-war, a heavy adult and a lighter child hold a stationary rope with two hooked spring scales A (adult side) and B (child side) in the middle. Scale B reads 12 N. Which statement is right?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Scale A also reads 12 N; the two 12 N hook forces act on different scales"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Regardless of mass or who anchors the rope, A and B pull each other with equal 12 N forces on different scales."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Scale A reads more than 12 N because the heavy adult anchors harder"
+      },
+      "isCorrect": false,
+      "misconception": "fixed-anchor-pulls-harder",
+      "feedback": {
+        "en": "A heavier anchor does not make scale A read more than scale B; both scales share the same 12 N interaction."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Scale A reads less than 12 N because the child actively pulls scale B"
+      },
+      "isCorrect": false,
+      "misconception": "puller-exerts-bigger-force",
+      "feedback": {
+        "en": "Actively pulling scale B never makes B's force larger than A's; both pull each other equally at 12 N."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Scale A reads 0 N because the opposite 12 N pulls cancel at the middle"
+      },
+      "isCorrect": false,
+      "misconception": "pair-forces-cancel",
+      "feedback": {
+        "en": "One 12 N force acts on A and the other acts on B, so neither cancels and both scales read 12 N."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Scales A and B exert equal and opposite 12 N forces on each other. Because those forces act on two different scales, both scales read 12 N."
+  },
+  "hints": [
+    {
+      "en": "Does being heavier change the size of the mutual force between two hooked scales?"
+    }
+  ],
+  "tags": [
+    "third-law-of-motion",
+    "symmetry"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-107",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch8",
+  "topicId": "gold-foil-nucleus",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "skills": [
+    "atom.nuclear-vs-plum-model",
+    "atom.nucleus-scale-and-hits"
+  ],
+  "stem": {
+    "en": "Suppose the positive nucleus filled half the width of every gold atom. How would the detector screen look compared with Rutherford's real result?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Far more alpha particles would bounce back instead of about 1 in 8,000"
+      },
+      "feedback": {
+        "en": "Right: a much wider positive target would deflect or bounce back a large fraction of the beam."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The screen would look the same because only 1 in 8,000 ever hits a nucleus"
+      },
+      "misconception": "nucleus-is-large",
+      "feedback": {
+        "en": "The 1-in-8,000 rate happens only because the real nucleus is tiny; a half-atom core would be hit far more often."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Zero particles would bounce back because the charge would be spread out"
+      },
+      "misconception": "plum-pudding-atom",
+      "feedback": {
+        "en": "A dense positive core filling half the atom still concentrates strong positive charge and would bounce many particles back."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Every single alpha particle would be completely absorbed"
+      },
+      "misconception": "atoms-are-tiny-solids",
+      "feedback": {
+        "en": "Alpha particles are repelled by positive charge, and gaps around a half-width core would still let many pass."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Because rebounds were extremely rare (about 1 in 8,000), the positive nucleus must occupy only a tiny fraction of the atom's size."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

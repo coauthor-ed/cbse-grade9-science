@@ -1,0 +1,177 @@
+{
+  "type": "socratic-workbenches@1",
+  "workbenches": [
+    {
+      "id": "CellDivisionBench",
+      "title": {
+        "en": "Mitosis, Meiosis Ploidy/DNA-Content (n vs C) & Organelle Bench"
+      },
+      "kitModule": "SimSvg.js",
+      "modelBoundaries": {
+        "en": "Models plant apical meristem elongation at shoot/root tips versus lateral cambium girth thickening."
+      },
+      "controls": {
+        "cycleStage": {
+          "type": "enum",
+          "values": [
+            "g1-diploid",
+            "s-to-metaphase",
+            "anaphase-split"
+          ],
+          "default": "g1-diploid"
+        }
+      },
+      "presets": {
+        "explore": {
+          "params": {
+            "cycleStage": "g1-diploid"
+          },
+          "interactiveControls": [
+            "cycleStage"
+          ],
+          "observations": {
+            "cycleStage": {
+              "g1-diploid": {
+                "en": "G1 cell (2n, 2C): homologous chromosome pairs unreplicated."
+              },
+              "s-to-metaphase": {
+                "en": "Post-S phase (still 2n ploidy, now 4C DNA): sister chromatids joined at one centromere; meiosis I bivalents synapse and cross over."
+              },
+              "anaphase-split": {
+                "en": "Meiosis I separates homologues (2n -> n reductional) vs Mitosis/Meiosis II separating sister chromatids (equational)."
+              }
+            }
+          }
+        },
+        "meristem-nail": {
+          "params": {
+            "cycleStage": "g1-diploid",
+            "scenarioMode": "meristem-nail",
+            "years": 1
+          },
+          "interactiveControls": [
+            "cycleStage"
+          ],
+          "observations": {
+            "cycleStage": {
+              "g1-diploid": {
+                "en": "Nail driven into tree trunk at 1.5 m height."
+              },
+              "s-to-metaphase": {
+                "en": "Over 5 years, apical meristem lengthens the top tip and lateral cambium widens girth, so the nail stays at 1.5 m."
+              },
+              "anaphase-split": {
+                "en": "Mature trunk cells do not lift upward."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L04/RootTipGrowth.js",
+          "onInteractObserve": {
+            "control": "cycleStage",
+            "value": "s-to-metaphase"
+          }
+        }
+      }
+    },
+    {
+      "id": "PathwayMetabolismBench",
+      "title": {
+        "en": "Metabolic Pathway, Membrane Transport, Physiological Loop & Ecosystem Flow Bench"
+      },
+      "kitModule": "SimSvg.js",
+      "modelBoundaries": {
+        "en": "Models plant cell ATP respiration, xylem/phloem transport, tendon/ligament joints, humus soil fertility, composite fish niches, and orchard pollination."
+      },
+      "controls": {
+        "pathwayAction": {
+          "type": "enum",
+          "values": [
+            "basal-state",
+            "couple-or-perturb",
+            "steady-balance"
+          ],
+          "default": "basal-state"
+        }
+      },
+      "presets": {
+        "explore": {
+          "params": {
+            "pathwayAction": "basal-state"
+          },
+          "interactiveControls": [
+            "pathwayAction"
+          ],
+          "observations": {
+            "pathwayAction": {
+              "basal-state": {
+                "en": "Compartments, concentrations/partial pressures, and baseline fluxes displayed."
+              },
+              "couple-or-perturb": {
+                "en": "Coupling ATP/gradient or perturbing O2/CO2/hormone/trophic input propagates through rate-limiting steps and negative-feedback gates."
+              },
+              "steady-balance": {
+                "en": "Net ATP/NADH stoichiometry, partial-pressure gradient direction, or 10% trophic energy loss vs closed matter cycle compared."
+              }
+            }
+          }
+        },
+        "tendon-ligament": {
+          "params": {
+            "pathwayAction": "basal-state",
+            "scenarioMode": "tendon-ligament",
+            "flexFrac": 0.35
+          },
+          "interactiveControls": [
+            "pathwayAction"
+          ],
+          "observations": {
+            "pathwayAction": {
+              "basal-state": {
+                "en": "Joint with muscle, bones, tendon, and ligament."
+              },
+              "couple-or-perturb": {
+                "en": "Tendons connect muscle to bone; elastic ligaments connect bone to bone across the joint."
+              },
+              "steady-balance": {
+                "en": "Tendons transmit pulling force from muscle to bone."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L08/ArmLift.js",
+          "onInteractObserve": {
+            "control": "pathwayAction",
+            "value": "couple-or-perturb"
+          }
+        },
+        "xylem-phloem": {
+          "params": {
+            "pathwayAction": "basal-state",
+            "scenarioMode": "xylem-phloem",
+            "probeFrac": 0.25
+          },
+          "interactiveControls": [
+            "pathwayAction"
+          ],
+          "observations": {
+            "pathwayAction": {
+              "basal-state": {
+                "en": "Vascular bundle with xylem and phloem."
+              },
+              "couple-or-perturb": {
+                "en": "Mature xylem vessels are dead hollow lignified pipes for upward water flow; phloem sieve tubes and companion cells are living."
+              },
+              "steady-balance": {
+                "en": "Dead lignified xylem provides both water conduction and mechanical support."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L06/VascularTubes.js",
+          "onInteractObserve": {
+            "control": "pathwayAction",
+            "value": "couple-or-perturb"
+          }
+        }
+      }
+    }
+  ]
+}

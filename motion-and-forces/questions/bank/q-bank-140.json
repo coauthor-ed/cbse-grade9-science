@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-140",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "uniform-circular-motion",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "motion.circular-path-release",
+    "motion.tangent-velocity-direction"
+  ],
+  "stem": {
+    "en": "From above, a wheel spins clockwise and flicks a water drop off its 9 o'clock edge. Which way does the drop fly?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Left, away from the centre"
+      },
+      "isCorrect": false,
+      "misconception": "radial-outward-escape",
+      "feedback": {
+        "en": "Straight left is outward along the radius, 90 degrees off from how the edge was moving."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Curved arc around the top"
+      },
+      "isCorrect": false,
+      "misconception": "curved-impetus-continues",
+      "feedback": {
+        "en": "Once the drop leaves the tyre, nothing bends it round the wheel — it travels straight along the tangent."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Straight up along tangent"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Going clockwise at 9 o'clock, the tyre edge moves straight up the page, so the drop flies straight up along the tangent."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Straight inward toward the axle"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The drop's velocity is along the rim's tangent, not inward toward the axle."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A clockwise wheel moves upward at its 9 o'clock edge. Once the water drop leaves the tyre, it keeps that upward tangent direction in a straight line."
+  },
+  "hints": [
+    {
+      "en": "At 9 o'clock on a clockwise clock face, which way do the hands sweep next?"
+    }
+  ],
+  "tags": [
+    "uniform-circular-motion",
+    "tangent",
+    "direction"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

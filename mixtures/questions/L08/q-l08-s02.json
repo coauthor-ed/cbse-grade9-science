@@ -58,5 +58,21 @@
     "flags": [],
     "reviewedAt": "2026-10-31",
     "reviewedBy": "owner"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/mixtures/pack.json",
+    "targetSkillId": "chem.c09.ch02.chemical-purity-vs-everyday-unadulterated",
+    "optionMisconceptions": {
+      "a": "chem.mc.c09-unadulterated-milk-is-chemically-pure",
+      "c": "chem.mc.c09-unadulterated-milk-is-chemically-pure",
+      "d": "chem.mc.c09-unadulterated-milk-is-chemically-pure"
+    },
+    "defaultMisconceptionId": "chem.mc.c09-unadulterated-milk-is-chemically-pure",
+    "returnCheckCellId": "chem.c09.ch02.purity.check.mx1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "FluidThermoBench": "simulations/workbenches/FluidThermoBench.js",
+      "ChemLabBench": "simulations/workbenches/ChemLabBench.js"
+    }
   }
 }

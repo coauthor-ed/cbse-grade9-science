@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-113",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-conduction",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "skills": [
+    "ion.conduction-free-ions",
+    "ion.charge-carriers-transfer"
+  ],
+  "stem": {
+    "en": "When salt water lights the bulb in a circuit, what carries electric charge across the liquid between the two electrodes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Free Na⁺ ions moving to the negative electrode and Cl⁻ ions moving to the positive electrode"
+      },
+      "feedback": {
+        "en": "Right: moving ions carry the charge through the liquid, while electrons stay in the metal wires."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Electrons leaving the negative rod and swimming through the water to the positive rod"
+      },
+      "misconception": "electrons-carry-current-in-salt-water",
+      "feedback": {
+        "en": "Electrons carry charge in the metal wires and rods, not by swimming through the salt water."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Tiny pieces of metal that dissolved from the wires"
+      },
+      "misconception": "only-metals-conduct",
+      "feedback": {
+        "en": "The rods do not dissolve into metal current carriers; the salt's own Na⁺ and Cl⁻ ions carry the charge."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neutral water molecules carrying charge across the gap"
+      },
+      "misconception": "conducts-because-dissolves",
+      "feedback": {
+        "en": "Water molecules are neutral overall, which is why pure water and sugar water leave the bulb dark."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "In salt water, Na⁺ ions move toward the negative electrode and Cl⁻ ions move toward the positive electrode, carrying charge across the liquid."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

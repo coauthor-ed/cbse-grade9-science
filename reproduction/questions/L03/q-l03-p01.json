@@ -1,0 +1,460 @@
+{
+  "id": "q-l03-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch11",
+  "topicId": "chromosomes-and-dna",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Why gametes halve chromosomes: tracking counts across generations"
+  },
+  "stem": {
+    "en": "A plant biology lab tracks chromosome counts in a garden pea species across sexual generations. They compare normal sexual reproduction using meiosis against a hypothetical case where meiosis fails in every generation.\n\n- Chromosomes in one diploid body cell: {{p.body}}\n- Number of sexual generations tracked: {{p.gens}}\n\n> **Definitions:** A diploid body cell holds the full paired chromosome set of a species. Meiosis is the special division that gives each haploid gamete one chromosome from every pair. Fertilisation joins one male gamete and one female gamete to form a new zygote."
+  },
+  "hero": {
+    "en": "chromosome count across generations diagram"
+  },
+  "params": {
+    "body": 14,
+    "gens": 3
+  },
+  "simulation": {
+    "src": "simulations/L03/ChromosomeGenerationScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "Each diploid body cell of the pea plant has {{p.body}} chromosomes arranged in pairs. Before sexual reproduction, meiosis produces haploid gametes."
+      },
+      "ask": {
+        "en": "How do you find the number of chromosomes in one haploid gamete?"
+      },
+      "options": [
+        {
+          "id": "keepFullSet",
+          "method": "keepFullSet",
+          "kind": "trap",
+          "misconception": "gamete-carries-full-body-set",
+          "label": {
+            "en": "Keep the full body-cell count of {{p.body}} chromosomes in each gamete"
+          },
+          "work": [
+            {
+              "en": "Diploid body-cell count: ${{p.body}}$ chromosomes"
+            },
+            {
+              "en": "Keep the same count in the gamete without halving"
+            },
+            {
+              "en": "Claimed chromosomes in one gamete $= {{claim.gamete}}$"
+            }
+          ],
+          "result": {
+            "en": "It keeps all ${{claim.gamete}}$ chromosomes in each gamete."
+          },
+          "contradiction": {
+            "en": "If each gamete carried all ${{p.body}}$ chromosomes, joining two gametes at fertilisation would immediately double the zygote to ${{truth.g1}}$ chromosomes instead of keeping the species count. Meiosis halves the paired set so each gamete carries ${{truth.gamete}}$ chromosomes."
+          }
+        },
+        {
+          "id": "halveBodyCell",
+          "method": "halveBodyCell",
+          "kind": "right",
+          "label": {
+            "en": "Halve the diploid body-cell count {{p.body}} so each gamete gets one chromosome from every pair"
+          },
+          "work": [
+            {
+              "en": "Diploid body-cell count: ${{p.body}}$ chromosomes arranged in pairs"
+            },
+            {
+              "en": "Meiosis places one chromosome from each pair into a gamete: half of ${{p.body}}$"
+            },
+            {
+              "en": "Chromosomes in one haploid gamete $= {{truth.gamete}}$"
+            }
+          ],
+          "result": {
+            "en": "Each haploid gamete carries ${{truth.gamete}}$ chromosomes."
+          }
+        },
+        {
+          "id": "doubleBodyCell",
+          "method": "doubleBodyCell",
+          "kind": "trap",
+          "misconception": "meiosis-doubles-gamete-count",
+          "label": {
+            "en": "Double the diploid body-cell count {{p.body}} because chromosomes are copied before meiosis"
+          },
+          "work": [
+            {
+              "en": "Diploid body-cell count: ${{p.body}}$ chromosomes"
+            },
+            {
+              "en": "Double for the copying step before division: ${{p.body}} + {{p.body}}$"
+            },
+            {
+              "en": "Claimed chromosomes in one gamete $= {{claim.gamete}}$"
+            }
+          ],
+          "result": {
+            "en": "It doubles the count to ${{claim.gamete}}$ chromosomes per gamete."
+          },
+          "contradiction": {
+            "en": "Although chromosomes are copied before meiosis, two divisions split those copies across four gametes. Each gamete ends up with half the original diploid count, ${{truth.gamete}}$ chromosomes, not double."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Now suppose meiosis fails in every generation, so each parent passes its entire body-cell chromosome set into its gametes, and two parents of each generation fuse to make the next."
+      },
+      "ask": {
+        "en": "How do you find the chromosome count in a body cell after {{p.gens}} generations without meiosis?"
+      },
+      "options": [
+        {
+          "id": "addBodyEachGen",
+          "method": "addBodyEachGen",
+          "kind": "trap",
+          "misconception": "unhalved-growth-is-linear",
+          "label": {
+            "en": "Add one starting body-cell set of {{p.body}} chromosomes for each of the {{p.gens}} generations"
+          },
+          "work": [
+            {
+              "en": "Starting parent body-cell count: ${{p.body}}$ chromosomes"
+            },
+            {
+              "en": "Add ${{p.body}}$ per generation for ${{p.gens}}$ generations: ${{p.body}} + {{p.gens}} \\times {{p.body}} = {{p.body}} + {{truth.addedLinear}}$"
+            },
+            {
+              "en": "Claimed count after ${{p.gens}}$ generations $= {{claim.noMeiosis}}$ chromosomes"
+            }
+          ],
+          "result": {
+            "en": "It adds ${{p.body}}$ each generation, giving ${{claim.noMeiosis}}$ chromosomes after ${{p.gens}}$ generations."
+          },
+          "contradiction": {
+            "en": "In the first generation, each offspring already has ${{truth.g1}}$ chromosomes, so two first-generation parents pass ${{truth.g1}} + {{truth.g1}} = {{truth.g2}}$ chromosomes to the second generation rather than adding ${{p.body}}$ again. Doubling every generation for ${{p.gens}}$ generations reaches ${{truth.noMeiosis}}$ chromosomes."
+          }
+        },
+        {
+          "id": "doubleOnceThenStay",
+          "method": "doubleOnceThenStay",
+          "kind": "trap",
+          "misconception": "chromosomes-double-once-then-hold",
+          "label": {
+            "en": "Double {{p.body}} in the first generation and hold that doubled count for the remaining generations"
+          },
+          "work": [
+            {
+              "en": "First generation without halving: ${{p.body}} + {{p.body}} = {{truth.g1}}$ chromosomes"
+            },
+            {
+              "en": "Keep the count steady at ${{truth.g1}}$ for the remaining generations"
+            },
+            {
+              "en": "Claimed count after ${{p.gens}}$ generations $= {{claim.noMeiosis}}$ chromosomes"
+            }
+          ],
+          "result": {
+            "en": "It doubles only in the first generation and holds at ${{claim.noMeiosis}}$ chromosomes."
+          },
+          "contradiction": {
+            "en": "Without meiosis, first-generation parents each pass all ${{truth.g1}}$ of their chromosomes, so the second generation gets ${{truth.g1}} + {{truth.g1}} = {{truth.g2}}$, and doubling continues every generation up to ${{truth.noMeiosis}}$ chromosomes after ${{p.gens}}$ generations."
+          }
+        },
+        {
+          "id": "doubleEachGen",
+          "method": "doubleEachGen",
+          "kind": "right",
+          "label": {
+            "en": "Double the previous generation's chromosome count in every generation for all {{p.gens}} generations"
+          },
+          "work": [
+            {
+              "en": "Starting parent body-cell count: ${{p.body}}$ chromosomes"
+            },
+            {
+              "en": "Doubling every generation for ${{p.gens}}$ generations multiplies by ${{truth.powFactor}}$: ${{p.body}} \\times {{truth.powFactor}}$"
+            },
+            {
+              "en": "Chromosomes after ${{p.gens}}$ generations without meiosis $= {{truth.noMeiosis}}$"
+            }
+          ],
+          "result": {
+            "en": "Without meiosis, the count doubles every generation to reach ${{truth.noMeiosis}}$ chromosomes after ${{p.gens}}$ generations."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "Compare the failed-meiosis body cell after {{p.gens}} generations from (b) against a normal diploid body cell produced after {{p.gens}} generations with meiosis and fertilisation."
+      },
+      "ask": {
+        "en": "How do you find how many extra chromosomes the no-meiosis body cell carries compared to a normal diploid body cell?"
+      },
+      "options": [
+        {
+          "id": "subtractRestoredDiploid",
+          "method": "subtractRestoredDiploid",
+          "kind": "right",
+          "label": {
+            "en": "Restore the normal diploid count by joining two gametes from (a), then subtract it from the no-meiosis count in (b)"
+          },
+          "work": [
+            {
+              "en": "Normal diploid count restored each generation: ${{truth.gamete}} + {{truth.gamete}} = {{truth.normalDiploid}}$ chromosomes"
+            },
+            {
+              "en": "No-meiosis count after ${{p.gens}}$ generations from (b): ${{truth.noMeiosis}}$ chromosomes"
+            },
+            {
+              "en": "Extra chromosomes $= {{truth.noMeiosis}} - {{truth.normalDiploid}} = {{truth.extra}}$"
+            }
+          ],
+          "result": {
+            "en": "The no-meiosis body cell carries ${{truth.extra}}$ extra chromosomes beyond a normal diploid body cell."
+          }
+        },
+        {
+          "id": "subtractOneGamete",
+          "method": "subtractOneGamete",
+          "kind": "trap",
+          "misconception": "reproduction-halves-body-count-each-gen",
+          "label": {
+            "en": "Subtract one gamete's chromosome count from (a) from the no-meiosis count in (b)"
+          },
+          "work": [
+            {
+              "en": "No-meiosis count from (b): ${{truth.noMeiosis}}$ chromosomes; one gamete from (a): ${{truth.gamete}}$ chromosomes"
+            },
+            {
+              "en": "Subtract one gamete count: ${{truth.noMeiosis}} - {{truth.gamete}}$"
+            },
+            {
+              "en": "Claimed extra chromosomes $= {{claim.extra}}$"
+            }
+          ],
+          "result": {
+            "en": "It subtracts only one gamete (${{truth.gamete}}$), giving ${{claim.extra}}$ extra chromosomes."
+          },
+          "contradiction": {
+            "en": "A normal body cell is diploid, formed when two haploid gametes join (${{truth.gamete}} + {{truth.gamete}} = {{truth.normalDiploid}}$ chromosomes), not a single haploid gamete. Subtracting ${{truth.normalDiploid}}$ from ${{truth.noMeiosis}}$ gives ${{truth.extra}}$ extra chromosomes."
+          }
+        },
+        {
+          "id": "subtractPreviousGen",
+          "method": "subtractPreviousGen",
+          "kind": "trap",
+          "misconception": "only-last-generation-is-extra",
+          "label": {
+            "en": "Subtract the no-meiosis count from one generation earlier from the count in (b)"
+          },
+          "work": [
+            {
+              "en": "No-meiosis count in (b): ${{truth.noMeiosis}}$ chromosomes; one generation earlier: ${{truth.prevGen}}$ chromosomes"
+            },
+            {
+              "en": "Subtract the previous generation's count: ${{truth.noMeiosis}} - {{truth.prevGen}}$"
+            },
+            {
+              "en": "Claimed extra chromosomes $= {{claim.extra}}$"
+            }
+          ],
+          "result": {
+            "en": "It reports only the final generation's jump of ${{claim.extra}}$ chromosomes."
+          },
+          "contradiction": {
+            "en": "${{truth.noMeiosis}} - {{truth.prevGen}} = {{claim.extra}}$ is only the chromosomes added in the last generation, ignoring all earlier doublings above the normal diploid count of ${{truth.normalDiploid}}$. Comparing against the normal diploid cell gives ${{truth.noMeiosis}} - {{truth.normalDiploid}} = {{truth.extra}}$ extra chromosomes."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "body": 24,
+      "gens": 2
+    },
+    "stem": {
+      "en": "Now test the same chromosome-tracking model on a rice species with a larger diploid set over a different number of generations.\n\n- Chromosomes in one diploid body cell: {{p.body}}\n- Number of sexual generations tracked: {{p.gens}}\n\n> **Definitions:** A diploid body cell holds the full paired chromosome set of a species. Meiosis gives each haploid gamete one chromosome from every pair, and fertilisation joins two gametes to restore the diploid zygote."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "gamete",
+        "unit": "chromosomes",
+        "units": [
+          "chromosomes"
+        ],
+        "tol": 0.5,
+        "label": {
+          "en": "(a) chromosomes in one haploid gamete, in chromosomes"
+        },
+        "hints": [
+          {
+            "en": "Meiosis puts one chromosome from each pair into every gamete."
+          },
+          {
+            "en": "Take half of the diploid body-cell count {{p.body}}."
+          }
+        ],
+        "work": [
+          {
+            "en": "Diploid body-cell count: ${{p.body}}$ chromosomes arranged in pairs"
+          },
+          {
+            "en": "Meiosis places one chromosome from each pair into each gamete, taking half of ${{p.body}}$"
+          },
+          {
+            "en": "Haploid gamete count $= {{truth.gamete}}$ chromosomes"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "noMeiosis",
+        "unit": "chromosomes",
+        "units": [
+          "chromosomes"
+        ],
+        "tol": 0.5,
+        "label": {
+          "en": "(b) chromosomes in a body cell after {{p.gens}} generations without meiosis, in chromosomes"
+        },
+        "hints": [
+          {
+            "en": "Without meiosis, each generation fuses two parents carrying the full current count, so the count doubles every generation."
+          },
+          {
+            "en": "Start from {{p.body}} and double it for each of the {{p.gens}} generations."
+          }
+        ],
+        "work": [
+          {
+            "en": "Starting parent diploid count: ${{p.body}}$ chromosomes"
+          },
+          {
+            "en": "Doubling every generation for ${{p.gens}}$ generations multiplies by ${{truth.powFactor}}$: ${{p.body}} \\times {{truth.powFactor}}$"
+          },
+          {
+            "en": "No-meiosis body-cell count $= {{truth.noMeiosis}}$ chromosomes"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "extra",
+        "unit": "chromosomes",
+        "units": [
+          "chromosomes"
+        ],
+        "tol": 0.5,
+        "label": {
+          "en": "(c) extra chromosomes above a normal diploid body cell after {{p.gens}} generations, in chromosomes"
+        },
+        "hints": [
+          {
+            "en": "Under normal meiosis, two gametes from (a) join each generation to keep the diploid count steady."
+          },
+          {
+            "en": "Subtract the restored diploid count from your no-meiosis count in (b)."
+          }
+        ],
+        "work": [
+          {
+            "en": "Normal diploid count restored each generation: ${{truth.gamete}} + {{truth.gamete}} = {{truth.normalDiploid}}$ chromosomes"
+          },
+          {
+            "en": "No-meiosis count after ${{p.gens}}$ generations from (b): ${{truth.noMeiosis}}$ chromosomes"
+          },
+          {
+            "en": "Extra chromosomes $= {{truth.noMeiosis}} - {{truth.normalDiploid}} = {{truth.extra}}$ chromosomes"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "chromosomes"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "body",
+        "param": "body",
+        "values": [
+          14,
+          24,
+          46
+        ],
+        "unit": "chromosomes",
+        "label": {
+          "en": "Body-cell chromosomes"
+        }
+      },
+      {
+        "id": "gens",
+        "param": "gens",
+        "values": [
+          2,
+          3,
+          4
+        ],
+        "unit": "generations",
+        "label": {
+          "en": "Generations without meiosis"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "gamete",
+      "noMeiosis"
+    ],
+    "rows": [
+      "gamete",
+      "noMeiosis",
+      "extra"
+    ]
+  },
+  "method": {
+    "en": "Halve the diploid body-cell count to find the haploid gamete count produced by meiosis. Without meiosis, double the previous generation's count in every generation tracked. Finally, restore the normal diploid count by joining two gametes and subtract it from the no-meiosis count to find the extra chromosomes."
+  },
+  "explanation": {
+    "en": "(a) Meiosis separates each chromosome pair so each haploid gamete receives half the diploid body-cell count. (b) Without meiosis, fusing two full-set parents doubles the chromosome count every generation. (c) Normal fertilisation joins two haploid gametes to keep the diploid count constant across generations, so subtracting that normal diploid count from the failed-meiosis count gives the total extra chromosomes."
+  },
+  "tags": [
+    "chromosomes-and-dna",
+    "meiosis",
+    "gamete",
+    "diploid",
+    "haploid",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [
+      "dp-rollout"
+    ],
+    "model": "antigravity",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

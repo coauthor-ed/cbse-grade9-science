@@ -1,0 +1,762 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "math.c09.lineq.two-var-locus.check.v1",
+      "cellKind": "check",
+      "forSkill": "math.c09.lineq.two-var-linear-locus",
+      "forMisconception": null,
+      "variantGroup": "math.c09.lineq.two-var-linear-locus.check",
+      "variantId": "v1",
+      "skills": [
+        "math.c09.lineq.two-var-linear-locus"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "How many solutions (x, y) does the single linear equation 5x + 2y = 0 have?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "Only one solution, (0, 0)."
+                },
+                "misconceptionId": "math.mc.c09-two-var-has-unique-solution"
+              },
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "Infinitely many solutions — every point (x, -2.5x) on the straight line through the origin."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "Exactly two solutions: the two intercepts."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "No solutions, because the right-hand side is zero."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Pick any value of x — say x = 2 or x = -4 — and see if you can solve for a matching y."
+            },
+            "concreteScaffold": {
+              "en": "(0, 0), (2, -5), (-2, 5), (1, -2.5) all satisfy 5x + 2y = 0."
+            },
+            "conciseExplanation": {
+              "en": "A single linear equation in two variables has infinitely many solution pairs, forming a complete straight line."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If x = 2 in 5x + 2y = 0, does a matching y exist?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes, y = -5, giving another solution (2, -5)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No, (0, 0) is the only solution"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "compare",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "linear-locus",
+          "gridMax": 6,
+          "px": 0,
+          "py": 0,
+          "eqA": 5,
+          "eqB": 2,
+          "eqC": 0,
+          "eqText": "5x + 2y = 0",
+          "scenarioTitle": "Solutions of 5x + 2y = 0 (Through Origin)"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.lineq.two-var-locus.check.v2",
+      "cellKind": "check",
+      "forSkill": "math.c09.lineq.two-var-linear-locus",
+      "forMisconception": null,
+      "variantGroup": "math.c09.lineq.two-var-linear-locus.check",
+      "variantId": "v2",
+      "skills": [
+        "math.c09.lineq.two-var-linear-locus"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Why do we need TWO independent equations (such as 3x + 2y = 500 and 2x + 3y = 450) to pin down a unique adult price x and child price y?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "Each single equation has infinitely many (x, y) pairs along a line; two non-parallel lines narrow them down to one shared intersection point."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "One equation already gives a unique solution; the second is only for checking arithmetic."
+                },
+                "misconceptionId": "math.mc.c09-two-var-has-unique-solution"
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "A single equation in two variables has zero solutions."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "Because 500 and 450 are two different totals."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Think geometrically: what does the solution set of ONE equation look like on the plane?"
+            },
+            "concreteScaffold": {
+              "en": "3x + 2y = 500 alone is satisfied by (100, 100), (120, 70), (140, 40), and infinitely many more pairs."
+            },
+            "conciseExplanation": {
+              "en": "One linear equation in two variables defines an entire line of infinitely many solutions; a second non-parallel line isolates the single shared pair."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What is the graph of all solutions to 3x + 2y = 500?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "An entire straight line of infinitely many points"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "A single isolated dot"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "compare",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "linear-locus",
+          "gridMax": 6,
+          "px": 2,
+          "py": 2,
+          "eqA": 3,
+          "eqB": 2,
+          "eqC": 10,
+          "eqText": "3x + 2y = 500 (scaled)",
+          "eq2": {
+            "a": 2,
+            "b": 3,
+            "c": 9,
+            "text": "2x + 3y = 450 (scaled)",
+            "coincident": false
+          },
+          "scenarioTitle": "Two Independent Lines Meet at One Point"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.lineq.two-var-locus.check.v3",
+      "cellKind": "check",
+      "forSkill": "math.c09.lineq.two-var-linear-locus",
+      "forMisconception": null,
+      "variantGroup": "math.c09.lineq.two-var-linear-locus.check",
+      "variantId": "v3",
+      "skills": [
+        "math.c09.lineq.two-var-linear-locus"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Explain why a single linear equation like x - y = 10 has infinitely many solutions, and what its graph looks like."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "math.c09.lineq.two-var-locus.v3",
+              "prompt": "Explain why x - y = 10 has infinitely many solutions and what its graph looks like.",
+              "rubric": [
+                {
+                  "id": "infinite-pairs-for-any-x",
+                  "accepted": [
+                    "for every real value chosen for x there is a matching y value so there are infinitely many solution pairs",
+                    "you can pick any number for x and compute y equals x minus 10 giving infinitely many solutions"
+                  ],
+                  "guards": {
+                    "polarity": {
+                      "mustMatchAny": [
+                        "infinit*",
+                        "every*",
+                        "any*",
+                        "many*"
+                      ],
+                      "forbidUnlessNegated": [
+                        "only one solution",
+                        "unique solution",
+                        "just one pair"
+                      ]
+                    }
+                  },
+                  "onGuardFailMisconceptionId": "math.mc.c09-two-var-has-unique-solution",
+                  "probe": "If you pick any real number for x in x - y = 10, can you find a corresponding y?"
+                },
+                {
+                  "id": "straight-line-locus",
+                  "accepted": [
+                    "all those ordered pairs lie on a single straight line on the Cartesian plane",
+                    "the graph of the solution set is a straight line"
+                  ],
+                  "guards": {
+                    "polarity": {
+                      "mustMatchAny": [
+                        "line*",
+                        "straight*"
+                      ],
+                      "forbidUnlessNegated": [
+                        "single point",
+                        "one dot"
+                      ]
+                    }
+                  },
+                  "probe": "When you plot all the solution pairs (x, y) on the coordinate plane, what geometric shape do they form?"
+                }
+              ],
+              "misconceptionRubric": [
+                {
+                  "misconceptionId": "math.mc.c09-two-var-has-unique-solution",
+                  "competesWith": [
+                    "infinite-pairs-for-any-x"
+                  ],
+                  "anchors": [
+                    "a linear equation in two variables has only one unique solution pair",
+                    "there is just one value of x and y that solves x minus y equals 10"
+                  ],
+                  "guards": {
+                    "polarity": {
+                      "mustMatchAny": [
+                        "only one",
+                        "unique solution",
+                        "just one",
+                        "single solution"
+                      ],
+                      "forbidUnlessNegated": [
+                        "infinit*",
+                        "many*"
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "Every real choice of x gives a matching y = x - 10, producing infinitely many pairs that form a straight line."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-mc",
+                "label": {
+                  "en": "It has only one unique solution pair (x, y), which plots as a single point."
+                },
+                "misconceptionId": "math.mc.c09-two-var-has-unique-solution"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I'm not sure"
+                },
+                "isDontKnow": true
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "State both how many (x, y) pairs satisfy x - y = 10 and the shape they form on the graph."
+            },
+            "concreteScaffold": {
+              "en": "Try x = 10 -> y = 0, x = 12 -> y = 2, x = 0 -> y = -10; all lie on one straight line."
+            },
+            "conciseExplanation": {
+              "en": "Every real x yields a matching y = x - 10, so there are infinitely many solutions forming a straight line."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "How many solutions does x - y = 10 have?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Infinitely many, forming a straight line"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Only one unique pair"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "compare",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "linear-locus",
+          "gridMax": 12,
+          "px": 10,
+          "py": 0,
+          "eqA": 1,
+          "eqB": -1,
+          "eqC": 10,
+          "eqText": "x - y = 10",
+          "scenarioTitle": "Graph of x - y = 10"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.lineq.two-var-locus.check.v4",
+      "cellKind": "check",
+      "forSkill": "math.c09.lineq.two-var-linear-locus",
+      "forMisconception": null,
+      "variantGroup": "math.c09.lineq.two-var-linear-locus.check",
+      "variantId": "v4",
+      "skills": [
+        "math.c09.lineq.two-var-linear-locus"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "The equations 2x + 3y = 9 and 4x + 6y = 18 are graphed on the same axes. What does the graph show?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "One single straight line (coincident lines), with infinitely many common solutions."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "Two lines crossing at exactly one unique point."
+                },
+                "misconceptionId": "math.mc.c09-two-var-has-unique-solution"
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "Two parallel lines that never meet."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "Two curves crossing at two points."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare 4x + 6y = 18 with 2 × (2x + 3y = 9)."
+            },
+            "concreteScaffold": {
+              "en": "Multiplying every term by 2 leaves the solution set unchanged, so every point on the first line also lies on the second."
+            },
+            "conciseExplanation": {
+              "en": "Both equations describe the exact same straight line, so every point on that line is a common solution (infinitely many)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Do 2x + 3y = 9 and 4x + 6y = 18 represent different lines or the same line?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The exact same line (infinitely many common solutions)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Two lines crossing at one point"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "compare",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "linear-locus",
+          "gridMax": 6,
+          "px": 3,
+          "py": 1,
+          "eqA": 2,
+          "eqB": 3,
+          "eqC": 9,
+          "eqText": "2x + 3y = 9",
+          "eq2": {
+            "a": 4,
+            "b": 6,
+            "c": 18,
+            "text": "4x + 6y = 18",
+            "coincident": true
+          },
+          "scenarioTitle": "Compare 2x + 3y = 9 and 4x + 6y = 18"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.lineq.two-var-locus.fork",
+      "cellKind": "fork",
+      "forSkill": "math.c09.lineq.two-var-linear-locus",
+      "forMisconception": "math.mc.c09-two-var-has-unique-solution",
+      "skills": [
+        "math.c09.lineq.two-var-linear-locus"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Quick check: do you think one linear equation in two variables has only one solution, or infinitely many?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know one two-variable linear equation has infinitely many solutions along a line."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "I thought a linear equation like ax + by + c = 0 has just one unique solution."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "math.mc.c09-two-var-has-unique-solution"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "math.c09.lineq.two-var-locus.refute",
+      "cellKind": "refute",
+      "forSkill": "math.c09.lineq.two-var-linear-locus",
+      "forMisconception": "math.mc.c09-two-var-has-unique-solution",
+      "skills": [
+        "math.c09.lineq.two-var-linear-locus"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply the linear-locus rule back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "For x + y = 6, predict how many ordered pairs satisfy it when plotted on the coordinate plane:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "pred-one",
+                "label": {
+                  "en": "Just one isolated point"
+                }
+              },
+              {
+                "id": "pred-inf",
+                "label": {
+                  "en": "Infinitely many points forming a continuous straight line"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Plot the locus on the coordinate plane and observe how every point along the straight line satisfies the equation."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "CartesianPlaneBench",
+            "presetId": "two-var-locus",
+            "requiredObservations": [
+              {
+                "controlId": "locusAction",
+                "value": "plot-locus"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "Summarize the solution set of a single linear equation ax + by + c = 0 (with a, b not both zero)."
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "It has infinitely many ordered-pair solutions, and their graph is a straight line whose slope stays constant between any two points."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "It has exactly one unique solution pair (x, y)."
+                },
+                "misconceptionId": "math.mc.c09-two-var-has-unique-solution"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Every choice of x gives a corresponding y on the line."
+            },
+            "concreteScaffold": {
+              "en": "For x + y = 6: (0, 6), (1, 5), (2.5, 3.5), (-1, 7) all work."
+            },
+            "conciseExplanation": {
+              "en": "Unlike a 1-variable equation, a 2-variable linear equation has infinitely many solutions forming a straight line."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "How many points lie on the graph of 2x + y = 8?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Infinitely many points along a straight line"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Only one point"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "math.c09.lineq.two-var-locus.edge-case",
+      "cellKind": "edge-case",
+      "forSkill": "math.c09.lineq.two-var-linear-locus",
+      "forMisconception": null,
+      "skills": [
+        "math.c09.lineq.two-var-linear-locus"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "Suppose a real-world problem restricts x and y to whole numbers of tickets (x >= 0, y >= 0 integers) for x + y = 5. How many valid solutions exist now?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "ec-ok",
+                "label": {
+                  "en": "Only 6 discrete points ((0,5), (1,4), ..., (5,0)), even though the algebraic line has infinitely many real points."
+                },
+                "correct": true
+              },
+              {
+                "id": "ec-bad1",
+                "label": {
+                  "en": "Still infinitely many whole-number pairs."
+                }
+              },
+              {
+                "id": "ec-bad2",
+                "label": {
+                  "en": "Only 1 pair."
+                }
+              }
+            ],
+            "correctOptionId": "ec-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "List the non-negative integers x from 0 to 5."
+            },
+            "concreteScaffold": {
+              "en": "x can be 0, 1, 2, 3, 4, or 5 — six pairs total."
+            },
+            "conciseExplanation": {
+              "en": "The real-number locus is an infinite line, but domain constraints (non-negative integers) select a finite subset of points on it."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Why did the number of valid solutions drop from infinite to 6?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Because x and y were restricted to non-negative integers"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Because linear equations only ever have 6 solutions"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -19,4 +19,4 @@ The way the wave travels is called the **direction of propagation**.
 
 Not the air from beside the fork. Not its metal. Not a stream of air.
 
-The energy carried by the sound reached your ear, so the answer is b. The particles beside your ear vibrate, and your ear picks up that vibration.
+The energy carried by the sound reached your ear. The particles beside your ear vibrate, and your ear picks up that vibration.

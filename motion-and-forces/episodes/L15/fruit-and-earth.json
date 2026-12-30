@@ -1,0 +1,962 @@
+{
+  "id": "ep-l15-fruit-earth",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "The Fruit and the Earth: Equal Pulls, Different Effects"
+  },
+  "description": {
+    "en": "Guides learners from predicting why only a falling mango seems to move through reason-priority probing, interactive partner-mass and sensor tests, causal ordering, multi-rule synthesis, and an ice-skaters transfer."
+  },
+  "estimatedMinutes": 8,
+  "start": "predict",
+  "skills": [
+    "motion.equal-force-unequal-accel",
+    "motion.mutual-gravity-pair",
+    "motion.mass-effect-on-acceleration"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 20,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skip"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "27 learner-facing nodes (39 total) provide dedicated interactive coaching labs for bigger-object-bigger-force, smaller-partner-exerts-no-force, and same-force-same-acceleration while keeping normal paths to 8-11 turns.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "promptRef": "episodes/L15/predict.md",
+      "storeAs": "prediction",
+      "simulationState": "predict",
+      "reviewNote": "Unspoiled initial prediction for the falling mango and the Earth.",
+      "options": [
+        {
+          "id": "earth-pulls-more",
+          "text": {
+            "en": "The Earth pulls the mango much harder than the mango pulls the Earth."
+          }
+        },
+        {
+          "id": "fruit-no-force",
+          "text": {
+            "en": "Only the Earth pulls; the mango exerts zero force on the Earth."
+          }
+        },
+        {
+          "id": "earth-moves-tiny",
+          "text": {
+            "en": "Both pull equally, so the Earth moves too, but far too little to notice."
+          }
+        },
+        {
+          "id": "would-meet-halfway",
+          "text": {
+            "en": "If the pulls were truly equal, the mango and Earth would meet halfway."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "reviewNote": "Routes uncertainty directly to setup-minimal without asking reason or confidence.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "promptRef": "episodes/L15/reason.md",
+      "storeAs": "reason",
+      "simulationState": "predict",
+      "reviewNote": "Captures causal reasoning separately from prediction.",
+      "options": [
+        {
+          "id": "earth-pulls-harder",
+          "text": {
+            "en": "The Earth is vastly heavier, so its pull on the mango must be much stronger."
+          },
+          "misconception": "bigger-object-bigger-force"
+        },
+        {
+          "id": "fruit-no-pull",
+          "text": {
+            "en": "Only a giant planet has gravity, so a tiny mango cannot pull back on the Earth."
+          },
+          "misconception": "smaller-partner-exerts-no-force"
+        },
+        {
+          "id": "equal-means-same-move",
+          "text": {
+            "en": "Equal forces always produce equal accelerations, so the moving object must feel the bigger force."
+          },
+          "misconception": "same-force-same-acceleration"
+        },
+        {
+          "id": "mass-changes-effect",
+          "text": {
+            "en": "The two pulls are equal, but the same force gives a tiny mass a big acceleration and a huge mass a tiny one."
+          }
+        },
+        {
+          "id": "unsure",
+          "text": {
+            "en": "I am mostly guessing and not sure why."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "reviewNote": "Skips confidence when the learner says they are guessing.",
+      "routes": [
+        {
+          "when": {
+            "reason": "unsure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "promptRef": "episodes/L15/confidence.md",
+      "storeAs": "confidence",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "simulationState": "predict",
+      "reviewNote": "Binds confidence to prediction and reason.",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "reviewNote": "Reason-priority dispatch into defence, refutation, or narrowing probe.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "earth-moves-tiny",
+            "reason": "mass-changes-effect"
+          },
+          "next": "defend-sound"
+        },
+        {
+          "when": {
+            "reason": "earth-pulls-harder",
+            "confidence": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-bigger-force"
+        },
+        {
+          "when": {
+            "reason": "fruit-no-pull"
+          },
+          "next": "refute-no-pull"
+        },
+        {
+          "when": {
+            "reason": "equal-means-same-move"
+          },
+          "next": "narrow-same-accel"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "reason": "earth-pulls-harder"
+              },
+              {
+                "prediction": {
+                  "in": [
+                    "earth-pulls-more",
+                    "fruit-no-force",
+                    "would-meet-halfway"
+                  ]
+                }
+              }
+            ]
+          },
+          "next": "narrow-mass-compare"
+        }
+      ],
+      "default": "setup-minimal"
+    },
+    "defend-sound": {
+      "kind": "choice",
+      "promptRef": "episodes/L15/defend-sound.md",
+      "storeAs": "sound-defence",
+      "simulationState": "predict",
+      "reviewNote": "Unspoiled check for sound entry learners.",
+      "options": [
+        {
+          "id": "equal-forces-smaller-accel",
+          "text": {
+            "en": "Both force meters stay equal at 2 N while the heavier partner's acceleration shrinks."
+          }
+        },
+        {
+          "id": "heavier-force-grows",
+          "text": {
+            "en": "The heavier partner's force meter will climb above 2 N."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-defend"
+    },
+    "route-after-defend": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "sound-defence": "equal-forces-smaller-accel"
+          },
+          "next": "observe-partner-mass"
+        }
+      ],
+      "default": "setup-minimal"
+    },
+    "refute-bigger-force": {
+      "kind": "choice",
+      "promptRef": "episodes/L15/refute-bigger-force.md",
+      "storeAs": "bigger-consequence",
+      "simulationState": "predict",
+      "scaffold": "refutation",
+      "reviewNote": "Falsifiable consequence of bigger-object-bigger-force before observing.",
+      "options": [
+        {
+          "id": "earth-meter-higher",
+          "text": {
+            "en": "The pull on the mango will become larger than the pull on the Earth."
+          }
+        },
+        {
+          "id": "both-meters-equal",
+          "text": {
+            "en": "Both force meters might stay equal even as the partner gets huge."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "observe-partner-mass"
+    },
+    "refute-no-pull": {
+      "kind": "choice",
+      "promptRef": "episodes/L15/refute-no-pull.md",
+      "storeAs": "nopull-consequence",
+      "simulationState": "predict",
+      "scaffold": "refutation",
+      "reviewNote": "Falsifiable consequence of smaller-partner-exerts-no-force before observing.",
+      "options": [
+        {
+          "id": "earth-reads-zero",
+          "text": {
+            "en": "The force sensor on the Earth would read 0 N."
+          }
+        },
+        {
+          "id": "earth-reads-same",
+          "text": {
+            "en": "The sensor on the Earth might read the same 2 N upward pull."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "observe-partner-mass"
+    },
+    "narrow-same-accel": {
+      "kind": "choice",
+      "promptRef": "episodes/L15/narrow-same-accel.md",
+      "storeAs": "accel-probe",
+      "simulationState": "predict",
+      "scaffold": "narrowing",
+      "reviewNote": "Focuses attention on how mass changes acceleration under equal forces.",
+      "options": [
+        {
+          "id": "heavier-less-accel",
+          "text": {
+            "en": "The 10 times heavier partner will accelerate much less than the mango."
+          }
+        },
+        {
+          "id": "both-same-accel",
+          "text": {
+            "en": "Both objects will accelerate at the exact same rate because both feel 2 N."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe-partner-mass"
+    },
+    "narrow-mass-compare": {
+      "kind": "choice",
+      "promptRef": "episodes/L15/narrow-mass-compare.md",
+      "storeAs": "compare-probe",
+      "simulationState": "predict",
+      "scaffold": "narrowing",
+      "reviewNote": "Guides observation to compare both forces and both accelerations side by side.",
+      "options": [
+        {
+          "id": "compare-forces-and-accels",
+          "text": {
+            "en": "Compare both force readings and both accelerations as the partner mass grows."
+          }
+        },
+        {
+          "id": "check-mango-color",
+          "text": {
+            "en": "Watch whether the mango changes colour while falling."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe-partner-mass"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L15/setup-minimal.md",
+      "simulationState": "predict",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Non-spoiling setup guiding attention to forces and accelerations.",
+      "next": "observe-partner-mass"
+    },
+    "observe-partner-mass": {
+      "kind": "observe",
+      "promptRef": "episodes/L15/observe-partner-mass.md",
+      "simulationState": "observe-mass",
+      "requiredObservations": [
+        {
+          "control": "partner",
+          "value": "2 kg",
+          "mode": "ever"
+        },
+        {
+          "control": "partner",
+          "value": "Earth",
+          "mode": "ever"
+        }
+      ],
+      "reviewNote": "Core live partner-mass experiment; unscaffolded for 0-scaffold sound learners.",
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0,
+            "prediction": "earth-moves-tiny",
+            "reason": "mass-changes-effect",
+            "sound-defence": "equal-forces-smaller-accel"
+          },
+          "next": "effect-chain-order"
+        }
+      ],
+      "default": "revise-fruit-earth"
+    },
+    "revise-fruit-earth": {
+      "kind": "choice",
+      "promptRef": "episodes/L15/revise-fruit-earth.md",
+      "storeAs": "fruit-revision",
+      "simulationState": "pair-locked",
+      "scaffold": "refutation",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "bigger-object-bigger-force",
+        "smaller-partner-exerts-no-force",
+        "same-force-same-acceleration"
+      ],
+      "reviewNote": "Mastery-gated check after testing 2 kg and Earth.",
+      "options": [
+        {
+          "id": "equal-pull-mass-effect",
+          "text": {
+            "en": "Both pull each other with an equal 2 N force, but Earth's huge mass makes its acceleration too tiny to notice."
+          }
+        },
+        {
+          "id": "earth-harder",
+          "text": {
+            "en": "The Earth pulls the mango with a much larger force than 2 N because Earth is heavier."
+          },
+          "misconception": "bigger-object-bigger-force",
+          "feedback": {
+            "en": "Look at the two force readings: pull on mango is 2 N and pull on Earth is also 2 N — the difference is 0 N!"
+          }
+        },
+        {
+          "id": "fruit-zero",
+          "text": {
+            "en": "The mango exerts 0 N on the Earth because only a huge body can pull."
+          },
+          "misconception": "smaller-partner-exerts-no-force",
+          "feedback": {
+            "en": "The upward arrow on the Earth is 2 N, not 0 N — the fruit pulls on the Earth just as hard as Earth pulls on it."
+          }
+        },
+        {
+          "id": "equal-same-accel",
+          "text": {
+            "en": "Equal 2 N pulls must give both objects the same 10 m/s² acceleration."
+          },
+          "misconception": "same-force-same-acceleration",
+          "feedback": {
+            "en": "Under the exact same 2 N pull, the 0.2 kg mango accelerated at 10 m/s² while the 2 kg partner got only 1 m/s²!"
+          }
+        }
+      ],
+      "correctOptionId": "equal-pull-mass-effect",
+      "confirmFeedback": {
+        "en": "Spot on! The two pulls are equal (2 N each), and Earth's huge mass makes its acceleration unnoticeably small."
+      },
+      "incorrectFeedback": {
+        "en": "Compare both 2 N force readings and notice how larger mass shrinks acceleration."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review why equal pulls produce very different accelerations on the fruit and Earth."
+      },
+      "next": "route-after-revise"
+    },
+    "route-after-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-fruit-earth": "correct"
+          },
+          "next": "effect-chain-order"
+        },
+        {
+          "when": {
+            "fruit-revision": "earth-harder"
+          },
+          "next": "observe-equal-pull-coach"
+        },
+        {
+          "when": {
+            "fruit-revision": "fruit-zero"
+          },
+          "next": "observe-mutual-pull-coach"
+        }
+      ],
+      "default": "observe-mass-accel-coach"
+    },
+    "observe-equal-pull-coach": {
+      "kind": "observe",
+      "promptRef": "episodes/L15/observe-equal-pull-coach.md",
+      "simulationState": "observe-equal-pull-coach",
+      "requiredObservation": {
+        "control": "partner",
+        "value": "Earth",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "reviewNote": "Interactive coaching lab specifically refuting bigger-object-bigger-force.",
+      "next": "revise-fruit-earth"
+    },
+    "observe-mutual-pull-coach": {
+      "kind": "observe",
+      "promptRef": "episodes/L15/observe-mutual-pull-coach.md",
+      "simulationState": "observe-mutual-pull-coach",
+      "requiredObservation": {
+        "control": "inspect",
+        "value": "On Earth",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "reviewNote": "Interactive coaching lab specifically refuting smaller-partner-exerts-no-force.",
+      "next": "revise-fruit-earth"
+    },
+    "observe-mass-accel-coach": {
+      "kind": "observe",
+      "promptRef": "episodes/L15/observe-mass-accel-coach.md",
+      "simulationState": "observe-mass-accel-coach",
+      "requiredObservation": {
+        "control": "partner",
+        "value": "20 kg",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "reviewNote": "Interactive coaching lab specifically refuting same-force-same-acceleration.",
+      "next": "revise-fruit-earth"
+    },
+    "effect-chain-order": {
+      "kind": "order",
+      "promptRef": "episodes/L15/effect-chain-order.md",
+      "storeAs": "effect-chain",
+      "simulationState": "pair-locked",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "bigger-object-bigger-force",
+        "same-force-same-acceleration"
+      ],
+      "reviewNote": "Causal chain linking equal 2 N pulls and unequal masses to visible vs invisible motion.",
+      "items": [
+        {
+          "id": "equal-pulls",
+          "text": {
+            "en": "Earth pulls the mango down with 2 N, and the mango pulls Earth up with an equal 2 N."
+          }
+        },
+        {
+          "id": "mango-light",
+          "text": {
+            "en": "The mango has a tiny 0.2 kg mass, so 2 N gives it a visible 10 m/s² acceleration."
+          }
+        },
+        {
+          "id": "earth-huge",
+          "text": {
+            "en": "The Earth has a gigantic mass, so the same 2 N gives it an unnoticeably tiny acceleration."
+          }
+        },
+        {
+          "id": "only-mango-seen",
+          "text": {
+            "en": "As a result, we see the mango fall while the Earth appears completely still."
+          }
+        }
+      ],
+      "correctOrder": [
+        "equal-pulls",
+        "mango-light",
+        "earth-huge",
+        "only-mango-seen"
+      ],
+      "confirmFeedback": {
+        "en": "Right order! Equal 2 N pulls act on vastly different masses, so only the light mango accelerates noticeably."
+      },
+      "incorrectFeedback": {
+        "en": "Start with the equal 2 N mutual pull, then trace its effect on the mango's mass and Earth's mass."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the steps connecting equal pulls to unequal accelerations."
+      },
+      "next": "route-after-order"
+    },
+    "route-after-order": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.effect-chain-order": "correct"
+          },
+          "next": "unequal-accel-rules-multi"
+        }
+      ],
+      "default": "coach-order-steps"
+    },
+    "coach-order-steps": {
+      "kind": "explain",
+      "promptRef": "episodes/L15/coach-order-steps.md",
+      "simulationState": "pair-locked",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Clarifies causal order from equal forces to unequal accelerations.",
+      "next": "effect-chain-order"
+    },
+    "unequal-accel-rules-multi": {
+      "kind": "multi",
+      "promptRef": "episodes/L15/unequal-accel-rules-multi.md",
+      "storeAs": "accel-rules",
+      "simulationState": "pair-locked",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "bigger-object-bigger-force",
+        "smaller-partner-exerts-no-force",
+        "same-force-same-acceleration"
+      ],
+      "reviewNote": "Mastery-gated multi-select synthesis of equal force pairs with unequal masses.",
+      "options": [
+        {
+          "id": "equal-mutual-force",
+          "text": {
+            "en": "Both objects exert forces of equal magnitude in opposite directions on each other."
+          },
+          "component": "equal-mutual-force"
+        },
+        {
+          "id": "smaller-mass-more-accel",
+          "text": {
+            "en": "Under the same force, the object with smaller mass gets the larger acceleration."
+          },
+          "component": "smaller-mass-more-accel"
+        },
+        {
+          "id": "huge-mass-tiny-accel",
+          "text": {
+            "en": "A huge partner still feels the force, even when its acceleration is too small to see."
+          },
+          "component": "huge-mass-tiny-accel"
+        },
+        {
+          "id": "bigger-trap",
+          "text": {
+            "en": "The heavier object always exerts a larger force than the lighter object."
+          },
+          "component": "bigger-trap",
+          "misconception": "bigger-object-bigger-force",
+          "feedback": {
+            "en": "Mass changes acceleration, never the force pair — the Earth and the 0.2 kg mango both feel 2 N."
+          }
+        },
+        {
+          "id": "no-pull-trap",
+          "text": {
+            "en": "When one object is tiny, it exerts zero force back on the huge partner."
+          },
+          "component": "no-pull-trap",
+          "misconception": "smaller-partner-exerts-no-force",
+          "feedback": {
+            "en": "Forces always come in pairs — even a 0.2 kg mango pulls upward on the Earth with 2 N."
+          }
+        },
+        {
+          "id": "same-accel-trap",
+          "text": {
+            "en": "Equal forces always cause both objects to accelerate at the exact same rate."
+          },
+          "component": "same-accel-trap",
+          "misconception": "same-force-same-acceleration",
+          "feedback": {
+            "en": "Acceleration depends on mass too — under 2 N, the 0.2 kg mango gets 10 m/s² while a 20 kg partner gets 0.1 m/s²."
+          }
+        }
+      ],
+      "correctOptionIds": [
+        "equal-mutual-force",
+        "smaller-mass-more-accel",
+        "huge-mass-tiny-accel"
+      ],
+      "retryFeedback": {
+        "en": "Every statement you chose is true, but at least one true statement is still unchecked — select all three."
+      },
+      "incorrectFeedback": {
+        "en": "Check which statements confuse a heavier mass with a bigger force, zero reaction force, or equal acceleration."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the three core rules for equal forces acting on unequal masses."
+      },
+      "confirmFeedback": {
+        "en": "Right! The forces are always equal and opposite, while each object's mass determines how much it accelerates."
+      },
+      "next": "route-after-multi"
+    },
+    "route-after-multi": {
+      "kind": "route",
+      "reviewNote": "Prioritizes active misconception traps ('extra') and routes each to its own coach.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.unequal-accel-rules-multi": "correct"
+          },
+          "next": "transfer-skaters"
+        },
+        {
+          "when": {
+            "@component.accel-rules.bigger-trap": "extra"
+          },
+          "next": "coach-multi-bigger"
+        },
+        {
+          "when": {
+            "@component.accel-rules.no-pull-trap": "extra"
+          },
+          "next": "coach-multi-nopull"
+        },
+        {
+          "when": {
+            "@component.accel-rules.same-accel-trap": "extra"
+          },
+          "next": "coach-multi-sameaccel"
+        }
+      ],
+      "default": "coach-multi-missing"
+    },
+    "coach-multi-bigger": {
+      "kind": "explain",
+      "promptRef": "episodes/L15/coach-multi-bigger.md",
+      "simulationState": "observe-equal-pull-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Targeted refutation for bigger-object-bigger-force on multi-select.",
+      "next": "unequal-accel-rules-multi"
+    },
+    "coach-multi-nopull": {
+      "kind": "explain",
+      "promptRef": "episodes/L15/coach-multi-nopull.md",
+      "simulationState": "observe-mutual-pull-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Targeted refutation for smaller-partner-exerts-no-force on multi-select.",
+      "next": "unequal-accel-rules-multi"
+    },
+    "coach-multi-sameaccel": {
+      "kind": "explain",
+      "promptRef": "episodes/L15/coach-multi-sameaccel.md",
+      "simulationState": "observe-mass-accel-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Targeted refutation for same-force-same-acceleration on multi-select.",
+      "next": "unequal-accel-rules-multi"
+    },
+    "coach-multi-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L15/coach-multi-missing.md",
+      "simulationState": "pair-locked",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Prompts learner to include all three rules.",
+      "next": "unequal-accel-rules-multi"
+    },
+    "transfer-skaters": {
+      "kind": "choice",
+      "promptRef": "episodes/L15/transfer-skaters.md",
+      "storeAs": "skaters-transfer",
+      "simulationState": "transfer-skaters",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "bigger-object-bigger-force",
+        "smaller-partner-exerts-no-force",
+        "same-force-same-acceleration"
+      ],
+      "reviewNote": "Fresh transfer checking an 80 kg adult and 20 kg child pushing off on smooth ice.",
+      "options": [
+        {
+          "id": "equal-40n-child-4x-accel",
+          "text": {
+            "en": "Both feel an equal 40 N push in opposite directions, and the lighter 20 kg child gets 4 times the acceleration."
+          }
+        },
+        {
+          "id": "adult-pushes-harder",
+          "text": {
+            "en": "The 80 kg adult pushes the child with a larger force than 40 N because the adult is 4 times heavier."
+          },
+          "misconception": "bigger-object-bigger-force",
+          "feedback": {
+            "en": "Greater mass never increases the force pair — both the adult and the child feel the exact same 40 N push."
+          }
+        },
+        {
+          "id": "child-no-push",
+          "text": {
+            "en": "Only the adult pushes; the lighter child exerts 0 N back on the adult."
+          },
+          "misconception": "smaller-partner-exerts-no-force",
+          "feedback": {
+            "en": "The child's hands push back on the adult with an equal 40 N force, so the adult also slides backward."
+          }
+        },
+        {
+          "id": "both-same-accel",
+          "text": {
+            "en": "Because both skaters feel 40 N, both accelerate at the exact same rate."
+          },
+          "misconception": "same-force-same-acceleration",
+          "feedback": {
+            "en": "Same 40 N force, different masses: the 20 kg child has 1/4 the mass of the 80 kg adult, so the child gets 4 times the acceleration!"
+          }
+        }
+      ],
+      "correctOptionId": "equal-40n-child-4x-accel",
+      "confirmFeedback": {
+        "en": "Spot on! Both skaters feel 40 N in opposite directions, and the lighter child accelerates 4 times as fast."
+      },
+      "incorrectFeedback": {
+        "en": "Remember: the push is equal on both skaters, while smaller mass gives a larger acceleration."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review how equal pushes act on two skaters of different masses."
+      },
+      "next": "route-after-transfer"
+    },
+    "route-after-transfer": {
+      "kind": "route",
+      "reviewNote": "Mastery gate for transfer-skaters: routes each misconception to its own coach.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-skaters": "correct",
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        },
+        {
+          "when": {
+            "@outcome.transfer-skaters": "correct"
+          },
+          "next": "exit-supported"
+        },
+        {
+          "when": {
+            "skaters-transfer": "adult-pushes-harder"
+          },
+          "next": "coach-transfer-bigger"
+        },
+        {
+          "when": {
+            "skaters-transfer": "child-no-push"
+          },
+          "next": "coach-transfer-nopull"
+        }
+      ],
+      "default": "coach-transfer-sameaccel"
+    },
+    "coach-transfer-bigger": {
+      "kind": "explain",
+      "promptRef": "episodes/L15/coach-transfer-bigger.md",
+      "simulationState": "transfer-skaters",
+      "scaffold": "refutation",
+      "reviewNote": "Coaches bigger-object-bigger-force on transfer-skaters.",
+      "next": "transfer-skaters"
+    },
+    "coach-transfer-nopull": {
+      "kind": "explain",
+      "promptRef": "episodes/L15/coach-transfer-nopull.md",
+      "simulationState": "observe-mutual-pull-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Coaches smaller-partner-exerts-no-force on transfer-skaters.",
+      "next": "transfer-skaters"
+    },
+    "coach-transfer-sameaccel": {
+      "kind": "explain",
+      "promptRef": "episodes/L15/coach-transfer-sameaccel.md",
+      "simulationState": "observe-mass-accel-coach",
+      "scaffold": "refutation",
+      "reviewNote": "Coaches same-force-same-acceleration on transfer-skaters.",
+      "next": "transfer-skaters"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L15/fallback-summary.md",
+      "simulationState": "summary",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Acyclic safety-fuse fallback before exit-unresolved.",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "summary",
+      "summaryRef": "episodes/L15/exit-summary.md",
+      "evidence": [
+        {
+          "from": "effect-chain-order",
+          "skillId": "motion.equal-force-unequal-accel"
+        },
+        {
+          "from": "unequal-accel-rules-multi",
+          "skillId": "motion.mutual-gravity-pair"
+        },
+        {
+          "from": "transfer-skaters",
+          "skillId": "motion.mass-effect-on-acceleration"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "summary",
+      "summaryRef": "episodes/L15/exit-summary.md",
+      "evidence": [
+        {
+          "from": "effect-chain-order",
+          "skillId": "motion.equal-force-unequal-accel"
+        },
+        {
+          "from": "unequal-accel-rules-multi",
+          "skillId": "motion.mutual-gravity-pair"
+        },
+        {
+          "from": "transfer-skaters",
+          "skillId": "motion.mass-effect-on-acceleration"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "summary",
+      "summaryRef": "episodes/L15/exit-unresolved-summary.md",
+      "evidence": [
+        {
+          "from": "effect-chain-order",
+          "skillId": "motion.equal-force-unequal-accel"
+        },
+        {
+          "from": "unequal-accel-rules-multi",
+          "skillId": "motion.mutual-gravity-pair"
+        },
+        {
+          "from": "transfer-skaters",
+          "skillId": "motion.mass-effect-on-acceleration"
+        }
+      ]
+    },
+    "exit-skip": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

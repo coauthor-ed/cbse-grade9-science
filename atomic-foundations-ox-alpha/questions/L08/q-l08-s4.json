@@ -41,7 +41,7 @@
   ],
   "correctOptionId": "a",
   "explanation": {
-    "en": "Charge = protons − electrons = 11 − 10 = +1. Option b is wrong because only electrons move in a chemical change: the nucleus stays the same. Option c is wrong because neon also has a full outer shell, and a neon atom has no charge at all."
+    "en": "Charge = protons \u2212 electrons = 11 \u2212 10 = +1. Option b is wrong because only electrons move in a chemical change: the nucleus stays the same. Option c is wrong because neon also has a full outer shell, and a neon atom has no charge at all."
   },
   "hints": [
     {
@@ -63,7 +63,7 @@
     {
       "id": "r1",
       "text": {
-        "en": "Only electrons move when an ion forms, and each electron carries a charge of −1."
+        "en": "Only electrons move when an ion forms, and each electron carries a charge of \u22121."
       }
     },
     {
@@ -72,7 +72,7 @@
         "en": "Losing any particle changes the charge by 1, whatever the particle is."
       },
       "feedback": {
-        "en": "A neutron has no charge, so losing one would not change the charge at all. The charge changes by 1 here because the particle lost is an electron, which carries a charge of −1."
+        "en": "A neutron has no charge, so losing one would not change the charge at all. The charge changes by 1 here because the particle lost is an electron, which carries a charge of \u22121."
       }
     },
     {
@@ -85,5 +85,24 @@
       }
     }
   ],
-  "correctReasonId": "r1"
+  "correctReasonId": "r1",
+  "skills": [
+    "ion.charge-from-protons-electrons",
+    "ion.element-identity-protons"
+  ],
+  "socraticRemediation": {
+    "packRef": "socratic-packs/atomic-foundations-ox-alpha/pack.json",
+    "targetSkillId": "chem.c09.ch03.polyatomic-bracket-subscript-rule",
+    "optionMisconceptions": {
+      "b": "chem.mc.c09-omitting-polyatomic-brackets-preserves-count",
+      "c": "chem.mc.c09-omitting-polyatomic-brackets-preserves-count"
+    },
+    "defaultMisconceptionId": "chem.mc.c09-omitting-polyatomic-brackets-preserves-count",
+    "returnCheckCellId": "chem.c09.ch03.brackets.check.at1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "ChemLabBench": "simulations/workbenches/ChemLabBench.js",
+      "AtomNuclearBench": "simulations/workbenches/AtomNuclearBench.js"
+    }
+  }
 }

@@ -15,7 +15,7 @@
   },
   "blocks": [
     {
-      "blockRef": "blocks/L13/blk-l13-s2.json"
+      "blockRef": "blocks/L11/blk-l11-s2-socratic.json"
     },
     {
       "blockRef": "blocks/L13/blk-l13-s1.json"
@@ -86,12 +86,14 @@
   ],
   "flow": {},
   "authoring": {
-    "status": "approved",
+    "status": "human-approved",
     "flags": [
       "polish-2026-11-09",
       "P-144"
     ],
     "model": "claude-opus-5-5",
-    "reviewedBy": null
-  }
+    "reviewedBy": "owner",
+    "reviewedAt": "2026-12-17T08:56:45.000Z"
+  },
+  "socraticRepairMode": "socratic"
 }

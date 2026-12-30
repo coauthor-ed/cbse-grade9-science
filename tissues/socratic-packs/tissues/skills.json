@@ -1,0 +1,152 @@
+{
+  "type": "socratic-skill-dag@1",
+  "skills": [
+    {
+      "id": "bio.c09.ch06.apical-lateral-intercalary-meristem-zones",
+      "title": {
+        "en": "Apical Primary Elongation vs Lateral Cambial Girth (Tree-Trunk Nail Height Invariance)"
+      },
+      "ncertChapter": "c09-science-chapter-06",
+      "courseCrossLinks": [
+        "grade9/science/tissues"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "CellDivisionBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that meristematic cells (dense cytoplasm, prominent nuclei, thin cellulose walls, no vacuoles) elongate stems/roots solely from apical tips (and grass node bases via intercalary meristem) while widening trunk girth via lateral cambium\u2014so a nail hammered into a tree trunk 1 m above ground stays at 1 m height for years as the tree grows taller"
+        },
+        "validWhen": {
+          "en": "predicting longitudinal vs radial plant growth and meristem cytology"
+        },
+        "dependsOnSkills": [
+          "bio.c09.tissue.meristem-vascular-animal-tissues",
+          "bio.c09.ch05.central-plant-vacuole-turgidity-storage"
+        ],
+        "dependsOnSummary": {
+          "en": "Separates tip-localised apical elongation from mature lower-trunk lateral girth thickening."
+        }
+      }
+    },
+    {
+      "id": "bio.c09.ch06.xylem-phloem-living-dead-vascular-elements",
+      "title": {
+        "en": "Complex Vascular Bundles: Four Xylem Elements vs Four Phloem Elements Viability & Flow"
+      },
+      "ncertChapter": "c09-science-chapter-06",
+      "courseCrossLinks": [
+        "grade9/science/tissues"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "PathwayMetabolismBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "bio.c09.ch06.apical-lateral-intercalary-meristem-zones",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that xylem conducts water and minerals vertically upward primarily through dead hollow thick-walled tracheids and vessels (with dead xylem fibres and only xylem parenchyma living), whereas phloem translocates photosynthate bidirectionally through living perforated sieve tubes, sieve cells, companion cells, and phloem parenchyma (with only phloem fibres dead)"
+        },
+        "validWhen": {
+          "en": "comparing constituent cell types, living/dead status, and transport direction in vascular bundles"
+        },
+        "dependsOnSkills": [
+          "bio.c09.tissue.meristem-vascular-animal-tissues",
+          "bio.c09.ch06.parenchyma-collenchyma-sclerenchyma-comparison"
+        ],
+        "dependsOnSummary": {
+          "en": "Contrasts dead hollow water conduits in xylem against living cytoplasm-dependent sieve conduits in phloem."
+        }
+      }
+    },
+    {
+      "id": "bio.c09.ch06.tendon-vs-ligament-areolar-adipose",
+      "title": {
+        "en": "Tendon (Muscle-to-Bone) vs Elastic Ligament (Bone-to-Bone), Areolar & Adipose Connective Tissues"
+      },
+      "ncertChapter": "c09-science-chapter-06",
+      "courseCrossLinks": [
+        "grade9/science/tissues"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "PathwayMetabolismBench",
+        "preset": "tendon-ligament"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that fibrous tendons have high tensile strength with limited flexibility to transmit muscle pull onto bone without stretching loss, whereas very elastic strong ligaments connect bone to bone across movable joints (while areolar tissue packs space around vessels/nerves and sub-dermal adipose fat globules insulate heat)"
+        },
+        "validWhen": {
+          "en": "distinguishing musculoskeletal joint attachments and soft connective packing/insulation"
+        },
+        "dependsOnSkills": [
+          "bio.c09.ch06.fluid-skeletal-connective-blood-bone-cartilage"
+        ],
+        "dependsOnSummary": {
+          "en": "Matches low-stretch force transmission (tendon: muscle \u2192 bone) vs elastic joint stabilisation (ligament: bone \u2194 bone)."
+        }
+      }
+    },
+    {
+      "id": "bio.c11.cell.chemiosmotic-atp-synthase",
+      "title": {
+        "en": "Class 11 Chemiosmotic Proton Gradient & Krebs Cycle"
+      },
+      "ncertChapter": "c11-biology-chapter-14",
+      "fidelityTier": 2,
+      "knowledgeType": "procedure",
+      "instructionalTreatment": "worked-fluency",
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the Class 9 rule that mitochondria release ATP from glucose without Class 11 electron-transport kinetics"
+        },
+        "validWhen": {
+          "en": "solving Class 9 biology"
+        },
+        "dependsOnSkills": [],
+        "dependsOnSummary": {
+          "en": "Class 9 cell biology"
+        }
+      }
+    }
+  ]
+}

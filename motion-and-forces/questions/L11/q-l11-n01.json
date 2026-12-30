@@ -97,5 +97,26 @@
       }
     }
   ],
-  "correctReasonId": "r1"
+  "correctReasonId": "r1",
+  "skills": [
+    "motion.zero-net-force-constant-velocity",
+    "motion.force-changes-velocity-only"
+  ],
+  "socraticRemediation": {
+    "packRef": "socratic-packs/motion-and-forces/pack.json",
+    "targetSkillId": "phys.c09.laws.net-force-and-action-reaction",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-constant-velocity-needs-forward-force",
+      "c": "phys.mc.c09-constant-velocity-needs-forward-force"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-constant-velocity-needs-forward-force",
+    "returnCheckCellId": "phys.c09.laws.net-force.check.v4",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "FuncPlotBench": "simulations/workbenches/FuncPlotBench.js",
+      "NumberLineBench": "simulations/workbenches/NumberLineBench.js",
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js",
+      "CartesianPlaneBench": "simulations/workbenches/CartesianPlaneBench.js"
+    }
+  }
 }

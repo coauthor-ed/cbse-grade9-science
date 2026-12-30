@@ -1,0 +1,101 @@
+{
+  "id": "q-bank-087",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch13",
+  "topicId": "winds-local-planetary",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "skills": [
+    "energy-matter-life.mountain-valley-circulation"
+  ],
+  "stem": {
+    "en": "Which step starts the formation of a mountain breeze right after sunset?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The mountain slopes lose heat faster than the valley floor and become cooler."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Faster cooling of the slopes cools the air above them, starting the downward mountain breeze."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The slopes stay warmer than the valley floor, pulling air upward."
+      },
+      "isCorrect": false,
+      "misconception": "slopes-stay-warmer-at-night",
+      "feedback": {
+        "en": "Slopes cool faster than the sheltered valley floor after sunset, reversing the daytime temperature pattern."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "All air over the valley freezes in place because sunlight is gone."
+      },
+      "isCorrect": false,
+      "misconception": "no-sun-no-wind",
+      "feedback": {
+        "en": "Uneven cooling after sunset immediately sets air moving down the slopes."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Warm air pushes straight up the slopes even faster than during the day."
+      },
+      "isCorrect": false,
+      "misconception": "breeze-direction-fixed",
+      "feedback": {
+        "en": "Uphill flow happens by day when slopes are warmer; at night the flow reverses downhill."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Exposed slopes radiate heat faster than the valley floor, so slope air cools, becomes denser, and sinks."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Air stops moving whenever the Sun goes down."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Slopes hold onto daytime heat longer than the valley floor."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A mountain breeze begins when exposed slopes lose heat faster than the valley floor, cooling the air over them so it becomes denser and flows downhill."
+  },
+  "hints": [
+    {
+      "en": "Look for the first temperature change on the surfaces right after sunset."
+    }
+  ],
+  "tags": [
+    "mountain-breeze",
+    "causal-chain",
+    "density"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

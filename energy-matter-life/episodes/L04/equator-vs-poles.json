@@ -1,0 +1,780 @@
+{
+  "id": "ep-l04-equator-vs-poles",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "Why Are the Poles Colder Than the Equator?"
+  },
+  "description": {
+    "en": "Guides learners from competing everyday ideas about polar cold to discovering through interactive latitude testing that Earth's curvature spreads parallel sunlight over more ground."
+  },
+  "skills": [
+    "energy-matter-life.curvature-beam-spreading",
+    "energy-matter-life.sunlight-area-energy-share"
+  ],
+  "estimatedMinutes": 6,
+  "start": "predict-poles",
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 16,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "L04 discovery episode replacing legacy poe-predict blk-l04-s02 and explain blk-l04-s03 ahead of flat-disc and calculation questions.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict-poles": {
+      "kind": "choice",
+      "storeAs": "prediction",
+      "promptRef": "episodes/L04/predict-poles.md",
+      "simulationState": "setup-equator",
+      "options": [
+        {
+          "id": "spread",
+          "text": {
+            "en": "The Sun's rays spread over a larger area of ground near the poles."
+          }
+        },
+        {
+          "id": "distance",
+          "text": {
+            "en": "The poles are much farther from the Sun than the equator."
+          }
+        },
+        {
+          "id": "air",
+          "text": {
+            "en": "The layer of air over the poles is much thicker and blocks sunlight."
+          }
+        },
+        {
+          "id": "ice",
+          "text": {
+            "en": "Polar ice makes its own cold and chills the arriving sunlight."
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason-poles"
+    },
+    "reason-poles": {
+      "kind": "choice",
+      "storeAs": "reason",
+      "promptRef": "episodes/L04/reason-poles.md",
+      "simulationState": "setup-equator",
+      "options": [
+        {
+          "id": "curved-slant",
+          "text": {
+            "en": "Earth's curve tilts higher latitudes away from parallel rays, spreading the beam over more ground."
+          }
+        },
+        {
+          "id": "farther-sun",
+          "text": {
+            "en": "Earth's curve puts the poles much farther from the Sun, weakening the rays over that extra distance."
+          },
+          "misconception": "seasons-from-distance"
+        },
+        {
+          "id": "thick-air",
+          "text": {
+            "en": "A much thicker layer of air sits over the poles and absorbs most of the sunlight."
+          },
+          "misconception": "polar-air-thicker"
+        },
+        {
+          "id": "cold-ice",
+          "text": {
+            "en": "Ice at the poles produces cold that cancels out the Sun's warmth."
+          },
+          "misconception": "ice-makes-polar-cold"
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet — let me test it on the globe."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "stake-confidence"
+    },
+    "stake-confidence": {
+      "kind": "confidence",
+      "storeAs": "confidence",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "promptRef": "episodes/L04/stake-confidence.md",
+      "simulationState": "setup-equator",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "reason": "farther-sun"
+              },
+              {
+                "confidence": "high"
+              }
+            ]
+          },
+          "next": "refute-distance"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "reason": "thick-air"
+              },
+              {
+                "confidence": "high"
+              }
+            ]
+          },
+          "next": "refute-air"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "reason": "cold-ice"
+              },
+              {
+                "confidence": "high"
+              }
+            ]
+          },
+          "next": "refute-ice"
+        },
+        {
+          "when": {
+            "reason": {
+              "in": [
+                "farther-sun",
+                "thick-air",
+                "cold-ice"
+              ]
+            }
+          },
+          "next": "narrow-probe"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "prediction": "spread"
+              },
+              {
+                "reason": "curved-slant"
+              }
+            ]
+          },
+          "next": "observe-latitude"
+        }
+      ],
+      "default": "setup-minimal"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/setup-minimal.md",
+      "simulationState": "setup-equator",
+      "scaffold": "hint",
+      "next": "observe-latitude"
+    },
+    "refute-distance": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/refute-distance.md",
+      "simulationState": "setup-equator",
+      "scaffold": "refutation",
+      "next": "observe-latitude"
+    },
+    "refute-air": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/refute-air.md",
+      "simulationState": "setup-equator",
+      "scaffold": "refutation",
+      "next": "observe-latitude"
+    },
+    "refute-ice": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/refute-ice.md",
+      "simulationState": "setup-equator",
+      "scaffold": "refutation",
+      "next": "observe-latitude"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/narrow-probe.md",
+      "simulationState": "setup-equator",
+      "scaffold": "narrowing",
+      "next": "observe-latitude"
+    },
+    "observe-latitude": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/observe-latitude.md",
+      "simulationState": "observe-latitude",
+      "requiredObservation": {
+        "control": "latitude",
+        "value": "60°"
+      },
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "prediction": "spread"
+              },
+              {
+                "reason": "curved-slant"
+              }
+            ]
+          },
+          "next": "multi-factors"
+        }
+      ],
+      "default": "revise-poles"
+    },
+    "revise-poles": {
+      "kind": "choice",
+      "storeAs": "revision",
+      "promptRef": "episodes/L04/revise-poles.md",
+      "simulationState": "lab-compare-0-60",
+      "correctOptionId": "spread",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "options": [
+        {
+          "id": "spread",
+          "text": {
+            "en": "Earth's curve tilts higher latitudes away from parallel rays, spreading the beam over more ground."
+          },
+          "feedback": {
+            "en": "Yes — at 60° the same 1 m² beam spreads over 2 m², giving each square metre half as much sunlight."
+          }
+        },
+        {
+          "id": "distance",
+          "text": {
+            "en": "The poles are much farther from the Sun than the equator."
+          },
+          "misconception": "seasons-from-distance",
+          "feedback": {
+            "en": "Earth is 15 crore km from the Sun, so a few thousand km extra at the poles makes no real difference."
+          }
+        },
+        {
+          "id": "air",
+          "text": {
+            "en": "The layer of air over the poles is much thicker than at the equator."
+          },
+          "misconception": "polar-air-thicker",
+          "feedback": {
+            "en": "The air shell is about the same thickness all around Earth; spreading of the beam is the main cause."
+          }
+        },
+        {
+          "id": "ice",
+          "text": {
+            "en": "Polar ice makes its own cold and chills the arriving sunlight."
+          },
+          "misconception": "ice-makes-polar-cold",
+          "feedback": {
+            "en": "Ice does not create cold — the poles are cold because the same sunlight spreads over a much larger area."
+          }
+        }
+      ],
+      "confirmFeedback": {
+        "en": "Right — spreading the same beam over more ground cuts the sunlight on each square metre."
+      },
+      "incorrectFeedback": {
+        "en": "Not quite — look closely at the simulation to test that idea."
+      },
+      "exhaustedFeedback": {
+        "en": "Let's review the main reason together."
+      },
+      "next": "route-revise"
+    },
+    "route-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "revision": "spread"
+          },
+          "next": "multi-factors"
+        },
+        {
+          "when": {
+            "revision": "distance"
+          },
+          "next": "coach-distance"
+        },
+        {
+          "when": {
+            "revision": "air"
+          },
+          "next": "coach-air"
+        },
+        {
+          "when": {
+            "revision": "ice"
+          },
+          "next": "coach-ice"
+        }
+      ],
+      "default": "coach-distance"
+    },
+    "coach-distance": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-distance.md",
+      "simulationState": "lab-distance",
+      "scaffold": "direct-explanation",
+      "next": "revise-poles"
+    },
+    "coach-air": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-air.md",
+      "simulationState": "lab-air-path",
+      "scaffold": "direct-explanation",
+      "next": "revise-poles"
+    },
+    "coach-ice": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-ice.md",
+      "simulationState": "lab-pole-80",
+      "scaffold": "direct-explanation",
+      "next": "revise-poles"
+    },
+    "multi-factors": {
+      "kind": "multi",
+      "storeAs": "factors",
+      "promptRef": "episodes/L04/multi-factors.md",
+      "simulationState": "lab-air-path",
+      "correctOptionIds": [
+        "slant-spread",
+        "longer-air-path"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "options": [
+        {
+          "id": "slant-spread",
+          "component": "slant-spread",
+          "correct": true,
+          "text": {
+            "en": "Parallel rays hit polar ground at a slant and spread over a larger area."
+          },
+          "feedback": {
+            "en": "Yes — beam spreading over a larger area is the main reason the poles stay cold."
+          }
+        },
+        {
+          "id": "longer-air-path",
+          "component": "longer-air-path",
+          "correct": true,
+          "text": {
+            "en": "Slanted rays cross a longer path through Earth's shell of air before reaching the ground."
+          },
+          "feedback": {
+            "en": "Yes — crossing more air removes a bit more sunlight as a secondary effect."
+          }
+        },
+        {
+          "id": "farther-distance",
+          "component": "farther-distance",
+          "correct": false,
+          "misconception": "seasons-from-distance",
+          "text": {
+            "en": "The poles are millions of kilometres farther from the Sun than the equator."
+          },
+          "feedback": {
+            "en": "Earth's radius is only a few thousand km, tiny compared with 15 crore km to the Sun."
+          }
+        },
+        {
+          "id": "thicker-air-layer",
+          "component": "thicker-air-layer",
+          "correct": false,
+          "misconception": "polar-air-thicker",
+          "text": {
+            "en": "The shell of air around Earth is much thicker over the poles than over the equator."
+          },
+          "feedback": {
+            "en": "The shell of air has the same thickness around Earth; only the slanted path through it is longer."
+          }
+        },
+        {
+          "id": "ice-makes-cold",
+          "component": "ice-makes-cold",
+          "correct": false,
+          "misconception": "ice-makes-polar-cold",
+          "text": {
+            "en": "Polar ice creates cold of its own that cools the sunlight before it lands."
+          },
+          "feedback": {
+            "en": "Ice reflects sunlight rather than creating cold; polar cold starts with spread-out rays."
+          }
+        }
+      ],
+      "confirmFeedback": {
+        "en": "Spot on — slanted rays both spread over more ground and cross a longer path through air."
+      },
+      "incorrectFeedback": {
+        "en": "Check which statements match the globe and air-shell view."
+      },
+      "exhaustedFeedback": {
+        "en": "Let's review the two real factors together."
+      },
+      "next": "route-multi"
+    },
+    "route-multi": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.multi-factors": "correct"
+          },
+          "next": "numeric-share"
+        },
+        {
+          "when": {
+            "@component.factors.farther-distance": "extra"
+          },
+          "next": "coach-multi-distance"
+        },
+        {
+          "when": {
+            "@component.factors.thicker-air-layer": "extra"
+          },
+          "next": "coach-multi-air"
+        },
+        {
+          "when": {
+            "@component.factors.ice-makes-cold": "extra"
+          },
+          "next": "coach-multi-ice"
+        }
+      ],
+      "default": "coach-multi-missing"
+    },
+    "coach-multi-distance": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-multi-distance.md",
+      "simulationState": "lab-distance",
+      "scaffold": "direct-explanation",
+      "next": "multi-factors"
+    },
+    "coach-multi-air": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-multi-air.md",
+      "simulationState": "lab-air-path",
+      "scaffold": "direct-explanation",
+      "next": "multi-factors"
+    },
+    "coach-multi-ice": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-multi-ice.md",
+      "simulationState": "lab-pole-80",
+      "scaffold": "direct-explanation",
+      "next": "multi-factors"
+    },
+    "coach-multi-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-multi-missing.md",
+      "simulationState": "lab-air-path",
+      "scaffold": "direct-explanation",
+      "next": "multi-factors"
+    },
+    "numeric-share": {
+      "kind": "numeric",
+      "storeAs": "energy-share",
+      "promptRef": "episodes/L04/numeric-share.md",
+      "simulationState": "lab-pole-80",
+      "answer": 200,
+      "tolerance": 5,
+      "units": [
+        "W/m²",
+        "W/m2",
+        "W"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "wrongValues": [
+        {
+          "value": 1200,
+          "tolerance": 10,
+          "feedback": {
+            "en": "1200 W is the power of the whole beam. Share it evenly across all 6 m² of ground."
+          }
+        },
+        {
+          "value": 7200,
+          "tolerance": 20,
+          "feedback": {
+            "en": "Spreading a beam over 6 m² divides the power per square metre — it does not multiply by 6."
+          }
+        },
+        {
+          "value": 600,
+          "tolerance": 10,
+          "feedback": {
+            "en": "600 W/m² is for 2 m² (as at 60°). At 80° the beam spreads over 6 m²."
+          }
+        }
+      ],
+      "confirmFeedback": {
+        "en": "Exactly — 1200 W shared over 6 m² gives 200 W/m² on each square metre."
+      },
+      "incorrectFeedback": {
+        "en": "Not quite — divide the 1200 W beam evenly across the 6 m² area."
+      },
+      "exhaustedFeedback": {
+        "en": "1200 W divided across 6 m² gives 200 W/m²."
+      },
+      "next": "route-numeric"
+    },
+    "route-numeric": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.numeric-share": "correct"
+          },
+          "next": "transfer-flat-disc"
+        }
+      ],
+      "default": "coach-numeric"
+    },
+    "coach-numeric": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-numeric.md",
+      "simulationState": "lab-pole-80",
+      "scaffold": "direct-explanation",
+      "next": "numeric-share"
+    },
+    "transfer-flat-disc": {
+      "kind": "choice",
+      "storeAs": "transfer",
+      "promptRef": "episodes/L04/transfer-flat-disc.md",
+      "simulationState": "setup-equator",
+      "correctOptionId": "equal-everywhere",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "seasons-from-distance",
+        "polar-air-thicker",
+        "ice-makes-polar-cold"
+      ],
+      "options": [
+        {
+          "id": "equal-everywhere",
+          "text": {
+            "en": "Every square metre from centre to edge would get the same share of sunlight."
+          },
+          "feedback": {
+            "en": "Yes — without curvature there is no slant anywhere, so 1 m² of beam covers 1 m² everywhere."
+          }
+        },
+        {
+          "id": "edge-colder-distance",
+          "text": {
+            "en": "The outer edge would still be much colder because it is farther from the Sun."
+          },
+          "feedback": {
+            "en": "From 15 crore km away, the centre and edge of the disc are at virtually the same distance."
+          }
+        },
+        {
+          "id": "edge-colder-air",
+          "text": {
+            "en": "The outer edge would still be colder because air is thicker at the edge."
+          },
+          "feedback": {
+            "en": "Without curvature, rays hit the edge squarely just like the centre, with no extra slant."
+          }
+        },
+        {
+          "id": "centre-hotter-curve",
+          "text": {
+            "en": "The centre would still get twice as much sunlight per square metre as the edge."
+          },
+          "feedback": {
+            "en": "Uneven sunlight comes from Earth's curve tilting the ground away from parallel rays."
+          }
+        }
+      ],
+      "confirmFeedback": {
+        "en": "Exactly right — curvature is what creates the slant from equator to poles."
+      },
+      "incorrectFeedback": {
+        "en": "Think about what angle parallel rays make with a flat face."
+      },
+      "exhaustedFeedback": {
+        "en": "On a flat disc facing the Sun squarely, every square metre gets the same sunlight."
+      },
+      "next": "route-transfer"
+    },
+    "route-transfer": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "transfer": "equal-everywhere"
+          },
+          "next": "route-finish"
+        },
+        {
+          "when": {
+            "transfer": "edge-colder-distance"
+          },
+          "next": "coach-transfer-distance"
+        }
+      ],
+      "default": "coach-transfer-flat"
+    },
+    "coach-transfer-distance": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-transfer-distance.md",
+      "simulationState": "lab-distance",
+      "scaffold": "direct-explanation",
+      "next": "transfer-flat-disc"
+    },
+    "coach-transfer-flat": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-transfer-flat.md",
+      "simulationState": "lab-flat-disc",
+      "scaffold": "direct-explanation",
+      "next": "transfer-flat-disc"
+    },
+    "route-finish": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/fallback-summary.md",
+      "simulationState": "lab-compare-0-60",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "summaryRef": "episodes/L04/exit-complete.md",
+      "simulationState": "lab-compare-0-60",
+      "outcome": "complete",
+      "evidence": [
+        {
+          "from": "multi-factors",
+          "skillId": "energy-matter-life.curvature-beam-spreading"
+        },
+        {
+          "from": "numeric-share",
+          "skillId": "energy-matter-life.sunlight-area-energy-share"
+        },
+        {
+          "from": "transfer-flat-disc",
+          "skillId": "energy-matter-life.curvature-beam-spreading"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "summaryRef": "episodes/L04/exit-supported.md",
+      "simulationState": "lab-compare-0-60",
+      "outcome": "supported",
+      "evidence": [
+        {
+          "from": "multi-factors",
+          "skillId": "energy-matter-life.curvature-beam-spreading"
+        },
+        {
+          "from": "numeric-share",
+          "skillId": "energy-matter-life.sunlight-area-energy-share"
+        },
+        {
+          "from": "transfer-flat-disc",
+          "skillId": "energy-matter-life.curvature-beam-spreading"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "summaryRef": "episodes/L04/exit-unresolved.md",
+      "simulationState": "lab-compare-0-60",
+      "outcome": "unresolved",
+      "evidence": [
+        {
+          "from": "multi-factors",
+          "skillId": "energy-matter-life.curvature-beam-spreading"
+        },
+        {
+          "from": "numeric-share",
+          "skillId": "energy-matter-life.sunlight-area-energy-share"
+        }
+      ]
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "summaryRef": "episodes/L04/exit-skipped.md",
+      "simulationState": "setup-equator",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

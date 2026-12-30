@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-142",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "uniform-circular-motion",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "motion.tangent-velocity-direction",
+    "motion.circular-motion-acceleration"
+  ],
+  "stem": {
+    "en": "A satellite orbits Earth in a circle at a steady 7.8 km/s. Why does its velocity differ at the north and east points?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Speed rises and falls"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The problem tells us the speed stays steady at 7.8 km/s; what differs is the direction."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Velocity is actually same"
+      },
+      "isCorrect": false,
+      "misconception": "steady-speed-no-acceleration",
+      "feedback": {
+        "en": "7.8 km/s is only the speed. Velocity includes direction, and at the north and east points it heads in different directions."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Points straight out from Earth"
+      },
+      "isCorrect": false,
+      "misconception": "radial-outward-escape",
+      "feedback": {
+        "en": "In circular motion, instantaneous velocity points along the tangent touching the circle, not straight outward."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Different tangent directions"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. At the north point and east point the tangents are 90 degrees apart, so the velocity changed direction even at steady speed."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Velocity has both speed and direction. At two points a quarter-circle apart, the tangents are perpendicular, so the velocity differs and the satellite is accelerating."
+  },
+  "hints": [
+    {
+      "en": "Think about the tangent lines touching the north edge vs the east edge of a circle."
+    }
+  ],
+  "tags": [
+    "uniform-circular-motion",
+    "tangent",
+    "acceleration"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

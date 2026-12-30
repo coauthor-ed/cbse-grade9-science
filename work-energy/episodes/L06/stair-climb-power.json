@@ -1,0 +1,746 @@
+{
+  "id": "ep-l06-stair-climb-power",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "Same Stairs, Different Speeds: Work vs. Power"
+  },
+  "description": {
+    "en": "Guides learners from comparing a 10 s stair run and 50 s walk to discovering why both do equal work (mgh) while differing fivefold in work per second (power)."
+  },
+  "skills": [
+    "work-energy.work-independent-of-time",
+    "work-energy.power-rate-of-work"
+  ],
+  "estimatedMinutes": 6,
+  "start": "predict-work",
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 18,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "L06 flagship discovery episode replacing blk-l06-s02 ahead of PowerDefinitionScene.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict-work": {
+      "kind": "choice",
+      "storeAs": "prediction",
+      "promptRef": "episodes/L06/predict-work.md",
+      "simulationState": "setup-stairs",
+      "options": [
+        {
+          "id": "same",
+          "text": {
+            "en": "Both climbs do the same amount of work."
+          }
+        },
+        {
+          "id": "run",
+          "text": {
+            "en": "Running up in 10 s does more work because you move faster."
+          }
+        },
+        {
+          "id": "walk",
+          "text": {
+            "en": "Walking up in 50 s does more work because it takes five times as long."
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason-work"
+    },
+    "reason-work": {
+      "kind": "choice",
+      "storeAs": "reason",
+      "promptRef": "episodes/L06/reason-work.md",
+      "simulationState": "setup-stairs",
+      "options": [
+        {
+          "id": "same-weight-height",
+          "text": {
+            "en": "Work against gravity depends on weight and height lifted, and both lifts raise 50 kg by 3 m."
+          }
+        },
+        {
+          "id": "speed-adds-work",
+          "text": {
+            "en": "Climbing faster demands a stronger burst of speed, so running does extra work."
+          },
+          "misconception": "faster-does-more-work"
+        },
+        {
+          "id": "time-adds-work",
+          "text": {
+            "en": "Working for 50 s instead of 10 s adds extra work for all those extra seconds."
+          },
+          "misconception": "longer-means-more-work"
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet — let me test both climbs."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "stake-confidence"
+    },
+    "stake-confidence": {
+      "kind": "confidence",
+      "storeAs": "conf",
+      "promptRef": "episodes/L06/stake-confidence.md",
+      "simulationState": "setup-stairs",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason": "speed-adds-work",
+            "conf": "high"
+          },
+          "next": "refute-faster"
+        },
+        {
+          "when": {
+            "reason": "time-adds-work",
+            "conf": "high"
+          },
+          "next": "refute-longer"
+        },
+        {
+          "when": {
+            "reason": {
+              "in": [
+                "speed-adds-work",
+                "time-adds-work"
+              ]
+            }
+          },
+          "next": "narrow-probe"
+        }
+      ],
+      "default": "observe-climbs"
+    },
+    "refute-faster": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/refute-faster.md",
+      "simulationState": "setup-stairs",
+      "scaffold": "refutation",
+      "next": "observe-climbs"
+    },
+    "refute-longer": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/refute-longer.md",
+      "simulationState": "setup-stairs",
+      "scaffold": "refutation",
+      "next": "observe-climbs"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/narrow-probe.md",
+      "simulationState": "setup-stairs",
+      "scaffold": "narrowing",
+      "next": "observe-climbs"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/setup-minimal.md",
+      "simulationState": "setup-stairs",
+      "scaffold": "direct-explanation",
+      "next": "observe-climbs"
+    },
+    "observe-climbs": {
+      "kind": "observe",
+      "promptRef": "episodes/L06/observe-climbs.md",
+      "simulationState": "observe-climbs",
+      "requiredObservation": {
+        "control": "climb",
+        "value": "Run vs walk",
+        "mode": "ever"
+      },
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@first.prediction": "same",
+            "@first.reason": "same-weight-height",
+            "@scaffoldCount": 0
+          },
+          "next": "observe-rate"
+        }
+      ],
+      "default": "revise-climb-work"
+    },
+    "revise-climb-work": {
+      "kind": "choice",
+      "storeAs": "revise-work",
+      "promptRef": "episodes/L06/revise-climb-work.md",
+      "simulationState": "race-locked",
+      "correctOptionId": "same-1500",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "faster-does-more-work",
+        "longer-means-more-work"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on! Both climbs lift 50 kg up 3 m, so both do the exact same 1500 J of work."
+      },
+      "incorrectFeedback": {
+        "en": "Check the two Work done bars in the stair lab again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the stair-climb work bars together before continuing."
+      },
+      "options": [
+        {
+          "id": "same-1500",
+          "text": {
+            "en": "Both climbs do the same 1500 J of work because both lift 50 kg by 3 m."
+          }
+        },
+        {
+          "id": "run-more",
+          "text": {
+            "en": "The 10 s run does more work because it climbs faster."
+          },
+          "misconception": "faster-does-more-work",
+          "feedback": {
+            "en": "Finishing in 10 s did not raise the Run bar above 1500 J! Select Check height next to inspect mgh."
+          }
+        },
+        {
+          "id": "walk-more",
+          "text": {
+            "en": "The 50 s walk does more work because it lasts five times longer."
+          },
+          "misconception": "longer-means-more-work",
+          "feedback": {
+            "en": "Taking 50 s did not raise the Walk bar past 1500 J! Re-run Run vs walk and compare both bars."
+          }
+        },
+        {
+          "id": "run-five-times",
+          "text": {
+            "en": "The 10 s run does five times as much work as the 50 s walk."
+          },
+          "feedback": {
+            "en": "Look at the Work bars on the right: Run and Walk both stop at 1500 J, not five times apart."
+          }
+        }
+      ],
+      "next": "route-revise-work"
+    },
+    "route-revise-work": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-climb-work": "correct"
+          },
+          "next": "observe-rate"
+        },
+        {
+          "when": {
+            "revise-work": "run-more"
+          },
+          "next": "coach-faster-lab"
+        },
+        {
+          "when": {
+            "revise-work": "walk-more"
+          },
+          "next": "coach-longer-lab"
+        },
+        {
+          "when": {
+            "revise-work": "run-five-times"
+          },
+          "next": "coach-five-explain"
+        }
+      ],
+      "default": "coach-faster-lab"
+    },
+    "coach-faster-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L06/coach-faster-lab.md",
+      "simulationState": "coach-height",
+      "requiredObservation": {
+        "control": "climb",
+        "value": "Check height",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-climb-work"
+    },
+    "coach-longer-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L06/coach-longer-lab.md",
+      "simulationState": "coach-walk-repeat",
+      "requiredObservation": {
+        "control": "climb",
+        "value": "Run vs walk",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-climb-work"
+    },
+    "coach-five-explain": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-five-explain.md",
+      "simulationState": "race-locked",
+      "scaffold": "direct-explanation",
+      "next": "revise-climb-work"
+    },
+    "observe-rate": {
+      "kind": "observe",
+      "promptRef": "episodes/L06/observe-rate.md",
+      "simulationState": "observe-rate",
+      "requiredObservation": {
+        "control": "climb",
+        "value": "Work per sec",
+        "mode": "ever"
+      },
+      "next": "order-power-chain"
+    },
+    "order-power-chain": {
+      "kind": "order",
+      "storeAs": "power-chain",
+      "promptRef": "episodes/L06/order-power-chain.md",
+      "simulationState": "rate-locked",
+      "items": [
+        {
+          "id": "same-mgh",
+          "text": {
+            "en": "Both climbs lift 50 kg up 3 m, so both do the same 1500 J of work."
+          }
+        },
+        {
+          "id": "different-time",
+          "text": {
+            "en": "The run finishes those 1500 J in 10 s, while the walk takes 50 s."
+          }
+        },
+        {
+          "id": "divide-by-time",
+          "text": {
+            "en": "Dividing work by time gives 150 J/s for the run and 30 J/s for the walk."
+          }
+        },
+        {
+          "id": "power-is-rate",
+          "text": {
+            "en": "Because power is work per second, the run has five times the power."
+          }
+        }
+      ],
+      "correctOrder": [
+        "same-mgh",
+        "different-time",
+        "divide-by-time",
+        "power-is-rate"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "faster-does-more-work",
+        "longer-means-more-work"
+      ],
+      "confirmFeedback": {
+        "en": "Exactly! Equal 1500 J divided by 10 s vs 50 s gives 150 J/s vs 30 J/s — five times the power."
+      },
+      "incorrectFeedback": {
+        "en": "Start with equal 1500 J work, then compare times (10 s vs 50 s), then J/s, then power ratio."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review how work and time combine into power before moving on."
+      },
+      "next": "route-order-power"
+    },
+    "route-order-power": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.order-power-chain": "correct"
+          },
+          "next": "multi-work-vs-power"
+        }
+      ],
+      "default": "coach-order-power"
+    },
+    "coach-order-power": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-order-power.md",
+      "simulationState": "rate-locked",
+      "scaffold": "direct-explanation",
+      "next": "order-power-chain"
+    },
+    "multi-work-vs-power": {
+      "kind": "multi",
+      "storeAs": "work-power-rules",
+      "promptRef": "episodes/L06/multi-work-vs-power.md",
+      "simulationState": "rate-locked",
+      "correctOptionIds": [
+        "same-job-same-work",
+        "faster-higher-power"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "faster-does-more-work",
+        "longer-means-more-work"
+      ],
+      "confirmFeedback": {
+        "en": "Right! Same load and height means equal total work, while shorter time means higher power (work per second)."
+      },
+      "incorrectFeedback": {
+        "en": "Check Work done vs Work per sec in the stair lab."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the difference between work and power together."
+      },
+      "options": [
+        {
+          "id": "same-job-same-work",
+          "component": "same-job-same-work",
+          "text": {
+            "en": "Lifting the same load up the same height takes the same total work regardless of climb time."
+          }
+        },
+        {
+          "id": "faster-higher-power",
+          "component": "faster-higher-power",
+          "text": {
+            "en": "Doing the same work in less time gives more work per second (greater power)."
+          }
+        },
+        {
+          "id": "equal-work-equal-power",
+          "component": "equal-work-equal-power",
+          "text": {
+            "en": "Because both climbs do 1500 J of work, both climbs have the same power."
+          },
+          "misconception": "power-same-as-work",
+          "feedback": {
+            "en": "Equal work does not mean equal power! Check Work per sec to compare 150 J/s against 30 J/s."
+          }
+        },
+        {
+          "id": "faster-always-more-work",
+          "component": "faster-always-more-work",
+          "text": {
+            "en": "The faster climb must also do more total work because it has higher power."
+          },
+          "misconception": "faster-does-more-work",
+          "feedback": {
+            "en": "Higher power means faster work per second, not more total work! Check height (mgh = 1500 J) in the lab."
+          }
+        }
+      ],
+      "next": "route-multi-power"
+    },
+    "route-multi-power": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.multi-work-vs-power": "correct"
+          },
+          "next": "numeric-crane-rate"
+        },
+        {
+          "when": {
+            "@component.work-power-rules.equal-work-equal-power": "extra"
+          },
+          "next": "coach-power-vs-work-lab"
+        },
+        {
+          "when": {
+            "@component.work-power-rules.faster-always-more-work": "extra"
+          },
+          "next": "coach-faster-height-lab"
+        }
+      ],
+      "default": "coach-multi-missing"
+    },
+    "coach-power-vs-work-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L06/coach-power-vs-work-lab.md",
+      "simulationState": "coach-rate",
+      "requiredObservation": {
+        "control": "climb",
+        "value": "Work per sec",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "next": "multi-work-vs-power"
+    },
+    "coach-faster-height-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L06/coach-faster-height-lab.md",
+      "simulationState": "coach-height",
+      "requiredObservation": {
+        "control": "climb",
+        "value": "Check height",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "next": "multi-work-vs-power"
+    },
+    "coach-multi-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-multi-missing.md",
+      "simulationState": "rate-locked",
+      "scaffold": "direct-explanation",
+      "next": "multi-work-vs-power"
+    },
+    "numeric-crane-rate": {
+      "kind": "numeric",
+      "storeAs": "crane-rate",
+      "promptRef": "episodes/L06/numeric-crane-rate.md",
+      "simulationState": "rate-locked",
+      "answer": 400,
+      "tolerance": 2,
+      "units": [
+        "J/s",
+        "W"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "faster-does-more-work",
+        "longer-means-more-work",
+        "power-same-as-work"
+      ],
+      "confirmFeedback": {
+        "en": "Right! Doing 2400 J in 6 s gives 2400 ÷ 6 = 400 J/s (400 watts)."
+      },
+      "incorrectFeedback": {
+        "en": "Work per second equals total work (2400 J) divided by time (6 s)."
+      },
+      "exhaustedFeedback": {
+        "en": "Dividing 2400 J by 6 s gives 400 J/s. Let us summarize before moving on."
+      },
+      "wrongValues": [
+        {
+          "value": 2400,
+          "tolerance": 2,
+          "misconception": "power-same-as-work",
+          "feedback": {
+            "en": "2400 is the total work for all 6 s, not the work done per second! Divide 2400 J by 6 s."
+          }
+        },
+        {
+          "value": 14400,
+          "tolerance": 5,
+          "misconception": "longer-means-more-work",
+          "feedback": {
+            "en": "14 400 multiplies 2400 × 6 instead of dividing by time. Compute 2400 ÷ 6."
+          }
+        },
+        {
+          "value": 200,
+          "tolerance": 2,
+          "feedback": {
+            "en": "200 J/s over 6 s would only be 1200 J, half of 2400 J. Check 2400 ÷ 6 again."
+          }
+        }
+      ],
+      "next": "route-numeric-crane"
+    },
+    "route-numeric-crane": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.numeric-crane-rate": "correct"
+          },
+          "next": "route-finish"
+        },
+        {
+          "when": {
+            "crane-rate": {
+              "gte": 2398,
+              "lte": 2402
+            }
+          },
+          "next": "coach-numeric-total"
+        },
+        {
+          "when": {
+            "crane-rate": {
+              "gte": 14395,
+              "lte": 14405
+            }
+          },
+          "next": "coach-numeric-mult"
+        },
+        {
+          "when": {
+            "crane-rate": {
+              "gte": 198,
+              "lte": 202
+            }
+          },
+          "next": "coach-numeric-half"
+        }
+      ],
+      "default": "coach-numeric-rate"
+    },
+    "coach-numeric-total": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-numeric-total.md",
+      "simulationState": "rate-locked",
+      "scaffold": "direct-explanation",
+      "next": "numeric-crane-rate"
+    },
+    "coach-numeric-mult": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-numeric-mult.md",
+      "simulationState": "rate-locked",
+      "scaffold": "direct-explanation",
+      "next": "numeric-crane-rate"
+    },
+    "coach-numeric-half": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-numeric-half.md",
+      "simulationState": "rate-locked",
+      "scaffold": "direct-explanation",
+      "next": "numeric-crane-rate"
+    },
+    "coach-numeric-rate": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/coach-numeric-rate.md",
+      "simulationState": "rate-locked",
+      "scaffold": "direct-explanation",
+      "next": "numeric-crane-rate"
+    },
+    "route-finish": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L06/fallback-summary.md",
+      "simulationState": "rate-locked",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "summaryRef": "episodes/L06/exit-complete.md",
+      "simulationState": "rate-locked",
+      "outcome": "complete",
+      "evidence": [
+        {
+          "from": "multi-work-vs-power",
+          "skillId": "work-energy.work-independent-of-time"
+        },
+        {
+          "from": "numeric-crane-rate",
+          "skillId": "work-energy.power-rate-of-work"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "summaryRef": "episodes/L06/exit-supported.md",
+      "simulationState": "rate-locked",
+      "outcome": "supported",
+      "evidence": [
+        {
+          "from": "multi-work-vs-power",
+          "skillId": "work-energy.work-independent-of-time"
+        },
+        {
+          "from": "numeric-crane-rate",
+          "skillId": "work-energy.power-rate-of-work"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "summaryRef": "episodes/L06/exit-unresolved.md",
+      "simulationState": "rate-locked",
+      "outcome": "unresolved",
+      "evidence": [
+        {
+          "from": "multi-work-vs-power",
+          "skillId": "work-energy.work-independent-of-time"
+        },
+        {
+          "from": "numeric-crane-rate",
+          "skillId": "work-energy.power-rate-of-work"
+        }
+      ]
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "summaryRef": "episodes/L06/exit-skipped.md",
+      "simulationState": "setup-stairs",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

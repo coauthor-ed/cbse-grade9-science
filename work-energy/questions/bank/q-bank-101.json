@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-101",
+  "type": "mcq-single@2",
+  "skills": [
+    "work-energy.power-rate-of-work",
+    "work-energy.work-independent-of-time"
+  ],
+  "difficulty": "easy",
+  "topicId": "power-and-energy-rate",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Two students of equal weight climb the same stairs: Maya takes $12\\ \\mathrm{s}$ and Kabir takes $36\\ \\mathrm{s}$. Which statement is right?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Same work and same power"
+      },
+      "isCorrect": false,
+      "misconception": "power-same-as-work",
+      "feedback": {
+        "en": "Their work is equal, yet power is work divided by time — Maya takes one-third the time, so her power is three times larger."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Maya does more work"
+      },
+      "isCorrect": false,
+      "misconception": "faster-does-more-work",
+      "feedback": {
+        "en": "Speed changes how many joules per second you deliver (power), not the total work $mgh$ against gravity."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Kabir does more work"
+      },
+      "isCorrect": false,
+      "misconception": "longer-means-more-work",
+      "feedback": {
+        "en": "Spending more seconds lowers Kabir's power; lifting the same weight the same height still takes the same work."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Same work; Maya $3\\times$ power"
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Equal weight and stair height mean equal work $W = mgh$. Because Maya finishes in $12\\ \\mathrm{s}$ instead of $36\\ \\mathrm{s}$ (one-third the time), her power $P = W/t$ is $3$ times Kabir's."
+  },
+  "hints": [
+    {
+      "en": "Compare the ratio $36 / 12$ and remember $P = W/t$."
+    }
+  ],
+  "tags": [
+    "power",
+    "stairs",
+    "work"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

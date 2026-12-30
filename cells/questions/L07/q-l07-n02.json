@@ -98,5 +98,21 @@
       }
     }
   ],
-  "correctReasonId": "r1"
+  "correctReasonId": "r1",
+  "socraticRemediation": {
+    "packRef": "socratic-packs/cells/pack.json",
+    "targetSkillId": "bio.c09.ch05.mitochondria-atp-and-plastids-autonomous-dna",
+    "optionMisconceptions": {
+      "a": "bio.mc.c09-plant-cells-lack-mitochondria-because-chloroplasts",
+      "b": "bio.mc.c09-plant-cells-lack-mitochondria-because-chloroplasts",
+      "c": "bio.mc.c09-plant-cells-lack-mitochondria-because-chloroplasts"
+    },
+    "defaultMisconceptionId": "bio.mc.c09-plant-cells-lack-mitochondria-because-chloroplasts",
+    "returnCheckCellId": "bio.c09.ch05.mitochondria.check.cl1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "ChemLabBench": "simulations/workbenches/ChemLabBench.js",
+      "PathwayMetabolismBench": "simulations/workbenches/PathwayMetabolismBench.js"
+    }
+  }
 }

@@ -95,5 +95,22 @@
     "model": "claude-opus-5-5",
     "reviewedBy": null,
     "reviewedAt": "2026-11-27T17:26:49.225Z"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/motion-and-forces/pack.json",
+    "targetSkillId": "phys.c09.ch07.average-speed-harmonic-mean-equal-distance",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-equal-distance-avg-speed-is-arithmetic-mean",
+      "b": "phys.mc.c09-equal-distance-avg-speed-is-arithmetic-mean"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-equal-distance-avg-speed-is-arithmetic-mean",
+    "returnCheckCellId": "phys.c09.ch07.avg-speed.check.v2",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "FuncPlotBench": "simulations/workbenches/FuncPlotBench.js",
+      "NumberLineBench": "simulations/workbenches/NumberLineBench.js",
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js",
+      "CartesianPlaneBench": "simulations/workbenches/CartesianPlaneBench.js"
+    }
   }
 }

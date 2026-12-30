@@ -12,4 +12,4 @@ The material that sound travels through is called a **medium**.
 
 A space with no matter in it at all is called a **vacuum**.
 
-Would you hear a sound in a vacuum?
+Think back to the pumped-out bell jar: with nothing left inside to pass the vibration on, would you hear a sound across a vacuum?

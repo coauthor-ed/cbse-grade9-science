@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-100",
+  "type": "mcq-single@2",
+  "skills": [
+    "work-energy.work-independent-of-time",
+    "work-energy.power-rate-of-work"
+  ],
+  "difficulty": "medium",
+  "topicId": "power-and-energy-rate",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Pump X fills a roof tank in $20\\ \\mathrm{s}$; Pump Y fills the same tank in $60\\ \\mathrm{s}$. Compare work and power."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Same work; X has $3\\times$ power"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "X has $3\\times$ work and power"
+      },
+      "isCorrect": false,
+      "misconception": "faster-does-more-work",
+      "feedback": {
+        "en": "Both pumps lift the same water to the same roof height, so both do the exact same work; only power triples."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Y does $3\\times$ more work"
+      },
+      "isCorrect": false,
+      "misconception": "longer-means-more-work",
+      "feedback": {
+        "en": "Running longer lowers power ($P = W/t$) and does not increase the gravitational work $mgh$ needed to fill the tank."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Same work and same power"
+      },
+      "isCorrect": false,
+      "misconception": "power-same-as-work",
+      "feedback": {
+        "en": "Equal work in $20\\ \\mathrm{s}$ versus $60\\ \\mathrm{s}$ gives different rates ($P = W/t$): Pump X delivers $3$ times the power."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Both pumps lift the same water to the same height, so work $W = mgh$ is equal. Pump X takes one-third of the time ($20\\ \\mathrm{s}$ vs $60\\ \\mathrm{s}$), so its power $P = W/t$ is $3$ times as large."
+  },
+  "hints": [
+    {
+      "en": "Check whether the mass and height changed, then compare $W/t$."
+    }
+  ],
+  "tags": [
+    "power",
+    "work",
+    "pumps"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

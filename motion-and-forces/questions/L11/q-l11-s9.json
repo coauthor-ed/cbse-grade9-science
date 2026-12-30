@@ -98,5 +98,26 @@
       }
     }
   ],
-  "correctReasonId": "r2"
+  "correctReasonId": "r2",
+  "skills": [
+    "motion.balanced-push-steady-speed",
+    "motion.friction-opposes-coasting"
+  ],
+  "socraticRemediation": {
+    "packRef": "socratic-packs/motion-and-forces/pack.json",
+    "targetSkillId": "phys.c09.laws.net-force-and-action-reaction",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-constant-velocity-needs-forward-force",
+      "b": "phys.mc.c09-constant-velocity-needs-forward-force"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-constant-velocity-needs-forward-force",
+    "returnCheckCellId": "phys.c09.laws.net-force.check.v2",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "FuncPlotBench": "simulations/workbenches/FuncPlotBench.js",
+      "NumberLineBench": "simulations/workbenches/NumberLineBench.js",
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js",
+      "CartesianPlaneBench": "simulations/workbenches/CartesianPlaneBench.js"
+    }
+  }
 }

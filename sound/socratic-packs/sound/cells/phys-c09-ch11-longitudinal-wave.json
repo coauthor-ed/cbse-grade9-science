@@ -1,0 +1,625 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "phys.c09.ch11.longitudinal-wave.check.v1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.sound.longitudinal-wave-relation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.sound.longitudinal-wave-relation.check",
+      "variantId": "v1",
+      "skills": [
+        "phys.c09.sound.longitudinal-wave-relation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "You mark one turn of a floor slinky in red, push and pull your end three times, and let it settle. Where is the red turn now?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Still between the same two neighbouring turns — it only oscillated to and fro locally"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "It travelled all the way to the far end with the compression"
+                },
+                "misconceptionId": "phys.mc.c09-sound-carries-air-molecules-to-listener"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "It permanently shifted forward toward the far end"
+                },
+                "misconceptionId": "phys.mc.c09-sound-carries-air-molecules-to-listener"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Track the red turn against the fixed start line as the compression passes."
+            },
+            "concreteScaffold": {
+              "en": "The compression travels to the far end, while each coil only moves back and forth around its own place."
+            },
+            "conciseExplanation": {
+              "en": "In a longitudinal wave, the disturbance and energy travel across the medium while particles oscillate locally."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "When a compression passes the red turn, does the red turn ride to the far end?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — it oscillates back and forth in place"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes — it travels to the far end"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "WaveOscillationBench",
+        "presetId": "longitudinal-medium",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Slinky Wave: Watching the Red-Marked Turn",
+          "mediumKind": "slinky",
+          "waveT": 0.9
+        },
+        "revealAction": "propagate-wave"
+      }
+    },
+    {
+      "id": "phys.c09.ch11.longitudinal-wave.check.v2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.sound.longitudinal-wave-relation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.sound.longitudinal-wave-relation.check",
+      "variantId": "v2",
+      "skills": [
+        "phys.c09.sound.longitudinal-wave-relation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A piston at one end of a long tube of air pushes forward, pulls back, and pushes forward again. What travels along the tube?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Alternating high-density compressions (C) and low-density rarefactions (R), while air particles oscillate locally"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "The same air molecules next to the piston travel all the way to the far end"
+                },
+                "misconceptionId": "phys.mc.c09-sound-carries-air-molecules-to-listener"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "All the air in the tube slides together like one solid rod"
+                },
+                "misconceptionId": "phys.mc.c09-sound-carries-air-molecules-to-listener"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch what happens to the spacing of dots near the piston during a push vs a pull."
+            },
+            "concreteScaffold": {
+              "en": "A push packs dots into a compression (C); a pull spreads them into a rarefaction (R); both patterns travel along the tube."
+            },
+            "conciseExplanation": {
+              "en": "Each air particle only oscillates back and forth around its equilibrium position as C and R pass."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What does pushing the piston forward create right in front of it?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "A high-density compression (C)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "A stream of air that flies to the far end"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "WaveOscillationBench",
+        "presetId": "longitudinal-medium",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Piston Tube: Compressions (C) & Rarefactions (R)",
+          "mediumKind": "piston-tube",
+          "waveT": 0.85
+        },
+        "revealAction": "propagate-wave"
+      }
+    },
+    {
+      "id": "phys.c09.ch11.longitudinal-wave.check.v3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.sound.longitudinal-wave-relation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.sound.longitudinal-wave-relation.check",
+      "variantId": "v3",
+      "skills": [
+        "phys.c09.sound.longitudinal-wave-relation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A metal plate is beaten near a bowl covered with a stretched rubber sheet holding rice grains. The rice grains jump even though nothing touches the bowl. What reached the sheet?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Energy carried by the sound wave (compressions and rarefactions), NOT air particles from the plate"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "The exact same air particles that touched the plate flew across to hit the sheet"
+                },
+                "misconceptionId": "phys.mc.c09-sound-carries-air-molecules-to-listener"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "A puff of wind blown from the plate"
+                },
+                "misconceptionId": "phys.mc.c09-sound-carries-air-molecules-to-listener"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Think about what travels from the vibrating plate through the air to the rubber sheet."
+            },
+            "concreteScaffold": {
+              "en": "Neighboring air layers pass the push-pull disturbance along; energy reaches the sheet and makes the grains jump."
+            },
+            "conciseExplanation": {
+              "en": "Sound waves carry energy across the room without transporting air particles from source to listener."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does sound carry matter (air molecules) or energy across the room?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Energy (particles only vibrate locally)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The same air molecules"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "WaveOscillationBench",
+        "presetId": "longitudinal-medium",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Beaten Plate to Rice Bowl: Energy vs Air Particles",
+          "mediumKind": "plate-rice",
+          "waveT": 1.1
+        },
+        "revealAction": "propagate-wave"
+      }
+    },
+    {
+      "id": "phys.c09.ch11.longitudinal-wave.check.v4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.sound.longitudinal-wave-relation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.sound.longitudinal-wave-relation.check",
+      "variantId": "v4",
+      "skills": [
+        "phys.c09.sound.longitudinal-wave-relation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In a longitudinal sound wave travelling east through air, in which direction do individual air molecules vibrate?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Back and forth east-west (parallel to wave travel) around their own equilibrium positions"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Continuously eastward all the way to the listener's ear"
+                },
+                "misconceptionId": "phys.mc.c09-sound-carries-air-molecules-to-listener"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Up and down only without compressing the air"
+                },
+                "misconceptionId": "phys.mc.c09-sound-carries-air-molecules-to-listener"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Recall the definition of a longitudinal wave: particles vibrate parallel to the direction the wave travels."
+            },
+            "concreteScaffold": {
+              "en": "Air particles move back and forth east-west locally while the compression pattern travels east."
+            },
+            "conciseExplanation": {
+              "en": "Longitudinal waves have particle oscillation parallel to wave propagation with zero net particle drift."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "In a longitudinal wave, are particle vibrations parallel or perpendicular to wave travel?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Parallel (back and forth along the wave line)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Perpendicular"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "WaveOscillationBench",
+        "presetId": "longitudinal-medium",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Longitudinal Air Particle Oscillation Direction",
+          "mediumKind": "piston-tube",
+          "waveT": 1.25
+        },
+        "revealAction": "propagate-wave"
+      }
+    },
+    {
+      "id": "phys.c09.ch11.longitudinal-wave.edge-case",
+      "cellKind": "edge-case",
+      "forSkill": "phys.c09.sound.longitudinal-wave-relation",
+      "forMisconception": null,
+      "skills": [
+        "phys.c09.sound.longitudinal-wave-relation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "Edge case: A ringing electric bell sits inside a sealed glass bell jar and all air is pumped out. The clapper still strikes the gong, yet you hear nothing. Why?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Sound is a mechanical longitudinal wave requiring medium particles to pass compressions along"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "The vacuum stops the clapper from vibrating"
+                },
+                "misconceptionId": "phys.mc.c09-sound-carries-air-molecules-to-listener"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Ask what carries compressions and rarefactions from the vibrating gong to the jar wall."
+            },
+            "concreteScaffold": {
+              "en": "Without air molecules inside the jar, no compression-rarefaction wave can form or travel."
+            },
+            "conciseExplanation": {
+              "en": "Sound requires a material medium (solid, liquid, or gas); it cannot propagate through a vacuum."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Can sound travel through empty outer space?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — space is a vacuum with no medium"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch11.longitudinal-wave.fork",
+      "cellKind": "fork",
+      "forSkill": "phys.c09.sound.longitudinal-wave-relation",
+      "forMisconception": "phys.mc.c09-sound-carries-air-molecules-to-listener",
+      "skills": [
+        "phys.c09.sound.longitudinal-wave-relation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Let us check how you picture sound travelling through air or a slinky:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know compressions carry energy while each air particle only oscillates back and forth."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "I pictured sound carrying the same air particles all the way from the source to the ear."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "phys.mc.c09-sound-carries-air-molecules-to-listener"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch11.longitudinal-wave.refute",
+      "cellKind": "refute",
+      "forSkill": "phys.c09.sound.longitudinal-wave-relation",
+      "forMisconception": "phys.mc.c09-sound-carries-air-molecules-to-listener",
+      "skills": [
+        "phys.c09.sound.longitudinal-wave-relation"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply local particle oscillation vs wave propagation back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "In the wave lab, as the piston sends compressions down the tube, predict where the red tagged air particle goes:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "p-travel",
+                "label": {
+                  "en": "The red particle travels all the way to the right end of the tube"
+                }
+              },
+              {
+                "id": "p-osc",
+                "label": {
+                  "en": "The red particle oscillates back and forth around its dashed equilibrium line"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the Wave Time slider (or click Advance Pulse) in the wave lab and watch the red tagged air particle."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "WaveOscillationBench",
+            "presetId": "longitudinal-medium",
+            "requiredObservations": [
+              {
+                "controlId": "waveAction",
+                "value": "propagate-wave"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "State what actually travels from a sound source to your ear through air."
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "The compression-rarefaction disturbance (energy) travels at speed v = lambda * nu while air particles only oscillate locally."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "The same air molecules travel from the vibrating source all the way into your ear."
+                },
+                "misconceptionId": "phys.mc.c09-sound-carries-air-molecules-to-listener"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the red dot relative to the vertical dashed equilibrium line."
+            },
+            "concreteScaffold": {
+              "en": "Even as compressions cross the entire tube, the red dot never leaves the neighbourhood of its dashed line."
+            },
+            "conciseExplanation": {
+              "en": "Sound is a longitudinal wave: energy propagates while medium particles vibrate locally."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "In a sound wave, what moves all the way across the room?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The wave disturbance / energy"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The air molecules themselves"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

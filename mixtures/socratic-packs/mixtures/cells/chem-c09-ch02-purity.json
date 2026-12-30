@@ -1,0 +1,628 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "chem.c09.ch02.purity.fork",
+      "cellKind": "fork",
+      "forSkill": "chem.c09.ch02.chemical-purity-vs-everyday-unadulterated",
+      "forMisconception": "chem.mc.c09-unadulterated-milk-is-chemically-pure",
+      "skills": [
+        "chem.c09.ch02.chemical-purity-vs-everyday-unadulterated"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "How did you decide whether the sample is chemically pure or a mixture?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "I used everyday 'unadulterated' instead of chemical purity."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "Fresh unadulterated milk is a chemically pure substance."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "chem.mc.c09-unadulterated-milk-is-chemically-pure"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem.c09.ch02.purity.refute",
+      "cellKind": "refute",
+      "forSkill": "chem.c09.ch02.chemical-purity-vs-everyday-unadulterated",
+      "forMisconception": "chem.mc.c09-unadulterated-milk-is-chemically-pure",
+      "skills": [
+        "chem.c09.ch02.chemical-purity-vs-everyday-unadulterated"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Returning to {{systemName}}: apply It consists of only a single type of constituent particle (one element or one compound)."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "Fresh cow milk straight from the farm has nothing added to it. Is it chemically a pure substance or a mixture?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "c1",
+                "label": {
+                  "en": "A pure substance, because it is unadulterated."
+                }
+              },
+              {
+                "id": "c2",
+                "label": {
+                  "en": "A mixture, because it contains water, fat, proteins, and lactose."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the zoom slider to compare the particles in distilled water versus fresh milk."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "ChemLabBench",
+            "presetId": "chemical-purity",
+            "requiredObservations": [
+              {
+                "controlId": "labAction",
+                "value": "add-reagent-or-stress"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "What defines a chemically pure substance?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "It consists of only a single type of constituent particle (one element or one compound)."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "It has no adulterants added by sellers."
+                },
+                "misconceptionId": "chem.mc.c09-unadulterated-milk-is-chemically-pure"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Count the different kinds of particles inside milk."
+            },
+            "concreteScaffold": {
+              "en": "Milk contains water, fat globules, and protein micelles — multiple substances."
+            },
+            "conciseExplanation": {
+              "en": "Chemically pure means one single substance, so milk is a colloidal mixture."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Is homogenised milk a pure substance or a mixture?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "A mixture (colloid)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "A pure substance."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem.c09.ch02.purity.check.mx1",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch02.chemical-purity-vs-everyday-unadulterated",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch02.purity",
+      "variantId": "mx1",
+      "skills": [
+        "chem.c09.ch02.chemical-purity-vs-everyday-unadulterated"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A sealed packet of homogenised milk stands for a week and no cream separates. Why is it still a mixture?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Its tiny fat droplets stay suspended in water and proteins — multiple substances remain mixed."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Because no cream rises, it became a single pure compound."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Count the different kinds of particles inside milk."
+            },
+            "concreteScaffold": {
+              "en": "Milk contains water, fat globules, and protein micelles — multiple substances."
+            },
+            "conciseExplanation": {
+              "en": "Chemically pure means one single substance, so milk is a colloidal mixture."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Is homogenised milk a pure substance or a mixture?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "A mixture (colloid)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "A pure substance."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "ChemLabBench",
+        "presetId": "chemical-purity",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "zoomFrac": 0.8,
+          "scenarioTitle": "Homogenised Milk: Stable Colloidal Mixture"
+        },
+        "revealAction": "equilibrium-readout"
+      }
+    },
+    {
+      "id": "chem.c09.ch02.purity.check.extra1",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch02.chemical-purity-vs-everyday-unadulterated",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch02.purity",
+      "variantId": "extra1",
+      "skills": [
+        "chem.c09.ch02.chemical-purity-vs-everyday-unadulterated"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Is homogenised milk a pure substance or a mixture?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "A mixture (colloid)."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "A pure substance."
+                },
+                "misconceptionId": "chem.mc.c09-unadulterated-milk-is-chemically-pure"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Count the different kinds of particles inside milk."
+            },
+            "concreteScaffold": {
+              "en": "Milk contains water, fat globules, and protein micelles — multiple substances."
+            },
+            "conciseExplanation": {
+              "en": "Chemically pure means one single substance, so milk is a colloidal mixture."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Is homogenised milk a pure substance or a mixture?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "A mixture (colloid)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "A pure substance."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "ChemLabBench",
+        "presetId": "chemical-purity",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "equilibrium-readout"
+      }
+    },
+    {
+      "id": "chem.c09.ch02.purity.check.extra2",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch02.chemical-purity-vs-everyday-unadulterated",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch02.purity",
+      "variantId": "extra2",
+      "skills": [
+        "chem.c09.ch02.chemical-purity-vs-everyday-unadulterated"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Quick check: Is homogenised milk a pure substance or a mixture?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "A mixture (colloid)."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "A pure substance."
+                },
+                "misconceptionId": "chem.mc.c09-unadulterated-milk-is-chemically-pure"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Count the different kinds of particles inside milk."
+            },
+            "concreteScaffold": {
+              "en": "Milk contains water, fat globules, and protein micelles — multiple substances."
+            },
+            "conciseExplanation": {
+              "en": "Chemically pure means one single substance, so milk is a colloidal mixture."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Is homogenised milk a pure substance or a mixture?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "A mixture (colloid)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "A pure substance."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "ChemLabBench",
+        "presetId": "chemical-purity",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "equilibrium-readout"
+      }
+    },
+    {
+      "id": "chem.c09.ch02.purity.check.sem",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch02.chemical-purity-vs-everyday-unadulterated",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch02.purity",
+      "variantId": "sem",
+      "skills": [
+        "chem.c09.ch02.chemical-purity-vs-everyday-unadulterated"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In your own words, explain the key principle behind Scientific Single-Substance Purity vs Everyday Unadulterated Mixtures."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "spec-chem-c09-ch02-purity",
+              "prompt": "State the key Class 9 chemistry principle for this concept in one clear sentence.",
+              "rubric": [
+                {
+                  "id": "r1",
+                  "description": {
+                    "en": "Explains Scientific Single-Substance Purity vs Everyday Unadulterated Mixtures"
+                  },
+                  "keywords": [
+                    "constant",
+                    "latent",
+                    "surface",
+                    "mixture",
+                    "solution",
+                    "colloid",
+                    "conserved",
+                    "ratio",
+                    "bracket",
+                    "shell",
+                    "8",
+                    "neutron",
+                    "proton",
+                    "valency"
+                  ],
+                  "label": {
+                    "en": "Scientific Single-Substance Purity vs Everyday Unadulterated Mixtures"
+                  },
+                  "accepted": [
+                    "Chemically pure means one single substance, so milk is a colloidal mixture.",
+                    "constant latent surface mixture solution colloid"
+                  ],
+                  "probe": {
+                    "en": "Count the different kinds of particles inside milk."
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "Chemically pure means one single substance, so milk is a colloidal mixture."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-mc",
+                "label": {
+                  "en": "Fresh unadulterated milk is a chemically pure substance."
+                },
+                "misconceptionId": "chem.mc.c09-unadulterated-milk-is-chemically-pure"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I am not sure yet — walk me through it."
+                }
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Count the different kinds of particles inside milk."
+            },
+            "concreteScaffold": {
+              "en": "Milk contains water, fat globules, and protein micelles — multiple substances."
+            },
+            "conciseExplanation": {
+              "en": "Chemically pure means one single substance, so milk is a colloidal mixture."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Is homogenised milk a pure substance or a mixture?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "A mixture (colloid)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "A pure substance."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "ChemLabBench",
+        "presetId": "chemical-purity",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "equilibrium-readout"
+      }
+    },
+    {
+      "id": "chem.c09.ch02.purity.edge",
+      "cellKind": "edge-case",
+      "forSkill": "chem.c09.ch02.chemical-purity-vs-everyday-unadulterated",
+      "forMisconception": null,
+      "skills": [
+        "chem.c09.ch02.chemical-purity-vs-everyday-unadulterated"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "Is distilled water (pure H2O) a pure substance or a mixture?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "A chemically pure substance (single compound H2O)."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "A mixture of hydrogen gas and oxygen gas."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Count the different kinds of particles inside milk."
+            },
+            "concreteScaffold": {
+              "en": "Milk contains water, fat globules, and protein micelles — multiple substances."
+            },
+            "conciseExplanation": {
+              "en": "Chemically pure means one single substance, so milk is a colloidal mixture."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Is homogenised milk a pure substance or a mixture?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "A mixture (colloid)."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "A pure substance."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

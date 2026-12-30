@@ -85,5 +85,20 @@
       }
     }
   ],
-  "correctReasonId": "r1"
+  "correctReasonId": "r1",
+  "socraticRemediation": {
+    "packRef": "socratic-packs/atomic-foundations-ox-alpha/pack.json",
+    "targetSkillId": "chem.c09.ch03.closed-system-mass-conservation-precipitation",
+    "optionMisconceptions": {
+      "b": "chem.mc.c09-gas-escape-violates-mass-conservation",
+      "c": "chem.mc.c09-gas-escape-violates-mass-conservation"
+    },
+    "defaultMisconceptionId": "chem.mc.c09-gas-escape-violates-mass-conservation",
+    "returnCheckCellId": "chem.c09.ch03.closed-mass.check.at1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "ChemLabBench": "simulations/workbenches/ChemLabBench.js",
+      "AtomNuclearBench": "simulations/workbenches/AtomNuclearBench.js"
+    }
+  }
 }

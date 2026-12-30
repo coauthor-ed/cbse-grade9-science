@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-111",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ionic-conduction",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "skills": [
+    "ion.conduction-free-ions",
+    "ion.water-vs-molten-evidence"
+  ],
+  "stem": {
+    "en": "Dry sodium chloride crystals leave the bulb dark, while molten sodium chloride at 801 °C lights it with no water present. What does this prove?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The ions were already in the solid crystal, and melting freed them to move"
+      },
+      "feedback": {
+        "en": "Right: because molten salt has no water, the Na⁺ and Cl⁻ ions had to be in the solid already and only needed freedom to move."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Water is required to create ions from salt"
+      },
+      "misconception": "water-makes-ions",
+      "feedback": {
+        "en": "Molten salt conducts with zero water, which shows water does not make the ions."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only liquids with something dissolved in water can conduct"
+      },
+      "misconception": "conducts-because-dissolves",
+      "feedback": {
+        "en": "Molten salt is not dissolved in water, yet it conducts; meanwhile sugar water is dissolved in water and does not conduct."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Only metals can light a bulb in a circuit"
+      },
+      "misconception": "only-metals-conduct",
+      "feedback": {
+        "en": "Molten salt is not a metal, yet its free ions carry charge and light the bulb."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Molten salt has no water, so lighting the bulb proves Na⁺ and Cl⁻ ions were already present in the crystal and only needed to be freed to move."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,829 @@
+{
+  "id": "ep-l08-electron-transfer-charge",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "After One Electron Moves"
+  },
+  "description": {
+    "en": "Guides learners from predicting sodium's charge after losing 1 electron through an interactive proton-electron ledger comparing Na+, Cl-, and Ne, with dedicated coaching for each misconception and transfer to fluorine (F-)."
+  },
+  "estimatedMinutes": 7,
+  "start": "predict",
+  "skills": [
+    "ion.charge-from-protons-electrons",
+    "ion.element-identity-protons",
+    "ion.transfer-new-atoms"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 20,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skip"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "27 learner-facing nodes (39 total) give dedicated misconception coaching for losing-electron-makes-negative, atom-always-neutral, ion-changes-element, and gaining-electron-makes-positive while keeping normal paths to 6-10 turns.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "promptRef": "episodes/L08/predict.md",
+      "storeAs": "prediction",
+      "simulationState": "setup",
+      "reviewNote": "Unspoiled initial prediction before moving the electron.",
+      "options": [
+        {
+          "id": "minus-one",
+          "text": {
+            "en": "Its charge becomes −1, because losing something leaves a minus."
+          }
+        },
+        {
+          "id": "stays-zero",
+          "text": {
+            "en": "Its charge stays 0, because an atom is always neutral."
+          }
+        },
+        {
+          "id": "becomes-neon",
+          "text": {
+            "en": "It turns into a neon atom, because it now has 10 electrons."
+          }
+        },
+        {
+          "id": "plus-one",
+          "text": {
+            "en": "Its charge becomes +1, and it is still sodium."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "reviewNote": "Skip reason and confidence when learner selects I don't know yet.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "promptRef": "episodes/L08/reason.md",
+      "storeAs": "reason",
+      "simulationState": "setup",
+      "reviewNote": "Captures learner mental model separately from prediction.",
+      "options": [
+        {
+          "id": "lose-minus",
+          "text": {
+            "en": "Losing a particle always leaves a negative charge, like subtracting 1."
+          },
+          "misconception": "losing-electron-makes-negative"
+        },
+        {
+          "id": "always-neutral",
+          "text": {
+            "en": "Atoms always stay balanced at zero charge, even when an electron leaves."
+          },
+          "misconception": "atom-always-neutral"
+        },
+        {
+          "id": "ten-is-neon",
+          "text": {
+            "en": "Having 10 electrons makes an atom neon, so sodium turns into neon."
+          },
+          "misconception": "ion-changes-element"
+        },
+        {
+          "id": "gain-plus",
+          "text": {
+            "en": "Adding an electron gives chlorine a +1 charge, because gaining means plus."
+          },
+          "misconception": "gaining-electron-makes-positive"
+        },
+        {
+          "id": "count-protons-electrons",
+          "text": {
+            "en": "The 11 positive protons stay in the nucleus, so 11 protons and 10 electrons give +1 (still sodium)."
+          }
+        },
+        {
+          "id": "unsure",
+          "text": {
+            "en": "I am guessing and not sure why."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "reviewNote": "Skip confidence when learner is guessing.",
+      "routes": [
+        {
+          "when": {
+            "reason": "unsure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "promptRef": "episodes/L08/confidence.md",
+      "storeAs": "confidence",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "simulationState": "setup",
+      "reviewNote": "Binds confidence to initial prediction and reason.",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "reviewNote": "Reason-priority routing: sound -> direct observe; confident misconception -> targeted framing; uncertain -> narrowing probe.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "plus-one",
+            "reason": "count-protons-electrons"
+          },
+          "next": "observe-transfer"
+        },
+        {
+          "when": {
+            "reason": "lose-minus",
+            "confidence": "high"
+          },
+          "next": "refute-lose-minus"
+        },
+        {
+          "when": {
+            "reason": "always-neutral",
+            "confidence": "high"
+          },
+          "next": "refute-always-neutral"
+        },
+        {
+          "when": {
+            "reason": "ten-is-neon",
+            "confidence": "high"
+          },
+          "next": "refute-change-element"
+        },
+        {
+          "when": {
+            "reason": "gain-plus",
+            "confidence": "high"
+          },
+          "next": "refute-gain-plus"
+        }
+      ],
+      "default": "narrow-probe"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/setup-minimal.md",
+      "simulationState": "setup",
+      "scaffold": "orienting-prompt",
+      "next": "observe-transfer"
+    },
+    "refute-lose-minus": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/refute-lose-minus.md",
+      "simulationState": "setup",
+      "scaffold": "targeted-refutation",
+      "next": "observe-transfer"
+    },
+    "refute-always-neutral": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/refute-always-neutral.md",
+      "simulationState": "setup",
+      "scaffold": "targeted-refutation",
+      "next": "observe-transfer"
+    },
+    "refute-change-element": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/refute-change-element.md",
+      "simulationState": "setup",
+      "scaffold": "targeted-refutation",
+      "next": "observe-transfer"
+    },
+    "refute-gain-plus": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/refute-gain-plus.md",
+      "simulationState": "setup",
+      "scaffold": "targeted-refutation",
+      "next": "observe-transfer"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/narrow-probe.md",
+      "simulationState": "setup",
+      "scaffold": "narrowing-probe",
+      "next": "observe-transfer"
+    },
+    "observe-transfer": {
+      "kind": "observe",
+      "promptRef": "episodes/L08/observe-transfer.md",
+      "simulationState": "observe-lab",
+      "requiredObservation": {
+        "control": "stage",
+        "value": "After move"
+      },
+      "reviewNote": "Learner tests After move (not pre-set in observe-lab params).",
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "reviewNote": "Sound learners bypass the revision gate; all others verify their revised rule.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "plus-one",
+            "reason": "count-protons-electrons"
+          },
+          "next": "order-transfer"
+        }
+      ],
+      "default": "revise-charge"
+    },
+    "revise-charge": {
+      "kind": "choice",
+      "promptRef": "episodes/L08/revise-charge.md",
+      "storeAs": "revision",
+      "simulationState": "summary-all",
+      "correctOptionId": "na-plus-cl-minus",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "confirmFeedback": {
+        "en": "Right! Sodium has 11p⁺ and 10e⁻ (+1, Na⁺) and chlorine has 17p⁺ and 18e⁻ (−1, Cl⁻)."
+      },
+      "incorrectFeedback": {
+        "en": "Check the proton and electron counts on both cards again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the proton-electron ledger together."
+      },
+      "options": [
+        {
+          "id": "na-plus-cl-minus",
+          "text": {
+            "en": "Sodium becomes Na⁺ (+1, still sodium) and chlorine becomes Cl⁻ (−1, still chlorine)."
+          },
+          "feedback": {
+            "en": "Right! Removing a negative electron leaves +1 on Na⁺, and adding it gives −1 on Cl⁻."
+          }
+        },
+        {
+          "id": "na-minus",
+          "text": {
+            "en": "Sodium becomes Na⁻ (−1) because it lost an electron."
+          },
+          "misconception": "losing-electron-makes-negative",
+          "feedback": {
+            "en": "An electron is negative, so losing one leaves 11 protons and 10 electrons: +1, not −1."
+          }
+        },
+        {
+          "id": "both-neutral",
+          "text": {
+            "en": "Both atoms stay neutral (charge 0) because protons and electrons always match."
+          },
+          "misconception": "atom-always-neutral",
+          "feedback": {
+            "en": "After 1 electron moves, the counts are 11 vs 10 and 17 vs 18 — no longer equal."
+          }
+        },
+        {
+          "id": "turns-neon",
+          "text": {
+            "en": "Sodium turns into a neon atom because it now has 10 electrons."
+          },
+          "misconception": "ion-changes-element",
+          "feedback": {
+            "en": "Neon has 10 protons, whereas sodium still has 11 protons in its nucleus."
+          }
+        },
+        {
+          "id": "cl-plus",
+          "text": {
+            "en": "Chlorine becomes Cl⁺ (+1) because it gained one electron."
+          },
+          "misconception": "gaining-electron-makes-positive",
+          "feedback": {
+            "en": "Chlorine gained a negative electron (17p⁺, 18e⁻), so its charge is −1, not +1."
+          }
+        }
+      ],
+      "next": "route-revise"
+    },
+    "route-revise": {
+      "kind": "route",
+      "reviewNote": "Mastery-gated per-misconception coaching for revise-charge.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-charge": "correct"
+          },
+          "next": "order-transfer"
+        },
+        {
+          "when": {
+            "revision": "na-minus"
+          },
+          "next": "coach-lose-minus"
+        },
+        {
+          "when": {
+            "revision": "both-neutral"
+          },
+          "next": "coach-always-neutral"
+        },
+        {
+          "when": {
+            "revision": "turns-neon"
+          },
+          "next": "coach-change-element"
+        },
+        {
+          "when": {
+            "revision": "cl-plus"
+          },
+          "next": "coach-gain-plus"
+        }
+      ],
+      "default": "coach-lose-minus"
+    },
+    "coach-lose-minus": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-lose-minus.md",
+      "simulationState": "coach-na",
+      "scaffold": "targeted-coaching",
+      "next": "revise-charge"
+    },
+    "coach-always-neutral": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-always-neutral.md",
+      "simulationState": "coach-after",
+      "scaffold": "targeted-coaching",
+      "next": "revise-charge"
+    },
+    "coach-change-element": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-change-element.md",
+      "simulationState": "coach-neon",
+      "scaffold": "targeted-coaching",
+      "next": "revise-charge"
+    },
+    "coach-gain-plus": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-gain-plus.md",
+      "simulationState": "coach-cl",
+      "scaffold": "targeted-coaching",
+      "next": "revise-charge"
+    },
+    "order-transfer": {
+      "kind": "order",
+      "promptRef": "episodes/L08/order-transfer.md",
+      "storeAs": "transfer-order",
+      "simulationState": "coach-after",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "confirmFeedback": {
+        "en": "Exactly right: neutral atoms, 1 electron moves, counts shift to +1 and −1, and unchanged nuclei keep both elements the same."
+      },
+      "incorrectFeedback": {
+        "en": "That order is mixed up — start with the two neutral atoms before the electron moves."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the four steps in order together."
+      },
+      "items": [
+        {
+          "id": "start-neutral",
+          "text": {
+            "en": "Neutral sodium has 11 protons and 11 electrons; chlorine has 17 of each."
+          }
+        },
+        {
+          "id": "electron-moves",
+          "text": {
+            "en": "One negative electron moves from sodium's outer shell to chlorine."
+          }
+        },
+        {
+          "id": "counts-shift",
+          "text": {
+            "en": "Sodium now has 11p⁺ and 10e⁻ (+1); chlorine has 17p⁺ and 18e⁻ (−1)."
+          }
+        },
+        {
+          "id": "nuclei-same",
+          "text": {
+            "en": "Neither nucleus changed, so they stay sodium (Na⁺) and chlorine (Cl⁻)."
+          }
+        }
+      ],
+      "correctOrder": [
+        "start-neutral",
+        "electron-moves",
+        "counts-shift",
+        "nuclei-same"
+      ],
+      "next": "route-order"
+    },
+    "route-order": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.order-transfer": "correct"
+          },
+          "next": "multi-rules"
+        }
+      ],
+      "default": "coach-order"
+    },
+    "coach-order": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-order.md",
+      "simulationState": "coach-after",
+      "scaffold": "targeted-coaching",
+      "next": "order-transfer"
+    },
+    "multi-rules": {
+      "kind": "multi",
+      "promptRef": "episodes/L08/multi-rules.md",
+      "storeAs": "rules-check",
+      "simulationState": "summary-all",
+      "correctOptionIds": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "atom-always-neutral"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on! You picked every true ion rule and left out every trap."
+      },
+      "incorrectFeedback": {
+        "en": "Check each statement against the proton and electron counts."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the core ion rules together."
+      },
+      "options": [
+        {
+          "id": "c1",
+          "component": "proton-id",
+          "text": {
+            "en": "The number of protons in the nucleus decides which element the particle is."
+          },
+          "isCorrect": true,
+          "feedback": {
+            "en": "Correct: 11 protons always means sodium, even with 10 electrons."
+          }
+        },
+        {
+          "id": "c2",
+          "component": "lose-positive",
+          "text": {
+            "en": "Losing a negative electron leaves more protons than electrons, giving a positive charge."
+          },
+          "isCorrect": true,
+          "feedback": {
+            "en": "Correct: 11 protons and 10 electrons leave 1 extra positive charge (+1)."
+          }
+        },
+        {
+          "id": "c3",
+          "component": "gain-negative",
+          "text": {
+            "en": "Gaining a negative electron leaves more electrons than protons, giving a negative charge."
+          },
+          "isCorrect": true,
+          "feedback": {
+            "en": "Correct: 17 protons and 18 electrons leave 1 extra negative charge (−1)."
+          }
+        },
+        {
+          "id": "t1",
+          "component": "trap-lose-minus",
+          "text": {
+            "en": "Losing an electron always gives an ion a negative charge."
+          },
+          "isCorrect": false,
+          "misconception": "losing-electron-makes-negative",
+          "feedback": {
+            "en": "Removing a negative electron leaves excess positive protons, so the ion is positive."
+          }
+        },
+        {
+          "id": "t2",
+          "component": "trap-neon",
+          "text": {
+            "en": "An Na⁺ ion with 10 electrons has turned into a neon atom."
+          },
+          "isCorrect": false,
+          "misconception": "ion-changes-element",
+          "feedback": {
+            "en": "Neon has 10 protons; Na⁺ still has 11 protons, so it is still sodium."
+          }
+        },
+        {
+          "id": "t3",
+          "component": "trap-gain-plus",
+          "text": {
+            "en": "Gaining an electron adds a +1 charge to the atom."
+          },
+          "isCorrect": false,
+          "misconception": "gaining-electron-makes-positive",
+          "feedback": {
+            "en": "Each electron carries −1, so gaining an electron makes the charge more negative."
+          }
+        }
+      ],
+      "next": "route-multi"
+    },
+    "route-multi": {
+      "kind": "route",
+      "reviewNote": "Route active false selections (extra) BEFORE missing correct statements.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.multi-rules": "correct"
+          },
+          "next": "transfer-fluorine"
+        },
+        {
+          "when": {
+            "@component.rules-check.trap-lose-minus": "extra"
+          },
+          "next": "coach-multi-lose"
+        },
+        {
+          "when": {
+            "@component.rules-check.trap-neon": "extra"
+          },
+          "next": "coach-multi-neon"
+        },
+        {
+          "when": {
+            "@component.rules-check.trap-gain-plus": "extra"
+          },
+          "next": "coach-multi-gain"
+        }
+      ],
+      "default": "coach-multi-missing"
+    },
+    "coach-multi-lose": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-multi-lose.md",
+      "simulationState": "coach-na",
+      "scaffold": "targeted-coaching",
+      "next": "multi-rules"
+    },
+    "coach-multi-neon": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-multi-neon.md",
+      "simulationState": "coach-neon",
+      "scaffold": "targeted-coaching",
+      "next": "multi-rules"
+    },
+    "coach-multi-gain": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-multi-gain.md",
+      "simulationState": "coach-cl",
+      "scaffold": "targeted-coaching",
+      "next": "multi-rules"
+    },
+    "coach-multi-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-multi-missing.md",
+      "simulationState": "summary-all",
+      "scaffold": "targeted-coaching",
+      "next": "multi-rules"
+    },
+    "transfer-fluorine": {
+      "kind": "choice",
+      "promptRef": "episodes/L08/transfer-fluorine.md",
+      "storeAs": "transfer",
+      "simulationState": "summary-all",
+      "correctOptionId": "f-minus",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "losing-electron-makes-negative",
+        "ion-changes-element",
+        "atom-always-neutral",
+        "gaining-electron-makes-positive"
+      ],
+      "confirmFeedback": {
+        "en": "Right! With 9 protons and 10 electrons, it has charge −1 and is still fluorine (F⁻)."
+      },
+      "incorrectFeedback": {
+        "en": "Compare 9 positive protons against 10 negative electrons, and check the proton count."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the charge and element rule together."
+      },
+      "options": [
+        {
+          "id": "f-minus",
+          "text": {
+            "en": "A fluoride ion (F⁻) with charge −1, still fluorine."
+          },
+          "feedback": {
+            "en": "Right! 9 protons and 10 electrons give −1, and 9 protons means it is still fluorine."
+          }
+        },
+        {
+          "id": "f-plus",
+          "text": {
+            "en": "A fluorine ion (F⁺) with charge +1, because it gained 1 electron."
+          },
+          "feedback": {
+            "en": "An electron is negative, so gaining 1 electron gives 9p⁺ and 10e⁻ = −1, not +1."
+          }
+        },
+        {
+          "id": "becomes-neon",
+          "text": {
+            "en": "A neutral neon atom (Ne), because it now has 10 electrons."
+          },
+          "feedback": {
+            "en": "Neon has 10 protons; this particle still has 9 protons, so it is still fluorine."
+          }
+        },
+        {
+          "id": "stays-neutral",
+          "text": {
+            "en": "A neutral fluorine atom (charge 0), because atoms always stay neutral."
+          },
+          "feedback": {
+            "en": "9 protons and 10 electrons do not cancel to zero; there is 1 extra negative charge."
+          }
+        }
+      ],
+      "next": "route-transfer"
+    },
+    "route-transfer": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-fluorine": "correct"
+          },
+          "next": "route-exit"
+        },
+        {
+          "when": {
+            "transfer": "f-plus"
+          },
+          "next": "coach-transfer-gain"
+        },
+        {
+          "when": {
+            "transfer": "becomes-neon"
+          },
+          "next": "coach-transfer-neon"
+        },
+        {
+          "when": {
+            "transfer": "stays-neutral"
+          },
+          "next": "coach-transfer-neutral"
+        }
+      ],
+      "default": "coach-transfer-gain"
+    },
+    "coach-transfer-gain": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-transfer-gain.md",
+      "simulationState": "coach-cl",
+      "scaffold": "targeted-coaching",
+      "next": "transfer-fluorine"
+    },
+    "coach-transfer-neon": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-transfer-neon.md",
+      "simulationState": "coach-neon",
+      "scaffold": "targeted-coaching",
+      "next": "transfer-fluorine"
+    },
+    "coach-transfer-neutral": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-transfer-neutral.md",
+      "simulationState": "coach-after",
+      "scaffold": "targeted-coaching",
+      "next": "transfer-fluorine"
+    },
+    "route-exit": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "plus-one",
+            "reason": "count-protons-electrons",
+            "@outcome.order-transfer": "correct",
+            "@outcome.multi-rules": "correct",
+            "@outcome.transfer-fluorine": "correct"
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/fallback-summary.md",
+      "simulationState": "summary-all",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "summary-all",
+      "evidence": [
+        {
+          "from": "order-transfer",
+          "skillId": "ion.charge-from-protons-electrons"
+        },
+        {
+          "from": "multi-rules",
+          "skillId": "ion.element-identity-protons"
+        },
+        {
+          "from": "transfer-fluorine",
+          "skillId": "ion.transfer-new-atoms"
+        }
+      ],
+      "summaryRef": "episodes/L08/exit-complete.md"
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "summary-all",
+      "evidence": [
+        {
+          "from": "revise-charge",
+          "skillId": "ion.charge-from-protons-electrons"
+        },
+        {
+          "from": "order-transfer",
+          "skillId": "ion.charge-from-protons-electrons"
+        },
+        {
+          "from": "multi-rules",
+          "skillId": "ion.element-identity-protons"
+        },
+        {
+          "from": "transfer-fluorine",
+          "skillId": "ion.transfer-new-atoms"
+        }
+      ],
+      "summaryRef": "episodes/L08/exit-supported.md"
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "summary-all",
+      "evidence": [],
+      "summaryRef": "episodes/L08/exit-unresolved.md"
+    },
+    "exit-skip": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "simulationState": "setup",
+      "evidence": [],
+      "summaryRef": "episodes/L08/exit-skip.md"
+    }
+  }
+}

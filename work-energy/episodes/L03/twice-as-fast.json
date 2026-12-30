@@ -1,0 +1,734 @@
+{
+  "id": "ep-l03-twice-as-fast",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "Why Does Twice the Speed Give Four Times the Energy?"
+  },
+  "description": {
+    "en": "Guides learners from comparing two cars at v and 2v to discovering via equal-brake stopping distances why kinetic energy grows as speed squared while scaling linearly with mass."
+  },
+  "skills": [
+    "work-energy.ke-speed-squared",
+    "work-energy.ke-mass-linear"
+  ],
+  "estimatedMinutes": 6,
+  "start": "predict-speed",
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 16,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "L03 flagship discovery episode replacing blk-l03-s02 ahead of KineticEnergyScene.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict-speed": {
+      "kind": "choice",
+      "storeAs": "prediction",
+      "promptRef": "episodes/L03/predict-speed.md",
+      "simulationState": "setup-cars",
+      "options": [
+        {
+          "id": "four-times",
+          "text": {
+            "en": "Four times as much kinetic energy as the slower car."
+          }
+        },
+        {
+          "id": "two-times",
+          "text": {
+            "en": "Twice as much kinetic energy — double the speed, double the energy."
+          }
+        },
+        {
+          "id": "same-ke",
+          "text": {
+            "en": "The same kinetic energy, because both cars have the same mass."
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason-speed"
+    },
+    "reason-speed": {
+      "kind": "choice",
+      "storeAs": "reason",
+      "promptRef": "episodes/L03/reason-speed.md",
+      "simulationState": "setup-cars",
+      "options": [
+        {
+          "id": "more-speed-and-time",
+          "text": {
+            "en": "Starting at 2v takes more braking time while covering more distance each second, multiplying braking work beyond double."
+          }
+        },
+        {
+          "id": "doubles-with-speed",
+          "text": {
+            "en": "Kinetic energy rises in direct proportion to speed, so 2v gives twice the energy."
+          },
+          "misconception": "ke-linear-in-speed"
+        },
+        {
+          "id": "same-car-same-energy",
+          "text": {
+            "en": "Identical cars with the same mass carry the same kinetic energy even at different speeds."
+          },
+          "misconception": "ke-independent-of-speed"
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet — let me test them with the brakes."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "stake-confidence"
+    },
+    "stake-confidence": {
+      "kind": "confidence",
+      "storeAs": "conf",
+      "promptRef": "episodes/L03/stake-confidence.md",
+      "simulationState": "setup-cars",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason": "doubles-with-speed",
+            "conf": "high"
+          },
+          "next": "refute-linear"
+        },
+        {
+          "when": {
+            "reason": "same-car-same-energy",
+            "conf": "high"
+          },
+          "next": "refute-same"
+        },
+        {
+          "when": {
+            "reason": {
+              "in": [
+                "doubles-with-speed",
+                "same-car-same-energy"
+              ]
+            }
+          },
+          "next": "narrow-probe"
+        }
+      ],
+      "default": "observe-brake"
+    },
+    "refute-linear": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/refute-linear.md",
+      "simulationState": "setup-cars",
+      "scaffold": "refutation",
+      "next": "observe-brake"
+    },
+    "refute-same": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/refute-same.md",
+      "simulationState": "setup-cars",
+      "scaffold": "refutation",
+      "next": "observe-brake"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/narrow-probe.md",
+      "simulationState": "setup-cars",
+      "scaffold": "narrowing",
+      "next": "observe-brake"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/setup-minimal.md",
+      "simulationState": "setup-cars",
+      "scaffold": "direct-explanation",
+      "next": "observe-brake"
+    },
+    "observe-brake": {
+      "kind": "observe",
+      "promptRef": "episodes/L03/observe-brake.md",
+      "simulationState": "observe-brake",
+      "requiredObservation": {
+        "control": "test",
+        "value": "v vs 2v",
+        "mode": "ever"
+      },
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@first.prediction": "four-times",
+            "@first.reason": "more-speed-and-time",
+            "@scaffoldCount": 0
+          },
+          "next": "order-why-four"
+        }
+      ],
+      "default": "revise-speed-energy"
+    },
+    "revise-speed-energy": {
+      "kind": "choice",
+      "storeAs": "revise-ke",
+      "promptRef": "episodes/L03/revise-speed-energy.md",
+      "simulationState": "brake-v-2v-locked",
+      "correctOptionId": "four-times",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "ke-linear-in-speed",
+        "ke-independent-of-speed"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on! Under identical brakes, 40 m vs 10 m means 4 times the braking work — so 2v carries 4 times the kinetic energy."
+      },
+      "incorrectFeedback": {
+        "en": "Check the stopping distances (10 m vs 40 m) and energy bars again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the braking-track results together before continuing."
+      },
+      "options": [
+        {
+          "id": "four-times",
+          "text": {
+            "en": "Four times as much — the 2v car slid 40 m (4 units) instead of 10 m (1 unit)."
+          }
+        },
+        {
+          "id": "only-doubles",
+          "text": {
+            "en": "Twice as much — doubling speed simply doubles kinetic energy."
+          },
+          "misconception": "ke-linear-in-speed",
+          "feedback": {
+            "en": "Look at the marks: 20 m would be double, yet the 2v car slid all the way to 40 m! Inspect the 1-sec steps next."
+          }
+        },
+        {
+          "id": "no-change",
+          "text": {
+            "en": "The same — identical cars always hold the same kinetic energy."
+          },
+          "misconception": "ke-independent-of-speed",
+          "feedback": {
+            "en": "The skid trails are completely different (10 m vs 40 m). Re-run v vs 2v and compare the two energy bars."
+          }
+        },
+        {
+          "id": "three-times",
+          "text": {
+            "en": "Three times as much kinetic energy."
+          },
+          "feedback": {
+            "en": "Compare 40 m with 10 m and check the right-hand orange energy bar: 40 m is four lengths of 10 m, not three."
+          }
+        }
+      ],
+      "next": "route-revise-ke"
+    },
+    "route-revise-ke": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-speed-energy": "correct"
+          },
+          "next": "order-why-four"
+        },
+        {
+          "when": {
+            "revise-ke": "only-doubles"
+          },
+          "next": "coach-steps-lab"
+        },
+        {
+          "when": {
+            "revise-ke": "no-change"
+          },
+          "next": "coach-same-speed-lab"
+        },
+        {
+          "when": {
+            "revise-ke": "three-times"
+          },
+          "next": "coach-three-explain"
+        }
+      ],
+      "default": "coach-steps-lab"
+    },
+    "coach-steps-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L03/coach-steps-lab.md",
+      "simulationState": "coach-steps",
+      "requiredObservation": {
+        "control": "test",
+        "value": "1-sec steps",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-speed-energy"
+    },
+    "coach-same-speed-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L03/coach-same-speed-lab.md",
+      "simulationState": "observe-brake",
+      "requiredObservation": {
+        "control": "test",
+        "value": "v vs 2v",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "next": "revise-speed-energy"
+    },
+    "coach-three-explain": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-three-explain.md",
+      "simulationState": "brake-v-2v-locked",
+      "scaffold": "direct-explanation",
+      "next": "revise-speed-energy"
+    },
+    "order-why-four": {
+      "kind": "order",
+      "storeAs": "why-four-chain",
+      "promptRef": "episodes/L03/order-why-four.md",
+      "simulationState": "steps-locked",
+      "items": [
+        {
+          "id": "twice-speed-starts",
+          "text": {
+            "en": "The 2v car starts braking moving twice as fast each second as the v car."
+          }
+        },
+        {
+          "id": "twice-time-brake",
+          "text": {
+            "en": "Under identical brakes, slowing down from 2v takes twice as many seconds (4 s vs 2 s)."
+          }
+        },
+        {
+          "id": "four-times-dist",
+          "text": {
+            "en": "Moving at double average speed for double the time covers 2 × 2 = 4 times the distance (40 m vs 10 m)."
+          }
+        },
+        {
+          "id": "four-times-ke",
+          "text": {
+            "en": "Four times the distance against the same braking force means 4 times the kinetic energy."
+          }
+        }
+      ],
+      "correctOrder": [
+        "twice-speed-starts",
+        "twice-time-brake",
+        "four-times-dist",
+        "four-times-ke"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "ke-linear-in-speed"
+      ],
+      "confirmFeedback": {
+        "en": "Exactly! Double speed gives double braking time at double average speed, multiplying distance and energy by 2 × 2 = 4."
+      },
+      "incorrectFeedback": {
+        "en": "Not quite in order. Start from 2v entering braking, then time to stop, then 4× distance, then 4× energy."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the four-times explanation together before moving on."
+      },
+      "next": "route-order-four"
+    },
+    "route-order-four": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.order-why-four": "correct"
+          },
+          "next": "multi-mass-vs-speed"
+        }
+      ],
+      "default": "coach-order-four"
+    },
+    "coach-order-four": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-order-four.md",
+      "simulationState": "steps-locked",
+      "scaffold": "direct-explanation",
+      "next": "order-why-four"
+    },
+    "multi-mass-vs-speed": {
+      "kind": "multi",
+      "storeAs": "mass-speed-rules",
+      "promptRef": "episodes/L03/multi-mass-vs-speed.md",
+      "simulationState": "brake-v-2v-locked",
+      "correctOptionIds": [
+        "double-speed-quad",
+        "double-mass-double"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "ke-linear-in-speed",
+        "ke-independent-of-speed"
+      ],
+      "confirmFeedback": {
+        "en": "Right! Doubling speed gives 4× kinetic energy, whereas doubling mass at speed v gives 2× kinetic energy."
+      },
+      "incorrectFeedback": {
+        "en": "Check how 2m at speed v compares with 1m at 2v on the braking track."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us summarize how speed and mass change kinetic energy."
+      },
+      "options": [
+        {
+          "id": "double-speed-quad",
+          "component": "double-speed-quad",
+          "text": {
+            "en": "At equal mass, doubling speed (2v) gives 4 times the kinetic energy."
+          }
+        },
+        {
+          "id": "double-mass-double",
+          "component": "double-mass-double",
+          "text": {
+            "en": "At equal speed v, doubling mass (2m) gives 2 times the kinetic energy."
+          }
+        },
+        {
+          "id": "double-mass-quad",
+          "component": "double-mass-quad",
+          "text": {
+            "en": "At equal speed v, doubling mass (2m) also gives 4 times the kinetic energy."
+          },
+          "misconception": "ke-mass-squared",
+          "feedback": {
+            "en": "Only speed is squared — mass is NOT squared! Select 2m at v in the track to compare 2 units against 4 units."
+          }
+        },
+        {
+          "id": "same-speed-same-ke",
+          "component": "same-speed-same-ke",
+          "text": {
+            "en": "Two cars at the same speed v always have equal kinetic energy even if mass doubles."
+          },
+          "misconception": "ke-speed-only",
+          "feedback": {
+            "en": "Mass counts too! Select 2m at v in the track to see how far double mass slides compared with 1m."
+          }
+        }
+      ],
+      "next": "route-multi-ke"
+    },
+    "route-multi-ke": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.multi-mass-vs-speed": "correct"
+          },
+          "next": "numeric-triple-speed"
+        },
+        {
+          "when": {
+            "@component.mass-speed-rules.double-mass-quad": "extra"
+          },
+          "next": "coach-mass-squared"
+        },
+        {
+          "when": {
+            "@component.mass-speed-rules.same-speed-same-ke": "extra"
+          },
+          "next": "coach-speed-only"
+        }
+      ],
+      "default": "coach-multi-missing"
+    },
+    "coach-mass-squared": {
+      "kind": "observe",
+      "promptRef": "episodes/L03/coach-mass-squared.md",
+      "simulationState": "coach-mass",
+      "requiredObservation": {
+        "control": "test",
+        "value": "2m at v",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "next": "multi-mass-vs-speed"
+    },
+    "coach-speed-only": {
+      "kind": "observe",
+      "promptRef": "episodes/L03/coach-speed-only.md",
+      "simulationState": "coach-mass",
+      "requiredObservation": {
+        "control": "test",
+        "value": "2m at v",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "next": "multi-mass-vs-speed"
+    },
+    "coach-multi-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-multi-missing.md",
+      "simulationState": "mass-locked",
+      "scaffold": "direct-explanation",
+      "next": "multi-mass-vs-speed"
+    },
+    "numeric-triple-speed": {
+      "kind": "numeric",
+      "storeAs": "triple-stop-dist",
+      "promptRef": "episodes/L03/numeric-triple-speed.md",
+      "simulationState": "brake-v-2v-locked",
+      "answer": 90,
+      "tolerance": 0.5,
+      "units": [
+        "m"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "ke-linear-in-speed",
+        "ke-independent-of-speed",
+        "ke-mass-squared",
+        "ke-speed-only"
+      ],
+      "confirmFeedback": {
+        "en": "Right! Triple speed (3v) means 3 squared = 9 times the stopping distance: 9 × 10 m = 90 m."
+      },
+      "incorrectFeedback": {
+        "en": "Remember 2v scaled by 2 × 2 = 4 (40 m). How does 3v scale?"
+      },
+      "exhaustedFeedback": {
+        "en": "At 3v, stopping distance scales by 3 squared = 9 times, giving 90 m. Let us summarize before moving on."
+      },
+      "wrongValues": [
+        {
+          "value": 30,
+          "tolerance": 0.5,
+          "misconception": "ke-linear-in-speed",
+          "feedback": {
+            "en": "30 m only triples 10 m, as if kinetic energy grew linearly with speed instead of as speed squared."
+          }
+        },
+        {
+          "value": 10,
+          "tolerance": 0.5,
+          "misconception": "ke-independent-of-speed",
+          "feedback": {
+            "en": "10 m ignores speed completely — even 2v already jumped to 40 m!"
+          }
+        },
+        {
+          "value": 60,
+          "tolerance": 0.5,
+          "feedback": {
+            "en": "60 m multiplies by 2 × 3 instead of squaring 3. Square the speed factor: 3 × 3 = 9 times 10 m."
+          }
+        }
+      ],
+      "next": "route-numeric-ke"
+    },
+    "route-numeric-ke": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.numeric-triple-speed": "correct"
+          },
+          "next": "route-finish"
+        },
+        {
+          "when": {
+            "triple-stop-dist": {
+              "gte": 29.5,
+              "lte": 30.5
+            }
+          },
+          "next": "coach-numeric-linear"
+        },
+        {
+          "when": {
+            "triple-stop-dist": {
+              "gte": 9.5,
+              "lte": 10.5
+            }
+          },
+          "next": "coach-numeric-same"
+        },
+        {
+          "when": {
+            "triple-stop-dist": {
+              "gte": 59.5,
+              "lte": 60.5
+            }
+          },
+          "next": "coach-numeric-six"
+        }
+      ],
+      "default": "coach-numeric-square"
+    },
+    "coach-numeric-linear": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-numeric-linear.md",
+      "simulationState": "steps-locked",
+      "scaffold": "direct-explanation",
+      "next": "numeric-triple-speed"
+    },
+    "coach-numeric-same": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-numeric-same.md",
+      "simulationState": "brake-v-2v-locked",
+      "scaffold": "direct-explanation",
+      "next": "numeric-triple-speed"
+    },
+    "coach-numeric-six": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-numeric-six.md",
+      "simulationState": "steps-locked",
+      "scaffold": "direct-explanation",
+      "next": "numeric-triple-speed"
+    },
+    "coach-numeric-square": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-numeric-square.md",
+      "simulationState": "steps-locked",
+      "scaffold": "direct-explanation",
+      "next": "numeric-triple-speed"
+    },
+    "route-finish": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/fallback-summary.md",
+      "simulationState": "steps-locked",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "summaryRef": "episodes/L03/exit-complete.md",
+      "simulationState": "steps-locked",
+      "outcome": "complete",
+      "evidence": [
+        {
+          "from": "numeric-triple-speed",
+          "skillId": "work-energy.ke-speed-squared"
+        },
+        {
+          "from": "multi-mass-vs-speed",
+          "skillId": "work-energy.ke-mass-linear"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "summaryRef": "episodes/L03/exit-supported.md",
+      "simulationState": "steps-locked",
+      "outcome": "supported",
+      "evidence": [
+        {
+          "from": "numeric-triple-speed",
+          "skillId": "work-energy.ke-speed-squared"
+        },
+        {
+          "from": "multi-mass-vs-speed",
+          "skillId": "work-energy.ke-mass-linear"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "summaryRef": "episodes/L03/exit-unresolved.md",
+      "simulationState": "steps-locked",
+      "outcome": "unresolved",
+      "evidence": [
+        {
+          "from": "numeric-triple-speed",
+          "skillId": "work-energy.ke-speed-squared"
+        },
+        {
+          "from": "multi-mass-vs-speed",
+          "skillId": "work-energy.ke-mass-linear"
+        }
+      ]
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "summaryRef": "episodes/L03/exit-skipped.md",
+      "simulationState": "setup-cars",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

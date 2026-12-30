@@ -1,0 +1,137 @@
+{
+  "type": "socratic-workbenches@1",
+  "workbenches": [
+    {
+      "id": "WaveOscillationBench",
+      "title": {
+        "en": "Sound Wave, Pitch-Loudness & Echo Lab"
+      },
+      "kitModule": "SimWave.js",
+      "modelBoundaries": {
+        "en": "Models Class 9 NCERT longitudinal sound waves in air/slinky, independent pitch (frequency) vs loudness (amplitude) at fixed medium speed, and 0.1 s echo distance."
+      },
+      "controls": {
+        "waveAction": {
+          "type": "enum",
+          "values": [
+            "single-pulse",
+            "propagate-wave",
+            "superpose-modes"
+          ],
+          "default": "single-pulse"
+        }
+      },
+      "presets": {
+        "echo-distance": {
+          "params": {
+            "waveAction": "single-pulse",
+            "scenarioMode": "echo-distance",
+            "wallDist": 6,
+            "mediumSpeed": 344
+          },
+          "interactiveControls": [
+            "waveAction"
+          ],
+          "observations": {
+            "waveAction": {
+              "single-pulse": {
+                "en": "Drag the brick wall or Wall Distance slider and watch the stopwatch reading t = 2d / v."
+              },
+              "propagate-wave": {
+                "en": "At d = 6 m, the 12 m round trip returns in 0.035 s (< 0.10 s), merging with the original clap."
+              },
+              "superpose-modes": {
+                "en": "Only when the wall is at least 17.2 m away does the reflected sound return after 0.10 s to be heard as a distinct echo!"
+              }
+            }
+          },
+          "sceneSrc": "simulations/L06/EchoCliffScene-17m.js",
+          "onInteractObserve": {
+            "control": "waveAction",
+            "value": "superpose-modes"
+          }
+        },
+        "explore": {
+          "params": {
+            "waveAction": "single-pulse"
+          },
+          "interactiveControls": [
+            "waveAction"
+          ],
+          "observations": {
+            "waveAction": {
+              "single-pulse": {
+                "en": "Tagged medium particles sit at equilibrium before disturbance arrives."
+              },
+              "propagate-wave": {
+                "en": "Wavefront advances at medium-controlled speed v = lambda * nu while tagged medium particles oscillate locally without net drift."
+              },
+              "superpose-modes": {
+                "en": "Two coherent waves or boundary reflections form nodes, antinodes, beats, or Young double-slit fringes."
+              }
+            }
+          }
+        },
+        "longitudinal-medium": {
+          "params": {
+            "waveAction": "single-pulse",
+            "scenarioMode": "longitudinal-medium",
+            "mediumKind": "piston-tube",
+            "waveT": 0.9
+          },
+          "interactiveControls": [
+            "waveAction"
+          ],
+          "observations": {
+            "waveAction": {
+              "single-pulse": {
+                "en": "Drag the wave time slider or click Advance Pulse to watch a compression pass the red tagged particle."
+              },
+              "propagate-wave": {
+                "en": "Compressions (C) and rarefactions (R) travel across the tube while the red particle oscillates locally around its dashed equilibrium line!"
+              },
+              "superpose-modes": {
+                "en": "Sound transfers energy through the medium without carrying air molecules across the room."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L02/BellJarScene.js",
+          "onInteractObserve": {
+            "control": "waveAction",
+            "value": "propagate-wave"
+          }
+        },
+        "pitch-loudness": {
+          "params": {
+            "waveAction": "single-pulse",
+            "scenarioMode": "pitch-loudness",
+            "freqHz": 300,
+            "ampLevel": 3,
+            "mediumSpeed": 344
+          },
+          "interactiveControls": [
+            "waveAction"
+          ],
+          "observations": {
+            "waveAction": {
+              "single-pulse": {
+                "en": "Drag the Frequency and Amplitude sliders separately to compare crest spacing, crest height, and wave speed."
+              },
+              "propagate-wave": {
+                "en": "Amplitude changes loudness (crest height) without changing frequency or speed; frequency changes pitch and wavelength while medium speed v stays fixed!"
+              },
+              "superpose-modes": {
+                "en": "In the same air at fixed temperature, loud and soft or high-pitch and low-pitch notes all travel at the same speed v = 344 m/s."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L05/AmplitudePitchLabScene.js",
+          "onInteractObserve": {
+            "control": "waveAction",
+            "value": "propagate-wave"
+          }
+        }
+      }
+    }
+  ]
+}

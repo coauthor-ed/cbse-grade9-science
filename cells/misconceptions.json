@@ -103,11 +103,11 @@
     {
       "id": "micro-milli-factor",
       "topic": "cell-structure",
-      "en": "mm and µm differ by 10 or 100, not 1000.",
-      "example": "0.1 mm is 1 µm.",
+      "en": "mm and \u00b5m differ by 10 or 100, not 1000.",
+      "example": "0.1 mm is 1 \u00b5m.",
       "card": {
-        "title": "A short step from mm to µm",
-        "killedBy": "The size scale: from 1 mm down to 1 µm is three ten-times steps, so 1 mm is 1000 µm."
+        "title": "A short step from mm to \u00b5m",
+        "killedBy": "The size scale: from 1 mm down to 1 \u00b5m is three ten-times steps, so 1 mm is 1000 \u00b5m."
       }
     },
     {
@@ -148,6 +148,76 @@
       "card": {
         "title": "Too hot for life",
         "killedBy": "Bacteria made of one cell live in the Puga hot springs."
+      }
+    },
+    {
+      "id": "equilibrium-means-stopped",
+      "topic": "membrane-transport",
+      "en": "Once water levels stop changing at balance, water particles stop crossing the membrane completely.",
+      "example": "When the levels stay steady, zero water particles cross the pores.",
+      "card": {
+        "title": "Stopped at balance",
+        "killedBy": "At balance, water still crosses the membrane equally in both directions every second."
+      }
+    },
+    {
+      "id": "mitosis-doubles-daughter",
+      "topic": "cell-division-mechanism",
+      "en": "Copying DNA before mitosis leaves each daughter cell with double the parent's chromosome number.",
+      "example": "Each daughter cell gets 8 chromosomes from a parent with 4.",
+      "card": {
+        "title": "Copying doubles each daughter",
+        "killedBy": "The joined copies separate during mitosis, sending one copy of each chromosome to each daughter cell."
+      }
+    },
+    {
+      "id": "mitosis-copy-after-works",
+      "topic": "cell-division-mechanism",
+      "en": "A cell can split its chromosomes in half first and each daughter cell can simply rebuild the missing chromosomes afterwards.",
+      "example": "Divide into 2 and 2 first, then grow back the missing 2 chromosomes.",
+      "card": {
+        "title": "Split first, rebuild later",
+        "killedBy": "A daughter cell with only half the chromosomes lacks the template needed to rebuild the missing instructions."
+      }
+    },
+    {
+      "id": "cells-multiply-time-by-cycle",
+      "topic": "cell-division-mechanism",
+      "en": "To find the number of division rounds, multiply total incubation time by the duration of one division cycle.",
+      "example": "8 hours times 2 hours per round gives 16 rounds.",
+      "card": {
+        "title": "Multiply time by cycle",
+        "killedBy": "Each round takes 2 hours, so 16 rounds would take 32 hours, not 8 hours."
+      }
+    },
+    {
+      "id": "cells-subtract-cycle-from-time",
+      "topic": "cell-division-mechanism",
+      "en": "To find the number of division rounds, subtract one cycle duration from the total incubation time.",
+      "example": "8 hours minus 2 hours gives 6 rounds.",
+      "card": {
+        "title": "Subtract cycle from time",
+        "killedBy": "Subtracting leaves remaining hours after one round; counting rounds requires dividing total time by cycle length."
+      }
+    },
+    {
+      "id": "cells-linear-doubling",
+      "topic": "cell-division-mechanism",
+      "en": "Repeated mitotic doubling grows linearly as 2 times the number of rounds instead of exponentially as 2 raised to the number of rounds.",
+      "example": "3 cells after 4 rounds gives 3 times 2 times 4 equals 24 cells.",
+      "card": {
+        "title": "Linear doubling",
+        "killedBy": "Every new daughter cell also divides in the next round, so 4 rounds multiply the starter count by 16, not 8."
+      }
+    },
+    {
+      "id": "cells-add-growth-factor",
+      "topic": "cell-division-mechanism",
+      "en": "Add the doubling factor 2^k to the starter cell count instead of multiplying every starter cell by 2^k.",
+      "example": "3 starter cells plus 16 gives 19 cells.",
+      "card": {
+        "title": "Add the growth factor",
+        "killedBy": "Each of the 3 starter cells independently doubles 4 times into 16 cells, giving 48 cells in total."
       }
     }
   ]

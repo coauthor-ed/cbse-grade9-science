@@ -5,7 +5,7 @@
 
 The thin band vibrates more times each second: it has a higher frequency.
 
-We hear frequency as **pitch**. A higher frequency gives a higher, shriller pitch. So the answer is b.
+We hear frequency as **pitch**. A higher frequency gives a higher, shriller pitch.
 
 <!-- STEP -->
 ## High and low

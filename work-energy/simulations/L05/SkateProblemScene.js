@@ -486,12 +486,18 @@ export class SkateProblemScene extends SimScene {
       };
       const show = settled && ghost.x < X_END - 1;
       const onRamp = show && ghost.x > RAMP0 && heightAt(T, ghost.x) > 0.05;   // stopped on ramp 2: its height is the reading, not a speed
-      if (onRamp) pill(ctx, c, `really: stops at ${fmt1(heightAt(T, ghost.x))} m`, ghost.x - 92, gy - 6, { bg: c.label, size: 21 });
-      else pill(ctx, c, show ? `really: ${sp(v.ghost.rules, ghost)}` : 'really', ghost.x, gy - (near ? 126 : 92), { bg: c.label, size: 21 });
+      const cardFloor = 196;
+      const gyPill = onRamp ? Math.max(cardFloor, gy - 6) : Math.max(cardFloor, gy - (near ? 126 : 92));
+      if (onRamp) pill(ctx, c, `really: stops at ${fmt1(heightAt(T, ghost.x))} m`, ghost.x - 92, gyPill, { bg: c.label, size: 21 });
+      else pill(ctx, c, show ? `really: ${sp(v.ghost.rules, ghost)}` : 'really', ghost.x, gyPill, { bg: c.label, size: 21 });
       const mine = overTop ? 'your method: over the top' : show && !onRamp ? `your method: ${sp(v.real.rules || TRUE_RULES, real)}` : 'your method';
       // over the top, the learner's trolley sits on the far ground: its pill goes under it, clear of the ramp
       if (overTop) pill(ctx, c, mine, X_END + 32, GROUND_Y + 40, { bg: c.gold, size: 21 });
-      else pill(ctx, c, mine, real.x, ry - 92, { bg: c.gold, size: 21 });
+      else {
+        let ryPill = Math.max(cardFloor, ry - 92);
+        if (Math.abs(ryPill - gyPill) < 38 && Math.abs(real.x - ghost.x) < 180) ryPill = gyPill + 40;
+        pill(ctx, c, mine, real.x, ryPill, { bg: c.gold, size: 21 });
+      }
     }
     if (cmp) {
       const Tc = v.cmpWorld.T;

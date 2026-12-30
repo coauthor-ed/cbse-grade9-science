@@ -1,0 +1,632 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "phys.c09.ch11.echo-17m.check.v1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch11.echo-persistence-minimum-distance-17m",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch11.echo-persistence-minimum-distance-17m.check",
+      "variantId": "v1",
+      "skills": [
+        "phys.c09.ch11.echo-persistence-minimum-distance-17m"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "You shout near a hard wall. At spot 1 the reflection returns in 0.06 s; at spot 2 it returns in 1.2 s. Where do you hear a distinct separate echo?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Only at spot 2 (1.2 s >= 0.1 s persistence time of the human ear)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "At both spots because both walls are hard and reflect sound strongly"
+                },
+                "misconceptionId": "phys.mc.c09-small-classroom-produces-distinct-echo"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Only at spot 1 because the nearer wall gives a louder reflection"
+                },
+                "misconceptionId": "phys.mc.c09-small-classroom-produces-distinct-echo"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare each arrival gap (0.06 s and 1.2 s) against the 0.10 s persistence of hearing."
+            },
+            "concreteScaffold": {
+              "en": "0.06 s < 0.10 s merges with your shout; 1.2 s >= 0.10 s is heard as a separate echo."
+            },
+            "conciseExplanation": {
+              "en": "A reflection is heard as a distinct echo only when it arrives at least 0.1 s after the original sound."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What is the minimum time gap needed to hear two sounds separately?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "0.1 s"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "0.01 s"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "WaveOscillationBench",
+        "presetId": "echo-distance",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Comparing 0.06 s vs 1.2 s Wall Reflection",
+          "wallDist": 10,
+          "mediumSpeed": 344
+        },
+        "revealAction": "superpose-modes"
+      }
+    },
+    {
+      "id": "phys.c09.ch11.echo-17m.check.v2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch11.echo-persistence-minimum-distance-17m",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch11.echo-persistence-minimum-distance-17m.check",
+      "variantId": "v2",
+      "skills": [
+        "phys.c09.ch11.echo-persistence-minimum-distance-17m"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Inside a small room, a reflected sound returns to your ear 0.04 s after the original clap. Is this heard as a distinct echo or reverberation?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Reverberation — 0.04 s is less than 0.1 s, so it blends into the original clap"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "A distinct echo because the sound bounced off a hard wall"
+                },
+                "misconceptionId": "phys.mc.c09-small-classroom-produces-distinct-echo"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "Neither — reflected sound cannot be heard inside a room"
+                },
+                "misconceptionId": "phys.mc.c09-small-classroom-produces-distinct-echo"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check whether 0.04 s is greater than or less than 0.10 s (roughly 17.2 m minimum wall distance)."
+            },
+            "concreteScaffold": {
+              "en": "At 344 m/s, 0.04 s means the wall is only ~6.9 m away (< 17.2 m), so the reflection overlaps as reverberation."
+            },
+            "conciseExplanation": {
+              "en": "Sub-0.1 s reflections merge with the source sound to prolong it (reverberation) rather than forming a separate echo."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "In air at 344 m/s, what is the minimum wall distance for a distinct echo?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "About 17.2 m (34.4 m round trip)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "About 6 m"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "WaveOscillationBench",
+        "presetId": "echo-distance",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Small Room (d = 7 m -> t = 0.04 s): Echo or Reverberation?",
+          "wallDist": 7,
+          "mediumSpeed": 344
+        },
+        "revealAction": "superpose-modes"
+      }
+    },
+    {
+      "id": "phys.c09.ch11.echo-17m.check.v3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch11.echo-persistence-minimum-distance-17m",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch11.echo-persistence-minimum-distance-17m.check",
+      "variantId": "v3",
+      "skills": [
+        "phys.c09.ch11.echo-persistence-minimum-distance-17m"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "You clap facing a cliff 34.4 m away in air where sound travels at 344 m/s. After how many seconds do you hear the echo?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "0.20 s (round-trip distance 2d = 68.8 m divided by 344 m/s)"
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "0.10 s (forgetting the return leg of the round trip)"
+                },
+                "misconceptionId": "phys.mc.c09-small-classroom-produces-distinct-echo"
+              },
+              {
+                "id": "c",
+                "label": {
+                  "en": "No echo because 34.4 m is too close"
+                },
+                "misconceptionId": "phys.mc.c09-small-classroom-produces-distinct-echo"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Remember sound must travel TO the cliff AND BACK (total distance = 2d)."
+            },
+            "concreteScaffold": {
+              "en": "2d = 2 x 34.4 = 68.8 m; t = 68.8 / 344 = 0.20 s (>= 0.10 s, so a clear echo!)."
+            },
+            "conciseExplanation": {
+              "en": "Echo timing always uses the round-trip distance 2d = v t."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "When sound reflects from a cliff at distance d, what total distance does it travel?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "2d (out and back)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "d (one way)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "WaveOscillationBench",
+        "presetId": "echo-distance",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Cliff at 34.4 m: Round-Trip Echo Time",
+          "wallDist": 34,
+          "mediumSpeed": 344
+        },
+        "revealAction": "superpose-modes"
+      }
+    },
+    {
+      "id": "phys.c09.ch11.echo-17m.check.v4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch11.echo-persistence-minimum-distance-17m",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch11.echo-persistence-minimum-distance-17m.check",
+      "variantId": "v4",
+      "skills": [
+        "phys.c09.ch11.echo-persistence-minimum-distance-17m"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Explain why clapping inside a bare 6 m long classroom does NOT produce a distinct separate echo even though the walls are hard."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "phys.c09.ch11.echo-17m.sem.v4",
+              "prompt": "Explain why clapping inside a bare 6 m long classroom does NOT produce a distinct separate echo even though the walls are hard.",
+              "rubric": [
+                {
+                  "id": "roundtrip-time",
+                  "concept": "12 m round trip at 344 m/s takes ~0.035 s",
+                  "keywords": [
+                    "12",
+                    "344",
+                    "0.035",
+                    "0.1",
+                    "second"
+                  ],
+                  "weight": 0.55,
+                  "label": {
+                    "en": "0.1 s Auditory Persistence and Minimum Obstacle Distance d = v t / 2 ≈ 17.2 m for a Distinct Echo"
+                  },
+                  "description": {
+                    "en": "Explains 0.1 s Auditory Persistence and Minimum Obstacle Distance d = v t / 2 ≈ 17.2 m for a Distinct Echo"
+                  },
+                  "accepted": [
+                    "At 344 m/s, the 12 m round trip returns in 0.035 s (< 0.1 s ear persistence), so it merges with the clap instead of forming a distinct echo.",
+                    "Because sound travels at 344 m/s, a 6 m wall reflects sound back in 0.035 s, merging with the original clap.",
+                    "At 344 m/s, the 12 m round trip returns in 0.035 s, so it merges with the clap instead of forming a distinct echo."
+                  ],
+                  "probe": {
+                    "en": "Compute t = 2d / v for d = 6 m and v = 344 m/s, then compare with 0.1 s."
+                  }
+                },
+                {
+                  "id": "persistence",
+                  "concept": "Ear persistence is 0.1 s so reflection merges as reverberation",
+                  "keywords": [
+                    "0.1",
+                    "merge",
+                    "17",
+                    "reverberation",
+                    "persistence"
+                  ],
+                  "weight": 0.45,
+                  "label": {
+                    "en": "0.1 s Auditory Persistence and Minimum Obstacle Distance d = v t / 2 ≈ 17.2 m for a Distinct Echo"
+                  },
+                  "description": {
+                    "en": "Explains 0.1 s Auditory Persistence and Minimum Obstacle Distance d = v t / 2 ≈ 17.2 m for a Distinct Echo"
+                  },
+                  "accepted": [
+                    "At 344 m/s, the 12 m round trip returns in 0.035 s (< 0.1 s ear persistence), so it merges with the clap instead of forming a distinct echo.",
+                    "Because sound travels at 344 m/s, a 6 m wall reflects sound back in 0.035 s, merging with the original clap.",
+                    "At 344 m/s, the 12 m round trip returns in 0.035 s, so it merges with the clap instead of forming a distinct echo."
+                  ],
+                  "probe": {
+                    "en": "Compute t = 2d / v for d = 6 m and v = 344 m/s, then compare with 0.1 s."
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "At 344 m/s, the 12 m round trip returns in 0.035 s (< 0.1 s ear persistence), so it merges with the clap instead of forming a distinct echo."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-echo",
+                "label": {
+                  "en": "A 6 m bare room always gives a distinct echo because hard walls reflect sound strongly."
+                },
+                "misconceptionId": "phys.mc.c09-small-classroom-produces-distinct-echo"
+              },
+              {
+                "id": "fb-slow",
+                "label": {
+                  "en": "Air molecules travel too slowly to reach the 6 m wall and return."
+                },
+                "misconceptionId": "phys.mc.c09-sound-carries-air-molecules-to-listener"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I am not sure yet"
+                },
+                "dontKnow": true
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compute t = 2d / v for d = 6 m and v = 344 m/s, then compare with 0.1 s."
+            },
+            "concreteScaffold": {
+              "en": "2d = 12 m, t = 12 / 344 = 0.035 s, which is much less than 0.1 s (minimum d = 17.2 m)."
+            },
+            "conciseExplanation": {
+              "en": "Because sound travels at 344 m/s, a 6 m wall reflects sound back in 0.035 s, merging with the original clap."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Is 0.035 s long enough for the human ear to separate two sounds?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No (needs at least 0.10 s)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "WaveOscillationBench",
+        "presetId": "echo-distance",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Bare 6 m Classroom: Why No Distinct Echo?",
+          "wallDist": 6,
+          "mediumSpeed": 344
+        },
+        "revealAction": "superpose-modes"
+      }
+    },
+    {
+      "id": "phys.c09.ch11.echo-17m.fork",
+      "cellKind": "fork",
+      "forSkill": "phys.c09.ch11.echo-persistence-minimum-distance-17m",
+      "forMisconception": "phys.mc.c09-small-classroom-produces-distinct-echo",
+      "skills": [
+        "phys.c09.ch11.echo-persistence-minimum-distance-17m"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Let us pinpoint the snag on echoes in small rooms:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know a distinct echo needs t >= 0.1 s (d >= 17.2 m in air)."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "I thought any hard wall reflects sound strongly enough to produce a distinct separate echo."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "phys.mc.c09-small-classroom-produces-distinct-echo"
+                }
+              },
+              {
+                "id": "detour",
+                "label": {
+                  "en": "I am unsure how fast sound waves travel through air (344 m/s) over a round trip."
+                },
+                "route": {
+                  "action": "ESCALATE_ROOT",
+                  "targetMisconceptionId": "phys.mc.c09-sound-carries-air-molecules-to-listener",
+                  "targetSkillId": "phys.c09.sound.longitudinal-wave-relation",
+                  "edgeKind": "conceptual",
+                  "cost": 1.0,
+                  "callerContext": {
+                    "systemName": "6 m room reflection arrival time vs 0.1 s persistence",
+                    "contextNote": "tracking fast 344 m/s acoustic wave propagation over a 2d round trip"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch11.echo-17m.refute",
+      "cellKind": "refute",
+      "forSkill": "phys.c09.ch11.echo-persistence-minimum-distance-17m",
+      "forMisconception": "phys.mc.c09-small-classroom-produces-distinct-echo",
+      "skills": [
+        "phys.c09.ch11.echo-persistence-minimum-distance-17m"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply the 0.1 s persistence and d >= 17.2 m rule back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "In the wave lab, a hard brick wall stands 6 m from the clapping student (round trip 12 m at 344 m/s). Predict whether the stopwatch reads >= 0.10 s:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "p-echo",
+                "label": {
+                  "en": "Yes — it is >= 0.10 s so a distinct echo is heard"
+                }
+              },
+              {
+                "id": "p-reverb",
+                "label": {
+                  "en": "No — 12 / 344 = 0.035 s (< 0.10 s), so it blends into the clap"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the brick wall (or Wall Distance slider) from 6 m past 18 m in the wave lab and watch the stopwatch cross 0.10 s."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "WaveOscillationBench",
+            "presetId": "echo-distance",
+            "requiredObservations": [
+              {
+                "controlId": "waveAction",
+                "value": "superpose-modes"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "State the condition required to hear a distinct separate echo in air (v = 344 m/s)."
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "The reflected sound must return after at least 0.1 s, requiring a minimum wall distance d = v x 0.1 / 2 = 17.2 m."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Any bare room with hard walls produces a distinct echo regardless of wall distance."
+                },
+                "misconceptionId": "phys.mc.c09-small-classroom-produces-distinct-echo"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Look at the stopwatch at d = 6 m vs d = 18 m."
+            },
+            "concreteScaffold": {
+              "en": "At 6 m, t = 12/344 = 0.035 s < 0.10 s (no echo). At 18 m, t = 36/344 = 0.105 s >= 0.10 s (distinct echo)."
+            },
+            "conciseExplanation": {
+              "en": "Because sound travels at 344 m/s, the wall must be at least 17.2 m away for the 0.1 s gap."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If a wall is 10 m away in air (344 m/s), do you hear a distinct echo?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No (t = 0.058 s < 0.10 s)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

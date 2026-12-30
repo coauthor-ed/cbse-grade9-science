@@ -1,0 +1,479 @@
+{
+  "type": "socratic-skill-dag@1",
+  "skills": [
+    {
+      "id": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+      "title": {
+        "en": "Total Path Distance vs Shortest Directed Displacement (s \u2264 d)"
+      },
+      "ncertChapter": "c09-science-chapter-07",
+      "courseCrossLinks": [
+        "grade9/science/motion-and-forces",
+        "adv-grade9-science/sciadv-measurement"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "NumberLineBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "phys.c09.ch07.reference-origin-odometer-path-length",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that distance d sums every segment of path travelled (always positive for a moving body), whereas displacement s measures the shortest directed vector from initial to final position, satisfying |s| \u2264 d and vanishing to zero whenever a round trip returns to its start"
+        },
+        "validWhen": {
+          "en": "1D reversals, rectangular/perimeter walks, and circular-lap motions"
+        },
+        "dependsOnSkills": [
+          "phys.c09.ch07.reference-origin-odometer-path-length"
+        ],
+        "dependsOnSummary": {
+          "en": "Contrasts signed final-minus-initial coordinate change against cumulative unsigned path length."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.ch07.average-speed-harmonic-mean-equal-distance",
+      "title": {
+        "en": "Average Speed Total-Distance/Total-Time Rule vs Arithmetic Mean Trap"
+      },
+      "ncertChapter": "c09-science-chapter-07",
+      "courseCrossLinks": [
+        "grade9/science/motion-and-forces",
+        "adv-grade9-science/sciadv-measurement"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "FuncPlotBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+          "kind": "conceptual"
+        },
+        {
+          "skillId": "phys.c09.ch07.si-speed-unit-conversion-kmh-ms",
+          "kind": "math"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that average speed always equals total distance divided by total elapsed time (d_total / t_total), so covering equal out-and-back distances L at speeds v\u2081 and v\u2082 takes unequal times L/v\u2081 and L/v\u2082 and yields 2v\u2081v\u2082 / (v\u2081 + v\u2082), strictly less than (v\u2081 + v\u2082)/2"
+        },
+        "validWhen": {
+          "en": "multi-leg journeys where legs have specified distances rather than equal durations"
+        },
+        "dependsOnSkills": [
+          "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+          "phys.c09.ch07.si-speed-unit-conversion-kmh-ms"
+        ],
+        "dependsOnSummary": {
+          "en": "Computes elapsed time t_i = d_i / v_i per leg before dividing total distance by total time."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.kin.motion-graphs-slope-area",
+      "title": {
+        "en": "Displacement vs Distance and Velocity-Time Graph Slope/Area"
+      },
+      "ncertChapter": "c09-science-chapter-07",
+      "courseCrossLinks": [
+        "grade9/science/motion-and-forces",
+        "adv-grade9-science/sciadv-measurement"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "FuncPlotBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+          "kind": "conceptual"
+        },
+        {
+          "skillId": "phys.c09.ch07.signed-acceleration-and-retardation",
+          "kind": "conceptual"
+        },
+        {
+          "skillId": "math.c09.lineq.two-var-linear-locus",
+          "kind": "math"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that on a position\u2013time (s\u2013t) graph the slope \u0394s/\u0394t gives velocity while curve intersections mark equal position (overtaking, not equal speed), whereas on a velocity\u2013time (v\u2013t) graph the slope \u0394v/\u0394t gives acceleration and the enclosed area gives displacement"
+        },
+        "validWhen": {
+          "en": "interpreting piecewise-linear or smooth 1D s\u2013t and v\u2013t motion graphs"
+        },
+        "dependsOnSkills": [
+          "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+          "phys.c09.ch07.signed-acceleration-and-retardation",
+          "math.c09.lineq.two-var-linear-locus"
+        ],
+        "dependsOnSummary": {
+          "en": "Maps two-variable linear slope and geometric area onto s\u2013t velocity and v\u2013t acceleration/displacement."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.laws.net-force-and-action-reaction",
+      "title": {
+        "en": "Net Force for Acceleration and Two-Body Action-Reaction Pairs"
+      },
+      "ncertChapter": "c09-science-chapter-08",
+      "courseCrossLinks": [
+        "grade9/science/motion-and-forces"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "MechanicsApparatusBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "phys.c09.ch08.balanced-vs-unbalanced-forces-shape-velocity",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that constant velocity requires zero net force on the moving body (forward push merely equals opposing friction when cruising, and vanishes in frictionless space), whereas nonzero net force produces acceleration F_net = ma, and third-law action\u2013reaction forces act simultaneously on two different bodies"
+        },
+        "validWhen": {
+          "en": "Newtonian mechanics in inertial reference frames"
+        },
+        "dependsOnSkills": [
+          "phys.c09.ch08.balanced-vs-unbalanced-forces-shape-velocity"
+        ],
+        "dependsOnSummary": {
+          "en": "Unifies zero-net-force constant velocity, single-body net-force acceleration, and two-body interaction symmetry."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.ch08.action-reaction-two-bodies-non-cancellation",
+      "title": {
+        "en": "Why Equal-and-Opposite Action\u2013Reaction Pairs Never Cancel on One Body"
+      },
+      "ncertChapter": "c09-science-chapter-08",
+      "courseCrossLinks": [
+        "grade9/science/motion-and-forces"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "MechanicsApparatusBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "phys.c09.laws.net-force-and-action-reaction",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that action and reaction act on two distinct objects (e.g. foot pushes ground backward while ground pushes foot forward; cart pulls horse while horse pulls cart), so only the forces acting ON the cart determine the cart's acceleration and the pair never cancels in a single-body force sum"
+        },
+        "validWhen": {
+          "en": "isolating free-body forces for walking, rowing, gun-bullet recoil, or horse-cart acceleration"
+        },
+        "dependsOnSkills": [
+          "phys.c09.laws.net-force-and-action-reaction"
+        ],
+        "dependsOnSummary": {
+          "en": "Separates forces exerted BY a body from forces acting ON that body."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel",
+      "title": {
+        "en": "Equal Mutual Force Magnitude vs Unequal Accelerations in Truck\u2013Insect or Gun\u2013Bullet Pairs"
+      },
+      "ncertChapter": "c09-science-chapter-08",
+      "courseCrossLinks": [
+        "grade9/science/motion-and-forces"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "MechanicsApparatusBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "phys.c09.ch08.action-reaction-two-bodies-non-cancellation",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that when a massive truck collides with a tiny insect (or a heavy rifle fires a light bullet), both experience identical interaction force magnitude |F| and equal-and-opposite momentum change |\u0394p|, yet the smaller mass suffers a vastly larger acceleration a = F/m"
+        },
+        "validWhen": {
+          "en": "any two-body interaction between objects of very different masses"
+        },
+        "dependsOnSkills": [
+          "phys.c09.ch08.action-reaction-two-bodies-non-cancellation"
+        ],
+        "dependsOnSummary": {
+          "en": "Pairs third-law |F\u2081\u2082| = |F\u2082\u2081| symmetry with second-law a = F/m mass inversion."
+        }
+      }
+    },
+    {
+      "id": "math.c09.lineq.two-var-linear-locus",
+      "title": {
+        "en": "Two-Variable Linear Equation Slope-Intercept Locus"
+      },
+      "ncertChapter": "c09-mathematics-chapter-04",
+      "courseCrossLinks": [
+        "iter-2-courses/linear-equations"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "CartesianPlaneBench",
+        "preset": "compare"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that a single linear equation ax + by + c = 0 (with a, b not both zero) admits infinitely many ordered-pair solutions (x, y) whose plotted points form a unique straight line in the Cartesian plane"
+        },
+        "validWhen": {
+          "en": "characterising the full solution set of ax + by + c = 0 algebraically and geometrically"
+        },
+        "dependsOnSkills": [],
+        "dependsOnSummary": {
+          "en": "choosing any real x freely (when b \u2260 0) determines a unique y = (\u2212c \u2212 ax)/b along a constant-rate straight locus"
+        }
+      }
+    },
+    {
+      "id": "phys.c09.ch07.reference-origin-odometer-path-length",
+      "title": {
+        "en": "Reference Origin Specification and Odometer Path-Length Reading"
+      },
+      "ncertChapter": "c09-science-chapter-07",
+      "courseCrossLinks": [
+        "grade9/science/motion-and-forces",
+        "adv-grade9-science/sciadv-measurement"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "convention",
+      "instructionalTreatment": "exposition-retrieval",
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that describing an object's position requires specifying a fixed reference point (origin) and direction, while a vehicle's odometer accumulates total unsigned path length (distance) travelled rather than net displacement"
+        },
+        "validWhen": {
+          "en": "defining 1D or 2D motion frames and interpreting vehicle odometer readings"
+        },
+        "dependsOnSkills": [],
+        "dependsOnSummary": {
+          "en": "Uses a chosen coordinate origin to separate position coordinates from total path readings."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.ch07.si-speed-unit-conversion-kmh-ms",
+      "title": {
+        "en": "SI Kinematic Units and Converting km h\u207b\u00b9 \u2194 m s\u207b\u00b9 via Factor 5/18"
+      },
+      "ncertChapter": "c09-science-chapter-07",
+      "courseCrossLinks": [
+        "grade9/science/motion-and-forces",
+        "adv-grade9-science/sciadv-measurement"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "convention",
+      "instructionalTreatment": "exposition-retrieval",
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that SI units measure distance/displacement in m, speed/velocity in m s\u207b\u00b9, and acceleration in m s\u207b\u00b2, with 1 km h\u207b\u00b9 = 1000 m / 3600 s = (5/18) m s\u207b\u00b9 so all quantities must share consistent units before substituting into kinematic equations"
+        },
+        "validWhen": {
+          "en": "converting road/train speeds in km h\u207b\u00b9 to SI m s\u207b\u00b9 across kinematics, momentum, and energy problems"
+        },
+        "dependsOnSkills": [],
+        "dependsOnSummary": {
+          "en": "Applies unit-ratio cancellation (1000/3600 = 5/18) and negative time exponents."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.ch07.signed-acceleration-and-retardation",
+      "title": {
+        "en": "Rate of Change of Velocity a = (v \u2212 u)/t and Signed Retardation"
+      },
+      "ncertChapter": "c09-science-chapter-07",
+      "courseCrossLinks": [
+        "grade9/science/motion-and-forces",
+        "adv-grade9-science/sciadv-measurement"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "procedure",
+      "instructionalTreatment": "worked-fluency",
+      "workbench": {
+        "id": "MechanicsApparatusBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "phys.c09.ch07.si-speed-unit-conversion-kmh-ms",
+          "kind": "math"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that uniform acceleration equals a = (v \u2212 u)/t in m s\u207b\u00b2, taking a positive value when velocity increases in the chosen positive direction and a negative value (deceleration/retardation) when braking reduces positive velocity"
+        },
+        "validWhen": {
+          "en": "1D motion with constant rate of change of velocity"
+        },
+        "dependsOnSkills": [
+          "phys.c09.ch07.si-speed-unit-conversion-kmh-ms"
+        ],
+        "dependsOnSummary": {
+          "en": "Combines SI m s\u207b\u00b9 conversions with signed final-minus-initial velocity differences."
+        }
+      }
+    },
+    {
+      "id": "phys.c09.ch08.balanced-vs-unbalanced-forces-shape-velocity",
+      "title": {
+        "en": "Balanced Forces (Shape Deformation Only) vs Unbalanced Net Force (Velocity Change)"
+      },
+      "ncertChapter": "c09-science-chapter-08",
+      "courseCrossLinks": [
+        "grade9/science/motion-and-forces"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "convention",
+      "instructionalTreatment": "exposition-retrieval",
+      "requires": [
+        {
+          "skillId": "phys.c09.ch07.signed-acceleration-and-retardation",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that balanced equal-and-opposite forces acting on the same body give zero net force and cannot change its state of rest or uniform velocity (though squeezing can deform shape), whereas a non-zero unbalanced net force causes acceleration"
+        },
+        "validWhen": {
+          "en": "collinear pushes, pulls, and friction forces acting on a single body"
+        },
+        "dependsOnSkills": [
+          "phys.c09.ch07.signed-acceleration-and-retardation"
+        ],
+        "dependsOnSummary": {
+          "en": "Connects signed vector cancellation on one object to zero vs non-zero acceleration."
+        }
+      }
+    },
+    {
+      "id": "phys.c11.kin.instantaneous-derivative-slope",
+      "title": {
+        "en": "Instantaneous Velocity as Derivative ds/dt (Class 11 Bridge)"
+      },
+      "fidelityTier": 2,
+      "knowledgeType": "convention",
+      "instructionalTreatment": "exposition-retrieval",
+      "requires": [
+        {
+          "skillId": "phys.c09.kin.motion-graphs-slope-area",
+          "kind": "notation",
+          "cost": 0.5
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "instantaneous velocity on a curved s-t graph is the tangent slope ds/dt, extending the Class 9 straight-line slope rule"
+        },
+        "validWhen": {
+          "en": "transitioning from Class 9 uniform-motion graphs to Class 11 calculus kinematics"
+        },
+        "dependsOnSkills": [
+          "phys.c09.kin.motion-graphs-slope-area"
+        ],
+        "dependsOnSummary": {
+          "en": "motion graphs slope and area interpretation"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "q-bank-095",
+  "type": "numeric-value@1",
+  "skills": [
+    "work-energy.mechanical-energy-conservation"
+  ],
+  "difficulty": "medium",
+  "topicId": "conservation-mechanical-energy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A pendulum starts from rest with $U = 120\\ \\mathrm{J}$ (no air). Partway down, $U = 45\\ \\mathrm{J}$. Find $K$ in joules."
+  },
+  "expectedValue": 75,
+  "tolerance": 0.5,
+  "unit": "J",
+  "explanation": {
+    "en": "With no air drag or friction, $K + U = 120\\ \\mathrm{J}$ everywhere. Thus $K = 120 - 45 = 75\\ \\mathrm{J}$."
+  },
+  "hints": [
+    {
+      "en": "Subtract the remaining potential energy from the starting total $120\\ \\mathrm{J}$."
+    }
+  ],
+  "tags": [
+    "conservation-mechanical-energy",
+    "pendulum"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  },
+  "wrongValues": [
+    {
+      "value": 45,
+      "tolerance": 0.5,
+      "misconception": "energy-used-up",
+      "feedback": {
+        "en": "$45\\ \\mathrm{J}$ leaves $K + U = 90\\ \\mathrm{J}$, as if $30\\ \\mathrm{J}$ vanished! Without friction, $K + U$ stays $120\\ \\mathrm{J}$."
+      }
+    },
+    {
+      "value": 120,
+      "tolerance": 0.5,
+      "misconception": "ke-created-from-nothing",
+      "feedback": {
+        "en": "$120\\ \\mathrm{J}$ plus $U = 45\\ \\mathrm{J}$ would exceed the starting $120\\ \\mathrm{J}$. Subtract $45\\ \\mathrm{J}$ from $120\\ \\mathrm{J}$."
+      }
+    },
+    {
+      "value": 165,
+      "tolerance": 0.5,
+      "feedback": {
+        "en": "$165\\ \\mathrm{J}$ adds $120 + 45$ instead of subtracting remaining $U$ from $120\\ \\mathrm{J}$."
+      }
+    }
+  ]
+}

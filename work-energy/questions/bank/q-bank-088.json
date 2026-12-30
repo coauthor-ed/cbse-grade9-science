@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-088",
+  "type": "mcq-single@2",
+  "skills": [
+    "work-energy.work-requires-displacement"
+  ],
+  "difficulty": "easy",
+  "topicId": "work-constant-force",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A helper presses a stalled car with $300\\ \\mathrm{N}$ for $8$ minutes, yet its tyres stay still. What work does his push do on it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$2400\\ \\mathrm{J}$ (long push)"
+      },
+      "isCorrect": false,
+      "misconception": "longer-means-more-work",
+      "feedback": {
+        "en": "Pushing longer tires your muscles inside, yet the car never moved ($s = 0$), so work on the car stays zero."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$300\\ \\mathrm{J}$ (hard force)"
+      },
+      "isCorrect": false,
+      "misconception": "work-without-motion",
+      "feedback": {
+        "en": "Strong effort without movement still gives $s = 0\\ \\mathrm{m}$, so $W = 300 \\times 0 = 0\\ \\mathrm{J}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$0\\ \\mathrm{J}$ on the car"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$37.5\\ \\mathrm{J}$ per min"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Work is force times displacement, not force divided by time. With $s = 0\\ \\mathrm{m}$, work is $0\\ \\mathrm{J}$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Even when the helper presses for $8$ minutes with $300\\ \\mathrm{N}$, the car moves $0\\ \\mathrm{m}$. By $W = Fs = 300 \\times 0 = 0\\ \\mathrm{J}$, the push does zero work on the car, though his muscles use energy."
+  },
+  "hints": [
+    {
+      "en": "Did the stalled car shift from its spot while he pushed?"
+    }
+  ],
+  "tags": [
+    "work-definition",
+    "zero-work"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

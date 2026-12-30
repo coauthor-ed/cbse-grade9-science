@@ -185,6 +185,94 @@
         "title": "Like-its-ingredients idea",
         "killedBy": "Sodium reacts fiercely with water and chlorine is a poisonous gas, yet salt is neither, so a compound has properties of its own."
       }
+    },
+    {
+      "id": "atom-always-neutral",
+      "en": "An atom stays neutral (charge 0) even after losing or gaining an electron",
+      "card": {
+        "title": "Always-neutral atom",
+        "killedBy": "An atom is neutral only when protons and electrons are equal; once sodium loses an electron (11p⁺, 10e⁻), its charge is +1."
+      }
+    },
+    {
+      "id": "gaining-electron-makes-positive",
+      "en": "Gaining an electron gives an atom a positive charge",
+      "card": {
+        "title": "Gain-a-plus idea",
+        "killedBy": "Each electron carries a negative charge, so chlorine gaining one has 17 protons and 18 electrons, giving Cl⁻ (−1), not Cl⁺."
+      }
+    },
+    {
+      "id": "ratio-inverted-for-mass",
+      "en": "Inverting a compound's fixed mass ratio still gives the reacting mass of the second element",
+      "card": {
+        "title": "Flipped-ratio idea",
+        "killedBy": "In carbon dioxide, 3 g of carbon combines with 8 g of oxygen, so 6 g of carbon needs 6 × (8/3) = 16 g of oxygen, not 6 × (3/8) = 2.25 g."
+      }
+    },
+    {
+      "id": "one-to-one-mass-subtraction",
+      "en": "Subtracting one reactant's mass directly from the other's starting mass gives the leftover excess",
+      "card": {
+        "title": "Gram-for-gram subtraction",
+        "killedBy": "Elements combine in a compound's fixed mass ratio rather than 1:1 by mass; subtracting 6 g of carbon from 25 g of oxygen ignores that 16 g of oxygen actually reacted."
+      }
+    },
+    {
+      "id": "no-excess-leftover",
+      "en": "All of an excess reactant is consumed in a reaction so zero mass remains unreacted",
+      "card": {
+        "title": "Nothing-left-over idea",
+        "killedBy": "On a sealed balance, 6 g of carbon and 25 g of oxygen start at 31 g; only 22 g of carbon dioxide forms, so the remaining 9 g must stay as unreacted oxygen."
+      }
+    },
+    {
+      "id": "isotope-abundance-not-complemented",
+      "en": "Using the lighter isotope's given percentage directly as the abundance of the heavier isotope",
+      "card": {
+        "title": "Same-share idea",
+        "killedBy": "In a two-isotope sample, the two percentage abundances must add up to 100%, so if 20% of the atoms are boron-10, the remaining 80% are boron-11."
+      }
+    },
+    {
+      "id": "isotopes-assumed-equal-abundance",
+      "en": "Assuming two natural isotopes always occur in an equal 50-50 proportion",
+      "card": {
+        "title": "Always 50-50 idea",
+        "killedBy": "Natural isotopes rarely occur in equal shares; in boron, 20% of atoms are boron-10 and 80% are boron-11, not 50% each."
+      }
+    },
+    {
+      "id": "isotope-abundances-swapped",
+      "en": "Multiplying each isotope's mass by the other isotope's percentage abundance",
+      "card": {
+        "title": "Swapped-shares idea",
+        "killedBy": "Each isotope's mass must be multiplied by its own count of atoms; swapping 20% and 80% turns boron's 100-atom mass from 1080 u into 1020 u."
+      }
+    },
+    {
+      "id": "isotope-mass-not-multiplied-by-count",
+      "en": "Adding one atom's mass number directly instead of multiplying by how many atoms of that isotope are present",
+      "card": {
+        "title": "Single-atom shortcut",
+        "killedBy": "In a 100-atom sample with 20 lighter atoms of mass 10 u, those atoms contribute 20 × 10 = 200 u together, not just 10 u."
+      }
+    },
+    {
+      "id": "simple-average-for-atomic-mass",
+      "en": "Taking the simple unweighted mean of isotope mass numbers as the element's atomic mass",
+      "card": {
+        "title": "Simple-mean idea",
+        "killedBy": "The simple mean of 10 u and 11 u is 10.5 u, but because 80% of boron atoms are boron-11, the weighted average is pulled up to 10.8 u."
+      }
+    },
+    {
+      "id": "divide-by-isotope-count-not-atoms",
+      "en": "Dividing the total mass of 100 sample atoms by the number of isotopes (2) instead of the total number of atoms (100)",
+      "card": {
+        "title": "Divide-by-two-isotopes idea",
+        "killedBy": "Dividing the 100-atom mass of 1080 u by 2 gives 540 u—the mass of 50 atoms—whereas dividing by all 100 atoms gives 10.8 u per atom."
+      }
     }
   ]
 }

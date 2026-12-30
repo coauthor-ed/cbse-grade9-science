@@ -1,0 +1,629 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "chem.c09.ch03.closed-mass.fork",
+      "cellKind": "fork",
+      "forSkill": "chem.c09.ch03.closed-system-mass-conservation-precipitation",
+      "forMisconception": "chem.mc.c09-gas-escape-violates-mass-conservation",
+      "skills": [
+        "chem.c09.ch03.closed-system-mass-conservation-precipitation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Why did the open beaker or flask weigh less after reaction?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "I forgot to include the mass of escaped gases."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "Burning or fizzing destroys matter, violating conservation of mass."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "chem.mc.c09-gas-escape-violates-mass-conservation"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem.c09.ch03.closed-mass.refute",
+      "cellKind": "refute",
+      "forSkill": "chem.c09.ch03.closed-system-mass-conservation-precipitation",
+      "forMisconception": "chem.mc.c09-gas-escape-violates-mass-conservation",
+      "skills": [
+        "chem.c09.ch03.closed-system-mass-conservation-precipitation"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Returning to {{systemName}}: apply No — mass is always conserved; the missing mass simply escaped as gas into the surroundings."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "10 g of ethanol burns completely in an open beaker until the beaker looks empty. What happened to the 10 g of matter?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "c1",
+                "label": {
+                  "en": "It was destroyed into nothing."
+                }
+              },
+              {
+                "id": "c2",
+                "label": {
+                  "en": "It combined with oxygen to form invisible CO2 and water vapour that escaped into the air."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the stopper down to seal the flask and compare the balance reading when gas cannot escape."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "ChemLabBench",
+            "presetId": "closed-mass-balance",
+            "requiredObservations": [
+              {
+                "controlId": "labAction",
+                "value": "add-reagent-or-stress"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "Does an open reaction losing scale weight violate conservation of mass?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "No — mass is always conserved; the missing mass simply escaped as gas into the surroundings."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Yes — gases have zero mass."
+                },
+                "misconceptionId": "chem.mc.c09-gas-escape-violates-mass-conservation"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare open vs sealed flask on the digital scale."
+            },
+            "concreteScaffold": {
+              "en": "When sealed, total mass stays locked at 120.0 g."
+            },
+            "conciseExplanation": {
+              "en": "Law of Conservation of Mass holds for every chemical reaction when all reactants and products (including gases) are counted."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If 10 g ethanol burns in a sealed container with oxygen, does total mass change?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — total mass stays identical."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes — it drops to 0 g."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem.c09.ch03.closed-mass.check.at1",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch03.closed-system-mass-conservation-precipitation",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch03.closed-mass",
+      "variantId": "at1",
+      "skills": [
+        "chem.c09.ch03.closed-system-mass-conservation-precipitation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A student burns 10 g of ethanol in an open beaker and the beaker is left empty. Does this disprove conservation of mass?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "No — the products (CO2 and water vapour) escaped as gases; total mass of reactants equals total mass of products."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Yes — burning destroys liquid mass."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare open vs sealed flask on the digital scale."
+            },
+            "concreteScaffold": {
+              "en": "When sealed, total mass stays locked at 120.0 g."
+            },
+            "conciseExplanation": {
+              "en": "Law of Conservation of Mass holds for every chemical reaction when all reactants and products (including gases) are counted."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If 10 g ethanol burns in a sealed container with oxygen, does total mass change?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — total mass stays identical."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes — it drops to 0 g."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "ChemLabBench",
+        "presetId": "closed-mass-balance",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "corkFrac": 0.18,
+          "scenarioTitle": "Burning 10 g Ethanol: Open vs Sealed Conservation"
+        },
+        "revealAction": "equilibrium-readout"
+      }
+    },
+    {
+      "id": "chem.c09.ch03.closed-mass.check.extra1",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch03.closed-system-mass-conservation-precipitation",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch03.closed-mass",
+      "variantId": "extra1",
+      "skills": [
+        "chem.c09.ch03.closed-system-mass-conservation-precipitation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "If 10 g ethanol burns in a sealed container with oxygen, does total mass change?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "No — total mass stays identical."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Yes — it drops to 0 g."
+                },
+                "misconceptionId": "chem.mc.c09-gas-escape-violates-mass-conservation"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare open vs sealed flask on the digital scale."
+            },
+            "concreteScaffold": {
+              "en": "When sealed, total mass stays locked at 120.0 g."
+            },
+            "conciseExplanation": {
+              "en": "Law of Conservation of Mass holds for every chemical reaction when all reactants and products (including gases) are counted."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If 10 g ethanol burns in a sealed container with oxygen, does total mass change?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — total mass stays identical."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes — it drops to 0 g."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "ChemLabBench",
+        "presetId": "closed-mass-balance",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "equilibrium-readout"
+      }
+    },
+    {
+      "id": "chem.c09.ch03.closed-mass.check.extra2",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch03.closed-system-mass-conservation-precipitation",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch03.closed-mass",
+      "variantId": "extra2",
+      "skills": [
+        "chem.c09.ch03.closed-system-mass-conservation-precipitation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Quick check: If 10 g ethanol burns in a sealed container with oxygen, does total mass change?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "No — total mass stays identical."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Yes — it drops to 0 g."
+                },
+                "misconceptionId": "chem.mc.c09-gas-escape-violates-mass-conservation"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare open vs sealed flask on the digital scale."
+            },
+            "concreteScaffold": {
+              "en": "When sealed, total mass stays locked at 120.0 g."
+            },
+            "conciseExplanation": {
+              "en": "Law of Conservation of Mass holds for every chemical reaction when all reactants and products (including gases) are counted."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If 10 g ethanol burns in a sealed container with oxygen, does total mass change?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — total mass stays identical."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes — it drops to 0 g."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "ChemLabBench",
+        "presetId": "closed-mass-balance",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "equilibrium-readout"
+      }
+    },
+    {
+      "id": "chem.c09.ch03.closed-mass.check.sem",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch03.closed-system-mass-conservation-precipitation",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch03.closed-mass",
+      "variantId": "sem",
+      "skills": [
+        "chem.c09.ch03.closed-system-mass-conservation-precipitation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In your own words, explain the key principle behind Lavoisier Conservation of Mass in Closed vs Open Gas-Evolving Flasks."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "spec-chem-c09-ch03-closed-mass",
+              "prompt": "State the key Class 9 chemistry principle for this concept in one clear sentence.",
+              "rubric": [
+                {
+                  "id": "r1",
+                  "description": {
+                    "en": "Explains Lavoisier Conservation of Mass in Closed vs Open Gas-Evolving Flasks"
+                  },
+                  "keywords": [
+                    "constant",
+                    "latent",
+                    "surface",
+                    "mixture",
+                    "solution",
+                    "colloid",
+                    "conserved",
+                    "ratio",
+                    "bracket",
+                    "shell",
+                    "8",
+                    "neutron",
+                    "proton",
+                    "valency"
+                  ],
+                  "label": {
+                    "en": "Lavoisier Conservation of Mass in Closed vs Open Gas-Evolving Flasks"
+                  },
+                  "accepted": [
+                    "Law of Conservation of Mass holds for every chemical reaction when all reactants and products (including gases) are counted.",
+                    "Law of Conservation of Mass holds for every chemical reaction when all reactants and products are counted.",
+                    "constant latent surface mixture solution colloid"
+                  ],
+                  "probe": {
+                    "en": "Compare open vs sealed flask on the digital scale."
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "Law of Conservation of Mass holds for every chemical reaction when all reactants and products (including gases) are counted."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-mc",
+                "label": {
+                  "en": "Burning or fizzing destroys matter, violating conservation of mass."
+                },
+                "misconceptionId": "chem.mc.c09-gas-escape-violates-mass-conservation"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I am not sure yet — walk me through it."
+                }
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare open vs sealed flask on the digital scale."
+            },
+            "concreteScaffold": {
+              "en": "When sealed, total mass stays locked at 120.0 g."
+            },
+            "conciseExplanation": {
+              "en": "Law of Conservation of Mass holds for every chemical reaction when all reactants and products (including gases) are counted."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If 10 g ethanol burns in a sealed container with oxygen, does total mass change?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — total mass stays identical."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes — it drops to 0 g."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "ChemLabBench",
+        "presetId": "closed-mass-balance",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "equilibrium-readout"
+      }
+    },
+    {
+      "id": "chem.c09.ch03.closed-mass.edge",
+      "cellKind": "edge-case",
+      "forSkill": "chem.c09.ch03.closed-system-mass-conservation-precipitation",
+      "forMisconception": null,
+      "skills": [
+        "chem.c09.ch03.closed-system-mass-conservation-precipitation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "When iron rusts in open air, the rusted nail weighs MORE than the original nail. Why?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Oxygen from the air combined chemically with the iron, adding its mass."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Rust creates new atoms from nothing."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare open vs sealed flask on the digital scale."
+            },
+            "concreteScaffold": {
+              "en": "When sealed, total mass stays locked at 120.0 g."
+            },
+            "conciseExplanation": {
+              "en": "Law of Conservation of Mass holds for every chemical reaction when all reactants and products (including gases) are counted."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If 10 g ethanol burns in a sealed container with oxygen, does total mass change?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — total mass stays identical."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes — it drops to 0 g."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

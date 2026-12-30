@@ -1,0 +1,83 @@
+{
+  "id": "q-bank-147",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "first-law-and-inertia",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 50,
+  "skills": [
+    "motion.zero-net-force-constant-velocity",
+    "motion.vertical-balance-zero-net"
+  ],
+  "stem": {
+    "en": "A 12 N brass puck glides straight across a frictionless air table at 5 m/s (upward air push = 12 N, sideways push = 0 N). What happens over the next 4 s?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Slows down and stops without push"
+      },
+      "isCorrect": false,
+      "misconception": "force-needed-to-keep-moving",
+      "feedback": {
+        "en": "With zero friction and zero sideways push, nothing opposes its motion, so it does not run out of speed."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Speeds up past 5 m/s with no drag"
+      },
+      "isCorrect": false,
+      "misconception": "no-friction-speeds-up",
+      "feedback": {
+        "en": "Speeding up needs an unbalanced forward force; removing friction only leaves 0 N horizontal force."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Weight pulls it down to rest"
+      },
+      "isCorrect": false,
+      "misconception": "weight-acts-as-net-force",
+      "feedback": {
+        "en": "The 12 N upward air push balances the 12 N downward weight, so the vertical net force is 0 N."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Keeps moving straight at 5 m/s"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Vertical forces balance (12 N up = 12 N down) and horizontal forces are zero, so velocity stays 5 m/s."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The 12 N upward air push balances the 12 N downward weight, and no friction or sideways push acts. With zero net force, the puck keeps moving straight at 5 m/s."
+  },
+  "hints": [
+    {
+      "en": "Do the vertical forces cancel, and does any horizontal force act?"
+    }
+  ],
+  "tags": [
+    "first-law-of-motion",
+    "zero-net-force",
+    "balanced-forces"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

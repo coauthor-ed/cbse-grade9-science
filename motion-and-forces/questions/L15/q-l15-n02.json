@@ -95,5 +95,26 @@
       }
     }
   ],
-  "correctReasonId": "r1"
+  "correctReasonId": "r1",
+  "skills": [
+    "motion.mutual-gravity-pair",
+    "motion.equal-force-unequal-accel"
+  ],
+  "socraticRemediation": {
+    "packRef": "socratic-packs/motion-and-forces/pack.json",
+    "targetSkillId": "phys.c09.ch08.unequal-mass-collision-equal-force-unequal-accel",
+    "optionMisconceptions": {
+      "b": "phys.mc.c09-heavier-body-exerts-larger-collision-force",
+      "c": "phys.mc.c09-heavier-body-exerts-larger-collision-force"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-heavier-body-exerts-larger-collision-force",
+    "returnCheckCellId": "phys.c09.ch08.unequal-mass-collision.check.v2",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "FuncPlotBench": "simulations/workbenches/FuncPlotBench.js",
+      "NumberLineBench": "simulations/workbenches/NumberLineBench.js",
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js",
+      "CartesianPlaneBench": "simulations/workbenches/CartesianPlaneBench.js"
+    }
+  }
 }

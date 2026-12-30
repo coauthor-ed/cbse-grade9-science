@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-077",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch3",
+  "topicId": "division-of-labour-and-tissue",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "estimatedTimeSec": 65,
+  "skills": [
+    "tissues.division-of-labour-tissues"
+  ],
+  "stem": {
+    "en": "A microscope slide shows muscle cells, nerve cells, and skin cells scattered randomly in a loose heap with no shared job. Why is this heap NOT a single tissue?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A tissue must be a group of similar cells working together on one specific job."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It is a tissue, because any cluster of cells sitting in one place counts as a tissue."
+      },
+      "isCorrect": false,
+      "misconception": "tis-tissue-any-cell-mix",
+      "feedback": {
+        "en": "Unlike cells scattered together without a shared job do not form a tissue; a tissue consists of similar cells sharing one function."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It only needs more cells in the heap to become a working tissue."
+      },
+      "isCorrect": false,
+      "misconception": "tis-cell-count-decides",
+      "feedback": {
+        "en": "Cell count does not make a tissue; similar structure and a shared specific function do."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It fails only because each cell is not trying to do all three jobs at once."
+      },
+      "isCorrect": false,
+      "misconception": "tis-every-cell-every-job",
+      "feedback": {
+        "en": "Having every cell do every job removes division of labour; tissues work because similar cells specialize in one job."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A tissue is defined as a group of similar cells that work together to perform a specific function. A random mix of different cell types working alone is not a tissue."
+  },
+  "hints": [
+    {
+      "en": "Check both parts of the definition of a tissue: cell similarity and shared job."
+    }
+  ],
+  "tags": [
+    "tissue-definition",
+    "division-of-labour"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

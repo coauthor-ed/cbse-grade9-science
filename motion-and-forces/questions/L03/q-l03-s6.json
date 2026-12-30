@@ -94,5 +94,22 @@
       }
     }
   ],
-  "correctReasonId": "r2"
+  "correctReasonId": "r2",
+  "socraticRemediation": {
+    "packRef": "socratic-packs/motion-and-forces/pack.json",
+    "targetSkillId": "phys.c09.ch07.distance-vs-signed-displacement-roundtrip",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-zero-displacement-means-body-never-moved",
+      "b": "phys.mc.c09-zero-displacement-means-body-never-moved"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-zero-displacement-means-body-never-moved",
+    "returnCheckCellId": "phys.c09.ch07.distance-displacement.check.v3",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "FuncPlotBench": "simulations/workbenches/FuncPlotBench.js",
+      "NumberLineBench": "simulations/workbenches/NumberLineBench.js",
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js",
+      "CartesianPlaneBench": "simulations/workbenches/CartesianPlaneBench.js"
+    }
+  }
 }

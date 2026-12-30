@@ -1,0 +1,479 @@
+{
+  "id": "q-l08-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "cell-division-mechanism",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Onion root-tip cell culture"
+  },
+  "stem": {
+    "en": "A school biology lab grows onion root-tip cells in a warm nutrient dish.\n\n- The dish starts with $N_0 = {{p.n0}}$ starter cells, each containing ${{p.chrom}}$ chromosomes.\n- Every cell divides by **mitosis** once every ${{p.tDiv}}$ hours.\n- The culture is incubated for a total of $T = {{p.T}}$ hours.\n\n> **Definitions:**\n> - $k$: complete division rounds during incubation.\n> - $N$: total cells in the dish at the end.\n> - $c_{\\text{out}}$: chromosomes inside one daughter cell."
+  },
+  "hero": {
+    "en": "Mitotic cell culture dish and division tracker"
+  },
+  "params": {
+    "n0": 3,
+    "tDiv": 2,
+    "T": 8,
+    "chrom": 16
+  },
+  "simulation": {
+    "src": "simulations/L08/CellCultureGrowthScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The dish starts with ${{p.n0}}$ onion root-tip cells in warm nutrient broth. Every cell completes one mitotic division every ${{p.tDiv}}$ hours over a total incubation of ${{p.T}}$ hours."
+      },
+      "ask": {
+        "en": "How do you find the number of complete division rounds $k$ during the incubation?"
+      },
+      "options": [
+        {
+          "id": "multiplyTimeByCycle",
+          "method": "multiplyTimeByCycle",
+          "kind": "trap",
+          "misconception": "cells-multiply-time-by-cycle",
+          "label": {
+            "en": "Multiply the total incubation time by the hours per division round"
+          },
+          "work": [
+            {
+              "en": "Take total time $T = {{p.T}}$ hours and cycle duration ${{p.tDiv}}$ hours"
+            },
+            {
+              "en": "Multiply them: ${{p.T}} \\times {{p.tDiv}} = {{claim.rounds}}$ rounds"
+            },
+            {
+              "en": "Claimed division rounds: ${{claim.rounds}}$ rounds"
+            }
+          ],
+          "result": {
+            "en": "It claims the culture completes ${{claim.rounds}}$ division rounds."
+          },
+          "contradiction": {
+            "en": "Each round takes ${{p.tDiv}}$ hours, so ${{claim.rounds}}$ rounds would require ${{claim.rounds}} \\times {{p.tDiv}}$ hours, far longer than ${{p.T}}$ hours. Splitting ${{p.T}}$ hours into ${{p.tDiv}}$-hour rounds gives $k = {{truth.rounds}}$ rounds."
+          }
+        },
+        {
+          "id": "divideTimeByCycle",
+          "method": "divideTimeByCycle",
+          "kind": "right",
+          "label": {
+            "en": "Divide the total incubation time by the hours per division round"
+          },
+          "work": [
+            {
+              "en": "Identify total incubation time $T = {{p.T}}$ hours and cycle time ${{p.tDiv}}$ hours"
+            },
+            {
+              "en": "Divide total time by one cycle: $k = {{p.T}} \\div {{p.tDiv}} = {{truth.rounds}}$ rounds"
+            },
+            {
+              "en": "Complete division rounds: $k = {{truth.rounds}}$ rounds"
+            }
+          ],
+          "result": {
+            "en": "The culture completes $k = {{truth.rounds}}$ division rounds during the incubation."
+          }
+        },
+        {
+          "id": "subtractCycleFromTime",
+          "method": "subtractCycleFromTime",
+          "kind": "trap",
+          "misconception": "cells-subtract-cycle-from-time",
+          "label": {
+            "en": "Subtract one division round's duration from the total incubation time"
+          },
+          "work": [
+            {
+              "en": "Take total time $T = {{p.T}}$ hours and one cycle duration ${{p.tDiv}}$ hours"
+            },
+            {
+              "en": "Subtract them: ${{p.T}} - {{p.tDiv}} = {{claim.rounds}}$ rounds"
+            },
+            {
+              "en": "Claimed division rounds: ${{claim.rounds}}$ rounds"
+            }
+          ],
+          "result": {
+            "en": "It claims the culture completes ${{claim.rounds}}$ division rounds."
+          },
+          "contradiction": {
+            "en": "Subtracting ${{p.tDiv}}$ hours from ${{p.T}}$ hours only leaves the remaining hours after the first round, not the number of ${{p.tDiv}}$-hour rounds. Dividing ${{p.T}}$ by ${{p.tDiv}}$ gives $k = {{truth.rounds}}$ rounds instead of ${{claim.rounds}}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "In each mitotic round, every cell in the dish splits into two daughter cells. Starting from ${{p.n0}}$ cells, the culture completes $k$ full rounds of division."
+      },
+      "ask": {
+        "en": "How do you find the total number of cells $N$ in the dish after $k$ rounds?"
+      },
+      "options": [
+        {
+          "id": "linearDoubling",
+          "method": "linearDoubling",
+          "kind": "trap",
+          "misconception": "cells-linear-doubling",
+          "label": {
+            "en": "Multiply the starter cell count by the product of two and the number of division rounds"
+          },
+          "work": [
+            {
+              "en": "Multiply ${{truth.two}}$ by the number of rounds: ${{truth.two}} \\times {{truth.rounds}} = {{truth.linearFactor}}$"
+            },
+            {
+              "en": "Multiply by starter cells: ${{p.n0}} \\times {{truth.linearFactor}} = {{claim.totalCells}}$ cells"
+            },
+            {
+              "en": "Claimed total cells: ${{claim.totalCells}}$ cells"
+            }
+          ],
+          "result": {
+            "en": "It claims the dish holds ${{claim.totalCells}}$ cells at the end."
+          },
+          "contradiction": {
+            "en": "Every daughter cell also divides in the next round, so each round multiplies the whole population by ${{truth.two}}$. After ${{truth.rounds}}$ rounds the factor is ${{truth.two}}^{ {{truth.rounds}} } = {{truth.growthFactor}}$, not ${{truth.two}} \\times {{truth.rounds}} = {{truth.linearFactor}}$, giving $N = {{truth.totalCells}}$ cells instead of ${{claim.totalCells}}$."
+          }
+        },
+        {
+          "id": "addPowerOfTwo",
+          "method": "addPowerOfTwo",
+          "kind": "trap",
+          "misconception": "cells-add-growth-factor",
+          "label": {
+            "en": "Add the doubling factor for $k$ rounds to the starter cell count"
+          },
+          "work": [
+            {
+              "en": "Compute the doubling factor: ${{truth.two}}^{ {{truth.rounds}} } = {{truth.growthFactor}}$"
+            },
+            {
+              "en": "Add to the starter cells: ${{p.n0}} + {{truth.growthFactor}} = {{claim.totalCells}}$ cells"
+            },
+            {
+              "en": "Claimed total cells: ${{claim.totalCells}}$ cells"
+            }
+          ],
+          "result": {
+            "en": "It claims the dish holds ${{claim.totalCells}}$ cells at the end."
+          },
+          "contradiction": {
+            "en": "Each of the ${{p.n0}}$ starter cells independently produces ${{truth.growthFactor}}$ descendants after ${{truth.rounds}}$ rounds. Adding ${{truth.growthFactor}}$ treats only one cell as multiplying, giving ${{claim.totalCells}}$ cells instead of ${{p.n0}} \\times {{truth.growthFactor}} = {{truth.totalCells}}$ cells."
+          }
+        },
+        {
+          "id": "exponentialDoubling",
+          "method": "exponentialDoubling",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the starter cell count by the doubling factor for $k$ rounds"
+          },
+          "work": [
+            {
+              "en": "Compute the doubling factor for ${{truth.rounds}}$ rounds: ${{truth.two}}^{ {{truth.rounds}} } = {{truth.growthFactor}}$"
+            },
+            {
+              "en": "Multiply by the starter cell count: $N = {{p.n0}} \\times {{truth.growthFactor}} = {{truth.totalCells}}$ cells"
+            },
+            {
+              "en": "Total cells in the dish: $N = {{truth.totalCells}}$ cells"
+            }
+          ],
+          "result": {
+            "en": "The dish holds $N = {{truth.totalCells}}$ cells after ${{truth.rounds}}$ rounds of mitosis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "Before each mitotic division, a cell copies its DNA so that every daughter cell can carry out all the jobs of the parent. Each starter onion cell has ${{p.chrom}}$ chromosomes."
+      },
+      "ask": {
+        "en": "How do you find the number of chromosomes $c_{\\text{out}}$ inside each daughter cell at the end?"
+      },
+      "options": [
+        {
+          "id": "mitosisKeepsFullSet",
+          "method": "mitosisKeepsFullSet",
+          "kind": "right",
+          "label": {
+            "en": "Keep the parent cell's full chromosome count in each daughter cell"
+          },
+          "work": [
+            {
+              "en": "Before mitosis, the cell copies its ${{p.chrom}}$ chromosomes to ${{truth.copiedChrom}}$ joined copies"
+            },
+            {
+              "en": "During division, one full copy goes to each daughter cell: ${{truth.copiedChrom}} \\div {{truth.two}} = {{truth.daughterChrom}}$"
+            },
+            {
+              "en": "Chromosomes per daughter cell: $c_{\\text{out}} = {{truth.daughterChrom}}$ chromosomes"
+            }
+          ],
+          "result": {
+            "en": "Every daughter cell keeps the full set of $c_{\\text{out}} = {{truth.daughterChrom}}$ chromosomes."
+          }
+        },
+        {
+          "id": "mitosisHalvesOnce",
+          "method": "mitosisHalvesOnce",
+          "kind": "trap",
+          "misconception": "cells-mitosis-halves",
+          "label": {
+            "en": "Halve the parent cell's chromosome count for each daughter cell"
+          },
+          "work": [
+            {
+              "en": "Take the parent cell's ${{p.chrom}}$ chromosomes"
+            },
+            {
+              "en": "Divide by ${{truth.two}}$: ${{p.chrom}} \\div {{truth.two}} = {{claim.daughterChrom}}$ chromosomes"
+            },
+            {
+              "en": "Claimed chromosomes per daughter cell: ${{claim.daughterChrom}}$ chromosomes"
+            }
+          ],
+          "result": {
+            "en": "It claims each daughter cell has ${{claim.daughterChrom}}$ chromosomes."
+          },
+          "contradiction": {
+            "en": "Halving chromosomes happens in meiosis (for gametes), not mitosis. In mitosis the cell copies its DNA before splitting, so every daughter cell keeps the full set of ${{truth.daughterChrom}}$ chromosomes rather than ${{claim.daughterChrom}}$."
+          }
+        },
+        {
+          "id": "mitosisDoublesCount",
+          "method": "mitosisDoublesCount",
+          "kind": "trap",
+          "misconception": "mitosis-doubles-daughter",
+          "label": {
+            "en": "Double the parent cell's chromosome count for each daughter cell"
+          },
+          "work": [
+            {
+              "en": "Take the parent cell's ${{p.chrom}}$ chromosomes"
+            },
+            {
+              "en": "Double them after DNA copying: ${{p.chrom}} \\times {{truth.two}} = {{claim.daughterChrom}}$ chromosomes"
+            },
+            {
+              "en": "Claimed chromosomes per daughter cell: ${{claim.daughterChrom}}$ chromosomes"
+            }
+          ],
+          "result": {
+            "en": "It claims each daughter cell has ${{claim.daughterChrom}}$ chromosomes."
+          },
+          "contradiction": {
+            "en": "DNA is copied before division so there are ${{truth.copiedChrom}}$ copies temporarily, but mitosis separates those copies between two daughter cells. Each daughter receives ${{truth.daughterChrom}}$ chromosomes, not ${{claim.daughterChrom}}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "n0": 4,
+      "tDiv": 3,
+      "T": 9,
+      "chrom": 12
+    },
+    "stem": {
+      "en": "A second lab dish grows spinach root-tip cells under the same mitotic conditions.\n\n- The dish starts with $N_0 = {{p.n0}}$ starter cells, each containing ${{p.chrom}}$ chromosomes.\n- Every cell divides by **mitosis** once every ${{p.tDiv}}$ hours.\n- The culture is incubated for a total of $T = {{p.T}}$ hours.\n\n> **Definitions:**\n> - $k$: complete division rounds during incubation.\n> - $N$: total cells in the dish at the end.\n> - $c_{\\text{out}}$: chromosomes inside one daughter cell."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "rounds",
+        "unit": "rounds",
+        "units": [
+          "rounds"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) complete division rounds during incubation, in rounds"
+        },
+        "hints": [
+          {
+            "en": "Each division round lasts ${{p.tDiv}}$ hours inside the ${{p.T}}$-hour incubation."
+          },
+          {
+            "en": "Divide total time ${{p.T}}$ by one cycle duration ${{p.tDiv}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Identify total time $T = {{p.T}}$ hours and cycle duration ${{p.tDiv}}$ hours"
+          },
+          {
+            "en": "Divide total time by cycle duration: $k = {{p.T}} \\div {{p.tDiv}} = {{truth.rounds}}$"
+          },
+          {
+            "en": "Complete division rounds: $k = {{truth.rounds}}$ rounds"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "totalCells",
+        "unit": "cells",
+        "units": [
+          "cells"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) total cells in the culture dish at the end, in cells"
+        },
+        "hints": [
+          {
+            "en": "Each round doubles every cell present, so ${{truth.rounds}}$ rounds multiply the count by ${{truth.two}}^{ {{truth.rounds}} } = {{truth.growthFactor}}$."
+          },
+          {
+            "en": "Multiply the starter count ${{p.n0}}$ by ${{truth.growthFactor}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Compute the doubling factor: ${{truth.two}}^{ {{truth.rounds}} } = {{truth.growthFactor}}$"
+          },
+          {
+            "en": "Multiply by starter cells: ${{p.n0}} \\times {{truth.growthFactor}} = {{truth.totalCells}}$"
+          },
+          {
+            "en": "Total cells in the dish: $N = {{truth.totalCells}}$ cells"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "daughterChrom",
+        "unit": "chromosomes",
+        "units": [
+          "chromosomes"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) chromosomes inside each daughter cell, in chromosomes"
+        },
+        "hints": [
+          {
+            "en": "In mitosis, DNA is copied first and then shared equally between the two daughter cells."
+          },
+          {
+            "en": "Compare each daughter cell's chromosome count with the parent cell's ${{p.chrom}}$ chromosomes."
+          }
+        ],
+        "work": [
+          {
+            "en": "Parent cell starts with ${{p.chrom}}$ chromosomes"
+          },
+          {
+            "en": "Mitosis copies DNA first and gives each daughter one complete set"
+          },
+          {
+            "en": "Chromosomes per daughter cell: $c_{\\text{out}} = {{truth.daughterChrom}}$ chromosomes"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "rounds",
+      "cells",
+      "chromosomes"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "T",
+        "param": "T",
+        "values": [
+          6,
+          8,
+          10
+        ],
+        "unit": "hours",
+        "label": {
+          "en": "Total incubation time"
+        }
+      },
+      {
+        "id": "n0",
+        "param": "n0",
+        "values": [
+          3,
+          5,
+          6
+        ],
+        "unit": "cells",
+        "label": {
+          "en": "Starter cells"
+        }
+      },
+      {
+        "id": "chrom",
+        "param": "chrom",
+        "values": [
+          8,
+          16,
+          24
+        ],
+        "unit": "chromosomes",
+        "label": {
+          "en": "Parent chromosomes"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "growthFactor"
+    ],
+    "rows": [
+      "rounds",
+      "totalCells",
+      "daughterChrom"
+    ]
+  },
+  "method": {
+    "en": "Find the number of complete division rounds by dividing the total incubation time by the hours per division. Find the total cells in the dish by multiplying the starter cell count by two raised to the number of rounds. Find the chromosomes in each daughter cell by keeping the parent cell's full chromosome count, because mitosis copies DNA first and gives each daughter a complete set."
+  },
+  "explanation": {
+    "en": "(a) Dividing total incubation time by the duration of one cell cycle gives the number of complete rounds $k$. (b) Because every cell doubles in each round, the starter cell count multiplies by the doubling factor across all $k$ rounds. (c) Mitosis copies DNA before separating chromosomes, so every daughter cell keeps the parent's full chromosome number."
+  },
+  "skills": [
+    "cells.mitosis-chromosome-count",
+    "cells.repeated-mitosis-growth"
+  ],
+  "tags": [
+    "mitosis",
+    "cell-division",
+    "cell-culture",
+    "exponential-doubling",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

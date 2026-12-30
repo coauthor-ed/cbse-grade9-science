@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-156",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch6",
+  "topicId": "third-law-of-motion",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "motion.equal-force-unequal-accel",
+    "motion.mass-effect-on-acceleration"
+  ],
+  "stem": {
+    "en": "A 60 kg astronaut floating in space pushes off a 600 kg satellite with a force of 30 N. How do their forces and accelerations compare?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both feel 30 N in opposite directions, and the astronaut gets 10 times the satellite's acceleration."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right! Both feel 30 N, and the astronaut has 1/10 the mass so gets 10 times the acceleration."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The 600 kg satellite pushes the astronaut with a much larger force than 30 N."
+      },
+      "isCorrect": false,
+      "misconception": "bigger-object-bigger-force",
+      "feedback": {
+        "en": "Greater mass does not produce a larger interaction force — both feel 30 N."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Because both feel 30 N, both accelerate away at the exact same rate."
+      },
+      "isCorrect": false,
+      "misconception": "same-force-same-acceleration",
+      "feedback": {
+        "en": "Equal forces act on unequal masses: 30 N / 60 kg = 0.5 m/s², while 30 N / 600 kg = 0.05 m/s²."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The astronaut exerts 0 N on the satellite because the satellite is so massive."
+      },
+      "isCorrect": false,
+      "misconception": "smaller-partner-exerts-no-force",
+      "feedback": {
+        "en": "Both objects push on each other with 30 N; the satellite just accelerates much less."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "By Newton's third law both feel 30 N. Since a = F/m, the 60 kg astronaut gets 0.5 m/s² while the 600 kg satellite gets 0.05 m/s²."
+  },
+  "hints": [
+    {
+      "en": "Compare F/m for 60 kg and 600 kg under the same 30 N force."
+    }
+  ],
+  "tags": [
+    "third-law-of-motion",
+    "mass-acceleration"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

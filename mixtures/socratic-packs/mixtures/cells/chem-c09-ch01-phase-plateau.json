@@ -1,0 +1,628 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "chem.c09.ch01.phase-plateau.fork",
+      "cellKind": "fork",
+      "forSkill": "chem.c09.matter.latent-heat-phase-plateau",
+      "forMisconception": "chem.mc.c09-boiling-keeps-raising-temp",
+      "skills": [
+        "chem.c09.matter.latent-heat-phase-plateau"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "What happens to temperature while a pure liquid is actively boiling?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "I slipped reading the boiling point graph."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "Keeping the burner on keeps raising the boiling liquid's temperature above 100 C."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "chem.mc.c09-boiling-keeps-raising-temp"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem.c09.ch01.phase-plateau.refute",
+      "cellKind": "refute",
+      "forSkill": "chem.c09.matter.latent-heat-phase-plateau",
+      "forMisconception": "chem.mc.c09-boiling-keeps-raising-temp",
+      "skills": [
+        "chem.c09.matter.latent-heat-phase-plateau"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Returning to {{systemName}}: apply Added heat is absorbed as latent heat of vaporisation to break intermolecular attractions, not to raise kinetic energy."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "Water is boiling briskly at 100 C and the burner stays on high. What does the thermometer read 2 minutes later?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "c1",
+                "label": {
+                  "en": "Above 100 C (e.g., 110 C)."
+                }
+              },
+              {
+                "id": "c2",
+                "label": {
+                  "en": "Still 100 C until all liquid boils away."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the probe along the heating curve during boiling to watch the temperature."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "FluidThermoBench",
+            "presetId": "phase-plateau",
+            "requiredObservations": [
+              {
+                "controlId": "processMode",
+                "value": "isothermal-vs-adiabatic"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "Why does temperature stay constant during boiling?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Added heat is absorbed as latent heat of vaporisation to break intermolecular attractions, not to raise kinetic energy."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Heat stops entering the water once it reaches 100 C."
+                },
+                "misconceptionId": "chem.mc.c09-boiling-keeps-raising-temp"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the flat horizontal segment at 100 C."
+            },
+            "concreteScaffold": {
+              "en": "Heat breaks liquid attractions instead of raising temperature."
+            },
+            "conciseExplanation": {
+              "en": "During a phase change of a pure substance, temperature remains constant while latent heat is absorbed."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does boiling pure water rise above 100 C at 1 atm?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — it stays at 100 C."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem.c09.ch01.phase-plateau.check.mx1",
+      "cellKind": "check",
+      "forSkill": "chem.c09.matter.latent-heat-phase-plateau",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch01.phase-plateau",
+      "variantId": "mx1",
+      "skills": [
+        "chem.c09.matter.latent-heat-phase-plateau"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A flask holds two miscible liquids boiling at 60 C and 90 C. As the flask is heated slowly, what happens first at 60 C?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "The 60 C liquid boils off first while temperature pauses near 60 C."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Both liquids boil away together at 75 C."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the flat horizontal segment at 100 C."
+            },
+            "concreteScaffold": {
+              "en": "Heat breaks liquid attractions instead of raising temperature."
+            },
+            "conciseExplanation": {
+              "en": "During a phase change of a pure substance, temperature remains constant while latent heat is absorbed."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does boiling pure water rise above 100 C at 1 atm?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — it stays at 100 C."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "FluidThermoBench",
+        "presetId": "phase-plateau",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "heatFrac": 0.65,
+          "scenarioTitle": "Distillation Plateau at Lower Boiling Point (60 C)"
+        },
+        "revealAction": "isothermal-vs-adiabatic"
+      }
+    },
+    {
+      "id": "chem.c09.ch01.phase-plateau.check.extra1",
+      "cellKind": "check",
+      "forSkill": "chem.c09.matter.latent-heat-phase-plateau",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch01.phase-plateau",
+      "variantId": "extra1",
+      "skills": [
+        "chem.c09.matter.latent-heat-phase-plateau"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Does boiling pure water rise above 100 C at 1 atm?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "No — it stays at 100 C."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Yes."
+                },
+                "misconceptionId": "chem.mc.c09-boiling-keeps-raising-temp"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the flat horizontal segment at 100 C."
+            },
+            "concreteScaffold": {
+              "en": "Heat breaks liquid attractions instead of raising temperature."
+            },
+            "conciseExplanation": {
+              "en": "During a phase change of a pure substance, temperature remains constant while latent heat is absorbed."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does boiling pure water rise above 100 C at 1 atm?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — it stays at 100 C."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "FluidThermoBench",
+        "presetId": "phase-plateau",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "isothermal-vs-adiabatic"
+      }
+    },
+    {
+      "id": "chem.c09.ch01.phase-plateau.check.extra2",
+      "cellKind": "check",
+      "forSkill": "chem.c09.matter.latent-heat-phase-plateau",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch01.phase-plateau",
+      "variantId": "extra2",
+      "skills": [
+        "chem.c09.matter.latent-heat-phase-plateau"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Quick check: Does boiling pure water rise above 100 C at 1 atm?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "No — it stays at 100 C."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Yes."
+                },
+                "misconceptionId": "chem.mc.c09-boiling-keeps-raising-temp"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the flat horizontal segment at 100 C."
+            },
+            "concreteScaffold": {
+              "en": "Heat breaks liquid attractions instead of raising temperature."
+            },
+            "conciseExplanation": {
+              "en": "During a phase change of a pure substance, temperature remains constant while latent heat is absorbed."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does boiling pure water rise above 100 C at 1 atm?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — it stays at 100 C."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "FluidThermoBench",
+        "presetId": "phase-plateau",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "isothermal-vs-adiabatic"
+      }
+    },
+    {
+      "id": "chem.c09.ch01.phase-plateau.check.sem",
+      "cellKind": "check",
+      "forSkill": "chem.c09.matter.latent-heat-phase-plateau",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch01.phase-plateau",
+      "variantId": "sem",
+      "skills": [
+        "chem.c09.matter.latent-heat-phase-plateau"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In your own words, explain the key principle behind Particulate Phase Transitions and Latent-Heat Temperature Plateaus."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "spec-chem-c09-ch01-phase-plateau",
+              "prompt": "State the key Class 9 chemistry principle for this concept in one clear sentence.",
+              "rubric": [
+                {
+                  "id": "r1",
+                  "description": {
+                    "en": "Explains Particulate Phase Transitions and Latent-Heat Temperature Plateaus"
+                  },
+                  "keywords": [
+                    "constant",
+                    "latent",
+                    "surface",
+                    "mixture",
+                    "solution",
+                    "colloid",
+                    "conserved",
+                    "ratio",
+                    "bracket",
+                    "shell",
+                    "8",
+                    "neutron",
+                    "proton",
+                    "valency"
+                  ],
+                  "label": {
+                    "en": "Particulate Phase Transitions and Latent-Heat Temperature Plateaus"
+                  },
+                  "accepted": [
+                    "During a phase change of a pure substance, temperature remains constant while latent heat is absorbed.",
+                    "constant latent surface mixture solution colloid"
+                  ],
+                  "probe": {
+                    "en": "Watch the flat horizontal segment at 100 C."
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "During a phase change of a pure substance, temperature remains constant while latent heat is absorbed."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-mc",
+                "label": {
+                  "en": "Keeping the burner on keeps raising the boiling liquid's temperature above 100 C."
+                },
+                "misconceptionId": "chem.mc.c09-boiling-keeps-raising-temp"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I am not sure yet — walk me through it."
+                }
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the flat horizontal segment at 100 C."
+            },
+            "concreteScaffold": {
+              "en": "Heat breaks liquid attractions instead of raising temperature."
+            },
+            "conciseExplanation": {
+              "en": "During a phase change of a pure substance, temperature remains constant while latent heat is absorbed."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does boiling pure water rise above 100 C at 1 atm?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — it stays at 100 C."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "FluidThermoBench",
+        "presetId": "phase-plateau",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "isothermal-vs-adiabatic"
+      }
+    },
+    {
+      "id": "chem.c09.ch01.phase-plateau.edge",
+      "cellKind": "edge-case",
+      "forSkill": "chem.c09.matter.latent-heat-phase-plateau",
+      "forMisconception": null,
+      "skills": [
+        "chem.c09.matter.latent-heat-phase-plateau"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "When does temperature start rising again after water begins boiling?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Only after all the liquid water has turned into steam."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Immediately as soon as bubbles appear."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the flat horizontal segment at 100 C."
+            },
+            "concreteScaffold": {
+              "en": "Heat breaks liquid attractions instead of raising temperature."
+            },
+            "conciseExplanation": {
+              "en": "During a phase change of a pure substance, temperature remains constant while latent heat is absorbed."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does boiling pure water rise above 100 C at 1 atm?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — it stays at 100 C."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

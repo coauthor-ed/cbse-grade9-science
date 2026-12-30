@@ -1,0 +1,101 @@
+{
+  "id": "q-bank-086",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch13",
+  "topicId": "winds-local-planetary",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "skills": [
+    "energy-matter-life.uneven-heating-breezes"
+  ],
+  "stem": {
+    "en": "Why does a cool mountain breeze at night help terraced crops on a lower valley slope?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It slows water loss from leaves and soil, helping keep crops and soil moist."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Cool night air drifting down over the terraces slows evaporation from soil and crop leaves."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It stops all air movement so dew can never form."
+      },
+      "isCorrect": false,
+      "misconception": "no-sun-no-wind",
+      "feedback": {
+        "en": "A mountain breeze is moving cool air, not still air, and it helps keep soil and crops moist."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It brings hot air down from the warm slopes to dry out the soil."
+      },
+      "isCorrect": false,
+      "misconception": "slopes-stay-warmer-at-night",
+      "feedback": {
+        "en": "At night the slopes are cooler than the valley floor, so the air flowing down them is cool, not hot."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It blows uphill all night, pulling water straight out of the stream."
+      },
+      "isCorrect": false,
+      "misconception": "breeze-direction-fixed",
+      "feedback": {
+        "en": "At night the mountain breeze flows downhill into the valley, not uphill."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Cool night air flowing down the slopes slows evaporation from leaves and soil."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Mountain slopes stay hot at night and bake the valley floor."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "There is no breeze at all after sunset."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Cool air flowing down the slopes as a mountain breeze slows water loss from crop leaves and soil, supporting moisture and crop health."
+  },
+  "hints": [
+    {
+      "en": "Think about whether cool night air speeds up or slows down water evaporation from leaves."
+    }
+  ],
+  "tags": [
+    "mountain-breeze",
+    "agriculture",
+    "local-winds"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

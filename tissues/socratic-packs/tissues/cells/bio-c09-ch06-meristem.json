@@ -1,0 +1,630 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "bio.c09.ch06.meristem.fork",
+      "cellKind": "fork",
+      "forSkill": "bio.c09.ch06.apical-lateral-intercalary-meristem-zones",
+      "forMisconception": "bio.mc.c09-tree-trunk-nail-rises-with-apical-growth",
+      "skills": [
+        "bio.c09.ch06.apical-lateral-intercalary-meristem-zones"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Where does new length get added as a plant grows taller?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "I slipped confusing apical tip growth with trunk lifting."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "A nail driven into a tree trunk at 1.5 m rises higher every year as the tree grows taller."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "bio.mc.c09-tree-trunk-nail-rises-with-apical-growth"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bio.c09.ch06.meristem.refute",
+      "cellKind": "refute",
+      "forSkill": "bio.c09.ch06.apical-lateral-intercalary-meristem-zones",
+      "forMisconception": "bio.mc.c09-tree-trunk-nail-rises-with-apical-growth",
+      "skills": [
+        "bio.c09.ch06.apical-lateral-intercalary-meristem-zones"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Returning to {{systemName}}: apply Primary elongation happens only at apical meristems (shoot/root tips); mature lower trunk wood only thickens in girth via lateral meristem."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "A nail is hammered into a young tree trunk at 1.5 m above the ground. Five years later the tree is 2 m taller. Where is the nail?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "c1",
+                "label": {
+                  "en": "At 3.5 m above the ground."
+                }
+              },
+              {
+                "id": "c2",
+                "label": {
+                  "en": "Still at 1.5 m above the ground, because apical meristems add length only at the tips while lateral cambium widens girth."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the years slider (0 to 8 yr) to watch the tree grow taller and wider while tracking the nail's height."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "CellDivisionBench",
+            "presetId": "meristem-nail",
+            "requiredObservations": [
+              {
+                "controlId": "cycleStage",
+                "value": "s-to-metaphase"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "Why does a nail in a tree trunk stay at the exact same height?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Primary elongation happens only at apical meristems (shoot/root tips); mature lower trunk wood only thickens in girth via lateral meristem."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Because trees stop growing after year 1."
+                },
+                "misconceptionId": "bio.mc.c09-tree-trunk-nail-rises-with-apical-growth"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the red nail marker as the canopy rises and trunk widens."
+            },
+            "concreteScaffold": {
+              "en": "Cutting root tips stops root lengthening because apical meristem sits at the tip!"
+            },
+            "conciseExplanation": {
+              "en": "Apical meristem = length at tips; lateral meristem = girth; intercalary meristem = nodes."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If you cut 1 cm off an onion root tip, what happens to that root's length?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "It stops lengthening because the apical meristem was removed."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "It keeps growing longer from the base."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bio.c09.ch06.meristem.check.ti1",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch06.apical-lateral-intercalary-meristem-zones",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch06.meristem",
+      "variantId": "ti1",
+      "skills": [
+        "bio.c09.ch06.apical-lateral-intercalary-meristem-zones"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Two onions grow roots in water; 1 cm is cut from the root tips of Jar B. Why do Jar B's roots stop lengthening?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Cutting the tips removes the apical meristem responsible for root elongation."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Roots only grow from their upper base."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the red nail marker as the canopy rises and trunk widens."
+            },
+            "concreteScaffold": {
+              "en": "Cutting root tips stops root lengthening because apical meristem sits at the tip!"
+            },
+            "conciseExplanation": {
+              "en": "Apical meristem = length at tips; lateral meristem = girth; intercalary meristem = nodes."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If you cut 1 cm off an onion root tip, what happens to that root's length?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "It stops lengthening because the apical meristem was removed."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "It keeps growing longer from the base."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CellDivisionBench",
+        "presetId": "meristem-nail",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "years": 3,
+          "scenarioTitle": "Apical Meristem at Root & Shoot Tips"
+        },
+        "revealAction": "anaphase-split"
+      }
+    },
+    {
+      "id": "bio.c09.ch06.meristem.check.ti2",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch06.apical-lateral-intercalary-meristem-zones",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch06.meristem",
+      "variantId": "ti2",
+      "skills": [
+        "bio.c09.ch06.apical-lateral-intercalary-meristem-zones"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A teak tree trunk widens from 4 cm to 12 cm across over several years. Which meristem increases trunk girth?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Lateral meristem (cambium) adds concentric rings to widen the trunk."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Apical meristem lifts the trunk upward."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the red nail marker as the canopy rises and trunk widens."
+            },
+            "concreteScaffold": {
+              "en": "Cutting root tips stops root lengthening because apical meristem sits at the tip!"
+            },
+            "conciseExplanation": {
+              "en": "Apical meristem = length at tips; lateral meristem = girth; intercalary meristem = nodes."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If you cut 1 cm off an onion root tip, what happens to that root's length?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "It stops lengthening because the apical meristem was removed."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "It keeps growing longer from the base."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CellDivisionBench",
+        "presetId": "meristem-nail",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "years": 6,
+          "scenarioTitle": "Lateral Meristem Widens Tree Trunk Girth"
+        },
+        "revealAction": "anaphase-split"
+      }
+    },
+    {
+      "id": "bio.c09.ch06.meristem.check.extra1",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch06.apical-lateral-intercalary-meristem-zones",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch06.meristem",
+      "variantId": "extra1",
+      "skills": [
+        "bio.c09.ch06.apical-lateral-intercalary-meristem-zones"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "If you cut 1 cm off an onion root tip, what happens to that root's length?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "It stops lengthening because the apical meristem was removed."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "It keeps growing longer from the base."
+                },
+                "misconceptionId": "bio.mc.c09-tree-trunk-nail-rises-with-apical-growth"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the red nail marker as the canopy rises and trunk widens."
+            },
+            "concreteScaffold": {
+              "en": "Cutting root tips stops root lengthening because apical meristem sits at the tip!"
+            },
+            "conciseExplanation": {
+              "en": "Apical meristem = length at tips; lateral meristem = girth; intercalary meristem = nodes."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If you cut 1 cm off an onion root tip, what happens to that root's length?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "It stops lengthening because the apical meristem was removed."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "It keeps growing longer from the base."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CellDivisionBench",
+        "presetId": "meristem-nail",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "anaphase-split"
+      }
+    },
+    {
+      "id": "bio.c09.ch06.meristem.check.sem",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch06.apical-lateral-intercalary-meristem-zones",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch06.meristem",
+      "variantId": "sem",
+      "skills": [
+        "bio.c09.ch06.apical-lateral-intercalary-meristem-zones"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In your own words, explain the key principle behind Apical Primary Elongation vs Lateral Cambial Girth (Tree-Trunk Nail Height Invariance)."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "spec-bio-c09-ch06-meristem",
+              "prompt": "State the key Class 9 biology principle for this concept in one clear sentence.",
+              "rubric": [
+                {
+                  "id": "r1",
+                  "description": {
+                    "en": "Explains Apical Primary Elongation vs Lateral Cambial Girth (Tree-Trunk Nail Height Invariance)"
+                  },
+                  "keywords": [
+                    "water",
+                    "solute",
+                    "wall",
+                    "turgor",
+                    "mitochondria",
+                    "ATP",
+                    "apical",
+                    "tip",
+                    "xylem",
+                    "phloem",
+                    "tendon",
+                    "ligament",
+                    "humus",
+                    "zone",
+                    "pollinat"
+                  ],
+                  "label": {
+                    "en": "Apical Primary Elongation vs Lateral Cambial Girth (Tree-Trunk Nail Height Invariance)"
+                  },
+                  "accepted": [
+                    "Apical meristem = length at tips; lateral meristem = girth; intercalary meristem = nodes.",
+                    "water solute wall turgor mitochondria ATP"
+                  ],
+                  "probe": {
+                    "en": "Watch the red nail marker as the canopy rises and trunk widens."
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "Apical meristem = length at tips; lateral meristem = girth; intercalary meristem = nodes."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-mc",
+                "label": {
+                  "en": "A nail driven into a tree trunk at 1.5 m rises higher every year as the tree grows taller."
+                },
+                "misconceptionId": "bio.mc.c09-tree-trunk-nail-rises-with-apical-growth"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I am not sure yet — walk me through it."
+                }
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the red nail marker as the canopy rises and trunk widens."
+            },
+            "concreteScaffold": {
+              "en": "Cutting root tips stops root lengthening because apical meristem sits at the tip!"
+            },
+            "conciseExplanation": {
+              "en": "Apical meristem = length at tips; lateral meristem = girth; intercalary meristem = nodes."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If you cut 1 cm off an onion root tip, what happens to that root's length?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "It stops lengthening because the apical meristem was removed."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "It keeps growing longer from the base."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CellDivisionBench",
+        "presetId": "meristem-nail",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "anaphase-split"
+      }
+    },
+    {
+      "id": "bio.c09.ch06.meristem.edge",
+      "cellKind": "edge-case",
+      "forSkill": "bio.c09.ch06.apical-lateral-intercalary-meristem-zones",
+      "forMisconception": null,
+      "skills": [
+        "bio.c09.ch06.apical-lateral-intercalary-meristem-zones"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "Which meristem allows grass stems to regrow quickly after grazing?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Intercalary meristem located at the base of leaves/nodes."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Only lateral cambium."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Watch the red nail marker as the canopy rises and trunk widens."
+            },
+            "concreteScaffold": {
+              "en": "Cutting root tips stops root lengthening because apical meristem sits at the tip!"
+            },
+            "conciseExplanation": {
+              "en": "Apical meristem = length at tips; lateral meristem = girth; intercalary meristem = nodes."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "If you cut 1 cm off an onion root tip, what happens to that root's length?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "It stops lengthening because the apical meristem was removed."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "It keeps growing longer from the base."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

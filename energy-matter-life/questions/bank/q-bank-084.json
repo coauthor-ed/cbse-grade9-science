@@ -1,0 +1,101 @@
+{
+  "id": "q-bank-084",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch13",
+  "topicId": "winds-local-planetary",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "skills": [
+    "energy-matter-life.uneven-heating-breezes"
+  ],
+  "stem": {
+    "en": "In a Himalayan valley, a valley breeze blows up the slopes during the day. What happens to the breeze over the slopes after sunset?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It reverses and flows down the slopes into the valley."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. After sunset the slopes cool faster than the valley floor, so cool, dense air flows down them as a mountain breeze."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It stops completely until the Sun rises the next morning."
+      },
+      "isCorrect": false,
+      "misconception": "no-sun-no-wind",
+      "feedback": {
+        "en": "Wind does not stop at sunset; uneven cooling between the slopes and valley floor keeps driving a mountain breeze."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It keeps blowing up the slopes because slope air always rises."
+      },
+      "isCorrect": false,
+      "misconception": "breeze-direction-fixed",
+      "feedback": {
+        "en": "Air moves up the slopes only when they are warmer by day; at night the cooler slope air sinks downward."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It blows up the slopes even faster because the slopes stayed warmer all day."
+      },
+      "isCorrect": false,
+      "misconception": "slopes-stay-warmer-at-night",
+      "feedback": {
+        "en": "Exposed slopes lose heat faster than the valley floor after sunset, so they become cooler, not warmer."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The slopes lose heat faster than the valley floor at night, so cool, dense air sinks down the slopes."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Without direct sunlight, all local air motion stops until morning."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Mountain slopes always stay warmer than the valley floor day and night."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "After sunset, exposed slopes cool faster than the valley floor. The cool, dense air over the slopes flows down into the valley as a mountain breeze."
+  },
+  "hints": [
+    {
+      "en": "Compare which surface loses heat faster after sunset: the open slopes or the sheltered valley floor."
+    }
+  ],
+  "tags": [
+    "mountain-breeze",
+    "valley-breeze",
+    "uneven-heating"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

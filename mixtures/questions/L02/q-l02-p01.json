@@ -1,0 +1,501 @@
+{
+  "id": "q-l02-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch5",
+  "topicId": "concentration-measurement",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Salt solution concentration and saturation"
+  },
+  "stem": {
+    "en": "In a school chemistry lab, a student stirs potassium nitrate salt into a beaker of water at a steady temperature.\n\n- Salt added (solute): {{p.mSol}} g\n- Water in the beaker (solvent): {{p.mWater}} g\n- Solubility of the salt at this temperature: {{p.S}} g per {{p.ref}} g of water\n\n> **Definitions:**\n> - Solution mass: $M = m_{\\text{dissolved}} + m_{\\text{water}}$\n> - Concentration: $\\%\\text{ m/m} = \\dfrac{m_{\\text{dissolved}}}{M} \\times {{p.ref}}$\n> - Saturation: ${{p.ref}}\\text{ g}$ of water holds at most ${{p.S}}\\text{ g}$ of salt; any excess stays undissolved at the bottom."
+  },
+  "hero": {
+    "en": "beaker and mass gauge"
+  },
+  "params": {
+    "mSol": 50,
+    "mWater": 200,
+    "S": 60,
+    "ref": 100
+  },
+  "simulation": {
+    "src": "simulations/L02/SaltSolutionScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The student adds ${{p.mSol}}\\text{ g}$ of salt into ${{p.mWater}}\\text{ g}$ of water where the solubility limit is ${{p.S}}\\text{ g}$ per ${{p.ref}}\\text{ g}$ of water."
+      },
+      "ask": {
+        "en": "How do you find the total mass of the resulting solution?"
+      },
+      "options": [
+        {
+          "id": "useWaterOnly",
+          "method": "useWaterOnly",
+          "kind": "trap",
+          "misconception": "solution-mass-equals-solvent",
+          "label": {
+            "en": "Take only the mass of water (${{p.mWater}}\\text{ g}$) as the mass of the solution"
+          },
+          "work": [
+            {
+              "en": "Write $M = m_{\\text{water}}$"
+            },
+            {
+              "en": "Substitute the water mass: ${{p.mWater}}\\text{ g}$ (leaving out the salt)"
+            },
+            {
+              "en": "Claimed solution mass $= {{claim.solMass}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "It says the solution has a mass of ${{claim.solMass}}\\text{ g}$."
+          },
+          "contradiction": {
+            "en": "Dissolving salt breaks it into tiny particles spread through the water, but its mass does not disappear. Adding ${{truth.mDissolved}}\\text{ g}$ of dissolved salt to ${{p.mWater}}\\text{ g}$ of water gives a solution mass of ${{truth.solMass}}\\text{ g}$, not ${{claim.solMass}}\\text{ g}$."
+          }
+        },
+        {
+          "id": "subtractSolute",
+          "method": "subtractSolute",
+          "kind": "trap",
+          "misconception": "subtract-solute-from-solvent",
+          "label": {
+            "en": "Subtract the salt mass (${{p.mSol}}\\text{ g}$) from the water mass (${{p.mWater}}\\text{ g}$)"
+          },
+          "work": [
+            {
+              "en": "Write $M = m_{\\text{water}} - m_{\\text{salt}}$"
+            },
+            {
+              "en": "Substitute values: ${{p.mWater}} - {{p.mSol}}$"
+            },
+            {
+              "en": "Claimed solution mass $= {{claim.solMass}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "It says the solution weighs ${{claim.solMass}}\\text{ g}$."
+          },
+          "contradiction": {
+            "en": "Combining solute and solvent makes the solution heavier than the water alone (${{p.mWater}}\\text{ g}$), never lighter. Adding the ${{truth.mDissolved}}\\text{ g}$ of dissolved salt to ${{p.mWater}}\\text{ g}$ of water gives ${{truth.solMass}}\\text{ g}$, not ${{claim.solMass}}\\text{ g}$."
+          }
+        },
+        {
+          "id": "addSoluteAndWater",
+          "method": "addSoluteAndWater",
+          "kind": "right",
+          "label": {
+            "en": "Add the mass of dissolved salt to the mass of water (${{p.mWater}}\\text{ g}$)"
+          },
+          "work": [
+            {
+              "en": "Use $M = m_{\\text{dissolved}} + m_{\\text{water}}$"
+            },
+            {
+              "when": "unsaturated",
+              "en": "Since ${{p.mSol}}\\text{ g} < {{truth.mMax}}\\text{ g}$ (saturation limit), all ${{p.mSol}}\\text{ g}$ of salt dissolves"
+            },
+            {
+              "when": "exactSat",
+              "en": "Since ${{p.mSol}}\\text{ g} = {{truth.mMax}}\\text{ g}$, all ${{p.mSol}}\\text{ g}$ dissolves and the solution is exactly saturated"
+            },
+            {
+              "when": "oversaturated",
+              "en": "Only ${{truth.mMax}}\\text{ g}$ can dissolve in ${{p.mWater}}\\text{ g}$ of water; the extra ${{truth.mUndissolved}}\\text{ g}$ settles as undissolved crystals"
+            },
+            {
+              "en": "Add dissolved salt and water: ${{truth.mDissolved}} + {{p.mWater}} = {{truth.solMass}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "Adding ${{truth.mDissolved}}\\text{ g}$ of dissolved salt to ${{p.mWater}}\\text{ g}$ of water gives a solution mass of ${{truth.solMass}}\\text{ g}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "The beaker holds ${{p.mWater}}\\text{ g}$ of water with ${{p.mSol}}\\text{ g}$ of salt stirred in (solubility ${{p.S}}\\text{ g}$ per ${{p.ref}}\\text{ g}$ of water), and you have found the total mass of the solution."
+      },
+      "ask": {
+        "en": "How do you calculate the mass-by-mass percentage concentration ($\\%\\text{ m/m}$) of the solution?"
+      },
+      "options": [
+        {
+          "id": "divideBySolvent",
+          "method": "divideBySolvent",
+          "kind": "trap",
+          "misconception": "concentration-divide-by-solvent",
+          "label": {
+            "en": "Divide the dissolved salt mass by the mass of water (${{p.mWater}}\\text{ g}$) and multiply by ${{p.ref}}$"
+          },
+          "work": [
+            {
+              "en": "Write the ratio using solvent mass: $\\dfrac{m_{\\text{dissolved}}}{m_{\\text{water}}} \\times {{p.ref}}$"
+            },
+            {
+              "en": "Substitute values: $\\dfrac{{{truth.mDissolved}}}{{{p.mWater}}} \\times {{p.ref}}$"
+            },
+            {
+              "en": "Claimed concentration $= {{claim.conc}}\\%$"
+            }
+          ],
+          "result": {
+            "en": "It claims the concentration is ${{claim.conc}}\\%\\text{ m/m}$."
+          },
+          "contradiction": {
+            "en": "Mass-by-mass percentage ($\\%\\text{ m/m}$) is grams of solute per ${{p.ref}}\\text{ g}$ of total solution, not per ${{p.ref}}\\text{ g}$ of water alone. Using ${{p.mWater}}\\text{ g}$ as the denominator inflates the figure to ${{claim.conc}}\\%$, whereas dividing by the full solution mass gives $({{truth.mDissolved}} \\div {{truth.solMass}}) \\times {{p.ref}} = {{truth.conc}}\\%$."
+          }
+        },
+        {
+          "id": "soluteOverSolution",
+          "method": "soluteOverSolution",
+          "kind": "right",
+          "label": {
+            "en": "Divide the dissolved salt mass by the total solution mass and multiply by ${{p.ref}}$"
+          },
+          "work": [
+            {
+              "en": "Use $\\%\\text{ m/m} = \\dfrac{m_{\\text{dissolved}}}{M} \\times {{p.ref}}$"
+            },
+            {
+              "en": "Substitute dissolved salt $= {{truth.mDissolved}}\\text{ g}$ and solution mass $= {{truth.solMass}}\\text{ g}$"
+            },
+            {
+              "en": "Concentration $= \\dfrac{{{truth.mDissolved}}}{{{truth.solMass}}} \\times {{p.ref}} = {{truth.conc}}\\%$"
+            },
+            {
+              "when": "oversaturated",
+              "en": "Because ${{truth.mUndissolved}}\\text{ g}$ stays solid at the bottom, the dissolved concentration caps at ${{truth.conc}}\\%$"
+            }
+          ],
+          "result": {
+            "en": "Dividing ${{truth.mDissolved}}\\text{ g}$ by the ${{truth.solMass}}\\text{ g}$ solution mass gives a concentration of ${{truth.conc}}\\%\\text{ m/m}$."
+          }
+        },
+        {
+          "id": "useSoluteAsPercent",
+          "method": "useSoluteAsPercent",
+          "kind": "trap",
+          "misconception": "solute-grams-as-percent",
+          "label": {
+            "en": "Read the salt mass (${{p.mSol}}\\text{ g}$) directly as ${{p.mSol}}\\%$"
+          },
+          "work": [
+            {
+              "en": "Set $\\%\\text{ m/m} = m_{\\text{salt}}$"
+            },
+            {
+              "en": "Substitute salt mass $= {{p.mSol}}\\text{ g}$ without dividing by total solution mass"
+            },
+            {
+              "en": "Claimed concentration $= {{claim.conc}}\\%$"
+            }
+          ],
+          "result": {
+            "en": "It claims the concentration is ${{claim.conc}}\\%\\text{ m/m}$."
+          },
+          "contradiction": {
+            "en": "Grams of solute equal $\\%\\text{ m/m}$ only when the total solution mass is exactly ${{p.ref}}\\text{ g}$. Here the solution has a mass of ${{truth.solMass}}\\text{ g}$, so the true concentration is $({{truth.mDissolved}} \\div {{truth.solMass}}) \\times {{p.ref}} = {{truth.conc}}\\%$, not ${{claim.conc}}\\%$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "At this temperature, the solubility of the salt is ${{p.S}}\\text{ g}$ per ${{p.ref}}\\text{ g}$ of water, and the beaker holds ${{p.mWater}}\\text{ g}$ of water with ${{p.mSol}}\\text{ g}$ of salt already added."
+      },
+      "ask": {
+        "en": "How do you find how much extra salt can still dissolve in this beaker before the solution becomes saturated?"
+      },
+      "options": [
+        {
+          "id": "scaleAndSubSolute",
+          "method": "scaleAndSubSolute",
+          "kind": "right",
+          "label": {
+            "en": "Scale the solubility (${{p.S}}\\text{ g}$ per ${{p.ref}}\\text{ g}$ water) to ${{p.mWater}}\\text{ g}$ of water, then subtract the salt already added (${{p.mSol}}\\text{ g}$)"
+          },
+          "work": [
+            {
+              "en": "Scale solubility to ${{p.mWater}}\\text{ g}$ of water: $m_{\\max} = \\dfrac{{{p.S}}}{{{p.ref}}} \\times {{p.mWater}}$"
+            },
+            {
+              "en": "Maximum salt that can dissolve in this beaker $= {{truth.mMax}}\\text{ g}$"
+            },
+            {
+              "when": "unsaturated",
+              "en": "Subtract the salt already dissolved: ${{truth.mMax}} - {{p.mSol}} = {{truth.extra}}\\text{ g}$ more can dissolve"
+            },
+            {
+              "when": "exactSat",
+              "en": "The solution is already at its ${{truth.mMax}}\\text{ g}$ limit, so ${{truth.extra}}\\text{ g}$ more can dissolve"
+            },
+            {
+              "when": "oversaturated",
+              "en": "The ${{truth.mMax}}\\text{ g}$ limit is already exceeded by ${{truth.mUndissolved}}\\text{ g}$ of undissolved crystals, so ${{truth.extra}}\\text{ g}$ more can dissolve"
+            }
+          ],
+          "result": {
+            "en": "With a maximum capacity of ${{truth.mMax}}\\text{ g}$ in ${{p.mWater}}\\text{ g}$ of water, ${{truth.extra}}\\text{ g}$ of extra salt can still dissolve."
+          }
+        },
+        {
+          "id": "useSolubilityPer100Directly",
+          "method": "useSolubilityPer100Directly",
+          "kind": "trap",
+          "misconception": "solubility-unscaled-per-100g",
+          "label": {
+            "en": "Subtract the salt already added (${{p.mSol}}\\text{ g}$) directly from the per-${{p.ref}}\\text{ g}$ solubility (${{p.S}}\\text{ g}$)"
+          },
+          "work": [
+            {
+              "en": "Use the per-${{p.ref}}\\text{ g}$ solubility directly as the beaker limit: $S = {{p.S}}\\text{ g}$"
+            },
+            {
+              "en": "Subtract salt already added: ${{p.S}} - {{p.mSol}}$"
+            },
+            {
+              "en": "Claimed extra salt $= {{claim.extra}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "It says only ${{claim.extra}}\\text{ g}$ of extra salt can still dissolve."
+          },
+          "contradiction": {
+            "en": "The solubility ${{p.S}}\\text{ g}$ is the limit for ${{p.ref}}\\text{ g}$ of water, not for ${{p.mWater}}\\text{ g}$ of water. Scaling to ${{p.mWater}}\\text{ g}$ of water gives a capacity of $({{p.S}} \\div {{p.ref}}) \\times {{p.mWater}} = {{truth.mMax}}\\text{ g}$, leaving ${{truth.extra}}\\text{ g}$ of room, not ${{claim.extra}}\\text{ g}$."
+          }
+        },
+        {
+          "id": "addInsteadOfSub",
+          "method": "addInsteadOfSub",
+          "kind": "trap",
+          "misconception": "saturation-add-instead-of-sub",
+          "label": {
+            "en": "Scale the solubility (${{p.S}}\\text{ g}$ per ${{p.ref}}\\text{ g}$ water) to ${{p.mWater}}\\text{ g}$ of water, then add the salt already added (${{p.mSol}}\\text{ g}$)"
+          },
+          "work": [
+            {
+              "en": "Maximum salt in ${{p.mWater}}\\text{ g}$ of water: $m_{\\max} = \\dfrac{{{p.S}}}{{{p.ref}}} \\times {{p.mWater}} = {{truth.mMax}}\\text{ g}$"
+            },
+            {
+              "en": "Add the salt already present: ${{truth.mMax}} + {{p.mSol}}$"
+            },
+            {
+              "en": "Claimed extra salt $= {{claim.extra}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "It says ${{claim.extra}}\\text{ g}$ of extra salt can still dissolve."
+          },
+          "contradiction": {
+            "en": "The beaker can hold at most ${{truth.mMax}}\\text{ g}$ of dissolved salt in total. Adding ${{claim.extra}}\\text{ g}$ more on top of ${{p.mSol}}\\text{ g}$ would go far past saturation. Subtracting the salt already present gives ${{truth.extra}}\\text{ g}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "mSol": 60,
+      "mWater": 180,
+      "S": 80,
+      "ref": 100
+    },
+    "stem": {
+      "en": "In a second lab trial at a warmer temperature, a student stirs potassium nitrate salt into a fresh beaker of water.\n\n- Salt added (solute): {{p.mSol}} g\n- Water in the beaker (solvent): {{p.mWater}} g\n- Solubility of the salt at this temperature: {{p.S}} g per {{p.ref}} g of water\n\n> **Definitions:**\n> - Solution mass: $M = m_{\\text{dissolved}} + m_{\\text{water}}$\n> - Concentration: $\\%\\text{ m/m} = \\dfrac{m_{\\text{dissolved}}}{M} \\times {{p.ref}}$"
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "solMass",
+        "unit": "g",
+        "units": [
+          "g"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) total mass of the solution, in g"
+        },
+        "hints": [
+          {
+            "en": "Check that all ${{p.mSol}}\\text{ g}$ of salt dissolves, then add solute mass and solvent mass."
+          },
+          {
+            "en": "Compute ${{p.mSol}} + {{p.mWater}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Use $M = m_{\\text{dissolved}} + m_{\\text{water}}$"
+          },
+          {
+            "en": "Add salt and water: ${{p.mSol}} + {{p.mWater}}$"
+          },
+          {
+            "en": "Total solution mass $= {{truth.solMass}}\\text{ g}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "conc",
+        "unit": "%",
+        "units": [
+          "%"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) mass-by-mass concentration, in %"
+        },
+        "hints": [
+          {
+            "en": "Divide the dissolved salt mass (${{p.mSol}}\\text{ g}$) by the total solution mass from part (a), not by the water mass."
+          },
+          {
+            "en": "Compute $({{p.mSol}} \\div {{truth.solMass}}) \\times {{p.ref}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Use $\\%\\text{ m/m} = \\dfrac{m_{\\text{dissolved}}}{M} \\times {{p.ref}}$"
+          },
+          {
+            "en": "Substitute values: $\\dfrac{{{p.mSol}}}{{{truth.solMass}}} \\times {{p.ref}}$"
+          },
+          {
+            "en": "Concentration $= {{truth.conc}}\\%$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "extra",
+        "unit": "g",
+        "units": [
+          "g"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) extra salt that can still dissolve before saturation, in g"
+        },
+        "hints": [
+          {
+            "en": "First scale the solubility (${{p.S}}\\text{ g}$ per ${{p.ref}}\\text{ g}$ water) to ${{p.mWater}}\\text{ g}$ of water."
+          },
+          {
+            "en": "Subtract the ${{p.mSol}}\\text{ g}$ of salt already dissolved from $m_{\\max} = ({{p.S}} \\div {{p.ref}}) \\times {{p.mWater}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Maximum salt in ${{p.mWater}}\\text{ g}$ of water: $m_{\\max} = \\dfrac{{{p.S}}}{{{p.ref}}} \\times {{p.mWater}} = {{truth.mMax}}\\text{ g}$"
+          },
+          {
+            "en": "Subtract salt already dissolved: ${{truth.mMax}} - {{p.mSol}}$"
+          },
+          {
+            "en": "Extra salt that can dissolve $= {{truth.extra}}\\text{ g}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "g",
+      "%"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "mSol",
+        "param": "mSol",
+        "values": [
+          50,
+          120,
+          150,
+          180
+        ],
+        "unit": "g",
+        "label": {
+          "en": "Salt added"
+        }
+      },
+      {
+        "id": "mWater",
+        "param": "mWater",
+        "values": [
+          50,
+          150,
+          200,
+          450
+        ],
+        "unit": "g",
+        "label": {
+          "en": "Water mass"
+        }
+      },
+      {
+        "id": "S",
+        "param": "S",
+        "values": [
+          25,
+          40,
+          60,
+          80
+        ],
+        "unit": "g/100g",
+        "label": {
+          "en": "Solubility"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "mMax",
+      "mDissolved",
+      "mUndissolved"
+    ],
+    "rows": [
+      "solMass",
+      "conc",
+      "extra"
+    ]
+  },
+  "method": {
+    "en": "First find the saturation limit for the water present by scaling the per-{{p.ref}} g solubility to the beaker's water mass. Add the dissolved salt mass (capped at that limit) to the water mass for total solution mass, divide dissolved salt by total solution mass and multiply by {{p.ref}} for % m/m concentration, and subtract the salt added from the saturation limit (clamped at zero) for the extra salt that can still dissolve."
+  },
+  "explanation": {
+    "en": "(a) Add dissolved salt (up to the saturation limit) and ${{p.mWater}}\\text{ g}$ of water to get the total solution mass. (b) Divide the dissolved salt mass by the total solution mass and multiply by ${{p.ref}}$ to get $\\%\\text{ m/m}$. (c) Scale ${{p.S}}\\text{ g}$ per ${{p.ref}}\\text{ g}$ of water to ${{p.mWater}}\\text{ g}$ of water and subtract ${{p.mSol}}\\text{ g}$ (clamped at zero if already saturated)."
+  },
+  "tags": [
+    "concentration",
+    "solubility",
+    "mass-by-mass",
+    "saturation",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

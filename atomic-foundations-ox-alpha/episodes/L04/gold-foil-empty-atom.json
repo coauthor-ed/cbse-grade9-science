@@ -1,0 +1,803 @@
+{
+  "id": "ep-l04-gold-foil-empty-atom",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "The Gold Foil Test: Inside an Atom"
+  },
+  "description": {
+    "en": "Guides learners from predicting alpha-scattering outcomes through interactive gold-foil model testing, dedicated misconception labs, causal ordering, multi-evidence synthesis, and rebound-rate transfer."
+  },
+  "estimatedMinutes": 8,
+  "start": "predict",
+  "skills": [
+    "atom.gold-foil-evidence",
+    "atom.nuclear-vs-plum-model",
+    "atom.nucleus-scale-and-hits"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 20,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skip"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "26 learner-facing nodes (38 total) provide dedicated interactive coaching labs for every competing atomic model (solid balls, spread charge, oversized core) while keeping normal paths to 6-10 turns.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "promptRef": "episodes/L04/predict.md",
+      "storeAs": "prediction",
+      "simulationState": "setup",
+      "reviewNote": "Unspoiled initial prediction before firing the alpha beam.",
+      "options": [
+        {
+          "id": "all-bounce",
+          "text": {
+            "en": "Almost all bounce back; back screen stays dark."
+          }
+        },
+        {
+          "id": "all-straight",
+          "text": {
+            "en": "All go straight through with at most a tiny bend."
+          }
+        },
+        {
+          "id": "half-half",
+          "text": {
+            "en": "About half go straight through and half bounce back."
+          }
+        },
+        {
+          "id": "mostly-through-rare-back",
+          "text": {
+            "en": "Almost all go straight through; a rare few bounce back."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "reviewNote": "Skip reason and confidence when learner selects I don't know yet.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "promptRef": "episodes/L04/reason.md",
+      "storeAs": "reason",
+      "simulationState": "setup",
+      "reviewNote": "Captures the learner's mental model separately from their screen prediction.",
+      "options": [
+        {
+          "id": "solid-balls",
+          "text": {
+            "en": "Gold atoms are tiny hard solid balls packed together with no space inside."
+          },
+          "misconception": "atoms-are-tiny-solids"
+        },
+        {
+          "id": "spread-jelly",
+          "text": {
+            "en": "Positive charge is spread evenly across the whole atom, so it only gives a weak push."
+          },
+          "misconception": "plum-pudding-atom"
+        },
+        {
+          "id": "big-core",
+          "text": {
+            "en": "A dense positive core fills about half of each atom's width."
+          },
+          "misconception": "nucleus-is-large"
+        },
+        {
+          "id": "tiny-dense-center",
+          "text": {
+            "en": "Each atom is mostly empty space with a tiny, dense positive centre."
+          }
+        },
+        {
+          "id": "unsure",
+          "text": {
+            "en": "I am guessing and not sure why."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "reviewNote": "Skip confidence when learner is guessing.",
+      "routes": [
+        {
+          "when": {
+            "reason": "unsure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "promptRef": "episodes/L04/confidence.md",
+      "storeAs": "confidence",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "simulationState": "setup",
+      "reviewNote": "Binds learner confidence to initial prediction and reason.",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "reviewNote": "Reason-priority routing to direct observe, targeted pre-observe framing, or narrowing probe.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "mostly-through-rare-back",
+            "reason": "tiny-dense-center"
+          },
+          "next": "observe-foil"
+        },
+        {
+          "when": {
+            "reason": "solid-balls",
+            "confidence": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-solid"
+        },
+        {
+          "when": {
+            "reason": "spread-jelly",
+            "confidence": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-spread"
+        },
+        {
+          "when": {
+            "reason": "big-core",
+            "confidence": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-big-core"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "reason": {
+                  "in": [
+                    "solid-balls",
+                    "spread-jelly",
+                    "big-core"
+                  ]
+                }
+              },
+              {
+                "prediction": {
+                  "in": [
+                    "all-bounce",
+                    "all-straight",
+                    "half-half"
+                  ]
+                }
+              }
+            ]
+          },
+          "next": "narrow-probe"
+        }
+      ],
+      "default": "setup-minimal"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/setup-minimal.md",
+      "simulationState": "setup",
+      "next": "observe-foil",
+      "scaffold": "direct-explanation"
+    },
+    "refute-solid": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/refute-solid.md",
+      "simulationState": "setup",
+      "next": "observe-foil",
+      "scaffold": "refutation"
+    },
+    "refute-spread": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/refute-spread.md",
+      "simulationState": "setup",
+      "next": "observe-foil",
+      "scaffold": "refutation"
+    },
+    "refute-big-core": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/refute-big-core.md",
+      "simulationState": "setup",
+      "next": "observe-foil",
+      "scaffold": "refutation"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/narrow-probe.md",
+      "simulationState": "setup",
+      "next": "observe-foil",
+      "scaffold": "narrowing"
+    },
+    "observe-foil": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/observe-foil.md",
+      "simulationState": "observe-foil",
+      "requiredObservation": {
+        "control": "model",
+        "value": "Real Foil"
+      },
+      "reviewNote": "Core empirical test: learner switches from Spread Charge to Real Foil.",
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "reviewNote": "Sound 0-scaffold learners skip revision directly to order-chain.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "mostly-through-rare-back",
+            "reason": "tiny-dense-center"
+          },
+          "next": "order-chain"
+        }
+      ],
+      "default": "revise-model"
+    },
+    "revise-model": {
+      "kind": "choice",
+      "promptRef": "episodes/L04/revise-model.md",
+      "storeAs": "revision",
+      "simulationState": "compare-locked",
+      "correctOptionId": "tiny-nucleus",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "confirmFeedback": {
+        "en": "Spot on! Mostly empty space lets nearly all pass through, while a tiny dense positive nucleus causes the rare sharp rebounds."
+      },
+      "incorrectFeedback": {
+        "en": "Check both clues from the real gold foil: most went straight through, and a rare few bounced straight back."
+      },
+      "exhaustedFeedback": {
+        "en": "Only a mostly empty atom with a tiny dense positive nucleus explains both straight-through tracks and rare rebounds."
+      },
+      "options": [
+        {
+          "id": "solid-balls",
+          "text": {
+            "en": "Tiny hard solid balls packed tightly together."
+          },
+          "misconception": "atoms-are-tiny-solids",
+          "feedback": {
+            "en": "Solid balls would block the beam and bounce almost everything back, not let 92 out of 100 go straight through."
+          }
+        },
+        {
+          "id": "spread-jelly",
+          "text": {
+            "en": "Positive charge spread evenly through the whole atom."
+          },
+          "misconception": "plum-pudding-atom",
+          "feedback": {
+            "en": "Spread-out charge gives zero rebounds. It cannot explain the alpha particles that bounced sharply back."
+          }
+        },
+        {
+          "id": "big-core",
+          "text": {
+            "en": "A huge positive core filling half of each atom."
+          },
+          "misconception": "nucleus-is-large",
+          "feedback": {
+            "en": "A core that big would bounce nearly half the beam back, whereas real rebounds are very rare."
+          }
+        },
+        {
+          "id": "tiny-nucleus",
+          "text": {
+            "en": "Mostly empty space with a tiny, dense positive nucleus at the centre."
+          }
+        }
+      ],
+      "next": "route-revise"
+    },
+    "route-revise": {
+      "kind": "route",
+      "reviewNote": "Routes each wrong model to its dedicated interactive coaching lab.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-model": "correct"
+          },
+          "next": "order-chain"
+        },
+        {
+          "when": {
+            "revision": "solid-balls"
+          },
+          "next": "coach-solid-lab"
+        },
+        {
+          "when": {
+            "revision": "spread-jelly"
+          },
+          "next": "coach-spread-lab"
+        },
+        {
+          "when": {
+            "revision": "big-core"
+          },
+          "next": "coach-big-core-lab"
+        }
+      ],
+      "default": "coach-solid-lab"
+    },
+    "coach-solid-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/coach-solid-lab.md",
+      "simulationState": "coach-solid",
+      "requiredObservation": {
+        "control": "model",
+        "value": "Real Foil"
+      },
+      "next": "revise-model",
+      "scaffold": "simulation-observation"
+    },
+    "coach-spread-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/coach-spread-lab.md",
+      "simulationState": "coach-spread",
+      "requiredObservation": {
+        "control": "aim",
+        "value": "Head-On"
+      },
+      "next": "revise-model",
+      "scaffold": "simulation-observation"
+    },
+    "coach-big-core-lab": {
+      "kind": "observe",
+      "promptRef": "episodes/L04/coach-big-core-lab.md",
+      "simulationState": "coach-big-core",
+      "requiredObservation": {
+        "control": "model",
+        "value": "Real Foil"
+      },
+      "next": "revise-model",
+      "scaffold": "simulation-observation"
+    },
+    "order-chain": {
+      "kind": "order",
+      "promptRef": "episodes/L04/order-chain.md",
+      "storeAs": "chain",
+      "simulationState": "compare-locked",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "items": [
+        {
+          "id": "beam",
+          "text": {
+            "en": "Fast positive alpha particles are fired at thin gold foil."
+          }
+        },
+        {
+          "id": "mostly-through",
+          "text": {
+            "en": "Most pass straight through, showing the atom is mostly empty space."
+          }
+        },
+        {
+          "id": "rare-rebound",
+          "text": {
+            "en": "A rare few (about 1 in 8,000) bounce sharply back."
+          }
+        },
+        {
+          "id": "tiny-positive-core",
+          "text": {
+            "en": "All positive charge and nearly all mass sit in a tiny dense nucleus."
+          }
+        }
+      ],
+      "correctOrder": [
+        "beam",
+        "mostly-through",
+        "rare-rebound",
+        "tiny-positive-core"
+      ],
+      "confirmFeedback": {
+        "en": "Clear chain: beam fired, most straight through, rare rebounds, therefore a tiny dense positive nucleus."
+      },
+      "incorrectFeedback": {
+        "en": "Check the order: start with firing the beam, then the two observations, and end with the nuclear conclusion."
+      },
+      "exhaustedFeedback": {
+        "en": "The chain runs: fire alpha beam, observe most straight through, observe rare rebounds, conclude a tiny dense positive nucleus."
+      },
+      "next": "route-order"
+    },
+    "route-order": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.order-chain": "correct"
+          },
+          "next": "multi-evidence"
+        }
+      ],
+      "default": "coach-order"
+    },
+    "coach-order": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-order.md",
+      "simulationState": "compare-locked",
+      "next": "order-chain",
+      "scaffold": "direct-explanation"
+    },
+    "multi-evidence": {
+      "kind": "multi",
+      "promptRef": "episodes/L04/multi-evidence.md",
+      "storeAs": "evidence-check",
+      "simulationState": "compare-locked",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "confirmFeedback": {
+        "en": "Exactly right: mostly empty space plus a tiny, dense positive nucleus."
+      },
+      "incorrectFeedback": {
+        "en": "Match each choice directly to the real gold foil flashes."
+      },
+      "exhaustedFeedback": {
+        "en": "The real foil supports two conclusions: atoms are mostly empty space, and positive charge sits in a tiny dense nucleus."
+      },
+      "options": [
+        {
+          "id": "empty-space",
+          "component": "empty-space",
+          "text": {
+            "en": "Most of an atom is empty space, so nearly all alpha particles pass straight through."
+          }
+        },
+        {
+          "id": "tiny-positive",
+          "component": "tiny-positive",
+          "text": {
+            "en": "Positive charge and most mass are packed into a tiny dense nucleus."
+          }
+        },
+        {
+          "id": "solid-packed",
+          "component": "trap-solid",
+          "misconception": "atoms-are-tiny-solids",
+          "text": {
+            "en": "Gold atoms are solid balls packed with no empty gaps inside."
+          },
+          "feedback": {
+            "en": "Solid balls would stop or bounce back almost every particle, contradicting the bright spot straight behind the foil."
+          }
+        },
+        {
+          "id": "even-charge",
+          "component": "trap-spread",
+          "misconception": "plum-pudding-atom",
+          "text": {
+            "en": "Positive charge is spread evenly across the whole atom."
+          },
+          "feedback": {
+            "en": "Evenly spread positive charge is too weak anywhere to throw a fast alpha particle straight back."
+          }
+        },
+        {
+          "id": "huge-core",
+          "component": "trap-big-core",
+          "misconception": "nucleus-is-large",
+          "text": {
+            "en": "The positive nucleus fills most of the atom's volume."
+          },
+          "feedback": {
+            "en": "If the nucleus filled most of the atom, almost half or more of the particles would bounce back instead of 1 in 8,000."
+          }
+        }
+      ],
+      "next": "route-multi",
+      "correctOptionIds": [
+        "empty-space",
+        "tiny-positive"
+      ]
+    },
+    "route-multi": {
+      "kind": "route",
+      "reviewNote": "Route extra misconception traps before missing correct statements.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.multi-evidence": "correct"
+          },
+          "next": "numeric-rebounds"
+        },
+        {
+          "when": {
+            "@component.evidence-check.trap-solid": "extra"
+          },
+          "next": "coach-multi-solid"
+        },
+        {
+          "when": {
+            "@component.evidence-check.trap-spread": "extra"
+          },
+          "next": "coach-multi-spread"
+        },
+        {
+          "when": {
+            "@component.evidence-check.trap-big-core": "extra"
+          },
+          "next": "coach-multi-big-core"
+        }
+      ],
+      "default": "coach-multi-missing"
+    },
+    "coach-multi-solid": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-multi-solid.md",
+      "simulationState": "compare-locked",
+      "next": "multi-evidence",
+      "scaffold": "refutation"
+    },
+    "coach-multi-spread": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-multi-spread.md",
+      "simulationState": "compare-locked",
+      "next": "multi-evidence",
+      "scaffold": "refutation"
+    },
+    "coach-multi-big-core": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-multi-big-core.md",
+      "simulationState": "compare-locked",
+      "next": "multi-evidence",
+      "scaffold": "refutation"
+    },
+    "coach-multi-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-multi-missing.md",
+      "simulationState": "compare-locked",
+      "next": "multi-evidence",
+      "scaffold": "narrowing"
+    },
+    "numeric-rebounds": {
+      "kind": "numeric",
+      "promptRef": "episodes/L04/numeric-rebounds.md",
+      "storeAs": "rebounds",
+      "simulationState": "transfer-thick",
+      "answer": 3,
+      "tolerance": 0,
+      "units": [
+        "particles"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "atoms-are-tiny-solids",
+        "plum-pudding-atom",
+        "nucleus-is-large"
+      ],
+      "confirmFeedback": {
+        "en": "Correct! 24,000 divided by 8,000 gives about 3 sharp rebounds, showing how tiny the nucleus is."
+      },
+      "incorrectFeedback": {
+        "en": "Divide the 24,000 alpha particles by 8,000 to find how many bounce sharply back."
+      },
+      "exhaustedFeedback": {
+        "en": "At 1 rebound per 8,000 particles, 24,000 particles give 24,000 / 8,000 = 3 rebounds."
+      },
+      "wrongValues": [
+        {
+          "value": 24000,
+          "tolerance": 0,
+          "feedback": {
+            "en": "24,000 would mean every particle bounced back like solid balls; only 1 in 8,000 rebounds."
+          }
+        },
+        {
+          "value": 0,
+          "tolerance": 0,
+          "feedback": {
+            "en": "Zero matches Thomson's spread-charge model, not the real foil where 1 in 8,000 rebounds."
+          }
+        },
+        {
+          "value": 12000,
+          "tolerance": 0,
+          "feedback": {
+            "en": "12,000 would mean half bounced back from a huge core; the real rate is 1 in 8,000."
+          }
+        }
+      ],
+      "next": "route-numeric"
+    },
+    "route-numeric": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.numeric-rebounds": "correct"
+          },
+          "next": "route-exit"
+        },
+        {
+          "when": {
+            "rebounds": 24000
+          },
+          "next": "coach-num-all"
+        },
+        {
+          "when": {
+            "rebounds": 0
+          },
+          "next": "coach-num-zero"
+        },
+        {
+          "when": {
+            "rebounds": 12000
+          },
+          "next": "coach-num-half"
+        }
+      ],
+      "default": "coach-num-ratio"
+    },
+    "coach-num-all": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-num-all.md",
+      "simulationState": "transfer-thick",
+      "next": "numeric-rebounds",
+      "scaffold": "refutation"
+    },
+    "coach-num-zero": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-num-zero.md",
+      "simulationState": "transfer-thick",
+      "next": "numeric-rebounds",
+      "scaffold": "refutation"
+    },
+    "coach-num-half": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-num-half.md",
+      "simulationState": "transfer-thick",
+      "next": "numeric-rebounds",
+      "scaffold": "refutation"
+    },
+    "coach-num-ratio": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/coach-num-ratio.md",
+      "simulationState": "transfer-thick",
+      "next": "numeric-rebounds",
+      "scaffold": "narrowing"
+    },
+    "route-exit": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "mostly-through-rare-back",
+            "reason": "tiny-dense-center",
+            "@outcome.order-chain": "correct",
+            "@outcome.multi-evidence": "correct",
+            "@outcome.numeric-rebounds": "correct"
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L04/fallback-summary.md",
+      "simulationState": "summary",
+      "next": "exit-unresolved",
+      "scaffold": "direct-explanation"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "summary",
+      "evidence": [
+        {
+          "from": "order-chain",
+          "skillId": "atom.gold-foil-evidence"
+        },
+        {
+          "from": "multi-evidence",
+          "skillId": "atom.nuclear-vs-plum-model"
+        },
+        {
+          "from": "numeric-rebounds",
+          "skillId": "atom.nucleus-scale-and-hits"
+        }
+      ],
+      "summaryRef": "episodes/L04/exit-complete.md"
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "summary",
+      "evidence": [
+        {
+          "from": "revise-model",
+          "skillId": "atom.nuclear-vs-plum-model"
+        },
+        {
+          "from": "order-chain",
+          "skillId": "atom.gold-foil-evidence"
+        },
+        {
+          "from": "multi-evidence",
+          "skillId": "atom.nuclear-vs-plum-model"
+        },
+        {
+          "from": "numeric-rebounds",
+          "skillId": "atom.nucleus-scale-and-hits"
+        }
+      ],
+      "summaryRef": "episodes/L04/exit-supported.md"
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "summary",
+      "evidence": [],
+      "summaryRef": "episodes/L04/exit-unresolved.md"
+    },
+    "exit-skip": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "simulationState": "summary",
+      "evidence": [],
+      "summaryRef": "episodes/L04/exit-skip.md"
+    }
+  }
+}

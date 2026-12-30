@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-105",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch8",
+  "topicId": "gold-foil-nucleus",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "skills": [
+    "atom.gold-foil-evidence",
+    "atom.nuclear-vs-plum-model"
+  ],
+  "stem": {
+    "en": "In Rutherford's gold foil test, why did almost all alpha particles land straight behind the foil instead of bouncing back?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Most of each gold atom is empty space"
+      },
+      "feedback": {
+        "en": "Right: because the nucleus is tiny, nearly every alpha particle flies through empty space without hitting it."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Gold atoms are hard solid balls that alpha particles smashed through"
+      },
+      "misconception": "atoms-are-tiny-solids",
+      "feedback": {
+        "en": "If atoms were solid balls packed 1000 layers deep, alpha particles would be stopped or bounced back instead of sailing straight through."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Positive charge is spread evenly across the whole atom"
+      },
+      "misconception": "plum-pudding-atom",
+      "feedback": {
+        "en": "Spread-out charge would explain straight paths, but it could never explain the rare particles that bounced straight back."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The nucleus fills most of the atom and lets positive particles pass"
+      },
+      "misconception": "nucleus-is-large",
+      "feedback": {
+        "en": "A positive nucleus repels positive alpha particles; if it filled most of the atom, most particles would bounce back."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Almost all alpha particles went straight through because nearly the entire volume of each gold atom is empty space."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

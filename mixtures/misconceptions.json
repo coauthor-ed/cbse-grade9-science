@@ -1,0 +1,124 @@
+{
+  "ids": [
+    {
+      "id": "light-transmission-means-side-beam-visible",
+      "en": "Thinking that because clear water lets light pass straight through, a beam's path will be visible when looking from the side.",
+      "card": {
+        "title": "Clear water shows a beam from the side",
+        "killedBy": "Beaker A lets the laser straight through to the far wall, yet shows no red line from the side because nothing scatters enough light to your eye."
+      }
+    },
+    {
+      "id": "visible-grains-required-for-scattering",
+      "en": "Thinking that only grains resolved by the eye or a hand lens can scatter a beam of light.",
+      "card": {
+        "title": "No visible grains means nothing can scatter light",
+        "killedBy": "Milk in Beaker C showed no grains under the hand lens, yet lit up the laser beam across the liquid."
+      }
+    },
+    {
+      "id": "cloudiness-alone-explains-beam-path",
+      "en": "Treating bulk whiteness or cloudiness as the cause of a beam path without separate particles redirecting light sideways.",
+      "card": {
+        "title": "Only milky-looking liquids can scatter a beam",
+        "killedBy": "Even a clear-looking liquid shows a laser path in this bench test when suspended particles not resolved by the hand lens scatter light sideways."
+      }
+    },
+    {
+      "id": "uniform-appearance-means-homogeneous",
+      "en": "Assuming any liquid mixture that looks uniform to the eye or hand lens must be a homogeneous solution.",
+      "card": {
+        "title": "Looks uniform, so it must be a solution",
+        "killedBy": "Diluted milk looks uniform throughout, but the bench beam test reveals separate scattering particles, showing it is heterogeneous."
+      }
+    },
+    {
+      "id": "solution-mass-equals-solvent",
+      "en": "Taking the mass of water alone as the mass of the solution and ignoring the mass of the dissolved solute.",
+      "card": {
+        "title": "Solution mass equals water mass",
+        "killedBy": "Dissolved salt particles still have mass: total solution mass is dissolved solute mass plus solvent mass."
+      }
+    },
+    {
+      "id": "subtract-solute-from-solvent",
+      "en": "Subtracting the solute mass from the solvent mass to find the mass of a solution.",
+      "card": {
+        "title": "Subtract solute from solvent for solution mass",
+        "killedBy": "Adding salt to water makes the mixture heavier than the water alone, so solution mass is the sum, not the difference."
+      }
+    },
+    {
+      "id": "concentration-divide-by-solvent",
+      "en": "Dividing solute mass by solvent mass instead of total solution mass when calculating % m/m concentration.",
+      "card": {
+        "title": "Divide by water mass for % m/m",
+        "killedBy": "% m/m is grams of solute per 100 g of total solution (solute + solvent), not per 100 g of water alone."
+      }
+    },
+    {
+      "id": "solute-grams-as-percent",
+      "en": "Reading the mass of solute in grams directly as the percentage concentration without dividing by total solution mass.",
+      "card": {
+        "title": "Solute grams equal % m/m directly",
+        "killedBy": "Grams of solute equal % m/m only when the total solution mass is exactly 100 g."
+      }
+    },
+    {
+      "id": "solubility-unscaled-per-100g",
+      "en": "Using the per-100 g water solubility directly without scaling it to the actual mass of water in the beaker.",
+      "card": {
+        "title": "Use per-100 g solubility without scaling",
+        "killedBy": "Solubility is given per 100 g of water, so 200 g of water holds twice as much solute before saturating."
+      }
+    },
+    {
+      "id": "saturation-add-instead-of-sub",
+      "en": "Adding the solute already dissolved to the saturation limit instead of subtracting it to find remaining capacity.",
+      "card": {
+        "title": "Add dissolved salt to saturation limit",
+        "killedBy": "The saturation limit is the maximum total solute the water can hold, so remaining room is max capacity minus solute already dissolved."
+      }
+    },
+    {
+      "id": "cryst-add-water-and-solubility",
+      "en": "Adding the mass of water and the per-100 g solubility instead of multiplying the solubility by the water scaling factor.",
+      "card": {
+        "title": "Add water mass and solubility",
+        "killedBy": "Solubility is grams of solute per 100 g of water, so dissolved solute scales proportionally by multiplying, not by adding water mass."
+      }
+    },
+    {
+      "id": "cryst-cold-unscaled-per-100g",
+      "en": "Using the per-100 g cold solubility directly as the mass remaining dissolved without scaling to the actual water mass.",
+      "card": {
+        "title": "Use cold per-100 g solubility without scaling",
+        "killedBy": "The cold solubility is per 100 g of water, so 250 g of cooled water keeps 2.5 times that mass dissolved."
+      }
+    },
+    {
+      "id": "cryst-all-solute-crystallizes",
+      "en": "Assuming all dissolved solute comes out as crystals on cooling, leaving 0 g dissolved in the cooled liquid.",
+      "card": {
+        "title": "All dissolved solute crystallizes out",
+        "killedBy": "The cooled liquid above the crystals is still a saturated solution at the lower temperature, not pure water."
+      }
+    },
+    {
+      "id": "cryst-yield-unscaled-diff",
+      "en": "Subtracting the per-100 g solubilities directly without scaling the difference to the actual mass of water in the beaker.",
+      "card": {
+        "title": "Subtract per-100 g solubilities without scaling",
+        "killedBy": "The difference between hot and cold solubilities is the yield per 100 g of water; it must be scaled to the beaker's water mass."
+      }
+    },
+    {
+      "id": "cryst-yield-add-instead-of-sub",
+      "en": "Adding the hot dissolved mass and the cold dissolved mass instead of subtracting them to find the crystal yield.",
+      "card": {
+        "title": "Add hot and cold dissolved masses",
+        "killedBy": "Crystals come from the drop in solubility on cooling, so yield is hot dissolved mass minus cold dissolved mass."
+      }
+    }
+  ]
+}

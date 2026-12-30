@@ -1,0 +1,83 @@
+{
+  "id": "q-bank-141",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch4",
+  "topicId": "uniform-circular-motion",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "motion.circular-path-release",
+    "motion.circular-motion-acceleration"
+  ],
+  "stem": {
+    "en": "A cyclist rides a circular track at 12 m/s, then rides out onto a straight lane at 12 m/s. Which is right?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Accelerates on circle; 0 on lane"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Turning round the circle changes velocity direction (accelerated), whereas moving straight at 12 m/s keeps velocity constant (zero acceleration)."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Zero a on both (same speed)"
+      },
+      "isCorrect": false,
+      "misconception": "steady-speed-no-acceleration",
+      "feedback": {
+        "en": "Speed stays 12 m/s, but on the circle her direction changes at every point, so she is accelerating there."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Bike keeps curving on lane"
+      },
+      "isCorrect": false,
+      "misconception": "curved-impetus-continues",
+      "feedback": {
+        "en": "Without turning the handlebars along a curve, nothing bends her path after leaving the circle."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Thrown straight out at exit"
+      },
+      "isCorrect": false,
+      "misconception": "radial-outward-escape",
+      "feedback": {
+        "en": "She keeps her forward tangent velocity onto the straight lane, never shooting straight out sideways."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Around the circle, changing direction at steady 12 m/s is accelerated motion. Along the straight exit tangent at steady 12 m/s, neither speed nor direction changes, so a = 0."
+  },
+  "hints": [
+    {
+      "en": "Does direction change on the circle? Does it change on the straight exit lane?"
+    }
+  ],
+  "tags": [
+    "uniform-circular-motion",
+    "acceleration",
+    "tangent"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

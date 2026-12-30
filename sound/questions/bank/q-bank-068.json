@@ -1,0 +1,84 @@
+{
+  "id": "q-bank-068",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "longitudinal-waves",
+  "bloomLevel": "understand",
+  "skills": [
+    "sound.energy-transport-not-matter",
+    "sound.neighbor-handing-on"
+  ],
+  "stem": {
+    "en": "A brass temple gong sits on a digital scale and is struck 20 times in a hall. Students at the back hear every ring clearly, while the scale reading stays completely steady. What travels from the gong to the listeners?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Tiny specks shaken off the brass gong fly across the hall to vibrate inside each listener's ear."
+      },
+      "isCorrect": false,
+      "misconception": "sound-carries-bits-of-source",
+      "feedback": {
+        "en": "Because the scale reading stays completely steady, zero brass leaves the gong to cross the hall."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A steady stream of air blows continuously across the hall from the gong like an electric fan."
+      },
+      "isCorrect": false,
+      "misconception": "sound-is-pushed-air",
+      "feedback": {
+        "en": "A vibrating gong pushes nearby air only back and forth; no continuous wind streams across the hall."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Energy handed from neighbour to neighbour through the air while each air particle stays near its place."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Sound waves transport energy from particle to particle without transporting the gong or air across the hall."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The exact air particles touching the brass gong fly all the way to the back of the hall."
+      },
+      "isCorrect": false,
+      "misconception": "sound-carries-the-air-along",
+      "feedback": {
+        "en": "Air particles only vibrate to and fro about their own places; they pass pushes onward instead of running across the hall."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The unchanging scale reading shows no brass leaves the gong. Each air particle only vibrates back and forth around its own place, handing pushes and energy from neighbour to neighbour until sound reaches the listeners."
+  },
+  "hints": [
+    {
+      "en": "If metal left the gong, what would happen to the scale reading?"
+    },
+    {
+      "en": "Recall what a marked particle in the air actually does as sound passes."
+    }
+  ],
+  "tags": [
+    "energy-transport",
+    "particle-oscillation",
+    "longitudinal-waves"
+  ],
+  "estimatedTimeSec": 60,
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

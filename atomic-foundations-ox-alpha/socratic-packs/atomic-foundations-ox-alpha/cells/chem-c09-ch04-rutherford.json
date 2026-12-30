@@ -1,0 +1,628 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "chem.c09.ch04.rutherford.fork",
+      "cellKind": "fork",
+      "forSkill": "chem.c09.ch04.classical-accelerating-electron-radiative-collapse",
+      "forMisconception": "chem.mc.c09-circular-orbit-has-zero-acceleration",
+      "skills": [
+        "chem.c09.ch04.classical-accelerating-electron-radiative-collapse"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Why did Rutherford's planetary model fail to explain atomic stability?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "I slipped on comparing gravity vs electric charge."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "An electron moving at constant speed in a circle has zero acceleration, so it never loses energy."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "chem.mc.c09-circular-orbit-has-zero-acceleration"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem.c09.ch04.rutherford.refute",
+      "cellKind": "refute",
+      "forSkill": "chem.c09.ch04.classical-accelerating-electron-radiative-collapse",
+      "forMisconception": "chem.mc.c09-circular-orbit-has-zero-acceleration",
+      "skills": [
+        "chem.c09.ch04.classical-accelerating-electron-radiative-collapse"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Returning to {{systemName}}: apply A circularly orbiting charge is accelerating and should classically radiate energy and collapse; Bohr resolved this with discrete non-radiating shells."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "An electron orbits a nucleus in a circle at constant speed. Is it accelerating?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "c1",
+                "label": {
+                  "en": "No, because its speed is constant."
+                }
+              },
+              {
+                "id": "c2",
+                "label": {
+                  "en": "Yes — its velocity direction changes continuously, so classical physics predicts it radiates energy and spirals into the nucleus."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the electron around its circular orbit to watch its velocity direction and inward acceleration arrow."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "AtomNuclearBench",
+            "presetId": "rutherford-collapse",
+            "requiredObservations": [
+              {
+                "controlId": "quantumAction",
+                "value": "vary-frequency-vs-intensity"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "Why couldn't Rutherford's classical model explain stable atoms?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "A circularly orbiting charge is accelerating and should classically radiate energy and collapse; Bohr resolved this with discrete non-radiating shells."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Because electrons repel the positive nucleus."
+                },
+                "misconceptionId": "chem.mc.c09-circular-orbit-has-zero-acceleration"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Velocity is a vector: changing direction means non-zero acceleration!"
+            },
+            "concreteScaffold": {
+              "en": "Classical electromagnetism says accelerating charges emit radiation and lose energy."
+            },
+            "conciseExplanation": {
+              "en": "Bohr's postulate of discrete stationary orbits prevents radiative collapse."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does uniform circular motion have non-zero acceleration?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes — directed toward the centre."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem.c09.ch04.rutherford.check.at1",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch04.classical-accelerating-electron-radiative-collapse",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch04.rutherford",
+      "variantId": "at1",
+      "skills": [
+        "chem.c09.ch04.classical-accelerating-electron-radiative-collapse"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Unlike the uncharged Earth around the Sun, why did Rutherford's orbiting electron pose a stability crisis?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "An orbiting charged electron is accelerating and should classically radiate energy and spiral into the nucleus."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Because the electron moves too slowly."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Velocity is a vector: changing direction means non-zero acceleration!"
+            },
+            "concreteScaffold": {
+              "en": "Classical electromagnetism says accelerating charges emit radiation and lose energy."
+            },
+            "conciseExplanation": {
+              "en": "Bohr's postulate of discrete stationary orbits prevents radiative collapse."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does uniform circular motion have non-zero acceleration?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes — directed toward the centre."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "AtomNuclearBench",
+        "presetId": "rutherford-collapse",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "orbitDeg": 40,
+          "scenarioTitle": "Rutherford Stability Crisis vs Bohr Shells"
+        },
+        "revealAction": "transition-or-decay"
+      }
+    },
+    {
+      "id": "chem.c09.ch04.rutherford.check.extra1",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch04.classical-accelerating-electron-radiative-collapse",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch04.rutherford",
+      "variantId": "extra1",
+      "skills": [
+        "chem.c09.ch04.classical-accelerating-electron-radiative-collapse"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Does uniform circular motion have non-zero acceleration?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Yes — directed toward the centre."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "No."
+                },
+                "misconceptionId": "chem.mc.c09-circular-orbit-has-zero-acceleration"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Velocity is a vector: changing direction means non-zero acceleration!"
+            },
+            "concreteScaffold": {
+              "en": "Classical electromagnetism says accelerating charges emit radiation and lose energy."
+            },
+            "conciseExplanation": {
+              "en": "Bohr's postulate of discrete stationary orbits prevents radiative collapse."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does uniform circular motion have non-zero acceleration?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes — directed toward the centre."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "AtomNuclearBench",
+        "presetId": "rutherford-collapse",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "transition-or-decay"
+      }
+    },
+    {
+      "id": "chem.c09.ch04.rutherford.check.extra2",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch04.classical-accelerating-electron-radiative-collapse",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch04.rutherford",
+      "variantId": "extra2",
+      "skills": [
+        "chem.c09.ch04.classical-accelerating-electron-radiative-collapse"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Quick check: Does uniform circular motion have non-zero acceleration?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Yes — directed toward the centre."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "No."
+                },
+                "misconceptionId": "chem.mc.c09-circular-orbit-has-zero-acceleration"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Velocity is a vector: changing direction means non-zero acceleration!"
+            },
+            "concreteScaffold": {
+              "en": "Classical electromagnetism says accelerating charges emit radiation and lose energy."
+            },
+            "conciseExplanation": {
+              "en": "Bohr's postulate of discrete stationary orbits prevents radiative collapse."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does uniform circular motion have non-zero acceleration?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes — directed toward the centre."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "AtomNuclearBench",
+        "presetId": "rutherford-collapse",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "transition-or-decay"
+      }
+    },
+    {
+      "id": "chem.c09.ch04.rutherford.check.sem",
+      "cellKind": "check",
+      "forSkill": "chem.c09.ch04.classical-accelerating-electron-radiative-collapse",
+      "forMisconception": null,
+      "variantGroup": "chem.c09.ch04.rutherford",
+      "variantId": "sem",
+      "skills": [
+        "chem.c09.ch04.classical-accelerating-electron-radiative-collapse"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In your own words, explain the key principle behind Circular-Orbit Centripetal Acceleration and Bohr's Non-Radiating Discrete Orbits."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "spec-chem-c09-ch04-rutherford",
+              "prompt": "State the key Class 9 chemistry principle for this concept in one clear sentence.",
+              "rubric": [
+                {
+                  "id": "r1",
+                  "description": {
+                    "en": "Explains Circular-Orbit Centripetal Acceleration and Bohr's Non-Radiating Discrete Orbits"
+                  },
+                  "keywords": [
+                    "constant",
+                    "latent",
+                    "surface",
+                    "mixture",
+                    "solution",
+                    "colloid",
+                    "conserved",
+                    "ratio",
+                    "bracket",
+                    "shell",
+                    "8",
+                    "neutron",
+                    "proton",
+                    "valency"
+                  ],
+                  "label": {
+                    "en": "Circular-Orbit Centripetal Acceleration and Bohr's Non-Radiating Discrete Orbits"
+                  },
+                  "accepted": [
+                    "Bohr's postulate of discrete stationary orbits prevents radiative collapse.",
+                    "constant latent surface mixture solution colloid"
+                  ],
+                  "probe": {
+                    "en": "Velocity is a vector: changing direction means non-zero acceleration!"
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "Bohr's postulate of discrete stationary orbits prevents radiative collapse."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-mc",
+                "label": {
+                  "en": "An electron moving at constant speed in a circle has zero acceleration, so it never loses energy."
+                },
+                "misconceptionId": "chem.mc.c09-circular-orbit-has-zero-acceleration"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I am not sure yet — walk me through it."
+                }
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Velocity is a vector: changing direction means non-zero acceleration!"
+            },
+            "concreteScaffold": {
+              "en": "Classical electromagnetism says accelerating charges emit radiation and lose energy."
+            },
+            "conciseExplanation": {
+              "en": "Bohr's postulate of discrete stationary orbits prevents radiative collapse."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does uniform circular motion have non-zero acceleration?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes — directed toward the centre."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "AtomNuclearBench",
+        "presetId": "rutherford-collapse",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "transition-or-decay"
+      }
+    },
+    {
+      "id": "chem.c09.ch04.rutherford.edge",
+      "cellKind": "edge-case",
+      "forSkill": "chem.c09.ch04.classical-accelerating-electron-radiative-collapse",
+      "forMisconception": null,
+      "skills": [
+        "chem.c09.ch04.classical-accelerating-electron-radiative-collapse"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "In Bohr's model, when does an electron emit or absorb energy?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Only when jumping between two discrete allowed shells, not while staying in one shell."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Continuously while orbiting."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Velocity is a vector: changing direction means non-zero acceleration!"
+            },
+            "concreteScaffold": {
+              "en": "Classical electromagnetism says accelerating charges emit radiation and lose energy."
+            },
+            "conciseExplanation": {
+              "en": "Bohr's postulate of discrete stationary orbits prevents radiative collapse."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does uniform circular motion have non-zero acceleration?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes — directed toward the centre."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

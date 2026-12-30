@@ -1,0 +1,891 @@
+{
+  "id": "ep-l05-two-bands",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "Two Bands: What Sets Pitch and Loudness?"
+  },
+  "description": {
+    "en": "Guides learners from predicting which rubber band makes a higher note when plucked the same way, through testing equal, hard, and soft plucks on thin and thick bands, to separating loudness and pitch on thunder and a mosquito."
+  },
+  "estimatedMinutes": 8,
+  "start": "predict",
+  "skills": [
+    "sound.pitch-vs-frequency",
+    "sound.loudness-vs-amplitude",
+    "sound.independent-pitch-loudness"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 20,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "25 learner-facing nodes cover pre-observation prediction, reason-priority probes, live two-band pluck testing, and dedicated interactive coaching labs for each pitch-loudness misconception across revision, multi-factor checking, and thunder-vs-mosquito transfer.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "promptRef": "episodes/L05/predict.md",
+      "storeAs": "prediction",
+      "simulationState": "setup-bands",
+      "options": [
+        {
+          "id": "thin-higher",
+          "text": {
+            "en": "The thin band, because it vibrates more times each second."
+          }
+        },
+        {
+          "id": "thick-louder",
+          "text": {
+            "en": "The thick band, because a thicker band moves more air and sounds louder."
+          }
+        },
+        {
+          "id": "faster-also-louder",
+          "text": {
+            "en": "The thin band, because vibrating faster makes a sound both louder and higher."
+          }
+        },
+        {
+          "id": "same-note",
+          "text": {
+            "en": "Both make the same note, because both are given the same pluck."
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet"
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "promptRef": "episodes/L05/reason.md",
+      "storeAs": "reason",
+      "simulationState": "setup-bands",
+      "options": [
+        {
+          "id": "bigger-swing-higher",
+          "text": {
+            "en": "A louder, bigger swing always makes a higher note, so only a harder pluck raises the note."
+          },
+          "misconception": "louder-means-higher"
+        },
+        {
+          "id": "faster-means-louder",
+          "text": {
+            "en": "Anything that vibrates more times each second automatically makes a louder sound as well."
+          },
+          "misconception": "higher-frequency-is-louder"
+        },
+        {
+          "id": "pluck-alone-sets-note",
+          "text": {
+            "en": "How you pluck alone sets the note, so two bands pulled the same way must make the same note."
+          },
+          "misconception": "same-pluck-same-pitch"
+        },
+        {
+          "id": "speed-sets-pitch-swing-sets-loudness",
+          "text": {
+            "en": "How many times each second a band swings sets how high the note sounds, while how far it swings sets loudness."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am mostly guessing and not sure why."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "promptRef": "episodes/L05/confidence.md",
+      "storeAs": "conf",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "simulationState": "setup-bands",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "thin-higher",
+            "reason": "speed-sets-pitch-swing-sets-loudness"
+          },
+          "next": "observe"
+        },
+        {
+          "when": {
+            "reason": "bigger-swing-higher",
+            "conf": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-louder-higher"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "reason": "bigger-swing-higher"
+              },
+              {
+                "prediction": "thick-louder"
+              }
+            ]
+          },
+          "next": "probe-hard-pluck"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "reason": "faster-means-louder"
+              },
+              {
+                "prediction": "faster-also-louder"
+              }
+            ]
+          },
+          "next": "probe-soft-thin"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "reason": "pluck-alone-sets-note"
+              },
+              {
+                "prediction": "same-note"
+              }
+            ]
+          },
+          "next": "probe-same-pluck"
+        }
+      ],
+      "default": "observe"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/setup-minimal.md",
+      "simulationState": "setup-bands",
+      "scaffold": "direct-explanation",
+      "next": "observe"
+    },
+    "refute-louder-higher": {
+      "kind": "choice",
+      "promptRef": "episodes/L05/refute-louder-higher.md",
+      "storeAs": "louder-higher-test",
+      "simulationState": "setup-bands",
+      "scaffold": "refutation",
+      "options": [
+        {
+          "id": "rate-jumps-up",
+          "text": {
+            "en": "Its swings per second should climb past the thin band when plucked harder."
+          }
+        },
+        {
+          "id": "swing-widens-rate-stays",
+          "text": {
+            "en": "Its swing width and loudness should rise while its swings per second stay the same."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "observe"
+    },
+    "probe-hard-pluck": {
+      "kind": "choice",
+      "promptRef": "episodes/L05/probe-hard-pluck.md",
+      "storeAs": "hard-pluck-probe",
+      "simulationState": "setup-bands",
+      "scaffold": "narrowing-probe",
+      "options": [
+        {
+          "id": "wider-swing-only",
+          "text": {
+            "en": "Pulling further gives a wider swing and louder sound, without changing swings per second."
+          }
+        },
+        {
+          "id": "wider-also-faster",
+          "text": {
+            "en": "Pulling further forces the band to vibrate more times each second as well."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe"
+    },
+    "probe-soft-thin": {
+      "kind": "choice",
+      "promptRef": "episodes/L05/probe-soft-thin.md",
+      "storeAs": "soft-thin-probe",
+      "simulationState": "setup-bands",
+      "scaffold": "narrowing-probe",
+      "options": [
+        {
+          "id": "softer-stays-fast",
+          "text": {
+            "en": "It should make a softer sound with a tiny swing while still vibrating rapidly."
+          }
+        },
+        {
+          "id": "fast-stays-loud",
+          "text": {
+            "en": "Because it vibrates rapidly, even a soft pluck must sound loud."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe"
+    },
+    "probe-same-pluck": {
+      "kind": "choice",
+      "promptRef": "episodes/L05/probe-same-pluck.md",
+      "storeAs": "same-pluck-probe",
+      "simulationState": "setup-bands",
+      "scaffold": "narrowing-probe",
+      "options": [
+        {
+          "id": "thin-swings-more",
+          "text": {
+            "en": "The lighter thin band should complete more swings in 1.00 s than the thick band."
+          }
+        },
+        {
+          "id": "equal-pulls-match",
+          "text": {
+            "en": "Equal 15 mm pulls should give both bands the exact same swings in 1.00 s."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe"
+    },
+    "observe": {
+      "kind": "observe",
+      "promptRef": "episodes/L05/observe.md",
+      "simulationState": "observe-bands",
+      "requiredObservation": {
+        "control": "bandTest",
+        "value": "Same pluck",
+        "mode": "ever"
+      },
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "thin-higher",
+            "reason": "speed-sets-pitch-swing-sets-loudness"
+          },
+          "next": "band-causal-chain"
+        }
+      ],
+      "default": "revise-bands-rule"
+    },
+    "revise-bands-rule": {
+      "kind": "choice",
+      "promptRef": "episodes/L05/revise-bands-rule.md",
+      "storeAs": "bands-rule",
+      "simulationState": "summary-same-pluck",
+      "scaffold": "refutation",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "options": [
+        {
+          "id": "thin-fast-pluck-loud",
+          "text": {
+            "en": "The thin band vibrates more times each second (higher pitch) even on a gentle pluck, while a harder pluck only makes the swing wider (louder)."
+          }
+        },
+        {
+          "id": "louder-raises-rate",
+          "text": {
+            "en": "Plucking the thick band harder makes it vibrate more times each second and sound higher than the thin band."
+          },
+          "misconception": "louder-means-higher",
+          "feedback": {
+            "en": "Check Thick, hard in the test: the thick band swings 28 mm wide with 4 loudness bars, yet still ticks only 1 swing in 1.00 s."
+          }
+        },
+        {
+          "id": "faster-forces-loud",
+          "text": {
+            "en": "Because the thin band vibrates 3 times each second, it must always sound louder than the thick band."
+          },
+          "misconception": "higher-frequency-is-louder",
+          "feedback": {
+            "en": "Check Thin, soft in the test: the thin band still vibrates 3 times each second, yet a 6 mm pull leaves only 1 loudness bar—softer than the thick band."
+          }
+        },
+        {
+          "id": "pluck-fixes-both",
+          "text": {
+            "en": "How far you pull sets everything, so equal pulls on thin and thick bands produce the same note."
+          },
+          "misconception": "same-pluck-same-pitch",
+          "feedback": {
+            "en": "In Same pluck, both bands were pulled the exact same 15 mm, yet the thin band swung 3 times in 1.00 s while the thick band swung once."
+          }
+        }
+      ],
+      "correctOptionId": "thin-fast-pluck-loud",
+      "confirmFeedback": {
+        "en": "Right—how many swings happen each second sets the pitch, and how wide the band swings sets the loudness."
+      },
+      "incorrectFeedback": {
+        "en": "Compare the swing count in 1.00 s with the loudness bars across the three pluck tests and try again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review what the three two-band tests show before moving on."
+      },
+      "next": "route-after-revise"
+    },
+    "route-after-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-bands-rule": "correct"
+          },
+          "next": "band-causal-chain"
+        },
+        {
+          "when": {
+            "bands-rule": "louder-raises-rate"
+          },
+          "next": "coach-hard-thick"
+        },
+        {
+          "when": {
+            "bands-rule": "faster-forces-loud"
+          },
+          "next": "coach-soft-thin"
+        },
+        {
+          "when": {
+            "bands-rule": "pluck-fixes-both"
+          },
+          "next": "coach-same-pluck"
+        }
+      ],
+      "default": "coach-same-pluck"
+    },
+    "coach-hard-thick": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-hard-thick.md",
+      "simulationState": "coach-hard-thick",
+      "scaffold": "refutation",
+      "next": "revise-bands-rule"
+    },
+    "coach-soft-thin": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-soft-thin.md",
+      "simulationState": "coach-soft-thin",
+      "scaffold": "refutation",
+      "next": "revise-bands-rule"
+    },
+    "coach-same-pluck": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-same-pluck.md",
+      "simulationState": "coach-same-pluck",
+      "scaffold": "refutation",
+      "next": "revise-bands-rule"
+    },
+    "band-causal-chain": {
+      "kind": "order",
+      "promptRef": "episodes/L05/band-causal-chain.md",
+      "storeAs": "pluck-chain",
+      "simulationState": "summary-same-pluck",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "louder-means-higher",
+        "higher-frequency-is-louder",
+        "same-pluck-same-pitch"
+      ],
+      "items": [
+        {
+          "id": "equal-pull",
+          "text": {
+            "en": "Both the thin and thick bands are pulled by the same 15 mm and released."
+          }
+        },
+        {
+          "id": "equal-loudness",
+          "text": {
+            "en": "Because both swings have the same 15 mm width, both start with equal loudness."
+          }
+        },
+        {
+          "id": "thin-more-swings",
+          "text": {
+            "en": "In 1.00 s, the lighter thin band completes 3 swings while the thick band completes 1."
+          }
+        },
+        {
+          "id": "higher-pitch-note",
+          "text": {
+            "en": "Those 3 swings per second send tightly spaced waves, heard as a higher pitch."
+          }
+        }
+      ],
+      "correctOrder": [
+        "equal-pull",
+        "equal-loudness",
+        "thin-more-swings",
+        "higher-pitch-note"
+      ],
+      "confirmFeedback": {
+        "en": "Exact sequence—equal pull sets equal swing width (loudness), while the thin band's faster swings set its higher pitch."
+      },
+      "incorrectFeedback": {
+        "en": "Not in order yet—trace from the 15 mm pull, to the swing width, to the swings in 1.00 s, to pitch."
+      },
+      "exhaustedFeedback": {
+        "en": "Order: same 15 mm pull -> equal swing width (loudness) -> thin swings 3 times vs 1 time in 1.00 s -> higher pitch."
+      },
+      "next": "route-after-chain"
+    },
+    "route-after-chain": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.band-causal-chain": "correct"
+          },
+          "next": "check-factors"
+        }
+      ],
+      "default": "coach-band-chain"
+    },
+    "coach-band-chain": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-band-chain.md",
+      "simulationState": "summary-same-pluck",
+      "scaffold": "direct-explanation",
+      "next": "band-causal-chain"
+    },
+    "check-factors": {
+      "kind": "multi",
+      "promptRef": "episodes/L05/check-factors.md",
+      "storeAs": "factor-checks",
+      "simulationState": "coach-hard-thick",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "options": [
+        {
+          "id": "hard-thick-stays-low",
+          "component": "hard-loud",
+          "text": {
+            "en": "Plucking the thick band hard boosts its swing width and loudness bars while keeping its slow 1 swing/s low pitch."
+          }
+        },
+        {
+          "id": "soft-thin-stays-high",
+          "component": "soft-high",
+          "text": {
+            "en": "Plucking the thin band softly makes its loudness bar small while keeping its fast 3 swings/s high pitch."
+          }
+        },
+        {
+          "id": "two-separate-controls",
+          "component": "independent",
+          "text": {
+            "en": "Swings per second set pitch, whereas swing width (amplitude) sets loudness."
+          }
+        },
+        {
+          "id": "hard-thick-beats-thin",
+          "component": "loud-pitch-trap",
+          "text": {
+            "en": "Plucking the thick band hard makes it vibrate more times per second than the thin band."
+          },
+          "misconception": "louder-means-higher",
+          "feedback": {
+            "en": "Look at Thick, hard: even at 28 mm and 4 loudness bars, the thick band still ticks only 1/s while the thin band ticks 3/s."
+          }
+        },
+        {
+          "id": "fast-thin-always-louder",
+          "component": "fast-loud-trap",
+          "text": {
+            "en": "Because the thin band vibrates 3 times as fast, it always sounds louder than the thick band."
+          },
+          "misconception": "higher-frequency-is-louder",
+          "feedback": {
+            "en": "Switch to Thin, soft: 3/s keeps the pitch high, yet a 6 mm pull gives only 1 loudness bar—softer than the thick band."
+          }
+        },
+        {
+          "id": "pluck-only-decides",
+          "component": "pluck-pitch-trap",
+          "text": {
+            "en": "How far you pull is the only thing that decides pitch, no matter which band you pluck."
+          },
+          "misconception": "same-pluck-same-pitch",
+          "feedback": {
+            "en": "Check Same pluck: identical 15 mm pulls give 3/s on the thin band and 1/s on the thick band, so the band sets the pitch."
+          }
+        }
+      ],
+      "correctOptionIds": [
+        "hard-thick-stays-low",
+        "soft-thin-stays-high",
+        "two-separate-controls"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on—loudness follows swing width while pitch follows how fast the band vibrates."
+      },
+      "incorrectFeedback": {
+        "en": "Check Thick, hard, Thin, soft, and Same pluck above to separate swing width from swings per second."
+      },
+      "exhaustedFeedback": {
+        "en": "Swings per second control pitch and swing width controls loudness; each can change without changing the other."
+      },
+      "next": "route-after-factors"
+    },
+    "route-after-factors": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.check-factors": "correct"
+          },
+          "next": "transfer-sounds"
+        },
+        {
+          "when": {
+            "@component.factor-checks.loud-pitch-trap": "extra"
+          },
+          "next": "coach-factor-loud"
+        },
+        {
+          "when": {
+            "@component.factor-checks.fast-loud-trap": "extra"
+          },
+          "next": "coach-factor-fast"
+        },
+        {
+          "when": {
+            "@component.factor-checks.pluck-pitch-trap": "extra"
+          },
+          "next": "coach-factor-pluck"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "@component.factor-checks.hard-loud": "missing"
+              },
+              {
+                "@component.factor-checks.soft-high": "missing"
+              },
+              {
+                "@component.factor-checks.independent": "missing"
+              }
+            ]
+          },
+          "next": "coach-factor-missing"
+        }
+      ],
+      "default": "coach-factor-missing"
+    },
+    "coach-factor-loud": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-factor-loud.md",
+      "simulationState": "coach-hard-thick",
+      "scaffold": "refutation",
+      "next": "check-factors"
+    },
+    "coach-factor-fast": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-factor-fast.md",
+      "simulationState": "coach-soft-thin",
+      "scaffold": "refutation",
+      "next": "check-factors"
+    },
+    "coach-factor-pluck": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-factor-pluck.md",
+      "simulationState": "coach-same-pluck",
+      "scaffold": "refutation",
+      "next": "check-factors"
+    },
+    "coach-factor-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-factor-missing.md",
+      "simulationState": "coach-hard-thick",
+      "scaffold": "direct-explanation",
+      "next": "check-factors"
+    },
+    "transfer-sounds": {
+      "kind": "choice",
+      "promptRef": "episodes/L05/transfer-sounds.md",
+      "storeAs": "sound-transfer",
+      "simulationState": "setup-sounds",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "louder-means-higher",
+        "higher-frequency-is-louder",
+        "same-pluck-same-pitch"
+      ],
+      "options": [
+        {
+          "id": "mosquito-higher-thunder-louder",
+          "text": {
+            "en": "Thunder is louder (larger swing) with a lower pitch (50/s), while the mosquito is softer (tiny swing) with a higher pitch (600/s)."
+          }
+        },
+        {
+          "id": "thunder-higher-because-louder",
+          "text": {
+            "en": "Thunder has the higher pitch too, because a much louder sound always has a higher pitch."
+          },
+          "misconception": "louder-means-higher",
+          "feedback": {
+            "en": "Thunder's huge density swing makes it loud, yet its 50 vibrations per second sit low and deep—far below a mosquito's 600 per second."
+          }
+        },
+        {
+          "id": "mosquito-louder-because-faster",
+          "text": {
+            "en": "The mosquito must sound louder than thunder, because 600 vibrations per second is faster than 50."
+          },
+          "misconception": "higher-frequency-is-louder",
+          "feedback": {
+            "en": "600 vibrations per second gives the mosquito a shrill pitch, while its tiny amplitude leaves it soft beside thunder's huge density swing."
+          }
+        },
+        {
+          "id": "same-pitch-same-air",
+          "text": {
+            "en": "Both sounds only differ in loudness, because waves in the same air share the same pitch."
+          },
+          "feedback": {
+            "en": "The same air carries waves of different vibration rates: 50/s makes wide, low-pitched waves while 600/s makes packed, high-pitched waves."
+          }
+        }
+      ],
+      "correctOptionId": "mosquito-higher-thunder-louder",
+      "confirmFeedback": {
+        "en": "Exactly right—thunder is loud and low (large swing, low rate), whereas a mosquito is soft and high (tiny swing, high rate)."
+      },
+      "incorrectFeedback": {
+        "en": "Compare the height (swing size) and spacing (vibrations per second) of thunder and mosquito waves before picking again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the core summary separating pitch and loudness before moving on."
+      },
+      "next": "route-exit"
+    },
+    "route-exit": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-sounds": "correct",
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        },
+        {
+          "when": {
+            "@outcome.transfer-sounds": "correct"
+          },
+          "next": "exit-supported"
+        },
+        {
+          "when": {
+            "sound-transfer": "thunder-higher-because-louder"
+          },
+          "next": "coach-sound-thunder"
+        },
+        {
+          "when": {
+            "sound-transfer": "mosquito-louder-because-faster"
+          },
+          "next": "coach-sound-mosquito"
+        },
+        {
+          "when": {
+            "sound-transfer": "same-pitch-same-air"
+          },
+          "next": "coach-sound-compare"
+        }
+      ],
+      "default": "coach-sound-compare"
+    },
+    "coach-sound-thunder": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-sound-thunder.md",
+      "simulationState": "coach-sound-thunder",
+      "scaffold": "refutation",
+      "next": "transfer-sounds"
+    },
+    "coach-sound-mosquito": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-sound-mosquito.md",
+      "simulationState": "coach-sound-mosquito",
+      "scaffold": "refutation",
+      "next": "transfer-sounds"
+    },
+    "coach-sound-compare": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/coach-sound-compare.md",
+      "simulationState": "coach-sound-compare",
+      "scaffold": "refutation",
+      "next": "transfer-sounds"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L05/fallback-summary.md",
+      "simulationState": "summary-sounds",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "summary-sounds",
+      "summaryRef": "episodes/L05/exit-summary.md",
+      "evidence": [
+        {
+          "from": "band-causal-chain",
+          "skillId": "sound.pitch-vs-frequency"
+        },
+        {
+          "from": "check-factors",
+          "skillId": "sound.loudness-vs-amplitude"
+        },
+        {
+          "from": "transfer-sounds",
+          "skillId": "sound.independent-pitch-loudness"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "summary-sounds",
+      "summaryRef": "episodes/L05/exit-summary.md",
+      "evidence": [
+        {
+          "from": "band-causal-chain",
+          "skillId": "sound.pitch-vs-frequency"
+        },
+        {
+          "from": "check-factors",
+          "skillId": "sound.loudness-vs-amplitude"
+        },
+        {
+          "from": "transfer-sounds",
+          "skillId": "sound.independent-pitch-loudness"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "summary-sounds",
+      "summaryRef": "episodes/L05/exit-unresolved-summary.md",
+      "evidence": [
+        {
+          "from": "band-causal-chain",
+          "skillId": "sound.pitch-vs-frequency"
+        },
+        {
+          "from": "check-factors",
+          "skillId": "sound.loudness-vs-amplitude"
+        },
+        {
+          "from": "transfer-sounds",
+          "skillId": "sound.independent-pitch-loudness"
+        }
+      ]
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

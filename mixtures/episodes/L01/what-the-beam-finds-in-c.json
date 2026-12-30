@@ -1,0 +1,1059 @@
+{
+  "id": "ep-l01-beam",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "What the Beam Finds in C"
+  },
+  "description": {
+    "en": "Guides the learner from beam-visibility commitment, reason, and confidence through reason-specific probing, bench observation, scattering causal chain, homogeneous/heterogeneous classification, and a clear-liquid transfer check."
+  },
+  "estimatedMinutes": 8,
+  "start": "predict",
+  "skills": [
+    "mixtures.beam-scattering",
+    "mixtures.visibility-limit",
+    "mixtures.particle-based-classification"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 24,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skip"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "rationale": "23 learner-facing nodes (3 above the nominal 20-node guideline) provide dedicated probes for conflicting prediction/reason commitments (only-b + separate-particles, b-and-c + visible-grains), explicit consequence loop-closure after observe-c, and adaptive remediation after check-side-observer while keeping every learner path to 7-11 interactions.",
+    "flags": [],
+    "reviewedAt": "2026-12-06T12:34:09.871Z",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "promptRef": "episodes/L01/predict.md",
+      "storeAs": "prediction",
+      "simulationState": "predict",
+      "reviewNote": "Initial diagnostic commitment before any laser observation.",
+      "options": [
+        {
+          "id": "all-three",
+          "text": {
+            "en": "A, B, and C"
+          }
+        },
+        {
+          "id": "only-b",
+          "text": {
+            "en": "Only B"
+          }
+        },
+        {
+          "id": "b-and-c",
+          "text": {
+            "en": "B and C"
+          }
+        },
+        {
+          "id": "only-a",
+          "text": {
+            "en": "Only A"
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet"
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "reviewNote": "Routes explicit I-don't-know directly to minimal-mechanism rather than asking why they picked a beaker.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "dont-know"
+          },
+          "next": "minimal-mechanism"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "promptRef": "episodes/L01/reason.md",
+      "storeAs": "reason",
+      "simulationState": "predict",
+      "reviewNote": "Captures the learner's stated rule separately from beaker selection.",
+      "options": [
+        {
+          "id": "water-transmits",
+          "text": {
+            "en": "Clear water lets light travel through easily, so a clearer path shows a brighter beam."
+          },
+          "misconception": "light-transmission-means-side-beam-visible"
+        },
+        {
+          "id": "visible-grains",
+          "text": {
+            "en": "Only grains big enough to see under the hand lens can show the beam."
+          },
+          "misconception": "visible-grains-required-for-scattering"
+        },
+        {
+          "id": "separate-particles",
+          "text": {
+            "en": "Separate particles suspended in water can scatter light sideways, even when they are too small for the hand lens to show."
+          }
+        },
+        {
+          "id": "cloudiness-alone",
+          "text": {
+            "en": "Any white or cloudy liquid lights up on its own, without needing separate particles."
+          },
+          "misconception": "cloudiness-alone-explains-beam-path"
+        },
+        {
+          "id": "unsure",
+          "text": {
+            "en": "I am mostly guessing and not sure why."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "reviewNote": "Skips confidence when the learner explicitly says they are guessing / not sure why.",
+      "routes": [
+        {
+          "when": {
+            "reason": "unsure"
+          },
+          "next": "minimal-mechanism"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "promptRef": "episodes/L01/confidence.md",
+      "storeAs": "confidence",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "simulationState": "predict",
+      "reviewNote": "Explicitly binds confidence stake to prediction and reason.",
+      "next": "route-after-commit"
+    },
+    "route-after-commit": {
+      "kind": "route",
+      "reviewNote": "Reason-priority dispatch: never attributes visible-grains to a learner who selected another reason.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "b-and-c",
+            "reason": "separate-particles"
+          },
+          "next": "defend-side-ray"
+        },
+        {
+          "when": {
+            "prediction": "only-b",
+            "reason": "separate-particles"
+          },
+          "next": "probe-c-with-particles"
+        },
+        {
+          "when": {
+            "prediction": "b-and-c",
+            "reason": "visible-grains"
+          },
+          "next": "probe-inconsistency-bc-grains"
+        },
+        {
+          "when": {
+            "reason": "visible-grains",
+            "confidence": {
+              "in": [
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "next": "refute-visible-grains"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "reason": "visible-grains"
+              },
+              {
+                "all": [
+                  {
+                    "prediction": "only-b"
+                  },
+                  {
+                    "reason": "unsure"
+                  }
+                ]
+              }
+            ]
+          },
+          "next": "probe-lens-limit"
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "reason": "water-transmits"
+              },
+              {
+                "prediction": {
+                  "in": [
+                    "all-three",
+                    "only-a"
+                  ]
+                }
+              }
+            ]
+          },
+          "next": "probe-side-visibility"
+        },
+        {
+          "when": {
+            "prediction": "b-and-c"
+          },
+          "next": "probe-lucky-bc"
+        }
+      ],
+      "default": "minimal-mechanism"
+    },
+    "defend-side-ray": {
+      "kind": "choice",
+      "promptRef": "episodes/L01/defend-side-ray.md",
+      "storeAs": "side-ray-defence",
+      "simulationState": "predict",
+      "reviewNote": "Conditional mechanistic defence check before observation; presupposes nothing about whether C actually lights up.",
+      "options": [
+        {
+          "id": "main-beam-straight",
+          "text": {
+            "en": "The main laser beam travelling straight from the pointer to the left wall."
+          },
+          "misconception": "light-transmission-means-side-beam-visible"
+        },
+        {
+          "id": "redirected-by-particles",
+          "text": {
+            "en": "Part of the laser light that hit particles in C and got scattered towards your eye."
+          }
+        },
+        {
+          "id": "water-glow",
+          "text": {
+            "en": "New red light given off by the water after the laser warms it."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "correctOptionId": "redirected-by-particles",
+      "next": "route-after-defence"
+    },
+    "route-after-defence": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.defend-side-ray": "correct"
+          },
+          "next": "observe-bench"
+        }
+      ],
+      "default": "minimal-mechanism"
+    },
+    "probe-c-with-particles": {
+      "kind": "choice",
+      "promptRef": "episodes/L01/probe-c-with-particles.md",
+      "storeAs": "c-exclusion-probe",
+      "simulationState": "predict",
+      "scaffold": "narrowing-probe",
+      "reviewNote": "Targets learners who endorsed separate-particles scattering yet predicted only B.",
+      "options": [
+        {
+          "id": "assumed-milk-dissolved",
+          "text": {
+            "en": "Because the lens showed no grains in C, I assumed the milk had dissolved completely like salt."
+          }
+        },
+        {
+          "id": "assumed-cloud-blocks-beam",
+          "text": {
+            "en": "Because C is evenly cloudy, I expected C to block the laser right at the glass wall."
+          }
+        },
+        {
+          "id": "reconsider-c-droplets",
+          "text": {
+            "en": "On second thought, if milk has tiny suspended droplets in C, C should show a path too."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe-c"
+    },
+    "probe-inconsistency-bc-grains": {
+      "kind": "choice",
+      "promptRef": "episodes/L01/probe-inconsistency-bc-grains.md",
+      "storeAs": "bc-grains-inconsistency",
+      "simulationState": "predict",
+      "scaffold": "narrowing-probe",
+      "reviewNote": "Surfaces the internal contradiction when a learner predicts B and C yet chooses the visible-grains-only rule.",
+      "options": [
+        {
+          "id": "keep-bc-revise-rule",
+          "text": {
+            "en": "Keep B and C — particles too small for the hand lens to show might still scatter the beam in C."
+          }
+        },
+        {
+          "id": "keep-rule-drop-c",
+          "text": {
+            "en": "Stick to visible grains only — then C should not show a beam path after all."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am not sure; let's test C."
+          }
+        }
+      ],
+      "next": "observe-c"
+    },
+    "refute-visible-grains": {
+      "kind": "choice",
+      "promptRef": "episodes/L01/refute-visible-grains.md",
+      "storeAs": "visible-grains-consequence",
+      "simulationState": "predict",
+      "scaffold": "refutation",
+      "reviewNote": "Elicits a falsifiable consequence for C from a confident visible-grains commitment.",
+      "options": [
+        {
+          "id": "c-no-path",
+          "text": {
+            "en": "No beam path can show inside C."
+          }
+        },
+        {
+          "id": "c-shows-path",
+          "text": {
+            "en": "A beam path could still show inside C."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe-c"
+    },
+    "probe-lens-limit": {
+      "kind": "choice",
+      "promptRef": "episodes/L01/probe-lens-limit.md",
+      "storeAs": "lens-scale-probe",
+      "simulationState": "predict",
+      "scaffold": "narrowing-probe",
+      "reviewNote": "Scale-narrowing probe for low-confidence visible-grains or unsure only-B commitments.",
+      "options": [
+        {
+          "id": "yes-unresolved-particles",
+          "text": {
+            "en": "Yes — suspended droplets or clumps could be too small for the hand lens to show and still scatter light."
+          }
+        },
+        {
+          "id": "no-lens-resolves-all",
+          "text": {
+            "en": "No — if separate bits are suspended in water, this hand lens will show them."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe-c"
+    },
+    "observe-c": {
+      "kind": "observe",
+      "promptRef": "episodes/L01/observe-c.md",
+      "simulationState": "observe-c",
+      "requiredObservation": {
+        "control": "aim",
+        "value": "C",
+        "mode": "ever"
+      },
+      "scaffold": "simulation-observation",
+      "reviewNote": "Opens with laser lit on B; learner actively aims at C via segmented control or beaker tap.",
+      "next": "route-after-observe-c"
+    },
+    "route-after-observe-c": {
+      "kind": "route",
+      "reviewNote": "Closes the Socratic loop explicitly when the learner deduced 'c-no-path' from their rule.",
+      "routes": [
+        {
+          "when": {
+            "any": [
+              {
+                "visible-grains-consequence": "c-no-path"
+              },
+              {
+                "bc-grains-inconsistency": "keep-rule-drop-c"
+              }
+            ]
+          },
+          "next": "revise-grains-rule"
+        }
+      ],
+      "default": "identify-conflict"
+    },
+    "revise-grains-rule": {
+      "kind": "choice",
+      "promptRef": "episodes/L01/revise-grains-rule.md",
+      "storeAs": "grains-rule-revision",
+      "simulationState": "observe-c-lit",
+      "scaffold": "refutation",
+      "resolvesMisconceptions": [
+        "visible-grains-required-for-scattering"
+      ],
+      "reviewNote": "Explicitly juxtaposes the learner's 'no path in C' deduction with C's visible beam.",
+      "options": [
+        {
+          "id": "particles-unresolved-by-lens",
+          "text": {
+            "en": "Particles do not have to be visible under the hand lens to scatter enough light for a bright red path."
+          }
+        },
+        {
+          "id": "plain-water-makes-line",
+          "text": {
+            "en": "Plain water makes a red line on its own even without suspended particles."
+          },
+          "misconception": "light-transmission-means-side-beam-visible",
+          "feedback": {
+            "en": "Plain salt water in Beaker A shows no red line from the side — water alone does not glow when a laser passes through."
+          }
+        },
+        {
+          "id": "beam-appears-without-scattering",
+          "text": {
+            "en": "A beam path can be seen from the side without anything redirecting the light."
+          },
+          "feedback": {
+            "en": "Light travelling straight ahead misses an eye at the side; you see a red line in C only because tiny particles scatter light sideways."
+          }
+        }
+      ],
+      "correctOptionId": "particles-unresolved-by-lens",
+      "confirmFeedback": {
+        "en": "Right — particles too small for a hand lens can still scatter enough light to show the beam."
+      },
+      "next": "route-after-conflict",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "incorrectFeedback": {
+        "en": "Look again at Beaker C: the hand lens showed no grains, yet the beam lit up because tiny suspended particles scattered light sideways."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review how suspended particles scatter the laser beam before moving on."
+      }
+    },
+    "identify-conflict": {
+      "kind": "choice",
+      "promptRef": "episodes/L01/identify-conflict.md",
+      "storeAs": "conflict-resolution",
+      "simulationState": "observe-c-lit",
+      "scaffold": "refutation",
+      "resolvesMisconceptions": [
+        "visible-grains-required-for-scattering"
+      ],
+      "reviewNote": "Interprets C's visible beam for learners who did not claim 'c-no-path'.",
+      "options": [
+        {
+          "id": "unresolved-particles-in-c",
+          "text": {
+            "en": "C holds separate particles that scatter light sideways, even though the hand lens could not show them."
+          }
+        },
+        {
+          "id": "plain-water-glows",
+          "text": {
+            "en": "Plain water makes a red line by itself whenever a laser passes through."
+          },
+          "misconception": "light-transmission-means-side-beam-visible",
+          "feedback": {
+            "en": "Plain water does not make a red line on its own — Beaker A stays dark from the side even with the laser passing through."
+          }
+        },
+        {
+          "id": "no-particles-needed",
+          "text": {
+            "en": "Nothing is suspended in C; the red line appears without anything redirecting light."
+          },
+          "feedback": {
+            "en": "Without suspended particles to redirect light sideways toward your eye, no red path appears from the side."
+          }
+        }
+      ],
+      "correctOptionId": "unresolved-particles-in-c",
+      "confirmFeedback": {
+        "en": "Right — the red line shows C holds separate scattering particles too small for the hand lens to show."
+      },
+      "next": "route-after-conflict",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "incorrectFeedback": {
+        "en": "Compare what you saw in C with plain salt water: a red beam path from the side requires separate particles scattering light."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review how suspended particles scatter the laser beam before moving on."
+      }
+    },
+    "route-after-conflict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "any": [
+              {
+                "@outcome.revise-grains-rule": "correct"
+              },
+              {
+                "@outcome.identify-conflict": "correct"
+              }
+            ]
+          },
+          "next": "mechanism-chain"
+        }
+      ],
+      "default": "minimal-mechanism"
+    },
+    "probe-side-visibility": {
+      "kind": "choice",
+      "promptRef": "episodes/L01/probe-side-visibility.md",
+      "storeAs": "side-visibility-probe",
+      "simulationState": "predict",
+      "scaffold": "narrowing-probe",
+      "reviewNote": "Contrasts straight-through transmission with sideways scattering towards the observer's eye.",
+      "options": [
+        {
+          "id": "bright-line-in-a",
+          "text": {
+            "en": "A bright red line, because clear water lets the whole beam pass through."
+          },
+          "misconception": "light-transmission-means-side-beam-visible"
+        },
+        {
+          "id": "no-line-from-side",
+          "text": {
+            "en": "No visible red line inside A, because light continuing straight ahead misses an eye at the side."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "correctOptionId": "no-line-from-side",
+      "next": "observe-bench"
+    },
+    "probe-lucky-bc": {
+      "kind": "choice",
+      "promptRef": "episodes/L01/probe-lucky-bc.md",
+      "storeAs": "lucky-bc-probe",
+      "simulationState": "predict",
+      "scaffold": "narrowing-probe",
+      "reviewNote": "Challenges a B-and-C prediction backed by cloudiness-alone or guessing.",
+      "options": [
+        {
+          "id": "suspended-particles-redirect",
+          "text": {
+            "en": "Separate particles in C must be scattering part of the beam sideways towards your eye."
+          }
+        },
+        {
+          "id": "white-tint-alone",
+          "text": {
+            "en": "Any white tint paints a red stripe automatically without separate particles."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know."
+          }
+        }
+      ],
+      "next": "observe-bench"
+    },
+    "minimal-mechanism": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/minimal-mechanism.md",
+      "simulationState": "mechanism-c",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Minimum ray-to-eye explanation for explicit I-don't-know or unresolved earlier probes.",
+      "next": "check-side-observer"
+    },
+    "check-side-observer": {
+      "kind": "choice",
+      "promptRef": "episodes/L01/check-side-observer.md",
+      "storeAs": "easier-side-check",
+      "simulationState": "mechanism-a",
+      "scaffold": "narrowing-probe",
+      "reviewNote": "Easier check following minimal-mechanism, with adaptive follow-up if missed.",
+      "options": [
+        {
+          "id": "yes-line-in-a",
+          "text": {
+            "en": "Yes, because the beam travels right through A."
+          },
+          "misconception": "light-transmission-means-side-beam-visible",
+          "feedback": {
+            "en": "In Beaker A the beam travels straight through to the far wall, missing your eye at the side — so no red line shows inside A."
+          }
+        },
+        {
+          "id": "no-side-path",
+          "text": {
+            "en": "No, because dissolved salt in A does not scatter enough light sideways towards my eye."
+          }
+        }
+      ],
+      "correctOptionId": "no-side-path",
+      "confirmFeedback": {
+        "en": "Right — dissolved salt in A does not scatter enough light sideways, so no red line shows from the side."
+      },
+      "next": "route-after-side-check",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "incorrectFeedback": {
+        "en": "Trace the rays in Beaker A again: straight-through light misses an eye at the side."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the full laser-beam summary together before moving on."
+      }
+    },
+    "route-after-side-check": {
+      "kind": "route",
+      "reviewNote": "Provides targeted visual remedy on mechanism-a if check-side-observer is not correct.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.check-side-observer": "correct"
+          },
+          "next": "observe-bench"
+        }
+      ],
+      "default": "remedy-side-observer"
+    },
+    "remedy-side-observer": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/remedy-side-observer.md",
+      "simulationState": "mechanism-a",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Closes the check-side-observer loop before empirical bench comparison.",
+      "next": "check-side-observer"
+    },
+    "observe-bench": {
+      "kind": "observe",
+      "promptRef": "episodes/L01/observe-bench.md",
+      "simulationState": "observe-bench",
+      "requiredObservations": [
+        {
+          "control": "aim",
+          "value": "A",
+          "mode": "ever"
+        },
+        {
+          "control": "aim",
+          "value": "C",
+          "mode": "ever"
+        }
+      ],
+      "reviewNote": "Empirical comparison across clear A and milky C (B starts lit).",
+      "next": "mechanism-chain"
+    },
+    "mechanism-chain": {
+      "kind": "order",
+      "promptRef": "episodes/L01/mechanism-chain.md",
+      "storeAs": "mechanism-chain",
+      "simulationState": "mechanism-c",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "resolvesMisconceptions": [
+        "light-transmission-means-side-beam-visible",
+        "cloudiness-alone-explains-beam-path"
+      ],
+      "reviewNote": "Reconvergent causal-chain construction; bounded by maxAttempts: 2 and maxCoachingLoops: 2.",
+      "items": [
+        {
+          "id": "hits-particles",
+          "text": {
+            "en": "The laser beam meets separate particles suspended in the liquid."
+          }
+        },
+        {
+          "id": "scatters",
+          "text": {
+            "en": "Those particles scatter (spread) part of the light in many directions."
+          }
+        },
+        {
+          "id": "reaches-eye",
+          "text": {
+            "en": "Some of that scattered light travels sideways into your eye."
+          }
+        },
+        {
+          "id": "path-seen",
+          "text": {
+            "en": "You see a bright red path crossing the liquid."
+          }
+        }
+      ],
+      "correctOrder": [
+        "hits-particles",
+        "scatters",
+        "reaches-eye",
+        "path-seen"
+      ],
+      "confirmFeedback": {
+        "en": "Right order! The beam meets suspended particles, scatters in many directions, sends light sideways into your eye, and you see a bright red path."
+      },
+      "incorrectFeedback": {
+        "en": "Not quite in order yet — let's trace the four steps together."
+      },
+      "exhaustedFeedback": {
+        "en": "Here is the right order: the laser meets suspended particles → they scatter light in many directions → some scattered light reaches your eye → you see a bright red path."
+      },
+      "next": "route-after-chain",
+      "retryMode": "route"
+    },
+    "route-after-chain": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.mechanism-chain": "correct"
+          },
+          "next": "classify-mixtures"
+        }
+      ],
+      "default": "explain-scattering"
+    },
+    "explain-scattering": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/explain-scattering.md",
+      "simulationState": "mechanism-c",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Coaching node naming scattering before returning via canonical back-edge to mechanism-chain.",
+      "next": "mechanism-chain"
+    },
+    "classify-mixtures": {
+      "kind": "choice",
+      "promptRef": "episodes/L01/classify-mixtures.md",
+      "storeAs": "classification",
+      "simulationState": "words-setup",
+      "reviewNote": "Connects bench evidence to homogeneous (solution) vs heterogeneous vocabulary required by q-l01-s05.",
+      "options": [
+        {
+          "id": "ac-homo-b-hetero",
+          "text": {
+            "en": "A and C are homogeneous because neither showed grains under the lens; only B is heterogeneous."
+          },
+          "misconception": "uniform-appearance-means-homogeneous",
+          "feedback": {
+            "en": "C looks smooth under the hand lens, but its bright laser path proves tiny suspended droplets are present — so C is heterogeneous, not homogeneous."
+          }
+        },
+        {
+          "id": "a-homo-b-hetero-c-unsure",
+          "text": {
+            "en": "A is homogeneous, B is heterogeneous, and C is neither because the lens and laser tests disagreed."
+          },
+          "feedback": {
+            "en": "The two tests do not contradict each other: the hand lens simply misses particles that are small enough to hide from it yet still scatter the laser, making C heterogeneous."
+          }
+        },
+        {
+          "id": "a-homo-bc-hetero",
+          "text": {
+            "en": "A is homogeneous (a solution); both B and C are heterogeneous."
+          }
+        }
+      ],
+      "correctOptionId": "a-homo-bc-hetero",
+      "confirmFeedback": {
+        "en": "Right — A is a homogeneous solution, while both B and C are heterogeneous."
+      },
+      "next": "route-after-classify",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "onExhausted": "fallback-summary",
+      "incorrectFeedback": {
+        "en": "Check the laser results for A, B, and C again before classifying them."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the classification summary together before moving on."
+      }
+    },
+    "route-after-classify": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.classify-mixtures": "correct"
+          },
+          "next": "transfer-clear-liquid"
+        }
+      ],
+      "default": "explain-classification"
+    },
+    "explain-classification": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/explain-classification.md",
+      "simulationState": "words-milk",
+      "scaffold": "direct-explanation",
+      "reviewNote": "Clarifies why milk (C) is heterogeneous despite looking uniform before the transfer check.",
+      "next": "classify-mixtures"
+    },
+    "transfer-clear-liquid": {
+      "kind": "choice",
+      "promptRef": "episodes/L01/transfer-clear-liquid.md",
+      "storeAs": "clear-liquid-transfer",
+      "simulationState": "words-milk",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "visible-grains-required-for-scattering",
+        "uniform-appearance-means-homogeneous",
+        "light-transmission-means-side-beam-visible",
+        "cloudiness-alone-explains-beam-path"
+      ],
+      "reviewNote": "Fresh transfer check in this bench setup; capped at supported credit under v0.3 §12.1.",
+      "options": [
+        {
+          "id": "clear-so-solution",
+          "text": {
+            "en": "It is a solution, because a liquid that looks clear to the eye is homogeneous."
+          },
+          "misconception": "uniform-appearance-means-homogeneous",
+          "feedback": {
+            "en": "Looking clear to the eye is not enough — a bright side beam means separate suspended particles are scattering light, so it is not a true solution."
+          }
+        },
+        {
+          "id": "unresolved-scattering-particles",
+          "text": {
+            "en": "It contains separate scattering particles too small for the hand lens to show, so looking clear is not enough to call it a solution."
+          }
+        },
+        {
+          "id": "lens-proves-solution",
+          "text": {
+            "en": "It is a solution, because the hand lens showed no grains floating in it."
+          },
+          "misconception": "visible-grains-required-for-scattering",
+          "feedback": {
+            "en": "Remember Beaker C: the hand lens showed no grains, yet the beam still lit up because suspended particles were smaller than the lens could resolve."
+          }
+        },
+        {
+          "id": "beam-passes-water",
+          "text": {
+            "en": "Any clear water mixture shows a bright laser path from the side because light passes through it."
+          },
+          "misconception": "light-transmission-means-side-beam-visible",
+          "feedback": {
+            "en": "In Beaker A, clear salt water let the laser pass straight through without showing a red line from the side — light must scatter sideways to be seen."
+          }
+        }
+      ],
+      "correctOptionId": "unresolved-scattering-particles",
+      "confirmFeedback": {
+        "en": "Right — a bright beam path shows suspended scattering particles, even when the liquid looks clear."
+      },
+      "next": "route-exit",
+      "retryMode": "route",
+      "onExhausted": "fallback-summary",
+      "incorrectFeedback": {
+        "en": "Re-check what a bright laser line seen from the side proves about particles in a liquid."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the full beam-test summary before wrapping up."
+      }
+    },
+    "route-exit": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-clear-liquid": "correct",
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        },
+        {
+          "when": {
+            "@outcome.transfer-clear-liquid": "correct"
+          },
+          "next": "exit-supported"
+        },
+        {
+          "when": {
+            "clear-liquid-transfer": "clear-so-solution"
+          },
+          "next": "coach-transfer-clear"
+        },
+        {
+          "when": {
+            "clear-liquid-transfer": "lens-proves-solution"
+          },
+          "next": "coach-transfer-lens"
+        },
+        {
+          "when": {
+            "clear-liquid-transfer": "beam-passes-water"
+          },
+          "next": "coach-transfer-beam"
+        }
+      ],
+      "default": "coach-transfer-beam"
+    },
+    "coach-transfer-clear": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-transfer-clear.md",
+      "simulationState": "words-milk",
+      "scaffold": "refutation",
+      "reviewNote": "Refutes uniform-appearance-means-homogeneous on transfer-clear-liquid and returns.",
+      "next": "transfer-clear-liquid"
+    },
+    "coach-transfer-lens": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-transfer-lens.md",
+      "simulationState": "observe-c-lit",
+      "scaffold": "refutation",
+      "reviewNote": "Refutes visible-grains-required-for-scattering on transfer-clear-liquid and returns.",
+      "next": "transfer-clear-liquid"
+    },
+    "coach-transfer-beam": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-transfer-beam.md",
+      "simulationState": "mechanism-a",
+      "scaffold": "refutation",
+      "reviewNote": "Refutes light-transmission-means-side-beam-visible on transfer-clear-liquid and returns.",
+      "next": "transfer-clear-liquid"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/fallback-summary.md",
+      "simulationState": "words-milk",
+      "scaffold": "direct-explanation",
+      "reviewNote": "System limit-exhaustion fallback (limits.onLimit); delivers core scattering + homogeneous/heterogeneous vocabulary before exit-unresolved.",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "words-milk",
+      "summaryRef": "episodes/L01/exit-summary.md",
+      "evidence": [
+        {
+          "from": "mechanism-chain",
+          "skillId": "mixtures.beam-scattering"
+        },
+        {
+          "from": "classify-mixtures",
+          "skillId": "mixtures.particle-based-classification"
+        },
+        {
+          "from": "transfer-clear-liquid",
+          "skillId": "mixtures.visibility-limit"
+        }
+      ]
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "words-milk",
+      "summaryRef": "episodes/L01/exit-summary.md",
+      "evidence": [
+        {
+          "from": "mechanism-chain",
+          "skillId": "mixtures.beam-scattering"
+        },
+        {
+          "from": "classify-mixtures",
+          "skillId": "mixtures.particle-based-classification"
+        },
+        {
+          "from": "transfer-clear-liquid",
+          "skillId": "mixtures.visibility-limit"
+        }
+      ]
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "words-milk",
+      "summaryRef": "episodes/L01/exit-unresolved-summary.md",
+      "evidence": [
+        {
+          "from": "mechanism-chain",
+          "skillId": "mixtures.beam-scattering"
+        },
+        {
+          "from": "classify-mixtures",
+          "skillId": "mixtures.particle-based-classification"
+        },
+        {
+          "from": "transfer-clear-liquid",
+          "skillId": "mixtures.visibility-limit"
+        }
+      ]
+    },
+    "exit-skip": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "evidence": []
+    }
+  }
+}

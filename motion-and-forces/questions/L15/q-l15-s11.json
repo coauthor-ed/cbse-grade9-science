@@ -94,5 +94,26 @@
       }
     }
   ],
-  "correctReasonId": "r2"
+  "correctReasonId": "r2",
+  "skills": [
+    "motion.third-law-different-objects",
+    "motion.third-law-equal-opposite"
+  ],
+  "socraticRemediation": {
+    "packRef": "socratic-packs/motion-and-forces/pack.json",
+    "targetSkillId": "phys.c09.ch08.action-reaction-two-bodies-non-cancellation",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-action-reaction-cancel-on-same-body",
+      "b": "phys.mc.c09-action-reaction-cancel-on-same-body"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-action-reaction-cancel-on-same-body",
+    "returnCheckCellId": "phys.c09.ch08.action-reaction.check.v1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "FuncPlotBench": "simulations/workbenches/FuncPlotBench.js",
+      "NumberLineBench": "simulations/workbenches/NumberLineBench.js",
+      "MechanicsApparatusBench": "simulations/workbenches/MechanicsApparatusBench.js",
+      "CartesianPlaneBench": "simulations/workbenches/CartesianPlaneBench.js"
+    }
+  }
 }

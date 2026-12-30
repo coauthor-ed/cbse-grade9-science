@@ -1,0 +1,224 @@
+{
+  "type": "socratic-workbenches@1",
+  "workbenches": [
+    {
+      "id": "FluidThermoBench",
+      "title": {
+        "en": "Fluids, Kinetic Gas & Thermodynamic Piston-PV Bench"
+      },
+      "kitModule": "SimSvg.js",
+      "modelBoundaries": {
+        "en": "Models heating plateaus, latent heat of vaporisation, and surface evaporation below 100 C."
+      },
+      "controls": {
+        "processMode": {
+          "type": "enum",
+          "values": [
+            "equilibrium",
+            "isothermal-vs-adiabatic",
+            "buoyancy-or-bernoulli"
+          ],
+          "default": "equilibrium"
+        }
+      },
+      "presets": {
+        "explore": {
+          "params": {
+            "processMode": "equilibrium"
+          },
+          "interactiveControls": [
+            "processMode"
+          ],
+          "observations": {
+            "processMode": {
+              "equilibrium": {
+                "en": "Gas/fluid in mechanical and thermal equilibrium at initial (P, V, T)."
+              },
+              "isothermal-vs-adiabatic": {
+                "en": "Quasi-static piston compression/expansion contrasts isothermal heat exchange against steeper adiabatic temperature shift."
+              },
+              "buoyancy-or-bernoulli": {
+                "en": "Displaced fluid weight vs object weight and constriction Venturi pressure gauges test floatation and streamline speed-pressure trade-off."
+              }
+            }
+          }
+        },
+        "phase-plateau": {
+          "params": {
+            "processMode": "equilibrium",
+            "scenarioMode": "phase-plateau",
+            "heatFrac": 0.65
+          },
+          "interactiveControls": [
+            "processMode"
+          ],
+          "observations": {
+            "processMode": {
+              "equilibrium": {
+                "en": "Water heating curve approaching 100 C."
+              },
+              "isothermal-vs-adiabatic": {
+                "en": "During boiling, temperature stays flat at 100 C while added heat breaks intermolecular attractions."
+              },
+              "buoyancy-or-bernoulli": {
+                "en": "Temperature rises again only after all liquid has turned to steam."
+              }
+            }
+          }
+        },
+        "steam-latent-heat": {
+          "params": {
+            "processMode": "equilibrium",
+            "scenarioMode": "steam-latent-heat",
+            "steamFrac": 0.75
+          },
+          "interactiveControls": [
+            "processMode"
+          ],
+          "observations": {
+            "processMode": {
+              "equilibrium": {
+                "en": "Compare 100 C liquid water and 100 C steam."
+              },
+              "isothermal-vs-adiabatic": {
+                "en": "100 C steam stores extra latent heat of vaporisation, releasing far more energy on skin than 100 C water."
+              },
+              "buoyancy-or-bernoulli": {
+                "en": "Latent heat of vaporisation is ~2260 kJ/kg."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "ChemLabBench",
+      "title": {
+        "en": "Stoichiometry, Titration, Equilibrium & Colligative Wet-Lab Bench"
+      },
+      "kitModule": "SimSvg.js",
+      "modelBoundaries": {
+        "en": "Models chemical purity, mass percentage, Tyndall scattering, closed-system mass conservation, constant proportions, and polyatomic brackets."
+      },
+      "controls": {
+        "labAction": {
+          "type": "enum",
+          "values": [
+            "initial-mix",
+            "add-reagent-or-stress",
+            "equilibrium-readout"
+          ],
+          "default": "initial-mix"
+        }
+      },
+      "presets": {
+        "chemical-purity": {
+          "params": {
+            "labAction": "initial-mix",
+            "scenarioMode": "chemical-purity",
+            "zoomFrac": 0.7
+          },
+          "interactiveControls": [
+            "labAction"
+          ],
+          "observations": {
+            "labAction": {
+              "initial-mix": {
+                "en": "Compare distilled water and fresh milk under zoom."
+              },
+              "add-reagent-or-stress": {
+                "en": "Milk contains water, fat globules, and proteins — chemically a mixture even when unadulterated."
+              },
+              "equilibrium-readout": {
+                "en": "A chemically pure substance has only one type of constituent particle."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L01/MixtureBenchScene.js",
+          "onInteractObserve": {
+            "control": "labAction",
+            "value": "add-reagent-or-stress"
+          }
+        },
+        "explore": {
+          "params": {
+            "labAction": "initial-mix"
+          },
+          "interactiveControls": [
+            "labAction"
+          ],
+          "observations": {
+            "labAction": {
+              "initial-mix": {
+                "en": "Measured reagents, indicators, or solution compartments before perturbation."
+              },
+              "add-reagent-or-stress": {
+                "en": "Adding limiting/excess reagent, acid/base titrant, inert gas, or concentration/temperature stress updates Q, K, pH, or osmotic flow."
+              },
+              "equilibrium-readout": {
+                "en": "Final mole table, pH/equivalence point, or colligative van 't Hoff i factor readout displayed."
+              }
+            }
+          }
+        },
+        "mass-percent": {
+          "params": {
+            "labAction": "initial-mix",
+            "scenarioMode": "mass-percent",
+            "soluteG": 10,
+            "solventG": 90
+          },
+          "interactiveControls": [
+            "labAction"
+          ],
+          "observations": {
+            "labAction": {
+              "initial-mix": {
+                "en": "10 g salt dissolved in 90 g water."
+              },
+              "add-reagent-or-stress": {
+                "en": "Mass percentage divides solute by total solution mass (10 / (10 + 90) = 10%), never solvent alone."
+              },
+              "equilibrium-readout": {
+                "en": "Adding 10 g more water makes total solution 110 g, so mass % = 10/110 = 9.1%."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L02/ConcentrationBenchScene.js",
+          "onInteractObserve": {
+            "control": "labAction",
+            "value": "add-reagent-or-stress"
+          }
+        },
+        "tyndall-beam": {
+          "params": {
+            "labAction": "initial-mix",
+            "scenarioMode": "tyndall-beam",
+            "sizeFrac": 0.15
+          },
+          "interactiveControls": [
+            "labAction"
+          ],
+          "observations": {
+            "labAction": {
+              "initial-mix": {
+                "en": "Light beam entering a true solution (< 1 nm)."
+              },
+              "add-reagent-or-stress": {
+                "en": "True solutions do not scatter a visible beam; colloids (1-1000 nm, like milk) scatter light via the Tyndall effect."
+              },
+              "equilibrium-readout": {
+                "en": "No visible beam path + uniform clarity identifies a true solution."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L01/MixtureBenchScene.js",
+          "onInteractObserve": {
+            "control": "labAction",
+            "value": "add-reagent-or-stress"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-118",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ions-ionic-formulae",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "skills": [
+    "ion.charge-from-protons-electrons",
+    "ion.element-identity-protons"
+  ],
+  "stem": {
+    "en": "A neutral oxygen atom has 8 protons and 8 electrons. It gains 2 electrons to form an oxide ion. Which statement is true?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Its charge is −2 (O²⁻), and it is still oxygen because it has 8 protons."
+      },
+      "feedback": {
+        "en": "Right: 8 positive protons and 10 negative electrons give −2, and 8 protons keep it oxygen."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Its charge is +2 (O²⁺), because gaining 2 electrons adds 2 to the charge."
+      },
+      "misconception": "gaining-electron-makes-positive",
+      "feedback": {
+        "en": "Each electron carries −1, so gaining 2 electrons makes the charge −2, not +2."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It turns into a neon atom (Ne), because it now has 10 electrons."
+      },
+      "misconception": "ion-changes-element",
+      "feedback": {
+        "en": "Neon has 10 protons; this ion still has 8 protons, so it is an oxide ion (O²⁻), not neon."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Its charge stays 0, because protons and electrons always balance."
+      },
+      "misconception": "atom-always-neutral",
+      "feedback": {
+        "en": "8 protons and 10 electrons do not balance; there are 2 extra negative charges."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Gaining 2 negative electrons gives 8 protons and 10 electrons, so the charge is −2 (O²⁻), while the 8 protons keep the element oxygen."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

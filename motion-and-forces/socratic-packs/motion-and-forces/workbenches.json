@@ -1,0 +1,394 @@
+{
+  "type": "socratic-workbenches@1",
+  "workbenches": [
+    {
+      "id": "NumberLineBench",
+      "title": {
+        "en": "Straight-Line Path & Displacement Bench"
+      },
+      "kitModule": "SimNumberLine.js",
+      "modelBoundaries": {
+        "en": "Models straight-line motion along a 1D road with a chosen reference point O (0 m); ignores curves and height changes."
+      },
+      "controls": {
+        "probeMode": {
+          "type": "enum",
+          "values": [
+            "baseline",
+            "decimal-zoom",
+            "interval-ray"
+          ],
+          "default": "baseline"
+        }
+      },
+      "presets": {
+        "explore": {
+          "params": {
+            "probeMode": "baseline"
+          },
+          "interactiveControls": [
+            "probeMode"
+          ],
+          "observations": {
+            "probeMode": {
+              "baseline": {
+                "en": "Walker starts at the reference point O (0 m). Drag the walker left or right along the road."
+              },
+              "decimal-zoom": {
+                "en": "Zooming 10x between two whole marks shows tenths (0.1 m steps) along the same straight line."
+              },
+              "interval-ray": {
+                "en": "Out to +5 m and back to O gives total distance = 10.0 m on the odometer, while net displacement = 0.0 m."
+              }
+            }
+          }
+        },
+        "road-odometer": {
+          "params": {
+            "probeMode": "baseline",
+            "scenarioMode": "road-odometer",
+            "scenarioTitle": "Round-Trip Walk: Total Path vs Net Displacement",
+            "unit": "m",
+            "outDist": 5
+          },
+          "interactiveControls": [
+            "probeMode"
+          ],
+          "observations": {
+            "probeMode": {
+              "baseline": {
+                "en": "Position and odometer readout at the start of the round-trip walk."
+              },
+              "decimal-zoom": {
+                "en": "Zoomed number-line scale comparing signed coordinates and path distance."
+              },
+              "interval-ray": {
+                "en": "Net displacement returns to 0 m at the start, while total distance accumulates to 10 m."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L02/DistanceDisplacementTrackScene.js",
+          "onInteractObserve": {
+            "control": "probeMode",
+            "value": "interval-ray"
+          }
+        }
+      }
+    },
+    {
+      "id": "FuncPlotBench",
+      "title": {
+        "en": "Motion Graph Lab: Position, Speed & Distance"
+      },
+      "kitModule": "SimPlot.js",
+      "modelBoundaries": {
+        "en": "Models straight-line motion at steady speeds along a road; slope of a position-time graph gives velocity, and area under a speed-time graph gives distance."
+      },
+      "controls": {
+        "curveProbe": {
+          "type": "enum",
+          "values": [
+            "baseline-curve",
+            "secant-tangent",
+            "riemann-area"
+          ],
+          "default": "baseline-curve"
+        }
+      },
+      "presets": {
+        "explore": {
+          "params": {
+            "curveProbe": "baseline-curve"
+          },
+          "interactiveControls": [
+            "curveProbe"
+          ],
+          "observations": {
+            "curveProbe": {
+              "baseline-curve": {
+                "en": "Watch both cars on the road and drag their line endpoints: a flat line stays parked even when it sits high on the graph."
+              },
+              "secant-tangent": {
+                "en": "Steepness (rise divided by run, Δs/Δt) gives speed: a flat line at 80 m has speed 0 m/s, while a steeper line starting at 0 m moves faster."
+              },
+              "riemann-area": {
+                "en": "Distance equals the area under the speed-time line. Covering equal 60 km legs takes more time at the slower speed, pulling average speed below the midpoint."
+              }
+            }
+          }
+        },
+        "motion-graphs": {
+          "params": {
+            "curveProbe": "baseline-curve",
+            "viewMode": "st",
+            "scenarioTitle": "Position-Time & Velocity-Time Graphs: Slope vs Area"
+          },
+          "interactiveControls": [
+            "curveProbe"
+          ],
+          "observations": {
+            "curveProbe": {
+              "baseline-curve": {
+                "en": "Two vehicles plotted on a position-time graph."
+              },
+              "secant-tangent": {
+                "en": "A flat horizontal segment has slope 0 (parked), while a steeper line means higher speed."
+              },
+              "riemann-area": {
+                "en": "Area under a velocity-time graph gives displacement travelled."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L07/KinematicDerivationScene.js",
+          "onInteractObserve": {
+            "control": "curveProbe",
+            "value": "secant-tangent"
+          }
+        },
+        "speed-legs": {
+          "params": {
+            "curveProbe": "baseline-curve",
+            "viewMode": "speed-legs",
+            "scenarioTitle": "Equal-Distance Two-Leg Trip: Time Weighting"
+          },
+          "interactiveControls": [
+            "curveProbe"
+          ],
+          "observations": {
+            "curveProbe": {
+              "baseline-curve": {
+                "en": "Two equal-distance legs travelled at different constant speeds."
+              },
+              "secant-tangent": {
+                "en": "Compare the speed of each leg against the time spent on each leg."
+              },
+              "riemann-area": {
+                "en": "The slower leg takes more time (wider block), pulling average speed below the simple mean."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L03/AverageSpeedScene.js",
+          "onInteractObserve": {
+            "control": "curveProbe",
+            "value": "riemann-area"
+          }
+        }
+      }
+    },
+    {
+      "id": "MechanicsApparatusBench",
+      "title": {
+        "en": "Force & Motion Lab: Free-Body Diagrams & Collisions"
+      },
+      "kitModule": "SimApparatus.js",
+      "modelBoundaries": {
+        "en": "Models straight-line pushes and collisions on a smooth horizontal track with no air resistance."
+      },
+      "controls": {
+        "experimentAction": {
+          "type": "enum",
+          "values": [
+            "at-rest",
+            "isolate-fbd",
+            "apply-impulse-or-torque"
+          ],
+          "default": "at-rest"
+        }
+      },
+      "presets": {
+        "book-table": {
+          "params": {
+            "experimentAction": "at-rest",
+            "visualKind": "book-table",
+            "scenarioTitle": "Action-Reaction Pairs Act on Two Different Bodies"
+          },
+          "interactiveControls": [
+            "experimentAction"
+          ],
+          "observations": {
+            "experimentAction": {
+              "at-rest": {
+                "en": "Book resting on a table with forces between Earth, book, and table."
+              },
+              "isolate-fbd": {
+                "en": "Single-body FBD shows action and reaction act on DIFFERENT bodies, so they never cancel on one body."
+              },
+              "apply-impulse-or-torque": {
+                "en": "Each interacting body feels only the forces exerted ON it."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L17/RopeOnTableScene.js",
+          "onInteractObserve": {
+            "control": "experimentAction",
+            "value": "isolate-fbd"
+          }
+        },
+        "explore": {
+          "params": {
+            "experimentAction": "at-rest"
+          },
+          "interactiveControls": [
+            "experimentAction"
+          ],
+          "observations": {
+            "experimentAction": {
+              "at-rest": {
+                "en": "Two blocks sit on a smooth track. Adjust the force and mass sliders to test Newton's laws."
+              },
+              "isolate-fbd": {
+                "en": "Each body gets its own Free-Body Diagram: the equal and opposite action-reaction forces act on TWO different bodies, so they never cancel."
+              },
+              "apply-impulse-or-torque": {
+                "en": "Both blocks feel the exact same push force F, but the lighter block gets a much larger acceleration (a = F / m)."
+              }
+            }
+          }
+        },
+        "single-body-motion": {
+          "params": {
+            "experimentAction": "at-rest",
+            "visualKind": "single-body-motion",
+            "propKind": "car",
+            "pushForce": 10,
+            "frictionForce": 10,
+            "scenarioTitle": "Balanced vs Unbalanced Forces on a Gliding Body"
+          },
+          "interactiveControls": [
+            "experimentAction"
+          ],
+          "observations": {
+            "experimentAction": {
+              "at-rest": {
+                "en": "Gliding body with forward push and backward friction forces."
+              },
+              "isolate-fbd": {
+                "en": "When push equals friction, net force is 0 N and velocity stays constant (no acceleration)."
+              },
+              "apply-impulse-or-torque": {
+                "en": "Unbalanced net force changes velocity in the direction of the net force."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L08/MarbleRingLabScene.js",
+          "onInteractObserve": {
+            "control": "experimentAction",
+            "value": "isolate-fbd"
+          }
+        },
+        "unequal-mass-collision": {
+          "params": {
+            "experimentAction": "at-rest",
+            "visualKind": "truck-insect",
+            "m1": 8,
+            "m2": 1,
+            "force": 16,
+            "labelA": "Heavy Truck (8 kg)",
+            "labelB": "Light Cart (1 kg)",
+            "scenarioTitle": "Unequal-Mass Collision: Equal Force, Different Acceleration"
+          },
+          "interactiveControls": [
+            "experimentAction"
+          ],
+          "observations": {
+            "experimentAction": {
+              "at-rest": {
+                "en": "Heavy truck and light cart ready to interact on a smooth road."
+              },
+              "isolate-fbd": {
+                "en": "Both bodies experience equal and opposite interaction forces."
+              },
+              "apply-impulse-or-torque": {
+                "en": "Equal force F produces a much larger acceleration a = F/m on the lighter body."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L15/FruitEarthLabScene.js",
+          "onInteractObserve": {
+            "control": "experimentAction",
+            "value": "apply-impulse-or-torque"
+          }
+        }
+      }
+    },
+    {
+      "id": "CartesianPlaneBench",
+      "title": {
+        "en": "Coordinate Plane & Straight-Line Graph Lab"
+      },
+      "kitModule": "SimPlaneSvg.js",
+      "modelBoundaries": {
+        "en": "Models ordered pairs (x, y) and straight-line equations on a flat four-quadrant coordinate grid from -5 to +5."
+      },
+      "controls": {
+        "locusAction": {
+          "type": "enum",
+          "values": [
+            "grid-ready",
+            "plot-locus",
+            "sweep-halfplane"
+          ],
+          "default": "grid-ready"
+        }
+      },
+      "presets": {
+        "compare": {
+          "params": {
+            "locusAction": "plot-locus"
+          },
+          "interactiveControls": [
+            "locusAction"
+          ],
+          "observations": {
+            "locusAction": {
+              "grid-ready": {
+                "en": "Empty four-quadrant Cartesian plane with signed X and Y axes."
+              },
+              "plot-locus": {
+                "en": "Ordered solution pairs trace the exact algebraic locus and axis intercepts."
+              },
+              "sweep-halfplane": {
+                "en": "Half-plane shading and corner-point objective sweep isolate the optimal feasible vertex."
+              }
+            }
+          }
+        },
+        "two-var-locus": {
+          "params": {
+            "locusAction": "grid-ready",
+            "scenarioMode": "linear-locus",
+            "eqA": 1,
+            "eqB": 1,
+            "eqC": 6,
+            "eqText": "x + y = 6",
+            "gridMax": 8,
+            "px": 2,
+            "py": 4,
+            "scenarioTitle": "Linear Equation Locus: x + y = 6"
+          },
+          "interactiveControls": [
+            "locusAction"
+          ],
+          "observations": {
+            "locusAction": {
+              "grid-ready": {
+                "en": "Click 'Plot & inspect' to plot solutions of x + y = 6 on the coordinate plane."
+              },
+              "plot-locus": {
+                "en": "Every point along the straight line x + y = 6 satisfies the equation — infinitely many solutions!"
+              },
+              "sweep-halfplane": {
+                "en": "Drag P along the line to test any pair (x, y)."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L01/MotionNumberLineScene.js",
+          "onInteractObserve": {
+            "control": "locusAction",
+            "value": "plot-locus"
+          }
+        }
+      }
+    }
+  ]
+}

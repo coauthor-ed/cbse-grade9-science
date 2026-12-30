@@ -95,5 +95,24 @@
       }
     }
   ],
-  "correctReasonId": "r3"
+  "correctReasonId": "r3",
+  "skills": [
+    "sound.energy-transport-not-matter",
+    "sound.neighbor-handing-on"
+  ],
+  "socraticRemediation": {
+    "packRef": "socratic-packs/sound/pack.json",
+    "targetSkillId": "phys.c09.sound.longitudinal-wave-relation",
+    "optionMisconceptions": {
+      "a": "phys.mc.c09-sound-carries-air-molecules-to-listener",
+      "b": "phys.mc.c09-sound-carries-air-molecules-to-listener",
+      "c": "phys.mc.c09-sound-carries-air-molecules-to-listener"
+    },
+    "defaultMisconceptionId": "phys.mc.c09-sound-carries-air-molecules-to-listener",
+    "returnCheckCellId": "phys.c09.ch11.longitudinal-wave.check.v3",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "WaveOscillationBench": "simulations/workbenches/WaveOscillationBench.js"
+    }
+  }
 }

@@ -1,0 +1,572 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "phys.c09.ch08.action-reaction.check.v1",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch08.action-reaction-two-bodies-non-cancellation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch08.action-reaction-two-bodies-non-cancellation.check",
+      "variantId": "v1",
+      "skills": [
+        "phys.c09.ch08.action-reaction-two-bodies-non-cancellation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A horse pulls a cart forward, and by Newton's Third Law the cart pulls the horse back with an equal and opposite force. Why don't these two forces cancel each other out?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "They do cancel — the horse only moves because it pulls slightly harder."
+                },
+                "misconceptionId": "phys.mc.c09-action-reaction-cancel-on-same-body"
+              },
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "They act on TWO DIFFERENT objects (one on the cart, one on the horse), so they never add on the same FBD."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-rest",
+                "label": {
+                  "en": "Newton's Third Law only applies to objects at rest."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check WHICH object each force acts on before adding forces."
+            },
+            "concreteScaffold": {
+              "en": "Forces can only cancel when they act on the SAME body. Horse-on-cart acts on the cart; cart-on-horse acts on the horse."
+            },
+            "conciseExplanation": {
+              "en": "Action and reaction act on two different bodies, so they can never cancel; the cart accelerates because horse-on-cart exceeds ground friction on the cart."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Can two forces acting on two DIFFERENT objects cancel each other?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — only forces on the same object can cancel"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes — equal and opposite forces always cancel"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "experimentAction": "at-rest",
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Horse & Cart: Action-Reaction on Two Bodies",
+          "labelA": "Horse",
+          "labelB": "Cart",
+          "m1": 5,
+          "m2": 3,
+          "force": 20
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch08.action-reaction.check.v2",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch08.action-reaction-two-bodies-non-cancellation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch08.action-reaction-two-bodies-non-cancellation.check",
+      "variantId": "v2",
+      "skills": [
+        "phys.c09.ch08.action-reaction-two-bodies-non-cancellation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A fireperson struggles to hold a hose ejecting a fast stream of water forward. Why does the hose push backward?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "The hose pushes water forward, and the water exerts an equal and opposite backward reaction force on the hose."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "The forces cancel inside the water, leaving only the weight of the hose."
+                },
+                "misconceptionId": "phys.mc.c09-action-reaction-cancel-on-same-body"
+              },
+              {
+                "id": "opt-air",
+                "label": {
+                  "en": "Outside air pushes the nozzle backward."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Identify the two interacting bodies: the hose and the water."
+            },
+            "concreteScaffold": {
+              "en": "Hose pushes water forward (accelerating water); water pushes hose backward (recoil on the hose)."
+            },
+            "conciseExplanation": {
+              "en": "Because the action acts on the water and the reaction acts on the hose, both accelerate in opposite directions without cancelling."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which body feels the backward reaction force?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The hose (and fireperson holding it)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The water stream"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "experimentAction": "at-rest",
+          "hideObsText": true,
+          "hideActions": true,
+          "scenarioTitle": "Fire Hose & Water Stream: Recoil Pair",
+          "labelA": "Hose",
+          "labelB": "Water",
+          "m1": 3,
+          "m2": 1,
+          "force": 20
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch08.action-reaction.check.v3",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch08.action-reaction-two-bodies-non-cancellation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch08.action-reaction-two-bodies-non-cancellation.check",
+      "variantId": "v3",
+      "skills": [
+        "phys.c09.ch08.action-reaction-two-bodies-non-cancellation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A book rests on a table. Earth pulls the book downward (weight), and the table pushes the book upward (normal force). Are these two forces a Newton's Third Law action-reaction pair?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "No — both act on the SAME object (the book); they are balanced forces, not a Third Law pair."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "Yes — because they are equal and opposite and cancel on the book."
+                },
+                "misconceptionId": "phys.mc.c09-action-reaction-cancel-on-same-body"
+              },
+              {
+                "id": "opt-none",
+                "label": {
+                  "en": "No — because they are not equal in magnitude."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Ask: do weight and normal force act on the SAME body or TWO DIFFERENT bodies?"
+            },
+            "concreteScaffold": {
+              "en": "Both act on the book, so they cancel to give F_net = 0 on the book. The 3rd-law partner of Earth-on-book is book-on-Earth."
+            },
+            "conciseExplanation": {
+              "en": "Balanced forces act on one object and cancel; Third Law pairs always act on two different objects and never cancel."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What is the Third Law partner of the table pushing UP on the book?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The book pushing DOWN on the table"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Earth pulling DOWN on the book"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "experimentAction": "at-rest",
+          "hideObsText": true,
+          "hideActions": true,
+          "visualKind": "book-table",
+          "scenarioTitle": "Book at Rest on a Table: Balanced Forces on One Body"
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch08.action-reaction.check.v4",
+      "cellKind": "check",
+      "forSkill": "phys.c09.ch08.action-reaction-two-bodies-non-cancellation",
+      "forMisconception": null,
+      "variantGroup": "phys.c09.ch08.action-reaction-two-bodies-non-cancellation.check",
+      "variantId": "v4",
+      "skills": [
+        "phys.c09.ch08.action-reaction-two-bodies-non-cancellation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "How does a rocket accelerate in the vacuum of space where there is no air to push against?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "The engine pushes exhaust gas backward, and the exhaust gas pushes the rocket forward (two different bodies)."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "It cannot accelerate because the internal forces cancel out in vacuum."
+                },
+                "misconceptionId": "phys.mc.c09-action-reaction-cancel-on-same-body"
+              },
+              {
+                "id": "opt-grav",
+                "label": {
+                  "en": "It pushes against distant stars."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Name the two bodies interacting in a rocket engine."
+            },
+            "concreteScaffold": {
+              "en": "Body 1 = rocket; Body 2 = expelled exhaust gas. Rocket pushes gas backward -> gas pushes rocket forward."
+            },
+            "conciseExplanation": {
+              "en": "The rocket interacts with its own exhaust gas: pushing gas backward produces an equal forward reaction force on the rocket, requiring no outside air."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What does the rocket push against to move forward in space?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Its own exhaust gas"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Surrounding air"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "MechanicsApparatusBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "experimentAction": "at-rest",
+          "hideObsText": true,
+          "hideActions": true,
+          "visualKind": "rocket",
+          "scenarioTitle": "Rocket in Space: Exhaust Gas vs Rocket Thrust"
+        },
+        "revealAction": "isolate-fbd"
+      }
+    },
+    {
+      "id": "phys.c09.ch08.action-reaction.fork",
+      "cellKind": "fork",
+      "forSkill": "phys.c09.ch08.action-reaction-two-bodies-non-cancellation",
+      "forMisconception": "phys.mc.c09-action-reaction-cancel-on-same-body",
+      "skills": [
+        "phys.c09.ch08.action-reaction-two-bodies-non-cancellation"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Let us pinpoint the snag: did you add forces that act on two different bodies, or are you unsure how net force on one body controls its motion?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know 3rd-law pairs act on two different bodies and cannot cancel."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "local-mc",
+                "label": {
+                  "en": "I thought equal and opposite action-reaction forces cancel each other to zero."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "phys.mc.c09-action-reaction-cancel-on-same-body"
+                }
+              },
+              {
+                "id": "esc-netforce",
+                "label": {
+                  "en": "I am unsure how balanced forces on a single body relate to constant velocity vs acceleration."
+                },
+                "route": {
+                  "action": "ESCALATE_ROOT",
+                  "targetMisconceptionId": "phys.mc.c09-constant-velocity-needs-forward-force",
+                  "targetSkillId": "phys.c09.laws.net-force-and-action-reaction",
+                  "edgeKind": "conceptual",
+                  "cost": 1.0,
+                  "callerContext": {
+                    "systemName": "Horse-cart and walking propulsion force isolation",
+                    "contextNote": "isolating net force on one body separately from two-body interaction pairs"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phys.c09.ch08.action-reaction.refute",
+      "cellKind": "refute",
+      "forSkill": "phys.c09.ch08.action-reaction-two-bodies-non-cancellation",
+      "forMisconception": "phys.mc.c09-action-reaction-cancel-on-same-body",
+      "skills": [
+        "phys.c09.ch08.action-reaction-two-bodies-non-cancellation"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply two-body FBD isolation back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "When you isolate the cart alone in the mechanics sandbox, predict how many forces from the horse-cart 3rd-law pair appear on the cart's FBD:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "pred-both",
+                "label": {
+                  "en": "Both forces appear on the cart and cancel"
+                }
+              },
+              {
+                "id": "pred-one",
+                "label": {
+                  "en": "Only ONE force (horse-on-cart) appears on the cart's FBD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Use the mechanics sandbox to separate the interacting bodies and view each single-body FBD."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "MechanicsApparatusBench",
+            "presetId": "book-table",
+            "requiredObservations": [
+              {
+                "controlId": "experimentAction",
+                "value": "isolate-fbd"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "State why action and reaction forces never cancel each other."
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Action acts on body B and reaction acts on body A; since they act on different bodies, only one appears on each FBD."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "They act on the same body and cancel unless one force is bigger."
+                },
+                "misconceptionId": "phys.mc.c09-action-reaction-cancel-on-same-body"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Draw a separate box around Body A and Body B."
+            },
+            "concreteScaffold": {
+              "en": "Only forces acting ON the cart go into F_net for the cart."
+            },
+            "conciseExplanation": {
+              "en": "Action and reaction act on two different bodies, so they can never cancel each other."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "When a swimmer pushes water backward, which object feels the forward reaction force?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The swimmer"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The water"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

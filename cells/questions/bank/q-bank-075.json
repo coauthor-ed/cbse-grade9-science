@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-075",
+  "type": "mcq-single@2",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch2",
+  "topicId": "diffusion-and-osmosis",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "cells.dynamic-equilibrium",
+    "cells.membrane-selective-flow"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  },
+  "stem": {
+    "en": "In an osmosis tank, the water levels have stopped changing and stay steady. What is happening at the membrane now?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Water molecules continue crossing both ways at equal rates while solute stays put."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct — steady levels mean equal crossing rates in both directions, not stopped motion."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Water molecules have completely stopped crossing the membrane."
+      },
+      "isCorrect": false,
+      "misconception": "equilibrium-means-stopped",
+      "feedback": {
+        "en": "Particles keep moving randomly and crossing both ways even when levels stop changing."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Solute particles are now crossing both ways instead of water."
+      },
+      "isCorrect": false,
+      "misconception": "solute-crosses-membrane",
+      "feedback": {
+        "en": "Solute particles never cross the selectively permeable membrane."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The pores in the membrane have closed shut."
+      },
+      "isCorrect": false,
+      "misconception": "membrane-sealed",
+      "feedback": {
+        "en": "The pores stay open; the levels stay steady because left and right crossings match."
+      }
+    }
+  ]
+}

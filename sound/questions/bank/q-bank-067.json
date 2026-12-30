@@ -1,0 +1,84 @@
+{
+  "id": "q-bank-067",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "sound-propagation-and-media",
+  "bloomLevel": "analyse",
+  "skills": [
+    "sound.loudness-vs-vacuum",
+    "sound.media-solids-liquids-gases"
+  ],
+  "stem": {
+    "en": "Two small bells ring inside empty glass jars on a bench. Bell X hangs from a solid copper wire attached to the jar lid, while Bell Y rests on soft foam inside empty space. Both hammers hit equally hard. Which bell can you hear outside?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Bell X only, because the solid copper wire acts as a medium and carries the sound out to the lid."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Solids carry sound, so the copper wire passes vibrations to the lid while Bell Y stays silent in vacuum."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Neither bell, because sound can travel only through gases like air and never through solids."
+      },
+      "isCorrect": false,
+      "misconception": "sound-only-travels-in-air",
+      "feedback": {
+        "en": "Solids carry sound even without air—just like listening through a wooden desk or a metal rod."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both bells, because hard hammer strikes always push sound directly across empty space."
+      },
+      "isCorrect": false,
+      "misconception": "loud-sound-crosses-vacuum",
+      "feedback": {
+        "en": "Striking equally hard cannot move sound across the vacuum around Bell Y without a solid, liquid, or gas link."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neither bell, because pumping out the air stops every hammer from vibrating inside both jars."
+      },
+      "isCorrect": false,
+      "misconception": "vacuum-stops-source",
+      "feedback": {
+        "en": "Both hammers still strike inside empty jars; only Bell X has a solid copper path out."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Sound needs a medium—any solid, liquid, or gas. Both bells keep ringing in empty space, yet only Bell X has a solid copper wire connecting the vibrating bell to the lid and outside air."
+  },
+  "hints": [
+    {
+      "en": "Ask what solid path connects Bell X to the outside of its jar."
+    },
+    {
+      "en": "Can solids carry sound even when there is no air around the bell?"
+    }
+  ],
+  "tags": [
+    "medium",
+    "solids",
+    "vacuum"
+  ],
+  "estimatedTimeSec": 60,
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

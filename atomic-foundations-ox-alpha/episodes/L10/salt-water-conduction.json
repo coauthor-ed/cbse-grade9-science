@@ -1,0 +1,823 @@
+{
+  "id": "ep-l10-salt-water-conduction",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "Why Salt Water Lights the Bulb"
+  },
+  "description": {
+    "en": "Guides learners from predicting whether molten salt conducts through interactive bulb tests across solid salt, sugar water, salt water, and molten salt, with dedicated coaching for each misconception and transfer to potassium chloride."
+  },
+  "estimatedMinutes": 7,
+  "start": "predict",
+  "skills": [
+    "ion.conduction-free-ions",
+    "ion.water-vs-molten-evidence",
+    "ion.charge-carriers-transfer"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 20,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skip"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "27 learner-facing nodes (36 total) provide dedicated misconception coaching for water-makes-ions, conducts-because-dissolves, only-metals-conduct, and electrons-carry-current-in-salt-water while keeping normal paths to 6-10 turns.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "promptRef": "episodes/L10/predict.md",
+      "storeAs": "prediction",
+      "simulationState": "setup",
+      "reviewNote": "Unspoiled initial prediction before testing molten salt.",
+      "options": [
+        {
+          "id": "stays-dark-no-water",
+          "text": {
+            "en": "Stay dark — salt needs water to conduct."
+          }
+        },
+        {
+          "id": "stays-dark-not-metal",
+          "text": {
+            "en": "Stay dark — only metals can conduct on their own."
+          }
+        },
+        {
+          "id": "glows-brightly",
+          "text": {
+            "en": "Glow brightly — molten salt conducts even without water."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I don't know yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "reviewNote": "Skip reason and confidence when learner selects I don't know yet.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "promptRef": "episodes/L10/reason.md",
+      "storeAs": "reason",
+      "simulationState": "setup",
+      "reviewNote": "Captures learner mental model separately from prediction.",
+      "options": [
+        {
+          "id": "water-makes",
+          "text": {
+            "en": "Water creates the ions; dry salt has no ions of its own."
+          },
+          "misconception": "water-makes-ions"
+        },
+        {
+          "id": "dissolve-rule",
+          "text": {
+            "en": "A liquid conducts only when something is dissolved in water."
+          },
+          "misconception": "conducts-because-dissolves"
+        },
+        {
+          "id": "metals-only",
+          "text": {
+            "en": "Only metals carry electricity; salt is not a metal."
+          },
+          "misconception": "only-metals-conduct"
+        },
+        {
+          "id": "electrons-swim",
+          "text": {
+            "en": "Electrons from the wire swim through water, not through dry salt."
+          },
+          "misconception": "electrons-carry-current-in-salt-water"
+        },
+        {
+          "id": "free-ions",
+          "text": {
+            "en": "The ions are already in solid salt; melting or dissolving just frees them to move."
+          }
+        },
+        {
+          "id": "unsure",
+          "text": {
+            "en": "I am guessing and not sure why."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "reviewNote": "Skip confidence when learner is guessing.",
+      "routes": [
+        {
+          "when": {
+            "reason": "unsure"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "promptRef": "episodes/L10/confidence.md",
+      "storeAs": "confidence",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "simulationState": "setup",
+      "reviewNote": "Binds learner confidence to initial prediction and reason.",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "reviewNote": "Reason-priority routing: sound -> direct observe; confident misconception -> targeted framing; uncertain -> narrowing probe.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "glows-brightly",
+            "reason": "free-ions"
+          },
+          "next": "observe-states"
+        },
+        {
+          "when": {
+            "reason": "water-makes",
+            "confidence": "high"
+          },
+          "next": "refute-water"
+        },
+        {
+          "when": {
+            "reason": "dissolve-rule",
+            "confidence": "high"
+          },
+          "next": "refute-dissolve"
+        },
+        {
+          "when": {
+            "reason": "metals-only",
+            "confidence": "high"
+          },
+          "next": "refute-metals"
+        },
+        {
+          "when": {
+            "reason": "electrons-swim",
+            "confidence": "high"
+          },
+          "next": "refute-electrons"
+        }
+      ],
+      "default": "narrow-probe"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/setup-minimal.md",
+      "simulationState": "setup",
+      "scaffold": "orienting-prompt",
+      "next": "observe-states"
+    },
+    "refute-water": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/refute-water.md",
+      "simulationState": "setup",
+      "scaffold": "targeted-refutation",
+      "next": "observe-states"
+    },
+    "refute-dissolve": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/refute-dissolve.md",
+      "simulationState": "setup",
+      "scaffold": "targeted-refutation",
+      "next": "observe-states"
+    },
+    "refute-metals": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/refute-metals.md",
+      "simulationState": "setup",
+      "scaffold": "targeted-refutation",
+      "next": "observe-states"
+    },
+    "refute-electrons": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/refute-electrons.md",
+      "simulationState": "setup",
+      "scaffold": "targeted-refutation",
+      "next": "observe-states"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/narrow-probe.md",
+      "simulationState": "setup",
+      "scaffold": "narrowing-probe",
+      "next": "observe-states"
+    },
+    "observe-states": {
+      "kind": "observe",
+      "promptRef": "episodes/L10/observe-states.md",
+      "simulationState": "observe-test",
+      "requiredObservation": {
+        "control": "sample",
+        "value": "Molten salt"
+      },
+      "reviewNote": "Learner tests samples including Molten salt (not pre-set in params).",
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "reviewNote": "Sound learners bypass the revision gate; all others verify their revised rule.",
+      "routes": [
+        {
+          "when": {
+            "prediction": "glows-brightly",
+            "reason": "free-ions"
+          },
+          "next": "order-conduction"
+        }
+      ],
+      "default": "revise-rule"
+    },
+    "revise-rule": {
+      "kind": "choice",
+      "promptRef": "episodes/L10/revise-rule.md",
+      "storeAs": "revision",
+      "simulationState": "summary-all",
+      "correctOptionId": "ions-already-free",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "confirmFeedback": {
+        "en": "Right! The ions are already in solid salt; water or melting simply frees them to move."
+      },
+      "incorrectFeedback": {
+        "en": "Check the three salt states and sugar water again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the core rule together."
+      },
+      "options": [
+        {
+          "id": "ions-already-free",
+          "text": {
+            "en": "Na⁺ and Cl⁻ ions are already in solid salt; melting or dissolving frees them to move."
+          },
+          "feedback": {
+            "en": "Right! Both water and melting free the ions that were already locked in the crystal."
+          }
+        },
+        {
+          "id": "water-creates",
+          "text": {
+            "en": "Water creates the ions when salt dissolves."
+          },
+          "misconception": "water-makes-ions",
+          "feedback": {
+            "en": "Molten salt has no water at all, yet its ions still moved and lit the bulb."
+          }
+        },
+        {
+          "id": "any-dissolved",
+          "text": {
+            "en": "Dissolving any solid in water makes the bulb glow."
+          },
+          "misconception": "conducts-because-dissolves",
+          "feedback": {
+            "en": "Sugar dissolved in water left the bulb dark because sugar molecules have no charge."
+          }
+        },
+        {
+          "id": "only-metal-wires",
+          "text": {
+            "en": "Only metals can conduct; salt never conducts."
+          },
+          "misconception": "only-metals-conduct",
+          "feedback": {
+            "en": "The metal wires stayed the same, yet salt water and molten salt completed the circuit and lit the bulb."
+          }
+        },
+        {
+          "id": "electrons-in-liquid",
+          "text": {
+            "en": "Free electrons swim through the liquid from rod to rod."
+          },
+          "misconception": "electrons-carry-current-in-salt-water",
+          "feedback": {
+            "en": "Electrons stay in the metal wires; in the liquid, Na⁺ and Cl⁻ ions carry the charge."
+          }
+        }
+      ],
+      "next": "route-revise"
+    },
+    "route-revise": {
+      "kind": "route",
+      "reviewNote": "Mastery-gated per-misconception coaching for revise-rule.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-rule": "correct"
+          },
+          "next": "order-conduction"
+        },
+        {
+          "when": {
+            "revision": "water-creates"
+          },
+          "next": "coach-water-lab"
+        },
+        {
+          "when": {
+            "revision": "any-dissolved"
+          },
+          "next": "coach-sugar-lab"
+        },
+        {
+          "when": {
+            "revision": "only-metal-wires"
+          },
+          "next": "coach-metals-lab"
+        },
+        {
+          "when": {
+            "revision": "electrons-in-liquid"
+          },
+          "next": "coach-electrons-lab"
+        }
+      ],
+      "default": "coach-water-lab"
+    },
+    "coach-water-lab": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-water-lab.md",
+      "simulationState": "coach-molten",
+      "scaffold": "targeted-coaching",
+      "next": "revise-rule"
+    },
+    "coach-sugar-lab": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-sugar-lab.md",
+      "simulationState": "coach-sugar",
+      "scaffold": "targeted-coaching",
+      "next": "revise-rule"
+    },
+    "coach-metals-lab": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-metals-lab.md",
+      "simulationState": "coach-solid",
+      "scaffold": "targeted-coaching",
+      "next": "revise-rule"
+    },
+    "coach-electrons-lab": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-electrons-lab.md",
+      "simulationState": "coach-carriers",
+      "scaffold": "targeted-coaching",
+      "next": "revise-rule"
+    },
+    "order-conduction": {
+      "kind": "order",
+      "promptRef": "episodes/L10/order-conduction.md",
+      "storeAs": "conduction-order",
+      "simulationState": "coach-molten",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "confirmFeedback": {
+        "en": "Exactly right: locked crystal, melting frees ions, opposite ions move to opposite rods, and the bulb glows."
+      },
+      "incorrectFeedback": {
+        "en": "That sequence is out of order — trace what happens first to the solid crystal."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the full sequence together."
+      },
+      "items": [
+        {
+          "id": "lattice",
+          "text": {
+            "en": "Dry salt starts as Na⁺ and Cl⁻ ions locked in a crystal."
+          }
+        },
+        {
+          "id": "melt-free",
+          "text": {
+            "en": "Heating to 801 °C breaks the crystal so ions can move."
+          }
+        },
+        {
+          "id": "ions-move",
+          "text": {
+            "en": "Na⁺ moves to the negative rod and Cl⁻ moves to the positive rod."
+          }
+        },
+        {
+          "id": "bulb-glows",
+          "text": {
+            "en": "Moving charges complete the circuit and the bulb glows."
+          }
+        }
+      ],
+      "correctOrder": [
+        "lattice",
+        "melt-free",
+        "ions-move",
+        "bulb-glows"
+      ],
+      "next": "route-order"
+    },
+    "route-order": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.order-conduction": "correct"
+          },
+          "next": "multi-evidence"
+        }
+      ],
+      "default": "coach-order"
+    },
+    "coach-order": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-order.md",
+      "simulationState": "coach-molten",
+      "scaffold": "targeted-coaching",
+      "next": "order-conduction"
+    },
+    "multi-evidence": {
+      "kind": "multi",
+      "promptRef": "episodes/L10/multi-evidence.md",
+      "storeAs": "evidence-check",
+      "simulationState": "summary-all",
+      "correctOptionIds": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "only-metals-conduct"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on! You picked every true statement and left out every trap."
+      },
+      "incorrectFeedback": {
+        "en": "Check each statement carefully against the bulb tests."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the core evidence together."
+      },
+      "options": [
+        {
+          "id": "c1",
+          "component": "free-ions",
+          "text": {
+            "en": "A liquid conducts when it has charged ions that are free to move."
+          },
+          "isCorrect": true,
+          "feedback": {
+            "en": "Correct: both salt water and molten salt conducted because their ions were free."
+          }
+        },
+        {
+          "id": "c2",
+          "component": "same-ions",
+          "text": {
+            "en": "Solid, dissolved, and molten salt all contain the same Na⁺ and Cl⁻ ions."
+          },
+          "isCorrect": true,
+          "feedback": {
+            "en": "Correct: the ions do not change; only their freedom to move changes."
+          }
+        },
+        {
+          "id": "c3",
+          "component": "ion-carriers",
+          "text": {
+            "en": "In salt water and molten salt, moving ions carry charge across the liquid."
+          },
+          "isCorrect": true,
+          "feedback": {
+            "en": "Correct: Na⁺ and Cl⁻ ions carry charge between the two rods."
+          }
+        },
+        {
+          "id": "t1",
+          "component": "trap-water",
+          "text": {
+            "en": "Solid salt has no ions until water creates them."
+          },
+          "isCorrect": false,
+          "misconception": "water-makes-ions",
+          "feedback": {
+            "en": "Molten salt conducted with no water at all, so the ions were already in the dry crystal."
+          }
+        },
+        {
+          "id": "t2",
+          "component": "trap-sugar",
+          "text": {
+            "en": "Dissolving any solid in water lights the bulb."
+          },
+          "isCorrect": false,
+          "misconception": "conducts-because-dissolves",
+          "feedback": {
+            "en": "Sugar dissolves in water, yet sugar water left the bulb dark because it has no ions."
+          }
+        },
+        {
+          "id": "t3",
+          "component": "trap-electrons",
+          "text": {
+            "en": "Electrons swim through salt water between the two rods."
+          },
+          "isCorrect": false,
+          "misconception": "electrons-carry-current-in-salt-water",
+          "feedback": {
+            "en": "Electrons stay in the metal wires; moving Na⁺ and Cl⁻ ions carry charge through the liquid."
+          }
+        }
+      ],
+      "next": "route-multi"
+    },
+    "route-multi": {
+      "kind": "route",
+      "reviewNote": "Route active false selections (extra) BEFORE missing correct statements.",
+      "routes": [
+        {
+          "when": {
+            "@outcome.multi-evidence": "correct"
+          },
+          "next": "transfer-kcl"
+        },
+        {
+          "when": {
+            "@component.evidence-check.trap-water": "extra"
+          },
+          "next": "coach-multi-water"
+        },
+        {
+          "when": {
+            "@component.evidence-check.trap-sugar": "extra"
+          },
+          "next": "coach-multi-sugar"
+        },
+        {
+          "when": {
+            "@component.evidence-check.trap-electrons": "extra"
+          },
+          "next": "coach-multi-electrons"
+        }
+      ],
+      "default": "coach-multi-missing"
+    },
+    "coach-multi-water": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-multi-water.md",
+      "simulationState": "coach-molten",
+      "scaffold": "targeted-coaching",
+      "next": "multi-evidence"
+    },
+    "coach-multi-sugar": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-multi-sugar.md",
+      "simulationState": "coach-sugar",
+      "scaffold": "targeted-coaching",
+      "next": "multi-evidence"
+    },
+    "coach-multi-electrons": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-multi-electrons.md",
+      "simulationState": "coach-carriers",
+      "scaffold": "targeted-coaching",
+      "next": "multi-evidence"
+    },
+    "coach-multi-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-multi-missing.md",
+      "simulationState": "summary-all",
+      "scaffold": "targeted-coaching",
+      "next": "multi-evidence"
+    },
+    "transfer-kcl": {
+      "kind": "choice",
+      "promptRef": "episodes/L10/transfer-kcl.md",
+      "storeAs": "transfer",
+      "simulationState": "summary-all",
+      "correctOptionId": "kcl-molten-and-water",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "water-makes-ions",
+        "conducts-because-dissolves",
+        "only-metals-conduct",
+        "electrons-carry-current-in-salt-water"
+      ],
+      "confirmFeedback": {
+        "en": "Right! Like common salt, potassium chloride conducts whenever its K⁺ and Cl⁻ ions are freed by water or melting."
+      },
+      "incorrectFeedback": {
+        "en": "Apply the free-ion rule to potassium chloride's K⁺ and Cl⁻ ions."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the free-ion rule together."
+      },
+      "options": [
+        {
+          "id": "kcl-molten-and-water",
+          "text": {
+            "en": "Both dissolved in water and when melted, because its ions are free to move in both."
+          },
+          "feedback": {
+            "en": "Right! Both dissolving and melting free K⁺ and Cl⁻ ions so they can carry charge."
+          }
+        },
+        {
+          "id": "kcl-water-only",
+          "text": {
+            "en": "Only when dissolved in water, because water is needed to carry current."
+          },
+          "feedback": {
+            "en": "Remember molten salt: melting frees the ions even without water, so melted potassium chloride also lights the bulb."
+          }
+        },
+        {
+          "id": "kcl-solid-only",
+          "text": {
+            "en": "Only as a dry solid crystal, because the ions are packed closest together."
+          },
+          "feedback": {
+            "en": "Packed ions in a solid crystal are locked in place and cannot travel to the rods, so the bulb stays dark."
+          }
+        },
+        {
+          "id": "kcl-never",
+          "text": {
+            "en": "In none of these states, unless it is turned into a metal."
+          },
+          "feedback": {
+            "en": "Non-metal ionic compounds conduct whenever their charged ions are free to move."
+          }
+        }
+      ],
+      "next": "route-transfer"
+    },
+    "route-transfer": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-kcl": "correct"
+          },
+          "next": "route-exit"
+        },
+        {
+          "when": {
+            "transfer": "kcl-water-only"
+          },
+          "next": "coach-transfer-water"
+        },
+        {
+          "when": {
+            "transfer": "kcl-solid-only"
+          },
+          "next": "coach-transfer-solid"
+        },
+        {
+          "when": {
+            "transfer": "kcl-never"
+          },
+          "next": "coach-transfer-metal"
+        }
+      ],
+      "default": "coach-transfer-water"
+    },
+    "coach-transfer-water": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-transfer-water.md",
+      "simulationState": "coach-molten",
+      "scaffold": "targeted-coaching",
+      "next": "transfer-kcl"
+    },
+    "coach-transfer-solid": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-transfer-solid.md",
+      "simulationState": "coach-solid",
+      "scaffold": "targeted-coaching",
+      "next": "transfer-kcl"
+    },
+    "coach-transfer-metal": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/coach-transfer-metal.md",
+      "simulationState": "summary-all",
+      "scaffold": "targeted-coaching",
+      "next": "transfer-kcl"
+    },
+    "route-exit": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "glows-brightly",
+            "reason": "free-ions",
+            "@outcome.order-conduction": "correct",
+            "@outcome.multi-evidence": "correct",
+            "@outcome.transfer-kcl": "correct"
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L10/fallback-summary.md",
+      "simulationState": "summary-all",
+      "scaffold": "direct-explanation",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "summary-all",
+      "evidence": [
+        {
+          "from": "order-conduction",
+          "skillId": "ion.conduction-free-ions"
+        },
+        {
+          "from": "multi-evidence",
+          "skillId": "ion.water-vs-molten-evidence"
+        },
+        {
+          "from": "transfer-kcl",
+          "skillId": "ion.charge-carriers-transfer"
+        }
+      ],
+      "summaryRef": "episodes/L10/exit-complete.md"
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "summary-all",
+      "evidence": [
+        {
+          "from": "revise-rule",
+          "skillId": "ion.water-vs-molten-evidence"
+        },
+        {
+          "from": "order-conduction",
+          "skillId": "ion.conduction-free-ions"
+        },
+        {
+          "from": "multi-evidence",
+          "skillId": "ion.water-vs-molten-evidence"
+        },
+        {
+          "from": "transfer-kcl",
+          "skillId": "ion.charge-carriers-transfer"
+        }
+      ],
+      "summaryRef": "episodes/L10/exit-supported.md"
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "summary-all",
+      "evidence": [],
+      "summaryRef": "episodes/L10/exit-unresolved.md"
+    },
+    "exit-skip": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "simulationState": "summary-all",
+      "evidence": [],
+      "summaryRef": "episodes/L10/exit-skip.md"
+    }
+  }
+}

@@ -44,9 +44,59 @@ export class HillValleyScene extends SvgScene {
   static BEAT_MAPS = { 2: MAP2, 3: MAP3, 0: SET, 1: SET, [Number.MAX_SAFE_INTEGER]: SET };
   static WIDTH = 580;
   static HEIGHT = 352;
+  static PORTRAIT_BREAKPOINT_PX = 420;
   static PORTRAIT_WIDTH = 340;
   static PORTRAIT_HEIGHT = 400;
-  static CONTROLS = [];
+  static CONTROLS = [
+    {
+      id: 'time',
+      type: 'segmented',
+      label: 'Time of day',
+      options: [
+        { value: 'Day', label: 'Day' },
+        { value: 'Night', label: 'Night' },
+      ],
+      value: 'Day',
+    },
+  ];
+  static EPISODE_STATES = {
+    'setup-sunset': {
+      params: { step: S_SETUP, time: 'Night', surface: 'grass' },
+      interactiveControls: [],
+      ariaLabel: 'The Himalayan hill valley after sunset under a starry night sky, with no wind arrows or temperature labels shown yet.',
+    },
+    'observe-day-night': {
+      params: { step: S_BOTH, time: 'Day', surface: 'grass' },
+      interactiveControls: ['time'],
+      ariaLabel: 'Interactive Himalayan valley: switch between Day and Night to observe how the breeze over the slopes changes after sunset.',
+      observations: {
+        time: {
+          Day: { en: 'By day, sunlight warms the slopes faster than the valley floor, so warm air rises and a valley breeze blows up both slopes.' },
+          Night: { en: 'At night, the slopes lose heat faster and cool down; cool, dense air sinks down both slopes into the valley as a mountain breeze.' },
+        },
+      },
+    },
+    'lab-night-breeze': {
+      params: { step: S_NIGHT, time: 'Night', surface: 'grass' },
+      interactiveControls: [],
+      ariaLabel: 'At night, heat leaves both slopes so they become cooler than the valley floor, and cool dense air flows down both slopes into the valley as a mountain breeze.',
+    },
+    'lab-day-breeze': {
+      params: { step: S_DAY, time: 'Day', surface: 'grass' },
+      interactiveControls: [],
+      ariaLabel: 'By day, sunlight heats both slopes faster than the valley floor, driving a valley breeze up the slopes.',
+    },
+    'lab-crops-night': {
+      params: { step: S_USE, time: 'Night', surface: 'grass' },
+      interactiveControls: [],
+      ariaLabel: 'Close-up of terraced valley crops at night as a cool mountain breeze drifts down the slope, helping keep soil and leaves moist.',
+    },
+    'lab-mixed-slopes': {
+      params: { step: S_NIGHT, time: 'Night', surface: 'mixed' },
+      interactiveControls: [],
+      ariaLabel: 'At night with a grass slope on the left and a bare rock slope on the right, both slopes form a mountain breeze that can differ because rock and grass cool at different rates.',
+    },
+  };
   static ARIA_LABEL = 'A Himalayan hill valley with a snow peak, forest, a village and a stream. By day the Sun warms the slopes; the air over them warms and rises, and cooler air from the valley moves up both slopes to replace it: a valley breeze. After sunset the slopes cool, and cool, dense air flows down both slopes into the valley: a mountain breeze.';
   static WORLDS = {
     day: { label: { en: 'Day' }, params: { time: 'day', surface: 'grass' } },
@@ -59,18 +109,50 @@ export class HillValleyScene extends SvgScene {
   css() { return CSS; }
   stageHeight(st) { return st.portrait ? 304 : 296; }
 
+  _guard(id) {
+    if (Array.isArray(this._episodeInteractiveControls)) {
+      return this._episodeInteractiveControls.includes(id);
+    }
+    return true;
+  }
+
+  getControlValue(id) {
+    if (id === 'time') return this._time === 'night' ? 'Night' : 'Day';
+    if (id === 'surface') return this._surf;
+    if (id === 'step') return this.stepIndex;
+    return undefined;
+  }
+
+  onControlChange(id, value) {
+    if (!this._applyingEpisodeState && !this._guard(id)) return;
+    if (id === 'step') {
+      const s = Number(value);
+      if (Number.isFinite(s)) this.stepIndex = s;
+    } else if (id === 'time') {
+      const low = String(value).toLowerCase();
+      if (TIMES.includes(low)) this._time = low;
+    } else if (id === 'surface') {
+      const low = String(value).toLowerCase();
+      if (SURFS.includes(low)) this._surf = low;
+    }
+    this.clockReset?.(); this.play?.(RUN);
+    this.repaint();
+  }
+
   async setup() {
     this._time = 'day'; this._surf = 'grass';
     await super.setup();
     this._onClick = (e) => {
       const b = e.target.closest?.('[data-time]');
       if (!b || !this.root.contains(b) || (this.stepIndex !== S_BOTH && this.stepIndex !== S_USE)) return;
+      if (!this._guard('time')) return;
       const t = b.dataset.time;
       if (!TIMES.includes(t) || t === this._time) return;
       this._time = t;
       if (t === 'day' && !this._found) { this._found = true; this.after(0.9, () => this.celebrate?.()); }
       this.clockReset?.(); this.play(RUN);
       this.repaint();
+      this.recordObservation?.('time', t === 'night' ? 'Night' : 'Day');
     };
     this.root.addEventListener('click', this._onClick);
   }
@@ -89,7 +171,14 @@ export class HillValleyScene extends SvgScene {
   busy() { return false; }
 
   applyWorldParams(p = {}) {
-    if (TIMES.includes(p.time)) this._time = p.time;
+    if (p.step != null && Number.isFinite(Number(p.step))) {
+      this.stepIndex = Number(p.step);
+      if (this.root) this.root.dataset.step = String(this.stepIndex);
+    }
+    if (p.time != null) {
+      const low = String(p.time).toLowerCase();
+      if (TIMES.includes(low)) this._time = low;
+    }
     if (SURFS.includes(p.surface)) this._surf = this._worldSurf = p.surface;
     this.clockReset?.(); this.play(RUN);
     this.repaint();
@@ -134,7 +223,7 @@ export class HillValleyScene extends SvgScene {
     const fo = this._focus(S);
     if (fo) s += Cast.focusCss(fo, 0.4);
     // the Day / Night chips: inside the sky (top right) on a wide stage, a row above it in portrait
-    const chips = S.s === S_BOTH || S.s === S_USE;
+    const chips = (S.s === S_BOTH || S.s === S_USE) && this._guard('time');
     return { svg: s, over: chips && !p ? this._chips(true) : '', head: chips && p ? this._chips(false) : '' };
   }
 

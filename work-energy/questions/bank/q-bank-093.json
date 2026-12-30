@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-093",
+  "type": "mcq-single@2",
+  "skills": [
+    "work-energy.ke-mass-linear"
+  ],
+  "difficulty": "easy",
+  "topicId": "kinetic-energy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Trolley P has mass $150\\ \\mathrm{kg}$ and trolley Q has mass $600\\ \\mathrm{kg}$. Both roll at $5\\ \\mathrm{m/s}$. How does Q's kinetic energy compare with P's?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Sixteen times as large"
+      },
+      "isCorrect": false,
+      "misconception": "ke-mass-squared",
+      "feedback": {
+        "en": "Only speed is squared in $\\frac{1}{2}mv^2$. Mass appears once, so $4$ times the mass gives $4$ times the energy."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Equal (same speed)"
+      },
+      "isCorrect": false,
+      "misconception": "ke-speed-only",
+      "feedback": {
+        "en": "Equal speeds do not mean equal energy. Mass enters $K = \\frac{1}{2}mv^2$ directly."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Four times as large"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Twice as large"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$600\\ \\mathrm{kg}$ is four times $150\\ \\mathrm{kg}$, not twice, so kinetic energy is four times as large."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Both trolleys have the same speed ($5\\ \\mathrm{m/s}$), while trolley Q has four times the mass ($600 / 150 = 4$). Since $K = \\frac{1}{2}mv^2$ grows in step with mass $m$, Q has four times P's kinetic energy."
+  },
+  "hints": [
+    {
+      "en": "Compare the ratio of the two masses when the speed is the same."
+    }
+  ],
+  "tags": [
+    "kinetic-energy",
+    "mass"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

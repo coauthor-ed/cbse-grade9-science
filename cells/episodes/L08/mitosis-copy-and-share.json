@@ -1,0 +1,640 @@
+{
+  "id": "ep-l08-mitosis-copy-and-share",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "How Mitosis Keeps the Full Set"
+  },
+  "description": {
+    "en": "Guides learners from predicting daughter-cell chromosome counts through an interactive mitosis lab, causal ordering of DNA copying before separation, and a repeated-division skin-cell transfer."
+  },
+  "estimatedMinutes": 6,
+  "start": "predict",
+  "skills": [
+    "cells.mitosis-chromosome-count",
+    "cells.dna-copy-before-division",
+    "cells.repeated-mitosis-growth"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 16,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skip"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "rationale": "23 learner-facing nodes (30 total) provide dedicated misconception coaching for cells-mitosis-halves, mitosis-doubles-daughter, and mitosis-copy-after-works while keeping normal paths to 5-8 turns.",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "promptRef": "episodes/L08/predict.md",
+      "storeAs": "prediction",
+      "simulationState": "setup-parent",
+      "reviewNote": "Unspoiled initial prediction before testing the mitosis lab.",
+      "options": [
+        {
+          "id": "same-4",
+          "text": {
+            "en": "4 chromosomes in each daughter cell."
+          }
+        },
+        {
+          "id": "half-2",
+          "text": {
+            "en": "2 chromosomes in each daughter cell."
+          }
+        },
+        {
+          "id": "double-8",
+          "text": {
+            "en": "8 chromosomes in each daughter cell."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am not sure yet."
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "reason"
+    },
+    "reason": {
+      "kind": "choice",
+      "promptRef": "episodes/L08/reason.md",
+      "storeAs": "reason",
+      "simulationState": "setup-parent",
+      "reviewNote": "Captures learner mental model without spoiling.",
+      "options": [
+        {
+          "id": "reason-copy-share",
+          "text": {
+            "en": "The cell copies each chromosome first, then sends one copy of each to each daughter."
+          }
+        },
+        {
+          "id": "reason-halves",
+          "text": {
+            "en": "Splitting one cell into two shares the 4 chromosomes out, 2 to each."
+          },
+          "misconception": "cells-mitosis-halves"
+        },
+        {
+          "id": "reason-doubles",
+          "text": {
+            "en": "Copying DNA before dividing leaves each daughter cell with double the chromosomes (8)."
+          },
+          "misconception": "mitosis-doubles-daughter"
+        },
+        {
+          "id": "reason-copy-after",
+          "text": {
+            "en": "The cell splits into 2 and 2 first, and each new cell rebuilds the missing chromosomes later."
+          },
+          "misconception": "mitosis-copy-after-works"
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am not sure why."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ],
+      "default": "confidence"
+    },
+    "confidence": {
+      "kind": "confidence",
+      "promptRef": "episodes/L08/confidence.md",
+      "storeAs": "confidence",
+      "appliesTo": [
+        "prediction",
+        "reason"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "simulationState": "setup-parent",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "reason": "reason-halves",
+            "confidence": "high"
+          },
+          "next": "refute-halves"
+        },
+        {
+          "when": {
+            "reason": "reason-doubles",
+            "confidence": "high"
+          },
+          "next": "refute-doubles"
+        },
+        {
+          "when": {
+            "reason": "reason-copy-after",
+            "confidence": "high"
+          },
+          "next": "refute-copy-after"
+        },
+        {
+          "when": {
+            "reason": {
+              "in": [
+                "reason-halves",
+                "reason-doubles",
+                "reason-copy-after"
+              ]
+            }
+          },
+          "next": "narrow-probe"
+        },
+        {
+          "when": {
+            "prediction": {
+              "in": [
+                "half-2",
+                "double-8"
+              ]
+            }
+          },
+          "next": "narrow-probe"
+        }
+      ],
+      "default": "observe-mitosis"
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/setup-minimal.md",
+      "simulationState": "setup-parent",
+      "scaffold": "narrowing",
+      "next": "observe-mitosis"
+    },
+    "refute-halves": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/refute-halves.md",
+      "simulationState": "setup-parent",
+      "scaffold": "refutation",
+      "next": "observe-mitosis"
+    },
+    "refute-doubles": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/refute-doubles.md",
+      "simulationState": "setup-parent",
+      "scaffold": "refutation",
+      "next": "observe-mitosis"
+    },
+    "refute-copy-after": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/refute-copy-after.md",
+      "simulationState": "setup-parent",
+      "scaffold": "refutation",
+      "next": "observe-mitosis"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/narrow-probe.md",
+      "simulationState": "setup-parent",
+      "scaffold": "narrowing",
+      "next": "observe-mitosis"
+    },
+    "observe-mitosis": {
+      "kind": "observe",
+      "promptRef": "episodes/L08/observe-mitosis.md",
+      "simulationState": "observe-stage",
+      "requiredObservations": [
+        {
+          "control": "stage",
+          "value": "Copy DNA first"
+        },
+        {
+          "control": "stage",
+          "value": "Divide into 2 cells"
+        }
+      ],
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "prediction": "same-4",
+            "reason": "reason-copy-share"
+          },
+          "next": "order-steps"
+        }
+      ],
+      "default": "revise-count"
+    },
+    "revise-count": {
+      "kind": "choice",
+      "promptRef": "episodes/L08/revise-count.md",
+      "storeAs": "count-revision",
+      "simulationState": "coach-copy-separate",
+      "correctOptionId": "opt-same",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "cells-mitosis-halves",
+        "mitosis-doubles-daughter",
+        "mitosis-copy-after-works"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on: copying DNA first and separating the copies gives each daughter cell the full set of 4."
+      },
+      "incorrectFeedback": {
+        "en": "Check the chromosome badges on both daughter cells and try again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review how copying before dividing protects the chromosome count."
+      },
+      "options": [
+        {
+          "id": "opt-same",
+          "text": {
+            "en": "DNA is copied first, then the copies separate so each daughter cell gets 4."
+          },
+          "feedback": {
+            "en": "Correct — both daughter cells end up with the exact same 4 chromosomes."
+          }
+        },
+        {
+          "id": "opt-half",
+          "text": {
+            "en": "The 4 chromosomes split directly into 2 for each daughter cell."
+          },
+          "misconception": "cells-mitosis-halves",
+          "feedback": {
+            "en": "Splitting without copying leaves only 2 chromosomes per cell, missing half the set."
+          }
+        },
+        {
+          "id": "opt-double",
+          "text": {
+            "en": "Copying DNA leaves each daughter cell with 8 chromosomes."
+          },
+          "misconception": "mitosis-doubles-daughter",
+          "feedback": {
+            "en": "The joined copies pull apart into two separate cells, so each daughter gets 4, not 8."
+          }
+        },
+        {
+          "id": "opt-rebuild",
+          "text": {
+            "en": "Each daughter gets 2 chromosomes first and rebuilds the missing 2 later."
+          },
+          "misconception": "mitosis-copy-after-works",
+          "feedback": {
+            "en": "A daughter cell with only 2 chromosomes has no template to rebuild the missing ones."
+          }
+        }
+      ],
+      "next": "route-after-revise"
+    },
+    "route-after-revise": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-count": "correct"
+          },
+          "next": "order-steps"
+        },
+        {
+          "when": {
+            "count-revision": "opt-half"
+          },
+          "next": "coach-rev-halves"
+        },
+        {
+          "when": {
+            "count-revision": "opt-double"
+          },
+          "next": "coach-rev-doubles"
+        },
+        {
+          "when": {
+            "count-revision": "opt-rebuild"
+          },
+          "next": "coach-rev-rebuild"
+        }
+      ],
+      "default": "coach-rev-halves"
+    },
+    "coach-rev-halves": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-rev-halves.md",
+      "simulationState": "coach-split-bad",
+      "scaffold": "refutation",
+      "next": "revise-count"
+    },
+    "coach-rev-doubles": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-rev-doubles.md",
+      "simulationState": "coach-copy-separate",
+      "scaffold": "refutation",
+      "next": "revise-count"
+    },
+    "coach-rev-rebuild": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-rev-rebuild.md",
+      "simulationState": "coach-split-bad",
+      "scaffold": "refutation",
+      "next": "revise-count"
+    },
+    "order-steps": {
+      "kind": "order",
+      "promptRef": "episodes/L08/order-steps.md",
+      "storeAs": "mitosis-order",
+      "simulationState": "coach-copy-separate",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "cells-mitosis-halves",
+        "mitosis-copy-after-works"
+      ],
+      "items": [
+        {
+          "id": "start",
+          "text": {
+            "en": "Parent cell starts with 4 chromosomes."
+          }
+        },
+        {
+          "id": "copy",
+          "text": {
+            "en": "Cell copies its DNA so each chromosome has a joined twin."
+          }
+        },
+        {
+          "id": "separate",
+          "text": {
+            "en": "Joined copies separate to opposite sides."
+          }
+        },
+        {
+          "id": "two-cells",
+          "text": {
+            "en": "Cell divides into 2 daughters, each with 4 chromosomes."
+          }
+        }
+      ],
+      "correctOrder": [
+        "start",
+        "copy",
+        "separate",
+        "two-cells"
+      ],
+      "confirmFeedback": {
+        "en": "Exact order: copy DNA first, separate the joined copies, then form 2 cells with 4 chromosomes each."
+      },
+      "incorrectFeedback": {
+        "en": "Check which step must happen before the copies can separate, and try again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review the mitosis sequence together."
+      },
+      "next": "route-after-order"
+    },
+    "route-after-order": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.order-steps": "correct"
+          },
+          "next": "transfer-skin"
+        }
+      ],
+      "default": "coach-order"
+    },
+    "coach-order": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-order.md",
+      "simulationState": "coach-copy-separate",
+      "scaffold": "direct-explanation",
+      "next": "order-steps"
+    },
+    "transfer-skin": {
+      "kind": "numeric",
+      "promptRef": "episodes/L08/transfer-skin.md",
+      "storeAs": "skin-count",
+      "simulationState": "summary-rounds",
+      "answer": 46,
+      "tolerance": 0,
+      "units": [
+        "chromosomes"
+      ],
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "cells-mitosis-halves",
+        "mitosis-doubles-daughter"
+      ],
+      "wrongValues": [
+        {
+          "value": 23,
+          "tolerance": 0,
+          "misconception": "cells-mitosis-halves",
+          "feedback": {
+            "en": "23 is half of 46. Mitosis copies DNA first so every new skin cell keeps all 46."
+          }
+        },
+        {
+          "value": 11.5,
+          "tolerance": 0.1,
+          "misconception": "cells-mitosis-halves",
+          "feedback": {
+            "en": "Two rounds of mitosis do not halve the chromosomes twice—each round keeps 46."
+          }
+        },
+        {
+          "value": 92,
+          "tolerance": 0,
+          "misconception": "mitosis-doubles-daughter",
+          "feedback": {
+            "en": "92 is double 46. The copied chromosomes separate into two cells, so each keeps 46."
+          }
+        },
+        {
+          "value": 184,
+          "tolerance": 0,
+          "misconception": "mitosis-doubles-daughter",
+          "feedback": {
+            "en": "Each round separates the copies into two cells rather than multiplying one cell's count."
+          }
+        }
+      ],
+      "confirmFeedback": {
+        "en": "Exactly 46 chromosomes in every new skin cell—no matter how many rounds of mitosis happen."
+      },
+      "incorrectFeedback": {
+        "en": "Look at the repeated-mitosis diagram: does the chromosome badge change after 2 rounds? Try again."
+      },
+      "exhaustedFeedback": {
+        "en": "Let us review how repeated mitosis keeps the chromosome count steady."
+      },
+      "next": "route-after-transfer"
+    },
+    "route-after-transfer": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@outcome.transfer-skin": "correct"
+          },
+          "next": "route-exit"
+        },
+        {
+          "when": {
+            "skin-count": {
+              "in": [
+                23,
+                11.5
+              ]
+            }
+          },
+          "next": "coach-xfer-halves"
+        },
+        {
+          "when": {
+            "skin-count": {
+              "in": [
+                92,
+                184
+              ]
+            }
+          },
+          "next": "coach-xfer-doubles"
+        }
+      ],
+      "default": "coach-xfer-general"
+    },
+    "coach-xfer-halves": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-xfer-halves.md",
+      "simulationState": "summary-rounds",
+      "scaffold": "refutation",
+      "next": "transfer-skin"
+    },
+    "coach-xfer-doubles": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-xfer-doubles.md",
+      "simulationState": "coach-copy-separate",
+      "scaffold": "refutation",
+      "next": "transfer-skin"
+    },
+    "coach-xfer-general": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/coach-xfer-general.md",
+      "simulationState": "summary-rounds",
+      "scaffold": "direct-explanation",
+      "next": "transfer-skin"
+    },
+    "route-exit": {
+      "kind": "route",
+      "routes": [
+        {
+          "when": {
+            "@scaffoldCount": 0
+          },
+          "next": "exit-complete"
+        }
+      ],
+      "default": "exit-supported"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "summary-rounds",
+      "evidence": [
+        {
+          "from": "order-steps",
+          "skillId": "cells.dna-copy-before-division"
+        },
+        {
+          "from": "transfer-skin",
+          "skillId": "cells.mitosis-chromosome-count"
+        },
+        {
+          "from": "transfer-skin",
+          "skillId": "cells.repeated-mitosis-growth"
+        }
+      ],
+      "summaryRef": "episodes/L08/exit-complete.md"
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "summary-rounds",
+      "evidence": [
+        {
+          "from": "revise-count",
+          "skillId": "cells.mitosis-chromosome-count"
+        },
+        {
+          "from": "order-steps",
+          "skillId": "cells.dna-copy-before-division"
+        },
+        {
+          "from": "transfer-skin",
+          "skillId": "cells.repeated-mitosis-growth"
+        }
+      ],
+      "summaryRef": "episodes/L08/exit-supported.md"
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L08/fallback-summary.md",
+      "simulationState": "summary-rounds",
+      "next": "exit-unresolved"
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "summary-rounds",
+      "evidence": [],
+      "summaryRef": "episodes/L08/exit-unresolved.md"
+    },
+    "exit-skip": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "simulationState": "setup-parent",
+      "evidence": [],
+      "summaryRef": "episodes/L08/exit-skip.md"
+    }
+  }
+}

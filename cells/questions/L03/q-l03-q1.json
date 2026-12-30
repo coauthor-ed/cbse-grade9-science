@@ -98,5 +98,24 @@
       }
     }
   ],
-  "correctReasonId": "r2"
+  "correctReasonId": "r2",
+  "skills": [
+    "cells.membrane-selective-flow"
+  ],
+  "socraticRemediation": {
+    "packRef": "socratic-packs/cells/pack.json",
+    "targetSkillId": "bio.c09.cell.osmosis-tonicity-compartments",
+    "optionMisconceptions": {
+      "b": "bio.mc.c09-water-moves-toward-lower-solute",
+      "c": "bio.mc.c09-water-moves-toward-lower-solute",
+      "d": "bio.mc.c09-water-moves-toward-lower-solute"
+    },
+    "defaultMisconceptionId": "bio.mc.c09-water-moves-toward-lower-solute",
+    "returnCheckCellId": "bio.c09.ch05.osmosis.check.cl1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "ChemLabBench": "simulations/workbenches/ChemLabBench.js",
+      "PathwayMetabolismBench": "simulations/workbenches/PathwayMetabolismBench.js"
+    }
+  }
 }

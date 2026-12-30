@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-117",
+  "type": "mcq-single@2",
+  "chapterId": "iesc1-ch9",
+  "topicId": "ions-ionic-formulae",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "skills": [
+    "ion.charge-from-protons-electrons",
+    "ion.transfer-new-atoms"
+  ],
+  "stem": {
+    "en": "A neutral potassium atom has 19 protons and 19 electrons. It loses 1 electron to form an ion. What is its charge and symbol?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Charge +1, symbol K⁺ (19 protons, 18 electrons)"
+      },
+      "feedback": {
+        "en": "Right: 19 positive protons and 18 negative electrons leave 1 extra positive charge (+1)."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Charge −1, symbol K⁻, because it lost one particle"
+      },
+      "misconception": "losing-electron-makes-negative",
+      "feedback": {
+        "en": "The lost particle is a negative electron, so losing one leaves a +1 charge, not −1."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Charge 0, symbol K, because atoms always stay neutral"
+      },
+      "misconception": "atom-always-neutral",
+      "feedback": {
+        "en": "An atom is neutral only when protons and electrons are equal; 19 and 18 are not equal."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Charge 0, symbol Ar, because 18 electrons make it argon"
+      },
+      "misconception": "ion-changes-element",
+      "feedback": {
+        "en": "Argon has 18 protons; this ion still has 19 protons, so it is still potassium (K⁺)."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Losing 1 negative electron leaves potassium with 19 protons and 18 electrons, so its charge is +1 (K⁺) and its element stays potassium."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,629 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "bio.c09.ch06.tendon.fork",
+      "cellKind": "fork",
+      "forSkill": "bio.c09.ch06.tendon-vs-ligament-areolar-adipose",
+      "forMisconception": "bio.mc.c09-tendons-join-bone-to-bone-at-joints",
+      "skills": [
+        "bio.c09.ch06.tendon-vs-ligament-areolar-adipose"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Which connective tissue joins muscle to bone versus bone to bone?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "I swapped the names tendon and ligament."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "Tendons join bone to bone at joints."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "bio.mc.c09-tendons-join-bone-to-bone-at-joints"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bio.c09.ch06.tendon.refute",
+      "cellKind": "refute",
+      "forSkill": "bio.c09.ch06.tendon-vs-ligament-areolar-adipose",
+      "forMisconception": "bio.mc.c09-tendons-join-bone-to-bone-at-joints",
+      "skills": [
+        "bio.c09.ch06.tendon-vs-ligament-areolar-adipose"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Returning to {{systemName}}: apply Tendons are strong, inelastic fibrous cords joining MUSCLE to BONE; ligaments are elastic bands joining BONE to BONE."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "When you bend your knee or elbow, which fibrous tissue connects the skeletal muscle to the bone to pull it?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "c1",
+                "label": {
+                  "en": "Ligament."
+                }
+              },
+              {
+                "id": "c2",
+                "label": {
+                  "en": "Tendon (whereas elastic ligaments connect bone to bone across the joint)."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Drag the lower bone to flex the joint and inspect the tendon (muscle-to-bone) vs ligament (bone-to-bone)."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "PathwayMetabolismBench",
+            "presetId": "tendon-ligament",
+            "requiredObservations": [
+              {
+                "controlId": "pathwayAction",
+                "value": "couple-or-perturb"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "What is the exact difference between a tendon and a ligament?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Tendons are strong, inelastic fibrous cords joining MUSCLE to BONE; ligaments are elastic bands joining BONE to BONE."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Tendons join bone to bone and ligaments join muscle to bone."
+                },
+                "misconceptionId": "bio.mc.c09-tendons-join-bone-to-bone-at-joints"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Remember: Muscle-Tendon-Bone vs Bone-Ligament-Bone."
+            },
+            "concreteScaffold": {
+              "en": "Hinge joints (knee, elbow) rely on ligaments to stabilise the bones and tendons to transmit muscle pull."
+            },
+            "conciseExplanation": {
+              "en": "Tendon = muscle to bone; ligament = bone to bone."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which tissue connects bone to bone at a knee joint?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Ligament."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Tendon."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bio.c09.ch06.tendon.check.ti1",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch06.tendon-vs-ligament-areolar-adipose",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch06.tendon",
+      "variantId": "ti1",
+      "skills": [
+        "bio.c09.ch06.tendon-vs-ligament-areolar-adipose"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "When you bend your knee (a hinge joint), what roles do ligaments and tendons play?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Ligaments hold the two bones together at the joint while tendons connect muscles to the bones to move them."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Tendons hold bone to bone."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Remember: Muscle-Tendon-Bone vs Bone-Ligament-Bone."
+            },
+            "concreteScaffold": {
+              "en": "Hinge joints (knee, elbow) rely on ligaments to stabilise the bones and tendons to transmit muscle pull."
+            },
+            "conciseExplanation": {
+              "en": "Tendon = muscle to bone; ligament = bone to bone."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which tissue connects bone to bone at a knee joint?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Ligament."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Tendon."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "PathwayMetabolismBench",
+        "presetId": "tendon-ligament",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "flexFrac": 0.4,
+          "scenarioTitle": "Hinge Joint: Tendon (Muscle-Bone) vs Ligament (Bone-Bone)"
+        },
+        "revealAction": "steady-balance"
+      }
+    },
+    {
+      "id": "bio.c09.ch06.tendon.check.extra1",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch06.tendon-vs-ligament-areolar-adipose",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch06.tendon",
+      "variantId": "extra1",
+      "skills": [
+        "bio.c09.ch06.tendon-vs-ligament-areolar-adipose"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Which tissue connects bone to bone at a knee joint?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Ligament."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Tendon."
+                },
+                "misconceptionId": "bio.mc.c09-tendons-join-bone-to-bone-at-joints"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Remember: Muscle-Tendon-Bone vs Bone-Ligament-Bone."
+            },
+            "concreteScaffold": {
+              "en": "Hinge joints (knee, elbow) rely on ligaments to stabilise the bones and tendons to transmit muscle pull."
+            },
+            "conciseExplanation": {
+              "en": "Tendon = muscle to bone; ligament = bone to bone."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which tissue connects bone to bone at a knee joint?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Ligament."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Tendon."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "PathwayMetabolismBench",
+        "presetId": "tendon-ligament",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "steady-balance"
+      }
+    },
+    {
+      "id": "bio.c09.ch06.tendon.check.extra2",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch06.tendon-vs-ligament-areolar-adipose",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch06.tendon",
+      "variantId": "extra2",
+      "skills": [
+        "bio.c09.ch06.tendon-vs-ligament-areolar-adipose"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Quick check: Which tissue connects bone to bone at a knee joint?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Ligament."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Tendon."
+                },
+                "misconceptionId": "bio.mc.c09-tendons-join-bone-to-bone-at-joints"
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Remember: Muscle-Tendon-Bone vs Bone-Ligament-Bone."
+            },
+            "concreteScaffold": {
+              "en": "Hinge joints (knee, elbow) rely on ligaments to stabilise the bones and tendons to transmit muscle pull."
+            },
+            "conciseExplanation": {
+              "en": "Tendon = muscle to bone; ligament = bone to bone."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which tissue connects bone to bone at a knee joint?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Ligament."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Tendon."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "PathwayMetabolismBench",
+        "presetId": "tendon-ligament",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "steady-balance"
+      }
+    },
+    {
+      "id": "bio.c09.ch06.tendon.check.sem",
+      "cellKind": "check",
+      "forSkill": "bio.c09.ch06.tendon-vs-ligament-areolar-adipose",
+      "forMisconception": null,
+      "variantGroup": "bio.c09.ch06.tendon",
+      "variantId": "sem",
+      "skills": [
+        "bio.c09.ch06.tendon-vs-ligament-areolar-adipose"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In your own words, explain the key principle behind Tendon (Muscle-to-Bone) vs Elastic Ligament (Bone-to-Bone), Areolar & Adipose Connective Tissues."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "spec-bio-c09-ch06-tendon",
+              "prompt": "State the key Class 9 biology principle for this concept in one clear sentence.",
+              "rubric": [
+                {
+                  "id": "r1",
+                  "description": {
+                    "en": "Explains Tendon (Muscle-to-Bone) vs Elastic Ligament (Bone-to-Bone), Areolar & Adipose Connective Tissues"
+                  },
+                  "keywords": [
+                    "water",
+                    "solute",
+                    "wall",
+                    "turgor",
+                    "mitochondria",
+                    "ATP",
+                    "apical",
+                    "tip",
+                    "xylem",
+                    "phloem",
+                    "tendon",
+                    "ligament",
+                    "humus",
+                    "zone",
+                    "pollinat"
+                  ],
+                  "label": {
+                    "en": "Tendon (Muscle-to-Bone) vs Elastic Ligament (Bone-to-Bone), Areolar & Adipose Connective Tissues"
+                  },
+                  "accepted": [
+                    "Tendon = muscle to bone; ligament = bone to bone.",
+                    "water solute wall turgor mitochondria ATP"
+                  ],
+                  "probe": {
+                    "en": "Remember: Muscle-Tendon-Bone vs Bone-Ligament-Bone."
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "Tendon = muscle to bone; ligament = bone to bone."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-mc",
+                "label": {
+                  "en": "Tendons join bone to bone at joints."
+                },
+                "misconceptionId": "bio.mc.c09-tendons-join-bone-to-bone-at-joints"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I am not sure yet — walk me through it."
+                }
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Remember: Muscle-Tendon-Bone vs Bone-Ligament-Bone."
+            },
+            "concreteScaffold": {
+              "en": "Hinge joints (knee, elbow) rely on ligaments to stabilise the bones and tendons to transmit muscle pull."
+            },
+            "conciseExplanation": {
+              "en": "Tendon = muscle to bone; ligament = bone to bone."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which tissue connects bone to bone at a knee joint?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Ligament."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Tendon."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "PathwayMetabolismBench",
+        "presetId": "tendon-ligament",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true
+        },
+        "revealAction": "steady-balance"
+      }
+    },
+    {
+      "id": "bio.c09.ch06.tendon.edge",
+      "cellKind": "edge-case",
+      "forSkill": "bio.c09.ch06.tendon-vs-ligament-areolar-adipose",
+      "forMisconception": null,
+      "skills": [
+        "bio.c09.ch06.tendon-vs-ligament-areolar-adipose"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "Why is a ligament more elastic than a tendon?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "a",
+                "label": {
+                  "en": "Ligaments must allow controlled joint movement without snapping, whereas tendons transmit muscle force cleanly without stretching away."
+                },
+                "correct": true
+              },
+              {
+                "id": "b",
+                "label": {
+                  "en": "Ligaments are made of bone."
+                }
+              }
+            ],
+            "correctOptionId": "a"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Remember: Muscle-Tendon-Bone vs Bone-Ligament-Bone."
+            },
+            "concreteScaffold": {
+              "en": "Hinge joints (knee, elbow) rely on ligaments to stabilise the bones and tendons to transmit muscle pull."
+            },
+            "conciseExplanation": {
+              "en": "Tendon = muscle to bone; ligament = bone to bone."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which tissue connects bone to bone at a knee joint?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Ligament."
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Tendon."
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

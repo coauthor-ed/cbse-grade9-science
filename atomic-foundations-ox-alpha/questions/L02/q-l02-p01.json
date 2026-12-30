@@ -1,0 +1,474 @@
+{
+  "id": "q-l02-p01",
+  "type": "decision-problem@1",
+  "subject": "science",
+  "grade": 9,
+  "chapterId": "iesc1-ch9",
+  "topicId": "mass-conservation-in-physical-changes",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Carbon and oxygen on the balance"
+  },
+  "stem": {
+    "en": "In a sealed laboratory flask on a digital balance, a chemist burns **carbon** in a supply of **oxygen** to form pure **carbon dioxide**.\n\n- Mass of carbon placed in the flask: $m_C = {{p.mC}}\\text{ g}$.\n- Mass of oxygen supplied in the flask: $m_O = {{p.mO}}\\text{ g}$.\n- In pure carbon dioxide, carbon and oxygen always combine in the fixed mass ratio $r_C : r_O = {{p.rC}} : {{p.rO}}$.\n\n> **Definitions:**\n> - $m_{\\text{used}}$: oxygen that reacts with the carbon.\n> - $m_{\\text{CO}_2}$: carbon dioxide formed.\n> - $m_{\\text{left}}$: unreacted oxygen left over."
+  },
+  "hero": {
+    "en": "Sealed lab balance with reactant vessels, product flask, and excess dish"
+  },
+  "params": {
+    "mC": 6,
+    "mO": 25,
+    "rC": 3,
+    "rO": 8
+  },
+  "simulation": {
+    "src": "simulations/L02/CarbonOxideBalanceScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "All ${{p.mC}}\\text{ g}$ of carbon burns in the flask containing ${{p.mO}}\\text{ g}$ of oxygen. By the Law of Constant Proportions, every ${{p.rC}}\\text{ g}$ of carbon combines with exactly ${{p.rO}}\\text{ g}$ of oxygen."
+      },
+      "ask": {
+        "en": "How do you find the mass of oxygen $m_{\\text{used}}$ that actually reacts with ${{p.mC}}\\text{ g}$ of carbon?"
+      },
+      "options": [
+        {
+          "id": "invertRatio",
+          "method": "invertRatio",
+          "kind": "trap",
+          "misconception": "ratio-inverted-for-mass",
+          "label": {
+            "en": "Multiply the carbon mass $m_C$ by the ratio of carbon parts to oxygen parts"
+          },
+          "work": [
+            {
+              "en": "Take the ratio of carbon parts to oxygen parts: $\\dfrac{ {{p.rC}} }{ {{p.rO}} }$"
+            },
+            {
+              "en": "Multiply by the carbon mass: ${{p.mC}} \\times \\dfrac{ {{p.rC}} }{ {{p.rO}} } = {{claim.reactedO}}\\text{ g}$"
+            },
+            {
+              "en": "Claimed oxygen reacted: ${{claim.reactedO}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "It claims ${{claim.reactedO}}\\text{ g}$ of oxygen reacts."
+          },
+          "contradiction": {
+            "en": "The ratio ${{p.rC}} : {{p.rO}}$ means every ${{p.rC}}\\text{ g}$ of carbon needs ${{p.rO}}\\text{ g}$ of oxygen, which is more oxygen than carbon. Inverting the ratio gives only ${{claim.reactedO}}\\text{ g}$ of oxygen for ${{p.mC}}\\text{ g}$ of carbon instead of ${{truth.reactedO}}\\text{ g}$."
+          }
+        },
+        {
+          "id": "scaleByRatio",
+          "method": "scaleByRatio",
+          "kind": "right",
+          "label": {
+            "en": "Find how many ${{p.rC}}\\text{ g}$ batches of carbon are present and multiply by ${{p.rO}}\\text{ g}$ of oxygen"
+          },
+          "work": [
+            {
+              "en": "Count the ${{p.rC}}\\text{ g}$ batches of carbon: ${{p.mC}} \\div {{p.rC}} = {{truth.scale}}$ batches"
+            },
+            {
+              "en": "Multiply by ${{p.rO}}\\text{ g}$ of oxygen per batch: ${{truth.scale}} \\times {{p.rO}} = {{truth.reactedO}}\\text{ g}$"
+            },
+            {
+              "en": "Mass of oxygen that reacts: $m_{\\text{used}} = {{truth.reactedO}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "Exactly $m_{\\text{used}} = {{truth.reactedO}}\\text{ g}$ of oxygen reacts with the carbon."
+          }
+        },
+        {
+          "id": "allOxygenReacts",
+          "method": "allOxygenReacts",
+          "kind": "trap",
+          "misconception": "more-excess-makes-more-product",
+          "label": {
+            "en": "Take all ${{p.mO}}\\text{ g}$ of oxygen supplied in the flask as the reacting mass"
+          },
+          "work": [
+            {
+              "en": "Read the total oxygen supplied in the flask: $m_O = {{p.mO}}\\text{ g}$"
+            },
+            {
+              "en": "Assume every gram of oxygen joins with the ${{p.mC}}\\text{ g}$ of carbon"
+            },
+            {
+              "en": "Claimed oxygen reacted: ${{claim.reactedO}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "It claims all ${{claim.reactedO}}\\text{ g}$ of oxygen reacts."
+          },
+          "contradiction": {
+            "en": "Combining ${{p.mC}}\\text{ g}$ of carbon with ${{claim.reactedO}}\\text{ g}$ of oxygen breaks the fixed ${{p.rC}} : {{p.rO}}$ ratio of pure carbon dioxide. Once ${{p.mC}}\\text{ g}$ of carbon has combined with ${{truth.reactedO}}\\text{ g}$ of oxygen, no carbon remains to react with the extra oxygen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Inside the sealed flask, the ${{p.mC}}\\text{ g}$ of carbon combines with the reacting oxygen $m_{\\text{used}}$ to form carbon dioxide, while any extra oxygen stays uncombined."
+      },
+      "ask": {
+        "en": "By the Law of Conservation of Mass, how do you find the mass of carbon dioxide $m_{\\text{CO}_2}$ formed?"
+      },
+      "options": [
+        {
+          "id": "addAllSupplied",
+          "method": "addAllSupplied",
+          "kind": "trap",
+          "misconception": "more-excess-makes-more-product",
+          "label": {
+            "en": "Add the starting mass of carbon $m_C$ and the full supplied oxygen mass $m_O$"
+          },
+          "work": [
+            {
+              "en": "Take the starting masses placed in the flask: $m_C = {{p.mC}}\\text{ g}$ and $m_O = {{p.mO}}\\text{ g}$"
+            },
+            {
+              "en": "Add both starting masses: ${{p.mC}} + {{p.mO}} = {{claim.product}}\\text{ g}$"
+            },
+            {
+              "en": "Claimed carbon dioxide formed: ${{claim.product}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "It claims ${{claim.product}}\\text{ g}$ of carbon dioxide is formed."
+          },
+          "contradiction": {
+            "en": "${{claim.product}}\\text{ g}$ is the total mass of everything inside the sealed flask, not the mass of carbon dioxide alone. Only ${{truth.reactedO}}\\text{ g}$ of oxygen actually combined with the ${{p.mC}}\\text{ g}$ of carbon, so the compound formed weighs ${{truth.product}}\\text{ g}$, not ${{claim.product}}\\text{ g}$."
+          }
+        },
+        {
+          "id": "subtractReacted",
+          "method": "subtractReacted",
+          "kind": "trap",
+          "misconception": "mass-lost-when-burning",
+          "label": {
+            "en": "Subtract the carbon mass $m_C$ from the reacting oxygen mass $m_{\\text{used}}$"
+          },
+          "work": [
+            {
+              "en": "Take the reacted oxygen mass ($m_{\\text{used}} = {{truth.reactedO}}\\text{ g}$) and carbon mass ($m_C = {{p.mC}}\\text{ g}$)"
+            },
+            {
+              "en": "Subtract the smaller mass from the larger: ${{truth.reactedO}} - {{p.mC}} = {{claim.product}}\\text{ g}$"
+            },
+            {
+              "en": "Claimed carbon dioxide formed: ${{claim.product}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "It claims ${{claim.product}}\\text{ g}$ of carbon dioxide is formed."
+          },
+          "contradiction": {
+            "en": "Burning carbon does not destroy its mass: the carbon atoms join with the oxygen atoms inside the new compound. Their masses add together to give ${{p.mC}} + {{truth.reactedO}} = {{truth.product}}\\text{ g}$ of carbon dioxide, not ${{claim.product}}\\text{ g}$."
+          }
+        },
+        {
+          "id": "addReactedMasses",
+          "method": "addReactedMasses",
+          "kind": "right",
+          "label": {
+            "en": "Add the carbon mass $m_C$ and the reacting oxygen mass $m_{\\text{used}}$"
+          },
+          "work": [
+            {
+              "en": "Take the two masses that combine: $m_C = {{p.mC}}\\text{ g}$ and $m_{\\text{used}} = {{truth.reactedO}}\\text{ g}$"
+            },
+            {
+              "en": "Add the reacting masses: ${{p.mC}} + {{truth.reactedO}} = {{truth.product}}\\text{ g}$"
+            },
+            {
+              "en": "Carbon dioxide formed: $m_{\\text{CO}_2} = {{truth.product}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "The reaction forms $m_{\\text{CO}_2} = {{truth.product}}\\text{ g}$ of carbon dioxide."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "The sealed flask started with ${{p.mC}}\\text{ g}$ of carbon and ${{p.mO}}\\text{ g}$ of oxygen. After the reaction, carbon dioxide of mass $m_{\\text{CO}_2}$ sits in the flask, and the balance reading has not changed."
+      },
+      "ask": {
+        "en": "How do you find the mass of unreacted oxygen $m_{\\text{left}}$ remaining in the flask?"
+      },
+      "options": [
+        {
+          "id": "subtractUsedOxygen",
+          "method": "subtractUsedOxygen",
+          "kind": "right",
+          "label": {
+            "en": "Subtract the reacted oxygen mass $m_{\\text{used}}$ from the supplied oxygen mass $m_O$"
+          },
+          "work": [
+            {
+              "en": "Start with the oxygen supplied ($m_O = {{p.mO}}\\text{ g}$) and the oxygen used ($m_{\\text{used}} = {{truth.reactedO}}\\text{ g}$)"
+            },
+            {
+              "en": "Subtract the used oxygen: ${{p.mO}} - {{truth.reactedO}} = {{truth.leftover}}\\text{ g}$"
+            },
+            {
+              "en": "Unreacted oxygen left over: $m_{\\text{left}} = {{truth.leftover}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "Exactly $m_{\\text{left}} = {{truth.leftover}}\\text{ g}$ of unreacted oxygen remains, keeping the balance at ${{truth.totalEnd}}\\text{ g}$."
+          }
+        },
+        {
+          "id": "subtractCarbonFromOxygen",
+          "method": "subtractCarbonFromOxygen",
+          "kind": "trap",
+          "misconception": "one-to-one-mass-subtraction",
+          "label": {
+            "en": "Subtract the carbon mass $m_C$ directly from the supplied oxygen mass $m_O$"
+          },
+          "work": [
+            {
+              "en": "Take the supplied oxygen ($m_O = {{p.mO}}\\text{ g}$) and the carbon mass ($m_C = {{p.mC}}\\text{ g}$)"
+            },
+            {
+              "en": "Subtract directly: ${{p.mO}} - {{p.mC}} = {{claim.leftover}}\\text{ g}$"
+            },
+            {
+              "en": "Claimed unreacted oxygen: ${{claim.leftover}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "It claims ${{claim.leftover}}\\text{ g}$ of unreacted oxygen remains."
+          },
+          "contradiction": {
+            "en": "Subtracting ${{p.mC}}\\text{ g}$ assumes oxygen reacted gram-for-gram with carbon. In fact ${{truth.reactedO}}\\text{ g}$ of oxygen reacted, and adding ${{truth.product}}\\text{ g}$ of carbon dioxide plus ${{claim.leftover}}\\text{ g}$ would read ${{claim.totalEnd}}\\text{ g}$ on the balance instead of ${{truth.totalStart}}\\text{ g}$."
+          }
+        },
+        {
+          "id": "zeroLeftover",
+          "method": "zeroLeftover",
+          "kind": "trap",
+          "misconception": "no-excess-leftover",
+          "label": {
+            "en": "Take the leftover oxygen mass as zero because all the oxygen in the flask is consumed"
+          },
+          "work": [
+            {
+              "en": "Assume the reaction uses up every gram of oxygen in the sealed flask"
+            },
+            {
+              "en": "Leave no unreacted oxygen behind: $m_{\\text{left}} = {{truth.zero}}\\text{ g}$"
+            },
+            {
+              "en": "Claimed unreacted oxygen: ${{claim.leftover}}\\text{ g}$"
+            }
+          ],
+          "result": {
+            "en": "It claims ${{claim.leftover}}\\text{ g}$ of unreacted oxygen remains."
+          },
+          "contradiction": {
+            "en": "If ${{claim.leftover}}\\text{ g}$ of oxygen remained, the sealed flask would hold only ${{truth.product}}\\text{ g}$ of carbon dioxide, making the balance drop from ${{truth.totalStart}}\\text{ g}$ to ${{claim.totalEnd}}\\text{ g}$. Because matter cannot vanish, the missing ${{truth.leftover}}\\text{ g}$ must remain as unreacted oxygen."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "mC": 9,
+      "mO": 30,
+      "rC": 3,
+      "rO": 8
+    },
+    "stem": {
+      "en": "In a second trial in the sealed laboratory flask, **carbon** burns in **oxygen** to form pure **carbon dioxide**.\n\n- Mass of carbon placed in the flask: $m_C = {{p.mC}}\\text{ g}$.\n- Mass of oxygen supplied in the flask: $m_O = {{p.mO}}\\text{ g}$.\n- Fixed mass ratio of carbon to oxygen in carbon dioxide: $r_C : r_O = {{p.rC}} : {{p.rO}}$.\n\n> **Definitions:**\n> - $m_{\\text{used}}$: oxygen that reacts with the carbon.\n> - $m_{\\text{CO}_2}$: carbon dioxide formed.\n> - $m_{\\text{left}}$: unreacted oxygen left over."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "reactedO",
+        "unit": "g",
+        "units": [
+          "g"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) mass of oxygen that reacts, in g"
+        },
+        "hints": [
+          {
+            "en": "Divide $m_C = {{p.mC}}\\text{ g}$ by ${{p.rC}}\\text{ g}$ to find how many batches of carbon are present: ${{truth.scale}}$ batches."
+          },
+          {
+            "en": "Multiply ${{truth.scale}}$ batches by ${{p.rO}}\\text{ g}$ of oxygen per batch."
+          }
+        ],
+        "work": [
+          {
+            "en": "Find the number of ${{p.rC}}\\text{ g}$ carbon batches: ${{p.mC}} \\div {{p.rC}} = {{truth.scale}}$"
+          },
+          {
+            "en": "Multiply by ${{p.rO}}\\text{ g}$ of oxygen per batch: ${{truth.scale}} \\times {{p.rO}} = {{truth.reactedO}}\\text{ g}$"
+          },
+          {
+            "en": "Mass of oxygen that reacts: $m_{\\text{used}} = {{truth.reactedO}}\\text{ g}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "product",
+        "unit": "g",
+        "units": [
+          "g"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) mass of carbon dioxide formed, in g"
+        },
+        "hints": [
+          {
+            "en": "Only the carbon and the oxygen that actually reacted combine to form carbon dioxide."
+          },
+          {
+            "en": "Add $m_C = {{p.mC}}\\text{ g}$ and $m_{\\text{used}} = {{truth.reactedO}}\\text{ g}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Take the reacting masses: $m_C = {{p.mC}}\\text{ g}$ and $m_{\\text{used}} = {{truth.reactedO}}\\text{ g}$"
+          },
+          {
+            "en": "Add them by Conservation of Mass: ${{p.mC}} + {{truth.reactedO}} = {{truth.product}}\\text{ g}$"
+          },
+          {
+            "en": "Mass of carbon dioxide formed: $m_{\\text{CO}_2} = {{truth.product}}\\text{ g}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "leftover",
+        "unit": "g",
+        "units": [
+          "g"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) mass of unreacted oxygen left over, in g"
+        },
+        "hints": [
+          {
+            "en": "Subtract the oxygen that reacted ($m_{\\text{used}} = {{truth.reactedO}}\\text{ g}$) from the oxygen supplied ($m_O = {{p.mO}}\\text{ g}$)."
+          },
+          {
+            "en": "Check on the balance: $m_{\\text{CO}_2} + m_{\\text{left}}$ must equal ${{p.mC}} + {{p.mO}} = {{truth.totalStart}}\\text{ g}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Take the supplied oxygen ($m_O = {{p.mO}}\\text{ g}$) and reacted oxygen ($m_{\\text{used}} = {{truth.reactedO}}\\text{ g}$)"
+          },
+          {
+            "en": "Subtract: ${{p.mO}} - {{truth.reactedO}} = {{truth.leftover}}\\text{ g}$"
+          },
+          {
+            "en": "Unreacted oxygen left over: $m_{\\text{left}} = {{truth.leftover}}\\text{ g}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "g"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "mC",
+        "param": "mC",
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "unit": "g",
+        "label": {
+          "en": "Carbon mass"
+        }
+      },
+      {
+        "id": "mO",
+        "param": "mO",
+        "values": [
+          20,
+          25,
+          35
+        ],
+        "unit": "g",
+        "label": {
+          "en": "Oxygen supplied"
+        }
+      },
+      {
+        "id": "rO",
+        "param": "rO",
+        "values": [
+          4,
+          8,
+          10
+        ],
+        "unit": "none",
+        "label": {
+          "en": "Oxygen ratio part"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "scale",
+      "totalStart"
+    ],
+    "rows": [
+      "reactedO",
+      "product",
+      "leftover"
+    ]
+  },
+  "method": {
+    "en": "Scale the fixed mass ratio $r_C : r_O$ to the carbon mass $m_C$ to find the reacting oxygen mass $m_{\\text{used}}$. Add $m_C$ and $m_{\\text{used}}$ by Conservation of Mass to find the carbon dioxide formed. Subtract $m_{\\text{used}}$ from the supplied oxygen $m_O$ to find the unreacted oxygen left over."
+  },
+  "explanation": {
+    "en": "(a) By the Law of Constant Proportions, every $r_C$ g of carbon reacts with $r_O$ g of oxygen, so $m_{\\text{used}} = m_C \\times \\dfrac{r_O}{r_C}$. (b) By the Law of Conservation of Mass, the product mass equals the sum of the masses that actually combined: $m_{\\text{CO}_2} = m_C + m_{\\text{used}}$. (c) Any oxygen beyond $m_{\\text{used}}$ remains unreacted: $m_{\\text{left}} = m_O - m_{\\text{used}}$, and $m_{\\text{CO}_2} + m_{\\text{left}} = m_C + m_O$."
+  },
+  "tags": [
+    "conservation-of-mass",
+    "constant-proportions",
+    "limiting-reactant",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

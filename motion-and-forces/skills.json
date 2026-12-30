@@ -1,0 +1,205 @@
+{
+  "type": "skill-catalog@1",
+  "version": "1",
+  "bundleId": "tsaha-new-courses/motion-and-forces",
+  "skills": [
+    {
+      "id": "motion.velocity-vs-acceleration",
+      "title": {
+        "en": "Distinguish steady high velocity from acceleration"
+      },
+      "chapterId": "iesc1-ch4",
+      "lessonRef": "lessons/les-04.json",
+      "description": {
+        "en": "Separate how fast an object moves from how quickly its velocity changes, recognising zero acceleration at any constant velocity."
+      }
+    },
+    {
+      "id": "motion.accel-from-readings",
+      "title": {
+        "en": "Find acceleration from two velocity readings and time"
+      },
+      "chapterId": "iesc1-ch4",
+      "lessonRef": "lessons/les-04.json",
+      "description": {
+        "en": "Use initial velocity, final velocity, and time interval to compute acceleration and compare cruising against speeding up."
+      }
+    },
+    {
+      "id": "motion.speed-unit-conversion",
+      "title": {
+        "en": "Convert km/h to m/s before computing acceleration"
+      },
+      "chapterId": "iesc1-ch4",
+      "lessonRef": "lessons/les-04.json",
+      "description": {
+        "en": "Convert speedometer readings from km/h to m/s so velocity changes and time intervals use matching units."
+      }
+    },
+    {
+      "id": "motion.circular-path-release",
+      "title": {
+        "en": "Predict straight tangential motion when a circular constraint is lifted"
+      },
+      "chapterId": "iesc1-ch4",
+      "lessonRef": "lessons/les-08.json",
+      "description": {
+        "en": "Predict that once the inward turning push is removed, an object continues in a straight line along the tangent at the release point."
+      }
+    },
+    {
+      "id": "motion.tangent-velocity-direction",
+      "title": {
+        "en": "Identify instantaneous velocity direction along the tangent in circular motion"
+      },
+      "chapterId": "iesc1-ch4",
+      "lessonRef": "lessons/les-08.json",
+      "description": {
+        "en": "Determine the instantaneous velocity direction at any point on a circular path as the forward tangent to the circle."
+      }
+    },
+    {
+      "id": "motion.circular-motion-acceleration",
+      "title": {
+        "en": "Explain why uniform circular motion is accelerated despite steady speed"
+      },
+      "chapterId": "iesc1-ch4",
+      "lessonRef": "lessons/les-08.json",
+      "description": {
+        "en": "Show that changing direction at constant speed still changes velocity, making uniform circular motion accelerated."
+      }
+    },
+    {
+      "id": "motion.friction-opposes-coasting",
+      "title": {
+        "en": "Explain why a coasting object slows down and stops due to friction"
+      },
+      "chapterId": "iesc1-ch6",
+      "lessonRef": "lessons/les-10.json",
+      "description": {
+        "en": "Identify backward friction from the surface and air as the unbalanced net force that slows a coasting object bit by bit."
+      }
+    },
+    {
+      "id": "motion.surface-friction-stopping",
+      "title": {
+        "en": "Compare how surface roughness changes friction and coasting distance"
+      },
+      "chapterId": "iesc1-ch6",
+      "lessonRef": "lessons/les-10.json",
+      "description": {
+        "en": "Predict that smoother surfaces exert smaller backward friction, letting an unpushed object lose speed more slowly and travel farther."
+      }
+    },
+    {
+      "id": "motion.balanced-push-steady-speed",
+      "title": {
+        "en": "Distinguish balanced steady motion from speeding up and slowing down"
+      },
+      "chapterId": "iesc1-ch6",
+      "lessonRef": "lessons/les-10.json",
+      "description": {
+        "en": "Show that a forward push equal to backward friction gives zero net force and keeps a moving object at a steady speed."
+      }
+    },
+    {
+      "id": "motion.zero-net-force-constant-velocity",
+      "title": {
+        "en": "Predict constant velocity when net force is zero on a frictionless floor"
+      },
+      "chapterId": "iesc1-ch6",
+      "lessonRef": "lessons/les-11.json",
+      "description": {
+        "en": "Apply Newton's first law to predict that with zero net force, an object at rest stays at rest and a moving object keeps the same speed and direction."
+      }
+    },
+    {
+      "id": "motion.vertical-balance-zero-net",
+      "title": {
+        "en": "Account for balanced weight and normal support forces on a level surface"
+      },
+      "chapterId": "iesc1-ch6",
+      "lessonRef": "lessons/les-11.json",
+      "description": {
+        "en": "Recognise that downward weight is balanced by the upward normal push of a level floor, leaving zero vertical net force."
+      }
+    },
+    {
+      "id": "motion.force-changes-velocity-only",
+      "title": {
+        "en": "Explain that a net force changes velocity rather than sustaining steady motion"
+      },
+      "chapterId": "iesc1-ch6",
+      "lessonRef": "lessons/les-11.json",
+      "description": {
+        "en": "Distinguish starting, speeding up, or slowing down (requiring a net force) from keeping a steady velocity (zero net force)."
+      }
+    },
+    {
+      "id": "motion.third-law-equal-opposite",
+      "title": {
+        "en": "Recognise that interacting objects exert equal and opposite forces"
+      },
+      "chapterId": "iesc1-ch6",
+      "lessonRef": "lessons/les-14.json",
+      "description": {
+        "en": "Identify that when one object pulls or pushes a second object, the second simultaneously exerts an equal force in the opposite direction."
+      }
+    },
+    {
+      "id": "motion.third-law-different-objects",
+      "title": {
+        "en": "Explain why action-reaction forces act on different objects and do not cancel"
+      },
+      "chapterId": "iesc1-ch6",
+      "lessonRef": "lessons/les-14.json",
+      "description": {
+        "en": "Distinguish balanced forces on a single object from third-law force pairs acting on two separate objects."
+      }
+    },
+    {
+      "id": "motion.third-law-active-passive-symmetry",
+      "title": {
+        "en": "Apply third-law symmetry regardless of which partner pulls actively or is anchored"
+      },
+      "chapterId": "iesc1-ch6",
+      "lessonRef": "lessons/les-14.json",
+      "description": {
+        "en": "Recognise that active pullers, passive wall hooks, and heavier or lighter partners all exert equal mutual forces on each other."
+      }
+    },
+    {
+      "id": "motion.equal-force-unequal-accel",
+      "title": {
+        "en": "Explain why equal forces produce different accelerations on unequal masses"
+      },
+      "chapterId": "iesc1-ch6",
+      "lessonRef": "lessons/les-15.json",
+      "description": {
+        "en": "Apply Newton's third law together with mass dependence (a = F/m) to explain why a light object accelerates visibly while a massive partner barely moves."
+      }
+    },
+    {
+      "id": "motion.mutual-gravity-pair",
+      "title": {
+        "en": "Recognise equal and opposite gravitational pulls between small and large bodies"
+      },
+      "chapterId": "iesc1-ch6",
+      "lessonRef": "lessons/les-15.json",
+      "description": {
+        "en": "Identify that a small object such as a falling fruit pulls on the Earth with the exact same force magnitude that the Earth exerts on the fruit."
+      }
+    },
+    {
+      "id": "motion.mass-effect-on-acceleration",
+      "title": {
+        "en": "Compare accelerations of two interacting objects with different masses"
+      },
+      "chapterId": "iesc1-ch6",
+      "lessonRef": "lessons/les-15.json",
+      "description": {
+        "en": "Calculate and compare the accelerations of two objects of different masses that exert an equal interaction force on each other."
+      }
+    }
+  ]
+}
